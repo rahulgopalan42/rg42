@@ -1,0 +1,33 @@
+h128_queue - queue researcher, 29 Nov 2026. INPUT in_h128.jsonl: 60 lines, all handled.
+Researched: MAIN 32, WATCH 2, DUPS 26.
+
+MAIN (32): Fondo Italiano d'Investimento (AUM EUR 5bn, CDP 55%), France Médias Monde (rev EUR 278.7M 2023), France Télévisions (rev EUR 3.06bn 2025),
+Gasgrid Finland, Gas Transmission Company (Bangladesh), GCB (Algeria, Sonatrach 100%), Greenland Airports, Fábrica Argentina de Aviones (state backing route),
+Sarten Ambalaj, Team Agro Gıda, Tepe Savunma ve Güvenlik (Bilkent Holding), Villefort (Brazil), Hangzhou Donghua Chain Group (family-owned),
+Feimaotui (SCUD) Electronics (ownership to verify), 13 other Chinese ranking companies (Zhongda United, Zhejiang Jingxie, Fujian Mingcan, Huahui Construction,
+Zhangzhou Baoding, Fuzhou Xindian Fuel, Inner Mongolia Qinghua / Hengdong / Shengfan / Guangju, Sichuan Zhongfu, Guixi Zhongan Copper, Gansu Yaocan),
+and 5 CCFA retail chains (Legouda, Tangjiu, Jilin Xintiandi, Hebei Huiyou, Fuyang Hualian).
+WATCH (2): GreenIT (own site 503; CDP 49% only), Ağaçlı Otomotiv Gıda (high-turnover entity's business not identified).
+  (Feimaotui left in MAIN with ownership "requires verification": it was the operating company of HKEX-listed Veson Holdings, ex SCUD Group; current ownership unknown.)
+
+Left out (DUPS 26):
+- check.py duplicates: Sancak Ecza Deposu (b03), Setur (b03), Petlas (master), Türksat (b01), Kılıç Deniz (b03), Abalıoğlu Lezita (b03), Hakmar (b02),
+  Turistik Hava Taşımacılık = Corendon Airlines (master; legal name confirmed on en.wikipedia).
+- listed: GOIL (Ghana Stock Exchange).
+- not a separate company: Ingram Micro Türkiye (NYSE: INGM); Mianyang HKC plant (HKC listed SZSE 001399 since 26 Jun 2026); CATL-Changan battery JV;
+  Mingyang Inner Mongolia entity; Tongwei Inner Mongolia silicon entity; Yongjin Fujian entity; Suqian JD Derui (JD group). Parent links for the Chinese
+  entities are inferred from their names (and check.py LISTED? on the parent) - fact-check if needed.
+- single-project vehicle: German LNG Terminal (Brunsbüttel).
+- not a commercial prospect: Ghana Water, Gautrain Management Agency, Food Corporation of India, General Company for Ports of Iraq, 5 French grands ports maritimes.
+
+Fact-check flags: Sarten - a search summary said it makes aerosol cans in Nevinnomyssk, Russia (Russian link, not confirmed on an opened page).
+
+Evidence quality: the 19 Chinese ranking companies other than Donghua rest only on the ACFIC / Zheshang / CCFA rankings reproduced by CNPP (pages opened, rows read);
+no company page found for 18 of them, so conf low and signals_checked "no". Turkish revenues are the lead's Fortune Türkiye 500 figures: the ranking page
+loaded but its table did not render in text, so rows were not re-read (noted in exception_note).
+
+No page / refused: corendonairlines.com 403 (used en.wikipedia); qinghuagroup.com 403 WAF; sarten.com.tr and tepesavunma.com.tr TLS certificate error
+with curl and 503 via WebFetch (verification not disabled); greenit.it 503; gtcl.org.bd, fci.gov.in no connection; Wikipedia 429 on several pages
+(es FAdeA, de German LNG, en FCI, en Ports of Iraq, tr Sarten). WebFetch returned 503 for every site tried.
+WebSearch used: 5 of 6 (Sarten, JD Derui, HKC Mianyang, Feimaotui; one returned nothing useful).
+News pages read (signals_checked yes): Fondo Italiano, France Médias Monde, France Télévisions, FAdeA, Donghua Chain.
