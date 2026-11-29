@@ -1,0 +1,21 @@
+r42_queue (batch 3, queue mode) - input v2/batches/b03/in_q42.jsonl, 80 lines, all checked with check.py (plus aliases, legal-suffix-free names, websites and parent names). Verified 2026-11-29. WebSearch: 0 used (limit 0). Scratch: v2/batches/b03/scratch_r42/ (names list and append helper only).
+
+RESEARCHED - MAIN (19)
+Route A: Petroprix (input "Petroprix Energia"; EUR 756m 2024), NZZ (CHF 251m 2023), Ballance Agri-Nutrients (NZD 1.14bn FY26; usd_m blank, NZD not in fixed-rate table), Piensos Costa (EUR 781m 2024; profitable), Elektrizitätswerke des Kantons Zürich (CHF 1,228.6m FY23/24; state-owned), Walo Bertschinger (CHF 701m 2022), Ospelt Food (CHF 700m 2022), Rassini and JK Tornel (2025 revenue from the Expansión 500 2026 figures in the batch 3 discovery register; that PDF exceeds the fetch limit so I could not reopen it - flagged in each record), Directional Aviation (~USD 5bn revenue across enterprises, own site).
+Route C: Kraton Corporation, Oberalp Group (input "Oberalp"), Oddin.gg, Klar, OneFootball, LanceSoft (input "LanceSoft, Inc."), Limak Group of Companies, O Capital Group, OpenBet.
+Notes: Directional Aviation owns Flexjet (current F1 partner) - kept per brief rule, category_conflict "established". JK Tornel: tyre category blocked by Pirelli. Rassini: BMV listing status not stated on its site - requires verification.
+Within-batch overlap found AFTER writing: Kraton (t07_chemicals), Ballance (k07_sea_anz), Oberalp Group (t21_consumer_durables), Klar (t28_brokers_crypto) were also researched by other batch 3 researchers - consolidation should keep one row.
+
+RESEARCHED - WATCH (5): Club One Air, Collette, Deer Jet, Cox & Kings (UK, AKTG), bb.q Chicken (Genesis BBQ) - no route shown on the pages opened.
+
+LEFT OUT - DUPS (44)
+Already delivered / in master / F1 partner: Baiada, KPMG India, La Martiniquaise-Bardinet, Lenovo Spain, Lidl España/Italia/Portugal/Sverige, Coop Bau+Hobby, Media Markt Schweiz, LGT Capital Partners, Explotacion Estacion De Servicio (sole shareholder DISA, delivered b02), Supercor (El Corte Inglés subsidiary).
+Listed: Lenskart, La Comer, Light, La Anónima, Banvit, Sigma Alimentos, EDAG, On Running; Copenhagen Airports listed? (delisting after 2024 state buyback not confirmed - requires verification).
+Not a separate company: Adm Agro Iberica, Lactalis Brasil, Olympikus (Vulcabras brand), Bega Dairy & Drinks, Rational International, Acerinox Europa, KU Technologies, Laureate Perú.
+Not a commercial prospect / compliance: Labora (public agency), Destination Canada (Crown corporation), KUBET (unlicensed gambling site), Intercam (FinCEN 2025 order; group taken over by Kapital), Life First Solutions (tiny firm; Clay bracket error).
+Already researched in batch 3 by others (not repeated): INTERprotección, Macropay, Seguros Atlas (k06_latam), MAG Group Holding (k23_gulf_groups), Ramp (t28), Prolec GE, OBO Bettermann (t14), Bejo (t19), Ruhrpumpen (t34).
+
+NOT RESEARCHED (12) - no usable page could be opened
+KPN Corp (kpn-corp.com returns image/404/403), KUA (no website known; kua.com.mx does not resolve; Expansión 2026 register lists MXN 6,100m food & beverage), Olimp Sport Nutrition (olimp-supplements.com 503; olimpsport.com has no company facts), Landewyck (site 503, Wikipedia 404), Beck's Hybrids (site pages carry no company facts), MOBH Holding Group, Naif Alrajhi Investment (domain parked), Rajhi Invest (site 503) - Forbes ME list gives only ranks, Beyaz Et / Lezita (lezita.com.tr 503; abalioglu.com.tr is a different Abalıoğlu group page with no Lezita mention), Empire Aviation (site renders no text), Leadership Stage and LifePath Unlimited (domains do not resolve; Clay 1 and 30 employees - brackets look like data errors).
+
+GAPS: many company sites returned 503/403/429 in this session; signals_checked "no" on 6 MAIN records (Piensos Costa, EKZ, Klar, Rassini, Ospelt, LanceSoft). Hosts that did not resolve: ri.vulcabras.com, www.kutechnologies.com, www.grupokua.com, www.kua.com.mx, www.mobh.ae, www.mobhgroup.com, www.naifalrajhiinvest.com, www.naifalrajhi.com.sa, www.leadershipstageindia.com, incomeexperts.us.

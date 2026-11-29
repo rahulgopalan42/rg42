@@ -1,0 +1,25 @@
+r41_queue (queue mode), input in_q41.jsonl: 80 lines, all checked with check.py (names plus aliases without legal suffix and with website). WebSearch: 0 used. Verified 2026-11-29.
+
+RESEARCHED - MAIN (25): Uvesco (input "Unialco"; BM Supermercados), Caprabo, Fertiberia, Moonbug Entertainment, Audley Travel, MORE Nutrition, AviAlliance, Aviapartner, Brussels Airport Company, Myprotein, Ascenza, Axéréal, Asociación de Cooperativas Argentinas, Kotak Life, Kent, Klüber Lubrication, Kazancı Holding, Jordache, Nagashima Spa Land, Migrolino, Grupo GP, Grupo Imagen, Grupomar, Grupo Hi-Tec, Grupo TAFER.
+  Route A (reported figure): Uvesco, Caprabo, Fertiberia, MORE Nutrition, Brussels Airport (EUR 2.77bn Flemish investment), Myprotein (THG Nutrition GBP 609.1m FY2025), Ascenza, Axéréal, Kotak Life (EBITDA inferred from reported PAT), Klüber (2022 figure), Migrolino.
+  Route C: the rest. Mexican Route C records rely on Expansión 500 2025 inclusion (source page gives no figures or ranking basis) plus one company-page indicator.
+RESEARCHED - WATCH (11): Al Rabie Saudi Foods, KILONEWTONS (Clay USD 1B+ bracket not credible vs 39 staff), Black Tomato, MuscleTech, Named Sport, Nutrend (CZK has no fixed rate; USD left null), Norrøna (USD 72M, under Route B floor), Anadolu Etap, Ariztía, Grupo Martex, Grupo Witt.
+
+LEFT OUT - DUPS (31):
+  in master / delivered / F1 partner: Hospitales MAC, HSA Group, KPMG Canada, KPMG Africa Tax Centre, KFC Singapore, Katoen Natie Thailand, Clarios Iberia, Inetum España, Kaplan MENA, HP Printing and Computing Solutions.
+  listed: Klarna (NYSE since Sep 2025), KPICC (Korea Petrochemical, KRX 006650), Çelebi Aviation (BIST, KAP page; not confirmed on own IR page), JVC (JVCKENWOOD).
+  not a separate company: Gas y Electricidad Generación (Endesa), Otis Mobility, Bridgestone Hispania Manufacturing, FCA Spain, Philip Morris Spain, Repsol Exploración Murzuq (last four by legal name; elEconomista rate-limited 429), Konica Minolta Healthcare Americas, Know Your Value (NBC/MSNBC), Esml SD Iberia Holding (holding vehicle, no staff), Hamad Al Sagri Holding (investment holding; operating brands Leejam/Fitness Time, STLOP, Huwaylan - STLOP and Fitness Time check NEW, not researched).
+  merged away: Keppel Offshore & Marine (Seatrium).
+  not a commercial prospect: EOC, Kantonsspital Aarau, Bahrain Tourism and Exhibitions Authority, Brand USA, KfW, Korea Ship Managers' Association.
+
+Parent-on-master / delivered caveats (kept in MAIN as own-brand subsidiaries, flagged in category_conflict/outstanding): Caprabo (Eroski, b02), Kent (Nesma & Partners, master), Klüber (Freudenberg, master), Migrolino (Migros, master), Grupo Imagen (Grupo Vazol, master).
+
+NOT RESEARCHED (13; no page could be opened):
+  Al Watania Poultry (alwatania.com.sa did not resolve; en.wikipedia 404), Anchor Ethanol (anchorethanol.co.nz did not resolve; Wikipedia 404),
+  Grupo Hema (grupohema.com did not resolve), Grupo HYCSA (hycsa.com.mx did not resolve), Grupo Hermes, Grupo Omega, Grupo Royal Holiday, Inmobiliaria RUBA (sites 503 on two tries; es.wikipedia 404),
+  Clay junk rows: Jornalista freelancer (media7.net 503; name suggests an individual freelancer), KADALI GROUP (3 staff; site did not resolve), Kings TV (2 staff; site did not resolve), keins (exete.cc 503), Kerosene International (2 staff, no website).
+  Several hosts failed DNS resolution; they may need to be allowed in the session network settings, or may not exist.
+
+Gaps: signals_checked "no" for 12 MAIN and 9 WATCH records where the news page refused (403/404) - mostly Spanish, Mexican and THG-adjacent sites. No marketing head identified for any record. Ownership "requires verification" for Uvesco, Aviapartner, Kazancı Holding, Grupo GP, Grupo Hi-Tec, Grupo TAFER, Nagashima.
+Possible further candidates seen: Boortmalt (Axéréal; check NEW, on older sheet), STLOP and Fitness Time (HHC), Villa del Palmar / Villa Group (TAFER).
+Scratch: scratch_r41/ (writer script and name list only).
