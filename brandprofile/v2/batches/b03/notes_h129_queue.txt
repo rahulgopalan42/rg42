@@ -1,0 +1,43 @@
+h129_queue - queue researcher, 29 Nov 2026. INPUT in_h129.jsonl: 60 lines, all worked.
+
+RESULT: MAIN 28, WATCH 6, DUPS 26 (28 + 6 + 26 = 60). Every line parses as JSON; no name repeats across the three files. check.py run on every
+input name with and without website, on trading / English / suffix-less forms (Havelsan, Temsa, TÜRASAŞ, KoçSistem, Aksa, İstikbal, Konya Şeker,
+Tosyalı, East Hope, Maxxis, JD Logistics, Shengtun ...), and again on every MAIN / WATCH name with its website: all NEW.
+
+MAIN (28):
+- Turkey (4): Tosyalı Toyo Çelik (JV of Tosyalı Holding and Toyo Kohan; Tosyalı Demir Çelik is on the master: kept and marked under the open
+  question on subsidiaries); Halk Katılım Bankası (99.99% Halkbank, TRY 11.45bn founding capital, 2025); Palgaz Doğalgaz Dağıtım (89% Palmet Gaz
+  Grup, 41 staff, KAP 2025 activity report); Altın Ateş Kimya. The three Fortune Türkiye revenues are the lead's figures: fortuneturkey.com opened
+  but did not render the table, so they are marked unverified in exception_note.
+- India (1): HLL Lifecare (Annual Report 2025-26: revenue INR 5,808 cr, PAT INR 306 cr; strategic sale at bidder-selection stage). Strongest record.
+- Mexico (1): GAFSACOMM (army-run airports / Tren Maya services group; MXN 4,024m revenue 2025, Forbes México 15 May 2026).
+- Brazil (1): Farmácia Indiana (BRL 3.1bn, 300+ stores).
+- China (21): CCFA retailers Liaoning Xinlongjia, Beijing Chaoshifa, Sichuan Laolinju, Jinan Hualian Commercial Building, Xiamen Jianfu; ACFIC /
+  Zheshang / Yunnan lists: 4399 Network, Yunnan Jiuji (9ji), Fujian Panpan Food, Sichuan Chuanheng Holding, Inner Mongolia Xingtai Property,
+  Jiangxi Xingcheng Metal, Xindongsen, Fujian Lugang, Maisite HR, Wuhai Baogang Wanteng, Bayinmengke, Jinjiang Yufu, Inner Mongolia Baoshuo,
+  Sichuan Zhengyouwei, Fujian Longxiang, Fujian Hengjie. Every lead figure was re-read on the cnpp.cn table (all matched). Only 4399.com and
+  9ji.com opened among company sites; the rest have no company page (conf low, signals_checked no). Wuhai Baogang Wanteng: whether state
+  Baotou Steel holds a stake is open. CCFA retailers' ownership is "requires verification" (the CCFA list mixes state and private chains).
+
+WATCH (6): Bucharest Airports / CNAB (17m passengers 2025, no revenue on its site); Heavy Engineering Corporation (no figure); Hindustan Salts;
+H. Cegielski-Poznań; VACSERA; High Dam Electrical & Industrial Projects (state companies with no page or no figure).
+
+DUPS (26):
+- already delivered / on the master (9): Havelsan (master); Temsa Skoda Sabancı (= Temsa, b03); Yaşar Birleşik Pazarlama (b03); TÜRASAŞ (b03);
+  Galeri Kristal (b03); Sanipak (b03); KoçSistem (b03); Aksa Jeneratör (= Aksa Power Generation, b03); İstikbal Mobilya (b02).
+- not a separate company (7): Panek (sales company of Konya Şeker, on the master); Tosyalı Filmaşin (Tosyalı plant/brand); Baotou Dongfang Xiwang
+  aluminium alloy (East Hope Group, on the master); Sichuan Shengtun Zinc-Germanium (subsidiary of SSE-listed Shengtun Mining); Sichuan Jingbangda
+  (JD Logistics entity, HKEX-listed); Xiamen Zhengxin Rubber (Cheng Shin / Maxxis, Taiwan-listed).
+- Russian link (1): HIP Petrohemija (90% NIS a.d. Novi Sad per its ownership page; NIS's Gazprom Neft control not re-read here: fact-check).
+- not a commercial prospect (9): GSE (Italy), HAROPA Port, High-Tech Gründerfonds, HIL Heeresinstandsetzungslogistik, HVEN (Armenia), and five
+  Egyptian state holding vehicles (Chemical Industries; Construction and Development; Cotton, Spinning, Weaving and Garments; Pharmaceuticals;
+  Tourism and Hotels / HOTAC). A reviewer may prefer WATCH for the Egyptian holdings as documented state-backed groups.
+
+NO PAGE (WATCH or low-confidence MAIN on the lead / ranking only): Hindustan Salts (empty site), H. Cegielski (no answer), VACSERA (403), High Dam
+(no site), Halk Katılım (site 503; paratic.com used), Palgaz (site 503; KAP used), and 19 Chinese companies (sites not found / not answering).
+
+SITES THAT REFUSED OR FAILED: gse.it 403; vacsera.com 403; panpanfood.com bot check; lxjsjt.com Cloudflare block; hecltd.com/performance.php 409;
+halkkatilim.com.tr and palgaz.com.tr 503; hil-gmbh.de, hcp.com.pl, hcpharma.com, hotac-egypt.com no answer; Wikipedia REST rate-limited (429).
+None was retried with other headers.
+WebSearch: 6 of 6 used (Halk Katılım, Palgaz, Altın Ateş, GAFSACOMM, Jingbangda, Shengtun). The Shengtun and Jingbangda DUPS rest on those search
+results (cnstock / cninfo announcements; job listing and 36kr profile), not on pages opened with WebFetch.
