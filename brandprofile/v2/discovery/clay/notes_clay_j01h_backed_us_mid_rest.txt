@@ -1,0 +1,70 @@
+Clay discovery stream, batch 3, KEY clay_j01h_backed_us_mid_rest (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01c_backed_us_mid (its NOTES read first). The part of its unfinished query that is outside California
+(j01e), NY/NJ/MA/CT (j01f) and TX/FL/GA/NC/VA/DC/MD (j01g).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01h_backed_us_mid_rest.jsonl (195 rows, appended after every page; saver script
+v2/batches/b03/scratch_cla/j01h_save.py, which skips any row whose domain or name is in clay_j01c_backed_us_mid.jsonl).
+Descriptions in "desc" are shortened to the facts in Clay's text (funding, parent, scale); they are Clay leads, not verified.
+
+Common filter for all queries: company_type in ("Privately Held","Partnership","Self Owned") and description contains
+("backed","investors","funded","raised") and company_size = "201-500" and year_founded >= 2000.
+
+Query A: + locations.any(country_name = "United States" and state_or_province in ("Washington","Colorado","Utah","Illinois",
+"Pennsylvania","Ohio","Michigan","Minnesota","Arizona") and is_headquarters = true) and domain not_in (37 j01c domains outside
+the states of j01e/f/g).
+Pages read: 4 (p0-p3). Rows saved: 79. hasMore TRUE: UNFINISHED. Quality fell from page 3 (small service firms, realtors,
+staffing, matched only by "backed by ..." wording, many with Clay staff counts far below 201).
+
+Query B: Query A plus industry in (Software Development, Financial Services, Technology Information and Internet, Biotechnology
+Research, Semiconductor Manufacturing, Hospitals and Health Care, Defense and Space Manufacturing, Computer and Network Security,
+Medical Equipment Manufacturing, Renewable Energy Semiconductor Manufacturing, Motor Vehicle Manufacturing, Consumer Services,
+Food and Beverage Manufacturing, Insurance, Telecommunications) and domain not_in (every domain saved from Query A + j01c's).
+Pages read: 1 (p0). Rows saved: 19 (1 j01c repeat, Paxos, skipped). hasMore TRUE: UNFINISHED. The industry filter did not
+raise quality: mostly mortgage lenders and tiny firms with Clay revenue "75M-200M" that their staff numbers contradict.
+
+Query C (the "remaining states"): common filter + locations.any(country_name = "United States" and is_headquarters = true and
+state_or_province is_not_null and state_or_province not_in (California, New York, New Jersey, Massachusetts, Connecticut, Texas,
+Florida, Georgia, North Carolina, Virginia, District of Columbia, Maryland, and the nine states of Query A)) and domain not_in
+(19 j01c domains). Pages read: 5 (p0-p4). Rows saved: 97. hasMore TRUE: UNFINISHED.
+Dropped from p0 (outside scope despite the filter): Spring Oaks Capital (Chesapeake, VA: j01g territory), United Global
+Engineering & Inspection Services (Ajman, UAE), Headout (New York; already in j01c). Remote / "Delaware" localities were kept.
+
+Total pages this run: 10 (the cap). Rows saved: 195.
+
+Left for a follow-up run:
+- Query A from page 5: re-run with domain not_in extended by every domain in this OUT file (A rows), or better split by
+  industry group (software / financial services / health / other) per state group (WA+CO+UT+AZ; IL+MN+MI; PA+OH).
+- Query B from page 2 (low yield; not recommended without a staff filter such as estimated_employee_count >= 150, since many
+  rows carry the 201-500 bucket with 2-50 staff).
+- Query C from page 6: re-run excluding every C domain in this OUT file; split by state group (Midwest: IN, WI, MO, IA, KS, NE,
+  ND, SD; South: TN, AL, SC, KY, LA, MS, AR, OK; West: OR, NV, ID, NM, MT, WY, HI, AK; Northeast: NH, ME, VT, RI, DE).
+- Not attempted: company_size 501-1,000 and 51-200 with these tokens.
+
+Counts by check status (disc_check.py): NEW 182, IN MASTER 4 (Kymeta, Lukka, Ocient, BYDFi), ALREADY DELIVERED 2 (Magnetar,
+Garda Capital Partners), POSSIBLE 7 (Northwood Investors, StreamlineREI, North Coast Ventures, Clearnetworx, Clearlink Partners,
+Solaris Diagnostics, Frontida Management Group: all appear to be short-token matches to unrelated names, e.g. "North",
+"Clear", "Stream", "Solaris", "Front"; to be confirmed by the duplicate review). F1 PARTNER 0.
+Counts by funding_range, all rows: Funding unknown 160; $250M+ 4; $100M-$250M 9; $50M-$100M 8; $25M-$50M 1; $10M-$25M 5;
+$5M-$10M 1; $1M-$5M 2; Under $1M 2; blank 3.
+Counts by funding_range, NEW rows: Funding unknown 149; $250M+ 4; $100M-$250M 8; $50M-$100M 7; $25M-$50M 1; $10M-$25M 5;
+$5M-$10M 1; $1M-$5M 2; Under $1M 2; blank 3.
+
+NEW rows with a Clay funding range of $50M+ (leads to confirm on an independent page): Kiavi ($250M+; "a Figure Technology
+Solutions company": parent and listing to check), Omni Fiber ($250M+), Grand Peaks ($250M+), Tidal Vision ($250M+), Canopy,
+OfferUp, Everstream, X-Bow Systems, OnBoard, Milhaus, McNeill Hotel Company, Endpoint ($100M-$250M), XBOW, HealthJoy (Series D),
+AndHealth, Jet Edge International (Vista Global), STAQ Pharma, Fluid Truck ($63M Series A stated), G5 ($50M-$100M).
+Other scale stated in Clay descriptions (company's own words): Onward Energy (7,000+ MW owned), CoinFlip (5,500+ kiosks,
+Clay revenue 200M-500M), Camp Bow Wow (220+ locations, Propelled Brands since 2024), Property Management Inc. (Clay revenue
+200M-500M), Chinowth & Cohen (200M-500M, 653 staff), Roers Companies ($4B+ developed), 29th Street Capital ($3B+ acquired),
+Exegy (Marlin Equity), Celtic Bank, Kuvare Holdings, Surest (UnitedHealthcare), V.I.P. Mortgage (600+ staff), Paxos (> $500M raised;
+skipped as a j01c row).
+Parents named in descriptions (subsidiaries; parent listing to check): Surest (UnitedHealthcare / UnitedHealth Group, listed),
+Kiavi (Figure Technology Solutions), Jet Edge (Vista Global), L&G Asset Management America (L&G Group PLC, listed), Model Metrics
+(Salesforce, listed), SiteLock (Sectigo), Greenphire (now Suvoda), Aptude (New Era Technology), nVenia (Duravant), Upshift
+(backed by Recruit Holdings, listed), Xodo (Apryse), Drexi (AMPS), Total Brain (SonderMind), Camp Bow Wow (Propelled Brands),
+INSIGHT2PROFIT (DFW Capital Partners), Fiduciary Services Group (Lee Equity), Location Services (Delaware Street Capital),
+Galapagos Federal Systems (Na Oiwi Kane), Sunright America (Sugiura Seisakusho), Velocity (Cogent), First MainStreet (TrueNorth
+Companies), Beach Real Estate Funds (The Beach Company), Volli (Jingoal).
+Not operating brands, left in for the filter: North Coast Ventures, Abundant Venture Partners, Techstars Iowa, SeaHealthTech,
+Savvysherpa (investment groups / communities), Global Retail & Consumer Insights and Primetime Geek (publication pages).
+Global Expansion's Clay domain is hubs.la (a link shortener; the site is globalexpansion.com).

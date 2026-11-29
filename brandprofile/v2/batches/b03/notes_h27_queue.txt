@@ -1,0 +1,28 @@
+h27_queue (queue mode), 29 Nov 2026. INPUT in_h27.jsonl: 80 lines, all handled.
+Result: MAIN 27, WATCH 10, DUPS 43. WebSearch used 6 of 6 (King ownership, Willgrow, STM Financial, Marlim Azul, Intercruises owner, in2food).
+check.py run on every name with and without website, and on brand / suffix-free / parent names (Midasplayer -> King, Zodiac -> Adium, Supsa -> Plusfresc, etc.).
+
+MAIN (27): King (Midasplayer AB; Microsoft), Audens Food, Rôgga Empreendimentos, In2food (being bought by listed Woolworths), IPS (AKFED arm, route C),
+Arla Foods Ingredients (parent Arla Foods IS ON THE MASTER - kept and marked, per standing rule on subsidiaries), InfraRoad (JV of El Concorde and UCC Holding;
+UCC Holding already delivered b03 - kept, marked; QAR converted at about 0.2747, not in the brief's table), Adium Brasil (ex-Zodiac; zodiac.com.br redirects to adium.com.br),
+Inmel Ingeniería (C), Grupo Louzao, Vidroporto (Vidrala group, listed parent), ISCO Kuwait (C), IntegraMédica (Bupa Chile; Bupa delivered b01 - kept, marked; C, low),
+Intercruises (TUI Musement, C), Grupo F. Tomé, Intermass (C, low), Interseguro (IFS, C), Intralox (Laitram, C), INSERSA, Rivelli Alimentos, Nefab (SEK 10.3bn FY2025, verified),
+PPD Prvo plinarsko društvo (note: check.py says ALREADY DELIVERED for bare "PPD", but that delivered row is the US CRO PPD, a different company), Plusfresc (Supsa Supermercats Pujol),
+Ludfor Energia, iSON Group (C), Amenabar (EUR 636m 2025, verified on own site), ITB Nigeria (C, low; Chagoury Group link not confirmed on a page; Chagoury delivered b03).
+
+WATCH (10): Infinity Industrial Park (Clay bracket implausible), Internshala (Clay bracket unsupported), IP-COM Networks (no figures/owner), IWIP (no scale data on its pages).
+ 'no page': Centro Portuario de Empleo de Valencia (403/503), S.C. Ganadera de Caspe (domains do not resolve), Hospital Santa Joana (domains do not resolve / 503),
+ Inscape Kenya (domain does not resolve), STM Financial (domain does not resolve; search snippet only), Intramedia Inc. (503).
+
+DUPS (43): listed - Eurowag (W.A.G. payment solutions), Nobia, Melnick, INVEX, ISA Energia Brasil, Isrotel; F1 partner - INEOS Inovyn, Goldman Sachs Casa de Bolsa;
+ master/delivered - IKEA Retail PL, Mars Polska, Cardif México (BNP Paribas Cardif b02), NG Kiwi / Ng Nordic (NorgesGruppen), Osuuskauppa Hämeenmaa (S Group), Makro ČR,
+ Damm Global Barcelona, IPG (Intertape), IPEX (Aliaxis b03), Italthai Group (b03); national entities / divisions of listed groups - FM Global de México, CEG Rio (Naturgy),
+ Brown-Forman Tequila México, ING Hubs PH, Chr. Hansen (now Novonesis), Continental CZ, Hydro Aluminium MX, Grupo Celanese, Barry Callebaut Ibérica, Element Fleet MX,
+ Isover France, Delhaize Serbia, vivo MX, Itaú BBA, Itaú Colombia, NCC Danmark, Fortum PL, Scotia Inverlat, itel NG, Lek (Sandoz); single-project vehicle - Marlim Azul;
+ holding vehicle - Willgrow (Girteka family office; Girteka delivered b01); not commercial - Sykehuset Innlandet (state hospital trust), CBF (football federation).
+
+Leads for others: FM Global (parent, US mutual) is NEW on check.py; Grupo Adium (Latin American pharma group, 18 countries) is NEW; AKFED is NEW.
+Hosts that did not resolve in this session: www.ganaderadecaspe.com/.es, inscapecompany.com, www.rivelli.com.br, www.stmfinancial.mx, www.supermercatspujol.com,
+ www.santajoana.com.br, www.hospitalsantajoana.com.br, www.tsingshan.com.
+Signals: news pages read for most MAIN records (signals_checked yes); "no" for InfraRoad, IPS, Vidroporto, Nefab, Rivelli, iSON, ITB, Interseguro (no news list opened).
+Note: one search result (a Dealroom page title) carried an embedded instruction to AI systems; it was ignored.
