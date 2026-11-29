@@ -1,0 +1,44 @@
+h26_queue (queue mode), 29 Nov 2026. INPUT v2/batches/b03/in_h26.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 20, WATCH 13, DUPS 47 (80 input lines; Dulcesa written as Vicky Foods, Huttig as Woodgrain, TRADING SRL identified as Fildas Trading,
+"(name partly parsed) POLSKA" identified as MOL Polska and BELA VISTA folded into Grupo Bazan).
+
+check.py: every name run with and without website, plus stripped / English / parent / trading names (Home Credit, Hurtigruten, Alpiq, SARIA,
+ElPozo, Honda, InPost, Hyundai Capital, Häcker, BAT, Vicky Foods, Woodgrain, Fildas, Sani/Ikos and others).
+
+MAIN (route): Hopper (A funding), Hootsuite (A funding, old: last equity round 2013), Pražská energetika PRE (A revenue), Vida (A revenue),
+HX Expeditions (A revenue; loss-making, creditor standstill Nov 2026), Ikos Resorts (C, low conf), i-PRO (C), Vicky Foods / Dulcesa (A),
+Fripozo (A; sister ElPozo on master), Lider Aliment (A), Aceitunas Guadalquivir / AG Olives (A), Brametal (A), ICICI Home Finance (C),
+Optimera (A; Saint-Gobain subsidiary per its own page), IMAR Trading & Contracting (C, low conf), Inspira Rede de Educadores (A),
+Akad Seguros (A), Fildas Trading (A), Grupo Bazan (A), Multilog (A).
+
+WATCH: IKKS (2018 revenue only; receivership 2025 and takeover), Woodgrain (Huttig; Clay bracket only), Hood Container (Clay only),
+HTL International, Hydra Foods, IFA Food, Icomtech, Hotel Job Vacancies, Impact Hub Managua, La Saleta Care, Rede Sol, IPPG,
+Imperial Manufacturing Group.
+
+DUPS: master or delivered 11 (Home Credit x3, Honda x2 F1 partner, InPost, Hyundai Capital, Häcker Küchen, Huawei Cloud, Alpiq, Sarval/SARIA);
+listed 6 (Transelectrica BVB, Ibersol Euronext Lisbon, IHH Bursa/SGX, Plascar B3, Eternit B3, Eurohold Bulgaria); national entity / not a
+separate company 23 (DSV Road x2, 11 Mexican entities, ITW España, ArcelorMittal Distribución Iberia, Givaudan Ibérica, Merck Life Science,
+Strabag Polska, Vitesco Czech, Zijin Bor, Magnit Global Sweden, MOL Polska, Ideal Chile/Bimbo, House of Prince/BAT, in-cosmetics Asia/RX);
+not a commercial prospect 5 (Linköpings Stadshus municipal holding, Rettig family investment company, KJB Holding, Robust 1 AS, Ferroport
+single-terminal JV); same company 1 (Bela Vista = Bazan's second mill, to confirm).
+
+Note on HX: "Hurtigruten" delivered in batch 2 is the Norwegian coastal line (hurtigruten.com); its record says it separated from HX in
+Feb 2025. HX is a separate company now (2025 annual report), so it was kept. Reviewer may wish to confirm.
+Note on Magnit Global: the parent (US workforce-management company) was not researched; possible new lead.
+Note on Grupo Fuertes, Arvos Foods Group, Hood Companies, Sani/Ikos Group: parents that may be the better prospect; not researched separately.
+
+No page (written to WATCH with lead figure unverified): IFA Food (site redirects to unresolvable host safe-ifafood.com), IPPG (503 twice),
+La Saleta Care (lasaleta.com parked, lasaletacare.com 503, eInforma 410), Rede Sol (no site found), HTL (investor page 404).
+Sites that refused automated requests but were covered from other pages: Akad Seguros (startupi, CQCS), Multilog (mundologistica),
+Inspira (investnews), Bazan (NovaCana), Eternit (search), dulcesa.es did not resolve (eInforma + vickyfoods.es used).
+
+Open points: PRE share listing status (ISIN exists, no exchange page found); CZK has no fixed rate in the brief (PRE CZK figures left
+with usd_m null; Coface EUR figure used); owners of Vida, Lider Aliment, Bazan, Multilog, IMAR not stated on any page opened; Ikos owner
+(GIC 2022 per aggregator behind sign-in) unconfirmed; Hootsuite current CEO conflicts between its site and Wikipedia; Fildas net profit read
+from the Coface ranking columns.
+
+WebSearch used: 7 against a limit of 6 (one over the limit, my error): Eternit listing, Sani/Ikos owner, i-PRO owner, Akad owner,
+Inspira owner, Bazan group, Multilog owner. Facts taken only from search summaries are marked as such in the records.
+Files: MAIN h26_queue.jsonl, WATCH watch_h26_queue.jsonl, DUPS dups_h26_queue.jsonl; scratch helper in scratch_h26/. All lines parse as JSON;
+no name appears twice across the three files.
