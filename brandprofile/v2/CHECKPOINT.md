@@ -16,7 +16,7 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 20:35 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:33 UTC, one .xls card:
+**STATE AT 29 Nov 2026 20:32 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:31 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 9,971 qualified (High 10, Medium 777, Watchlist 6,587, Low 2,597; Tier 1 177,
 Tier 2 619, Tier 3 2,127, Tier 4 3,792, Tier 5 1,045, no tier 2,211) and 2,736 on Verification Required; list page version 8.
 The coverage workbook was NOT rebuilt for this file (the user has the 20:04 one): rebuild it with the next file. Reviews d12
