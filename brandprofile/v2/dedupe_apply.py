@@ -38,7 +38,7 @@ info = {}
 for d in Q + W:
     info[norm(B.clean(d['name']))] = (int(d['_batch'][1:]), 0 if not d.get('_watchfile') else 1, 0 if B.clean(d.get('signals_checked')).lower() == 'yes' else 1, -len(d.get('sources') or []), B.clean(d['name']))
 wctx = {}
-for fp in sorted(glob.glob(os.path.join(sd, 'within_*'))):
+for fp in sorted(glob.glob(os.path.join(sd, 'within_[0-9][0-9]'))):
     for l in open(fp, encoding='utf-8'):
         p = [x.strip() for x in l.rstrip('\n').split(' | ')]
         if len(p) >= 7: wctx[(norm(p[1]), norm(p[4]))] = p

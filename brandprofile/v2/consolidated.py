@@ -50,7 +50,7 @@ def held():
         p = [x.strip() for x in l.split(' | ')]
         if len(p) >= 6 and (norm(p[0]), norm(p[1])) not in dec: out.add(norm(p[0]))
     order = lambda w: 9 if w == 'older sheet' else int(w[1:3])
-    for fp in glob.glob(os.path.join(sd, 'within_*')):
+    for fp in glob.glob(os.path.join(sd, 'within_[0-9][0-9]')):
         for l in open(fp, encoding='utf-8'):
             p = [x.strip() for x in l.split(' | ')]
             if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
