@@ -1,0 +1,86 @@
+NOTES t26_healthcare2 - batch 3, MODE sector, independent web research (29 Nov 2026)
+Scope: hospital groups, clinics, diagnostics, dental, eye-care, veterinary, care homes, private pharma/generics, CDMOs, medtech, hearing and optical.
+Read first: b02 notes_s08_healthcare (its NOT DONE list), b03 notes_t42 and notes_t54. A peer scan showed nearly all s08 NOT DONE names were
+already taken by b02/b03 queue runs (q*/r*), so this run worked on new candidates instead.
+
+== COUNTS ==
+MAIN 34 (Route A 21, Route C 13). WATCH 11. DISC 393 lines. DUPS 150.
+Names run through check.py: about 400 (candidate list plus extras), each final MAIN/WATCH name re-run with website, without it, with
+legal suffix removed and with aliases. IN MASTER 85, ALREADY DELIVERED 29, LISTED 2 (+ several left out by hand as listed), POSSIBLE 21.
+DISC stages: researched 55, left out 152, not researched 186.
+MAIN by sector: Healthcare Services 17, Pharma & Biotech 12, Medical Devices & Diagnostics 4, Consumer Products 1.
+Peer overlap: Incepta (k09) and Combe (t23) were already researched by other files; I removed them from MAIN. Cleveland Clinic Abu Dhabi
+is in k23 WATCH; my Cleveland Clinic record is the US parent foundation.
+
+IMPORTANT FIX DURING THE RUN: a filter bug (matching ": NEW" inside "master: NEW Consumer Health & Wearables") briefly made 12 IN MASTER
+names look new. Covetrus, IVC Evidensia and Mediclinic Middle East had been written and were removed; Hologic, Meril, Mölnlycke,
+Affidea, Mediclinic, NMC, Biogroup, Manipal and Schön Klinik are logged in DUPS. Every final name was re-checked after the fix.
+
+== MAIN (34) ==
+Hospitals/health systems: Hirslanden (MSC-owned since the July 2026 Mediclinic split; parent MSC is an F1 partner in another category),
+Cleveland Clinic, Mayo Clinic, Mass General Brigham, Advocate Health, King Faisal Specialist Hospital & Research Centre, Ameos,
+MEDIAN Kliniken, Agaplesion. Care/senior: Barchester (Welltower GBP 5.2bn), DomusVi, Alloheim, Erickson Senior Living, BAYADA.
+Services/supply: NUPCO (PIF-owned), TeamHealth, VSP Vision (owns Marchon and, since Dec 2025, Marcolin, which was delivered in b02).
+Pharma/CDMO: Vetter Pharma (EUR 1.26bn), CordenPharma (EUR 960m), HIPRA, Bial, Teikoku Seiyaku, Fuji Yakuhin (JPY 209.5bn; pays for sports
+sponsorships), Alvogen, Stallergenes Greer, LFB (state-owned, EUR 422m loss), Pharmascience (Montreal), Wörwag Pharma, Pharmacosmos.
+Devices: Starkey, MED-EL, Sigvaris Group, Schülke & Mayr. Consumer: Kracie.
+Strongest F1 cases: Cleveland Clinic, KFSH&RC, Mayo Clinic, Hirslanden, VSP Vision, Fuji Yakuhin, Kracie, NUPCO, Vetter, CordenPharma.
+WATCH (11): Rentschler Biopharma, Tam Anh General Hospital, Farmacias Benavides, Virtus Health, Dexa Group, Pharma Nord, Asan Medical Center,
+Benco Dental, Douglas Pharmaceuticals, Sunrise Senior Living, Dr. Pfleger.
+Left out (not duplicates): Life Care Centers of America (USD 145m False Claims Act settlement), Priory Group (2024 conviction, negative
+equity), HC-One (repeated fines over resident deaths), Healthscope (in receivership, defunct 30 Nov 2026), LloydsPharmacy (liquidated),
+Cobel Darou and CinnaGen (Iran), Phibro, Alkaloid, Medline, Manipal (listed), Mediclinic Southern Africa (regional entity), Lancet (Cerba JV).
+
+== SOURCES (names yielded) ==
+- en.wikipedia.org/wiki/List_of_pharmaceutical_companies: about 400 names on the page, mostly listed or defunct. 39 private or unclear ones
+  were extracted and checked (in DISC). The listed and defunct names were NOT written to DISC.
+- WebSearch (1 of 1 used): "非上場 製薬会社 売上高 ランキング" (unlisted Japanese pharma by revenue). The snippet gave Fuji Yakuhin and
+  Nipro Pharma. compalyze.co.jp returned 403. mersenne.co.jp gave only listed companies (50).
+- investorab.com Patricia Industries page: 10 holdings (Permobil, Laborie, Sarnova, Nova Biomedical, Atlas Antibodies are NEW, not
+  researched; no sales shown on page).
+- mediclinic.com: post-restructuring ownership of Hirslanden, Mediclinic Middle East and Mediclinic Southern Africa.
+- My own candidate lists by subsector and region (about 330 names) run through check.py.
+- Company or record pages opened: de/en/fr/ja/es Wikipedia for Mediclinic, Hirslanden-Gruppe, Covetrus, Hologic, Starkey, MED-EL, Vetter,
+  Bial, Mayo Clinic, Meril, Mass General Brigham, Advocate Health, Hospital Israelita Albert Einstein, DomusVi, Life Care Centers, Barchester,
+  Teikoku Seiyaku, Kracie, Fuji Yakuhin, Hamad Medical Corporation, KFSH&RC, Johns Hopkins Aramco, Asan, Sunrise, Alvogen, Stallergenes Greer,
+  TeamHealth, VSP Vision Care, Cleveland Clinic, Healthscope, LFB, Ameos, Median, Priory, Incepta, Pharmascience, Douglas, Bayada, Sigvaris,
+  HC-One, Benco, LloydsPharmacy, Erickson, Clínica Alemana, Virtus, Farmacias Benavides, Alloheim, Agaplesion, Wörwag, Combe, Pharma Nord,
+  Pharmacosmos, Schülke & Mayr, Dr. Pfleger.
+  Sites: hologic.com, mediclinic.com, mediclinic.ae (+ news item), covetrus.com newsroom, medel.com press room, ivcevidensia.com (+ news),
+  vetter-pharma.com news, rentschler-biopharma.com, bial.com (financial page, no figures), cordenpharma.com (+ AmbioPharm release),
+  hipra.com (+ history), nupco.com (+ about), healthiummedtech.com, dexagroup.com, sanovel.com.tr, tamanhhospital.vn, lancet.co.za, chopo.com.mx.
+- Failed (404/403/503/504/empty): Hologic IR, Hirslanden site, Mediclinic news, EQT portfolio page, IVC Wikipedia, Rentschler/Bial/Medac/
+  Hipra/Acino about pages, ICIG (503), Canon Medical (site and Wikipedia), Permobil, Vinmec, St. Luke's (PH), Dexa Medica wiki, Senosiain (503),
+  Healthium/SMT wiki and about pages, Evercare and Lifera (empty), Banmédica (403), PathCare (503), Emzor, Dünyagöz (403), RedSalud,
+  I-MED, MyEyeDr, Glatt, Löwenstein, Linet (wrong article), Desitin, Pohl-Boskamp, Thuasne (disambiguation), Galenika (disambiguation),
+  Hollister, US Renal Care, Zuventus (504), the Japanese pharma list on ja.wikipedia.
+
+== CAVEATS ==
+- Several qualifying figures are more than three years old and are flagged in each record's period or outstanding field: Mayo 2022,
+  Alvogen 2017, BAYADA 2018, Sigvaris 2016, Schülke 2019, Kracie 2022, Agaplesion 2022, Ameos about 2022. Pharmascience revenue has no
+  currency or year, so it qualifies on Route C.
+- Owner not named on any page I opened, but no listing found: CordenPharma (ICIG to verify), HIPRA, Teikoku Seiyaku, Fuji Yakuhin, Sigvaris,
+  Pharmacosmos, Ameos (Carlyle exit?), TeamHealth (Blackstone tag only).
+- Advocate Health's USD 9.2bn revenue looks low for 160,000 staff; needs verifying. Mass General Brigham's page gives two revenue figures.
+- US nonprofit health systems, German hospital and care groups and US senior living qualify on finances but have weak F1 fit. They are
+  scored low, not inflated.
+- signals_checked "no" for Bial, DomusVi and Tam Anh. Elsewhere "yes" means the Wikipedia recent-history section or the company newsroom
+  was read. Many records have no signals since Dec 2024 because none were published, not because I did not look.
+
+== NOT REACHED / UNRESEARCHED (all NEW, in DISC as "not researched") ==
+- Latin America: Grupo Ángeles, Salud Digna, Hospital Sírio-Libanês, Banmédica, RedSalud, Clínica Internacional, Senosiain, Probiomed,
+  Medifarma, Difare, Chilli Beans, Laboratorio Chopo, Farmacias Ahumada (pages failed or not reached).
+- Middle East and Africa: Lifera, Sudair Pharma, Aspetar, Sidra, Hamad (no figures), Dubai Health, American Hospital Dubai, Evercare, Emzor,
+  Aga Khan, Pharma 5, Cooper Pharma, PathCare, Ampath.
+- Asia: Vinmec, Hoan My, St. Luke's, The Medical City, Sanbe, Combiphar, Sunway Medical, Pharmacity, Samsung Medical Center, Severance,
+  Jiahui, United Family Healthcare, Korea Otsuka, Jeisys, Ikeda Mohando, J. Morita, Nipro Pharma, Megane Top, Zuventus, Neuberg, Redcliffe,
+  Trivitron, Maxivision, ASG, Healthium (site has no ownership or revenue).
+- Europe: Capio, Ribera Salud, Hospiten, Inovie, Portman Dental, mydentist, Vitaldent, Zirkonzahn, KIND, Neuroth, Geers, Colisée, Domidep,
+  Kursana, Victor's, Amavir, Tecnimede, Medac, Desitin, Dr. Kade, Pohl-Boskamp, Acino, OM Pharma, Löwenstein, Heine, Linet, Stiegelmeyer,
+  Limbach, Alliance Medical, MMM Group, Thuasne, Glatt, Temmler, Galenika, HCA Healthcare UK, Bio Products Laboratory.
+- North America and ANZ: Ascension, Sutter, Baylor Scott & White, Dental Care Alliance, Affordable Care, Eyemart, MyEyeDr, Visionworks,
+  Thrive, PetVet, Southern Veterinary Partners, US Renal Care, USAP, Viant, Tecomet, Resonetics, Cirtec, Hollister, Dynacare, Permobil,
+  Laborie, Sarnova, Nova Biomedical, Estia, Arvida, Pacific Smiles, I-MED, NeilMed, Prasco.
+- Sources not used: Becker's (403 in earlier runs), MD+DI / Medical Design & Outsourcing Big 100 (mostly listed), the pharma-by-country
+  Wikipedia lists for India, China, Italy and Spain.
+Nothing here is exhaustive.

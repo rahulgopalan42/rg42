@@ -1,0 +1,39 @@
+t27_auto2 - batch 3, MODE sector - 29 Nov 2026
+Scope: automotive suppliers, dealer groups, tyres, lubricants and car care, aftermarket retail, EV makers and charging, motorcycles, trucks/buses/trailers, leasing and rental, driving and racing technology.
+Stream: independent web research only. WebSearch used: 1 of 1. Wikipedia was rate-limiting direct requests (HTTP 429). WebFetch to Wikipedia worked, but about half of the article titles I guessed returned 404.
+
+COUNTS
+- MAIN 30, WATCH 8, DISC 467 lines, DUPS 162 lines.
+- Run through check.py: about 460 names (candidate lists c1 and c2 of 280 names, plus 150 dealer groups from the Widewail list, plus list extractions). Each MAIN and WATCH name was checked again with its website, without its legal or descriptive suffix, and under its aliases. The only POSSIBLE hits left (Christ, Beta, PEAK) are clearly different companies.
+- DISC check results: NEW 305, IN MASTER 82, ALREADY DELIVERED 39, POSSIBLE 34, LISTED 4, F1 PARTNER 3 (Castrol, Liqui Moly, AutoNation).
+- About 30 NEW names were skipped because another batch 3 file or queue input already holds them (Turtle Wax, Sonax, Autoglym, Berner, Easee, Unipart, Bardahl, Schwalbe, SK Enmove, HD Hyundai Oilbank, CRC, Elektrobit, Expleo, Stallion, Simba, Purdy, Parts Holding Europe, Ken Garff and others). See DISC "why".
+- Routes in MAIN: A 18, B 1 (Busscar), C 11 (ATD, Midas, Shaanxi Auto, Martur Fompak, Christ, Oetiker, Flexicar, Rodobens, Marangoni, P3, Istobal; several of these also carry an older revenue figure).
+- signals_checked "yes" on 13 MAIN records. It is "no" where no news page could be opened: many Turkish and Colombian sites run on JavaScript or refused the request.
+
+MAIN: American Tire Distributors (US), Midas (US), Huf Hülsbeck & Fürst (DE), Valmet Automotive (FI, state-owned), Shaanxi Automobile Group (CN), Allego (NL), Italika (MX), Brakes India (IN), ANAND Group (IN), Martur Fompak (TR), TrustMotion, formerly TTTech Auto (AT, subsidiary of NXP), Christ Wash Systems (DE), Slate Auto (US), Stoneacre (UK), Sampa Otomotiv (TR), Tan Oto (TR), Oetiker (CH), Flexicar (ES), CasaToro (CO), Autogermana (CO), Busscar de Colombia (CO), Teknorot (TR), Vaden Otomotiv (TR), TKG Automotive (TR), AYD Otomotiv (TR), Kestenholz Gruppe (CH/DE), Rodobens (BR), Marangoni (IT), P3 Group (DE), Istobal (ES).
+WATCH: Yinwang (Huawei 80%; RMB 115bn valuation; held back for a Huawei sanctions and compliance review), Fantic Motor, Betamotor, Findlay Automotive Group, Yes Oto Kiralama (no website or owner found), Addinol, Lex Autolease (Lloyds; only one indicator), Old World Industries (no figures).
+
+CAVEATS
+- Ownership is "requires verification" for Shaanxi Auto, Sampa (ISO 500 shows it is 100% domestic private), Tan Oto, Oetiker, Flexicar, CasaToro, Autogermana, Busscar, P3 and Martur (the holding company is named but its owners are not). For the Turkish ISO 500 names, the ISO 500 2025 capital-structure table shows 0% free float and 100% domestic private ownership.
+- Old figures: Marangoni (2010), Stoneacre (FY2019), ATD (2019), TrustMotion funding and valuation (2018), Shaanxi (2011). Allego: Meridiam is majority shareholder, but no page read confirms the NYSE delisting.
+- Midas has belonged to Mavis Tire since 2025, and Mavis is on the master as Capacity To Confirm. The user should decide whether Midas counts separately.
+- COP is not in the fixed exchange-rate table, so I used 0.00024 as earlier researchers did.
+- Shaanxi Auto: Wikipedia names Russia as one of its markets, so check sanctions exposure.
+
+SOURCES (names yielded)
+- WebSearch (1): Automotive News Top 150 dealer groups. It led to the Widewail "Voice of the Customer" Q2 2025 PDF, which ranks the Automotive News Top 150 dealership groups: 150 names, 135 NEW, 1 researched (Findlay).
+- ISO 500 2025 PDF (iso500.org.tr): 23 Turkish automotive suppliers checked; 4 researched (AYD, Teknorot, Vaden, TKG) plus Sampa.
+- Fortune 500 Türkiye 2025 company pages: Yes Oto, Tan Oto, Sampa.
+- Supersociedades 1000 xlsx (valoraanalitik.com), read in memory: 12 Colombian automotive names; 3 researched.
+- Earlier runs' DISC files (s10, k06, k24, k28, c01, c02): used to rank unresearched NEW automotive names. Most large Mexican and Spanish entries are national entities of multinationals and were left alone.
+- Company sites and Wikipedia (EN, DE, ES, IT, PT, JA) for each record: see the sources field.
+
+NOT DONE / GAPS
+- Japan, Korea, China, South-East Asia and the Gulf: little was researched. Japanese and Korean Wikipedia and company pages either returned 404 or were JavaScript-only (e-Mobility Power, Kinto, Hansung Motor, Mitsubishi Electric Mobility, Yura). Not reached: Haojue (Dachangjiang), Zhuoyu, Wanli Tire, Kove, Sur-Ron, Great Wall/Kunlun lubricants, Lei Shing Hong, Wearnes.
+- Gulf and Africa family distributors (Alireza, Abdullah Hashim, Behbehani, Jaidah, Kanoo, Elizade) were checked as NEW but not researched.
+- Latin America not researched: Gildemeister, SKBergé, Kaufmann, Divemotor, Mitsui Automotriz, Ricardo Pérez, Ouro Verde, LM Frotas, Librelato, Caio, Levorin, Metrokia, Motorysa, Yokomotor.
+- Car care and lubricants not researched: KIK/Prestone, Recochem, Gold Eagle, Warren, Simoniz, Chemical Guys, Koch-Chemie, Kroon-Oil, Yacco, Ipone.
+- Charging and EV not researched: Osprey, Hubject, Statiq, ChargeZone, Euler. Leasing and rental not researched: CAR Inc, eHi, Kinto, Mike Albert.
+- US dealer groups: 134 NEW names from the Top 150 list sit in DISC unresearched. They are private family groups with low global F1 fit.
+- Turkish ISO 500 suppliers in DISC with figures but not researched: Cevher Jant, Yarış Kabin, Feka, Öz-Ka, Ak-Pres, Hema.
+- Nothing here is exhaustive.
