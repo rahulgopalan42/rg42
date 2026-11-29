@@ -150,7 +150,7 @@ def load(only=None):
     for d in recs:
         if norm(clean(d['name'])) in manual:
             why, kind = manual[norm(clean(d['name']))]
-            excluded.append((clean(d['name']), ('Same company entered twice in this batch: ' if kind == 'batch' else 'Same company as another entry on the new list: ' if kind == 'list' else 'Already on the master: ') + why, d['_cluster'])); continue
+            excluded.append((clean(d['name']), ('Same company entered twice in this batch: ' if kind == 'batch' else 'Same company as another entry on the new list: ' if kind == 'list' else 'Left out at the final check: ' if kind == 'out' else 'Already on the master: ') + why, d['_cluster'])); continue
         nm = clean(d['name']); st, disp, src, hits = C.lookup(nm + (' | ' + clean(d.get('website')) if clean(d.get('website')) else ''), batch=d['_batch'])
         if st in ('dup', 'f1'): excluded.append((nm, ('Already delivered: ' if src.startswith('delivered') else 'Already on the master: ' if st == 'dup' else 'Holds a current F1 deal: ') + src, d['_cluster'])); continue
         if RUSSIA.search(clean(d.get('hq_country'))): excluded.append((nm, 'Russian company (geographic exclusion)', d['_cluster'])); continue
