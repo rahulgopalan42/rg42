@@ -1,0 +1,45 @@
+h81_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h81.jsonl: 80 lines, all processed.
+
+RESULT: MAIN 44, WATCH 14, DUPS 22 (44+14+22 = 80). All lines parse as JSON; no company appears twice.
+check.py run on every name with website, without, without legal suffix, short/English forms, and on parents (scratch_h81/check.txt).
+WebSearch: 5 of 6 used (Wafra, Fazer Food Services, Tuike Finland, Rameda listing, PT Ceres owner).
+
+MAIN (44)
+- Route A revenue, ISO 500 FY2025 (TRY at 0.025): Taypa (Tayeks), Çamsan Ordu Ağaç, Seluz, İpek Yem, Uzmar, CFN Kimya, Burteks, RTM Tarım, Erak Giyim.
+- Route A EBITDA: Haznedar Durer Refractories (TRY 888m; 60% foreign, joined Calderys).
+- Route A revenue, Weltmarktführerindex profiles: TENTE, Bott, TROESTER, LTS Lohmann, RAPS, Alberdingk Boley, BOLL & KIRCH; RUD (company site EUR 240m);
+  starlim//sterner (lead figure only, profile URL not found: unverified).
+- Route A AUM: Westfield Capital, ETF Architect (Empowered Funds), Diamond Hill (now a First Eagle company; First Eagle delivered b01, kept and marked),
+  Life Cycle Investment Partners (SEC figure via lead only), Diameter Capital, Wafra (PIFSS-owned), Addenda Capital (Co-operators delivered b01, kept
+  and marked), DSP Asset Managers.
+- Route A revenue, largestcompanies lists (lead figures, list pages 500: unverified): Saarioinen (Artekno-Saarioinen), Blentagruppen, Interwell.
+- Route C (Clay bracket + indicators): INKA, Hasnur Riung Sinergi, Meindo Elang Indah, TRANS7, RCTI, Canal RCN, Real Plaza, RAM Handling,
+  Qatar Shipyard Technology Solutions (Nakilat), RKH Qitarat, S-Chem, Robosoft, Reframax, Sago.
+Kept and marked (parent on master or delivered): TRANS7 (Trans Media/CT Corp master), Canal RCN (Ardila Lülle b03), RAM Handling (Royal Air Maroc master),
+RKH Qitarat (RATP Dev b03, Keolis master), S-Chem (Chevron Phillips b02), Robosoft (TechnoPro master), Diamond Hill, Addenda.
+check.py false match: INKA answered ALREADY DELIVERED "as PT Pindad (Persero)" (matched on "(Persero)"); INKA is a different state company, kept.
+
+LEFT OUT (DUPS 22)
+- F1 partner group / national entities: PwC South Africa, PwC Türkiye, Randstad Argentina, Randstad India.
+- already delivered: Leuze electronic (Leuze b03), A-Frost (redirects to Geia Food, Geia Group b03).
+- listed: Rameda (EGX RMDA), HusCompagniet Danmark (NASDAQ HUSCO), ALM Equity (shares quoted).
+- not a separate company: Schlumberger Information Solutions AS (SLB), Implenia Sverige (Implenia), Ajinomoto Indonesia, LOTTE Chemical Indonesia,
+  Epoch (now TD Epoch, TD Bank), VALIC Financial Advisors (Corebridge), Tuike Finland (Google Hamina data centre entity), Fazer Food Services
+  (Compass Group since Feb 2020), PT Perusahaan Industri Ceres (Delfi, SGX), SAAM Towage (division of SM SAAM, Santiago).
+- not a commercial prospect: Reichman University, Remote Work (job feed), RH Centre (job-ad site).
+
+WATCH (14): Pycca, Reliance Life Sciences, Riya Travel, QDVC, FOCO (Forever Collectibles), Franco Manufacturing, G Mason, GA Vans,
+Fire Suppression Scotland, G4 Claims, Filmydice, GAAR, Four 20 Pharma, Galys (Smartlog). The sponsorship leads (club kit, IPL partner, LA28 licensee)
+showed no figure or scale; a licence or a lower-league kit deal is not evidence of substantial sponsorship spend.
+
+NO PAGE (WATCH with lead marked unverified): QDVC (qdvc.com 503 x2, vinci-construction.com 404), G Mason (not identified),
+Fire Suppression Scotland (domain did not resolve), G4 Claims (503), Four 20 Pharma (503).
+
+Sites that refused or failed, and what was used instead: camsanordu.com (did not resolve; ISO page only), trans7.co.id and rcti.tv (403;
+id.wikipedia used), canalrcn.com (403; es.wikipedia), wafra.com (403; privatefunddata Form ADV page), ramedapharma.com (did not resolve; search),
+ceres.co.id (did not resolve; search of SGX filings), raps.de (503; raps.com), largestcompanies.com list (500; lead figures kept as unverified),
+starlim WMF profile (slug not found).
+
+OUTSTANDING: Clay revenue brackets on the 14 Route C records are unconfirmed; owners of most Turkish ISO firms, Bott, TENTE, BOLL & KIRCH,
+Interwell, Sago and Reframax not named on any page; Calderys stake in Haznedar Durer; whether MNC (RCTI parent) and Intercorp (Real Plaza) hold
+them through listed entities; news pages for Wafra, DSP, TRANS7, RCTI, RCN, Real Plaza, INKA, Blentagruppen not read (signals_checked "no").

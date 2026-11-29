@@ -1,0 +1,35 @@
+h79_queue (queue researcher, 29 Nov 2026). INPUT in_h79.jsonl: 80 lines, all handled.
+Result: MAIN 38, WATCH 20, DUPS 22. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix, and under brand, parent and former names.
+
+MAIN (38):
+ Germany, Weltmarktführerindex profiles (company-supplied 2024/25 revenue, recorded as estimated): Transporter Industry International (TII Group), Alexander Binzel Schweisstechnik,
+   LAMILUX Composites, Kampf Schneid- und Wickeltechnik, Loesche, Maschinenfabrik Alfing Kessler, Flottweg, WEBER-HYDRAULIK, Blickle Räder+Rollen.
+ SEC Form ADV AUM (Route A AUM, verified): Old Mission Asset Management (a market maker; RAUM meaning to confirm), Brigade Capital Management, 26north, Syzygy Asset Management
+   (renamed 2026; probably formerly Research Affiliates - to confirm), First Pacific Advisors, Twentyfour Asset Management (Vontobel boutique), Luther King Capital Management.
+ Turkey, ISO 500 FY2025: Ahmet Ak Gıda (Gaffaro), Della Gıda (100% foreign; site redirects to DyDo Drinco Turkey), Uğur Konfeksiyon (EBITDA route), Unat Yağ Gıda, Beşler Et Gıda,
+   Kaanlar Gıda, Ege Çelik, Kalibre Boru, As Çimento.
+ Nordics: Westcon Group AS (NOK 3.3bn, site), Vedal AS (Vedal Entreprenør NOK 2.55bn, proff.no), Salcomp Oyj (parent Lingyi iTech per search only).
+ Clay leads confirmed or Route C: Moladin (equity USD 42m + 95m = 137m, last round May 2022), MYK LATICRETE India (C), NFPC (C), Oben Group (C), Oceânica (C), Ocyan (C, low),
+   Nova Engevix (C, low), Molitalia (C, low; Carozzi subsidiary), Netlink Software Group (C, low), OBRAMAX (BRL 2.6bn 2025, press; Adeo).
+WATCH (20): Mis Propias Finanzas, Musimundo, My Clinic KSA, MySkill, Navitas Life Sciences, Noor Al Sahara, Novac Technology Solutions, NOVACERO, Nube, Oechsle, and the sponsor leads
+ DrainBlitz, Dropyhub, Dubai Real Estate Centre, Dulces el Toro, Dunedin IT, DX Home Improvements, Dynasty Sport, EcoNama, EIS Waste Services, Elindus.
+
+Left out (DUPS 22):
+ on master / delivered: PreZero Recycling AB (PreZero, master), Nobel Ilac (master), NLNG (b03), Color Line Cruises AS and Color Line Transport AS (Color Line b02), Peter Pilz (= Pilz, b01),
+   Eagle Strategies (wholly owned by New York Life, master), Multipro (Kellogg Tolaram; Tolaram b01, Kellanova master), Ulsmo AS (Ulstein family holding; Ulstein Group b03),
+   Agromey (Kılıç Holding subsidiary; Kılıç Deniz b03 - reviewer to confirm Kılıç Deniz is the same group).
+ not a separate company: NAB Innovation Centre Vietnam (NAB), OHLA Perú (branch), Adp Strategic Plan Services (ADP), Svb Asset Management (First Citizens), Dentsply IH AB (Dentsply Sirona),
+   Nation's Restaurant News (Informa), Miniso Mexico (MINISO), North Oil Company Qatar (QatarEnergy/TotalEnergies JV).
+ holding vehicles: Matre I AS (Ølensvåg; likely Westcon's owner, kept once as Westcon), Frankenius Equity AB.
+ F1 tie: OCESA (lists Autódromo Hermanos Rodríguez among its venues; Live Nation domains) - promoter role to confirm.
+ not a company: Offres d'Emploi au Maroc (LinkedIn job page).
+
+Subsidiaries whose parent or sister is on the master or delivered (kept and marked): OBRAMAX (Adeo; Leroy Merlin on master), 26north (founder's Harris Blitzer delivered b03, separate company),
+ Ocyan (Foresea delivered b03 is a separate company). WEBER-HYDRAULIK: check.py POSSIBLE 'Weber' (master Capacity To Confirm, no website) judged a different company - reviewer to confirm.
+Group-level figure risk: Kampf (index profile names Kleinewefers GmbH), LAMILUX Composites, Salcomp (Finnish entity only, group larger).
+Signals: news pages read for Weber-Hydraulik, Blickle, 26north, Syzygy, Old Mission, Brigade, FPA, TwentyFour, LKCM, Moladin, Oben, Obramax (signals_checked yes); not read for the others
+ (company sites refused or no news page found) - signals_checked no.
+
+no page (lead figure kept in WATCH, marked unverified): Mis Propias Finanzas (hubs.li link), Musimundo (site in maintenance), Navitas Life Sciences (403 twice), Noor Al Sahara (page not found),
+ DrainBlitz (503), Dunedin IT (host did not resolve), DX Home Improvements (403), Dynasty Sport (maintenance), EIS Waste Services (503), Dubai Real Estate Centre (empty page),
+ Dropyhub and EcoNama (sponsor list only). Sites that refused but were covered from other pages: Loesche (503), Flottweg (403), Uğur Konfeksiyon (503), Molitalia (403), Obramax (403), DyDo Drinco (403).
