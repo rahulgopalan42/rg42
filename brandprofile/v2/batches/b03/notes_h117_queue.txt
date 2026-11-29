@@ -1,0 +1,48 @@
+h117_queue - queue researcher notes (29 Nov 2026)
+INPUT: v2/batches/b03/in_h117.jsonl, 80 lines. All 80 worked: MAIN 51, WATCH 2, DUPS 27.
+I ran check.py on every name, with the website where one was given, without the legal suffix, under the English or trading form, and under the parent and alias names I found: Borusan, Turkish Technic, Assemblin, Skanska, AO Johansen, Tata Power, Blue Star, Dixon, Shyam Metalics, TSF, Brakes India, Wheels India, Luxshare, Elginkan, E.C.A., Med Marine, Gaffaro, Inchcape, Prange and Adragos, CCL. I also re-checked the final record names. Every record name came back NEW. The only exception is a false POSSIBLE on "Jianhua ... (China)", which matched only the word China.
+WebSearch: 3 of 6 used (Elektroimportøren listing, HP Halden Pharma owner, Kunming Lixun parent).
+
+RESEARCHED - MAIN (51)
+Norway (Brønnøysund accounts plus proff.no): Marthinsen & Duvholt (wholly owned by Skanska Norge, from md.no), Halden Pharma (HP Halden Pharma AS; site bought from Fresenius Kabi by Prange Group and Adragos Pharma in 2024), Human Care (revenue is the sum of three entities, NOK 2.37bn), Aider, Elektroimportøren (taken over by Nasdaq Copenhagen-listed AO Johansen and delisted from Euronext Growth on 2 Sep 2026).
+US contractors (I opened the ENR Top 400 2026 PDF and confirmed every figure): Willowbrook Inc., Wespac Construction, River City Construction, Broadway Builders, Nibbi Bros., Byrne Construction Services, McFarland Construction, Adena Corp. Ownership and listing are unconfirmed for all eight because their sites refused or did not resolve, so all are conf low.
+US/HK/UK asset managers (AUM from the lead's SEC Form ADV roster, a regulator file; not re-opened): Trilantic North America, Anomaly Capital, HG Vora, American Assets Investment Management, Complus AM, NS Partners (an affiliate of CC&L Financial Group), K5 Global, Evanson Asset Management.
+Romania (topfirme filed accounts): Cereale Colect Distribution (Route B, profitable), Artoil, Luzan Logistic, Aaylex (loss-making), Bucharest Airports (CNAB, state-owned).
+Balkans (Biznis.rs / CompanyWall): Antunović AGS (BiH, FY2023), Millennium Team (Serbia).
+Brazil (I opened the ABRAS 2026 PDF; it also gives stores and staff): Supermercados Alvorada, Del Moro & Del Moro, Distribuidora de Alimentos Fartura, Costazul Alimentos, Importadora e Exportadora de Cereais. Their trading names and sites were not reached, so all are conf low.
+India (ICRA PDFs read): Tata Power-DDL (51:49 JV of Tata Power and the Delhi government), TSF Group / TSSFPL (consolidated OI Rs 8,570 crore).
+Turkey: Med Marine (input line "353 84.682.446,24 %95,7" was a table-parsing error; I read rank 187 in the TİM PDF), Seval, Ahmet Ak Gıda (Gaffaro), İpek Yem.
+China (CNPP reproductions of ACFIC, CADA and CCFA rankings only): Yunnan Xiangfeng, Shanxi Hongda Steel, Jinfei Holding, Zhejiang Shenlian, Jianhua Building Materials, Tangshan Ruifeng, Yunnan Yuxi Xianfu, Beijing Xianglong Borui, Huahong Auto, Yuanfang Auto, Coodoo Digital. All are conf low, and their owners and products are not confirmed.
+Korea: CK Line, Route C. Its revenue rests on a dataset row (unverified). The two indicators are 40+ ports across several countries and a 2020 Alphaliner rank, both from the company site.
+
+WATCH (2)
+Sipstatus Communications: turnover fell from RON 1.18bn (2023) to RON 27m (2024).
+Kunming Lixun Technology: RMB 22.1bn, but it is probably a Luxshare (SZSE-listed) unit, possibly the Wingtech Kunming businesses Luxshare bought in 2025. This is not confirmed. If it is a Luxshare unit, move it to DUPS.
+
+LEFT OUT - DUPS (27)
+Already delivered (b03): Assemblin (Assemblin Caverion), Arbel Bakliyat, TK Tarım Kredi, Netlog, Altınmarka, Sanmar (Sanmar Denizcilik Makina), Zeuss Petroleum.
+Alias of a master brand: Pratt & Whitney THY engine centre (P&W on master; Turkish Technic delivered).
+Listed: Borusan Birleşik Boru (BRSAN), BSCCL (DSE), BIBCOL (BSE, closure approved).
+Not a separate company: Skoda Auto Volkswagen India; Praco Didacol (redirects to Inchcape Colombia); Blue Star Climatech; Dixon Electro Manufacturing; Padget Electronics (both Dixon); Shyam Sel and Power (Shyam Metalics); Eleks Dış Ticaret (Elginkan export arm; E.C.A. delivered).
+Single-project vehicles: Concesionaria Ruta al Sur, IRB MP Expressway.
+Not a commercial prospect: Bangladesh Ordnance Factory, Bangladesh Parjatan Corporation, BCIC, BanEcuador, BC Transit, Bayreuther Festspiele, Tensio (municipal grid monopoly).
+
+FLAGS FOR THE FACT CHECK
+- The lead figures for the Romanian companies did not match the filed 2024 turnover on topfirme (for example, the lead gave Sipstatus EUR 267m; the filed 2024 turnover is RON 27m). I used the page figures, converted at RON 4.97 per EUR.
+- CK Line runs one Korea-Russia route (Russian-link review).
+- TSF Group: its subsidiary Brakes India was delivered in b03. Decide whether they are one prospect.
+- Ahmet Ak Gıda ↔ Gaffaro link rests on the lead's website field; the İSO 500 tables did not render, so İSO figures for Ahmet Ak and İpek Yem are unverified.
+- Chinese ownership type rests on inclusion in private-enterprise rankings. Beijing Xianglong Borui's state ownership is only from the lead.
+- American Assets Investment Management: relationship to NYSE-listed American Assets Trust is unknown.
+
+NO PAGE beyond the lead's own ranking or regulator file: the 8 US contractors, Anomaly, American Assets IM, Evanson (site 403), the 5 Brazilian supermarkets, the 11 Chinese companies, Antunović AGS, Seval.
+
+SOURCES THAT WOULD NOT OPEN
+503: nibbi.com (403), rivercityconstruction.com, adenacorporation.com, broadwaybuilders.com, costazul.com.br, delmoro.com.br, seval.com.tr, iso500.com.tr.
+403: evansonasset.com.
+Did not resolve: humancare.no, hphaldenpharma.com/.no, imec.com.br, supermercadosalvorada.com.br, byrnecm.com, wespacconstruction.com, mcfarlandconst.com.
+Wrong companies at the guessed domains: byrneconstruction.com (LA), wespac.com (WesPac Midstream), willowbrookinc.com (landscaping), mcfarlandconstruction.com (Tennessee).
+Pages that returned 404 or nothing useful: bibcol.com (parked), bsccl.com.bd (503), bucharestairports.ro about page, aaylex.ro.
+PDFs read and deleted: the ENR, ABRAS and TİM PDFs and six ICRA rationales. No whole pages were kept.
+
+News pages: signals_checked "yes" for 7 of 51 MAIN records. Most companies have no news page that opened.
