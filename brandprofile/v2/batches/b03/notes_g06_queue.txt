@@ -1,0 +1,22 @@
+g06_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_g06.jsonl, 80 lines (Mexico Expansión 500, Turkey İSO 500 / Fortune 500 Türkiye, Brazil Exame Melhores e Maiores, Colombia Supersociedades 1000, plus Clay rows from Asia, Middle East and Africa).
+check.py run on every name with and without website, plus suffix-free and English forms (Demirdöküm, Gruma/Maseca, Olam/ofi, Neoenergia/Cosern, Tigo, Guardforce AI, Zyle Daewoo, Hayel Saeed Anam, BB Asset, Nutresa, GB Corp, Indofood, Huayou, Messe Frankfurt, Inbursa, J&T Express, Ecopetrol, KEC etc.).
+Hits: HSA Group = Hayel Saeed Anam (IN MASTER); Honda Vietnam (F1 PARTNER Honda); BB Gestão de Recursos = BB Asset Management (delivered b01); Hong Leong (delivered b02).
+
+RESEARCHED - MAIN (Route A unless stated): Türk Demir Döküm (DemirDöküm, Vaillant), Teknorot, Küçükbay Yağ, Şahinler Metal, Özkan Demir Çelik, Aşkale Çimento, Gelecek Otomotiv, Atasay, Yavuzkan Hazel, Tavuk Dünyası, Petromil (Petróleos del Milenio), Contegral, Hocol, Alimentos Cárnicos, Suramerica Comercial, Belgo Arames, Iconic, SSA (São Salvador Alimentos), Sears México, Valores ABC; Route C: Green Speed, Guangder, Innovation Technology, IPC E&C, IDExpress.
+WATCH (no route shown): Globex Call Center, Golden Chang (Oftenrich), Goldfame, GreenLand Footwear, Guthrie-Jensen, HDC Qatar, Iconia Hospitality, JAL Human Resources, JC Premiere, K-Parcel, Incasi Raya.
+
+LEFT OUT (DUPS): listed - ASUR, Grupo Gigante, Banregio, INVEX, Fibra Uno, Heringer, Industrias CH, Traxión, Construtora Tenda, Neoenergia Cosern, Jindo Corp (requires confirmation); not a separate company - AES Brasil (Auren), Ofi Tarım (ofi/Olam), Colombia Móvil (Tigo/Millicom), Continental Gold branch (Zijin), AES Colombia, Cerrejón Zona Norte (Glencore), Masser (Terpel-linked station operator), American Tower Brazil, GIMSA/Maseca (Gruma), Seguros Inbursa, Guilin Daewoo Bus, Hong Leong Manufacturing, Hyundai Egypt, IMTM (trade show), Interior Lifestyle China (Messe Frankfurt fair), Indomarco (Indofood), Indonesia Pomalaa Industry Park (Huayou), J&T Express Malaysia; not a commercial prospect - GCCC Philippines (association), EAAB Bogotá (public water utility), Israel Seminars; not a company - Hurghada (listings page); master/delivered/F1 - HSA Group, Honda Vietnam, BB Gestão de Recursos.
+
+NOT RESEARCHED (no line written):
+- Guardforce Group (guardforce.com.hk 403 on two URLs; relation to Nasdaq-listed Guardforce AI unknown)
+- Hecny Group (hecny.com / hecny.com.hk 503; Clay description is actually NWS Holdings text)
+- Imperial Sapphire Holdings (imperialsapphire.com.my does not resolve; 1 LinkedIn employee)
+- indogardenfoods (503)
+- ITS for training and consulting (its.org.eg does not resolve; 13 LinkedIn employees)
+- Jawa Human Resources / Jawahr (jawahr.com 526 and 404; listing status unknown)
+- CDM and SOMAH (Brazil, Exame): identity not established from the abbreviation; exame.com/mm/maiores renders only the top 10 to the fetcher.
+
+Sources used: İSO 500 2025 PDF (streamed, not saved), Fortune 500 Türkiye company pages, Valora Analitik Supersociedades 1000 xlsx (streamed), Exame Melhores e Maiores, Expansión 500 (input source), company sites, es/pt/en Wikipedia.
+Caveats: many Clay revenue brackets (USD 1B-10B) are not credible for the companies concerned and were not used as Route C indicators. SSA match to São Salvador Alimentos is by name and sector. Alimentos Cárnicos is believed to be Grupo Nutresa's meat company but not confirmed (sites 403). Several Turkish company sites were unreachable (kucukbay, sahinlermetal, ozkandemircelik, yavuzkan, atasay, demirdokum), so their records rest on the ISO/Fortune rankings and signals_checked is "no".
+WebSearch: 0 used.

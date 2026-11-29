@@ -1,0 +1,15 @@
+g07_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: v2/batches/b03/in_g07.jsonl, 80 lines, all processed (Mexico Expansión 500, Turkey ISO 500 / Fortune 500 Türkiye, Brazil Exame / Forbes Agro100, Colombia Supersociedades 1000, Clay rows for SE Asia, HK, Korea, Japan, Gulf, Egypt, Israel).
+check.py run on every name with and without website, plus suffix-free, English and parent/brand forms (Qualtia, Tigo, Avianca, Mac Pollo, Tecnoglass, Puregold, Lei Shing Hong, etc.).
+Listing checks: Yahoo Finance quote pages (Wikipedia and several company IR sites refused or 503).
+
+MAIN (22): Güney Eczacıları co-op, SANKO Tekstil, Bupiliç, Tarfaş, Kumtel, Zeplin, Demirer Kablo, Assan Hanil, Gases del Caribe, ES Windows (C.I. Energía Solar, Tecnoglass subsidiary), Diana Corporación, Mac Pollo (AVSA S.A. = input "AV", identified from the Supersociedades xlsx NIT 890201881 and the macpollo.com footer), Coplacana, Braveo, Fuga Couros, Athena Saúde, GRU Airport, Banco BASE, Grupo Indi, LSH Auto (Route C), LSERV (Route C), maids.cc (Route C).
+WATCH (8): S&R Membership Shopping (Kareila; Puregold subsidiary, no current figure), Kings City, Kitchen Story, LAWSGROUP, Leo Paper, Luen Fung, Lotus Garments, MAG Trade & Investment. Several Clay brackets (USD 1-10B for 3-75 staff) are plainly data errors.
+DUPS (35): listed (Cultiba, Multilaser, GCC, Peña Verde, Pinfra, Lumen, KITZ, Kumho E&C, Leong Hup Intl); national units/plants/arms of multinationals or listed groups (Chubb Brasil, Teleperformance Colombia, Sumitomo Chemical Brasil, Trafigura Colombia, GeoPark Colombia, Renault Sofasa, Astemo Bursa, LG Display Vietnam, L&T TS Japan, Macmillan MENA, Banco CNH, Casa de Bolsa Banorte, CICSA/Grupo Carso, Terpel Exportaciones, UNE EPM/Tigo, KPJ Wellness, Mineração Usiminas); master/delivered (Xignux Alimentos via Xignux, Unimed Campinas via Unimed, Tampa Cargo via Avianca b02); not a commercial prospect (Banjército, AICM, ENBPar, İstanbul Ağaç municipal company, Kubet VN betting site, Marriott Business Council Qatar).
+
+NOT RESEARCHED (15, no page could be opened):
+- Pamukkale Kablo (site 503 twice), Saray Döküm (no site found; saray.com.tr is a different firm) - both Route A on ISO 500 revenue, worth a retry.
+- Reaseguradora Patria (patriare.com.mx empty, grupopenaverde.com 403; parent Peña Verde is listed; check.py POSSIBLE "Patria" on master needs a look).
+- KCC Malls (site returned title only), Kuohwa garment (DNS fail), Kyungdong Corporation (page held only the name), Livnat Group (503), LucDre (DNS), Makler Group (maintenance page), MASA Inc. and MASA Group (masa.com.ph DNS fail), Max International (max.com is HBO Max, wrong domain), KL Maritime (4 staff, not tried), Koperasi Pekerja MMHE (no website), Khởi Nghiệp (khoinghiep.com is a parked domain for sale).
+
+Caveats: FVÖK on Fortune 500 Türkiye is operating profit (EBIT), recorded under metric "ebitda" with the label in value_orig. Expansión "net revenue" for Banco BASE is gross bank income. Tecnoglass listing and Diana Holding (master) identity not verified this session. Signals: most company newsrooms showed nothing dated since Dec 2024; signals_checked set per record.
