@@ -25,6 +25,9 @@ Flexiplan, Emerging Travel Group, Sinai Cement Company, Dreamport, SPI Group (St
 NEOENERGIA S.A, OneLogix Group). Research files in this build that were not in the 20:01 one: h83, h85 to h102, h148, ver_w15
 to w24, ver_z04. Next reviewer names: d14 -> dec_master_8.jsonl, d15 -> within_08 / dec_within_08.jsonl.
 
+SNAPSHOTS since 20:43 UTC: the background `tools/snap.py` loop was stopped at its two-hour limit and is NOT restarted. `nx.sh` now runs
+`snap.py --once` after every log entry (state in tools/snap.state), so research files are committed and pushed each time a result is
+logged. If no result is logged for a while, run `python3 tools/snap.py --once` by hand before ending a turn.
 ACCESS BREACH FOUND 20:40 UTC: k21c_registries_nordics read three Nordic directories with a browser user agent after a 403 to the
 declared one. Its DISC file (1,407 rows) is quarantined in `batches/b03/scratch_k21c/` and is in no queue (qh.py 148 ran before it
 finished). An access rule was added to brief_b04.md and brief_discovery.md and sent to the five sweeps then running (y14, k21b,
