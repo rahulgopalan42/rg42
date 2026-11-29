@@ -57,7 +57,7 @@ for _fp in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'b
     _b = os.path.basename(os.path.dirname(_fp)); _rows = json.load(open(_fp, encoding='utf-8'))
     ACCESS_HOLD[_b] = {norm(clean(r['name'])): r for r in _rows} if 'clean' in globals() else {norm(str(r['name'])): r for r in _rows}
     ACCESS_URLS[_b] = {u for r in _rows for u in r.get('urls', [])}
-VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov')
+VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov|removal candidate|should not be on (a|the) (prospect )?list|not a valid (sponsor )?prospect')
 VER_BAD = re.compile(r'(?i)\b(implausible|clearly wrong|not credible|fake profile|fictional|has no basis|no basis)\b')
 def apply_patch(d, p):
     """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md.
