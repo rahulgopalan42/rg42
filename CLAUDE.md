@@ -36,7 +36,8 @@ Standing points from it:
   and Template Already Built at the right; template rows green).
 - Limits met on 28 Nov: 20 subagents at once (hard); the machine has 4 CPUs, so the Workflow tool runs only 2 agents at a time: use
   background agents and the launch list in `brandprofile/v2/batches/b03/launch_log.md`.
-- Batch 3 was delivered on 29 Nov 2026 with a cut-off (13,092 brands in `reports/F1-New-Brands-All-Sectors.xlsx`). The run used up the
+- Batch 3 was delivered on 29 Nov 2026 with a cut-off (13,092 brands in `reports/F1-New-Brands-All-Sectors.xlsx`; 11,518 since the
+  removal instruction of the same day, below). The run used up the
   account's weekly usage allowance on 28 Nov (about 140 researcher runs of roughly 250k tokens each) and resumed when the user said
   "Try again". What is open and how to continue: `brandprofile/v2/CHECKPOINT.md`; helper scripts: `brandprofile/v2/tools/`. Deliver
   first, then continue: a build takes a minute and can be re-sent, so the user should never wait on research for a file.
@@ -62,4 +63,15 @@ Standing points from it:
   After every build: `tools/list_page.py <xlsx> <dir>` (venv python), then publish `<dir>/index.html` with
   `files {"brands.json": "<dir>/brands.json"}` and that `url` so the link stays the same. The user had not asked for a page by
   name and has not yet said whether it is what they wanted: if they say no, delete it and ask what form they want.
+- Removal instruction, 29 Nov 2026 (verbatim): "update the latest F1 new brand list by just removing the brands that are there in
+  the sheet across these two links". The sheets: `F1-New-Brands-Batch-2-Simple.xlsx` (Drive id 1ua7TwXDKgirNTCjjRn3xuyjpuzEp7Tgc, the
+  1,581 batch 2 brands; it is the copy I put on their Drive on 28 Nov and they now use it in Google Sheets) and `NEW PRIVATE COMPANIES
+  FILTERED- WAVE 1` (Drive id 1wMjQbJaPtwGi4-4LA1eDyg7Y7eo1SPdYo3G8EPCtlb4, 271 brands on 13 tabs). Their names are in
+  `v2/user_sheets.json`; `consolidated.py` takes them off every build, after scoring (`v2/user_removed.py`, applied list in
+  `v2/user_removed_applied.json`). Result: 13,092 -> 11,518 qualified (1,573 batch 2 rows plus Banner Batteries, a batch 3 repeat of
+  batch 2's Banner Batterien); Verification Required stays 1,707; all 271 Wave 1 names were already on the master, so none was on
+  the list. "Just removing" means nothing else changes: the file sent was cut from the workbook the user already had with
+  `tools/remove_rows.py`, because a fresh build re-words two text cells on other rows. Before a build run `user_removed.py report`
+  and decide its near matches (an alias never removes a row by itself: six of seven alias matches were other companies or parents).
+  If the user names more sheets, run `user_removed.py extract` again with every sheet.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

@@ -6,7 +6,12 @@ Read first: `INSTRUCTION-COVERAGE-AND-PRIORITISATION.md` (the user's third instr
 `batches/b03/tasks.md` (every task), `batches/b03/launch_log.md` (what each run returned, every audit miss rate, every
 "F1 CHECK" / "FINAL CHECK" flag), `batches/b03/pending.txt` (what is still to launch, in priority order).
 
-**What the user has**: `reports/F1-New-Brands-All-Sectors.xlsx` (sent 29 Nov, third and final send of the day): 13,092
+**Update, 29 Nov 15:10 UTC**: the user asked for the brands on two of their sheets to be removed (CLAUDE.md, "Removal
+instruction"). The list is now 11,518 qualified brands (batch 1 698, batch 3 6,099, older sheet 4,721; High 11, Medium 769,
+Watchlist 8,902, Low 1,836; 212 green template rows), Verification Required 1,707. Sent as .xls and on the list page. The figures
+in the next paragraph are the morning's, before the removal.
+
+**What the user had on the morning of 29 Nov**: `reports/F1-New-Brands-All-Sectors.xlsx` (third send of the day): 13,092
 qualified brands on 47 sector tabs, 1,707 on Verification Required; batch 1 698, batch 2 1,573, batch 3 6,100, older sheet
 4,721; High 16, Medium 912, Watchlist 10,186, Low 1,978; 44 rows marked "parent or a shareholder holds a current F1 deal".
 Supporting workbook, not sent: `reports/F1-New-Non-Public-Prospects-Batch-3.xlsx` (6,111 ranked, 1,239 watchlist, register of
@@ -46,6 +51,8 @@ subsidiary runs (all done); `xNN` audits; `sig_sNN` buying-signals files (s01-s2
 4. Send the workbook with the file card (never to the user's Drive). Send it as a single .xls: `python3 tools/to_xls.py reports/F1-New-Brands-All-Sectors.xlsx <scratchpad>/excel/F1-New-Brands-All-Sectors.xls`
    (system python3, LibreOffice), then `tools/cmp_xls.py <xlsx> <xls>` with the venv python (xlrd 2.0.1) must show 0 cells that differ and a frozen
    header on every tab. Reason: the user got a folder instead of a workbook when downloading .xlsx cards (see CLAUDE.md, "File access").
+   Before step 3 also run `user_removed.py report` (venv python) and decide its near matches; `consolidated.py` then takes the brands on
+   the user's two sheets off by itself and prints how many.
 5. Refresh the list page (CLAUDE.md, "List page"): `tools/list_page.py reports/F1-New-Brands-All-Sectors.xlsx <scratchpad>/list_page`, then publish
    `index.html` with `files {"brands.json": ...}` and `url` https://claude.ai/artifact/6BWCeau7Ei2JLUzTYT5Qpq.
 

@@ -5,13 +5,14 @@ on the master, re-scored under the same rubric (older.py). Tabs: All New Brands 
 sector (ranked), Verification Required (no financial route shown yet). Four columns are added at the right: Qualification Status
 (so unresolved finances or ownership stand apart from fully qualified prospects), Where It Came From, Your Marking on the Older
 Sheet and Template Already Built. A row whose brand already has a template on the user's trackers is filled green.
---record writes v2/delivered/older.json (the older-sheet brands delivered here count as delivered from then on)."""
+--record writes v2/delivered/older.json (the older-sheet brands delivered here count as delivered from then on).
+Brands on the sheets the user named on 29 Nov 2026 are taken off last (user_removed.py); user_removed_applied.json lists them."""
 import glob, json, os, re, sys
 from collections import Counter
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from openpyxl import Workbook
 from openpyxl.styles import PatternFill
-import build as B, score as S, older as O, public_format as P, templates as TP
+import build as B, score as S, older as O, public_format as P, templates as TP, user_removed as UR
 from register import norm, loose
 GREEN = PatternFill('solid', start_color='FF92D050', end_color='FF92D050'); TABGREEN = 'FF00B050'
 STATUS_FILL = {'Qualified, but its parent or a shareholder holds a current F1 deal': PatternFill('solid', fgColor='F4B084'), 'Fully qualified': PatternFill('solid', fgColor='C6EFCE'), 'Qualified: figure indicative': PatternFill('solid', fgColor='FFF2CC'),
@@ -55,7 +56,7 @@ def held():
             p = [x.strip() for x in l.split(' | ')]
             if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
     return out
-def main(path, record=False, hold=False):
+def main(path, record=False, hold=False, keep_user=False):
     D = B.load(None); Q, W, I, tab = B.classify(D['recs'])
     keys = set()
     for d in Q + W + I: keys |= {norm(B.clean(d['name'])), loose(B.clean(d['name']))}
@@ -80,6 +81,17 @@ def main(path, record=False, hold=False):
         Q = [d for d in Q if norm(B.clean(d['name'])) not in HOLD]; W = [d for d in W if norm(B.clean(d['name'])) not in HOLD]
         old = [d for d in old if norm(d['name']) not in HOLD and norm(d['_brand']) not in HOLD]
         print('held back until the duplicate review decides:', n0 - len(Q) - len(W) - len(old))
+    old_all = list(old); took = []
+    US, UX = UR.load()
+    if not keep_user and (US or UX):                         # after scoring, so every other row keeps its score
+        al = lambda d: [B.clean(d['name'])]                  # the row's own name only: an alias match is reviewed by hand (user_removed.py report)
+        def off(names, kind):
+            h = UR.hit(names, US, UX)
+            if h: took.append([names[0], h[0], h[1], h[2], kind])
+            return h
+        Q = [d for d in Q if not off(al(d), 'ranked')]; W = [d for d in W if not off(al(d), 'verification')]
+        old = [d for d in old if not off([d['name'], d['_brand']], 'ranked, older sheet')]
+        json.dump(took, open(os.path.join(H, 'user_removed_applied.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     rows = [(d['A']['total'], d['sector'], research_cells(d), d) for d in Q] + [(d['A']['total'], d['sector'], older_cells(d), d) for d in old]
     rows.sort(key=lambda t: (-t[0], -t[3]['A']['fin'], -t[3]['A']['fit'], str(t[2][0]).lower()))
     wl = [research_cells(d, watch=True) for d in W]             # before the extra columns are added to the writer's header
@@ -102,10 +114,11 @@ def main(path, record=False, hold=False):
         n += 1; t = f'{n:02d} {P.SHORT.get(s, s)}'; paint(P.sheet(wb, t, L), L); made.append((t[:31], len(L)))
     paint(P.sheet(wb, 'Verification Required', wl), wl)
     wb.save(path)
-    if record: json.dump([[d['name'], ''] for d in old], open(os.path.join(H, 'delivered', 'older.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    if record: json.dump([[d['name'], ''] for d in old_all], open(os.path.join(H, 'delivered', 'older.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     pr = Counter(t[2][3] for t in rows); st = Counter(t[2][n22] for t in rows); src = Counter(('older sheet' if '_cells' in t[3] else 'batch ' + t[3]['_batch']) for t in rows)
     print(path, round(os.path.getsize(path) / 1e6, 2), 'MB |', len(rows), 'qualified brands |', len(made), 'sector tabs |', len(W), 'to verify')
     print('priority', dict(pr)); print('status', dict(st)); print('source', dict(src)); print('older sheet skipped', dict(skip)); print('neutral intent', S.NEUTRAL_INTENT)
+    print('taken off because the brand is on one of the user\'s sheets:', len(took), dict(Counter(t[2] + ' / ' + t[4] for t in took)))
     print('templates built (green):', sum(1 for t in rows if str(t[2][n22 + 3]).startswith('Yes')), '| insufficient', len(I))
     return rows, W, made
 if __name__ == '__main__':

@@ -288,7 +288,7 @@ def row(d, watch=False):
     own = clean(d.get('ownership_type')) or 'requires verification'; pl = clean(d.get('parent_listed')).lower(); pi = clean(d.get('parent_immediate'))
     liq = '; '.join(f"{S.LABEL[k].capitalize()}: {figline(M, k)}" for k in ('equity_funding', 'valuation', 'transaction_value', 'aum', 'debt_funding') if k in M) or 'Not disclosed'
     prof = '; '.join(f"{S.LABEL[k].capitalize() if k != 'ebitda' else 'EBITDA'}: {figline(M, k)}" for k in ('ebitda', 'net_income') if k in M) or ('Profitable, figure not disclosed' if clean(d.get('profitability')).lower().startswith('profit') else 'Not found')
-    periods = sorted({v[1] for v in M.values() if v[1]}, key=lambda p: S.year(p) or 0)
+    periods = sorted({v[1] for v in M.values() if v[1]}, key=lambda p: (S.year(p) or 0, str(p)))    # the string breaks ties inside a year, so two builds agree
     srcs = []
     for u in [v[3] for v in M.values()] + list(d.get('sources') or []):
         u = clean(u)
