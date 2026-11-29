@@ -1,0 +1,43 @@
+t25_restaurants - batch 3, sector mode (restaurants, QSR, coffee, catering, delivery, bakeries). Run split by a usage-limit stop on 28 Nov; resumed 29 Nov from the files on disk.
+
+COUNTS
+- Names run through check.py: 324 (all in DISC). NEW 230; the rest IN MASTER, ALREADY DELIVERED, LISTED? or POSSIBLE.
+- MAIN 40, WATCH 9, DUPS 12, DISC 324 (50 researched, 150 not researched, 124 left out: master/delivered/listed/compliance, or already researched by another batch 3 run (26 names, e.g. Lotte GRS, CJ Foodville, Newrest, Kitopi, iFood, Rappi, Wolt, Just Eat Takeaway, Arby's, Bojangles, Craveable, Grill'd, Al Tazaj, Shawarmer, Chicken Licken, Coco Bambu, Samsung Welstory, apetito, Peet's, Le Pain Quotidien, Groupe Holder, CIRFOOD, PedidosYa, Getir)).
+- MAIN by route: A 15, C 25. All MAIN/WATCH have signals_checked "yes". For most, the signals came from the history / recent-events part of the
+  Wikipedia article (allowed by brief_b03 point 10), because company newsrooms were 403/404 or JS-only (Jersey Mike's, Marco's, Jet's, Firehouse, Kudu about page).
+
+SOURCES
+- en.wikipedia List of restaurant chains in the United States (first 100k chars; about 300 names; the US candidate source).
+- Individual Wikipedia articles (en, ko, ja) for each researched company; kudu.com.sa; groupeleduff.com.
+- Could not open: Restaurant Business Top 500 (403), Franchise Times rankings (429), Jersey Mike's news and Blackstone press pages (403).
+  NRN Top 500 and Restaurant 200 franchisee list not reached. WebSearch not used (limit 1 left unused).
+- Many guessed Wikipedia titles returned 404 (Genesis BBQ, Xibei, Manner Coffee, Chaayos, Big Chefs, Grupo Vips, Restalia, Big Mamma, Madero, HungerStation,
+  Kahve Dünyası on tr.wikipedia, Stonegate Group). Korean and Japanese Wikipedia worked well and gave revenue figures (Ourhome, Tully's Japan, Ichiran).
+
+KEY FINDINGS / CAUTIONS
+- Jersey Mike's is now NYSE-listed (JMKE, 2026) - DUPS. Kopi Kenangan: Wikipedia says IDX-listed (KPKNG) - DUPS pending verification. Food Concepts
+  (Chicken Republic) trades on NASD OTC - DUPS. A Twosome Place was ALREADY DELIVERED (b02) - check.py on "Twosome Place" said NEW, only "A Twosome Place"
+  matched; record removed from MAIN.
+- Left out for compliance: Glovo (EUR 329m EC cartel fine 2025), Oak View Group (USD 15m DOJ bid-rigging fine 2025).
+- Parent on master (user to decide): Sonic, Jimmy John's, Baskin-Robbins (Inspire Brands), Potbelly (RaceTrac), Grubhub (Wonder).
+- Starbucks Coffee Japan is a full operating company but carries its US parent's brand - user to decide whether it counts as a national entity.
+- Kudu lists a "Formula Academy" partnership - check whether this is F1 Academy before approaching.
+- Figures labelled "revenue" in Wikipedia infoboxes for franchisors (Marco's, Del Taco, Freddy's, Braum's) may be system sales; flagged in outstanding.
+- Older figures: Potbelly (2019), Grubhub (2020), Ourhome (2020), Wienerschnitzel/Galardi (2021), Braum's (2021); Red Lobster, Captain D's, Hungry Howie's
+  qualified on Route C because their revenue figures are older.
+- hq_city was blanked where the page did not state it. Websites were not all opened; some are the brand's usual domain and should be confirmed.
+- Marketing heads identified only for Marco's (CMO), Krystal (CMO), Pizza Ranch (CBO).
+
+REGIONS COVERED
+- US (deepest), Canada, UK, France, Germany/Europe, Saudi Arabia, Turkey, Korea, Japan, China, Malaysia, Singapore, Brazil, Colombia, Peru.
+- Thin or not reached: India (Chaayos, Third Wave, Theobroma, Saravana Bhavan, Burger Singh), Gulf (Maestro Pizza, Dr. Cafe, Half Million, HungerStation),
+  South-East Asia (Tomoro, Richeese, Golden Gate, Phuc Long, Crystal Jade), China (Xibei, Wallace, Zhengxin, Meizhou Dongpo, Manner), Africa (Galito's,
+  Vida e Caffè, Kauai), Latin America (Grupo Trigo, Madero, Norky's, Rokys, CMI/Pollo Campero parent), Spain/Italy (Grupo Vips, Restalia, Goiko, Cigierre,
+  Camst, Serenissima, Gemeaz), Australia (Zambrero, Retail Zoo, Foodco, Competitive Foods - Hungry Jack's is on the master).
+
+NOT RESEARCHED (150 NEW names in DISC). Highest value for a next run: MOD Pizza, Smashburger, The Habit, Pollo Tropical/Taco Cabana, Steak 'n Shake
+(parent listed - check), A&W, Golden Chick, Chicken Salad Chick, Cicis, Fazoli's, Moe's, Carrols (now RBI), Harman Management, Herbert Group, Big Mamma,
+Grupo Vips, Restalia, Camst, Gate Gourmet (gategroup delivered - check), Autogrill (Avolta), Chartwells/Levy/Bon Appetit (Compass units), Coffee Bean &
+Tea Leaf, Genesis BBQ, Xibei, Manner Coffee, Tomoro, Golden Gate, Americana and Herfy (check listing), plus the listed-looking names (Yum China, Luckin,
+Haidilao, Mixue, Swiggy, DoorDash, Meituan, Compass, Sodexo, Elior, Krispy Kreme, Dutch Bros) which need a listing confirmation only.
+Nothing here is exhaustive.
