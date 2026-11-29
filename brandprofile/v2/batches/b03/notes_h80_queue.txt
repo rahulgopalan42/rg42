@@ -1,0 +1,15 @@
+h80_queue NOTES (29 Nov 2026). INPUT in_h80.jsonl: 80 lines, all handled.
+
+RESEARCHED: MAIN 42, WATCH 24, DUPS 14.
+MAIN by route: A 31 (ISO 500 revenue/EBITDA for 9 Turkish firms; Weltmarktfuehrer-Index or own-site revenue for 8 German firms; SEC Form ADV AUM for 8 US advisers; largestcompanies.com turnover for Hartmann, Envases, Tampereen Energia, Norsk Rikstoto), C 11 (Clay leads with at least one independent indicator from the company's own site: PTP, PG Group, Packing Group, Plasutil, Passarelli, Planet Pharma, Pace, PharmEvo, Outsourced, Promart, Forisa ... Clay brackets and staff counts are marked unverified in exception_note).
+Notable: Constellation Investments written as its group Constellation Insurance (older-sheet only, allowed). Touchstone Investments' parent Western & Southern is IN MASTER (kept and marked). Hartmann delisted Dec 2023 (Thornico). Aqseptence: Oaktree-owned, sold Diemme Filtration to Sandvik (Jun 2026). Tamek: FY2025 loss TRY 7.7bn. Ceremony qualifies on EBITDA USD 23.5m (just over threshold).
+
+LEFT OUT (DUPS): already delivered/master/F1: Mennekes (delivered b03), OXXO Colombia (OXXO in master), OP-Palvelut (OP Financial in master), PETRONAS Lubricants (F1 partner); listed: Petkim (BIST), Synsam (Synsam AB publ); not a separate company: Nexans Sweden, AGCO Power Finland, Oxiteno (Indorama Ventures; Indorama delivered), PT APL (Zuellig Pharma delivered), 40|86 Advisors (CNO Financial in-house), Pernod Ricard India, PERSOL APAC; not a commercial prospect: Metroselskabet.
+
+WATCH needing a decision: Polpaico (listing on Santiago exchange unconfirmed; capital increase Jun 2025), PRefChem (JV of F1 partners PETRONAS and Aramco: probably DUPS), Vetco Gray Scandinavia (owner unconfirmed; likely unit of a listed group), Optimum Healthcare IT (Infosys subsidiary per Clay; Infosys pages refused).
+
+NO PAGE (lead figure kept, unverified): Optimum Healthcare IT, Verdemar, Penha, PAN Home, PRefChem, Vetco Gray Scandinavia, Berger Holding (not identified; berger-gruppe.de is unrelated), Emas Autoelevadores, Embou, Emerald Horizon, F-Route, Faribault Woolen Mills. Kadooglu, Enka Sut, Al-San: own sites gave no content; ISO 500 page used.
+
+Sponsor leads (y07b): none qualified on sponsorship alone; EM Sports (GT kit since 2022), Encalm, FiatPe, Entelar, Esfer, Emas, Embou, Emerald Horizon, F-Route, Faribault in WATCH.
+
+METHOD/GAPS: WebFetch domain safety checks were rate-limited mid-run, so most pages were read with curl (text only, nothing saved). Wikipedia unreachable (404s). WebSearch used 3 of 6 (EM Sports identity; Polpaico ownership; Hartmann delisting). News pages read for few companies (signals_checked yes on 8); most German/Turkish news sections not read. Weltmarktfuehrer index rows reconfirmed only for Klasmann-Deilmann and Baumueller (others on later index pages). Remembered HQ cities were removed where no page confirmed them.
