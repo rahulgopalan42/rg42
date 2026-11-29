@@ -1,0 +1,47 @@
+h113_queue - queue researcher, 29 Nov 2026. INPUT in_h113.jsonl: 80 lines, all handled.
+Result: MAIN 51, WATCH 9, DUPS 20 (80 total; no name twice; every line parses as JSON).
+
+RESEARCHED - MAIN (51): Upsun, Vividion Therapeutics, Belgrade Waterfront, Roldão Atacadista, 10 ACFIC/CCFA Chinese groups
+(Zhejiang Xinyue, Beijing Shujujie, Huaxiang, Dongwu Gold, Shandong Rongxin, C&U, Shanxi Gaoyi, Geely Baikuang, Yantai Zhenhua,
+Golden Eagle (China)), 6 CADA car dealers (Oulong, Beifang Huapeng, Yuantong, Dongfeng Nanfang, Wanyou, Litai), 7 Norwegian
+(Tools, Q-Meieriene, Bergene Holm, Den Stolte Hane, Megaflis, Lede, Neumann Bygg - Brønnøysund FY2025 accounts via the public
+data.brreg.no open-data endpoints), 5 US co-ops (AECC, Middle Tennessee Electric, Buckeye Power, First District, Alcivia),
+7 US investment firms (Aurora, Fairfield Residential, Beck Mack + Oliver, Todd, RiverNorth, Affinity Partners, Freeman Spogli),
+Milšped, Vega d.o.o., Boreas, Help Net, Smart Diesel, IPSO, Distribuție Energie Oltenia, Villefort, Tauste, Rashmi Metaliks,
+KRIBHCO, Arabelle Solutions.
+RESEARCHED - WATCH (9): Pedernales Electric Cooperative, Centro Oeste Comercial de Alimentos, Mercantil Nova Era, SEIL Energy
+India, Balıkesir Elektro Mekanik, Fine Otel Turizm, Algérie Télécom, Antrix, Arab American Vehicles.
+
+NO PAGE (lead figure kept, marked unverified, in WATCH): Pedernales (pec.coop does not resolve), Centro Oeste Comercial de
+Alimentos and Mercantil Nova Era (no site found; ABRAS PDF exceeds the fetch limit), Balıkesir Elektro Mekanik (best.com.tr 503),
+Fine Otel Turizm (fineotel.com parked; USD 353M exports for a hotel company looks like a misread TİM row), Algérie Télécom
+(503 twice), Antrix (503), Arab American Vehicles (aav.com.eg does not resolve). SEIL: site opened, ICRA figure page now 404.
+
+LEFT OUT - DUPS (20):
+ master / delivered: Vayyar Imaging (Vayyar), Postobón, Angeloni, GRT x3 (GR Thanga Maligai and Sons, GR Thanga Maligai Firm,
+ GRT Silverwares = GRT Jewellers group), Unibán, Erdemoğlu (Merinos group), Ferrero Fındık (Ferrero), Banas Dairy (sells under Amul).
+ listed / not separate: Sasa (SASA Polyester, listed, Erdemoğlu group), Sumitomo Rubber AKO (plant of listed SRI), Valeo Otomotiv,
+ Candy Hoover Euroasia (Haier), JSW Mahanadi Power (single plant, JSW Energy listed), Armenian NPP (single state plant).
+ not a commercial prospect: NFO Inc. (not-for-profit), Amidar, ANAS, Antara.
+
+MARKED (kept, parent on master or delivered): Belgrade Waterfront (Eagle Hills delivered b01), Q-Meieriene (Kavli delivered b03,
+ownership inferred from careers link), Dongfeng Nanfang (Dongfeng Motor Corp on master, Left Out tab), Rashmi Metaliks (sister
+Rashmi Cement on master), Help Net (owner unconfirmed; if PHOENIX, parent on master).
+
+CAUTIONS:
+- Aurora Capital Partners Management VI and Fairfield Realty Advisors carry the same SEC RAUM (USD 6,196M) in the lead: re-check.
+  All seven AUM figures are the lead's SEC roster rows (regulator data), not re-opened; Beck Mack + Oliver's own site confirms ~USD 6.1bn.
+- RON converted at 0.22 USD (EUR 1.10 / RON 4.97; RON is not in the fixed table). Romanian figures are filed-account turnover on
+  topfirme.com (Help Net RON 1,834.5m, DEO RON 1,577.7m, Smart Diesel RON 1,387.0m 2024). RSD at EUR 1.10/117.
+- Chinese ranking figures (ACFIC Top 500, CCFA, CADA) were confirmed on the ranking pages; CCFA figures are retail sales incl. tax
+  (GMV-like). Only Dongwu Gold's own site opened; the others' sites were not found or are parked (c-u.com, huaxiang.com), so
+  ownership detail, listing of subsidiaries and news are outstanding for them (signals_checked "no").
+- Golden Eagle Retail Group was taken private (scheme sanctioned Oct 2023, HKEX announcements in search results).
+- KRIBHCO: Crisil shows PAT Rs 674 crore FY2025, not the lead's Rs 0.33 crore.
+- Rashmi: the qualifying figure is the Rashmi Metaliks consolidated group (Crisil); Rashmi Green Hydrogen Steel is its wholly owned subsidiary.
+- Vividion: Bayer deal USD 1.5bn upfront + 0.5bn milestones (Aug 2021), from search results quoting Bayer; bayer.com refused (403).
+
+REFUSED / NOT REACHABLE (recorded as final, other public sources used): bayer.com 403, fiercebiotech 403, businesswire 403,
+grtjewels.com 403, helpnet.ro 403, arabellesolutions.com 403, edf.fr 403, amidar.co.il 471, cugroup.com 403; DNS failures:
+geretail.com, pec.coop, novaerasupermercados.com.br, aav.com.eg, stradeanas.it, anpp.am, kribhco.net. ICRA rationale pages 404.
+WebSearch used: 4 of 6 (GRT/ICRA, Vividion/Bayer, Golden Eagle privatisation, Arabelle/EDF).
