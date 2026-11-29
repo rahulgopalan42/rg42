@@ -281,11 +281,20 @@ def main(path):
     sheet(wb, 'Subsidiaries and Parents', ['Company', 'Sector', 'Headquarters Country', 'Ownership Structure', 'Immediate Parent', 'Ultimate Parent', 'Parent Listed or Private', 'Private Equity or Sovereign Owner', 'Parent Already on Your Master?',
           'Parent or Shareholder Holds an F1 Deal?', 'Own Marketing Function', 'Parent or State Backing (evidence)', 'On the List As', 'Priority', 'Priority Score'], SUB, [32, 26, 18, 24, 34, 34, 14, 26, 30, 30, 12, 50, 18, 11, 9], wrap=(12,))
     sheet(wb, 'Blind Spots', ['Part of the Audit', '#', 'Where the Instruction Was', 'Its Words', 'Group of Companies Left Uncovered', 'Covered Elsewhere?', 'Correction and Status'], BS, [34, 5, 30, 50, 60, 60, 70], wrap=(3, 4, 5, 6, 7))
+    # rows set aside by the access audit: read from the quarantine files so the line stays true as they change
+    def _n(fp): return sum(1 for l in open(fp, encoding='utf-8') if l.strip()) if os.path.exists(fp) else 0
+    _q1 = _n(os.path.join(BD, 'scratch_k21c', 'QUARANTINED_disc_k21c_registries_nordics.jsonl')); _q2 = _n(os.path.join(BD, 'scratch_final', 'QUARANTINED_access_rows.jsonl'))
+    _hp = os.path.join(BD, 'access_hold.json'); _h = len(json.load(open(_hp, encoding='utf-8'))) if os.path.exists(_hp) else 0
+    ACCESS_LINE = (f"Set aside after an access audit on 29 Nov 2026: {_q1 + _q2:,} discovery and queue rows that researchers read from sites which refuse automated requests "
+                   f"(three Nordic company directories, two Indian rating agencies, one trade ranking, two investor sites, one company site), and {_h:,} companies already researched from those leads. "
+                   "They are in no count in this workbook and on no tab of the prospect workbook; you decide whether they are deleted. The Nordic countries below the rankings already used, "
+                   "the Inc. 5000 and the tech.eu funding ranking are not covered for the same reason: their sites refuse automated requests.")
     LIM = [('What limits this research today',),
            f"Found and not yet researched: {n_new:,} companies, {n_fig:,} of them with a lead figure at or above a standard threshold. Until they are researched they are not on the list.",
            f"On Verification Required: {len(W):,} companies with no financial route confirmed on a page.",
            f"Tasks waiting to run: {len(pend):,} ({', '.join(pend[:12])}{' ...' if len(pend) > 12 else ''}).",
            'Crunchbase: not used. Clay: used for search only; its paid enrichment was not used. Apollo: not used.',
+           ACCESS_LINE,
            'Company sites in mainland China, several Brazilian and Spanish company sites and a number of trade publications refuse automated reading; those companies were taken from registries, rankings and press instead, or sit on Verification Required.', '',
            ('Sources researchers could not open (from their summaries)',)] + blocked + ['',
            ('Questions waiting for your decision',),

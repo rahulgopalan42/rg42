@@ -16,7 +16,18 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 20:32 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:31 UTC, one .xls card:
+**STATE AT 29 Nov 2026 21:15 UTC (newest; the paragraphs below are kept for the history).** SENT at 21:10 UTC, one .xls card:
+`reports/F1-New-Brands-Research-Only.xlsx` with 11,043 qualified (High 10, Medium 787, Watchlist 7,180, Low 3,066; Tier 1 185,
+Tier 2 665, Tier 3 2,397, Tier 4 4,240, Tier 5 1,358, no tier 2,198) and 2,760 on Verification Required; list page version 9.
+SENT at 21:14 UTC, second card: `reports/F1-Research-Coverage-and-Register.xlsx` (counted 21:12: 11,189 qualified, 2,742 to
+verify, register 113,387, not yet researched 86,877, with a standard lead figure 12,840, sources 1,747, 77,541 of 187,718 missed
+= 41%; its Limitations tab now carries a line on the access quarantine, written by `tools/coverage.py` from the quarantine files).
+Reviews d14 (`dec_master_8.jsonl`) and d15 (`dec_within_08.jsonl`) applied. Next reviewer names: d16 -> dec_master_9.jsonl,
+d17 -> within_09 / dec_within_09.jsonl (copy d14 / d15: they carry the access line). Research files in this build that were not
+in the 20:31 one: h103-h105, h108-h117, h119, h149-h157, ver_w25-w34. z05 (52 companies) still running: apply as z04.
+The access audit, the snapshot arrangement and the open user decisions are in the paragraphs below (20:26 onward) and in CLAUDE.md.
+
+**STATE AT 29 Nov 2026 20:32 UTC.** SENT at 20:31 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 9,971 qualified (High 10, Medium 777, Watchlist 6,587, Low 2,597; Tier 1 177,
 Tier 2 619, Tier 3 2,127, Tier 4 3,792, Tier 5 1,045, no tier 2,211) and 2,736 on Verification Required; list page version 8.
 The coverage workbook was NOT rebuilt for this file (the user has the 20:04 one): rebuild it with the next file. Reviews d12

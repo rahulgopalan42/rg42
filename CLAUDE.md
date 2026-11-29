@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim file: 20:31 UTC, 9,971 qualified and 2,736 to verify (coverage workbook last sent at 20:05 with 9,358).
+  Latest interim files: 21:10 UTC, 11,043 qualified and 2,760 to verify; coverage workbook 21:14 (counted 21:12, says 11,189).
   Build rules since 20:10: a company the verification look found listed, or far below the database figure, comes off.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
