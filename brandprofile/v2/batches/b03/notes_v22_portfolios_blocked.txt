@@ -1,0 +1,74 @@
+notes_v22_portfolios_blocked (fourth instruction, 29 Nov 2026). MODE sweep. Investor portfolios that would not open in the first wave.
+
+LIST BUILT FROM THE FIRST-WAVE NOTES (lines with 'did not open', 'blocked', '403', 'not reached' in notes_v01 to notes_v21):
+Battery, Benchmark, Thrive, Sapphire, DFJ Growth, Mayfield (v01); Warburg Pincus, PSG, Verdane (v02); ARCH, Flagship, Deerfield (v03);
+Inovia (v04); Balderton, Atomico, British Business Bank Future Fund (v05); Speedinvest, Verdane, EQT Ventures/Growth, Acton (v06); Bpifrance (v07);
+OurCrowd (v08); Temasek, EDBI, Khazanah (v12); PIF, ADQ (v13); British International Investment, LeapFrog, IFC (v15 / v14); Temasek, PIF,
+Mubadala, QIA (v16); Blackstone, Ares, PAI, Ardian (v17); Bridgepoint, IK Partners, FSN Capital, 3i (v19); Affinity (v20).
+Warburg Pincus was already solved by v17 (its wp-json page list, 1,127 rows), so it was not repeated.
+Alternative routes used: open-data and regulator filings (World Bank Finances One, IATI registry files, SEC EDGAR), wire-service
+press-release archives and Wikipedia portfolio sections. No refusal on a firm's own site was worked around.
+
+SOURCE LINES
+SOURCE | IFC Investment Services Projects, World Bank Group open dataset DS00499 (CC BY 4.0, data as of 28 Nov 2026), read through the Finances One API https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice?datasetId=DS00499&resourceId=RS00499 (7,207 projects; every project with an IFC equity amount, fund vehicles and Russia left out before the check) | companies on it: 1,766 | already known: 180 | listed, F1 partner or on the master: 89 | not found anywhere: 1,497 (239 more fund or vehicle names left out after the check, so 1,258 DISC rows) | of those with a qualifying figure: 39 (IFC equity of USD 100M+ to one company; a further 25 at USD 75-100M are route B leads)
+SOURCE | British International Investment, IATI activity file published by BII on the IATI registry (publisher GB-COH-03877777), https://aidstream.s3.us-west-2.amazonaws.com/xml/bii-activities.xml (1,345 activities; fund commitments, finance type 520 and fund-named vehicles left out: 462 investees) | companies on it: 462 | already known: 97 | listed, F1 partner or on the master: 25 | not found anywhere: 340 (65 left out after the check: URLs used as names, facilities, MRPAs, guarantee-only lines, fund commitments) | of those with a qualifying figure: 3
+SOURCE | Ares Capital Corporation 10-Q, schedule of investments at 30 Sep 2026 (SEC), https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm (663 portfolio entries; 296 named only by an acquisition vehicle such as 'X Bidco' or 'X Purchaser' left out, as the brand cannot be read from the filing) | companies on it: 337 | already known: 192 | listed, F1 partner or on the master: 46 | not found anywhere: 99 | of those with a qualifying figure: 0
+SOURCE | Blackstone Private Credit Fund (BCRED) 10-Q, schedule of investments at 30 Sep 2026 (SEC), https://www.sec.gov/Archives/edgar/data/1803498/000180349826000063/bcred-20260930.htm (vehicle-only names, CLOs and notes left out) | companies on it: 453 | already known: 186 | listed, F1 partner or on the master: 102 | not found anywhere: 165 (33 vehicle names left out after the check, 132 DISC rows) | of those with a qualifying figure: 0
+SOURCE | Blackstone Private Equity Strategies Fund (BXPE) 10-Q, schedule of investments at 30 Sep 2026 (SEC), https://www.sec.gov/Archives/edgar/data/1930054/000193005426000038/bxpe-20260930.htm (holdings aggregated as 'Other investments in equity'; only two names given: Air Control Concepts Holdings and Fortis Holdco, a vehicle) | companies on it: 1 | already known: 0 | listed, F1 partner or on the master: 0 | not found anywhere: 1 | of those with a qualifying figure: 1 (Air Control Concepts: fair value of BXPE's stake USD 1,014.6M)
+SOURCE | IDB Invest IATI project file (comparable DFI, Latin America), https://idbinvest.org/sites/default/files/iati_publish_projects.xml (2,125 activities; funds, trusts, programmes and government counterparts left out) | companies on it: 1,724 | already known: 135 | listed, F1 partner or on the master: 67 | not found anywhere: 1,522 (1,521 DISC rows; mostly loans) | of those with a qualifying figure: 3
+SOURCE | EBRD IATI activity file (comparable DFI; v07 had not reached EBRD), https://www.ebrd.com/content/dam/ebrd_dxp/assets/xml/iati/EBRD_IATI_Activity.xml (2,879 activities; funds, sovereign and municipal counterparts, Russia and Belarus left out) | companies on it: 1,268 | already known: 169 | listed, F1 partner or on the master: 95 | not found anywhere: 1,004 | of those with a qualifying figure: 0 (the file gives no amounts; 100 activities are marked equity)
+SOURCE | FMO IATI disclosure overview (comparable DFI), https://fmo.procurios.cloud/l/en/library/download/urn:uuid:ecd26d91-6909-4fea-8c15-42f229efa204/7001+disclosure+overview.xml | companies on it: 548 | already known: 146 | listed, F1 partner or on the master: 11 | not found anywhere: 391 | of those with a qualifying figure: 8
+SOURCE | PSG press releases on the FinancialContent wire archive, https://markets.financialcontent.com/stocks/news/publisher/psg (30 latest headlines), plus one WebSearch of Business Wire / psgequity.com news titles | companies on it: 36 | already known: 10 | listed, F1 partner or on the master: 2 | not found anywhere: 24 | of those with a qualifying figure: 1 (Uscreen, USD 150M investment from PSG, to confirm as equity; Core Sound Imaging USD 80M is a route B lead)
+SOURCE | Wikipedia, 3i, https://en.wikipedia.org/wiki/3i (3i.com refused, Cloudflare) | companies on it: 31 | already known: 8 | listed, F1 partner or on the master: 8 | not found anywhere: 15 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Bridgepoint Group, https://en.wikipedia.org/wiki/Bridgepoint_Group | companies on it: 24 | already known: 3 | listed, F1 partner or on the master: 13 | not found anywhere: 8 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, PAI Partners, https://en.wikipedia.org/wiki/PAI_Partners | companies on it: 35 | already known: 6 | listed, F1 partner or on the master: 17 | not found anywhere: 12 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Benchmark (venture capital firm), https://en.wikipedia.org/wiki/Benchmark_(venture_capital_firm) | companies on it: 17 | already known: 9 | listed, F1 partner or on the master: 5 | not found anywhere: 3 (Manus left out: close to master name Manus AI) | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Sapphire Ventures, https://en.wikipedia.org/wiki/Sapphire_Ventures | companies on it: 14 | already known: 7 | listed, F1 partner or on the master: 7 | not found anywhere: 0 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Atomico, https://en.wikipedia.org/wiki/Atomico | companies on it: 8 | already known: 3 | listed, F1 partner or on the master: 3 | not found anywhere: 2 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, IK Partners, https://en.wikipedia.org/wiki/IK_Partners | companies on it: 8 | already known: 5 | listed, F1 partner or on the master: 0 | not found anywhere: 3 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Khazanah Nasional, https://en.wikipedia.org/wiki/Khazanah_Nasional | companies on it: 15 | already known: 1 | listed, F1 partner or on the master: 12 | not found anywhere: 2 (Asia Capital Reinsurance kept once, as ACR Capital Reinsurance from 3i) | of those with a qualifying figure: 0
+SOURCE | Wikipedia, LeapFrog Investments, https://en.wikipedia.org/wiki/LeapFrog_Investments | companies on it: 3 | already known: 0 | listed, F1 partner or on the master: 3 | not found anywhere: 0 | of those with a qualifying figure: 0
+SOURCE | Wikipedia, Balderton Capital, https://en.wikipedia.org/wiki/Balderton_Capital | companies on it: 20 | already known: 11 | listed, F1 partner or on the master: 6 | not found anywhere: 3 | of those with a qualifying figure: 0
+
+TOTALS | 19 source lines | companies checked: 6,770 | not found anywhere: 5,091 | DISC rows: 4,721 after leaving out fund and vehicle names and merging 29 names that appeared at more than one DFI (other investors are added to 'investors' and 'why') | with a route A figure: 55 (54 equity of USD 100M+ from one DFI or PSG, 1 valuation); route B leads: 23.
+
+HOW TO READ THE DFI ROWS. The figure on an IFC, BII, IDB Invest, EBRD or FMO row is that one investor's commitment, not the company's total
+funding. Only equity counts toward route A funding: those rows say 'includes equity' and carry metric equity_funding; loan rows carry metric
+'none'. IFC equity may include purchases of existing shares (not new equity). Many DFI clients are listed banks and utilities in their home
+markets (check.py does not know every local exchange), project vehicles or companies sold or closed since: every row says 'listing status NOT
+checked'. Researchers should drop listed, closed and single-project companies before spending time on them. Sector was assigned by keyword
+from the name and the DFI's industry label: a guide only.
+
+SOURCES THAT WOULD NOT OPEN, AND WHAT WAS TRIED INSTEAD
+- EQT: eqtgroup.com/current-portfolio is 404 to curl; the WebFetch copies of /current-portfolio/ and /about/current-portfolio/divestments show
+  no names (script-loaded). The 2025 Annual and Sustainability Report PDF (cdn.sanity.io, linked from the EQT shareholders page) was read: it
+  gives totals (over 330 portfolio companies) but no list. A query to the site's content API was refused by this session's permission check and
+  was not tried again. EQT NOT COVERED.
+- Temasek: temasek.com.sg refused in the first wave and the Temasek Review sits on the same site; not tried (no workaround). The Wikipedia
+  article was already used by v16 and v21. Not repeated.
+- Khazanah: khazanah.com.my gave an empty 202 in the first wave (not retried); Wikipedia used (15 names, nearly all listed or known).
+- PSG: psgequity.com 403 in the first wave; the FinancialContent wire archive shows only the latest 30 headlines (no older pages found), so
+  PSG's older and exited holdings are still not covered.
+- Blackstone: the BXPE schedule groups holdings without names; BCRED (credit) was used for named companies. Ares: ARCC (credit) schedule.
+- Balderton, Atomico, Benchmark, Sapphire, IK, PAI, 3i, Bridgepoint: only the companies their Wikipedia articles name (a few dozen each at best).
+- Wikipedia had no page for Mayfield Fund, FSN Capital, Verdane, Speedinvest, Inovia Capital or PSG Equity under those titles (404); Thrive
+  Capital returned 429 (rate limit). Arch Venture Partners, Flagship Pioneering, Battery Ventures and Deerfield pages list no portfolio.
+- SEC: www.sec.gov refuses requests without a contact-style user agent; a generic client name was used (no personal details).
+COMPARABLE SOURCES NOT REACHED
+- DFC (US International Development Finance Corporation): 38 country IATI files on the registry (iati-reporting.s3.us-east-1.amazonaws.com),
+  not read in this run. Also on the registry and not checked: other DFIs that may publish (Proparco, DEG, Norfund, Swedfund, Finnfund, IFU, BIO
+  and OeEB had no dataset under those organisation names). ADB, AIIB: no IATI investee file found.
+- Other BDC schedules on EDGAR: Blackstone Secured Lending (BXSL, overlaps BCRED), Blue Owl, Golub, HPS, Apollo Debt Solutions, Oaktree, FS KKR,
+  Goldman Sachs BDC, Morgan Stanley Direct Lending, Sixth Street. Each lists several hundred sponsor-backed private companies.
+- Mutual fund N-PORT filings that name private holdings (Fidelity, T. Rowe Price, Baillie Gifford trusts): not read.
+- EQT, Temasek Review, GIC, Mubadala, ADQ, QIA, OurCrowd, Flagship, ARCH, Battery, Thrive, Sapphire full lists, Verdane, Speedinvest, FSN,
+  Bpifrance participations, British Business Bank Future Fund, PAI full portfolio: still not covered.
+
+WHAT THIS SWEEP KEPT FINDING THAT EARLIER STREAMS MISSED
+Development-finance clients in emerging markets: mid-sized banks, microfinance and leasing companies, agribusiness and food processors,
+cement, textile and packaging manufacturers, private hospitals and schools, independent power producers, ports and logistics groups in Latin
+America, Eastern Europe, Central Asia, the Caucasus, North Africa, Sub-Saharan Africa and South Asia. These companies are rarely in venture
+databases, rankings or Clay revenue searches, and most are family- or group-owned or held by regional private equity. Most are below the
+thresholds or listed locally, but the DFI files are a complete, dated register of who in those markets is large enough for an international
+lender, and IFC's equity amounts alone put 39 companies over USD 100M of equity. The SEC credit schedules added US and European
+sponsor-backed mid-market companies (software, healthcare services, business services) that portfolio pages of the sponsors did not show.
