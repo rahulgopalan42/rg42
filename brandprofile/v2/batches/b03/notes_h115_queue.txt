@@ -1,0 +1,43 @@
+h115_queue (queue researcher, 29 Nov 2026). INPUT in_h115.jsonl: 80 lines, all handled.
+Result: MAIN 49, WATCH 11, DUPS 20. WebSearch used: 4 of 6 (VECV FY26 results; Gokirmak Maden; Akdeniz Klas / Adali Otelcilik, which found nothing; Smart Business Technologies).
+check.py run on every name with its website (where known), without, without legal suffix and in English/short form.
+
+Method note: WebFetch returned 503/404/403 for most hosts in this session, so pages were read with curl (default declared user agent) and a text extract.
+Refused sites (403/429, recorded as final, not worked around): wr.no, pcconstruction.com, sukut.com, autoklass.ro, flanco.ro, lilly.rs, ark.no (429), vecv.in,
+sembcorp.com, ir.alti-global.com, steelradar.com, baycitiespaving.com. ICRA rationale pages show only the title (full report needs registration).
+Hosts not resolving through the proxy: icme.ro, sungarden.ro, eticos.com, azerpost.az, indeks.com.tr, most guessed Chinese domains, kielyfamily.com (error page).
+
+MAIN (route A unless noted):
+- Norway (Bronnoysund accounts via data.brreg.no; NOK at 0.095): Kverneland Bil (NOK 2,039m, loss-making), Mester Gronn, Wikborg Rein (group NOK 2,024m, partner-owned),
+  ARK Bokhandel, Beerenberg (2024 NOK 2,721m; 2025 period to Aug), Anlegg Ost Entreprenor (part of Eleda Group; Eleda ownership not confirmed), Linja (owned by Tafjord Kraft,
+  SFE, Tussa Kraft), Rostein (well-boats; Robris engine-room fire on homepage).
+- US contractors (ENR Top 400 2026 PDF opened and rows confirmed): Kiely Family of Cos., Blum Construction, Uprite Construction, PC Construction, Sukut Construction,
+  Bay Cities Paving & Grading, Gardner Builders, Executive Construction (HQ is Hillside, Ill. per ENR). Ownership and listing NOT confirmed on any page (sites refused,
+  wrong domains or JS-only): conf low.
+- US/Canada advisers (SEC ADV regulatory AUM from the lead's SEC roster, not reopened): Energy Income Partners, KCM Investment Advisors (site: USD 6.0bn, Sep 2025),
+  J.C. Flowers & Co (site: USD 18.4bn deployed, 41 staff), Thurston Springer, Veratis, Parallax Volatility (low), Foyston Gordon & Payne. All just over USD 5bn; low fit.
+- India: VE Commercial Vehicles (Volvo-Eicher JV; FY26 revenue Rs 27,076.6 cr, EBITDA Rs 2,562.6 cr; lead's ICRA figure replaced; conf high).
+- Romania (filed 2024 accounts on topfirme.com; RON->USD 0.2213 assumed, EUR/RON 4.97): Sun Garden Management (loss-making), Autoklass Center, ICME ECAB, Promat Comimpex,
+  Flanco Retail (loss-making). Lead's EUR figures were wrong for Sun Garden (lead 313.6m; filed RON 1,272.5m = EUR ~256m), ICME (lead 306.8m; ~EUR 275m) and Promat
+  (lead 306.4m; RON 913.1m = ~EUR 184m). Owners not found. ICME ECAB is an SA: whether its shares trade is not confirmed.
+- Colombia (Supersociedades 10,000 largest on datos.gov.co, re-queried): Eticos, Compania Colombiana Agroindustrial, Audifarma (in reorganisation, loss-making).
+- Brazil (ABRAS 2026 PDF opened): Silva e Barbosa, Sao Cristovao Investimentos (S.A.; listing not confirmed), Coop Cooperativa de Consumo. Trading names not found.
+- Serbia (Biznis.rs 99 largest table opened): Vimeksim, Lilly Drogerie, Smart Business Technologies. SBT FLAG: biznis.rs names Andrej Snigirev as 100% owner of
+  this 2022-founded firm with 1,806 staff; possible Russian link - put through the Russian-link fact check before any build.
+- China (ACFIC 2026 Top 500 private manufacturers and CADA top 100 dealer groups on cnpp.cn, rows confirmed): Zhejiang Tiansheng Holding, Guangxi Guigang Iron & Steel,
+  Jiangsu New Times Shipbuilding, Hubei Jinshenglan Metallurgy, Fujian Changyuan Textile, Haicheng Houying Trade Group, Shandong Shuncheng Auto, Runhua Group (joint-stock:
+  listing not confirmed), Hunan Lantian, Hunan Yongtong, Linyi Yitong. No company page opened for any (domains did not resolve): conf low, owners unknown.
+
+WATCH: Australian Rail Track Corporation, Australian Submarine Corporation (state-owned, no revenue on opened pages), ATMB, Aeroport de Bordeaux-Merignac, Aeroport de La
+Reunion, Aeroport de Montpellier (APE portfolio; no figure), Azerpoct (no page), D B Power and Hasham Traders (ICRA figures not readable; Hasham looks like a holding vehicle:
+OPBDIT 99.7% of income), Akdeniz Klas Turizm and Adali Otelcilik (TIM service-export figures confirmed, company not identified).
+
+DUPS: Roketsan (master), Uniteks (b03), Azerbaijan Airlines (b01), Medcem (b03), Summit Digitel (b03), Gokirmak Maden (export arm of Acacia Maden, delivered b03),
+Borusan Otomotiv (Borusan Holding on master), Makro Colombia (Makro South America on master), Hitachi Energy Turkey (master), Mercedes-Benz India (F1 partner),
+Louis Dreyfus Colombia (LDC delivered b02), Bosch Termoteknik and MSC Gemi Acenteligi (national entities), East End Advisors (AlTi Global), Sembcorp Green Infra (Sembcorp),
+Dalmia Cement (Bharat) (Dalmia Bharat, listed), Lodha Developers (listed BSE/NSE), Indeks Bilgisayar (listed BIST: INDES), Anhui Zhongding Holding and Sichuan Hebang
+Investment (holding parents of listed operating companies).
+
+No page (lead figure kept, marked unverified): Azerpoct, D B Power, Hasham Traders, Akdeniz Klas Turizm, Adali Otelcilik.
+signals_checked "yes" only for Anlegg Ost, Rostein, Energy Income Partners, VE Commercial Vehicles; "no" elsewhere (news pages refused, absent or not reached).
+Open: owners for most Norwegian, Romanian, Brazilian, Colombian and Chinese rows; ownership of the eight US contractors; SBT ownership check.
