@@ -1,0 +1,39 @@
+h124_queue - queue researcher, 29 Nov 2026. INPUT in_h124.jsonl: 69 lines, all worked.
+
+RESULT: MAIN 49 (all Route A), WATCH 10, DUPS 10. 49 + 10 + 10 = 69. Every line parses as JSON; no name repeats across the three files.
+
+check.py: all 69 input names (with website where given) NEW; extra runs without legal suffix, in English and in Chinese flagged East Hope Group (master),
+Hongwang Holding Group (b03), Tosyalı Demir Çelik (master), Baker Tilly International (b01). Thrivent (minority owner of Twin Bridge) is on the master: kept and marked.
+
+MAIN (49):
+- SEC advisers (9): Skye Global Management, Twin Bridge Capital Partners, Davidson Investment Advisors (D.A. Davidson ESOP), ProFund Advisors (ProFunds),
+  Bear Creek Asset Management, Leading Edge Investment Advisors, Legacy Advisors, Insigneo (site: USD 37bn AUM), Radcliffe Capital Management (site says ~USD 4.1bn).
+  AUM = SEC regulatory AUM (roster); Form ADV PDFs read for office, Item 5.A staff and Schedule A owners.
+- France: Défense Conseil International (EUR 230M 2023; since 2024 ADIT 66%, State 34%; fr.wikipedia; own site 404).
+- Romania (6): TH Trucks (DAF importer), Black Sea Suppliers, Flagas, Vimetco Extrusion, Autonom, Bardi Auto.
+- Brazil (8, ABRAS 2026 PDF opened): Vianense, Vanguarda, Bavaresco, Delta Max, Ayumi, Gomes Paixão, Luiz Tonin, Supernosso.
+- Colombia (3, Supersociedades dataset queried): Distribuidora Avícola (Distraves/Delichicks), Stecjkerl Aceros, Cablecol.
+- Balkans (3): Gigatron (signal: 100% sale to Bidigital/Big Bang agreed 4 Nov 2026, pending approval), Aluminij Industries (M.T. Abraham lease), Lager Posušje.
+- China ACFIC (10): Chengdu Jianguo Automobile Trading, Gansu Longchang Petrochemical, Manshi Group, Sichuan Fulin, Zhongchengtou Jiangong, Diangang Technology,
+  Techlex (Tieqilishi), Inner Mongolia Xinhe Resources, Inner Mongolia Boyuan, Inner Mongolia Liansheng New Energy Materials (lead romanisation "Liancheng" corrected to 联晟).
+- China CADA dealers (8) and CCFA (1): Waishi, Haocheng, Junwei, Jinhong, Yeqiao, Guobei, Chengda, Ganghong; Xianfeng Fruit (retail sales incl. franchise, not revenue).
+  All Chinese figures confirmed on the CNPP reproductions of the rankings; owners, brands and news not confirmed (conf low, signals_checked no).
+
+WATCH (10): Comercial de Alimentos Gilmar (USD 149.6M, below 150, no Route B support); Agropec Dionis (filed RON 117M = USD 26M; lead EUR 168m wrong);
+Oltina Impex (USD 109M, loss-making); Mandarax Trade (USD 160M 2023 but 0 staff, no 2024 accounts: trading vehicle?); state companies with no page or figure:
+DPDC (503), EdCIL (503), EESL (503; Wikipedia no revenue), FLOPEC (503), TRANSNAVE, ASTINAVE (no page) - listed under 'no page'.
+
+DUPS (10): master/delivered 3 (Dongfang Xiwang Baotou = East Hope; Fujian Hongwang = Hongwang Holding; Baker Tilly WM = Baker Tilly); same brand 1 (Tosyalı Metalürji ->
+Tosyalı Demir Çelik, master); not a separate company 1 (Altamar Partners North America: US entity of AltamarCAM, now part of Marsh McLennan, listed, Marsh an F1 partner;
+AltamarCAM itself could be reviewed); duplicate input 1 (Nova Ayumi = Ayumi); not a commercial prospect 4 (Die Autobahn, Dube TradePort, EFE Chile, Egypt Post).
+
+FIGURES AND KINDS
+- Romania: topfirme.com rows of filed accounts; RON converted at 4.97/EUR then EUR 1.10 (no fixed RON rate in the brief). Several lead EUR figures were too high
+  (TH Trucks EUR 171.8m vs ~EUR 143M; Black Sea ~EUR 147M; Oltina, Agropec). Flagas and Vimetco Extrusion qualify on FY2023 only (FY2024 USD 132M / 129M): flagged.
+- Colombia: COP not in the fixed-rate list; the lead's 0.000245 kept; Supersociedades prints trillions to 2 decimals.
+- BiH: BAM 1.95583 per EUR. Serbia: RSD ~117 per EUR (lead).
+- Lead sector for Distribuidora Avícola (fashion) corrected to Food & Beverage; CIIU 0145 per dataset.
+
+REFUSED / NOT REACHED: dadavidson.com 403; vimetco.com 403; groupedci.com/en 404; dpdc.gov.bd, eeslindia.org, edcilindia.co.in, flopec.com.ec, tosyali.com.tr,
+blackseasuppliers.ro 503; stecjkerl.com, aluminij.ba, lager.ba did not resolve (outside the session's network or nonexistent); sr.wikipedia Gigatron 404;
+flagas.ro placeholder. SEC ADV PDF fetched with curl default agent. WebSearch used 1 of 6 (Gigatron).
