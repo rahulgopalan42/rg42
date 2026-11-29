@@ -15,6 +15,13 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/tier_sort.py reports/F1-New-Brands-Research-Only.xlsx reports/F1-New-Brands-Research-Only.xlsx`, then `tools/vcons.py`,
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
+**Names the user asked about, 29 Nov 15:50 UTC**: "Would Atera, RH (Luxury Furniture), show up based on the parameters set".
+Atera: unlisted, total equity funding about USD 102M (Series A USD 25M, Series B USD 77M in July 2021 at about USD 500M), so it
+meets Route A on funding; it was in no register (a miss: Clay and the web streams did not find it; the Crunchbase funding search
+has not run). It is queued first: `batches/b03/in_h11.jsonl`, prompt `prompts/h11_queue.txt`, top of `pending.txt`. Add further
+names the user asks about to that file. RH (Restoration Hardware): shares trade on the NYSE, so it is excluded from the non-public
+list; it is on the public-company master of 15 Nov (tab 29).
+
 **Update, 29 Nov 15:10 UTC** (superseded by the paragraph above): the user asked for the brands on two of their sheets to be removed (CLAUDE.md, "Removal
 instruction"). The list is now 11,518 qualified brands (batch 1 698, batch 3 6,099, older sheet 4,721; High 11, Medium 769,
 Watchlist 8,902, Low 1,836; 212 green template rows), Verification Required 1,707. Sent as .xls and on the list page. The figures
