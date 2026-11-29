@@ -5,13 +5,23 @@ import glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 import build as B, batch2 as X2
 from register import norm
-batch = sys.argv[1]; per = int(sys.argv[2]); maxf = int(sys.argv[3]); start = int(sys.argv[4]) if len(sys.argv) > 4 else None
-PFX = sys.argv[5] if len(sys.argv) > 5 else 'q'          # 'f' for follow-up files of names discovered during the batch (in_fNN.jsonl, key fNN_queue)
+ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]      # flags (--tier0, --gap-regions) may sit anywhere
+batch = ARGS[0]; per = int(ARGS[1]); maxf = int(ARGS[2]); start = int(ARGS[3]) if len(ARGS) > 3 else None
+PFX = ARGS[4] if len(ARGS) > 4 else 'q'          # 'f' for follow-up files of names discovered during the batch (in_fNN.jsonl, key fNN_queue)
 TIER0 = '--tier0' in sys.argv                            # only names that already carry a figure at or above a threshold
+GAP = '--gap-regions' in sys.argv                        # only companies based in the regions the user named as under-covered (third instruction, 28 Nov)
+_G = ['japan', 'south korea', 'korea', 'india', 'indonesia', 'thailand', 'malaysia', 'vietnam', 'philippines', 'singapore', 'taiwan', 'hong kong', 'pakistan', 'bangladesh', 'sri lanka', 'nepal', 'cambodia', 'myanmar',
+      'saudi arabia', 'united arab emirates', 'uae', 'qatar', 'kuwait', 'bahrain', 'oman', 'jordan', 'lebanon', 'iraq', 'israel', 'egypt', 'turkey', 'türkiye', 'turkiye', 'morocco', 'algeria', 'tunisia', 'libya',
+      'nigeria', 'ghana', 'kenya', 'ethiopia', 'tanzania', 'uganda', 'south africa', 'angola', 'mozambique', 'zambia', 'zimbabwe', 'botswana', 'namibia', 'senegal', 'ivory coast', "côte d'ivoire", "cote d'ivoire",
+      'cameroon', 'dr congo', 'mauritius', 'rwanda', 'brazil', 'mexico', 'argentina', 'chile', 'colombia', 'peru', 'uruguay', 'paraguay', 'bolivia', 'ecuador', 'venezuela', 'panama', 'costa rica', 'guatemala',
+      'honduras', 'el salvador', 'nicaragua', 'dominican republic', 'puerto rico', 'jamaica', 'trinidad and tobago', 'kazakhstan', 'uzbekistan', 'azerbaijan', 'georgia', 'armenia']
+def in_gap(country):                                    # mainland China is left out here: its company sites refuse requests from this environment (see the k17 and k10 notes)
+    c = B.clean(country).lower().split(',')[-1].strip()
+    return c in _G
 D = B.load(batch); Q, W, I, tab = B.classify(D['recs']); X = B.classify.discovered
 R, raw = X2.register(D, Q, W, I, X, batch)
 bd = os.path.join(H, 'batches', batch); queued = set()
-for p in glob.glob(os.path.join(bd, 'in_[qf]*.jsonl')):
+for p in glob.glob(os.path.join(bd, 'in_[qfg]*.jsonl')):
     for d in B.read_jsonl(p): queued.add(norm(d['name']))
 disc = {}
 for d in D['disc']: disc.setdefault(norm(B.clean(d['name'])), d)
@@ -19,6 +29,7 @@ THR = {'revenue': 150, 'equity_funding': 100, 'valuation': 1000, 'aum': 5000, 'e
 rows = []
 for k, r in R.items():
     if r['stage'] != 'New: not yet researched' or norm(r['name']) in queued: continue
+    if GAP and not in_gap(r['country']): continue
     d = disc.get(k) or disc.get(norm(r['name'])) or {}; c = r.get('clay') or {}
     try: usd = float(d.get('usd_m')) if d.get('usd_m') not in (None, '') else None
     except Exception: usd = None
