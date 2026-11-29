@@ -1,0 +1,47 @@
+h02_queue - batch 3 queue researcher, 29 Nov 2026
+INPUT: v2/batches/b03/in_h02.jsonl (70 lines; Hurun Global Unicorn Index 2026 + Wikipedia unicorn list). WebSearch: 0 used (WebFetch only). No git.
+
+COUNTS
+- MAIN (h02_queue.jsonl): 35
+- WATCH (watch_h02_queue.jsonl): 4 (AI.Tech, Andromeda Robotics, Chunyu Doctor, ExPace)
+- DUPS (dups_h02_queue.jsonl): 6
+- Not researched: 25 (no page about the company could be opened; list below)
+Total accounted for: 70.
+
+DUPLICATE CHECK
+check.py run on every input name, on its English and Chinese parts separately, and again on the final names WITH websites and aliases.
+- ICON / Icon 3D: "ICON | iconbuild.com" = IN MASTER (as ICON (3D-printed construction)). I had written a MAIN record before the website check; it was removed and logged in DUPS.
+- Lingong Heavy Machinery (临工重机) = LGMG, IN MASTER.
+- Rongke Power (融科储能, input name "Bolong New Materials") = POSSIBLE Dalian Rongke Power, same company.
+- Envision Digital = POSSIBLE Envision Group (same brand; relationship not confirmed on a page because envision-digital.com did not resolve).
+- ADVASA = LISTED? Advasa Holdings; its own news URLs say advasa-holdings, so it was left out (still needs verifying).
+- Haining Jinko: an operating entity of listed JinkoSolar that trades under the Jinko brand.
+- Flags that were cleared: CircleCI vs Circle (Aston Martin partner; a different company), Scroll vs Scroll Corporation (Japan), GO Inc. vs GO (Etihad Atheeb), Forte vs Forter/Fortenova. All are different companies.
+
+QUALIFICATION
+Almost every MAIN record meets Route A on the Hurun 2026 valuation (valued as of 1 Jan 2026, published June 2026), kept as a "reported" fin entry. Where a page gave more, it was added: ICON's USD 200M Series D (in DUPS now), Redesign Health's "over USD 1.5bn raised", CircleCI's USD 315M (2021), CaptivateIQ's USD 164.6M, Thatgamecompany's USD 160M (2022), and Expace's ~USD 181M (2017).
+Hurun's valuations for some companies look stale or questionable. 1047 Games cut staff and wound down its live games in 2026. DreamSmart/Meizu suspended phone hardware in Feb 2026. Both stay in MAIN with distress recorded and low fit.
+- Chunyu Doctor is in WATCH: its only valuation is from 2016, and it was majority-sold to Guorui Life in Dec 2025.
+- ExPace is in WATCH on compliance grounds: CASIC was on the Nov 2020 US list of PLA-linked companies.
+- Sichuan Tengden (military UAVs, owned by provincial governments) stays in MAIN with a compliance flag. Fit is zero; consider removing it.
+- Andromeda: the only company found is Australia's Andromeda Robotics (USD 26M raised). It does not match Hurun's USD 1.5bn US "Andromeda", so it is in WATCH.
+- Input errors: Forte Labs is a blockchain-compliance firm, not Education. "AVIC (航天飞鸿)" is a CASC unit, not AVIC. "Bolong New Materials (融科储能)" is Rongke Power. "Xingbida Netlink (三一重卡)" was written as SANY Truck.
+
+SIGNALS
+signals_checked "yes" where a news, press or home page with dated items was opened: Thatgamecompany, CircleCI, Maropost (CMO Jason Ferrara hired Jan 2025), Redesign Health (ARC Global merger, Oct 2026), Mashgin (in 65% of pro stadiums per SBJ item), GO Inc., Movable Ink, CoinList, Shukun, ARIDGE, iKang, Zhuoyu (FAW took 35.8%, Sep 2025), DreamSmart, BioRay, Halara, CaptivateIQ, UII, SANY Truck.
+For the rest it is "no" (site blocked or held no news).
+No sports sponsorships were found on any page opened.
+
+PAGES / ACCESS PROBLEMS
+- Many Chinese company sites returned 503, 403, 419 or did not resolve: expace.cn, casicloud.com, rongkepower.com, westvac.com, hisunpharm.com, en.cngrgf.com.cn, volant-aero.com, tianyancha.com.
+- zh.wikipedia had no article for most of the targets.
+- Baidu Baike returned an empty page.
+- Hurun's detail page shows only the introduction, not the table, so Hurun's city and industry entries could not be checked against it.
+- Sites that were empty or blocked: blinkhealth.com (empty), cointracker.com (403), berachain.com (429), 1047games.com (503).
+
+NOT RESEARCHED (no page about the company opened; re-run with network access to Chinese sites or with a WebSearch allowance):
+AVIC/Aerospace Feihong (航天飞鸿); Spiche (国氢科技, SPIC hydrogen - parent SPIC confirmed state-owned but no page on the unit); Xinhua Semiconductor (鑫华半导体); Dongyue Future Hydrogen (东岳氢能 - parent Dongyue Group is listed per check.py); Lumin NX (昉擎科技); Vital Thin Film (先导电科 - parent Vital Materials page opened: 15,000-20,000 employees, 20 countries; parent itself is a candidate to check); YASC (长飞先进半导体 - parent YOFC listed HK/Shanghai); UNT-XianFeng (芯联先锋); Ybm (药帮忙/小药药 - site returned title only); Alcohol Hydrogen Technology (醇氢科技); CASI Cloud (航天云网); CNGR New Energy (中伟新能源); DCG (数传); Haier Energy (海尔新能源 - Haier Group itself not listed, affiliates are); Nextchip (合肥皖芯 - Nexchip is listed STAR/HKEX, link to 皖芯 not confirmed); Tianji Intelligent (天机智能); Volant (沃兰特航空); WestVac (威斯克生物); Fresh-SCM (鲜生活冷链); MW Dental (美维口腔医疗); Beiqing Clean Energy (北清智慧); BioMap (百图生科 - site returned name only); Blink Health; CoinTracker; Guoke Quantum (国科量子).
+
+DATA CAUTIONS
+- Website domains are as opened. Zhuoyu website left blank. DreamSmart's meizu.com was not opened and is assumed from the brand.
+- Records give HQ city only where a page states or clearly implies it. GO Inc. HQ is left blank.

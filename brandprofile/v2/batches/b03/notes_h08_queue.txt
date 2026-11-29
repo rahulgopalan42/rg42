@@ -1,0 +1,24 @@
+h08_queue (queue mode) - 29 Nov 2026. INPUT in_h08.jsonl: 50 lines, all processed.
+check.py run on every name with website, without website, without legal suffix and in English/short/alias forms (incl. portfolio brands). All NEW except LISTED? hits for Aurea (French Aurea SA, a different company) and Gesco (German Gesco SE, a different company); The Body Shop (Aurea portfolio) IN MASTER; Diptyque (Manzanita portfolio) ALREADY DELIVERED b01 - noted in records.
+WebSearch: 0 used (limit 0). WebFetch only.
+
+RESULTS: MAIN 40, WATCH 1, DUPS 4, not researched 5.
+
+MAIN (40):
+- Automotive/logistics/engineering: ZF Foxconn Chassis Modules (low conf: zf.com 403, no other page; figure from Berylls via audit), COSCO Shipping Logistics & Supply Chain, ILF Consulting Engineers (Route C), FS Engineering (ex Italferr; rebrand Feb 2026), Central South Architectural Design Institute (Route C, low conf).
+- Beauty: Guthy-Renker, Naterra International, AS Beauty, Luxury Brand Partners, Manzanita Capital (main brand Diptyque already delivered), Aurea Group (main asset The Body Shop is IN MASTER). Revenue = WWD 2025 Top 100 figures from audit input (the HWP attachment could not be read).
+- Chinese state groups (Fortune Global 500 2026, "Private" = unlisted, "Government owned 50% or more"): Shandong Energy, China Poly, Shaanxi Coal & Chemical, Zhejiang Communications Investment, Guangzhou Industrial Investment, Jinneng Holding, Guangdong Guangxin, Hangzhou Industrial Investment, Guangzhou Municipal Construction, Shudao Investment, China Electronics, Hunan Steel Group, Guangzhou Pharmaceutical Holdings, Guangxi Investment. Several own sites returned 503/403; Fortune company pages used instead (signals_checked "no" where no news page opened). All have listed subsidiaries; the groups themselves do not trade. Fit is low for nearly all.
+- Co-operatives/mutuals (World Cooperative Monitor 2025, FY2023 turnover): ACA, Zenrosai, RWA, RWZ (now RWZ AG; confirm shares do not trade; in strategic realignment), LBM Advantage, Selectour, JCCU, Agtegra, AEGIS, NMBS, Primeo Energie (CHF 1.87bn 2025), Associated Food Stores, Federated Mutual, Für Sie eG, Gesco (Amadori site footer names GESCO Società Cooperativa Agricola; relationship to Amadori unconfirmed; gesco.it is an unrelated Genoa security firm).
+
+WATCH (1): Mamelodi Sundowns (football club, Motsepe-owned; rights holder, no financial route).
+
+DUPS (4): Collins Property Group (listed JSE, ex-Tradehold), Befra (= Betterware de Mexico, Nasdaq BWMX), Colliers Engineering & Design (part of Colliers, trades under parent brand), Intertek-PSI (part of Intertek, section of intertek.com).
+
+NOT RESEARCHED (5):
+- Joy Group (China): could not identify the company; joygroup.com is a parked domain; WWD attachment is HWP binary.
+- CISPDR / Changjiang Design Group (cjwsjy.com.cn) and Tongji Architectural Design (tjad.cn): 503 on both http and https.
+- Sperwer (Netherlands): sperwer.nl 503; no Wikipedia article found (en page is a UAV).
+- FJCC (Japan): name could not be resolved to a company without search.
+
+Gaps: no HQ city/employees for many US beauty and co-op records; Chinese group ownership taken from Fortune "Government owned 50% or more" and site wording; no marketing heads identified. Rate-limited domain safety checks hit briefly (shudaojt, cec), later retried.
+Scratch files in scratch_h08/ (names list, writer helpers, record sources).

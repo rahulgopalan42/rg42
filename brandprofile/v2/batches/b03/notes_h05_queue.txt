@@ -1,0 +1,23 @@
+h05_queue (queue mode, batch 3) - 29 Nov 2026
+INPUT: in_h05.jsonl, 50 lines (6 US/Canada from Forbes 2024 largest private companies / Globe and Mail; 44 Ecuador from the Supercias ranking_2025.xlsx).
+check.py run on every name with and without website, without legal suffix, and on brand/trading names, plus parents (Profand, Favorita Fruit, Intercorp, Grupo de Narvaez, FEMSA, Cargill, Primax, Beon, Maker's Pride).
+
+RESEARCHED -> MAIN (29): Fusion Worldwide, TMS International, Bozzuto's, Red Chamber Group, Transportation Insight (Beon), ArcelorMittal Dofasco,
+DIFARE, Songa, TIA, Farmaenlace, Farcomed (Fybeca/Corporacion GPF, FEMSA), Gerardo Ortiz e Hijos, Leterago, Expalsa, Agripac, Produmar (Profand),
+Kywi, Adelca, Reybanpac (Favorita Fruit), Exportquilsa, Quifatex (Intercorp), Vepamil, Megadatos (Netlife), Almacenes De Prati, Masgas, Tecopesca,
+Ecuaquimica, Saludsa, Tesalia Springs (Tesalia CBC).
+- US Forbes figures are Forbes estimates: recorded kind "estimated", Route C (estimate + employees). Ecuador Supercias figures are regulator-filed sales: kind "reported", Route A.
+- Dofasco: only revenue is FY2014 (flagged old); site and ArcelorMittal newsroom 403; conf low.
+WATCH: 0.
+LEFT OUT -> DUPS (4): PRONACA (IN MASTER); Hearthside Food Solutions (domain redirects to Maker's Pride, IN MASTER);
+Atimasa (appears to operate Primax Ecuador stations; Primax IN MASTER - inferred from privacy-policy link); Inbalnor (appears to be Cargill's feed unit; Cargill IN MASTER - inferred).
+
+NOT RESEARCHED (17, no page about the company could be opened: 503, DNS failure, maintenance or placeholder pages; Wikipedia API rate-limited):
+Industrial Pesquera Santa Priscila (503 on 4 tries), Tiendas Tuti (500/placeholder), Petroleos y Servicios PYS (DNS), Omarsa (maintenance page),
+GISIS (503), Petrolrios (DNS), Eco-Kakao (DNS), Empresa Electrica Quito (503; probably a public utility -> likely "not a commercial prospect", unverified),
+Naturisa (503), Proecuakao (503), Limbomar (DNS), INT Food Services Corp (site suspended; kfc.com.ec 403), Alimentsa (DNS), Aekia (domain for sale; kia.com/ec does not name distributor),
+Distribuidora Importadora Dipor (DNS), Distrivehic (DNS), Salica del Ecuador (salica.es does not confirm the link).
+
+SIGNALS: news pages read where one existed (signals_checked yes for 15). Few dated qualifying signals found; only De Prati (2025 Santo Domingo store). Most Ecuador sites have no dated news.
+GAPS: ownership unstated for most Ecuador firms; Fusion Worldwide blocks crawlers; Beon owner not stated; Forbes figures estimates.
+Pages used: Forbes company pages, company sites, es/en Wikipedia (De Prati, Almacenes Tia, Dofasco), corporaciongpf.com, primax.com/ec, gobeon.com.
