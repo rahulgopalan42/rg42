@@ -1,0 +1,44 @@
+h52_queue (queue researcher, 29 Nov 2026). INPUT in_h52.jsonl: 80 lines, all handled.
+Result: MAIN 24 (Route A 18, Route C 6), WATCH 46, DUPS 10. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN
+Route A: Syre, Vitestro, Wunder Mobility, Vic.ai, Voyager Labs (tech.eu rounds, EUR 91-92M = USD 100-101M at fixed 1.10, i.e. on the line;
+Wunder and Voyager rest on tech.eu only, marked unverified), Ambience Healthcare, Chainguard, Collective Health, EarnIn, HistoSonics,
+VNLIFE, Glydways (funding); Korea Investment & Securities (operating profit as EBITDA lower bound; subsidiary of listed KIH);
+Houston Methodist (Form 990 revenue USD 3.6bn, not-for-profit, kept like IU Health in earlier batches); Kimbo (revenue EUR 208M);
+HYLO / URSAPHARM (substantial paid sponsorship: FC Bayern Gold Partner, SV Elversberg main sponsor, FIS Ski Jumping presenting partner);
+Daya Technology Group (ACFIC revenue + zh.wikipedia confirms it holds 46.44% of listed Dare Power Dekor).
+Route C: Greenlight, Jupiter Power, Kiavi (subsidiary of listed Figure), BFL Group, KlokGroep, ITM (co-operative), Kicaldo.
+Several Route A figures for Ambience, Chainguard, HistoSonics and VNLIFE come from WebSearch result summaries of press pages that
+refused automated requests (403); this is said in exception_note.
+
+WATCH (46)
+- 21 ACFIC 2025 Top 500 Chinese private groups (revenue RMB 31.6-44.7bn, all well above the threshold) under 'no page': every company
+  site guessed failed (DNS or 503) and zh.wikipedia has no article; ownership/listing unconfirmed beyond the ACFIC list. Most are
+  有限公司 (cannot themselves have listed shares). Flags: Shandong Nenglian may be NewLink (ALREADY DELIVERED older as Newlink);
+  Jiangsu Wanbang Jinzhixing may be StarCharge's parent (Star Charge IN MASTER); Mesda (美欣达) is the former name of listed Wangneng
+  Environment; Handan Zhengda Pipe is a 股份有限公司 (check listing); Hebei Xinwu'an Hongrong and Xinwu'an Xinhui (rank 356) are one group.
+- 15 football-shirt minor sponsors under 'no page' (sponsorship confirmed on the league page for 12 of them): Hattrick, HH Sports, iz
+  (league page links it to Alinma Bank; if it is an Alinma product it is part of a listed bank), Healthy Home, Hi-Turf Solution,
+  Kekova Garden Village, Juice Time, J.Bervas Automobiles, Kia Groupe Saint-Clair, Humana Saúde (not US Humana), Industrias Santa Maria,
+  Intermac Assistance, ITS Brasil, KSK Consórcio, Kodilar Alimentos.
+- Pages opened, no route: OpenOcean (EUR 92M 'Other' row, no investors, not shown to be equity), Landing, Evergreen Residential,
+  Grand Peaks (AUM USD 3bn < 5bn), Jacobs Elektro Groep, Hebron, Keuka, Hospital Country 2000.
+- ARO Drilling: 'no page' (site renders only 'Loading'; Valaris and Wikipedia pages 404).
+
+LEFT OUT (DUPS 10)
+Listed: Zorlu Energy Group (Borsa Istanbul; parent Zorlu Holding on master), Colbún (Santiago), Freenome (Nasdaq FRNM since Jul 2026).
+Not separate / holding: Baoye Construction (sub of HKEX 2355 Baoye Group), HDI Sigorta (100% HDI International / Talanx),
+Suzhou Gold Mantis Enterprise Group (holder of listed Gold Mantis 002081), Fujian Baihong (provisional: operating co. of HKEX 2299).
+Merged/sold: AnchorFree (now Point Wild, IN MASTER), Encino Energy (Encino Acquisition Partners sold to EOG, Aug 2025).
+Already delivered: CaratLane.
+
+CHECK.PY NOTE: a re-run of check.py at the end (after register.json.gz changed during this run) answers ALREADY DELIVERED for
+17 input names under 'older' (the older-sheet set: VNLIFE, Ambience, ARO, Chainguard, Collective Health, EarnIn, Evergreen,
+Freenome, Glydways, Greenlight, HistoSonics, Jupiter Power, Kiavi, Korea Investment & Securities, Landing; Grand Peaks POSSIBLE
+as Grand Peaks Properties; BFL as Brands for Less) and under 'b03' for six names that are my own records in this file. At the start
+of the run the same names answered NEW. Records were kept; the build's dedupe should decide.
+
+NO PAGE / HOSTS: vnlife.vn 503, vnpay.vn 404, arodrilling.com loading-only, humanasaude.com.br 403, kodilar.com.br 403,
+ksk.com.br 503, daya.com.cn / richu.com.cn / guoqiang.com.cn / aodegroup.com 503, many guessed domains do not resolve.
+Wikipedia mostly worked (some 404s for missing articles).

@@ -1,0 +1,19 @@
+h54_queue NOTES (29 Nov 2026). INPUT in_h54.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (28): Safeguard Global (C), CAPTRUST (A, AUM by ranking), Ringnes AS (A), Elenger Grupp AS (A), Xplor Technologies (C), Greenway Health (C), Uphold (C), Momentive Software (C), Tiger Analytics (A, revenue estimate), Keystone Bank (C, state-owned), Edmentum (C), Altuna y Uria (A), Elix Polymers (A), Grupa PSB Handel (A), Stredoslovenska energetika (A), Rodi Motor Services [input "Rodi Metro"] (A), BDX Foretagen (A), Jem & Fix (A), Qstar (A, DCC plc subsidiary), HOFOR (A, municipal), Tjellesen Max Jenne (A), Sobro (A), Quimica del Nalon (A), Mollo Noleggio [input "Mollo S.r.l."] (A), Prima Power (C), PrimeSource Building Products (C), Premier Sales Pakistan (C), Tuko Logistics (A, low confidence).
+WATCH (12): Shopline, Primex (Clay row only); no page: Spedition UMB, Bebinter, Health Diagnostic, Ecocarburantes Espanoles, Construcciones ACR, GGT CZ, Sopharma Trading, Precision Resource, Premium Restaurants of America, Private Equity Insights.
+
+LEFT OUT (DUPS 40)
+- already delivered / master / F1 partner: HEP-Proizvodnja (HEP), Loxam Alquiler, Nouryon Pulp (F1 partner), Plodine, MND, Zitro Factory, De Heus Poland, Color Group (Color Line), Porsche CZ and Porsche Romania (Porsche Holding), Power Partners (ERMCO), TOK Turun Osuuskauppa (S Group, membership not confirmed on a page), Habi (older delivered set; researched before the match appeared), Dagrofa Foodservice (Dagrofa researched in h17_queue).
+- listed: Hrvatski Telekom (Zagreb), GAM Espana (BME, per f10_queue), Auto Partner (WSE), Norconsult Norge.
+- not a separate company: Samsung Poland Mfg, Jungheinrich Espana, GE Vernova Hungary, Amazon Fulfillment Poland, Agilent Spain, E.ON Energiamegoldasok, IMCD Espana, Eramet Norway, Orkla Foods Sverige, International N&H Denmark (IFF), Purac Bioquimica (Corbion), Veidekke Entreprenad, Mapfre Asistencia, Toyota Auto Finland, PSM (now Hanwha Power), BAT Romania Trading (the "(unparsed name)" row: Coface rank 345, identified from scratch_k04/coface.txt).
+- not a commercial prospect: CORES, SIEPSE, NRK, PREA Africa Safari Adventures; not identifiable: Clay rows "Privada" and "privat".
+
+NO PAGE (WATCH with lead figure marked unverified): Spedition UMB (umb.ro does not resolve), Bebinter (503 / no DNS), Health Diagnostic (503), Construcciones ACR (503), Ecocarburantes (Vertex pages silent), GGT CZ (domain redirects to a travel site; one search found nothing), Sopharma Trading (403/503; own listing unconfirmed), Premium Restaurants of America (no DNS), Private Equity Insights (403). Several Spanish and Finnish sites returned 503 in this session (tuko.fi, bebinter.com, healthdiagnostic.es, grupoacr.com, sopharma.bg); a later run may reach them.
+
+CAVEATS
+- check.py's ALREADY DELIVERED b03 list is rebuilt from batch files while agents run: on a second check it matched many of my own records (Safeguard Global, CAPTRUST, Ringnes, Elenger, Xplor, Greenway, Uphold, Momentive, Tiger Analytics). I checked other researchers' files: none of these was in another MAIN/WATCH file, except Dagrofa (h17_queue), which I moved to DUPS.
+- Many records qualify only through Clay brackets plus one company-page indicator (Route C); each says "unverified" in exception_note. Owners not found for Xplor, Greenway, Edmentum, PrimeSource, Prima Power (single shareholder), Rodi, Mollo, Altuna y Uria, Elix, Grupa PSB.
+- Sobro's 14 portfolio companies (Tengbom, Truesec, Elastx, Road Rental, Shapeline, vchain and others) were not run through check.py or written to DISC; they are candidates for a sweep.
+- WebSearch used: 6 of 6 (Tiger Analytics, Momentive owner, Habi funding, Sopharma Trading, GGT CZ, Tuko).

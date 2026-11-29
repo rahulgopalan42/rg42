@@ -1,0 +1,49 @@
+h57_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h57.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 15 (Route A 14, Route C 1), WATCH 20, DUPS 46. 81 records: Satguru Travel Israel is in DUPS (branch) and the
+Satguru Travel group is in WATCH. Every line parses as JSON; no name appears twice.
+check.py run on every name with and without website, and on short, English, parent and trading names (SAMI full name, Grupo Reina,
+IPL Schoeller, Canbrew, Mercadona, Binter, Norfa, Saltoki, REWE, NorgesGruppen, PHOENIX, EY, DB Schenker, Sapphire, Shapoorji, etc.).
+WebSearch used 6 of 6 (Canarias Airlines, Compañía Cervecera de Canarias, Tehnostrade, Mercata VT, SAMI, Saudi Oger).
+
+MAIN: Postres y Dulces Reina (Grupo Reina), Saracakis Group, Arpada, TECSA, Compañía Cervecera de Canarias, Tehnostrade, Mercata VT,
+MG grupė, Caiano, M.J. Eriksson, Serioplast, IPL Schoeller (lead was Schoeller Allibert; merged with IPL in 2025, USD 1.4bn 2024),
+Sensum Grupa, Logifruit, Shenzhen Fluent Sports Technology (Route C).
+
+LEFT OUT (DUPS 46)
+- On the master or already delivered: SAMI (master as Saudi Arabian Military Industries: check.py said NEW on "SAMI" alone), Sammontana,
+  SSEM, BCG Nordic, ZF Slovakia, Servier Maroc/Thailand, Keolis Sverige, PHOENIX Slovakia, BILLA (REWE), NG Meny Øst (NorgesGruppen),
+  SGV & Co (EY), Coop Syd (Coop Sverige b02), Saltoki Logistica Getafe, Norfos Mažmena (Norfa), Royal Greenland, Schenker AS,
+  SP E&C (Shapoorji Pallonji b02), Canarias Airlines (Binter b03), Sapphire Finishing Mills (Sapphire Group b03, by name).
+- F1 partner: Santander Chile, Santander Consumer Perú, Pirelli Tyres Romania.
+- National entities / plants of listed multinationals: Saint-Gobain DK, Mondi Świecie, Sangfor USA, Alstom Rail Sweden, Alstom Konstal,
+  Kia Polska, Dolby International AB, Savills Korea, Continental Automotive Products, Prosegur Efectivo España, Schindler Vietnam,
+  Ball Fosie, HELLA Romania, Smurfit Westrock Piteå, Bunge Zrt, Davibank (ex Scotiabank Colpatria, Davivienda network),
+  Saudi German Hospital Egypt, Satguru Travel Israel.
+- Listed: Aspo Oyj (Oyj, Nasdaq Helsinki; not re-checked on a page).
+- Closed: Saudi Oger (2017), ScanCom International (in liquidation, Sept 2026).
+- Not a commercial prospect: Gureak (non-profit social-economy group, public and foundation owners).
+- No operating business shown: SBK Holding.
+
+CORRECTIONS TO LEADS
+- Caiano AS is not a car dealer: Eidesvik family shipping, fisheries, hotels and real estate group.
+- Schoeller Allibert redirects to IPL Schoeller (Dublin); record written under the new name.
+- Canarias Airlines = Canair, Binter subsidiary. Compañía Cervecera de Canarias is controlled by AB InBev via Canbrew (with Diageo);
+  sources disagree on the split (71% Canbrew vs 51/20/29): beer category conflict with Heineken noted.
+- Tehnostrade (Bacău, Dorinel Umbrărescu): sister firms Spedition UMB and SA&PE Construct have the same owner; decide whether one group prospect.
+- SGS Technologie is a small Jacksonville IT firm: the Clay USD 500M-1B bracket looks wrong.
+- Logifruit: site links a "Mercadona - Logifruit merger" notice (404); Mercadona is on the master, so it may be a master subsidiary (kept and marked).
+- Seojin System: revenue KRW 1.07tn 2025 on its own IR page, but the site has investor disclosure pages, so it is probably listed (KOSDAQ):
+  put in WATCH, confirm on KRX/DART and move to DUPS if listed.
+- Samudera Indonesia: probably listed in Indonesia; no page opened (403); WATCH, confirm before delivery.
+
+WEAK EVIDENCE: Compañía Cervecera de Canarias ownership from search summaries only; Mercata VT, TECSA, Logifruit, Sensum owners not found;
+Shenzhen Fluent on Route C from its own site only; elEconomista / Coface / largestcompanies figures carry no year in the lead.
+
+NO PAGE (lead figure kept, marked unverified, WATCH): Samudera Indonesia (403), SB Furniture Group (404/503), Shadow International (does
+not resolve), Leche de Galicia (no site found), AZ Comercio Internacional Bienes de Equipo (no site found), Marlex People ETT (503).
+Hosts that did not resolve: www.reina.es, www.lechedegalicia.es/.com, www.shadow-int.com, www.azcomercio.com.
+
+WATCH on Clay bracket only (pages opened, no independent figure): SANS Institute, SAPAC, Schauenburg International, Serafin
+Unternehmensgruppe, SEH, SeneGence, SERHANT., Setraco Nigeria, SGS Technologies, Sheikhani Group, Shelter Group, Seda Packaging,
+Satguru Travel group (78 countries, 133 branches: one network fact, no revenue).

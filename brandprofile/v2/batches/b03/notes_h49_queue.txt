@@ -1,0 +1,53 @@
+h49_queue notes (29 Nov 2026). INPUT in_h49.jsonl: 80 lines, all handled.
+Result: MAIN 50, WATCH 23, DUPS 7 (80 total, no repeats; every line parses as JSON).
+WebSearch used: 5 of 6 (EO Charging, PortSwigger, Acería de Álava, Aeronova/Swiftair, Cubic Telecom).
+
+check.py: run on every name with website and without, plus suffix-less / trading / English forms and parent names.
+- Structure Tone = STO Building Group, IN MASTER -> DUPS.
+- Guangzhou Industry Investment Holding Group (广州产业投资控股, CEC rank 372) is NOT the delivered Guangzhou Industrial
+  Investment Holdings (广州工业投资控股, rank 97 on the same list): kept as a separate company.
+- Coral Cerveja (Madeira beer) is not the delivered Coral (UK bookmaker): kept.
+- Gor Factory is the Roly/Stamina promotional-textile wholesaler (Fortuna, Murcia), not Primor: kept.
+- Swiftair vs master "Swift", Unlimitd vs "Unlimit", Carnegie Investment Counsel vs DNB Carnegie, Northsea vs "North": different companies.
+- Cubic Telecom: parent group SoftBank Group is a current F1 partner (check.py); kept and marked in category_conflict.
+
+LEFT OUT (DUPS): Structure Tone (master); Burrows Motor Company (renamed Vertu Motors (TMC) Ltd 29 Nov 2024, part of listed Vertu);
+Aeronova (legal entity of Air Europa Express, part of Air Europa, delivered b02); Aceria De Alava (Tubacex steel mill, listed parent);
+Malin (listed per ISIF); Kilkenny Cheese (single-plant JV of Royal A-ware and Tirlán); Niche Living (single shared-living project of Bartra).
+
+FUNDING LEADS (tech.eu funding database) - figures re-examined round by round:
+- Qualify (equity): Proximie (USD 38M + 80M), IDnow (EUR 9.6M + 37M + 60M; EIB EUR 15M debt excluded), Connex One (GBP 93M, one round),
+  PortSwigger (USD 112M Brighton Park 2024, press confirmed), Min Doktor (7 rounds ~EUR 109M, database only, unverified),
+  Northsea Therapeutics (EUR 36M + 71M, database only, unverified), What3words (~EUR 112M of which EUR 80M is a media-for-equity deal; flagged).
+- Do NOT qualify, to WATCH: Carbon Equity (EUR 100M was a fund raise, company equity ~EUR 9M); Alps Blockchain (EUR 105M is debt);
+  Unlimitd (EUR 100M is lending capacity); EO Charging (USD 80M equity confirmed, 2025 GBP 25M recap is mainly HSBC debt; restructuring).
+UK DEALERS (Car Dealer Top 100 figures; the list table did not render, figures are the lead's from filed accounts): ownership confirmed on
+  Companies House PSC pages for Brayleys (AWR Holdings UK), Central Garage Uppingham (Hamblin trust), Wessex (VT Holdings, Japan),
+  Wilsons (Wilson family), Tom Hartley Jnr (owner 75%+), Sandown Motors (Sandown Motor Holdings since Mar 2025), Worcester Carsales
+  (Grieveson trust), Foray (Foray 2025 Ltd since Nov 2025). Riverside: company page only (PSC not opened). W.R. Davies: own site (family).
+RIAs: all seven rows confirmed in the FA 2025 RIA ranking PDF (total assets incl. non-discretionary, just above USD 5B). Grimes site states
+  USD 7B discretionary (Jul 2026). Confluence pays the Pittsburgh Steelers for branding rights.
+SPAIN: elEconomista sales (registry-based) used as reported; Gor Factory confirmed on its elEconomista company page (EUR 307,078,772).
+  Swiftair: Antin Infrastructure Partners took a majority (Oct 2025).
+CHINA: revenue rows confirmed on the sina CEC 2025 Top 500 and ACFIC 2025 private Top 500 pages; ownership of the nine CEC groups is
+  not stated on any opened page ("requires verification"); Sanhe Hopefull and Ordos are private (ACFIC list). Company sites not opened.
+  Nanchang lead name differs: the list entry is 南昌市政公用集团有限公司.
+IRELAND (ISIF portfolio): most ISIF items are loans with no amounts, so they are not equity or state ownership. Only Cubic Telecom qualified
+  (SoftBank Corp bought 51% for ~EUR 473M in Dec 2023, valuing it at over EUR 900M; ~USD 100M venture funding). Emerald Airlines,
+  Finance Ireland, Green Isle Foods, Panelto Foods, Port of Cork, Nautilus Data Technologies, Shamrock Renewable Products -> WATCH.
+SPONSORSHIP LEADS: MAIN where the deal is a main/front shirt or NBA patch deal with a page (Yale New Haven Health - Connecticut Sun front of
+  jersey; Zenni Optical - Bulls patch and several official-eyewear deals; De Goudse - Sparta main sponsor). Sleeve/shorts/back deals
+  with no scale evidence -> WATCH (Yoggies, CREST México, Del Rio, Direct for Travel & Tourism, Crypto Fund Trader, DEXTools).
+  Dr Tooth Clinics (front-of-shirt Al-Taawoun, shared) -> WATCH: no website or scale found. Crypto Fund Trader: site says not licensed
+  in Switzerland and demo-only (compliance flag).
+OTHER: Tide AS is the Norwegian bus operator (tide.no, 5,500 staff, 2,100 buses), not the UK fintech the lead's website/description named.
+  NCP: administration Mar 2026, rescued by Martin Property Group Oct 2026 (distress recorded). Stord: USD 31M + 90M rounds, USD 1.3B
+  valuation; the Series F / USD 3B claim in the Clay description not confirmed. Sumeru Inc: Clay bracket only, 258 staff -> WATCH.
+
+NO PAGE (written to WATCH with the lead marked unverified): Panelto Foods (domain parked), D'Or et de Platine (503), DF Industrie (503),
+  DEXTools (no text / 404), Yoggies (503), CREST México and Del Rio (company not identified), Direct for Travel & Tourism and
+  Dr Tooth Clinics (no website found). Grupo Leche Rio (503) and Top Recambios (no text) went to MAIN on the elEconomista figure, low conf.
+  Sites that refused but had alternatives: Northsea (403), YNHHS (403), Cubic3 (403), Swiftair (503), Connex One (503), Brayleys (503),
+  Foray (403), Sandown (503), Kovack Advisors (503), aeronova.com (host not allowed in this session's network).
+
+signals_checked = yes for 18 MAIN/WATCH records where a news or press page opened; "no" elsewhere.

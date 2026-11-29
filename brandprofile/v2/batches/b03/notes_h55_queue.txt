@@ -1,0 +1,50 @@
+h55_queue - queue researcher, 29 Nov 2026. INPUT v2/batches/b03/in_h55.jsonl: 80 lines, all handled.
+
+Counts: MAIN 29, WATCH 15, DUPS 36 (80 total).
+Each name went through check.py with and without its website, without its legal suffix, in its English or brand form, and under its parent's name.
+
+MAIN by route:
+- Route A, revenue from rankings of reported accounts (elEconomista, Coface CEE Top 500 2025, largestcompanies.com) or the company's own page:
+  Unidad Editorial, Geoplin, Quesos El Pastor, Framo, Quirante Fruits, Viajes para ti, Lujatalo, Windar Offshore, Nelt, Stavebniny DEK,
+  Finnlines, Laerdal Medical, Prym (about EUR 350M on its own site), Tavil, IKI, Josel, Grupo Llusar Torres, RAD Bynet Group (group income USD 1.2bn on bynet.co.il).
+- Route C, two or more scale indicators; the Clay revenue bracket is kept only as an unverified estimate:
+  Prodapt, Progen, Prudential BSN Takaful, Paramount Enterprise International, Redco International, QBEC, Qcon, RDO Equipment, r-pac,
+  Putra Perkasa Abadi, Saptaindra Sejati.
+- Low confidence: Quirante Fruits, Josel and Grupo Llusar Torres. Only the elEconomista ranking row was found: quirante.com is a parked domain,
+  josel.es returned 503 and llusartorres.com did not resolve. Saptaindra Sejati's volume data is from 2017.
+- Kept and marked because the parent is on the master (open question with the user): Finnlines (parent Grimaldi Group) and IKI (parent REWE Group).
+  RC Al Mana (sister companies of the Almana group) is in WATCH.
+
+WATCH (no figure except a Clay bracket, or no page):
+Radha TMT, PWAN Group, PT Aplus Pacific (its site carries injected spam posts), RC Al Mana, BCA Digital, Puy du Fou España (the prospect may be the
+Puy du Fou group, which check.py shows as NEW), Rehoboth Recruiters.
+No page: Q Yatırım Holding (503), QD-SBG Construction (503), Qatar Building Company (domain does not resolve), Quality Bean Morocco (503),
+PunditSpace (does not resolve), Pure Moderation (does not resolve; a brand of Gear Inc), Queen Consolidated Norge and Rand Enterprises Energy
+(no website; Clay description is only "Hi").
+
+DUPS:
+- Already known: Progreso (alias of Cementos Progreso), Prolec Energy (Prolec GE), Uno-X Mobility Danmark, Transgourmet Polska, Horse Romania,
+  Sonae Arauco España, Red Rooster (Craveable Brands), Lawson Indonesia, Swedavia ("Swedavia | swedavia.com" answers ALREADY DELIVERED: older;
+  the record was moved out of MAIN).
+- In the master, or an entity of a master company: PSA Singapore, SK On Hungary, Lidl Srbija, Zentiva, Qliktech (Qlik), NG Kiwi Innland
+  (NorgesGruppen), Solaris Bus & Coach, Osuuskauppa Peeässä (S Group), PT WKS Asia Pulp & Paper (APP Group), Pulp n Paper Industry (rge.com =
+  Royal Golden Eagle), Aceros para la Construcción (Celsa Group).
+- F1 partner: PwC Careers Africa, PwC Sweden, Unifeeder (its site now redirects to DP World).
+- Listed, or an entity of a listed group: QNB Türkiye (Borsa Istanbul), Inmocemento (BME since Nov 2024), TCL Operations Polska, Capgemini Sverige,
+  BBVA Pensiones, Faurecia Slovakia (Forvia), PORR S.A., CBRE GWS España, Prudential Kenya, Sukanda Djaya / Diamond (PT Diamond Food Indonesia Tbk),
+  Phadia (Thermo Fisher since 2011).
+- Other: Reed & Mackay (being folded into the Navan brand in 2026) and Skellefteå Stadshus (municipal holding vehicle).
+
+Not researched, for a later run:
+- Skellefteå Kraft (skekraft.se, NEW): the operating energy company behind Skellefteå Stadshus.
+- Navan: check whether it is listed.
+- The Puy du Fou group, Gear Inc, Asia Pulp & Paper (APP Group is on the master).
+
+Sources that would not open: unidadeditorial.es (blocked), iki.lt (403), puydufou.com (403), reedmackay.com (403), phadia.com, bcadigital.co.id,
+qd-sbg.com.qa, qcon.com.qa home page, qyatirim.com.tr, josel.es, qualitybean.ma, saptaindra.co.id (all 503). These did not resolve:
+llusartorres.com, ppa.co.id, punditspace.io, puremoderation.com, qatarbuildingcompany.com.
+Alternatives used: Wikipedia, investor and registry pages, Petromindo, Okezone, the American Securities press release, suppliers.catalonia.com.
+
+WebSearch: 6 of 6 used (Inmocemento listing, Reed & Mackay / Navan, r-pac, Saptaindra Sejati, Putra Perkasa Abadi, Aceros para la Construcción).
+News pages were read for 12 of 29 MAIN records ("signals_checked": "yes").
+Clay brackets of USD 500M-1B appear on rows with 6 to 240 staff (PunditSpace, Pure Moderation, PWAN, Rehoboth): treat Clay brackets as noise.

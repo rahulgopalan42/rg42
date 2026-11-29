@@ -1,0 +1,62 @@
+h53_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h53.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 26 (Route A 20, Route C 6), WATCH 31, DUPS 23. Every line parses as JSON; no name appears twice across the three files.
+WebSearch used 3 of 6 (Legion funding total, 2P Perfect Presentation listing, Xinjiang Tianshan Aluminium parent).
+check.py run on every name with and without website, on aliases/English and Chinese forms, and on parents (Wendel, JB Financial,
+Medco Energi, Sodexo, Haier, Mitsubishi HC Capital, Sumitomo, Capital A, Era Co, Lenzing, Dexco, Guangzhou Pharmaceutical, Zegona).
+
+REGISTER CHANGED DURING THE RUN (read this)
+- The register (register.json.gz) was rebuilt at 18:52 UTC while I worked. The first check.py run said NEW (older-sheet note, allowed)
+  for 11 names; the rebuilt register says ALREADY DELIVERED (older): Lila Sciences, Monroe Capital, SAEL, Sorgenia, Redaptive, VEMO,
+  Asia Digital Engineering (ADE), Órigo Energia, Omni Fiber, Tidal Vision, LD Celulose. I moved them to DUPS. Their full researched
+  records (7 qualifying: Lila USD 550M equity; Monroe USD 23.6bn AUM; Sorgenia EBITDA EUR 722M; VEMO USD 250M + up to 60M equity
+  commitments; Órigo USD 400M from I Squared for 49%; SAEL and Redaptive and ADE on Route C) are in
+  scratch_h53/moved_already_delivered.jsonl. These are older-sheet brands, which are NOT in the research-only deliverable: decide
+  whether the verified figures should update the older-set rows.
+- RRS (h14_queue as "RRS (Rrsgroup)") and Lehe Foods (watch_h43_queue as "Lehe Food") are real batch 3 duplicates: DUPS. My Lehe record
+  has a qualifying Hurun enterprise value (RMB 9.0bn, estimate) and Hurun's article confirms it is unlisted: merge it into the h43 record
+  (h43 had it in WATCH on an unverified Failory total). Also in the scratch file.
+- Legion Technologies, Kwangju Bank and Planet Home Lending show as ALREADY DELIVERED b03 only because the 18:52 snapshot took them from
+  THIS run's own files (no other research file has them): kept.
+
+LEFT OUT (DUPS 23): 11 older-delivered and 2 b03 duplicates above, plus
+- Medco E&P Indonesia: operating unit of listed MedcoEnergi (IDX: MEDC), Medco name.
+- Perch: merged into Razor Group (lead's own name; perchhq.com 404, razor-group.com 503: not confirmed on a page).
+- 2P Perfect Presentation: listed, Saudi Exchange main market 7204 since 16 Nov 2022.
+- Aeropuertos GAP: listed (Grupo Aeroportuario del Pacífico).
+- Akuo: IN MASTER as Akuo Energy. Lotto (Belgian National Lottery): delivered b02. CapitalBio Technology: delivered b03 as Capitalbio.
+- Sodexo AB: Swedish entity of listed Sodexo. Lowi: registered brand of Vodafone España S.A.U. (footer of lowi.es).
+- Xinjiang Eighth Division Tianshan Aluminium: wholly owned operating subsidiary of listed Tianshan Aluminum Group (SZSE 002532).
+
+CORRECTIONS TO LEADS
+- ACFIC names: 'Hubei Xinzi' = 湖北鑫资; 'Dadao Industrial Technology' = 达道工业科技(广东); 'Gongyuan Plastic Group' = 公元塑业集团 (ERA name
+  family; listed 公元股份 SZSE 002641 has the ERA pipe business: whether this group is only its holding vehicle is NOT confirmed, conf low);
+  'Fujian Shengyu' = 福建晟育. ACFIC page does not print the year; list year 2025 implies FY2024.
+- ADE = Asia Digital Engineering (MRO), likely Capital A group (not stated outright).
+- Milaf Al Madinah Heritage = Milaf Global (milaf.com.sa redirects; footer 'A PIF Company'): MAIN on state backing only.
+- Ganten = 景田 (Baisuishan water), Shenzhen. Monroe Capital is an affiliate of listed Wendel (stake not stated).
+- Kwangju Bank: 100% JB Financial since Oct 2018 and delisted then (ko.wikipedia); Route C on assets/branches (old figures).
+- NasWerkt: site names an RKC Waalwijk business-club deal, not NEC. Mundiale is Brazilian conversational-AI software (mundiale.ai).
+
+WEAK EVIDENCE IN MAIN
+- 13 ACFIC Chinese groups: revenue reported to ACFIC (sina list opened); no own site opened, so owners, HQ, business lines and listing of
+  group companies NOT confirmed (signals not read). Zhongda Holding is the private ACFIC entry, not state-owned listed Wuchan Zhongda.
+- Ganten, Luhua, Wanglaoji Great Health, Coconut Palm: valuation = Hurun estimate from the lead's API figure (the Hurun table would not
+  render; Hurun's article confirms Wanglaoji and Lehe unlisted, names Ganten and Coconut Palm). Wanglaoji's parent group (Guangzhou
+  Pharmaceutical Holdings) was delivered in b03: kept and marked.
+- Xingyun Group, Aliare, Agro Amazônia, MHC Mobility, Marquespan: Route C on staff/sites from their own sites; revenue only Clay brackets.
+- MrQ: qualifies on its list of paid sponsorships (Bournemouth, QPR, Sheffield Wednesday, Queensberry, DAZN, The O2; Watford per lead);
+  gambling category, owner not stated (Tek Fox Ltd operator; Lindar careers link).
+
+NO PAGE (WATCH, lead figure kept, marked unverified): Planet Home Lending (site does not load), Affinity_Global (parked domain, bad Clay
+row?), Mulino Caputo (403; America's Cup partner page confirms Official Flour), Mr Vegas (403), MyGuava (503), Laser, Lateen Water,
+Laboratorio Santa María, M908, Mackenzie House, Maison de l'Atoll, MM Aluguel de Carros, Mtech (no site found / does not resolve),
+Huabin Group and Guotai Liquor (sites 503 / not resolving; Hurun values RMB 50.0bn and 12.5bn unconfirmed). Huabin sells Red Bull-branded
+drinks in China: check the relation to Red Bull (F1 team owner) before any use.
+WATCH with pages but no route: Ali Lavoro (FIGC technical supplier, no figures), Magdeburger Sigorta (Bor Holding, reports are PDFs not
+read), LoooX, Maki Filo, Mila Su, Mercainox, Malezieux, NasWerkt, Lumavi, Mundiale, Loovi Seguros, Kuzen2, Mısırlı, Mci Tool,
+Mezaj Maghribi, Locate: small or unsized football sponsors.
+
+NEWS PAGES: read for 3 of 26 MAIN (Agro Amazônia, Aliare, Luhua) plus 8 of the moved records; most other newsrooms did not render or
+no site opened. Hosts that did not resolve (may simply not exist): ri.dexco.com.br, lateenwater.com, m908.it, mackenziehouse.co.jp/.jp,
+maisondelatoll.com, mmaluguel.com(.br), lasersport.com.sa, guotaijiu.cn, jxdxny.com.

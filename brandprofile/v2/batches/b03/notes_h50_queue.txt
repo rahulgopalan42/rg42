@@ -1,0 +1,24 @@
+h50_queue (queue researcher, 29 Nov 2026). INPUT v2/batches/b03/in_h50.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 47 (Route A 42, Route C 5), WATCH 26, DUPS 7. Every MAIN record has signals_checked yes/no.
+
+MAIN by source of lead:
+- tech.eu funding (y/x sweeps): Zeotap, Hilo (Aktiia), Microbiotica, Konux, Carne Group (EUR 1.4bn valuation, Permira Jan 2026), Connexin, Omnetic (Route C), IntegrityNext, Plus Simple, Nutrient (PSPDFKit), Project 3 Mobility. Funding totals mostly rest on tech.eu alone (marked unverified in exception_note); rounds listed.
+- elEconomista ranking (Spain): FACCSA, Dacsa Group (Maicerias Espanolas), Nufri, Lafuente Group (Queseria Lafuente), Urzante, Riera Roura.
+- ISIF portfolio: Staycity Group (Route C, weak), The Shannon Airport Group (Route A state backing).
+- Car Dealer Top 100: RJTK Investments (Wilson & Co / Drayton Motors), JTG Holdings (Gravells, link by registered office), Read Motor Group, Hilton Garage, Chapelhouse Motor Group, Hawkins Motors, Hippo Motor Group (FY2022 figure). Turnover table not extractable in this session: figures are the lead's; identities confirmed on Companies House. All low fit.
+- Top Track 250: Alexander Dennis (GBP 521M 2024, NFI subsidiary), Parkdean Resorts (successor of Park Resorts; Onex GBP 1.35bn 2017), Bulkhaul (Route C, 2008 figure + 9 offices).
+- Clay rows: Third Bridge Group (Route C: 1,500+ staff, 12 offices), The N2 Company (Route C).
+- CEC / ACFIC China rankings: 16 Chinese groups (Route A revenue). CEC ranks 391-444 confirmed on the Sina page; ACFIC page (Jinao, Shenghua) returned 503 three times: figures are the lead's, Chinese names not captured. Legal form 有限公司 cannot list in China; Golden Dragon and Guangxi Rural Commercial United Bank are joint-stock companies whose own listing was not checked on a page. Ownership "state-owned" confirmed only for Guangdong Provincial Communication, Guangxi Communications Investment and Shaanxi Investment (zh.wikipedia); Huaxi is village-collective.
+
+WATCH: PumaPay (2018 EUR 101M likely token sale), Grid Finance and Linked Finance (lenders; EUR 100M rows look like funding lines, not equity), Onomondo (Aspirity majority deal Sep 2026, equity split unknown; revisit), Ferroelectric Memory Company (EUR 100M includes EIC/IPCEI grants; revisit), West Cork Distillers, Urbeo Residential, Mabey Group (Mabey Hire footer links to PERI: ownership may have changed), TC Harrison (no page, 2008 figure only), and 17 football-shirt sponsors with no qualifying figure (Drive REVEL, DS Tecnologia Automotiva, Duvet Mattresses, Ecori, Effektief, El Encanto Desarrollos, Elba Cookers, Elfi Vastgoed, EMOT Hastanesi, Energia Bet, Epa!, Evervital, Exacta Technologies, EYE Sport, Fatal Model, Fimoto Filo, Fisher Electronics). A sleeve/back/socks deal alone was not treated as substantial sponsorship spend.
+
+DUPS: UnifiedPost (listed, Euronext Brussels as Banqup Group), Swrve (now part of MessageGears), Grupo Zena Pizza SCA (Domino's Spain operating entity of Alsea), Isdefe (state in-house provider to the Ministry of Defence: not a commercial prospect), Sylvamo Brasil (unit of listed Sylvamo), XPCC Construction Engineering (under sanctions: XPCC designated by OFAC 31 Jul 2020), CF Booth (in administration).
+
+no page (WATCH with lead figure, unverified): DS Tecnologia Automotiva, Elba Cookers, Energia Bet, Evervital, Exacta Technologies, Fatal Model, Fimoto Filo, Fisher Electronics; TC Harrison (site 503 x2; registry only).
+Hosts that did not resolve in this session (may need allowing, or guessed domains do not exist): www.aktiia.com, www.verne.tech, www.hawkinsmotors.co.uk, www.exactatechnologies.co.uk, www.evervital.com.mx, www.fimotofilo.com, www.fisherelectronics.com.sa.
+Sites that refused (403/503/525): pumapay.io, messagegears.com, investors.banqup.com, isdefe.es, grupozena.com, queserialafuente.es, readmotorgroup.co.uk, tcharrison.co.uk, mabey.com, cfbooth.com, parkdeanresorts.co.uk, energiabet.com, fatalmodel.com, elbacookers.com, bdaily.co.uk, ACFIC Sina page.
+
+check.py: every input name run without and with website / suffix-free / English or trading forms. POSSIBLE matches judged different companies: Hilton Garage (Hilton = Derbyshire village, not McLaren's Hilton), Energia Bet (not Energia Group), Exacta Technologies (not 'Exact'). Drive REVEL: check.py says 'Revel' ALREADY DELIVERED (older methodology); probably a different company: confirm.
+WebSearch used: 4 of 6 (Carne/Permira, Grupo Zena/Alsea, RJTK Investments, XPCC sanctions).
+Outstanding: owners for most Spanish and Chinese records; independent confirmation of tech.eu totals; marketing heads (only IntegrityNext CMO found).
