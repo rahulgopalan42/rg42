@@ -1,0 +1,30 @@
+h40_queue NOTES (29 Nov 2026). INPUT in_h40.jsonl: 80 lines, all handled.
+MAIN 43 (Route A 41, Route C 2: Guidepoint, Tinubu Square; Route A includes Route A on parent backing for Badael, Dan Company, Sotio, Dolphin Energy). WATCH 19. DUPS 18.
+WebSearch used: 6 of 6 (Haber total, Badael, Dan Company, Everbridge funding (no result), Yongzhuo/Yonggang, Axiom Math). check.py run on every name with and without website, without legal suffix and under English/trading/former names.
+
+LEFT OUT (DUPS 18)
+- listed: GRAIL (Nasdaq GRAL), Grupo Multilaser (B3 MLAS3), AlTi Tiedemann Global (Nasdaq ALTI).
+- master / delivered: Uniswap (Uniswap Labs IN MASTER); MrBeast (= Beast Industries, delivered b03).
+- not a separate company: Talon Cybersecurity (Palo Alto Networks), Dunbia (division of Dawn Meats, IN MASTER), Rybrook (site redirects to Sytner, delivered b03), Evoke Advisors (now MAI Capital), Locher Evers International (now EFL Global / Expolanka, SG Holdings), Tamar Energy (exited; entities c/o Biogen, delivered b02), Eurofiel Confeccion (purchasing arm of Grupo Cortefiel / Tendam, IN MASTER).
+- closed / insolvent / broken up: Michael J Lonsdale (in liquidation), Energiekonzepte Deutschland (insolvency filed), Gondola Group (broken up 2013-15; PizzaExpress IN MASTER).
+- not a commercial prospect: Children's Health (Dallas) and Children's of Alabama (nonprofit hospitals; both buy sports sponsorship, reverse if charities that sponsor are wanted); Manos Software Group (acquisition vehicle of Valsoft).
+
+LEAD FIGURES CORRECTED
+- Haber: Inc42's USD 109M double counts the Series C; press says over USD 70M incl. USD 6M debt -> WATCH.
+- Molo: "EUR 293M equity" is mortgage funding / securitisation (debt) -> WATCH; parent ColCap already delivered (b03).
+- Al Rayan Bank: EUR 255M tech.eu row is type "Other" with no investor -> WATCH.
+- Fiduciam Nominees: Dealroom USD 132M is probably lending capital; domain for sale -> WATCH.
+- Canopy Holdings: lead website getcanopy.com is a different company; Investinor links Spotlio to canopyholdingsas.com (does not resolve) -> WATCH.
+- Wealthspire: site states USD 660bn assets under management OR advisement; the end-2024 discretionary + non-discretionary figure was USD 29.3bn. Both recorded.
+
+MAIN RECORDS RESTING ON ONE DIRECTORY ROW (marked unverified in exception_note, conf low): Bridgetech (Everbridge / 瑞桥鼎科, Failory), KYEE (Failory), Shouqi Limousine & Chauffeur (Failory; parent unconfirmed), eCential Robotics (Dealroom). Progcap and Refyne rest on Inc42 round tables only.
+Ownership unconfirmed ("requires verification") for the UK dealers and contractors, Agap2, blau direkt, Wealthspire, Guidepoint, Maruyasu, Tinubu, China Pingmei Shenma and Yunnan Construction Investment (lead says state-owned; group sites 503).
+Subsidiaries kept and marked: Sotio (PPF Group, IN MASTER); Dolphin Energy (Mubadala 51%, an F1 partner; TotalEnergies, Occidental).
+
+NO PAGE (WATCH with the lead figure, unverified): AREA Material Elétrico (host does not resolve), Axtom (axtom.fr does not resolve), Guangdong Xinyue (ascenpower.com 503), Taldor (503), Phonaris (domain redirects to an unrelated firm), Canvas Credit Union (site renders empty), Bidaya Home Finance (503; PIF pages 403).
+Hosts that did not resolve from this session: sidewindertx.com, mjlonsdale.co.uk, areamaterialeletrico.com.br, axtom.fr, eurofiel.es, canopyholdingsas.com. pif.gov.sa returns 403 throughout. Many .co.uk dealer and contractor sites returned 503 (johnclark, lloydmotors, onegroupconstruction, sherrygreen); Companies House and the ranking pages were used instead.
+Not opened: Car Dealer Top 100 table (did not render); Statista FT 1000 table (did not render): those figures are the lead's.
+
+NEW LEADS SEEN (not researched, NEW in check.py): Azzurri Group (ASK Italian, Zizzi; successor to Gondola), MAI Capital Management (took in Evoke Advisors), EFL Global (Expolanka; took in Locher Evers), Valsoft Corporation (backs Manos), Grupo Cortefiel (check against Tendam). Already delivered: CoreX Holding (Samsunspor chest sponsor), Sytner, Biogen UK, ColCap.
+
+signals_checked = yes on 21 of 43 MAIN records (news or press page read); the rest had no news page that opened.
