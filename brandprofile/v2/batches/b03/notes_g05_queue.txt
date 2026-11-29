@@ -1,0 +1,23 @@
+g05_queue (batch 3, queue mode) - researched 29 Nov 2026
+INPUT: in_g05.jsonl, 80 lines (Turkey 13, Brazil 12, Colombia 12, Mexico 12, Clay rows from Gulf, Egypt, Israel, Hong Kong, South-East Asia and Japan 31).
+check.py run on every name with and without website, plus suffix-free, English and parent forms (BanBajío, Copel, PRIO, Feng Tay, Furukawa, Holcim, Samsung flagged LISTED?; Eczacıbaşı, Early Light, Banamex, Grupo Eulen, Postobón IN MASTER; Froneri ALREADY DELIVERED; Enagic POSSIBLE master Clay Leads).
+WebSearch: 0 used (limit 0). WebFetch only. Wikipedia used sparingly (es/pt/en/ru, several 404s).
+
+Sources used: stockanalysis.com exchange lists (Mexico pages 2-3, Brazil page 2, Colombia), Fortune Türkiye 500 company profiles (index.php?p=334802 redirects), company sites, valoraanalitik.com searches and articles, forbes.com.br Agro100 2025, gob.mx pages, pt/es Wikipedia.
+
+MAIN (25): Grupo Condumex (subsidiary of listed Grupo Carso; Audi and Honda named customers - strongest case, AFL analogue), Fung Group (Fung family; Li & Fung, Toys"R"Us Asia), ERAM Holdings (Aramco/ADNOC/SABIC supplier, Route C), Ecolog International (Route C), ESAD Group (Route C), GHTK (Route C), GTFoods (Neymar packaging, rebrand Aug 2026), Biomax (bought 94.99% of Primax Jun 2026), Grupo Bahamas, Unidas (Brookfield), Grupo Cereal, Saneago (state-owned, low fit), Distracom, Elita Gıda (Sunar), ARPAŞ, Aleks Metal Refinery, Acacia Maden, Net Haddecilik, İzgaz, Bek Tarım, AK-AY Gıda, İstanbul Enerji, Pirim Gıda, FİT Turizm, Akdeniz Pe-Tur.
+  Compliance flags: Akdeniz Pe-Tur may be linked to Pegas Touristik (Moscow tour operator) - unconfirmed, verify before use; FİT Turizm source markets/owners unknown.
+  Many Turkish rows rest on the Fortune Türkiye page only (no website): conf low.
+WATCH (2): F.F. Cruz & Co. (one indicator only), Five Continents 5CE (small).
+
+LEFT OUT (DUPS, 44):
+ listed (12): Gentera, Grupo La Comer, Vista Energy, BanBajío, Invex Controladora, Grupo Herdez, Grupo Bafar, Alupar, Direcional, ISA, Grupo Energía Bogotá, Evergreen Products Group (01962.HK).
+ not a separate company (19): Copel Comercialização, PRIO Tigris, XP Vida, Clínica São Vicente (Rede D'Or), Rio Paraná Energia (CTG Brasil), C.I. Trafigura Petroleum Colombia, Frontera Energy Colombia branch, Cencosud Colombia, Zona Franca Celsia, Automotores Toyota Colombia, Samsung Electronics Colombia, Feng Tay Indonesia, Furukawa Automotive Systems Lima, Flash Malaysia Express, G4S Qatar, Generali VN Gencasa Huế, Geocycle Egypt, Geochem North Africa; single-project vehicle: Termobarranquilla (TEBSA).
+ master / delivered aliases (7): Seguros Banamex, Gaseosas Lux (Postobón), Eczacıbaşı Tüketim Ürünleri, Early Light Industrial, Froneri Israel, Enagic Japan, Eulen Middle East.
+ not a commercial prospect (6): Capufe, Fovissste, "Egypt" (country page), Family and Kids (elternzeit.de), eV TEC Academy, Fusion Experience.
+
+NOT RESEARCHED (9, no page could be opened - no line written):
+ El Soadaa Contracting Company (imholding.net returned empty), Ethos Networks (host not resolvable), EURO Pest Control - EPC (host not resolvable; 1 LinkedIn employee), EV Academy (tamilmentor.com not resolvable), FAST Logistics Group (fast.com.ph 403 - worth a retry: 1,883 LinkedIn staff, Philippine 3PL leader), FASTCARGO Logistics (403), Freelance Egypt (503; 8 staff, likely not a company), Frontrow International (luxxeproducts.com / frontrow.com.ph unreachable - worth a retry, Philippine direct-selling, 345 staff), GIB Capital (gibcapital.com 403; Saudi investment bank of Gulf International Bank).
+
+Candidates for a later run surfaced here (check.py NEW): CTG Brasil (China Three Gorges Brazil), Trafigura (older sheet only), Flash Group (Thailand), UNO Corp (owner of Biomax), Akfen Holding (Acacia shareholder), Sunar Yatırım, Toys"R"Us Asia, Meiyume, Global Freight Services.
+Gaps: Condumex revenue not opened (Carso annual report); Fung Group current revenue; Turkish owners for most Fortune 500 rows; many company sites returned 503/403 in this session.

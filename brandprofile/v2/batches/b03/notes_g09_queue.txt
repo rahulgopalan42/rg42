@@ -1,0 +1,37 @@
+g09_queue (batch 3, queue mode), run 29 Nov 2026. INPUT in_g09.jsonl: 80 lines. WebSearch used: 0 (WebFetch only).
+check.py run on every input name with and without website and without legal suffix, plus trading/English/parent names
+(scratch_g09/check1.txt). Final names of all MAIN/WATCH records rechecked: all NEW except "Public Gold" (POSSIBLE match to
+"Public", the Aston Martin partner Public.com, a different company).
+
+RESEARCHED
+MAIN (17): Elvan Gıda (A), Sarbak Metal (A), Yonca Gıda (A), Zeros Enerji (A), İstanbul Halk Ekmek (A, municipal), AgriBrasil (A),
+  Zilor (A), Fiagril (A), Unibán (A), OPAIN (A), C.I. Eslop (A, low conf, compliance screening advised), Ammper (A, INVEX subsidiary),
+  Waldo's (A), Scavi Group (C), Samaya (C), Gapura Angkasa (C, 2018 data), Yogya Group (C, low conf; one indicator is a Clay estimate).
+WATCH (9): Finca / Grupo BIOS (identity of "ALIMENTOS FIN" not confirmed), PT Anam Koto, PT Global Sarana Sukses, REACH Group,
+  Rent a Ride, Royale Business Club, Public Gold, Sabrina Fashion, QD-SOL. Clay "USD 1B-10B" brackets for these are not credible.
+
+LEFT OUT (DUPS, 36)
+  Listed: OMA, Vinte, Betterware, Vulcabras, Santos Brasil, ADAMA, Empresas Cablevisión, Minera Frisco, Ferrovia Centro-Atlântica
+    (also part of VLI), Operadora de Sites Mexicanos (SITES1, Telesites).
+  Already registered: Rittal Malaysia (IN MASTER), Kronospan Turkey and Farplas (ALREADY DELIVERED b02).
+  Not a separate company: PepsiCo Colombia, Nestlé Colombia, AES Brasil (Auren), Energisa Paraíba, Pru Life UK, Securitas Turkey,
+    Indonesia Epson, Ricoh Japan, Cemex Colombia, Tenaris Confab, Recron Malaysia, Savoy Hotel Manila, Sucafina Colombia, Changshin Indonesia.
+  Not a commercial prospect: Sociedad Hipotecaria Federal, Fonacot, Agroasemex, Fundação Butantan, Saint Louis University,
+    Roma World Empire, Royal House of David, Qatar International Medical Congress.
+  Single-project vehicle: Termocandelaria.
+
+NOT RESEARCHED (18): no page could be opened (503 / 403 / DNS failure / suspended site; Wikipedia returned 404s under rate limiting):
+  Sayınlar Gıda (sayinlar.com.tr has no content), Melike Tekstil, Polifarma, Sistem Alüminyum (placeholder site), ENPAY,
+  PT Bintang Indokarya Gemilang (account suspended), PT Sumber Bunga Sawit Lestari (no website), Pura Group (loading screen only),
+  Pudur Corporation (522), PUR30 Alpha Global System, SAE Magnetics (503; a TDK subsidiary, eligible if it trades under its own name),
+  Sanshih/Tristone Insulation, SAED, Gases de Occidente (403; Promigas subsidiary), Nitro Energy Colombia (DNS), Autotransportes
+  Tresguerras (503), Profesionální překlady (DNS), Qornex (region-blocked).
+  Many Turkish .com.tr sites returned 503 throughout; retry from another session.
+
+CANDIDATES FOR A LATER RUN (parents/brands seen, NEW on check.py, not researched here): VLI Multimodal (Brazil rail/logistics),
+  Sucafina Group (Geneva coffee trader), Chang Shin Inc. (Busan footwear OEM), Grupo BIOS (Colombia).
+
+Regions covered: Turkey, Brazil, Colombia, Mexico, Indonesia, Malaysia, Vietnam, Saudi Arabia, UAE, Philippines, India, Taiwan, Israel.
+Revenue figures come from the input rankings (Expansión 500 2026, Exame M&M 2026, İSO 500 2025, Fortune 500 Türkiye 2025,
+Supersociedades 1000, Forbes Agro100 2025); USD conversions as in the input. Profitability for Brazil/Colombia records is taken from the
+net results the same rankings state.

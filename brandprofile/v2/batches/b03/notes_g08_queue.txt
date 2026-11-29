@@ -1,0 +1,44 @@
+g08_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT v2/batches/b03/in_g08.jsonl: 80 lines (Turkey, Mexico, Colombia, Brazil, Philippines, Malaysia, Vietnam, Taiwan/HK, Israel, Egypt, Japan, Korea).
+check.py run on every name with and without website, without legal suffix, and on English/short/trading names (Prima Foods, SuperFrango, Yeşim, Phong Phu, Dewu, ISA, Grupo EPM, Renault, TAV, Oji, Nichirei etc.).
+WebSearch: 0 used (limit 0). Wikipedia rate-limited (404s): company sites and Fortune 500 Türkiye pages used instead.
+
+RESULT: MAIN 25, WATCH 8, DUPS 31, not researched 16 (80 input lines; Zilor appeared twice and is one MAIN record).
+
+MAIN (route): NEC Networks & System Integration (A, JPY 396bn; delisted 2025 after NEC tender offer), EvoLog Lojistik (A), Bozankaya (A), Netlog Lojistik (C),
+Cenibra (A, OJI), Zilor (A), Milteks (C, Aceka Holding), BTA (A, TAV subsidiary), Nathan (C), Banco Ve por Más B×+ (A), RCO (A), Italcol (A),
+Yeşim Grup (A; Almaxtex Tekstil is its main production company), Talay Lojistik (A, loss-making), Lidersan Sağlık ve Gıda (A, website not found),
+TGI (A, GEB subsidiary), ESSA (A, Grupo EPM), Gazi Metal (A), HasTavuk (A), São Salvador Alimentos/SuperFrango (A), Prima Foods (ex Mataboi, A),
+Cerradinho Bioenergia (A), PPJ International/Phong Phu (C), Pollos Bucanero (A), Pedra Agroindustrial (A).
+Most are domestic B2B firms with low fit. Best-fit candidates: POIZON (WATCH, no scale figure), Banco Ve por Más (Mexico GP hospitality), BTA, Yeşim, NESIC.
+Fortune 500 Türkiye company pages give employees and EBIT (used for EvoLog 1,161 staff, BTA 2,813, Talay 466, Lidersan 1,288).
+
+WATCH (no route shown; Clay bracket only, not credible for headcount): NH Chemicals, Pressfield Holdings, Philcopy, Pacific Union Insurance, PMS Primepower,
+FUTA Bus Lines (pages did not render content), POIZON (Dewu link unresolved; worth a dedicated look at Dewu/Shanghai Dewu Information Group), Paramount HR co-operative.
+
+DUPS: listed - Actinver, Grupo Industrial Saltillo, Cydsa, NationGate. In master - CMS Jant, OCS Indonesia. Not separate - Colgate-Palmolive Colombia, Mesra (PETRONAS Dagangan),
+PriceSmart Colombia, Mitsui-Soko (M), MNG Kargo (now DHL eCommerce Türkiye), Pensiones Banorte, Falabella de Colombia, NSSS (Amway VN), J&T Express PH, Crown Bevcan Türkiye,
+Neoenergia Brasília, Cerro Matoso (single mine), MES Tokki (Mitsui E&S), Intercolombia (ISA Energía), Itaú Capitalização, NL Cold Chain (Nichirei), Medefend (Marsh scheme),
+Oyak Renault (manufacturing JV, Renault/Alpine). Not a commercial prospect - Mostashfa (parked domain), Eletronuclear, Banco del Bienestar (page 503; .gob.mx), Prasarana PRIDE,
+peace & regards. Single project - Metro Línea 1. Duplicate input - ZILOR.
+
+NOT RESEARCHED (no page could be opened or identity unresolved):
+- Max1 Activation (max1.com.ph does not resolve; max1.ph 503)
+- Mayer Steel Pipe (site HTTP 500)
+- NR Finance México (nrfm.com.mx does not resolve; likely Nissan/Renault captive finance - check whether it is a separate brand)
+- Mega Holdings (megaholdings.org DNS failure; check.py POSSIBLE only to unrelated Mega* names)
+- Mercury Taiwan Holdings (no website; 4 LinkedIn staff)
+- SULAMERICANA (Exame BRL 3.73bn; sulamericana.com.br is a costume maker that cannot be the ranked company - identity unresolved)
+- Aerovías de Integración Regional (believed to be the legal entity of LATAM Airlines Colombia, but latamairlines.com returned 403 and aires.aero is unrelated: unverified)
+- New Wide Group (newwide.com rendered no text; about pages 404)
+- O/Z World (ozbiomedical.com does not resolve)
+- Genomma Lab Internacional (probably listed on BMV as LABB, but no page opened states it; Wikipedia 404) - verify and exclude if listed
+- Omeleto (omeleto.com does not resolve; 3 LinkedIn staff, short-film channel)
+- Elementia Materiales (elementia.com / .com.mx DNS failure or 503)
+- Erdemir Madencilik (ermaden.com.tr 404; erdemir.com.tr shows Erdemir has traded shares but does not mention Ermaden)
+- Profuturo Pensiones (profuturo.mx 503 three times; note Grupo BAL already delivered in b02 - check whether Profuturo is a separate brand of it)
+- C.I. Sunshine Bouquet (sunshinebouquet.com 503)
+- Prince Retail Group (princeretail.com 503 three times)
+Hosts that failed DNS here (max1.com.ph, nrfm.com.mx, omeleto.com, ozbiomedical.com, elementia.com, pedraagro.com.br, bucanero.com.co, btagroup.com.tr, sunshinebouquet.com.co, grupoprofuturo.com) may be blocked by the session network or may not exist.
+
+Scratch: v2/batches/b03/scratch_g08/ (args.json, add.py only). No web pages saved.

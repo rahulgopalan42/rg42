@@ -1,0 +1,37 @@
+r37_queue (queue mode) - 29 Nov 2026. INPUT in_q37.jsonl: 80 lines, all checked with check.py (plus alias, legal-suffix, website and parent variants).
+WebSearch: 0 used (limit 0). WebFetch only. Sources: company sites, en/de/es/pt/sv/ja/ko Wikipedia, elEconomista company pages, companiesmarketcap (listing checks).
+
+RESULT: MAIN 32, WATCH 14, DUPS 26, not researched 8. All lines parse as JSON; no name repeated across files.
+
+MAIN (32): Sumol + Compal (C), Primeo Energie-Gruppe (A), Swisslog Holding (A), Sunkist Growers (C), Jack Wolfskin (B), TAROM (A),
+Europastry (A), Swizzels Matlow (B), JioSaavn (A, 2018 deal value), Losinger Marazzi (A), Litera Meat (A), Estaciones De Servicio De
+Guipuzcoa / AVIA (A), HAVI (C), HDFC ERGO General Insurance (C), Tatua Dairy Company (A, NZD figure, usd_m null: NZD not in rate table),
+The Ritz-Carlton Yacht Collection (A, equity >USD 1bn; distressed), Help at Home (C), Kappa (A, 2019 revenue), Tee Yih Jia (C),
+Travelodge (C, UK assumed), Travelopia (C), Keep Cool (C, weak), Hili Ventures (C), Hilding Anders (C), The Coffee Bean & Tea Leaf (C),
+HERE Technologies (C), Hinode Group (C), Hi-Tech Apparel (C), Adelaide Airport (C), Nexus Day Hospitals Holdings (B), Mawsons (C),
+Hitachi Building Systems (A).
+Strongest F1 cases: HERE Technologies (Mercedes-Benz, BMW, Toyota customers/shareholders), Coffee Bean & Tea Leaf, Hi-Tech Apparel,
+Kappa, Swisslog, Europastry, HAVI, Ritz-Carlton Yacht Collection (Marriott Bonvoy conflict).
+
+WATCH (14): Iovate, Super Air Jet, Exetel, Mossop Construction & Interiors, Ippen Media, Swan Hellenic, Swisslion Group, Thrive Aviation
+(site found is a Singapore aircraft trader, may not be the intended private-jet firm), Kask, Keema Automotive Group, JoongAng Group,
+Tayto (record covers Tayto Group NI; Republic of Ireland Tayto may be Intersnack's, which is IN MASTER), Pacific Meat Holdings, Cenversa.
+
+LEFT OUT (DUPS 26):
+- listed: Hanwha Aerospace, Temenos Group, Metall Zug, Havas, Himart, Centralschweizerische Kraftwerke (also 85.9% Axpo, IN MASTER).
+- in master / delivered via parent: Hempel A/S, HARIBO Italia, Heraeus Electronics, HEB México, Hayat Kimya Nigeria, MACA Civil (Thiess).
+- not a separate company / no own brand: Hanwha Manila office, Nissan Motor España, Lear Spain, Amazon Road Transport Spain, CaixaBank
+  Payments & Consumer, Repsol Lubricantes, Hardcastle Restaurants (McDonald's India), Hardy & Greys (Pure Fishing brand), Pierlite
+  (redirects to Signify), RG Restaurants (KFC franchisee), Hirdaramani Vietnam.
+- holding vehicle: Exea Ventures. Closed: Thai Summer Airways. Not a commercial prospect: Hema Malini Nidamanuri (personal site).
+
+NOT RESEARCHED (8; no usable page opened):
+- Co-Operative Motors, Sharton Motors (guessed domains do not resolve), Grays Australia (grays.com about page 404; only title "online
+  auction platform" seen), CV Services Group (site 503), Bisley (site 503; Wikipedia page appears to describe Gazal Corporation/PVH,
+  not verified), Ufd Distribucion Electricidad (ufd.es 403, elEconomista page 410, es.wikipedia 404; Naturgy subsidiary, eligible if
+  own brand accepted), HCK Labs (no site found; Clay USD 1-10B bracket implausible for an "ideas lab"), Hell.Inc (Clay row points to
+  steampowered.com / LinkedIn redtape-game; no identifiable company).
+
+FOLLOW-UPS: Pure Fishing and Hirdaramani group (parents) check NEW and could be researched; verify BasicNet (Kappa) and Bouygues
+(Losinger Marazzi) listing status; Swisslog's ultimate owner (KUKA's owner not stated on pages opened); many figures are older than
+3 years (IBISWorld 2022 list, Kappa 2019, Swizzels 2019, JioSaavn 2018, Hilding Anders 2007).
