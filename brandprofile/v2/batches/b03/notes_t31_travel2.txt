@@ -1,0 +1,89 @@
+NOTES t31_travel2 (batch 3, 29 Nov 2026) - travel second pass: airlines, airports, ground handlers, cruise, tour operators, OTAs,
+hotel groups, theme parks, ski, car rental, plus travel value chain (air-transport IT, handling).
+
+== STARTING POINT ==
+The obvious seed list (disc_s15_travel.jsonl, 295 "NEW / not researched" names) turned out to be fully assigned already: every one
+of those names is in a b03 queue input (in_q01..in_q64) or another b03 MAIN/WATCH file. So this run did fresh discovery and avoided
+all of them. Every MAIN/WATCH name here was cross-checked against all other b03 MAIN/WATCH/queue-input files: no clash.
+
+== FILES ==
+MAIN 41, WATCH 14, DISC 499, DUPS 146. All lines parse as JSON; no company twice in MAIN/WATCH.
+
+MAIN (41): Kintetsu Miyako Hotels International, Fuji Dream Airlines, Solaseed Air, Nippon Travel Agency, Huis Ten Bosch,
+Nagashima Kanko Kaihatsu, Tokyu Hotels & Resorts, Tianjin Airlines, Loong Air, Josun Hotels & Resorts, Vienna Hotels, Lindner Hotels,
+Louvre Hotels Group, GHL Hoteles, Boyne Resorts, Loganair, CarTrawler, SKY express, Citilink, Aspro Parks, Indie Campers, Globetrotter
+Group, Knecht Reisen, Twerenbold Reisen, Swiss-Belhotel International, Divan Group, Haven Holidays (Bourne Leisure), Sonesta
+International Hotels, Margaritaville Holdings, Unifi Aviation, Saigontourist, SITA, Travco Group, SEA Aeroporti di Milano, Budapest
+Airport, London City Airport, Edinburgh Airport, Perth Airport, Hamburg Airport, Düsseldorf Airport, Flughafen Berlin Brandenburg.
+WATCH (14): Xizang Airlines, Beijing Capital Airlines, Ibom Air, Plopsa, Siblu, Auto Europe, Santika Indonesia, Kampgrounds of
+America, Hershey Entertainment & Resorts, Vidanta, Kalahari Resorts, Prague Airport, Birmingham Airport, Genève Aéroport.
+
+Strongest for F1: SKY express (EUR 513m 2025, profitable, Etihad codeshare), SEA Milan (Monza gateway, EUR 801m 2023), Budapest
+Airport (Hungaroring gateway, EUR 3.1bn state purchase 2024), SITA (USD 1.6bn, airline/airport B2B), London City Airport (new owner
+Macquarie 2025), Margaritaville (already buys sports presenting rights), Boyne Resorts (Big Sky; US races).
+
+Flags the user should see:
+- Unifi Aviation: 80% owned by Argenbright Group, which was delivered in b02 - may count as the same group.
+- Fuji Dream Airlines: parent Suzuyo is IN MASTER. Plopsa (WATCH): parent Studio 100 is IN MASTER.
+- Lindner Hotels: self-administered insolvency end-2024, plan confirmed Aug 2025 - budget risk.
+- Flughafen Berlin Brandenburg: loss-making, repeated state capital injections; figure is 2021.
+- Tianjin Airlines: page lists a Moscow route - check Russia exposure.
+- Solaseed Air: page (uncited) says ANA plans full ownership from 1 Apr 2027.
+- Budapest Airport: check for an existing Hungaroring / Hungarian GP partnership before approach.
+- Stale figures (flagged in `period`): Tokyu Hotels FY2019, Tianjin 2018, Vienna Hotels 2016, Louvre Hotels (transaction 2015; revenue
+  2020), Aspro Parks 2012, Knecht 2018, Twerenbold 2016, Haven/Bourne Leisure 2015, London City (transaction 2016), Travco 2008/2010,
+  Saigontourist (year not stated), Loganair 2021, BER 2021.
+- Ownership "requires verification": Globetrotter Group (globetrottergroup.ch did not resolve in this session's network), GHL Hoteles
+  (site names no owner), Nagashima Kanko (listing status not stated), Tianjin Airlines (ultimate owner after HNA restructuring),
+  Swiss-Belhotel (founder-owned stated as private only).
+- Some websites in records are the usual company domains but were not opened (only ghlhoteles.com, leonardo-hotels.com,
+  hersheyentertainment.com, karismahotels.com, flyairlink.com, malaysiaairports corporate site were opened).
+- Left out after research: Hurb (travel-agency licence revoked Apr 2025), Air Seoul (merging into listed Jin Air), Fattal/Leonardo
+  (listed), Exim Tours (DERTOUR, in master), Thai Lion Air (Lion Air Group in master), Sun PhuQuoc Airways (Sun Group in master),
+  Sunwing (WestJet subsidiary, WestJet delivered), Malaysia Airports (Wikipedia still shows it listed), Grupo Hotusa and OYO/PRISM
+  (in master).
+- Binter Canarias: researched (42 aircraft, 5.0m passengers 2023, 7 countries, private Canarian owners, Embraer order Jul 2026) but no
+  record written; binter's site refused (403). Good next-run candidate (Route C).
+
+== SOURCES USED (names yielded) ==
+- WebSearch (limit 1, used): fvw tour-operator ranking - only Statista teasers, no list (0 names).
+- horizont.net Swiss tour operators article (Globetrotter revenue; 5 names).
+- en.wikipedia "Ground handling" (4), aecom.com/theme-index (2; data only in PDF), Category: Hotel chains in Japan (11), China (13),
+  India (19), Spain (10), Turkey (3), UAE (6), Thailand (5), Indonesia (5), Germany (10); Category: Amusement park companies (~19 used
+  of 77 entries; ride makers and defunct firms skipped); Category: Car rental companies (4) and ... of the United States (9).
+- Remaining DISC names: researcher's own candidate list (value chain and regional gaps) checked with check.py; source field says so.
+- Pages opened for research: ja.wikipedia (Hankyu Hanshin Hotels, Hotel New Otani, Tokyu Hotels, Miyako Hotels, Fuji Dream Airlines,
+  Solaseed Air, Nippon Travel Agency, Huis Ten Bosch, Nagashima Kanko, Richmond Hotels); zh.wikipedia (Loong Air, Tibet/Xizang Airlines,
+  Capital Airlines, Tianjin Airlines, Vienna Hotels); ko.wikipedia (Josun, Air Seoul); vi.wikipedia (Saigontourist); de.wikipedia
+  (Lindner, Knecht, Twerenbold, Hamburg, Düsseldorf, BER); fr.wikipedia (Louvre Hotels, Geneva Airport); es.wikipedia (Binter, Hotusa);
+  it.wikipedia (SEA); cs.wikipedia (Exim Tours); no.wikipedia (Thon Hotels); en.wikipedia (Binter, Airlink, Malaysia Airports, Bourne
+  Leisure, KOA, Hershey Entertainment, Vidanta, Globalia, Loganair, CarTrawler, Boyne Resorts, Sky Express, Ibom Air, Citilink, Thai Lion
+  Air, Aspro Parks, Plopsa, Siblu, Indie Campers, Auto Europe, Hurb, Swiss-Belhotel, Divan, Santika, OYO, Sunwing, Sonesta,
+  Margaritaville, Kalahari, Unifi, Sun Group (Vietnam), Trans Studio, IMG Worlds, SITA, Travco, Budapest Airport, London City, Edinburgh,
+  Prague, Perth, Birmingham airports).
+- Many pages returned 404 (wrong titles) or 403: Fattal Hotels, Palace Resorts, Karisma, Constance, Blue Diamond, Coral Travel,
+  Verkehrsbüro, Falkensteiner, Roompot, Goldair, Aviator, Havas, Plaza Premium, Onyx, Atlantica, GHL (es), Silken, Muong Thanh,
+  loveholidays, Yeogi Eottae; sites: haven.com press office, bourne-leisure.co.uk, bintercanarias.com, boudl.com, palaceresorts.com (403),
+  pickalbatros.com (404), koa.com/news (404), grupovidanta.com (error page). globetrottergroup.ch did not resolve (network) - not retried.
+
+== COUNTS ==
+Names extracted / considered: 499 (DISC). All run through check.py: NEW 330, IN MASTER 76, ALREADY DELIVERED 43, POSSIBLE 28 (not
+resolved unless researched), LISTED 17, F1 PARTNER 5 (Miral/Yas, Gulf Air, VistaJet, Flexjet, Hahn Air). Researched in depth about 75;
+MAIN 41, WATCH 14, the rest left out with the reason in DISC/DUPS. check.py was run on each MAIN name with and without website.
+Signals: taken from the history / recent-events sections of the Wikipedia article (allowed by brief point 10); newsroom pages mostly
+refused. No marketing head was identified for any company (marketing_head_identified "no" throughout).
+
+== COVERAGE / GAPS ==
+- Covered: Japanese hotels, regional airlines, travel agency, parks; Chinese private and state airlines and a hotel chain; Korea luxury
+  hotels; Vietnam state tourism; Swiss tour operators; European airports (Milan, Budapest, London City, Edinburgh, Hamburg, Düsseldorf,
+  BER, Prague, Geneva, Birmingham) and Perth; US hotel franchisors, lifestyle brands, ski and campgrounds; ground handling (Unifi);
+  air-transport IT (SITA); car-rental tech (CarTrawler, Indie Campers).
+- Thin or not reached: Middle East hotels (Boudl, Elaf, TIME, Carlton, Emaar Hospitality, Omran - sites refused or not opened), Turkey
+  resort hotels (Maxx Royal, Titanic, Gloria, Voyage, Barut, Kaya), Africa hotels (Mangalis, Onomo, Azalai, Constance, LUX*), Latin
+  American resorts (Palace, Karisma, Blue Diamond, Excellence, Sandos, Mundo Imperial, Atlantica, Beach Park, Rio Quente), Indian
+  hotel/OTA long tail (FabHotels, Zostel, Postcard), Chinese hotel chains (7 Days, Dossen, Kaiyuan, Wanda), more airports (Bristol,
+  Adelaide, Nice Côte d'Azur, Stuttgart, Cologne, Salzburg, SAVE Venice, Bologna, Bahrain Airport Co, Quiport, Aerodom, Navi Mumbai,
+  Noida, Toronto Pearson), ground handlers (Groundforce, Goldair, Havas, Skytanking, Aviator, NAS), lounges (Plaza Premium, Dragonpass,
+  Encalm), holiday parks (Eurocamp, Sandaya, Capfun, Huttopia, Roompot, Vacansoleil), ski (Weisse Arena, Mountain Capital Partners,
+  Snowbird), car rental (Green Motion, Record Go, Cicar, Toyota Rent a Car, ACE).
+- About 280 DISC names remain "not researched". Not exhaustive.
