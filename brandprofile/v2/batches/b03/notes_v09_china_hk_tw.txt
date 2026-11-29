@@ -10,4 +10,37 @@ SOURCE | AppWorks portfolio (current and previous), https://appworks.tw/investme
 SOURCE | Taiwan NDC NEXT BIG cohorts 2021 and 2023, https://www.bnext.com.tw/article/64296/ndc-9-next-big and https://www.ctee.com.tw/news/20230821700891-439803 | companies on it: 22 | already known: 4 | listed, F1 partner or on the master: 2 | not found anywhere: 16 | of those with a qualifying figure: 0
 SOURCE | ACFIC 2025 China Private Enterprise Top 500 (revenue RMB 27bn+), https://finance.sina.com.cn/zt_d/subject-1756377102 | companies on it: 499 | already known: 236 | listed, F1 partner or on the master: 202 | not found anywhere: 61 | of those with a qualifying figure: 61
 SOURCE | Hurun China Food Industry Top 100 2025 (103 rows), https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=cfoodindustry | companies on it: 103 | already known: 10 | listed, F1 partner or on the master: 86 | not found anywhere: 7 | of those with a qualifying figure: 7
-SOURCE | CEC 2025 China Top 500 Enterprises (revenue RMB 48bn+; rows not also on the ACFIC private list), https://finance.sina.com.cn/zt_d/subject-1757920082 | companies on it: 280 | already known: 21 | listed, F1 partner or on the master: 125 | not found anywhere: 134 | of those with a qualifying figure: 134
+SOURCE | CEC 2025 China Top 500 Enterprises (revenue RMB 48bn+), https://finance.sina.com.cn/zt_d/subject-1757920082 | companies on it: 500 | already known: 248 (220 of them also on the ACFIC list above) | listed, F1 partner or on the master: 151 (26 of them unlisted parent groups whose brand is a listed company, left out by me) | not found anywhere: 101 | of those with a qualifying figure: 101
+SOURCE | Hurun China Restaurant Chains 2021 (52 rows; figures misaligned on page, none taken), https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=cfoods | companies on it: 52 | already known: 6 | listed, F1 partner or on the master: 27 (Tanyu counted here: a brand of listed Jiumaojiu) | not found anywhere: 19 | of those with a qualifying figure: 0
+SOURCE | IDG Capital portfolio (page shows a non-exhaustive selection; 7 companies plus one fund), https://www.idgcapital.com/en/portfolio | companies on it: 7 | already known: 1 | listed, F1 partner or on the master: 5 | not found anywhere: 1 | of those with a qualifying figure: 0
+
+SOURCES THAT WOULD NOT OPEN AND WHAT WAS TRIED INSTEAD
+- Matrix Partners China (matrixpartners.com.cn/portfolio, /en/): 404; homepage has no portfolio link. Not reached.
+- ZhenFund (zhenfund.com/portfolio): 404 "Locale not found". Not reached.
+- Gaorong (gaorongvc.com/portfolio): 404. Not reached.
+- Legend Capital (legendcapital.com.cn/c/invest.html -> /c/zhinengzhizao.html): company tiles load by script; English site legendcapitalco.com not tried. Not reached.
+- Granite Asia (graniteasia.com/portfolio): list loads by script, no names in HTML. Not reached.
+- Hillhouse / GL Ventures: no portfolio page (hillhouseinvestment.com has none; glventures.com returns 503 / an empty shell). Not reached.
+- Gobi Partners (gobivc.com/portfolio): 503. Horizons Ventures: page has no names. Lightspeed China Partners: site did not answer.
+- IDG Capital: page shows only a "non-exhaustive" selection (7 companies), recorded as such.
+- IT桔子 (itjuzi.com, unicorn and funding lists): HTTP 412. CB Insights unicorn list: 403. 36Kr funding lists: not tried (script-rendered).
+- Hurun API pages were read through WebFetch in 100k-character chunks; rows at chunk edges were lost and one chunk returned founders instead of companies (re-read for company names). The unicorn sweep is therefore partial (about 377 China/HK/Taiwan rows read of an estimated 381+ China rows plus HK and Taiwan); the gazelle sweep read 278 China/Taiwan rows.
+- A bulk download of the Hurun API with curl was refused by the session's permission check, so all Hurun reads went through WebFetch.
+
+HOW COUNTS WERE MADE
+- "listed" includes rows marked listed from a ticker shown on the source page, rows check.py flagged, and (Hurun food list, ACFIC, CEC, HongShan, restaurant list) rows I marked listed from own knowledge of their listing; every such own-knowledge mark is unverified. For the CEC list I also left out 26 unlisted parent groups whose brand is a listed company (for example the parents of Wuliangye, Weichai, XCMG, Conch, Moutai).
+- After each sweep I re-checked trading names and "also known as" names with found.py and removed rows that were already known under another name (Huawei, Cainiao, Liby, Kinghood, HEC, Bosai, Tianyuan Manganese, Pupu, Langjiu, Busy Ming and others); counts above are after those removals.
+- Qualifying figure: ACFIC and CEC rows carry 2024 revenue (all far above USD 150M); Hurun unicorn rows carry a Hurun valuation (USD 1B+); Hurun gazelle rows are marked "B valuation" only: Hurun defines a gazelle as valued at USD 500M+ but gives no figure per company, so each needs a figure and supporting evidence. Portfolio rows carry no figure unless a Hurun list matched them.
+- Sector on portfolio rows is a coarse mapping from the investor's own label (for example all Qiming "Healthcare" rows as Pharma & Biotech): researchers should correct it.
+
+COMPARABLE SOURCES NOT REACHED
+- Tencent, Alibaba, Xiaomi (Shunwei covered part), Meituan (Dragonball) and ByteDance investment portfolios: none publishes a full list.
+- CICC Capital, Shenzhen Capital Group (szvc.com.cn did not answer), China Structural Reform Fund and other state funds; Hongtai, Primavera, CDH, Boyu, Yunfeng, Joy Capital, Northern Light, Cowin, Fortune Capital, Oriza, Hidden Hill.
+- Specialised-and-new "little giant" (专精特新小巨人) national lists: about 14,000 firms published as image or PDF batches by MIIT and provinces; not paged in this run.
+- Hurun Global Cheetahs (USD 280M+, below the valuation route), Hurun China 500 (no listing field; mostly listed), Hurun Brand list, Fortune China 500 (listed only).
+- Hong Kong and Macau: no list of large unlisted Hong Kong or Macau companies was found; coverage of HK/Macau in this sweep is thin (HK rows came only from Hurun and AppWorks). Taiwan: NDC NEXT BIG and AppWorks only; the CommonWealth Top 2000 and Taiwan's unlisted large groups were not reached.
+
+WHAT THIS SWEEP KEPT FINDING THAT EARLIER STREAMS MISSED
+Two kinds. First, very large state-owned and private holding groups that sit above or beside listed companies and file no English material: provincial transport, construction and energy investment groups (Zhejiang Communications Investment, Shandong Hi-Speed, Guangdong Energy, Yunnan Construction Investment), central SOEs whose own shares do not trade (China Railway Engineering Group, Norinco, CSGC, China National Aviation Fuel, Sinomach-type groups), and private steel, petrochemical and fibre groups from the ACFIC list (Hebei and Shandong steel and refinery groups). They pass Route A on revenue by a wide margin but appear only under Chinese registered names. Second, China's venture-backed scale-ups in deep tech: robotics, semiconductors, batteries and energy storage, commercial space and AI models (Hurun unicorns and gazelles, Qiming and Source Code portfolios), most of which have no English press and were invisible to English-language searches and to Clay's revenue brackets.
+
+TOTALS: 14 sources opened (15 SOURCE lines; the Hurun unicorn list has two); 2,716 company rows checked; 909 not found anywhere, 905 unique DISC rows after 4 cross-source merges (Tasogare Coffee, KH Automotive, JD Energy, Space Transportation). Rows with a figure: 237 on a Route A figure (162 revenue, 75 Hurun valuation USD 1B+) and 186 with a Route B valuation hint (Hurun gazelles or valuation USD 0.5-1B), 482 with no figure (portfolio rows).

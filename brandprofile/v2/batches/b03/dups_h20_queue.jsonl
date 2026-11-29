@@ -1,5 +1,5 @@
 {"name": "QUALICORP", "why": "listed (B3: QUAL3; stockanalysis.com/quote/bvmf/QUAL3/ shows trading on 27 Nov 2026; ri.qualicorp.com.br shows ticker QUAL3)"}
-{"name": "Trisul", "why": "listed (B3: TRIS3; stockanalysis.com/quote/bvmf/TRIS3/)"}
+{"name": "TRISUL", "why": "listed (B3: TRIS3; stockanalysis.com/quote/bvmf/TRIS3/)"}
 {"name": "Elekta AB", "why": "listed (Nasdaq Stockholm: EKTA.B; stockanalysis.com/quote/sto/EKTA.B/)"}
 {"name": "Tieto Oyj", "why": "listed (Nasdaq Helsinki: TIETO; stockanalysis.com/quote/hel/TIETO/)"}
 {"name": "Oriola Oyj", "why": "listed (Nasdaq Helsinki: ORIOLA; stockanalysis.com/quote/hel/OKDBV/)"}
@@ -18,7 +18,7 @@
 {"name": "Lidl Suomi Kommandiittiyhtiö", "why": "IN MASTER as Lidl (check.py Lidl: master All New Brands); Finnish national entity"}
 {"name": "SLOVENSKÁ REPUBLIKA, S.R.O.", "why": "IN MASTER as Lidl: the full name in the Coface CEE Top 500 2025 (rank 130) is LIDL SLOVENSKÁ REPUBLIKA, S.R.O., Slovak national entity of Lidl"}
 {"name": "IMAGE SRL", "why": "ALREADY DELIVERED: the full name in the Coface CEE Top 500 2025 (rank 136) is MEGA IMAGE SRL (check.py Mega Image: delivered b02)"}
-{"name": "STAR ASSEMBLY SRL", "why": "not a separate company: Romanian assembly plant (Coface CEE Top 500 2025 rank 132, sector Mechanics and Precision) of the Mercedes-Benz group (Mercedes-Benz is a current F1 partner per check.py); see notes"}
+{"name": "STAR ASSEMBLY SRL", "why": "not a separate company (to re-check): Romanian assembly plant, Coface CEE Top 500 2025 rank 132, sector Mechanics and Precision, EUR 2,144m turnover; believed to be a Mercedes-Benz (F1 partner) transmission plant but NOT confirmed on a page (star-assembly.ro does not resolve)"}
 {"name": "Cepsa Bioenergia San Roque", "why": "IN MASTER as Moeve (formerly Cepsa; check.py Moeve: master All New Brands); single biofuel plant at San Roque"}
 {"name": "BRENNTAG COLOMBIA", "why": "not a separate company: Colombian national entity of Brenntag SE (brenntag.com/en-co/: 'Brenntag Colombia is a subsidiary of Brenntag SE'); Brenntag North America was ruled out the same way"}
 {"name": "MEDTRONIC COLOMBIA", "why": "not a separate company: Colombian national entity of listed Medtronic (Medtronic Iberica ruled out the same way)"}
@@ -36,4 +36,8 @@
 {"name": "ENGIE Solutions Middle East", "why": "not a separate company: engiesolutions.me says ENGIE Solutions is 'a brand of the ENGIE Group'; regional facilities-management unit of listed ENGIE"}
 {"name": "Molymex", "why": "not a separate company: Molymex (Cumpas, Mexico) is listed among Molymet's 'Plantas productivas' on molymet.com; a production plant of Molymet"}
 {"name": "etisalat cx solutions", "why": "not a separate company: customer-experience / contact-centre unit of e& (Etisalat group) in Egypt; eandcxs.com and etisalat.com.eg gave no separate identity; Etisalat group is listed (check.py LISTED?)"}
-{"name":"Everest Modern Pars Chain Stores","why":"Iranian company: Iran is under comprehensive US/EU/UN sanctions, so no Formula 1 sponsorship is possible; not a commercial prospect (canbo.ir, Clay row only)"}
+{"name": "Everest Modern Pars Chain Stores", "why": "Iranian company: Iran is under comprehensive US/EU/UN sanctions, so no Formula 1 sponsorship is possible; not a commercial prospect (canbo.ir, Clay row only)"}
+{"name": "NUEVO CAU", "why": "single-project vehicle: NUEVO CAUCA SAS is a road concession company (Supertransporte-supervised, CIIU F4210 road construction, Chía) per the Supersociedades 1000 data file; not a commercial brand"}
+{"name": "Extrafarma", "why": "not a separate company: Brazilian pharmacy chain bought (99.07%) by Empreendimentos Pague Menos (B3: PGMN3) from Ultrapar, closed 1 Aug 2022 for BRL 737.75m (investnews.com.br/negocios/pague-menos-conclui-compra-da-extrafarma-por-r-r-7377-milhoes); part of a listed group"}
+{"name": "Enaex", "why": "listed (check.py LISTED? Enaex S.A.; enaex.com/cl investor section publishes CMF interim statements; subsidiary of Sigdo Koppers per its Clay description)"}
+{"name": "Mellby Gård Holding AB", "why": "holding vehicle: family investment holding of founder Rune Andersson (marketscreener: founder and chairman of Mellby Gård AB); Ratsit shows the Mellby Gård Holding group as 111 companies, about 2,533 staff, about SEK 15.2bn turnover; its operating companies are the prospects (mellbygard.se is an unrelated care home)"}
