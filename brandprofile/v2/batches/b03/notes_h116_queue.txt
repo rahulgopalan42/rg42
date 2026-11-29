@@ -1,0 +1,46 @@
+h116_queue - queue researcher, 29 Nov 2026. INPUT in_h116.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 46, WATCH 16, DUPS 18 (80).
+check.py run on every name with and without website, without legal suffix and in English/Chinese forms.
+
+MAIN (46)
+- Norway (registry accounts confirmed via data.brreg.no API: all AS, not ASA): Stangeland Maskin, Advokatfirmaet Thommessen,
+  Intility, NordicEPOD, Sport Holding (Sport 1 / Intersport Norway / Anton Sport / Bergans; owners Gjelsten Holding 50%, O.N. Sunde 50%),
+  Gausdal Landhandleri (loss-making), Kredinor (Searchlight-led purchase announced Oct 2026, pending).
+- US asset managers (Form ADV PDFs from reports.adviserinfo.sec.gov; AUM and Schedule A owners read): iSAM, Seidler Equity Partners,
+  Reaves Asset Management, Richmond Capital Management, Contour Asset Management (Brummer & Partners minority), LCN Capital Partners.
+- Romania (topfirme.com filed-accounts directory; one source each, marked in exception_note; RON->USD 0.2213): FAN Courier,
+  Agro-Chirnogi (lead figure wrong: 2024 turnover RON 731m = ~USD 162m; sector moved to Agriculture), Intertranscom Impex, Bilka Steel, Concelex.
+- Balkans (Biznis.rs / CompanyWall rankings): AzVirt (Azerbaijani contractor; did Baku F1 track works 2015-16), Agromarket (Villager), Bimal (listing not confirmed).
+- Brazil (ABRAS 2026 PDF reread; revenue, stores and staff confirmed): Nordestão, Cavicchiolli, AmPm (parent Ipiranga IN MASTER: kept and marked),
+  Covabra, Torre Supermercados; Grupo Martins (IRTT figure is Smart network sales, not group revenue).
+- Turkey: Mescier Group (family group; TİM rank confirmed on its own site).
+- China (CNPP reproductions of ACFIC / CADA / CCFA rankings, reread): Yufeng (玉锋), Jiangxi Shentiandi Copper, Chengdu Metallurgical Experimental Factory,
+  Panzhihua Gangcheng, Zhongchen Holding (check listed cable affiliate), Inner Mongolia Xintai (新太), Sichuan Bangtai, Hongyue Auto, Jietongda, Lanchi,
+  C&D Auto (subsidiary of listed Xiamen C&D), 1919 liquor chain. Ownership/products not confirmed: Chinese company sites did not open.
+- India: Diamond India Limited (bullion trader, Crisil), Apraava Energy (CLP 50% / CDPQ 50%).
+- Other: Aéroport Marseille Provence (Route C, weak), Ignazio Messina & C. (Route C; revenue from dataset row, unverified),
+  Miller Valentine Construction, Warfel Construction (ENR figure unverified: PDF cut off before rank 300).
+
+WATCH (16): DIA Brasil (judicial recovery; owner unclear), Grid Solutions Enerji (probably national entity of GE - not confirmed),
+KEC Spur Infrastructure, Deepak Globalchem Pte, Mahadhan Agritech (lead figures are group figures), RKM Powergen,
+Strasbourg-Entzheim airport, SAMAC Martinique, Banco de Seguros del Estado, BICE, BHU, and five US contractors (no page).
+
+DUPS (18): already delivered/master: Aunde Teknik (Aunde Group), JTI Tütün (JTI), IGDAŞ, Tiryaki Tahıl (Tiryaki Agro), Posco Assan.
+Listed / part of listed: Kardemir Dış Ticaret, Ram Dış Ticaret (Koç), Meijin Energy Group (holds 38% of listed Shanxi Meijin),
+Sime Darby Motors China, Tech Data Advanced (TD SYNNEX), AES Colombia, Sasan Power (single-project, Reliance Power).
+Not commercial prospects / no own brand: 1888 Investments (Koch family office), CE Investment Management (Cameron family office),
+Dagligvare Gruppen Tromsø (Eurospar franchisee, NorgesGruppen), Banedanmark, Baku Metro, UNIRED Colombia (network-sharing vehicle).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Water Resources Group, LPX Group, Calhoun Construction Services,
+Dome Construction, Forte Construction, RKM Powergen, BHU.
+
+REFUSED / NOT REACHED: bhu.com.uy 403 (final); clpgroup.com 403 (final); ICRA rationale reports behind a guest form (not used);
+503 from stangeland.no, nordicepod.no, bilkasteel.ro, bimal.ba, whreaves.com, reavesassetmanagement.com, 1888investments.com,
+meijinenergy.com, dfpcl.com, rkmpowergen.in, unired.com.co, redesmart.com.br, lanchi.com.cn, domecc.com, forteconstructioncorp.com,
+martinique.aeroport.fr; DNS failure for gausdal-landhandleri.no, intertranscom.ro, cavicchiolli.com.br, supermercadostorre.com.br,
+aes-colombia.com, wrgmn.com, lpxgroup.com, zhongchencable.com. ENR PDF (chubb.com) is 6MB and was cut off at about rank 125.
+Searches: 1 Water Resources Group, 2 LPX Group, 3 Meijin Energy, 4 Sasan Power, 5 Apraava, 6 UNIRED = 6 of 6.
+
+GAPS: owners for most Romanian, Brazilian, Chinese and Indian companies; news pages read for few companies (signals_checked yes on 9 MAIN records);
+ICRA-based EBITDA leads could not be confirmed.
