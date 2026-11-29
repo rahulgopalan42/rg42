@@ -1,4 +1,6 @@
 """Usage: deliver.py <batch> <workbook.xlsx>
+DO NOT RUN WHILE RESEARCHERS ARE RUNNING: it rebuilds the register that check.py reads and records half-written research files as
+delivered, so researchers then see their own names as "already delivered" (this happened on 29 Nov 2026 at 18:52 UTC).
 Rebuilds the register, writes the workbook, then records what was delivered:
 v2/delivered/<batch>.json (ranked and watchlist names; these count as duplicates from now on) and
 v2/batches/<batch>/to_assess.json (names read off a ranking only; not delivered as prospects, so a later batch can assess them)."""

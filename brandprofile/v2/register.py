@@ -57,6 +57,8 @@ def build(master=None):
     for name, src, d in json.load(gzip.open(mp, 'rt', encoding='utf-8')): put(name, 'dup', src, d)               # 1. the master spreadsheet, every tab
     V = {}; VD = {}                                                                                                  # 2. already delivered under the revised methodology: kept apart, so a batch can be rebuilt
     for p in sorted(glob.glob(os.path.join(H, 'delivered', '*.json'))):
+        if os.path.basename(p) == 'older.json': continue                # the older-sheet brands sent on 29 Nov morning: since the user's instruction of 29 Nov 15:25 the lead file is
+                                                                         # research-only, so an older-sheet brand found by research is NEW and must be researched and delivered there
         src = 'delivered under the revised methodology: ' + os.path.basename(p)[:-5]
         for nm, site in json.load(open(p, encoding='utf-8')):
             for a in aliases(nm):
