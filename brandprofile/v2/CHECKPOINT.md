@@ -36,6 +36,14 @@ How to run it (each time an agent finishes):
    `deliver.py b03`, `consolidated.py ... --research-only --plain`, `tools/tier_sort.py`, `tools/vcons.py`, `.xls`, list page; plus
    the new deliverables: coverage matrix, register, Clay versus web breakdown, blind-spot assessment, limitations, parent list.
    A script for the coverage matrix does not exist yet (to write: from the register, research records, notes SOURCE lines).
+7. BEFORE THE NEXT BUILD (found 29 Nov 16:59 UTC): queue researchers are writing MAIN records whose only qualifying figure is an
+   unconfirmed ranking total (Failory, Hurun, ZoomInfo) and saying "unverified" in `exception_note` (h14: 25 of 42). The user's rule is
+   that financially unverified companies sit on the watchlist. Add the rule to build.py / classify: a record with no figure of kind
+   "reported" whose exception_note says unverified goes to Verification Required, and count how many that moves. Also re-check the
+   names researchers dropped as "listed" or "closed" from memory (notes of v08, v09, v02): they must be confirmed on a page.
+   Order for the no-figure portfolio names (about 20,000): named by two or more investors, buyout-owned, on a selective list
+   (Next40/120, Future Fifty, NEXT Unicorn, pre-unicorn cohorts, Hurun gazelles), then growth-investor portfolios, then seed ones:
+   add that ordering to queue.py for tiers 1 and 2 before running `tools/qh.py <n> <count> --tier1`.
 Safety net: a check-in is scheduled for 30 Nov 04:20 UTC (after the weekly usage reset) and the 1 Dec 00:10 UTC continuation stays.
 
 **Names the user asked about, 29 Nov 15:50 UTC**: "Would Atera, RH (Luxury Furniture), show up based on the parameters set".
