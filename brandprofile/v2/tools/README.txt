@@ -11,3 +11,5 @@ vcons.py     vcons.py <xlsx>: checks the consolidated workbook (headers, ranking
 where.py     where.py "Name" ...: where a name sits on the built list (ranked, verification, excluded and why)
 f1parents.py rows whose parent or shareholder is a current F1 partner
 dist2.py     score bands against whether a company's news was read
+to_xls.py    python3 to_xls.py <xlsx> <xls> (system python3 with LibreOffice): the workbook as one .xls file, which a download cannot unpack into a folder
+cmp_xls.py   cmp_xls.py <xlsx> <xls> (venv python, pip install xlrd==2.0.1): tab names, every cell value, fills, frozen header and filters of the .xls against the .xlsx

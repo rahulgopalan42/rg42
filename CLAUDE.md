@@ -48,4 +48,11 @@ Standing points from it:
   are kept and marked).
 - Send files with the file card in the conversation. Do not put files in the user's Google Drive: I did so once on 28 Nov 2026 without
   asking and the user said they do not want that.
+- File access, open since 27 Nov 2026: four times the user got "a folder" instead of a workbook when downloading an .xlsx card
+  (27 Nov 16:25, 28 Nov 06:18 and 06:33, 29 Nov 08:37). The .xlsx files are built the same way as ones the user downloaded, edited
+  and sent back earlier in November, so the cause is on the download side and is NOT confirmed (an .xlsx is a zip archive; the
+  likely cause is a browser or device unpacking it). On 29 Nov I sent the same workbook as one .xls made with
+  `brandprofile/v2/tools/to_xls.py` (check it with `tools/cmp_xls.py`), from a scratchpad folder holding only that file. Until the
+  user says an .xlsx opens again, send each workbook as that single .xls card: never two cards for one workbook (that confused the
+  user on 27 Nov), never a .zip, never Drive. The .xlsx stays in `reports/` as the record; the .xls is rebuilt from it in seconds.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.
