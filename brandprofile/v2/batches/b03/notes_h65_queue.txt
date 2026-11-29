@@ -1,0 +1,38 @@
+h65_queue NOTES (queue researcher, 29 Nov 2026). INPUT v2/batches/b03/in_h65.jsonl: 80 lines, all handled.
+MAIN 21 / WATCH 27 / DUPS 32 (21 + 27 + 32 = 80). WebSearch used: 6 of 6. Every line parses as JSON; no name appears twice.
+
+check.py: ran on every name, on name | website, and on the name without its legal suffix; also on short and English forms and
+parents (Mojang, Anora, Archer, Kone, Linak, Alshaya, Alghanim, Aljomaih, Alkhorayef, Alkaram, Aliaxis, Akij, ALEC Holdings,
+Swedbank, Hydro, Ribera Salud, Jupiter Aluminum and others).
+
+MAIN (route): Grupotec (A revenue), Basso Fedele / Olio Basso (A revenue, figure from the lead only: low conf), Fain Ascensores (A),
+Cementos La Union (A), Compañia Valenciana de Aluminio Baux (A; Jupiter Aluminum subsidiary), Luis Simoes Logistica Integrada (A,
+Spanish entity of Luís Simões group), P. Christensen A/S (A, aggregator figures), Energi Fyn Handel (A, list figure), Onvest
+Sijoitus (A), Swedbank Robur (A AUM SEK 2,539bn; subsidiary of listed Swedbank), Returpack / Pantamera (A revenue; Svensk Innebandy
+sponsor since 2015), Alsalam Aerospace (A state backing via SAMI/PIF), and Route C: Al Babtain Group, Al Khoory Group, ALBADDAD Group,
+Albras (Hydro/NAAC JV), alfran, Alianza Team, Alimentos Ideal, Al Abdulghani Motors, Al-Ahli Hospital.
+Most promising for F1: ALBADDAD (Gulf temporary event structures, 7,000+ staff), Al Abdulghani Motors (Toyota/Lexus Qatar; Toyota-Haas
+conflict noted), Al Babtain (MENA brand distributor).
+
+DUPS: already delivered or in master (Mojang, Linak, Allianz Trade France, Aliaxis Latam, Alkhorayef Petroleum, Alkaram Studio,
+Aljomaih Bottling, Akij Cement, Grupo Puma España, Ali Alghanim & Sons = master 'Alghanim Sons Group' near match, please confirm in
+duplicate review); listed (Altia/Anora, Archer, Making Science, AFP Habitat, Altshuler Shaham); national entities or units of
+multinationals (IBM Svenska, Facebook Sweden, Linde Sverige, Kone Elevadores, KPMG Abogados, Vestas Mediterranean, Inter Partner
+Assistance, Unibail-Rodamco Retail Spain, NCC Norge, Acciona Servicios Urbanos, Bansabadell Mediación, Centro de Seguros ECI,
+Layde Steel = Tata Steel service centre); single sites (Torrejón Salud, Al Hazm mall); holding vehicle (Pontegadea España);
+not a commercial prospect (Eskilstuna Kommunföretag, municipal).
+
+WATCH, no page (lead figure kept, marked unverified): AIM Global (DNS failed), AiPower México (DNS failed), Al Baladi Holding (503),
+Al Darwish Engineering (503), ALCOM Electrónicos de México (503), Alshaya Enterprises (403; may be Alshaya Group, in master),
+Aktor Como Intercity FM (no site).
+WATCH, page opened but no route shown: AI Mindset/Businfluencer (small agency, Clay bracket implausible), Al Emadi Enterprises,
+Al Emadi Hospital, Al Rifai Arabia, Al Salam Hospital Kuwait, Al Zaabi Group, Al-Balagh, Al-Musallam Group, Albario Engineering,
+ALEC Fitout (parent ALEC Holdings appears listed), Alfa Colombia (in Ley 1116 reorganisation), AGT Ağaç (ownership/listing not
+found), Almeer Technical Services, All Options, Alta Genetics (URUS), Fredfors Fabriks (holding, SEK 4.1bn but operations unknown),
+Al Watania for Industries (Al Rajhi Awqaf; parent and plants from search snippets only), AluK International, Afifi Group (fleet/staff
+from Clay text only), Al Ali Engineering.
+
+Gaps: owners not stated for Grupotec, Fain, Cementos La Unión, Luís Simões group, Returpack; Spanish revenues are single-entity filed
+accounts; Nordic list figures carry no year; hosts that did not resolve: www.laydesteel.com, www.fredfors.se, www.pc.dk,
+aipowermexico.com, aimglobal.co.ke, www.samialsalam.com.sa. signals_checked "no" for P. Christensen, Energi Fyn Handel, Onvest,
+Alsalam Aerospace, Al-Ahli Hospital.

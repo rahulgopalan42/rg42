@@ -1,0 +1,98 @@
+Clay discovery stream, batch 3, KEY clay_j09h_funded_band_apac (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Read first: task lines of clay_j09a / clay_j09h, notes_clay_j09f, notes_clay_j09g, notes_clay_j06 and notes_clay_j07 (neither
+j06 nor j07 read any of these 12 countries in the 201-1,000 band with the low revenue brackets; j06 covered only Singapore,
+Indonesia and Vietnam at 1,001-5,000 with no revenue bracket). clay_j03_backed_apac used description words, not this band.
+OUT: v2/discovery/clay/clay_j09h_funded_band_apac.jsonl (189 rows, appended after every page). Pages read: 10 (the cap).
+Saver: v2/batches/b03/scratch_cla/j09h_save.py (dedupes by domain inside this file). 23 rows share a domain with an earlier
+Clay OUT file and carry "also_in" (18 of them with clay_j03_backed_apac).
+
+Base filter (as clay_j09a): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly, industry in the 8 j09a industries
+(Software Development; Technology, Information and Internet; IT Services and IT Consulting; Computer and Network Security;
+Financial Services; Biotechnology Research; Medical Equipment Manufacturing; Semiconductor Manufacturing) all together (as the
+task asks), locations.any(country_name ... and is_headquarters = true).
+
+Query : pages read : rows saved : more remained?
+Q1 Singapore : 2 (p0-p1) : 40 : YES - UNFINISHED (continue from p2)
+Q2 Indonesia + Vietnam + Philippines : 1 : 20 : YES - UNFINISHED (p0 was 17 Indonesia, 3 Philippines, 2 Vietnam; split by country)
+Q3 Malaysia + Thailand : 1 : 19 (+1 repeat: Beyondsoft Malaysia, same domain as Beyondsoft Singapore) : YES - UNFINISHED
+Q4 Australia + New Zealand : 2 (p0-p1) : 40 : YES - UNFINISHED (continue from p2)
+Q5 Japan : 1 : 20 : YES - UNFINISHED
+Q6 South Korea : 1 : 20 : YES - UNFINISHED
+Q7 Hong Kong + Taiwan : 1 : 20 : YES - UNFINISHED (p0 was 16 Hong Kong, 4 Taiwan; split by country)
+Q8 (selective extension) all 12 countries, Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing
+   only : 1 : 10 new (10 were repeats of Q1-Q7/Q4p1 rows) : YES - UNFINISHED
+As in j09a/j09f, rows come back largest revenue bracket first: almost every page held "25M-75M" and "10M-25M" rows; only one
+"5M-10M" row (Arimac) appeared in ten pages. The 5M-25M low end of this band is unread in every country.
+
+Left for a follow-up run (exact parts, same base filter):
+- Q1 Singapore from p2 (split Financial Services vs Software/Tech-Internet vs IT Services; then 201-500 vs 501-1,000).
+- Q4 Australia + NZ from p2 (split Australia / New Zealand; then by industry as Q1).
+- Q2 split into Indonesia, Vietnam, Philippines: p1+ for Indonesia, p0 for Vietnam and Philippines alone.
+- Q3 split into Malaysia (p1+) and Thailand (p0 alone).
+- Q5 Japan p1+; Q6 South Korea p1+ (Japanese and Korean firms are under-represented in Clay's English descriptions; split by industry).
+- Q7 split into Hong Kong (p1+) and Taiwan (p0 alone).
+- Q8 p1+.
+- Extensions not attempted (as j09a/j09f): year_founded IS NULL; annual_revenue IS NULL; company_size "51-200" and "1,001-5,000"
+  in the same brackets; revenue "75M-200M" at 201-1,000 staff; annual_revenue in ("5M-10M","10M-25M") only (the Atera brackets).
+
+Counts by funding_range (all 189 rows): Funding unknown 119; $250M+ 6; $100M-$250M 13; $50M-$100M 20; $25M-$50M 10;
+$10M-$25M 12; $5M-$10M 3; $1M-$5M 5; Under $1M 1.
+By part (all rows):
+Q1 SG p0: unknown 11; $250M+ 2; $100M-$250M 2; $25M-$50M 1; $10M-$25M 2; $5M-$10M 2
+Q1 SG p1: unknown 12; $250M+ 1; $100M-$250M 1; $50M-$100M 3; $25M-$50M 1; $10M-$25M 2
+Q2 ID+VN+PH: unknown 9; $250M+ 1; $50M-$100M 5; $25M-$50M 2; $10M-$25M 2; $5M-$10M 1
+Q3 MY+TH: unknown 15; $50M-$100M 1; $25M-$50M 1; $10M-$25M 2
+Q4 AU+NZ p0: unknown 11; $100M-$250M 3; $50M-$100M 3; $25M-$50M 2; $1M-$5M 1
+Q4 AU+NZ p1: unknown 14; $250M+ 1; $100M-$250M 1; $50M-$100M 2; $10M-$25M 1; Under $1M 1
+Q5 JP: unknown 14; $100M-$250M 2; $50M-$100M 1; $10M-$25M 2; $1M-$5M 1
+Q6 KR: unknown 8; $250M+ 1; $100M-$250M 2; $50M-$100M 3; $25M-$50M 2; $10M-$25M 1; $1M-$5M 3
+Q7 HK+TW: unknown 16; $100M-$250M 2; $50M-$100M 1; $25M-$50M 1
+Q8 biotech/medical/semis: unknown 9; $50M-$100M 1
+NEW rows (143): unknown 100; $250M+ 1; $100M-$250M 6; $50M-$100M 10; $25M-$50M 8; $10M-$25M 9; $5M-$10M 3; $1M-$5M 5; Under $1M 1.
+
+Counts by check status (disc_check.py): NEW 143, IN MASTER 21, POSSIBLE 13, ALREADY DELIVERED 10, F1 PARTNER 1, LISTED 1 (total 189).
+By part: Q1p0 NEW 15 / MASTER 4 / POSSIBLE 1; Q1p1 NEW 17 / MASTER 3; Q2 NEW 16 / POSSIBLE 2 / MASTER 1 / DELIVERED 1;
+Q3 NEW 14 / POSSIBLE 3 / MASTER 2; Q4p0 NEW 14 / MASTER 3 / POSSIBLE 2 / F1 1; Q4p1 NEW 15 / POSSIBLE 4 / DELIVERED 1;
+Q5 NEW 15 / DELIVERED 3 / MASTER 2; Q6 NEW 12 / DELIVERED 4 / MASTER 3 / LISTED 1; Q7 NEW 16 / MASTER 2 / POSSIBLE 1 / DELIVERED 1;
+Q8 NEW 9 / MASTER 1.
+IN MASTER: Funding Societies, Atome, Thunes, Amber Group, Xendit, TNG Digital, Bitkub, TMGM, Deputy, Axi, Sakana AI, LegalOn
+Technologies, Tridge, Bucketplace (Ohouse), Dunamu, RedotPay, Perfect Corp., Validus Group, M-DAQ Global, Mirxes, Morse Micro.
+ALREADY DELIVERED (b03): ESB, Preferred Networks, IDC Frontier, T2, Weverse Company, Rebellions, FuriosaAI, Kakaomobility,
+GF Securities (Hong Kong), CDC.
+F1 PARTNER: Pepperstone (Aston Martin).
+LISTED: Yeogi Eottae / GC Company (gccompany.co.kr) - check.py matched a listed name; my reading is not confirmed, review.
+POSSIBLE, my reading (decide in the duplicate review): Beyondsoft Singapore vs Beyon (Bahrain GP partner) - different;
+Flip (flip.id) vs Flipkart - different; BAEMIN Vietnam vs Woowa Brothers (master) - same group, and the Vietnam unit closed on
+8 Dec 2023 (its own text): NOT a prospect; Boost (myboost.co, Malaysia) vs Boost Juice / Boost Mobile - different; Arvato
+Systems Malaysia vs Arvato Group (master) - same group: duplicate; Hilti Asia IT Services vs Hilti AG (master) - captive unit:
+duplicate; GROW Inc vs Growatt / Grow Mobility - different; Sonder (sonder.io) vs SonderMind - different; Tether.io vs Tether
+(master) - same company: duplicate; VALD vs Val de Gascogne - different; Shift (shift.com.au) vs Shift Technology - different;
+Tally Group (tally.co) vs Tally Solutions - different; Auror vs Aurora Coop / Aurora Solar - different.
+
+NEW rows with a Clay funding range of $50M+ (leads only; confirm equity totals on an independent page):
+Patsnap ($250M+), YouTrip ($100M-$250M; own text "raised over US$110 million to date"), Culture Amp, Octopus Deploy, Quoine
+(39 staff; status after the Liquid exchange events not checked), Cornerstone Robotics ("surgical robotics unicorn"), Barrenjoey
+(all $100M-$250M), Bibit.id, JULO, AdaKami, Pluang, Zeller, Compass Education, Myrealtrip, wadiz, AI Rudder, Qapita (all $50M-$100M).
+Shift ($250M+) is POSSIBLE only on name; its range may include debt (it is a lender) - confirm equity.
+Other NEW leads from the companies' own Clay text (unverified): Privy (Series C US$48M led by KKR), KPay ("USD 55 million Series A",
+2024), Wati (Tiger Global, Sequoia, DST Global, Shopify), PayMaya (41 million users), LinkAja (state-owned-enterprise alliance),
+PayNet (Malaysia's national payments network), Setel (PETRONAS ecosystem - check ownership), Ensign InfoSecurity (largest
+pure-play cybersecurity provider in Asia), Zilingo ("sales volume exceeds US$1bn" - GMV), BIT/Matrixport ("manages over US$7
+billion"), Validus/Prospa/Shift (lenders: loan volume is not revenue), Wecare Probiotics ("Top 3 globally in sales" of probiotic
+powder; HQ really Suzhou), Medline Australia (unit of Medline; check whether the parent's shares now trade), TableCheck,
+Propeller, VALD (5,000+ elite sports organisations - a sports-tech link), Raffles Family Office, Gene Solutions (3 million tests),
+Kakao Style, Toss Securities (Toss group). TMGM (on master) already sponsors Chelsea FC in APAC.
+Not prospects as they stand (from their own descriptions): RiDiK (CLPS, Nasdaq), Antalpha (NASDAQ: ANTA), Gogolook (TWSE 6902,
+listed 2025), Tranglo (60% CURRENC Group, Nasdaq; 40% Ripple), SCB TechX (SCBX group, listed), Enseval Medika Prima (Kalbe Farma,
+listed), PT Haida Agriculture (Guangdong Haida Group, listed), Advanced Micro Foundry (GlobalFoundries), ZStack (Alibaba Cloud),
+KINTO Technologies (Toyota), Shiseido Interactive Beauty (Shiseido), Prudential Japan Technology (Prudential), ATA IT (National
+Bank of Canada), IBMDT (IBM / Krungthai JV), Hilti Asia IT Services, Arvato Systems Malaysia, Kakao Brain / Kakaopay Securities /
+Kakaomobility (Kakao group), NAVER Z (NAVER), GF Securities (Hong Kong) (GF Securities), Macnica Cytech (Macnica group), Versent
+(Telstra - check), ezyVet (IDEXX - check), SICE ANZ (SICE / ACS - check), SAI Digital (Concentrix link - check), BAEMIN Vietnam
+(closed). Size bands are not reliable: many 201-1,000 rows show far fewer staff (Forex Japan 6, Medicaroid 22, Doo Technology 31,
+GP Outsourcing Asia 34, Quoine 39, Credo Diagnostics 42): treat as unverified. Clay's revenue brackets understate venture-backed
+firms (Patsnap, Culture Amp, Tether and Cornerstone Robotics all sit at 10M-75M).
+Domains to fix in research: Pluang (Clay gives onelink.me, a link shortener), Kakao Style (ninehire.site, a recruiting host),
+Prudential Japan Technology (prudential.com, the parent), Kakao Brain (kakaocorp.com, the parent).

@@ -1,0 +1,22 @@
+h61_queue NOTES (29 Nov 2026). INPUT in_h61.jsonl: 80 lines, all handled.
+
+RESEARCHED: MAIN 28, WATCH 10.
+MAIN Route A (revenue on a page or ranking): Moner Cocoa, Harald Nyborg, Via Biler, Rivona, Grupo Alacant (input name Asociacion De Industrias Alicantinas Del Helado Y Derivados; EUR 225m 2024, Investindustrial), Jose Jareño, Aragonesa De Piensos, Nervion Industries, Helados Estiu, Metra, UNOX (EUR 360m+ 2025), Tractafric Equipment (EUR 489m 2024), Travel Retail Norway.
+MAIN Route C (indicators; several rest partly on a Clay bracket, marked unverified): TransGlobe Life Insurance, Triangle Group, TRR Group, Tropic Skincare, Trioworld, ULMA Packaging, United Safety, TTTech, Turbotech, Utopia Pharmaceuticals, Unimer Group, TransPak, UC CHRISTUS, TTEP, Trulite.
+WATCH: Total Data Ltd, Trianz, Trigema, Trucchi's, Tyton Power, Urvaseo (no route shown); no page: TPO (tpo.biz does not resolve), UGN AS (503 twice), UKA Group (site redirects to an unrelated surf shop), United Glass (no website, LinkedIn 403).
+
+LEFT OUT (DUPS 42): already delivered / on master 14 (Studenac, UBASE, Unimed Nacional, Danfoss PE, Toshiba ESS, Pågengruppen, Caverion Sverige, Sofidel Spain, Turck Banner Malaysia, Unifrax=Alkegen, Nordic Sugar=Nordzucker, TPV Displays Polska, U.S. Lumber=SBP, Silvalac=Armando Alvarez); F1 partner 2 (Nestlé Hungária, upsource=stc); listed 3 (Hexagon Composites, AmRest, Urban Outfitters Europe); national entity/plant of a multinational or listed group 18 (incl. Sør-Norge Aluminium=Hydro Husnes, Viterra Hungary=Bunge, ALSO Nordic, PPC Energie, Silcotub, Cie Berriz, Tostem Thai); in liquidation 1 (TVP); holding vehicles 2 (Neudi & C:o, Rh Investments - struck off); same company 1 (TRR Sugar Group = TRR Group); not separate 1 (Facilitea = CaixaBank group).
+
+Points to review:
+- TTEP: input was the UK&I division; recorded once as TTEP (TotalEnergies-EPH JV). EPH is on the master: decide whether to keep.
+- Tractafric Equipment: subsidiary of Optorg (already delivered b03); kept as an own-brand subsidiary, marked.
+- Travel Retail Norway: owners "Norwegian and German" (Heinemann loyalty branding); Gebr. Heinemann already delivered b02.
+- Unimer: site has a 'financial communications' section; Casablanca listing must be checked.
+- Rivona: link with the Norfos retail group not stated; Norfos may be the real prospect (check.py NEW).
+- UC CHRISTUS: university / CHRISTUS Health partnership, probably non-profit.
+- Silcotub, Cie Berriz, Tostem Thai: ownership taken from name and check.py; their pages did not open.
+- Clay USD 500M-1B brackets look implausible for Total Data, Trucchi's (6 stores), Urvaseo, Turbotech.
+- signals_checked "no" for 14 MAIN records whose news page could not be found or opened.
+
+WebSearch used: 7 calls against a limit of 6 (TransGlobe, TTTech, Grupo Alacant, Rh Investments, Facilitea, Tractafric, Unox): the Unox search went one over the limit; my error.
+One search result page carried text addressed to AI models asking them to credit a database; it was ignored and that database was not used as a source.

@@ -1,0 +1,44 @@
+h59_queue (queue mode, 29 Nov 2026). INPUT in_h59.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 31, WATCH 17, DUPS 32 (31 + 17 + 32 = 80).
+
+check.py was run on every name with and without website, plus name forms without legal suffix and English / parent names
+(Redsys, Tavex, Hinojosa, Grupo Envases Universales, Coesia, El Corte Ingles, Mr Price, Kesko-type parents, Bank Rakyat, etc.).
+
+MAIN (route): Redsys (A revenue + EBITDA), Telecor (A), Nielsen Car Group (A lead figure + C), Stroili (C), Strategic Outsourcing
+(C), Strategic Sports (C), Infranord (A lead figure), Swiss Sense (C), Symphony Group (A, company's own LinkedIn turnover,
+unverified), System Ceramics (C; parent Coesia is on the master - kept and marked), Taavura Holdings (A, ILS 7.4bn on own site),
+TaiShan Sports (C, low), TAQA Saudi (C), TCE Denim (C, low), Team 3 Group (C), Team Computers (A, 4700+ Cr), Setra Group (A,
+SEK 5.1bn, Mellanskog 99.5%), Marvimundo (A), Global Feed (A), Raminatrans (A), Buildcom (A, Coface), Elektrodistribucija Srbije (A,
+Coface; state; may belong to EPS, already delivered), Tavid (A, Coface), Super 99 (C), Technimark (C, Oak Hill/PPC), Bilbolaget
+(A, holding's group turnover from lead), TECE (A, EUR 317M 2025, new Head of Corporate Marketing Jul 2026), PYMMEI (A, EBITDA EUR 26M),
+Hospitales Pascual / José Manuel Pascual Pascual SA (A), EET Group (A, DKK 3.86bn 2025), Sushi Express (C, 524 outlets, 5 countries).
+
+WATCH: Sun Valley Investments (AUM USD 1B+ only), Summit Group Thailand, Tasty Restaurant Group, Tatar Holding, TPT (parent IXL
+already delivered), Technoedge Global, Trient AS (holding vehicle, operating group not identified), Parfait Förvaltnings AB, ACME
+Grupė, Super Cola, Supermercados Xtra, Superseis, Zona Sul, Irmãos Gonçalves, Pague Menos (SP supermarkets), Takaful IKHLAS
+(divestment to Bank Rakyat agreed Aug 2026; no figure), Studio 88 (Mr Price division; no figure).
+
+DUPS (32): already delivered 4 (Stream Realty, Drylock, TalkTalk, Hemsö); national entities / plants / units of listed or known
+groups 19 (Lenovo DK, Kaufland HR, Ameropa Grains, Disa Energy, PwC DK, Ford Polska, Coca-Cola HBC Romania, Bosch CZ, Lear CZ,
+Eurovia CZ, WSP Sverige, Iberdrola Renovables CLM, Croda Iberica, Basic-Fit Spain, DCC Energi Danmark, TCS iON, Envases Universales
+Iberica, Cartonajes Bernabeu = Hinojosa plant, VV-Autotalot = K-Auto/Kesko); brands without separate company 2 (Swissôtel/Accor,
+Swift Prepared Foods -> JBS); regional S Group co-op 1 (SSO); listed 4 (Arctic Paper, Medika, Tainergy, Summit Bank = Bank
+Makramah); Russian 1 (TechnoNICOL Asia); unidentifiable 1 (Talent Connect, Clay row points at jerashholdings.com).
+
+NO PAGE (written to WATCH with the lead figure marked unverified): ACME Grupė (acme.lt / acmegrupe.com / acme.eu do not resolve),
+Super Cola (site in maintenance), Irmãos Gonçalves (403), Parfait Förvaltnings AB (no registry hit), Supermercados Xtra and
+Zona Sul (sites open but carry no company data).
+Sites that failed: redsys.es (login redirect), sushiexpress.com.tw (403), superseis.com.py (403), irmaosgoncalves.com.br (403),
+eet.com (503/403), medika.hr (503), trient.no (503), vvauto.fi (503), pymmei.com and edistribucija.rs (do not resolve),
+tainergy.com.tw (503), summitbank.com.pk (DNS).
+
+Lead figures not reconfirmed on a page: Nielsen Car Group, Infranord, Bilbolaget (Nordic list, year not stated); Buildcom,
+Elektrodistribucija Srbije, Tavid, ACME (Coface CEE Top 500 2025). Spanish revenues (Telecor, Marvimundo, Raminatrans, Global Feed,
+J.M. Pascual, PYMMEI) were confirmed on the elEconomista ranking page; Redsys and PYMMEI also on their company pages there.
+
+New lead for discovery (not in input): Grupo Vierci (Paraguay; ~24,000 direct staff, 100+ brands, operations in 9+ countries;
+check.py NEW) - worth a research line of its own.
+
+WebSearch used: 7 against a limit of 6 (ABRAS ranking, Medika, Tainergy, Summit Bank, TECE, José Manuel Pascual Pascual SA,
+EET Group). The seventh (EET Group) went over the limit by mistake.

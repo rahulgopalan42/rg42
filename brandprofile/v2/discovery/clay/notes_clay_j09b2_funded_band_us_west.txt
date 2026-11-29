@@ -1,0 +1,63 @@
+Clay discovery stream, batch 3, KEY clay_j09b2_funded_band_us_west (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09b_funded_band_us_west (read its NOTES first). Tools: mcp__Clay__search-companies + load-more-search-results only.
+No enrichment, no render, no WebSearch, no WebFetch.
+Query unchanged from clay_j09b: company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M"), locations.any(country_name = "United States" and
+is_headquarters = true and state_or_province in ("California","Washington","Oregon","Colorado","Utah")), one industry per query.
+Exclusion: every domain in v2/batches/b03/scratch_cla/j09b_exclude.json (clay_j01c, j01e, j07) plus every domain saved in
+v2/discovery/clay/clay_j09*.jsonl (1,540 domains, list in scratch_cla/j09b2_exclude.json). Saver: scratch_cla/add_j09b2.py.
+OUT: v2/discovery/clay/clay_j09b2_funded_band_us_west.jsonl - 87 rows, appended after every page.
+
+How "from page 2" was handled: the three industries had been run together in j09b Q6 (p0-p1 read). Run alone, each is a new query
+with its own order, so each was read from its first page and every row whose domain j09b had already saved was skipped (not saved
+again). Result: the alone-runs were short, so Q6 is now finished.
+For Q2 and Q4 the same query was re-run, page 0 (already read by j09b) was passed through without saving, and reading started at page 1.
+
+Calls made: 12 (10 pages carrying rows, 2 queries returning zero rows). Of the 10 row pages, 2 were pass-through page 0s.
+
+Query : pages read : rows seen : rows saved : more remained?
+Q6a Biotechnology Research alone : p0-p1 : 29 : 6 : NO - finished (p0 = 20 rows, all already saved by j09b; p1 9 rows, 3 already saved)
+Q6b Medical Equipment Manufacturing alone : p0-p1 : 26 : 8 : NO - finished (p0 20 rows, 18 already saved; p1 6 rows)
+Q6c Semiconductor Manufacturing alone : p0 : 0 : 0 : NO - Clay returns no rows for this band in US West; also tried
+    industry in ("Semiconductors","Semiconductor Manufacturing"): 0 rows.
+Q2 Technology, Information and Internet : p1-p3 (p0 passed through) : 60 : 53 : YES - UNFINISHED (p4+ unread; 7 rows skipped as already saved)
+Q4 IT Services and IT Consulting : p1 (p0 passed through) : 20 : 20 : YES - UNFINISHED (p2+ unread)
+
+Counts by funding_range per part (rows saved):
+Q6a Biotech: unknown 6
+Q6b Medical: unknown 8
+Q2 Tech/Internet: unknown 38; $250M+ 1; $100M-$250M 1; $25M-$50M 3; $10M-$25M 2; $5M-$10M 6; $1M-$5M 1; Under $1M 1
+Q4 IT Services: unknown 18; $25M-$50M 1; $10M-$25M 1
+All rows (87): unknown 70; $250M+ 1; $100M-$250M 1; $25M-$50M 4; $10M-$25M 3; $5M-$10M 6; $1M-$5M 1; Under $1M 1.
+
+Counts by check status (disc_check.py): NEW 79, POSSIBLE 7, ALREADY DELIVERED 1 (total 87).
+By part: Q6a NEW 6; Q6b NEW 7 / POSSIBLE 1; Q2 NEW 47 / POSSIBLE 5 / DELIVERED 1; Q4 NEW 19 / POSSIBLE 1.
+ALREADY DELIVERED: Wheels (wheels.co, b03).
+POSSIBLE matches, all look like different companies on the names shown (review): Eco Polymer Sci. & Tech (matched Ecopol, Ferrari
+partner), Fast (fast.co; Fastweb, Fastfrate, Fastjet), Seel (Seeley International), Spring (spri.ng; Spring Health), Dista
+(Distalmotion), Sierra7 (Sierra), Provectus (Prove).
+
+Leads with a qualifying-looking figure (confirm on an independent page; Clay ranges are leads, not facts):
+- Spotter (spotter.com, Los Angeles): Clay funding $250M+; its description says over $940 million deployed to YouTube creators
+  (catalogue capital deployed, not revenue or equity).
+- Fast (fast.co, San Francisco): Clay funding $100M-$250M; employee_count 1,124 in Clay; check whether it still operates.
+- Peek (peek.com): description states "raised over $150 million" and "$7B in bookings" - NOT saved here, domain already saved by an
+  earlier j09 run. Same for Assort Health ("over $222M raised"), AnchorFree ($250M+), Womply, Pallet (already saved earlier).
+Nothing else in this run carries a Clay range of $50M+. The band's yield is now mostly funding-unknown service firms.
+
+Not prospects as they stand (from their own descriptions): BrightRoll (Yahoo brand), MaxCDN (acquired by StackPath), Cloudways
+(a DigitalOcean company), VideoVerse (now part of Minute Media), WorkRamp (Learn:Up by Confirm), Findly (now Symphony Talent),
+Hathway (now Bounteous), MyHealthTeam (a Swoop company), Simple Finance (banking by BBVA USA), Wheels (part of Overseas Moped
+Investment and Holding Pte Ltd), Kommo en Espanol (language page of Kommo), Quantela (description says HQ Billerica, Massachusetts).
+Many rows show 0-12 staff despite the 201-500 band (STRIVE Medical 1, Classic VentCare 1, Healthward 1, ADS Dental 1, Bioeasy 2,
+Codeship 2, Zeck 0, Companyjaver 0, Criptomoneda YTC 4, etc.): probably not of scale. Rows with no usable domain were saved with an
+empty domain: STRIVE Medical, Companyjaver (website is a LinkedIn admin URL), Hathway, Beepi (site beepi.com), Avatara,
+Speedster Now (linktr.ee), Criptomoneda YTC (Facebook page).
+
+Still unfinished in the US West band (for a further follow-up):
+- Q2 Technology, Information and Internet from page 4 (split California vs WA/OR/CO/UT if long; yield is falling).
+- Q4 IT Services and IT Consulting from page 2 (low yield: 1 of 40 rows read so far has a funding range above $10M).
+- Extensions suggested by j09b and not run: the same band with year_founded IS NULL; company_size "51-200" and "1,001-5,000";
+  revenue "75M-200M" for US West 201-1,000.
+Finished in this band: Software Development, Computer and Network Security, Financial Services (j09b); Biotechnology Research,
+Medical Equipment Manufacturing, Semiconductor Manufacturing (this run).
