@@ -1,0 +1,25 @@
+h100_queue NOTES (29 Nov 2026). INPUT in_h100.jsonl: 80 lines, all handled.
+MAIN 34 | WATCH 31 | DUPS 15. check.py run on every name with and without website, without legal suffix, under brand/English forms; renamed MAIN/WATCH names re-checked NEW.
+
+RESEARCHED - MAIN (34)
+Route A AUM (SEC Form ADV PDFs via IAPD, Item 5F regulatory AUM, Item 5A staff, Schedule A owners): Silver Creek Capital Management (own site USD 10.5bn, employee/founder owned), IDR Investment Management, Arin Risk Advisors, Champlain Investment Partners, Tenor Capital Management, PlanMember (429 staff; Equitable Distribution Holding preferred stake), Jericho Capital, SummitTX Capital (Bass-linked Thru Line/Fine Line entities), McQueen Financial Advisors (AUM mostly non-discretionary, flagged), One Investment Management (OneIM; Rajeev Misra entities; own site USD 11.8bn; Abu Dhabi/London/NY/Tokyo), Hantz Group (700 staff, own site 21B+), Meketa Investment Group, Axonic Capital, Sound Point Capital Management (USD 37.0bn; Assured Guaranty 30% from 2023).
+Route A funding / valuation (each round or total from a page): Apollo GraphQL (USD 130M Series D 2021, >1.5bn), commercetools (rounds sum ~USD 302M, 1.9bn, ARR >100M, profitable, new CMO Oct 2026), Staffbase (145M+115M, 1.1bn), osapiens (247M sum, unicorn Jan 2026), Jerry (~242M page total incl. some debt, flagged), Yugabyte (188M Series C, 1.3bn), OfferUp (381M to Dec 2022), FreshToHome (121M+104M), Resilience (225M+), Rillet (>100M), Lumilens (900M+, ~5.5bn), Nirvana Insurance (100M Series D), Noah Medical (150M Series B), Encoded Therapeutics (275M Series F Sep 2026), X-Bow Systems (105M Series B).
+Route A revenue (registry or own site): Norsk Kylling (NOK 2.31bn FY2025, EBITDA NOK 295M, proff.no; parent Rema Industrier), Risa (NOK 1.94bn FY2025 proff.no; own site 2.2bn, 600+ staff), Söderbergföretagen (own site SEK 2.5bn, 550 staff, family-owned).
+Route C: EWII (700 staff, 4,000+ charge points; list revenue unverified), Eagle Creek Renewable Energy (85 hydro plants, 18 states; Apollo funds acquisition Oct 2025).
+Several undated figures (Nirvana, Noah, X-Bow, Lumilens funding) come from the companies' own pages without dates: flagged in outstanding.
+
+LEFT OUT - DUPS (15)
+Already known: Danish Crown Jönköping (Danish Crown IN MASTER), Abena Produktion (Abena delivered), Dream (Dream Security IN MASTER), Binance.US (Binance on master), Movile (holding of iFood, delivered).
+Listed: EQT AB (Nasdaq Stockholm), Venky's (BSE/NSE).
+Not a separate company / merged away: Stora Enso Pulp AB, salesforce.com (Sweden; Salesforce F1 partner), Sprott Asset Management USA (Sprott Inc.), D2iQ (Nutanix), Endpoint (First American Title), Soft Machines (domain now unrelated).
+Compliance: NSO Group (US Entity List).
+Not a commercial prospect: Novafos (municipal water utility).
+
+WATCH (31): no route shown on a page.
+Clay rows with funding range only (no page states the amount): Assort Health, Campfire, Deepwatch (180M 2023 mixed equity/credit, split not stated), Nomad Health (equity+debt mix; staffing wind-down 2026), GudangAda, IQ Fiber, Level99, Milhaus, Dominion Financial (USD 5bn+ loans funded, volume not revenue), Wrapbook, restor3d, McNeill Hotels (USD 110M gross revenue 2021 only).
+Nordic list rows not confirmed: Restel (restaurants; relation to Restel Hotellit Oy unclear), Salomaa Group (EUR 180M list figure may include billings).
+No page (nothing opened; lead figure kept, unverified): LayerX (403), Nelogica (403), Vind AS (identity unresolved), Petra, AS (identity unresolved; may be Czech/Slovak), VDK Groep (domain unrelated; check whether it is the "VDK" Dutch GP Event Supporter), Velvex, Versant, Vimal Elaichi (503), vimobil (login page), Voke (redirect not read), Volt Sport (503), Volvo Automobilia (DNS), Water & Pipeline Services (parked domain).
+Sponsor rows with own page but no size: VNOM (Dutch technical staffing), voetbalshop.be, WASZP, Vrolijk (identity uncertain).
+Most likely to qualify with one more source: LayerX, Deepwatch, Assort Health, Campfire, Wrapbook, GudangAda, Restel, Salomaa, Dominion Financial.
+
+WebSearch used: 6 of 6 (Apollo GraphQL, Staffbase, Deepwatch, Rillet, FreshToHome, Resilience funding); every figure used was then confirmed on a fetched page. Hosts that did not resolve: www.salomaagroup.fi, www.volvoautomobilia.be. Scratch: scratch_h100/ (rec.py, w1-w3.py; ADV texts deleted).

@@ -1,0 +1,35 @@
+h102_queue - queue researcher, 29 Nov 2026. INPUT in_h102.jsonl: 80 lines (40 k03_nordics turnover-list leads, 40 y06_aum_managers SEC Form ADV leads). All 80 handled.
+check.py run on every name with website, without, without legal suffix, and on brand/parent forms (Mathem, Oda, Intersnack, Allente, CAF, NES Fircroft, BeSafe, Glastad, etc.).
+WebSearch used: 6 of 6 (RAO Nordic owner, Bong listing, HTS Hans Torgersen, NES Advantage, Asipex, Arpe Kjeldsholm).
+
+MAIN 46 (all Route A)
+- Nordic, revenue: NorDan (site: >NOK 5bn, 2,600 staff, 14 factories; family business; UK acquisitions 2025-26), Mathem (part of Oda Group; site 2.1bn 2023; left reconstruction Aug 2025),
+  Allente (wholly owned by Viaplay Group since Nov 2025; ~1M customers, 4 countries; figure is the Norwegian entity), EuroMaint (owner CAF), Estrella (Intersnack, which is IN MASTER:
+  subsidiary-of-master question), Skövde Slakteri (Gudruns), Lloyds Apotek / DOZ Apotek (Admenta; owner not confirmed), Asplan Viak (foundation-owned, 1,300 staff),
+  HTS Hans Torgersen & Sønn (BeSafe, Hamax; third-party profiles only), GDL (site: >SEK 2bn), Axavia, Glastad (family group, hotels), Arpe Kjeldsholm (72 staff per profile),
+  Burgsvik Group (family hospitality group), NES Fircroft (input NES Advantage AS = its Norwegian unit; site: turnover >USD 3bn, 2,200 staff, 80+ offices, AEA Investors since 2012).
+  Most Nordic figures rest on the single largestcompanies.com list (legal entity, year not stated): said in exception_note, conf low/medium.
+- US/AU asset managers, AUM (SEC Form ADV regulatory AUM from the lead; firm site opened for each; firm-stated AUM added where shown: Wynnchurch 9.1bn, 400 Capital 7.5bn,
+  Crossmark 9.4bn, Westport 9.0bn, Orchard 9.2bn, BGA >7bn, Bolton 19bn): GraniteShares, Ellington Management Group, Crawford, Wynnchurch, Cabot Properties, Americana Partners,
+  400 Capital, Deerpath (PGIM bought the remaining interest Jul 2026), J.F. Lehman, Crossmark, Kingsview, Atreides, Westport, Arkadios, Hardman Johnston (100% employee-owned),
+  Hamlin, Orchard Global (Ogam), Blue Torch, Gresham Investment Management (Nuveen link NOT confirmed - check before outreach; Nuveen is a Williams partner), GuidedChoice,
+  Horizon Investments, Resolution Capital (AU), Aureus, Battery Global Advisors, Deep Track, Elevation Point (Merchant stake Nov 2026), Bolton Global Capital (not the Italian
+  Bolton Group on the master), Nicholas Hoffman, J.W. Cole, Proficio, R.M. Davis. Ownership mostly not stated on homepages: "requires verification".
+  Fit for these is modest (hospitality for investors/clients; no consumer brand).
+
+WATCH 9
+- Ruta Entreprenør: revenue would qualify but company is in court reconstruction (draft plan gives creditors all net assets).
+- Golden Heights AB (publ): registry shows 2 staff, conflicts with the list figure; goldenheights.se is an unrelated hostel.
+- Oy Asipex Ab: financial holding; aggregator revenue EUR 13.4m 2025 vs list EUR 162m; no brand.
+- no page: Norsk Elkraft Danmark (norskelkraft.no/.com do not resolve), Skyview Investment Advisors (no site; skyviewia.com no DNS), Chatham Asset Management (unfetchable),
+  Mesa West Capital (403; Morgan Stanley page 403), Hornor, Townsend & Kent (403; parent believed Penn Mutual, IN MASTER, not confirmed), Wealthcare Advisory Partners (503;
+  lead site is Miller Richards, a different firm).
+
+DUPS 25: Russian - RAO Nordic Oy (Inter RAO). Listed - Bong AB, FM Mattsson Mora Group. Delivered/master - Oterra, Obos Block Watne (OBOS), Ramboll Finland, McKinsey Denmark,
+Pure Gym Denmark, IKEA Industry Hultsfred, FIL Investment Advisors. F1 partner - Barilla Sverige, Nasdaq Stockholm. National units/parts of listed groups - Peab Bygg, DS Smith
+Packaging Denmark, Smurfit Westrock Danmark, Stora Enso Timber, Viaplay Group Denmark, EQT Partners, Oceaneering AS, Carlsberg IT, ITX Sverige (Inditex), Synsam Group One,
+Key Investment Services, TD Private Client Wealth, Synovus Securities.
+
+Hosts that did not resolve: www.nesadvantage.no, www.nes.no, www.norskelkraft.no, www.norskelkraft.com, www.asipex.fi, www.arpe-kjeldsholm.dk, www.skyviewia.com.
+Open for duplicate review: Ellington Management Group vs Ellington Properties (b03, Dubai developer - different); Bolton Global Capital vs Bolton Group (master - different);
+Estrella vs Estrella Galicia (F1 partner - different company); Allente's parent Viaplay is on the older sheet.

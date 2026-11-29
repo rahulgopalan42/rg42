@@ -1,0 +1,27 @@
+h148_queue - queue researcher, 29 Nov 2026. INPUT in_h148.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 33, WATCH 10, DUPS 37 (80 total; every line parses; no name twice).
+
+RESEARCHED (MAIN, 33)
+US food (Provisioner Top 100 / Dairy Foods): Seaboard Foods (sub of listed Seaboard Corp), Boar's Head, House of Raeford, Greater Omaha Packing, Wolverine Packing, Wells Enterprises (Ferrero; revenue is a Dairy Foods estimate).
+Venture (tech.eu rounds listed and added; equity/debt labels missing on some rounds): Taxfix, Paack, Instabox (= Instabee, with Budbee), Refurbed, Synchron, SimPRO (unverified: one Forbes list, K1 deal may be a buyout), Perpetual Next (unverified: one database round, no investors named).
+Australia (ATO total income; brand found through ABR name history and modern slavery register): Ss Silver = Crown Resorts (owner of SS Silver not confirmed), ALH Group.
+Norway (Brønnøysund accounts re-read via the data.brreg.no API): Viken Skog, Unil (NorgesGruppen, IN MASTER parent, kept and marked), Skagerak Energi (Statkraft 66.62%, IN MASTER parent, kept and marked), Eidsiva Energi, Fatland, Oslo Pensjonsforsikring (owner not stated on its site; if municipal it should move to DUPS).
+CEE (Coface CEE Top 500 PDF read with pdftotext; the lead took 2023 for Petro & Biofuel, corrected to 2024 EUR 1,250m): ODBE (tobacco: category blocked), NEK (parent BEH delivered b03, kept and marked).
+France: Suravenir (EUR 59.3bn encours 2025, company page; Manageo's 2000 figure not used), CFM International (shareholders not named on pages opened), Airbus Atlantic (loss-making 2024; parent not named on Manageo).
+Japan: Asahi Shokuhin (旭食品, Kochi food wholesaler), Panasonic Connect (sub of listed Panasonic; sells under the parent brand).
+China: Hunan Jianshe Investment Group (state-owned).
+India (ICRA rationale PDFs downloaded from the PDF viewer link, text only): Victora Industries, GACL-NALCO Alkalies (EBITDA USD 20.8M just over the line; one plant), Triumph Auto (CV) (Tata dealership), GSP Crop Science.
+
+WATCH (10): Petro & Biofuel Trading (3 staff, parked domain), Vertis (site 503), Congo Maritime Services Company and Socotram (Manageo figures look like FCFA read as EUR; 3-5 staff), and six FMO-sourced banks/companies (Agora Holding, Akiba Commercial Bank, BHB Benin, Omera Petroleum, Advans Pakistan, Kompanion Bank): the FMO "commitment" is one lender's IATI line, mostly loans, not equity, and the sizes are implausible; no other figure found.
+
+LEFT OUT (DUPS, 37)
+In master / already delivered: Syncsort (= Precisely), Hokuren, Simmons Prepared Foods (unit of Simmons Foods), Shanghai Delong (= Delong Steel), Cbh Grain (CBH Group), ELKO Grupa, Daihatsu, Alfanar Energy, Ruan, Rönesans, Achemos grupė (Achema), Pioneer Sail (Alinta Energy), Integrated Foods (Cargill), Lepgf (Linfox, per IBISWorld), Korege (former HSBC Assurances Vie France, chaired by Matmut's Nicolas Gomart; Matmut delivered - the Matmut link rests on the chairman's name, confirm), Glommen Mjøsen Skog (revenue is Moelven, delivered), Willgrow (family office of Girteka, delivered).
+Listed brand / not a separate company: Qirui Holding (Chery Automobile HKEX 9973 since 25 Sep 2025), Lvcheng (Greentown), Xiexin (GCL), Chaowei, Tokyo Electron Kyushu and Miyagi, Sony Semiconductor Manufacturing, TOTO Sanitechno, Incap India, Ebro India, Letshego Tanzania, State Grid Hunan, SCA Pétrole et Dérivés (E.Leclerc; not confirmed on a page), Imcheck (acquired by Ipsen Oct 2025), AEC Kozloduy (single plant of BEH).
+Holding / project vehicles and non-commercial: Flora Green (ex-JBS Australian Holdings), Bbpha 1 (hospital PPP licensee), Salsette Developers (one mall), Sinergy (buying agency, 0 staff), Nye Veier (public road developer).
+
+NO PAGE / blocked: asahishokuhin.co.jp, akibabank.co.tz, advanspakistan.com (DNS not allowed in this session); omerapetroleum.com (EAI_AGAIN); paack.co (402); simprogroup.com (403); cfmaeroengines.com (429); airbusatlantic.com, vertis.hu, willgrow.lt (503); abr.business.gov.au WebFetch rate-limited (read with curl instead).
+
+SIGNALS: news page read for 14 of 33 MAIN records (signals_checked yes); "no" where the site blocked or had no dated news.
+WebSearch used: 3 of 6 (Flora Green ABN, LEPGF, Chery listing).
+Not checked on a page: ultimate owners of SS Silver (Crown), CFM International, Airbus Atlantic, Eidsiva, Oslo Pensjonsforsikring, ODBE, Asahi Shokuhin.
