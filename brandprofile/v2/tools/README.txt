@@ -13,3 +13,4 @@ f1parents.py rows whose parent or shareholder is a current F1 partner
 dist2.py     score bands against whether a company's news was read
 to_xls.py    python3 to_xls.py <xlsx> <xls> (system python3 with LibreOffice): the workbook as one .xls file, which a download cannot unpack into a folder
 cmp_xls.py   cmp_xls.py <xlsx> <xls> (venv python, pip install xlrd==2.0.1): tab names, every cell value, fills, frozen header and filters of the .xls against the .xlsx
+list_page.py list_page.py <xlsx> <dir> (venv python): index.html and brands.json for the "F1 New Brands" page in the Claude app; the page itself is list_page.html

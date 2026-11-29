@@ -55,4 +55,11 @@ Standing points from it:
   `brandprofile/v2/tools/to_xls.py` (check it with `tools/cmp_xls.py`), from a scratchpad folder holding only that file. Until the
   user says an .xlsx opens again, send each workbook as that single .xls card: never two cards for one workbook (that confused the
   user on 27 Nov), never a .zip, never Drive. The .xlsx stays in `reports/` as the record; the .xls is rebuilt from it in seconds.
+- List page: on 29 Nov 2026 the user asked to "just create a list with the new brands that were created" (after the file cards
+  kept failing). The list is a private page in the Claude app, Artifact "F1 New Brands",
+  https://claude.ai/artifact/6BWCeau7Ei2JLUzTYT5Qpq: every qualified brand ranked by score, the verification list as a second
+  view, search and filters by sector, priority and source, and a button that copies the company names. Nothing to download.
+  After every build: `tools/list_page.py <xlsx> <dir>` (venv python), then publish `<dir>/index.html` with
+  `files {"brands.json": "<dir>/brands.json"}` and that `url` so the link stays the same. The user had not asked for a page by
+  name and has not yet said whether it is what they wanted: if they say no, delete it and ask what form they want.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

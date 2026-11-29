@@ -46,6 +46,8 @@ subsidiary runs (all done); `xNN` audits; `sig_sNN` buying-signals files (s01-s2
 4. Send the workbook with the file card (never to the user's Drive). Send it as a single .xls: `python3 tools/to_xls.py reports/F1-New-Brands-All-Sectors.xlsx <scratchpad>/excel/F1-New-Brands-All-Sectors.xls`
    (system python3, LibreOffice), then `tools/cmp_xls.py <xlsx> <xls>` with the venv python (xlrd 2.0.1) must show 0 cells that differ and a frozen
    header on every tab. Reason: the user got a folder instead of a workbook when downloading .xlsx cards (see CLAUDE.md, "File access").
+5. Refresh the list page (CLAUDE.md, "List page"): `tools/list_page.py reports/F1-New-Brands-All-Sectors.xlsx <scratchpad>/list_page`, then publish
+   `index.html` with `files {"brands.json": ...}` and `url` https://claude.ai/artifact/6BWCeau7Ei2JLUzTYT5Qpq.
 
 **What the build now does on its own**: a company whose news read found its own listing is left out; a parent's or
 subsidiary's listing becomes a note; an F1 deal found in the news read removes the company (an F1 broadcast-rights holder is

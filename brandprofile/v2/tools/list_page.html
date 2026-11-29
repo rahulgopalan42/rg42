@@ -1,0 +1,182 @@
+<title>F1 New Brands</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a navy title band (the workbook's header colour), a sticky filter bar, then one ranked row per brand. */
+:root {
+  --bg: #F5F6F8; --surface: #FFFFFF; --ink: #171B22; --muted: #5B6573; --rule: #DDE2E9;
+  --band: #1F3864; --band-ink: #FFFFFF; --band-soft: #C9D4EA; --focus: #2F5FB3; --field: #FFFFFF;
+  --hi-bg: #C6EFCE; --hi-fg: #0F5132; --med-bg: #FFEB9C; --med-fg: #624700; --wl-bg: #FCE4D6; --wl-fg: #7A3E1D;
+  --low-bg: #EDEDED; --low-fg: #4A4A4A; --ver-bg: #F8CBAD; --ver-fg: #6B2E10; --tpl: #4E9A12;
+  --display: "Barlow Semi Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --text: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1319; --surface: #171C24; --ink: #E8ECF2; --muted: #9AA5B4; --rule: #2A3140;
+  --band: #223C6E; --band-ink: #FFFFFF; --band-soft: #B9C8E6; --focus: #8FB4F5; --field: #1D232D;
+  --hi-bg: #1E4D2F; --hi-fg: #BFEBCB; --med-bg: #57470F; --med-fg: #FFE28A; --wl-bg: #56301F; --wl-fg: #FAD3BF;
+  --low-bg: #2C3340; --low-fg: #C3CAD5; --ver-bg: #63301A; --ver-fg: #F8CBAD; --tpl: #92D050; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1319; --surface: #171C24; --ink: #E8ECF2; --muted: #9AA5B4; --rule: #2A3140;
+  --band: #223C6E; --band-ink: #FFFFFF; --band-soft: #B9C8E6; --focus: #8FB4F5; --field: #1D232D;
+  --hi-bg: #1E4D2F; --hi-fg: #BFEBCB; --med-bg: #57470F; --med-fg: #FFE28A; --wl-bg: #56301F; --wl-fg: #FAD3BF;
+  --low-bg: #2C3340; --low-fg: #C3CAD5; --ver-bg: #63301A; --ver-fg: #F8CBAD; --tpl: #92D050; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 14px; line-height: 1.45; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--band); }
+.wrap { max-width: 1280px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.band { background: var(--band); color: var(--band-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+.band .wrap { padding-block: 22px 18px; display: flex; flex-direction: column; gap: 6px; }
+h1 { font-family: var(--display); font-weight: 600; font-size: 30px; line-height: 1.1; margin: 0; letter-spacing: .01em; text-wrap: balance; }
+.band p { margin: 0; color: var(--band-soft); max-width: 78ch; }
+.band b { color: var(--band-ink); font-weight: 600; }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rule); }
+.bar .wrap { padding-block: 12px; display: flex; flex-direction: column; gap: 10px; }
+.views { display: flex; flex-wrap: wrap; gap: 8px; }
+.views button { font: 600 13px var(--text); padding: 7px 12px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); color: var(--muted); cursor: pointer; }
+.views button[aria-pressed="true"] { background: var(--band); border-color: var(--band); color: var(--band-ink); }
+.filters { display: grid; grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr)); gap: 8px; }
+.filters label { display: flex; flex-direction: column; gap: 3px; min-width: 0; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.filters input, .filters select { font: 400 14px var(--text); letter-spacing: 0; text-transform: none; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; min-width: 0; width: 100%; box-sizing: border-box; }
+:is(input, select, button):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.status { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; color: var(--muted); font-size: 13px; }
+.status strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.plain { font: 600 13px var(--text); color: var(--focus); background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+main.wrap { padding-block: 8px 40px; }
+.head, .row { display: grid; grid-template-columns: 56px minmax(0, 2.5fr) minmax(0, 1.15fr) minmax(0, 1.2fr) 92px 58px 104px; gap: 14px; align-items: start; }
+.head { padding: 10px 12px 8px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.row { padding: 11px 12px; background: var(--surface); border-bottom: 1px solid var(--rule); }
+.row:first-child { border-top: 1px solid var(--rule); }
+.rk, .sc { font-variant-numeric: tabular-nums; }
+.rk { color: var(--muted); }
+.sc { font-weight: 600; text-align: right; }
+.head .sc { font-weight: 600; }
+.nm { font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+.ds { color: var(--muted); font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 5px; font-size: 12px; color: var(--muted); }
+.tpl::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--tpl); margin-right: 5px; }
+.tpl { color: var(--ink); font-weight: 500; }
+.hq, .sec, .rch { overflow-wrap: anywhere; }
+.rch { color: var(--muted); }
+.chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 4px; white-space: nowrap; }
+.p0 { background: var(--hi-bg); color: var(--hi-fg); } .p1 { background: var(--med-bg); color: var(--med-fg); }
+.p2 { background: var(--wl-bg); color: var(--wl-fg); } .p3 { background: var(--low-bg); color: var(--low-fg); }
+.p4 { background: var(--ver-bg); color: var(--ver-fg); }
+.lbl { display: none; }
+.more { display: flex; justify-content: center; padding-top: 16px; }
+.more button { font: 600 14px var(--text); padding: 10px 18px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); cursor: pointer; }
+.note { padding: 28px 12px; color: var(--muted); }
+#copybox { width: 100%; box-sizing: border-box; height: 160px; margin-top: 10px; font: 13px var(--text); color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 6px; padding: 8px; }
+
+@media (max-width: 860px) {
+  h1 { font-size: 25px; }
+  .bar { position: static; }
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filters label:first-child { grid-column: 1 / -1; }
+  .head { display: none; }
+  .row { grid-template-columns: 44px minmax(0, 1fr) auto; gap: 4px 10px; }
+  .row .co { grid-column: 2; grid-row: 1; }
+  .row .pr { grid-column: 3; grid-row: 1; text-align: right; }
+  .row .hq, .row .sec, .row .rch { grid-column: 2 / -1; font-size: 13px; color: var(--muted); }
+  .row .sc { grid-column: 3; grid-row: 1; align-self: end; padding-top: 26px; }
+  .lbl { display: inline; }
+}
+@media (prefers-reduced-motion: no-preference) { .views button, .more button { transition: background-color .12s; } }
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>F1 New Brands</h1>
+  <p><b>__NQ__</b> qualified non-public brands across <b>__NS__</b> sectors, none on your master sheet. <b>__NNEW__</b> were found by the new research and <b>__NOLD__</b> are from your older sheet, re-scored. Ranked by priority score. Built __DATE__.</p>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="views" role="group" aria-label="Which list">
+    <button type="button" id="v0" aria-pressed="true">Qualified brands (__NQ__)</button>
+    <button type="button" id="v1" aria-pressed="false">Needs financial verification (__NV__)</button>
+  </div>
+  <div class="filters">
+    <label for="q">Search<input id="q" type="search" placeholder="Company, city or country" autocomplete="off"></label>
+    <label for="fsec">Sector<select id="fsec"><option value="">All sectors</option></select></label>
+    <label for="fpri">Priority<select id="fpri"><option value="">All priorities</option></select></label>
+    <label for="fsrc">Where it came from<select id="fsrc"><option value="">All</option><option value="0">New research</option><option value="1">Your older sheet</option></select></label>
+    <label for="ford">Order<select id="ford"><option value="rank">Highest score first</option><option value="name">Company A to Z</option></select></label>
+  </div>
+  <div class="status"><span id="count">Loading the list…</span><button type="button" class="plain" id="copy" hidden>Copy these company names</button></div>
+  <textarea id="copybox" hidden readonly aria-label="Company names to copy"></textarea>
+</div></div>
+
+<main class="wrap">
+  <div class="head" aria-hidden="true"><span>Rank</span><span>Company</span><span>Headquarters</span><span>Sector</span><span>Priority</span><span class="sc">Score</span><span>Reach</span></div>
+  <div id="rows"><p class="note">Loading the list…</p></div>
+  <div class="more"><button type="button" id="more" hidden>Show 200 more</button></div>
+</main>
+
+<script>
+(function () {
+  var SECTORS = __SECTORS__;
+  var PRI = ['High', 'Medium', 'Watchlist', 'Low', 'To verify'];
+  var PRI_NOTE = ['High (75 to 100)', 'Medium (55 to 74)', 'Watchlist (35 to 54)', 'Low (below 35)'];
+  var STATUS = __STATUS__;
+  var PAGE = 200, all = [], hits = [], shown = 0, view = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var num = function (n) { return n.toLocaleString('en-US'); };
+  var fold = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+
+  SECTORS.forEach(function (s, i) { var o = document.createElement('option'); o.value = i; o.textContent = s; $('fsec').appendChild(o); });
+  PRI_NOTE.forEach(function (s, i) { var o = document.createElement('option'); o.value = i; o.textContent = s; $('fpri').appendChild(o); });
+
+  // record: [name, headquarters, sector, priority, score, reach, status, source, template, description, list, rank]
+  function rowHtml(r) {
+    var tags = '<span>' + esc(STATUS[r[6]]) + '</span><span>' + (r[7] ? 'From your older sheet' : 'New research') + '</span>' + (r[8] ? '<span class="tpl">Template already built</span>' : '');
+    return '<div class="row"><div class="rk">' + r[11] + '</div><div class="co"><div class="nm">' + esc(r[0]) + '</div><div class="ds">' + esc(r[9]) + '</div><div class="tags">' + tags + '</div></div>' +
+      '<div class="hq">' + esc(r[1]) + '</div><div class="sec">' + esc(SECTORS[r[2]] || '') + '</div><div class="pr"><span class="chip p' + r[3] + '">' + PRI[r[3]] + '</span></div>' +
+      '<div class="sc"><span class="lbl">Score </span>' + r[4] + '</div><div class="rch">' + esc(r[5]) + '</div></div>';
+  }
+  function draw(reset) {
+    if (reset) { shown = 0; $('rows').innerHTML = ''; }
+    var end = Math.min(shown + PAGE, hits.length), html = '';
+    for (var i = shown; i < end; i++) html += rowHtml(hits[i]);
+    if (!hits.length) html = '<p class="note">No brand matches these filters. Clear the search or choose "All sectors".</p>';
+    $('rows').insertAdjacentHTML('beforeend', html); shown = end;
+    $('more').hidden = shown >= hits.length;
+    if (!$('more').hidden) $('more').textContent = 'Show ' + Math.min(PAGE, hits.length - shown) + ' more';
+    $('count').innerHTML = hits.length ? 'Showing <strong>' + num(shown) + '</strong> of <strong>' + num(hits.length) + '</strong> brands' : 'No brands to show';
+    $('copy').hidden = !hits.length; $('copy').textContent = 'Copy these ' + num(hits.length) + ' company names';
+  }
+  function apply() {
+    var q = fold($('q').value.trim()), s = $('fsec').value, p = $('fpri').value, c = $('fsrc').value;
+    hits = all.filter(function (r) {
+      return r[10] === view && (s === '' || r[2] === +s) && (p === '' || r[3] === +p) && (c === '' || r[7] === +c) && (!q || r[12].indexOf(q) !== -1);
+    });
+    if ($('ford').value === 'name') hits.sort(function (a, b) { return a[13] < b[13] ? -1 : a[13] > b[13] ? 1 : 0; });
+    else hits.sort(function (a, b) { return a[11] - b[11]; });
+    $('copybox').hidden = true; draw(true);
+  }
+  function setView(v) {
+    view = v; $('v0').setAttribute('aria-pressed', v === 0); $('v1').setAttribute('aria-pressed', v === 1);
+    $('fpri').disabled = v === 1; if (v === 1) $('fpri').value = ''; apply();
+  }
+  $('v0').addEventListener('click', function () { setView(0); });
+  $('v1').addEventListener('click', function () { setView(1); });
+  ['fsec', 'fpri', 'fsrc', 'ford'].forEach(function (id) { $(id).addEventListener('change', apply); });
+  var t; $('q').addEventListener('input', function () { clearTimeout(t); t = setTimeout(apply, 120); });
+  $('more').addEventListener('click', function () { draw(false); });
+  $('copy').addEventListener('click', function () {
+    var text = hits.map(function (r) { return r[0]; }).join('\n'), n = num(hits.length);
+    var fallback = function () { var b = $('copybox'); b.value = text; b.hidden = false; b.focus(); b.select(); $('copy').textContent = 'Names are selected below: press Ctrl+C or Cmd+C'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { $('copy').textContent = 'Copied ' + n + ' names'; }, fallback);
+    else fallback();
+  });
+
+  fetch('brands.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
+    all = data; all.forEach(function (r) { r[12] = fold(r[0] + ' ' + r[1]); r[13] = fold(r[0]); });
+    apply();
+  }).catch(function () {
+    $('count').textContent = 'The list did not load'; $('rows').innerHTML = '<p class="note">The list did not load. Close this page and open it again.</p>';
+  });
+})();
+</script>
