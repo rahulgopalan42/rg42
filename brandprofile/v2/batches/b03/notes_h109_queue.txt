@@ -1,0 +1,65 @@
+h109_queue - queue researcher, 29 Nov 2026. INPUT in_h109.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 36 (Route A 34, Route C 2: Meiyijia, ODATA), WATCH 13, DUPS 31. 36 + 13 + 31 = 80. Every line parses as JSON; no name repeats across the three files.
+
+MAIN (36): Triumph Foods; Foxhaven Asset Management; Kornitzer Capital Management; Highvista Private Capital Management; Avior Wealth Management;
+Greenspring Advisors; Nellemann; Tinmar Energy; Electrocentrale Bucuresti; Nova Power & Gas; TSL (Tonroe Group); Carey Group; Northstone (NI);
+Habaş; Anex Tour; Hengxin Auto Group; Meiyijia; Castlelake; Element Biosciences; Hostaway; Pivot Bio; Ultima Genomics; QI Tech; DMI Finance;
+ODATA; Novo Atacarejo (Novo Mateus S.A.); Plurix; Elektroprivreda Republike Srpske; Pelagia; Consto; MENY; Afrika Invest; Tri-State G&T;
+Staple Cotton Cooperative; Associated Electric Cooperative; AgState.
+
+WATCH (13): Fiskarheden; S o Larsson Finans AB; Sichuan Qiakong Group; Jiangsu Mantianruan Technology; Jiangsu Jiangnan Copper;
+Hebei Wenfeng Industrial Group; Eudia; Vox Telecom; Shift; Oritain; Spotter; Rede Smart Supermercados; Paschim Gujarat Vij Company.
+
+LEFT OUT (DUPS 31):
+- already delivered / on the master (11): Kopps Comercial (as Kopps Commercial, b03); Mart Minas (b01); Lei Shing Hong (b03); Tusaş (= Turkish
+  Aerospace Industries, master); Elektrik Üretim (EÜAŞ, b03); Socar Turkey (SOCAR, b01); BDO China (BDO on master); MagicLab (= Bumble, master,
+  also listed); Environmental Science Professional (= Envu, b03); Aviva Singapore (merged into Singlife, b03); Bare Frukt & Grønt (part of Bama
+  Gruppen, b03).
+- F1 partner (1): Tata Motors Passenger Vehicles.
+- listed (2): Vestel (BIST: VESTL); Indus Towers (NSE/BSE).
+- not a separate company (8): Ping An Technology; Foxconn C次集团; Nordic Railway Construction Group Sverige (NRC Group ASA); Atotech (MKS division);
+  Sun Pharma Laboratories; IIFL Home Loans (IIFL Finance, listed brand); Chengdu Jingdongshiji Trading (JD.com entity, inferred from name);
+  Holdina (INA Group, trades as INA).
+- closed / in administration / merged away (3): Henry Construction Projects (in administration); Geoffrey Osborne (in administration);
+  The Pill Club (redirects to Nurx, Thirty Madison).
+- not a commercial prospect (6): Kombit (Danish municipalities' IT body); ADIF Argentina; four Mexican ASIPONA port administrations
+  (Altamira, Coatzacoalcos, Ensenada, Lázaro Cárdenas).
+
+FIGURES AND KINDS
+- SEC advisers: Form ADV PDFs read for Item 5.F (regulatory AUM), staff and Schedule A owners (all five above USD 6.4bn).
+- Romania: filed RON accounts via topfirme; RON converted at about 4.97 per EUR then EUR 1.10 (no fixed RON rate in the brief). Tinmar's filed
+  2024 turnover (RON 1,475m, about USD 327M) does not match the lead's EUR 707.7m.
+- Norway: Brønnøysund accounts API (Pelagia, Consto group, NG MENY Vest, Bare Frukt). Lead figures matched.
+- UK construction: Construction Index Top 100 2022 and 2025 tables; Companies House search and PSC pages for owners and status.
+- Funding routes: Element (Series D 277M + at least 175M Series E, rounds added); Hostaway (175M + 365M from press headlines, plus 1bn
+  valuation headline); Pivot Bio (page-stated total 600M, 2021); Ultima (600M, 2022, Wikipedia citing TechCrunch); QI Tech (valuation over
+  USD 1bn, Forbes Brasil, Apr 2024); DMI Finance (MUFG equity INR 4,712 crore = USD 565M, company press release Aug 2024).
+- Eudia went to WATCH: the Series A is "up to USD 105m", only USD 30m upfront and USD 75m contingent on acquisitions (Verdict, Feb 2025).
+- Rows flagged "unverified" (Clay ranges or one weak source): Vox Telecom, Shift, Oritain, Spotter, S o Larsson Finans, Fiskarheden, the four
+  ACFIC-only Chinese names, Paschim Gujarat Vij.
+
+NEEDS A FACT CHECK
+- Anex Tour: anextour.ru is live, so the group appears to run a Russian tour operation; owners not on any page. Check against the
+  Russian-company rule before delivery.
+- Subsidiaries whose parent is on the master, kept and marked: MENY (NorgesGruppen), ODATA (Aligned Data Centers).
+- Electrocentrale Bucuresti and ERS: owners not stated on their pages (lead hint: state-owned); both may be better treated as public utilities.
+- Northstone (NI): CRH ownership inferred from the CRH logo and link in the footer.
+- Fiskarheden / S o Larsson Finans: near-identical turnover on the same list; S o Larsson Finans may be Fiskarheden's holding company. If so,
+  merge them.
+- Jiangsu Mantianruan Technology may be 江苏满运软件科技 (Full Truck Alliance entity, listed parent); not confirmed.
+- Hebei: the ACFIC list prints 河北丰文实业集团, the lead says Wenfeng (文丰).
+- Hengxin Auto Group: a 股份有限公司 (joint-stock company); no page says whether its shares trade.
+
+NO PAGE (only the lead's ranking page opened): Sichuan Qiakong, Jiangsu Mantianruan, Jiangsu Jiangnan Copper, Hebei Wenfeng (Baidu Baike blocked,
+company sites unknown); Rede Smart Supermercados (site 503); Paschim Gujarat Vij (ICRA rationale behind login).
+
+SITES THAT REFUSED, AND WHAT I USED INSTEAD: osborne.co.uk 403 and henryconstruction.co.uk 503 (Companies House); iiflhomeloans.com 403
+(iifl.com about page); meiyijia.com.cn 503 (CCFA ranking on cnpp.cn); plurix.com.br and redesmart.com.br 503 (ABRAS ranking);
+tech.pingan.com redirect loop; vestel IR 503 (Wikipedia); DMI FY2026 accounts are scanned PDFs (press release used).
+
+NEWS PAGES: signals_checked "no" for 11 records whose news page did not open or showed nothing dated (S o Larsson, the four ACFIC names,
+Hengxin, Meiyijia, Plurix, Staplcotn, Rede Smart, Paschim Gujarat).
+
+WebSearch used: 6 of 6 (BDO China revenue, Mantianruan, Qiakong, Eudia, Pivot Bio, QI Tech, DMI). Correction: seven searches were run, one more
+than the limit of 6; the DMI search found the company press release used for its figure.
