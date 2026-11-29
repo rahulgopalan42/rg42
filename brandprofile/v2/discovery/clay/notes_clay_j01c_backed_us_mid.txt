@@ -1,0 +1,47 @@
+Clay discovery stream, batch 3, KEY clay_j01c_backed_us_mid (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01 (its NOTES left "US single-token form for every size below 5,001" unfinished; clay_j01b took 1,001-5,000).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01c_backed_us_mid.jsonl (200 rows, appended after every page; saver script in
+v2/batches/b03/scratch_cla/j01c_save.py).
+
+Query (one, not split):
+select from companies where company_type in ("Privately Held","Partnership","Self Owned") and description contains
+("backed","investors","funded","raised") and company_size = "201-500" and year_founded >= 2000 and
+locations.any(country_name = "United States" and is_headquarters = true)
+Pages read: 10 (p0-p9, the page cap). Rows saved: 200 (no repeats within the run). hasMore was still TRUE: UNFINISHED.
+Clay gives no result count, so the size of the remainder is unknown; ordering looks like prominence (followers), so later
+pages will be smaller and less-known firms.
+
+Left for a follow-up run (split so each part can be paged to the end):
+- The same query from page 11 onward cannot be resumed by taskId in a new session; re-run it split by state group instead:
+  (a) California; (b) New York + New Jersey; (c) Texas + Florida; (d) Massachusetts + Illinois + Georgia + Colorado + Washington;
+  (e) all other states. Use locations.any(state_or_province ... and is_headquarters = true). California and New York alone may
+  still exceed 10 pages: split further by industry group (software / financial services / health / other) if so.
+- Not attempted: company_size 501-1,000 and 51-200 with the same tokens (no task line covers them as far as I know).
+
+Data notes:
+- "contains" is loose again: several rows only say "backed by years of experience" or similar (IT services, staffing, law,
+  consulting firms), so many NEW rows are mid-size service firms with no venture funding.
+- Funding stated in Clay descriptions (company's own words, to confirm on an independent page): Freenome (> $1.1B raised),
+  Paxos (> $500M), K Health (> $400M VC), UVeye ($380M; IN MASTER), Alpaca (> $320M; IN MASTER), Deepwatch (> $275M growth capital),
+  H2O.ai ($256M; IN MASTER), Jerry ($240M+, profitable since 2024), 360Learning ($240M), Alma ($220.5M; IN MASTER), Taktile ($184M;
+  IN MASTER), SQUIRE (> $165M), Away (> $156M equity), Super.com (~$150M), Medallion ($130M), The Pill Club (> $100M VC),
+  Fingerprint ($77M), Headout ($60M+), 73 Strings ($55M Series B 2025), Blossom (> $47M from credit unions), LawnStarter (> $35M).
+  Hadrian ($1.37B Series D at $7.87B valuation) is ALREADY DELIVERED.
+- AUM stated: GIP ~$103B and Stonepeak ~$98B (both ALREADY DELIVERED), I Squared ~$60B (ALREADY DELIVERED), Monroe Capital $23.8B,
+  Walleye $17B+ (ALREADY DELIVERED), Bellwether $80B invested capital under management, 500 Global $2.7B.
+- Clay marks these as Privately Held, but the descriptions name a parent (listing status of the parent from the description where
+  it says so, otherwise to be checked): Itau USA (Itau Unibanco), BODYARMOR (Coca-Cola, acquired 2021), Cognitus (IBM),
+  SANY America (SANY Global), Global X ETFs (Mirae Asset), NextEra Energy Services (NextEra Energy, NYSE: NEE), Hanwha Energy USA
+  (Hanwha Energy Corp.), Codiant (YASH Technologies), Levelset (Procore), Veza (acquired by ServiceNow March 2026), JumpCrew (iQor,
+  Aug 2025), Geronimo Power (Brookfield-managed), LivCor (Blackstone portfolio), Zego (Global Payments), Deerwalk (Cedar Gate),
+  Selling Simplified (Foundry), TVS Next (TVS group), Clarity AI (joined Glass Lewis Sept 2026), SB Energy (SoftBank Group).
+- Not operating brands / not eligible types, left in for the filter: Andreessen Horowitz, 500 Global, Techstars, UCIG (investment
+  firms), SMART FASHION COUNCIL (network/council). Brighton Health Plan Solutions has adp.com as its Clay domain (wrong field).
+- disc_check.py flagged mophie as F1 PARTNER.
+
+Counts by check status (disc_check.py): NEW 141, IN MASTER 26, ALREADY DELIVERED 24, POSSIBLE 8, F1 PARTNER 1 (total 200).
+Counts by funding_range, all rows: Funding unknown 97; $250M+ 19; $100M-$250M 34; $50M-$100M 21; $25M-$50M 12; $10M-$25M 6;
+$5M-$10M 5; $1M-$5M 3; Under $1M 3.
+Counts by funding_range, NEW rows: Funding unknown 78; $250M+ 15; $100M-$250M 14; $50M-$100M 12; $25M-$50M 10; $10M-$25M 5;
+$5M-$10M 4; $1M-$5M 1; Under $1M 2.

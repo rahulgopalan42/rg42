@@ -1,0 +1,32 @@
+h17_queue (queue mode), 29 Nov 2026. INPUT v2/batches/b03/in_h17.jsonl: 80 lines, all handled.
+MAIN 23 | WATCH 12 | DUPS 45. WebSearch used: 6 of 6 (Zhongding, WIETC, Seda Outspan Iberia, Procables, CSP, Cruz Verde Colombia).
+
+RESEARCHED - MAIN (route):
+ Route A revenue: FTD Educação; Supermercados Mercacentro; Dagrofa (input entity Dagrofa Logistik A/S; group DKK 20.9bn 2025); Drees & Sommer (EUR 1,017.1M 2025);
+   Cruz Verde Colombia (COP 4.3tn 2022, figure is old: flag); Embutidos F. Martínez R.; Jarquil Construcción; Trablisa (Transportes Blindados); Auxiliar Conservera;
+   Agroponiente; Avícola El Madroño; TBG; Yunnan Construction and Investment Holding Group (RMB 160bn 2024); CICO (Chongqing); Zhongding International Construction Group; WIETC.
+ Route C indicators: DeLaval (4,500+ staff, 18 factories); Daramic (7 plants; Clay estimate, unverified); D-Marin (30 marinas, 9 countries, 50,000+ customers); Cyderes (800+ staff, 5 SOCs,
+   acquisitions; revenue unverified); CSP (4,000+ staff, 15 plants); CWAY Group (19 factories in 4 countries, one page; low); Darnel Group (13 countries; Clay staff; low).
+ WATCH: Crown Paints (Hempel-owned, Clay only); Crown Flour Mill (Olam Agri, delivered b02; Clay only); Decovita; Delassus Group; Crystal Claire Cosmetics; DC Bridge (GS E&C, 11 staff);
+   De Hoop Bouwgrondstoffen (33 staff).
+ Marked (kept): DeLaval - parent Tetra Laval IN MASTER; Crown Paints - parent Hempel IN MASTER; Crown Flour Mill - parent Olam Agri ALREADY DELIVERED; Dagrofa - 49% owner NorgesGruppen IN MASTER;
+   Avícola El Madroño - address is an Italcol plant, Italcol ALREADY DELIVERED (link not confirmed).
+ Chinese ENR contractors: company sites returned 503; ENR 2025 figures (Ghella PDF) kept as reported revenue; ownership from zh/en Wikipedia; Zhongding and WIETC ownership unclear.
+
+LEFT OUT (DUPS 45):
+ listed (11): YIT, Holmen, JSW, EZTEC, Kepler Weber, Locaweb, Iguatemi, CVC Viagens (CVC Corp), Shanghai Electric, Trevi, Crédit Agricole Egypt (EGX).
+ not a separate company / national entity of a multinational (18): BMW de México, Henkel México, Philip Morris México, Coca-Cola México, Crown Cork México, HSBC Seguros, AIG Seguros, Nu México,
+   J&J MedTech Colombia, Corteva Colombia, Procables (Prysmian), Seda Outspan Iberia (ofi; source a search result, ofi page 404), CudaEye (Barracuda), Debic UK (FrieslandCampina), ČEZ Distribuce,
+   Energisa Minas Rio, Termoemcali (single ContourGlobal plant), U.S. Steel Košice.
+ on master / delivered / F1 (11): Euro-net (delivered), HEP (delivered), Ilunion Seguridad (ILUNION delivered), CGCOC (China Geo-Engineering delivered), Ahlstrom-Munksjö (Ahlstrom), Auchan Polska,
+   HOK-Elanto (S Group), ITM Polska (Les Mousquetaires), DBB Contracting (Dutco), Microsoft Danmark (F1), 3M México (F1).
+ not a commercial prospect (4): Göteborgs Stadshus AB, Landstingshuset i Stockholm AB, Transports de Barcelona (public bodies, classified from name and list category), Cámara de Comercio de Bogotá.
+ Russian (1): CUBE Russia.
+
+NO PAGE (written to WATCH with lead figure unverified): DC Group of Companies (parked domain); DAOL Asset Management (site empty, pages 404); Activos S.A.S. (503);
+ Cloud Network Technology Kft. (probably Foxconn's Hungarian server entity, unconfirmed); Unión Vial Río Pamplonita (domain does not resolve; probably a road-concession vehicle).
+NOT RESEARCHED: none.
+
+Gaps: ownership unconfirmed for Mercacentro, Embutidos F. Martínez R., Auxiliar Conservera, Agroponiente, Avícola El Madroño, TBG, D-Marin, Cyderes, CSP (search snippet said Aurelius), Zhongding, WIETC.
+ News pages not opened (signals_checked no) for FTD, Mercacentro, Cruz Verde, Embutidos, Auxiliar Conservera, Agroponiente, Avícola, the four Chinese contractors, CWAY, Darnel.
+ Leads for later: Groupement Les Mousquetaires is on the master; Socofar/Cruz Verde group (Chile) NEW in check.py; De Hoop Terneuzen group revenue unknown.

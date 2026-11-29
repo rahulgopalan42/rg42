@@ -1,0 +1,35 @@
+h14_queue - queue researcher, 29 Nov 2026. INPUT in_h14.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 42, WATCH 27, DUPS 11 (80 = 80; "Nutrient (formerly PSPDFKit)" written as "Nutrient").
+check.py run on every name, with website, without suffix and with aliases/English forms (Haier, Shougang, Tinexta, TAG Immobilien,
+ROBYG, LY Corporation, Weidian, ExPace, Aridge, Capitalbio etc.). found.py run on all 80.
+
+DUPS (11)
+- Already delivered / on master under another name: XPeng AeroHT (= Aridge, b03), CapitalBio Technology (b03), EcoFlow Tech (EcoFlow, b01),
+  BIM Lands (BIM Land, b03), Tongdun (master), ZYT/Zhuoyu (b03), Elite Robot (master as Elite Robots), Fourier Intelligence (Fourier, b03),
+  Vital Materials (Vital Technologies Group, b03, same site vitalchem.com), CASIC Rocket Technology (ExPace, b03).
+- Listed: International Dairy Products (LOF IDP, UPCoM ticker IDP).
+
+MAIN by route: A 36 (of which 25 flag an unverified Failory/ranking total or figure; several of those have a smaller confirmed round - marked "unverified" in exception_note, conf low/medium),
+B 3 (Bionexo, AMSilk, MAJORITY), C 3 (EV Cargo, RRS, Qure AI).
+Confirmed on a company / parent / press page: Impel (USD 126M rounds), Tive (USD 100M booked ARR), Orbis Medicines (EUR 116M), iOnctura
+(>EUR 100M), Sundayapp (USD 145M rounds), Strider (USD 112M), Loxo (>USD 115M), Line Next (USD 140M, LY Corp release), SPIC Hydrogen
+(RMB 6.55bn rounds, RMB 13bn valuation, 36Kr), Jusbrasil (USD 128M Crunchbase via press + 600 staff), InfoCert (EUR 183M revenue 2024,
+Tinexta subsidiary - figure scope unclear), Bionexo (Bain BRL 540M), AMSilk (>= EUR 83M), MAJORITY (USD 90M equity, ARR USD 40M).
+Notes: SPIC Hydrogen's parent SPIC and BWI's likely parent Shougang were delivered in b03 (subsidiaries kept, marked). Line Next and
+InfoCert are subsidiaries of listed groups (LY Corp; Tinexta). Self Financial sponsors the San Antonio Spurs (NBA).
+TRIVER to WATCH: the USD 120.8M Failory total includes a GBP 114m lending facility.
+
+WATCH (27): TRIVER, Speedchain (funding probably debt), National Women's Soccer League (a rights holder, not a buyer), Vantage Development
+(TAG Immobilien subsidiary selling through ROBYG; no figure), Rodbun (Romanian agri distributor; EUR 101.5M probably loans), and 22 under
+'no page':
+NO PAGE (written to WATCH with the lead figure marked unverified; what was tried is in each record's "outstanding"):
+ProVerum Medical, Ronovo Surgical, Bankera, HAEGIN, Recens Medical, Koudai, JOLLY Information Technology, Mofang Living,
+GBM Aerospace Lithium, XiaoZhu, Yimu Technology, YBM (Yaobangmang), Yipin Shengxian, DCG Shuchuan, Hefei Wanxin (Nextchip),
+Ligent Photonics, WestVac Biopharma, WTOIP, Beiqing Smart Energy, Shulan Health, WeView Energy Storage, Pipa Coding.
+Mostly Chinese Hurun / CB Insights unicorn rows: Chinese company sites returned 503, empty shells or did not resolve, Baidu Baike and
+zh.wikipedia returned nothing. Several CB Insights rows date from 2014-2019 (Koudai, XiaoZhu, Mofang, JOLLY, Yipin, WTOIP) and may be
+inactive. A follow-up with Chinese-language press (36Kr worked for SPIC Hydrogen) should take these.
+
+WebSearch used: 6 of 6 (Line Next, IDP, SPIC Hydrogen, MAJORITY, Qure.ai, Jusbrasil).
+signals_checked "no" where no dated news page opened (see each record). No figures, owners or signals written from memory.
