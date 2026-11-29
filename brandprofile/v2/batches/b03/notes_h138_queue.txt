@@ -1,0 +1,37 @@
+h138_queue (queue mode), 29 Nov 2026. INPUT in_h138.jsonl: 60 lines, all handled.
+
+RESEARCHED
+MAIN (9): Sasria (ZAR 6.4bn GWP FY to Mar 2026, integrated report), SGI (CAD 1.474bn SGI CANADA GWP 2025-26, Saskatchewan govt release),
+ Samruk-Energy (KZT 332.5bn revenue 2021, Wikipedia only; site 503, sk.kz portfolio page 404: no news page read), Seoul Metro
+ (KRW 2.07tn revenue 2024, Wikipedia; site rendered empty), JR Shikoku (JPY 33.2bn revenue FY to Mar 2026, own financial notice),
+ Alfa Dağıtım, Plasmar, TV8 (Fortune Türkiye 500 2025 figures as given by the lead; only ranks 1-10 of the ranking render, so the
+ rows were not re-read; company pages opened), Supermercados Luiz Tonin (BRL 856m, IRTT Top 300 via Diário do Comércio).
+ Most MAIN records have low fit: domestic state utilities, insurers and regional distributors.
+ TV8 is wholly owned by Acun Medya, which was already delivered: kept as its own brand and marked (CLAUDE.md rule on subsidiaries).
+ Conversions not in the brief's table: KZT about 426/USD (2021), IDR about 16,500/USD; both stated in exception_note.
+WATCH (29): Sarinah (IDR 615bn revenue, too small; parent InJourney already delivered), Semmaris (own revenue not found; EUR 12.3bn is
+ the market's turnover), Serbian Railways (EUR 32.8m residual company), Radiocom (no revenue), Aéroport Guadeloupe (no revenue),
+ SITE, Secondary Mortgage Corporation, YSE Yapı, Replease, plus 20 Chinese ranking rows.
+
+LEFT OUT (DUPS 22)
+ Already delivered (b03): Ak-Pres, ER Makina, Intertech (Inter-Tech), Öz Rize, Kargaz, Simpet, Özer Metal, Ali Raif, İston, Essel, Küçükçalık.
+ In master: SEFE; Eczacıbaşı (EIP Eczacıbaşı İlaç Pazarlama is the group's pharma marketing company); HUMAIN (SCAI says it joined HUMAIN).
+ Not a separate company: Xinhuasanyunjisuanjishu = 新华三云计算技术有限公司 (New H3C; H3C already delivered); Guangshu = 光束汽车
+ (Spotlight Automotive, BMW/Great Wall 50:50 MINI production JV).
+ Not a commercial prospect: SPMCIL (government mint), SFIL (public development bank), Senate Properties (government landlord),
+ SIRIM (standards agency under MITI), SIMEST (CDP public export-finance agency), Société des traversiers du Québec (public ferries).
+
+NO PAGE (written to WATCH with the lead's figure, not dropped)
+ Secondary Mortgage Corporation (smc.or.th does not resolve from this network); YSE Yapı (yse.com.tr does not resolve; emlakkulisi 403);
+ Replease (replease.com.tr 503 twice, replease.com does not resolve; one search found nothing); SITE (site.sa 503 twice, no Wikipedia article).
+ The 20 Chinese ranking rows (Inner Mongolia, Sichuan, Yunnan, Gansu and Suzhou ACFIC lists, Zheshang Top 500, CCFA supermarkets):
+ I re-read each figure on the CNPP copy of the ranking and added the Chinese legal names, but opened no page about any company itself.
+ qcc.com gave a bot check (treated as final), Baidu Baike came back empty, the domains I guessed were parked or did not resolve, and one
+ WebSearch found nothing. A private-enterprise list implies private ownership, but owner, parent and business are unconfirmed. Several may
+ be subsidiaries of listed groups, so check them before promoting any. The Suzhou list gives no revenue for each company, only its RMB 3.637bn
+ entry threshold, which is used as usd_m (509). The CCFA supermarket sales include VAT.
+ Follow-up: a researcher with access to Chinese registries (gsxt.gov.cn) or local press could move many of the 18 ACFIC rows to MAIN.
+
+REFUSED / FAILED SITES: samruk-energy.kz (503), sk.kz (404), site.sa (503), replease.com.tr (503), emlakkulisi.com (403), qcc.com (bot check),
+ www.smc.or.th, www.yse.com.tr and www.replease.com (did not resolve), sgi.sk.ca / sgicanada.ca / seoulmetro.co.kr (rendered empty).
+WebSearch used: 4 of 6.
