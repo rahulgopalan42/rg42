@@ -51,6 +51,8 @@ def _related():
         for k, v in json.load(open(p, encoding='utf-8')).items(): R[k] = v
     return R
 RELATED = _related()
+VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov')
+VER_BAD = re.compile(r'(?i)\b(implausible|clearly wrong|not credible|fake profile|fictional|has no basis|no basis)\b')
 def apply_patch(d, p):
     """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md.
     A verification look (ver_*.jsonl, brief_verify.md) can also add figures a page states, indicators of scale and ownership facts."""
@@ -65,6 +67,10 @@ def apply_patch(d, p):
         if clean(p.get(f)) and clean(p.get(f)).lower() not in ('unknown', 'requires verification', 'not found'): d[f] = p[f]
     # 'listed' = its own shares trade; a researcher who wrote it for a listed parent says "own shares do not trade" in the note
     if clean(p.get('verified')).lower() in ('closed', 'not a separate company') or (clean(p.get('verified')).lower() == 'listed' and not re.search(r'(?i)own shares do not trade', clean(p.get('verify_note')))): d['_ver_out'] =clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
+    # the verification look found a business far below the size the database row gave (a tiny firm, a content site, an invented profile)
+    _v = clean(p.get('verified')).lower(); _n = clean(p.get('verify_note'))
+    if not d.get('_ver_out') and ((_v in ('nothing', 'indicators') and VER_REC.search(_n)) or (_v == 'nothing' and VER_BAD.search(_n))):
+        d['_ver_out'] = 'The database figure has no support and the pages show a far smaller business: ' + _n[:300]
     if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
     for f in ('signals', 'sponsorships'):
         have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
