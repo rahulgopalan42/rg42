@@ -436,3 +436,8 @@
 - Schneider Electric | McLaren | Official Energy Technology Partner, 27 Jan 2026
 - COMSOL | Formula E | Official Multiphysics Partner, 7 Oct 2026 (not Formula 1)
 - Isomorphic Labs is owned by Alphabet (Google is McLaren's Official Primary Partner); TWG Global, lead investor in Colossal, owns the Cadillac team
+
+## Addendum 5 (29 Nov 2026, confirmed by web search)
+- Viatris | Cadillac | Official Global Pharmaceutical Partner from the 2027 season, multi-year (announced 16 Nov 2026). Pharma on the grid is now AbbVie (McLaren) and Viatris (Cadillac, from 2027).
+- Williams-Sonoma (Pottery Barn Kids and Teen) has a Formula 1 licensed product collection (Sept 2025). A product licence, not a sponsorship.
+- Reminder: Skip at Alpine is Unilever's LAUNDRY brand (regional partner, Argentina and Uruguay). Never cite it as food, delivery or e-commerce.
