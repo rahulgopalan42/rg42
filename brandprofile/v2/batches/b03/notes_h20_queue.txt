@@ -1,0 +1,20 @@
+h20_queue notes (29 Nov 2026). INPUT in_h20.jsonl: 80 lines, all handled.
+Counts: MAIN 27, WATCH 10, DUPS 43. WebSearch used 5 of 6.
+
+RESEARCHED - MAIN (27): Aibel, Eti Bakir, Eren Perakende, Distraves, Colombina (input row Colombina del Cauca, its biscuit-plant subsidiary; recorded as the group), Seatech International, Hada International, Compania DSierra, Don Pollo SAS, EPSO-G, ECC Group (UAE), Erum Group, ERIKS, Angulas Aguinaga, Olarra, GSSP, Nex Tyres, Ice Cream Factory Comaker, Ouigo Espana, ETG, Nomeco, ExecuJet, ERMCO, Energetica Santa Helena, Engelmig Energia, Simpress, Construtora Barbosa Mello.
+RESEARCHED - WATCH (10): Escalon Services, Esquare Global Partners, ESS Group, Eroglu Giyim, Enel Peru, plus five Brazilian Exame rows with no page (below).
+
+Kept and marked (parent on the master): Eti Bakir (Cengiz Holding), Ouigo Espana (SNCF), Nomeco (PHOENIX Pharma SE), ExecuJet (Luxaviation).
+
+LEFT OUT (DUPS 43):
+- listed (10): Qualicorp (B3 QUAL3; check.py matched it to Linktree through its linktr.ee website, a false match), Trisul (B3), Elekta, Tieto, Oriola, Budimex, Richter Gedeon, Evergreen Line (Evergreen Marine 2603), Allegro sp. z o.o. (Allegro.eu, WSE), Enaex (check.py LISTED; CMF filer; Sigdo Koppers subsidiary - listing not confirmed on a page because the ownership/stock pages 404'd).
+- already delivered / in master / F1 partner (12): Empresas SB (owner of Salcobrand, delivered b03), Engineering Brasil (Engineering, b01), Farmacol (b03), Normal (b02), IMAGE SRL = MEGA IMAGE SRL in the Coface PDF (b02), SLOVENSKA REPUBLIKA s.r.o. = LIDL SLOVENSKA REPUBLIKA (Lidl in master), Lidl Suomi, St1 Norge (St1), EY Japan (EY), Cepsa Bioenergia San Roque (Moeve plant), J.P. Morgan Grupo Financiero, BAT Polska.
+- national entity / plant of a multinational (17): Brenntag Colombia, Medtronic Colombia, Superior Industries de Mexico, Whirlpool Mexico, ArcelorMittal Comercial Perfiles Espana, TPI Composites Mexico, SAP Mexico, Novo Nordisk Mexico, Dow (Mexico), Continental Automotive Hungary, Hexcel Composites (Spain), Banco Sabadell Mexico, Experis Peru, ENGIE Solutions Middle East, Molymex (Molymet plant), etisalat cx solutions (e& unit), Star Assembly SRL (Romanian plant; Mercedes-Benz link NOT confirmed on a page: star-assembly.ro does not resolve - re-check), Extrafarma (Pague Menos, B3, since Aug 2022).
+- other (4): Everest Modern Pars (Iran, sanctions), Nuevo Cauca SAS (single road concession), Mellby Gard Holding (family holding vehicle).
+
+FIGURES: Colombian rows confirmed in the Supersociedades 1000 data file (valoraanalitik xlsx, downloaded to scratch_h20/, read with openpyxl). Spanish rows confirmed on the elEconomista ranking page 10. Coface CEE PDF read with pdftotext (full names recovered). Exame Melhores e Maiores table does not render (shows top 10 only): Brazilian Exame figures are the lead's, not re-opened. largestcompanies.com rows confirmed for Aibel and Nomeco (year not stated). Clay brackets kept as "estimated" and marked unverified; Route C used only with two page indicators.
+
+NO PAGE (WATCH, lead figure unverified): Pacifico Operacoes Hospitalares (host does not resolve), Correcta (correcta.com.br is a risk consultancy, not the agribusiness row), VoltsWatts (site shows only its name), Fosnor (host does not resolve), Concessionaria Rota (name truncated; probably a single toll concession), Enel Peru (enel.pe does not resolve; orygen.pe and actis.com 503).
+Hosts that did not resolve in this session: star-assembly.ro, enel.pe, fosnor.com.br, hospitalpacifico.com.br, dsierra.com.co, gssp.es, nextyres.com, icfcomaker.com. 503: seatechint.com, hada.com.co, orygen.pe, actis.com.
+
+Open points: Colombina S.A. share listing on the BVC (Superfinanciera-supervised; investor page shows only a bond programme); owners of Distraves, Seatech, Hada, DSierra, Don Pollo, GSSP, Nex Tyres, ICFC, Olarra, Simpress, CBM, Eren Perakende; Aibel may list on Oslo Bors (Ratos, July 2026); Angulas Aguinaga sale by Portobello (date not confirmed); Don Pollo SAS's site not found (donpollo.com.co is a restaurant).

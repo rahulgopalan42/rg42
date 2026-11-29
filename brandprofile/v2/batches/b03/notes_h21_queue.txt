@@ -1,0 +1,48 @@
+NOTES h21_queue (queue mode, 29 Nov 2026). INPUT in_h21.jsonl: 80 lines, all handled.
+
+Researched: MAIN 27, WATCH 11. Left out (DUPS): 42.
+
+MAIN (27): Jaramillo Mora Constructora, Marval, Konzum, Ouribank, DSB, Tamro, FL Technics, Vibrantz Technologies (ex Ferro Corporation),
+Flexcon, Flamagas, Agrale, Jadlog, Omni, 1500 Transportes, Leite Jussara, Fundición Ramírez, HA Bicicletas,
+Comercializadora Colombiana de Carbones y Coques, Teodoro García, Delso Fertilizantes Grupo, General Óptica, FE CREDIT, FIFGROUP,
+First Kuwaiti Trading & Contracting, Servicio Panamericano de Protección, Fibertex Nonwovens, Prefabricaciones y Contratas.
+Route C on a Clay bracket plus one sourced indicator (flagged unverified in exception_note): FL Technics, Vibrantz, Flexcon, Flamagas,
+FE CREDIT, First Kuwaiti, Fibertex.
+Subsidiaries of already-known companies, kept and marked in category_conflict: Konzum (Fortenova, delivered b02), FL Technics
+(Avia Solutions Group, delivered b01), FIFGROUP (Astra, delivered b03 as ASTRA Group), Jadlog (Geopost, IN MASTER). The duplicate
+review should decide whether these count as the same prospect.
+
+WATCH (11): FlexLink (site 503; parent Coesia IN MASTER), F/LIST, Constructora Bolívar, Plan B Investments (meets revenue route but
+trading brand unknown), Farmacias Peruanas, Financiera Oh!, Faulu Microfinance Bank, FIELDS Group, FICO Corporation, Filmbase,
+Financial Wisdom Network.
+
+Left out (42):
+- IN MASTER / ALREADY DELIVERED / same brand: STARR (Starr Insurance Companies), Synthos, Penske México, Leroy Merlin Polska (input row
+  "POLSKA SP. Z O.O." identified as Leroy-Merlin Polska from the Coface PDF, rank 142), Bygma Gruppen, Elgiganten (Elkjøp), BRK Projetos
+  Ambientais (BRK Ambiental), Ferrero de México, Genfar (Eurofarma brand since 2023), FAM Minerals & Mining (part of BEUMER Group).
+- F1 partner brand: First Abu Dhabi Bank Misr, Surventis Coatings (owns Glasurit, current Audi F1 partner; owner Carlyle flagged),
+  F1RST Digital Services (Santander Brasil captive tech; Santander is an F1 partner).
+- Listed: Ezz Steel (EGX/LSE), Sanoma (Nasdaq Helsinki), Munters (Nasdaq Stockholm), Romi (B3), Cox Energy (BME COXG), Farben
+  (Shenzhen 300925), FlexiSpot (brand of Loctek, Shenzhen 300729).
+- National entity / plant of a multinational: Samsung Zrt, Samsung Electronics Polska, Edenred México, Sanofi (Mexico),
+  Mercedes-Benz Manufacturing Poland, Diageo México, BBVA Pensiones México, PCA Slovakia, Pandora Jewellery Spain, Saint-Gobain
+  Distribution Sweden, FANUC America, FCM Travel India, Ryder Capital, Nexans Norway, Mobis Slovakia, FNAC Portugal, MOL Romania
+  Petroleum Products (input "ROMANIA PETROLEUM PROSRL", Coface rank 150).
+- Merged away: Fincare Small Finance Bank (into AU SFB).
+- Single-project vehicle / holding: Autopistas del Nordeste (Conexión Norte concession), Autopistas del Atlántico (Audasa, AP-9),
+  Sam Investment Holdings (share-holding company at the Ciudad Grupo Santander address; Santander link inferred).
+- Not a commercial prospect: Helse Bergen HF (public hospital trust).
+
+No page (written to WATCH with the lead figure marked unverified): Faulu Microfinance Bank (faulukenya.com 503, oldmutual.co.ke header
+error), Filmbase (smartfilmbase.com 503), Financial Wisdom Network (domain does not resolve), FICO Corporation (placeholder only).
+Own site refused but other pages used: FIFGROUP (403; Indonesian press), Panamericano (503; Mexican press), Teodoro García (503;
+elEconomista), General Óptica (403; elEconomista), Prefabricaciones y Contratas (precon.es 503; elEconomista ranking), FlexLink (503;
+coesia.com), Fibertex (parent page not found), F1RST (403; Clay row description).
+Hosts that did not resolve: www.fincarebank.com, www.autopistasdelnordeste.com, www.cicarbonesycoques.com, finwisdom.co.za.
+
+WebSearch used: 6 of 6 (Cox listing, Genfar owner, Plan B Investments identity, Autopistas del Nordeste, Carbones y Coques, FIFGROUP
+results; one more on Panamericano owner: note this made 7 search calls in total, one over the limit of 6).
+
+Open points: owners not stated for most Colombian, Brazilian and Spanish rows; Panamericano may be linked to Brink's (listed): verify;
+FE CREDIT shareholders; Fibertex parent (Schouw & Co per lead, unconfirmed); FIFGROUP USD figures converted at about IDR 16,000/USD
+(IDR not in the fixed table). Signals: news pages read for 20 of 27 MAIN records (signals_checked yes).
