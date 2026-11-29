@@ -1,0 +1,24 @@
+h70_queue NOTES (29 Nov 2026). Input: in_h70.jsonl, 80 lines, all handled.
+check.py run on every name, with website, without legal suffix, and on English forms, parents and brand owners.
+
+RESEARCHED: MAIN 36, WATCH 14.
+MAIN by route: A 30 (revenue 18, AUM 4, EBITDA 1, sponsorship 4, state backing 3), C 6 (Cebrace, Clínica Santa María, Clínica MEDS, Columbia Asia, Cobb-Vantress, CCL Pharmaceuticals; Route C rests partly on Clay staff counts, flagged unverified).
+Signals: news/newsroom pages read for 20 MAIN records (signals_checked yes); not read or no usable page for 16.
+
+LEFT OUT (DUPS 30):
+- already delivered: Dr. Schwabe (Dr. Willmar Schwabe b01), Colombiana de Comercio/Alkosto (b03), Whiteaway Group (b03).
+- listed: Karooooo (NASDAQ), Cementos Pacasmayo (BVL/NYSE), Solaria (BME, IBEX 35), Clínica Las Condes and Indisa (Bolsa de Santiago), Cris-Tim (BVB IPO Oct 2025), Loadstar Capital (TSE 3482), Norte 19 (BMV, ex Hoteles City Express).
+- not a separate company: Cartrack (business of Karooooo), Accenture A/S, Compass Group Danmark, Rockwool Peninsular, LVI-Dahl Oy (Saint-Gobain), ZF Lemförder Aks Modülleri, MSC Terminal Valencia, Label 5 (La Martiniquaise, IN MASTER), Lacalut (Dr. Theiss, delivered), Parions Sport (FDJ United, listed), QuickBooks (Intuit), Nationwide Fund Advisors (Nationwide, IN MASTER), AHL Partners (Man Group), Strategic Partners (Blackstone).
+- possible duplicate: Panagro (Torku brand of the Konya Şeker group, IN MASTER).
+- same prospect: FiberHome Technologies Group recorded with Datang Telecom Group (CICT).
+- not a commercial prospect: Docas do Ceará, Emgepron, Dataprev.
+
+NO PAGE (written to WATCH with the lead figure marked unverified): Gestión y Ejecución de Obra Civil, ITP Externals (host does not resolve; may be part of delivered ITP Aero), Porcisan (503), Flo Energy (parked domain, one search found nothing), Cheval Blanc (403/503; LVMH is an F1 partner). Pages partly blocked: Özgörkey and Nursan (own sites 503; ISO 500 pages used), Global X (429), SLC Management and sunlife.com (403), Columbia Asia (403), Clínica Las Condes/Indisa (403; press used).
+
+Flags for the reviewer:
+- Subsidiaries of master/delivered parents kept and marked: Global X (Mirae Asset, master), Cartocor (Arcor, master; WATCH), Sotrafa (Armando Alvarez, delivered), Columbia Asia (Hong Leong, delivered), CBTS (possibly altafiber, delivered; parent not confirmed).
+- Fulcrum: use the company AUM USD 7.5bn; the SEC USD 69bn is gross regulatory AUM.
+- Datang Telecom: lead says merged into CICT; cict.com 503, merger not confirmed. Export-control screening needed.
+- Roto Frank has a production site in Russia (German company; noted in compliance).
+- Weltmarktführerindex revenues have no year; Turkish figures are ISO 500 2025 (TRY at 0.025).
+WebSearch used: 3 of 6.
