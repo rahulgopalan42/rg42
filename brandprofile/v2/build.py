@@ -51,6 +51,12 @@ def _related():
         for k, v in json.load(open(p, encoding='utf-8')).items(): R[k] = v
     return R
 RELATED = _related()
+# companies whose lead came from a page read past a site's refusal (tools: the a02 access audit; batches/<batch>/access_hold.json)
+ACCESS_HOLD = {}; ACCESS_URLS = {}
+for _fp in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'batches', '*', 'access_hold.json')):
+    _b = os.path.basename(os.path.dirname(_fp)); _rows = json.load(open(_fp, encoding='utf-8'))
+    ACCESS_HOLD[_b] = {norm(clean(r['name'])): r for r in _rows} if 'clean' in globals() else {norm(str(r['name'])): r for r in _rows}
+    ACCESS_URLS[_b] = {u for r in _rows for u in r.get('urls', [])}
 VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov')
 VER_BAD = re.compile(r'(?i)\b(implausible|clearly wrong|not credible|fake profile|fictional|has no basis|no basis)\b')
 def apply_patch(d, p):
@@ -176,6 +182,8 @@ def load(only=None):
         if st in ('dup', 'f1'): excluded.append((nm, ('Already delivered: ' if src.startswith('delivered') else 'Already on the master: ' if st == 'dup' else 'Holds a current F1 deal: ') + src, d['_cluster'])); continue
         if RUSSIA.search(clean(d.get('hq_country'))): excluded.append((nm, 'Russian company (geographic exclusion)', d['_cluster'])); continue
         if clean(d.get('f1_deal')): excluded.append((nm, 'Holds a current F1 deal (found when its news was read): ' + clean(d['f1_deal']), d['_cluster'])); continue
+        if norm(nm) in ACCESS_HOLD.get(d['_batch'], {}) or any(u in ACCESS_URLS.get(d['_batch'], ()) for u in re.findall(r'https?://[^\s"\'<>)\]]+', json.dumps(d, ensure_ascii=False, default=str))):
+            excluded.append((nm, 'Held: its lead came from a site that refuses automated requests and was read with a browser user agent (access audit, 29 Nov 2026); waiting for the user', d['_cluster'])); continue
         if d.get('_ver_out'): excluded.append((nm, 'Left out at the verification look: ' + d['_ver_out'], d['_cluster'])); continue
         if d.get('_own_listing'): excluded.append((nm, 'Its shares trade on an exchange (found when its news was read): ' + d['_own_listing'], d['_cluster'])); continue
         own = clean(d.get('ownership_type')).lower()

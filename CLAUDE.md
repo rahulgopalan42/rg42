@@ -139,4 +139,12 @@ Standing points from it:
   and the user was told and decides what happens to the file. The rule was missing from `brief_b04.md` and `brief_discovery.md` (my
   omission; it is there now): every brief and prompt must carry it, and a sweep's report must be read for HOW it got its pages before its
   rows are queued. A refusal (403, bot challenge, pay or login wall, the session's permission check) is final for that site.
+  Audit of 29 Nov 21:00 UTC (`batches/b03/scratch_final/access_audit.md`): eleven more helper scripts had sent a browser string; five sites that
+  refuse curl's default agent were read that way: icra.in and crisil.com (y03b: about 12,000 rating rationales, 1,109 rows), trucknews.com
+  (y08b, 78), apax.com (v17, 50), progressiosgr.it (v19, 16), sun.auto (u09, 1). Their 1,254 discovery rows and 655 queued copies are in
+  `scratch_final/QUARANTINED_access_rows.jsonl`; 124 companies already with a researcher are held by the build
+  (`batches/b03/access_hold.json`, `build.ACCESS_HOLD`). Five of them are in the 20:31 file the user has: GSP Crop Science, Victora
+  Industries, Triumph Auto (CV), GACL-NALCO Alkalies and Chemicals, and Sun Auto Tire & Service on Verification Required: they leave
+  the next file. Open with the user: delete or keep the quarantined files; whether a site that serves the ordinary page reader
+  (WebFetch) but challenges a scripted request counts as refused (kept as refused: tech.eu Funding Explorer).
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

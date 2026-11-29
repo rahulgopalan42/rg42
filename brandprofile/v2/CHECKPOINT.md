@@ -25,6 +25,14 @@ Flexiplan, Emerging Travel Group, Sinai Cement Company, Dreamport, SPI Group (St
 NEOENERGIA S.A, OneLogix Group). Research files in this build that were not in the 20:01 one: h83, h85 to h102, h148, ver_w15
 to w24, ver_z04. Next reviewer names: d14 -> dec_master_8.jsonl, d15 -> within_08 / dec_within_08.jsonl.
 
+ACCESS AUDIT APPLIED 21:00 UTC (a02; `batches/b03/scratch_final/access_audit.md` and .jsonl): hosts that refuse curl's default agent
+and were read with a browser string: icra.in, crisil.com (y03b), trucknews.com (y08b), apax.com (v17), progressiosgr.it (v19), sun.auto
+(u09). 1,254 disc rows and 655 queue-input rows of in_h120-h147 (those files are now shorter than 80) are in
+`scratch_final/QUARANTINED_access_rows.jsonl`. `batches/b03/access_hold.json` holds 124 names (queue rows of in_h108-h119 and
+h148-h152 that were already with a researcher, plus Sun Auto Tire & Service); build.py excludes them (ACCESS_HOLD, also by source URL).
+In the 20:31 file the user has: GSP Crop Science, Victora Industries, Triumph Auto (CV), GACL-NALCO Alkalies and Chemicals (ranked) and
+Sun Auto Tire & Service (Verification Required): gone from the next file; TELL THE USER. z05 (52 companies) is running. Verification
+queue: `verq.py 32 20` made w32-w51; 270 names left: next `verq.py 52 <n>`.
 SNAPSHOTS since 20:43 UTC: the background `tools/snap.py` loop was stopped at its two-hour limit and is NOT restarted. `nx.sh` now runs
 `snap.py --once` after every log entry (state in tools/snap.state), so research files are committed and pushed each time a result is
 logged. If no result is logged for a while, run `python3 tools/snap.py --once` by hand before ending a turn.
