@@ -1,0 +1,44 @@
+NOTES t21_consumer_durables (batch 3, sector mode). Run 28 Nov 2026, cut off by a usage limit, resumed 29 Nov 2026.
+Discovery stream: independent web research only (no Clay, no Crunchbase, no Apollo). WebSearch used: 0 of 1.
+
+COUNTS
+- Names run through check.py: about 420 (including legal-name, alias and website variants).
+- IN MASTER / ALREADY DELIVERED / F1 PARTNER, or POSSIBLE judged the same company: 154 lines in DUPS. This sector is heavily covered
+  already: most famous private appliance, furniture, toy, tool, bicycle and outdoor names (Miele, BSH, Liebherr, Dyson, Vorwerk, Kärcher, Stihl,
+  Playmobil, Ravensburger, LEGO-type names, Trek, Canyon, Pinarello, Hero Cycles, SRAM, Bose, DJI, Oppo/Vivo, Hettich, Blum, Nobilia...) were out.
+- F1 partners hit: Specialized (Audi), Bell Racing (Ferrari), Schuberth (Haas), WHOOP (Ferrari), Secretlab (Red Bull), Playseat (F1).
+- Final re-check caught two already-delivered names after research: Honor (b01) and Schwalbe (delivered b02 as Ralf Bohle). Both removed from MAIN, logged in DUPS.
+- Listed or otherwise left out after research (DISC stage "left out"): Accell Group (suspension of payments Aug 2026), realme (reintegrated into Oppo Jan 2026),
+  Wakefit (listed BSE), Himolla (insolvency 2026), Candy (brand inside Haier Europe), AUX Group (AC business listed on HKEX Sep 2025).
+- MAIN 31 (Route A 16, Route C 15); WATCH 14; DISC 244; DUPS 154.
+- MAIN by country: Germany 11, US 4, Japan 3, Italy 2, India 2, Spain 2, and one each in Korea, Brazil, Finland, South Africa, UK, Sweden, China.
+- signals_checked "yes" on 8 MAIN records; the others are "no" (company newsroom JS-only, 404, 403/Akamai refusals, or not reached).
+
+SOURCES USED (names / facts they gave)
+- Company sites: oberalp.com (1), bodyfriend.co.kr (1), avoncycles.com about/news/blog (1), todeschini.com.br (1), supergeneral.com (1), tamiya.com (1),
+  accell-group.com (1, left out), honor.com newsroom, crayola.com (1), elegoo.com (1), ortobom.com.br (1), tanita.co.jp outline (1), takarabelmont.com profile (1),
+  wera.de (1), lavamobiles.com (no text). Most other consumer-brand sites are JavaScript shops with no company facts in HTML.
+- English Wikipedia articles (about 70 opened; about 25 gave usable infobox facts). Wikipedia rate-limited this session (HTTP 429 twice); spaced requests.
+- German Wikipedia (about 45 opened; best source in this sector: Umsatz/Mitarbeiter for Mittelstand firms): ABUS, Hama, TechniSat, Gedore, Leicht Küchen,
+  Riese & Müller, ZEG, Metabo, Magura, Sedus Stoll, Interstuhl, Dauphin, Bulthaup, Hazet, Wiha, Hülsta, Himolla, Kettler, Ortlieb.
+- Italian Wikipedia (Beta Utensili, Snaidero), Spanish (Teka, Flex), Swedish (Kinnarps), Chinese (AUX Group, XDS).
+- List pages: Wikipedia "List of bicycle brands" and "List of sporting goods manufacturers" opened (the latter is apparel-led, belongs to t22); FDMC 300,
+  Furniture Today Top 100, Toy World and other trade lists refused (Cloudflare/403) or gave no list. So DISC names come mostly from the researcher's own
+  candidate lists run through check.py; their DISC "source" says so honestly.
+
+SUBSECTORS AND REGIONS COVERED
+- Covered: appliances (Defy, Teka, Numatic, Super General), consumer electronics (HMD, Lava, Hama, TechniSat), furniture and kitchens (Todeschini, Leicht,
+  Kinnarps, Sedus, Flex), mattresses (Flex; Ortobom watch), tools (Gedore, Beta, Metabo; Wera/Wiha/Hazet watch), bicycles and components (Avon, Cube,
+  Riese & Müller, ZEG, XDS, Magura; Look watch), sporting goods and outdoor (Oberalp, Burton, Molten; Snow Peak watch), toys (Crayola; Tamiya, Kyosho, Ty watch),
+  drinkware/coolers/cases (Igloo, Pelican; Thermos watch), health devices (Bodyfriend, Tanita), salon/dental equipment (Takara Belmont), locks/helmets (ABUS).
+- Regions: Germany and Western Europe deep; Japan, Korea, India, Brazil, South Africa, UAE, China touched. Weak: Turkey, Middle East, Africa beyond South Africa,
+  Latin America beyond Brazil, South-East Asia (Sunhouse, Hatari, Kangaroo, Polytron were not reachable or already with other researchers).
+
+WHAT REMAINS (for a later run)
+- DISC "not researched": about 190 NEW names, notably Fotile (China, large), Stanley/PMI, Napoleon (1,600 staff), Fisher & Paykel Appliances, Karimoku,
+  Simmons Korea, Chungho, Petkit, Dangbei, Naturehike, Moza Racing, Bluetti, Anycubic, Gtech, Ooni, Scavolini/Veneta/Lube/Arredo3 (Italian kitchens),
+  Poltronesofà, Interstuhl and Dauphin (Route B band), Koki Holdings, Sakura Color, Britânia, BGH, Esmaltec, Koblenz, Taurus, Unionaire, Scanfrost.
+- Names needing a listing check before research: Multi/Multilaser, BH Bikes, Mlily, Derucci, Jackery, Konka, Changhong, Supor, Robam, Aima, Viomi, Xiaomi, Sailor.
+- Revenue figures older than three years are flagged in MAIN (Cube 2021/22, HMD 2022, Hama 2020, Gedore 2021, Magura 2021, ABUS 2016 estimate, Flex 2015).
+- Ownership "requires verification" on several records (Bodyfriend, Todeschini, Molten, Metabo, Kinnarps, XDS, TechniSat after founder's death 2024).
+Nothing here is called exhaustive.
