@@ -11,7 +11,9 @@ only the brands the research found, 6,797 qualified (batch 1 698, batch 3 6,099)
 older-sheet brands, no colour. The user rejected the 11,518-brand file sent at 15:10 (CLAUDE.md, "What the user wants delivered").
 Every later delivery follows that: after step 3 below, build the lead file with
 `consolidated.py reports/F1-New-Brands-Research-Only.xlsx --research-only --plain`, send THAT as the single .xls card and build the
-list page from it.
+list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5 with a Summary tab first: after the build run
+`tools/tier_sort.py reports/F1-New-Brands-Research-Only.xlsx reports/F1-New-Brands-Research-Only.xlsx`, then `tools/vcons.py`,
+`tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 **Update, 29 Nov 15:10 UTC** (superseded by the paragraph above): the user asked for the brands on two of their sheets to be removed (CLAUDE.md, "Removal
 instruction"). The list is now 11,518 qualified brands (batch 1 698, batch 3 6,099, older sheet 4,721; High 11, Medium 769,

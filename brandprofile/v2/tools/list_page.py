@@ -2,7 +2,7 @@
 Writes the new-brands list as a page that opens inside the Claude app (an Artifact), so the user needs no download:
   <out dir>/index.html   from tools/list_page.html (search, sector, priority and source filters, copy names)
   <out dir>/brands.json  one record per line: [name, headquarters, sector, priority, score, reach, status, source, template,
-                         description, list (0 qualified, 1 verification required), rank]
+                         description, list (0 qualified, 1 verification required), position on its tab, tier (0 = Tier 1 ... 4 = Tier 5, 5 = none)]
 The sector of a brand is the sector tab it sits on; a Verification Required row takes the sector named before the colon in
 its Sector / Industry cell. Publish with the Artifact tool: file_path index.html, files {"brands.json": ...}, and the url of
 the page already published (CHECKPOINT.md) so the user's link stays the same."""
@@ -12,6 +12,9 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import public_format as P    # SHORT: full sector name -> the shorter name used on its tab
 
 PRI = {'High': 0, 'Medium': 1, 'Watchlist': 2, 'Low': 3, 'To Verify': 4}
+TIERS = ['Tier 1: USD 20M+', 'Tier 2: USD 8M to below 20M', 'Tier 3: USD 3M to below 8M', 'Tier 4: USD 1M to below 3M', 'Tier 5: below USD 1M', 'No tier yet (unverified)']
+def tier(v):
+    m = re.match(r'\s*Tier\s*([1-5])', str(v or '')); return int(m.group(1)) - 1 if m else 5
 
 def main(xlsx, out):
     wb = openpyxl.load_workbook(xlsx, read_only=True); names = wb.sheetnames
@@ -38,7 +41,7 @@ def main(xlsx, out):
             score = r[21]; score = round(float(score), 1) if isinstance(score, (int, float)) or re.match(r'^\d+(\.\d+)?$', str(score or '')) else 0
             if score == int(score): score = int(score)
             recs.append([str(r[0]), str(r[1] or ''), sec, PRI[r[3]], score, str(r[13] or ''), status.index(st), 0 if str(r[23] or '').startswith('New research') else 1,
-                         1 if str(r[25] or '').startswith('Yes') else 0, str(r[4] or ''), lst, k])
+                         1 if str(r[25] or '').startswith('Yes') else 0, str(r[4] or ''), lst, k, tier(r[2])])
     add('All New Brands', 0); add('Verification Required', 1)
     if miss: raise SystemExit(f'{len(miss)} qualified brands sit on no sector tab: {miss[:5]}')
     if nosec: raise SystemExit(f'{len(nosec)} verification rows name a sector that has no tab: {nosec[:5]}')
@@ -51,7 +54,7 @@ def main(xlsx, out):
     split = (f'<b>{nnew:,}</b> were found by the new research and <b>{nold:,}</b> are from your older sheet, re-scored.' if nold else
              'All of them were found by the new research; brands on your Batch 2 and Wave 1 sheets and brands from your older sheet are not included.')
     built = datetime.datetime.fromtimestamp(os.path.getmtime(xlsx), datetime.timezone.utc); date = f'{built.day} {built:%b %Y}'
-    for k, val in {'__NQ__': f'{len(q):,}', '__NV__': f'{len(v):,}', '__NS__': str(len(sectors)), '__SPLIT__': split, '__DATE__': date, '__SECTORS__': json.dumps(sectors, ensure_ascii=False), '__STATUS__': json.dumps(status, ensure_ascii=False)}.items():
+    for k, val in {'__NQ__': f'{len(q):,}', '__NV__': f'{len(v):,}', '__NS__': str(len(sectors)), '__SPLIT__': split, '__DATE__': date, '__TIERS__': json.dumps(TIERS), '__SECTORS__': json.dumps(sectors, ensure_ascii=False), '__STATUS__': json.dumps(status, ensure_ascii=False)}.items():
         html = html.replace(k, val)
     assert '__' not in re.sub(r'__proto__', '', html), 'a placeholder was left in the page'
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)

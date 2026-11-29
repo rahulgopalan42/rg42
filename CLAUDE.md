@@ -89,6 +89,17 @@ Standing points from it:
   `tools/remove_rows.py <in> <out> - --drop-older --plain` so no score moved. The list page shows the same 6,797.
   My mistake to learn from: the user had said "new brands that were created"; I guessed the wider reading and only offered the
   narrow one. When "new brands" is ambiguous, it means the brands the research generated.
+- Sort order and summary, 29 Nov 2026 15:40 UTC (verbatim): "I need you to sort the investment category from tier one, and that's
+  how you sort the brands tier one, tier two, tier three, tier four, tier five. And I also want you to create a separate tab, just
+  telling me a quick summary of how many brands are there across each individual tab." So every tab of the lead workbook is sorted
+  by F1 Investment Category, Tier 1 first to Tier 5, then the rows with no tier ("Unverified"); inside a tier the priority score
+  decides (this replaces "rows by score" for the lead file). A Summary tab comes first: brands per sector tab with the split by
+  tier, a total, then All New Brands and Verification Required on their own lines. Run `tools/tier_sort.py <in.xlsx> <out.xlsx>`
+  on the lead workbook after every build, before `to_xls.py` and `list_page.py`; `tools/vcons.py` checks the order and the summary.
+  On 29 Nov: Tier 1 154, Tier 2 557, Tier 3 2,125, Tier 4 2,330, Tier 5 561, no tier 1,070 (total 6,797).
+  The user also asked me to confirm the file is the new brands under the latest parameters without the brands on the shared
+  links; I confirmed that and told them what is still open (Crunchbase not run, the research queue, news read for 4,098 of 6,797)
+  and that 698 of the 6,797 come from batch 1 of 27 Nov. If they say batch 1 should go too, remove it.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.

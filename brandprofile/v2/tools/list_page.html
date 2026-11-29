@@ -90,7 +90,7 @@ main.wrap { padding-block: 8px 40px; }
 
 <header class="band"><div class="wrap">
   <h1>F1 New Brands</h1>
-  <p><b>__NQ__</b> qualified non-public brands across <b>__NS__</b> sectors, none on your master sheet. __SPLIT__ Ranked by priority score. Built __DATE__.</p>
+  <p><b>__NQ__</b> qualified non-public brands across <b>__NS__</b> sectors, none on your master sheet. __SPLIT__ Sorted by investment tier, Tier 1 first, then by priority score. Built __DATE__.</p>
 </div></header>
 
 <div class="bar"><div class="wrap">
@@ -101,16 +101,17 @@ main.wrap { padding-block: 8px 40px; }
   <div class="filters">
     <label for="q">Search<input id="q" type="search" placeholder="Company, city or country" autocomplete="off"></label>
     <label for="fsec">Sector<select id="fsec"><option value="">All sectors</option></select></label>
+    <label for="ftier">Investment tier<select id="ftier"><option value="">All tiers</option></select></label>
     <label for="fpri">Priority<select id="fpri"><option value="">All priorities</option></select></label>
     <label for="fsrc">Where it came from<select id="fsrc"><option value="">All</option><option value="0">New research</option><option value="1">Your older sheet</option></select></label>
-    <label for="ford">Order<select id="ford"><option value="rank">Highest score first</option><option value="name">Company A to Z</option></select></label>
+    <label for="ford">Order<select id="ford"><option value="rank">Tier 1 first</option><option value="score">Highest score first</option><option value="name">Company A to Z</option></select></label>
   </div>
   <div class="status"><span id="count">Loading the list…</span><button type="button" class="plain" id="copy" hidden>Copy these company names</button></div>
   <textarea id="copybox" hidden readonly aria-label="Company names to copy"></textarea>
 </div></div>
 
 <main class="wrap">
-  <div class="head" aria-hidden="true"><span>Rank</span><span>Company</span><span>Headquarters</span><span>Sector</span><span>Priority</span><span class="sc">Score</span><span>Reach</span></div>
+  <div class="head" aria-hidden="true"><span>No.</span><span>Company</span><span>Headquarters</span><span>Sector</span><span>Priority</span><span class="sc">Score</span><span>Reach</span></div>
   <div id="rows"><p class="note">Loading the list…</p></div>
   <div class="more"><button type="button" id="more" hidden>Show 200 more</button></div>
 </main>
@@ -121,6 +122,7 @@ main.wrap { padding-block: 8px 40px; }
   var PRI = ['High', 'Medium', 'Watchlist', 'Low', 'To verify'];
   var PRI_NOTE = ['High (75 to 100)', 'Medium (55 to 74)', 'Watchlist (35 to 54)', 'Low (below 35)'];
   var STATUS = __STATUS__;
+  var TIERS = __TIERS__;
   var PAGE = 200, all = [], hits = [], shown = 0, view = 0, hasOld = false;
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -129,10 +131,11 @@ main.wrap { padding-block: 8px 40px; }
 
   SECTORS.forEach(function (s, i) { var o = document.createElement('option'); o.value = i; o.textContent = s; $('fsec').appendChild(o); });
   PRI_NOTE.forEach(function (s, i) { var o = document.createElement('option'); o.value = i; o.textContent = s; $('fpri').appendChild(o); });
+  TIERS.forEach(function (s, i) { var o = document.createElement('option'); o.value = i; o.textContent = s; $('ftier').appendChild(o); });
 
-  // record: [name, headquarters, sector, priority, score, reach, status, source, template, description, list, rank]
+  // record: [name, headquarters, sector, priority, score, reach, status, source, template, description, list, position in the file, tier]
   function rowHtml(r) {
-    var tags = '<span>' + esc(STATUS[r[6]]) + '</span>' + (hasOld ? '<span>' + (r[7] ? 'From your older sheet' : 'New research') + '</span>' : '') + (r[8] ? '<span class="tpl">Template already built</span>' : '');
+    var tags = '<span>' + esc(TIERS[r[12]]) + '</span><span>' + esc(STATUS[r[6]]) + '</span>' + (hasOld ? '<span>' + (r[7] ? 'From your older sheet' : 'New research') + '</span>' : '') + (r[8] ? '<span class="tpl">Template already built</span>' : '');
     return '<div class="row"><div class="rk">' + r[11] + '</div><div class="co"><div class="nm">' + esc(r[0]) + '</div><div class="ds">' + esc(r[9]) + '</div><div class="tags">' + tags + '</div></div>' +
       '<div class="hq">' + esc(r[1]) + '</div><div class="sec">' + esc(SECTORS[r[2]] || '') + '</div><div class="pr"><span class="chip p' + r[3] + '">' + PRI[r[3]] + '</span></div>' +
       '<div class="sc"><span class="lbl">Score </span>' + r[4] + '</div><div class="rch">' + esc(r[5]) + '</div></div>';
@@ -149,11 +152,12 @@ main.wrap { padding-block: 8px 40px; }
     $('copy').hidden = !hits.length; $('copy').textContent = 'Copy these ' + num(hits.length) + ' company names';
   }
   function apply() {
-    var q = fold($('q').value.trim()), s = $('fsec').value, p = $('fpri').value, c = $('fsrc').value;
+    var q = fold($('q').value.trim()), s = $('fsec').value, p = $('fpri').value, c = $('fsrc').value, t = $('ftier').value;
     hits = all.filter(function (r) {
-      return r[10] === view && (s === '' || r[2] === +s) && (p === '' || r[3] === +p) && (c === '' || r[7] === +c) && (!q || r[12].indexOf(q) !== -1);
+      return r[10] === view && (s === '' || r[2] === +s) && (p === '' || r[3] === +p) && (c === '' || r[7] === +c) && (t === '' || r[12] === +t) && (!q || r[13].indexOf(q) !== -1);
     });
-    if ($('ford').value === 'name') hits.sort(function (a, b) { return a[13] < b[13] ? -1 : a[13] > b[13] ? 1 : 0; });
+    if ($('ford').value === 'name') hits.sort(function (a, b) { return a[14] < b[14] ? -1 : a[14] > b[14] ? 1 : 0; });
+    else if ($('ford').value === 'score') hits.sort(function (a, b) { return b[4] - a[4] || a[11] - b[11]; });
     else hits.sort(function (a, b) { return a[11] - b[11]; });
     $('copybox').hidden = true; draw(true);
   }
@@ -163,7 +167,7 @@ main.wrap { padding-block: 8px 40px; }
   }
   $('v0').addEventListener('click', function () { setView(0); });
   $('v1').addEventListener('click', function () { setView(1); });
-  ['fsec', 'fpri', 'fsrc', 'ford'].forEach(function (id) { $(id).addEventListener('change', apply); });
+  ['fsec', 'ftier', 'fpri', 'fsrc', 'ford'].forEach(function (id) { $(id).addEventListener('change', apply); });
   var t; $('q').addEventListener('input', function () { clearTimeout(t); t = setTimeout(apply, 120); });
   $('more').addEventListener('click', function () { draw(false); });
   $('copy').addEventListener('click', function () {
@@ -174,8 +178,8 @@ main.wrap { padding-block: 8px 40px; }
   });
 
   fetch('brands.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
-    all = data; all.forEach(function (r) { r[12] = fold(r[0] + ' ' + r[1]); r[13] = fold(r[0]); if (r[7] === 1) hasOld = true; });
-    if (!hasOld) { $('fsrc').parentNode.hidden = true; $('fsrc').parentNode.parentNode.className = 'filters four'; }
+    all = data; all.forEach(function (r) { r[13] = fold(r[0] + ' ' + r[1]); r[14] = fold(r[0]); if (r[7] === 1) hasOld = true; });
+    if (!hasOld) $('fsrc').parentNode.hidden = true;
     apply();
   }).catch(function () {
     $('count').textContent = 'The list did not load'; $('rows').innerHTML = '<p class="note">The list did not load. Close this page and open it again.</p>';

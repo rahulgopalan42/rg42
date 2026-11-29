@@ -15,3 +15,4 @@ to_xls.py    python3 to_xls.py <xlsx> <xls> (system python3 with LibreOffice): t
 cmp_xls.py   cmp_xls.py <xlsx> <xls> (venv python, pip install xlrd==2.0.1): tab names, every cell value, fills, frozen header and filters of the .xls against the .xlsx
 list_page.py list_page.py <xlsx> <dir> (venv python): index.html and brands.json for the "F1 New Brands" page in the Claude app; the page itself is list_page.html
 remove_rows.py remove_rows.py <in.xlsx> <out.xlsx> <names.json> (venv python): takes rows off a delivered workbook and changes nothing else (values, formatting, order)
+tier_sort.py   tier_sort.py <in.xlsx> <out.xlsx> (venv python): sorts every tab Tier 1 to Tier 5 (score inside a tier) and puts a Summary tab first (brands per tab, split by tier)
