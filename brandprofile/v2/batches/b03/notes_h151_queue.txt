@@ -1,0 +1,41 @@
+h151_queue - queue researcher notes (29 Nov 2026)
+INPUT: v2/batches/b03/in_h151.jsonl, 80 lines. All 80 worked: MAIN 52, WATCH 1, DUPS 27.
+check.py run on every name with website where given, without legal suffix, in English / trading form, and on parent and alias names found (MJH, Cotton On, Tattarang, Ateco, Ixom, Tsingshan, Trafigura, NorgesGruppen, Indigo, Eviny, Toyota Auto Body, Sila, Napoleon, etc.).
+WebSearch used: 6 of 6 (NEX/Asahi Kasei ownership; Shanghai Dingxin/Tsingshan; Trafigura DOJ plea; Xiamen Jincheng (nothing found); Jiangsu Xinhai (nothing found); COGI/Cotton On).
+
+RESEARCHED - MAIN (52)
+Australia: NEX Building Group (McDonald Jones Homes; 80% Asahi Kasei Homes), Deicorp, Tattarang (entity NEGU Pty Ltd, Forrest family), Centurion Transport / CFC Group (entity Leone Family Holdings).
+Norway: Axess, Protan, Sulland, Bil i Nord, Storcash (ASKO / NorgesGruppen - parent on master, kept and marked), Onepark (parent Indigo Management AS - may be Indigo Group, delivered b03: verify), Schjødt, Contur, SFE.
+Belgium (companyweb.be accounts; Trends Top refused 403): Casino Knokke (E.C.K.), Oliefabriek Vandamme, Krinkels, Protection Unit, Deschacht Plastics Belgium, Konings, Renson, Sax Sanitair.
+France (Journal de l'Automobile 2025 ranking PDF, opened and read): GGP, Hess Automobile, Jean Lain Mobilités, Bodemer, Jean Rouyer, Groupe Mary, Groupe Faurie, Cobredia.
+US/Canada: West Liberty Foods, Allen Harim Foods, Cream-O-Land Dairies, United Dairymen of Arizona, John Soules Foods, Winona Foods, Calgary Co-op (FY2025 sales CAD 1,554.5m from the annual report).
+Japan: Enshu Railway (Entetsu), Kitaseki, Gifu Auto Body, Tokai Denpun, King Kanko, Saisan.
+India (ICRA rationale PDFs read): Uno Mindarika, Janki Corp, Sneha Foods and Feeds, FA Home and Apparel (EBITDA route at the USD 20m line, derived from stated margin), Mungi Engineers (Mungi Group), Sila (incl. SMS Integrated Facility Services; qualifying figure is the Sila group's).
+China (CNPP rankings only): Hunan Nonferrous Metals Holding Group, Hunan Mineral Resources Group, Jiangsu Xinhai Petrochemical, Xiamen Jincheng Metal Resources - ownership requires verification; legal form 有限公司 means their own shares cannot trade.
+
+WATCH (1)
+Rtch (RTCH Pty Ltd, VIC): ATO total income AUD 1,358.5m but no trading name, GST record or modern slavery statement: operating business unknown. (no page about the business)
+
+LEFT OUT - DUPS (27)
+Already on master / delivered: Holmarcom Finance (Holmarcom), SURA AM España (SURA AM), Boehringer Ingelheim Japan, Ruiz Food Products, Fourth Partner Energy, Omaha Steaks, Ritchies Stores (Ritchies Supa IGA b02), Cogi (Cotton On Group), Balverona (Ateco, b02), Ix Infrastructure (IXOM, b01), Shanghai Dingxin Investment (Tsingshan system).
+Listed: Brookfield India REIT, Polycab Wires (Polycab India), M and B Engineering (IPO Aug 2025).
+Not a separate company: Unicharm Products, Nanchang Huaqin (Huaqin Technology, listed), Jiangsu Jiatong Energy and its duplicate line (Tongkun, listed), Tuoke Trading (Trafigura Hainan; Trafigura also has a 2024 US FCPA guilty plea), Mungi Metalcraft (same group as Mungi Engineers).
+Single-project / holding vehicles: Suministradora de Buses K Cuatro, Mass Global Energy Suleimanya, China Three Gorges South Asia Investment.
+Not a commercial prospect: Agra Development Authority, Financiera de Desarrollo Nacional, Japan Nuclear Fuel, BNO (Brussels Network Operations).
+
+FLAGS FOR THE FACT CHECK
+- Kitaseki: company notices of JFTC inspections (2025), prosecutor searches (Mar 2026) and an indictment on suspicion of an Antimonopoly Act violation (Apr 2026). Kept in MAIN with `compliance` filled: decide whether this is an established compliance problem.
+- Trafigura: guilty plea rests on WebSearch results naming the DOJ release; the justice.gov page did not render here.
+- Onepark: parent Indigo Management AS - if it belongs to Indigo Group (delivered b03), Onepark is a duplicate.
+- Gifu Auto Body: wholly owned by Toyota (coki); Toyota holds an F1 deal (Haas title): category_conflict set to established.
+- Tattarang: ATO total income of a holding entity, probably mostly investment income. Portfolio brand R.M.Williams is on the master; Squadron Energy delivered b03.
+
+LEADS FOR A LATER RUN (not in my input; check.py NEW)
+Mass Energy Group Holding (Iraq IPP owner, Mass group, Saleh family; IFC 37045); Harvest Road (Tattarang); Sila Solutions is the one recorded.
+
+SOURCES THAT WOULD NOT OPEN, AND WHAT I TRIED INSTEAD
+trendstop.levif.be (403) -> companyweb.be (worked for all nine Belgian names). axessgroup.com, onepark.no, deschacht.eu, brookfieldindiareit.in (403); protectionunit.be, sax-sanitair.be, hess-automobile.fr/.com, allenharimfoods.com, allenharim.com, king-kanko.co.jp, groupe-faurie.fr, bodemer.com (503). Domains that did not resolve (guessed or not existing): nexbuilding.com.au, nexbuildinggroup.com.au, groupe-ggp.fr, ggp.fr, groupe-mary.fr, jeanrouyer.fr, gifuautobody.co.jp, tokaidenpun.co.jp. Ownership for Norwegian firms came from proff.no; ICRA rationale pages are JS shells, the PDFs at /Rating/ShowRationalReportFilePdfViewer/<id> were read and deleted. No whole pages kept on disk.
+No page beyond the lead's ranking: GGP, Hess Automobile, Jean Rouyer, Tokai Denpun, Jiangsu Xinhai, Xiamen Jincheng, the two Hunan groups (all MAIN with conf low).
+
+News pages: signals_checked "yes" for 18 of 52 MAIN records; most Belgian, Indian and Chinese companies have no news page that opened.
+Fit: nearly all of this queue are domestic B2B or regional firms with low F1 fit; the stronger ones are Renson, Tattarang, NEX Building Group and Protan.
