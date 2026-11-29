@@ -1,0 +1,34 @@
+h64_queue (queue researcher, batch 3, 29 Nov 2026). INPUT in_h64.jsonl: 80 lines, all accounted for.
+Result: MAIN 25 (Route A 19, Route C 6), WATCH 21, DUPS 34. WebSearch used 6 of 6.
+
+RESEARCHED - MAIN: Swedol (sub of listed Alligo), Tobacco Trade, Nemlig.com, 7 Steel (ex-Celsa Nordic, sold to Sev.en GI Apr 2025),
+Vitali, HJHansen Recycling Group, Tesonet (parent of Nord Security which is on the master: kept, marked), La Casa de las Carcasas
+(Carcamovil), Grupo La Caña (Eurocastell Caña), Aguas de Valencia, FECSA, Conservas Celorrio (Compre y Compare), Japemasa (Alpine
+dealer: category conflict), Avigal (Vall Companys group), Area 117 (Inversiones Energéticas Coral), Jan Nygaard, Grupo 5 (listed
+Clariane), SIA (Indra Group, Indra is an F1 partner: kept, marked established conflict), Unísono, KDD (Kuwait, not Ukraine as the
+lead said), Aarvee, Adukia Industries, ABMI (House of HR, delivered b03: kept, marked), ABC Cooking Studio, Accion Microfinance Bank.
+RESEARCHED - WATCH: Mimir, AAVA Brands (now under DP World, an F1 partner), AAA Growers, 24/7 Security Services, O.F. Ahlmark,
+ABJ Engineering, Aboitiz Construction, Achha Foods, ACL Digital (listed ALTEN), ADCOS, Adron Homes, Advens, Aero Contractors.
+
+LEFT OUT (DUPS): already delivered or master: Danobat (Danobatgroup), HBIS Serbia (HBIS Group), Bauhaus Danmark, Ilunion Limpieza,
+Disa Gas, 25hours Hotels (Ennismore), Baxi Climatización (BDR Thermea), Volvo Maskin (Volvo CE), SK Battery Manufacturing (SK On),
+Superhobby Market Budowlany (= OBI Poland, OBI on master). F1 partner: IBM Danmark, A.F. Ferguson (PwC). Listed: Aegean Airlines.
+Not a separate company (national entities/plants/licensees): Resonac Graphite Spain, Sappi Finland, Versigent Sweden, CGI Suomi,
+Pfizer Health AB, Dürr Systems Spain, Stora Enso Fors, Vestas Finland, thyssenkrupp Materials Poland, Kuehne+Nagel A/S, Mobis Parts
+Europe Spain branch, Actemium Brasil, Handelsbanken Fonder, Bidfood Czech Republic, Starbucks Coffee España, Majorel SP Solutions,
+HI3G Denmark (3 Denmark: CK Hutchison 60% / Investor AB 40%; borderline: a full national operator, left out because it trades only
+under the group brand - review if the user wants national telecom operators), Aegon Seguros, 7-Eleven Vietnam (master franchisee).
+Not a commercial prospect: RISE Research Institutes of Sweden, Stiftelsen SINTEF.
+
+NO PAGE (written to WATCH with lead figures marked unverified): ACAMS (403), ABC Recruitment Services (site error), ACFC (403), Acme
+Services (503), Acquisition.com (404), Adami (no text), Aditi Consulting (404), Kupon Kft (kupon.hu does not resolve; identity unclear).
+
+LEADS FOR A LATER RUN (not researched here): Vall Companys (Spanish family agri-food group, parent of Avigal; NEW on check.py; site 403);
+7 Steel UK (sister mill of 7 Steel Nordic; probably one prospect with it); Intelcia (possible investor in Unísono, unconfirmed);
+Sev.en Global Investments (owner of 7 Steel; Sev.en Energy already delivered).
+
+CAVEATS: Many Spanish company sites returned 503 (sia.es, aguasdevalencia.es, globalomnium.com, area117.es) and indragroup.com sits
+behind a bot wall; Spanish figures come from elEconomista company pages (reported accounts). Clay revenue brackets were never treated
+as reported revenue: Clay-only rows with one or no confirmed indicator went to WATCH. Several inputs from k03_nordics carried
+"year not stated" turnover; where proff.no/proff.dk gave dated figures they replace them. signals_checked = "no" where no news page
+could be opened (Tobacco Trade, Nemlig, Aguas de Valencia, Japemasa, Area 117, Jan Nygaard, Aarvee, Adukia, ABMI, Accion, SIA, Unísono).

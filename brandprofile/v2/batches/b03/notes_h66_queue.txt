@@ -1,0 +1,18 @@
+h66_queue (queue mode), 29 Nov 2026. INPUT in_h66.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, without legal suffix, and on English/parent/trading names (Intercom, Roche, Munich Re, Deltek, Fidelity, PGIM, Capital Group, New York Life, BSH, MAN, Massmart, Donte Group, San Benedetto, SOCAR, Eczacibasi, Aditya Birla, Salesforce, Microsoft, Activision Blizzard, Crane NXT, Chausson, Regal Global Entertainment, STARK etc.).
+
+RESULT: MAIN 36, WATCH 10, DUPS 34.
+
+MAIN (36): Viseo, Assent, Arcesium, Carta, intive, Quantiphi, Tertianum, PantherX Rare, Fin, Global Relay, CureMD, Egnyte, Ness Digital Engineering, Milestone Technologies, Indriya (Novel Jewels), Aero Engine Corporation of China, Regal, Brevo, Job&Talent, Nextiva, GyM, Avio Aero, Tableau Software, King, Dole Asia Holdings, Village Hotel Club, Rhaetische Bahn, Zweifel, AMAC Aerospace, Esan Eczacibasi, Yesilyurt Demir Celik, Caja Popular de Ahorros de Tucuman, Ascable Recael, SP Berner, Mio AB, Optimera Svenska.
+ Route C on Clay brackets plus indicators (conf low/medium, revenue unverified): Arcesium, intive, Quantiphi, Global Relay, CureMD, Egnyte, Ness, Milestone, GyM, Village Hotel Club.
+ Marked for the user's open question (parent on master or delivered / parent holds F1 deal): Arcesium (D. E. Shaw on master), Esan (Eczacibasi Holding on master), Indriya (Aditya Birla delivered b02), Fin and Tableau (Salesforce F1 partner), King (Microsoft/Activision F1 partners).
+ Check before delivery: Optimera Svenska may belong to STARK Group (delivered b03) - owner not stated on its site; Dole Asia Holdings shares the Dole brand with listed Dole plc.
+
+WATCH (10): Mthree (owner unclear, maybe Wiley), Baobab, Bois & Materiaux (now inside Chausson Materiaux; Chausson itself is check.py NEW and worth research), Enterprise Minds, Suroeste de Supermercados (brand unknown), Wiklof Holding, Bra Invest Cks AB, Beiman Special Steel, Chengdu Construction (identity), moAIs.
+
+DUPS (34): listed 8 (BioNTech, Roche, Munich Re, Naura, HELLA, PhysicsWallah, JSG=Jingsheng, Optimus Group); master/delivered 13 (Axtria, Replicon/Deltek, Boehringer, Neumann, Capital Research/Capital Group, PGIM Investments, Fiam/Fidelity, NYL Investors/New York Life, BSH Ev Aletleri, MAN Turkiye, Makro SA/Massmart, Vitaldent/Donte, San Benedetto Spain); not separate 7 (Managed Account Advisors, CCEP Norge, OpSec->Crane NXT, Nuance->Microsoft, Momenta->J&J, Star Rafineri->SOCAR, Electrotecnica Arteche->listed Arteche); closed 1 (Builder.ai); not a commercial prospect 4 (Casa da Moeda, Amazul, Santos Port Authority, Aspire Academy); not identifiable 1 (Pharmaceutical Company).
+
+No page (lead figure kept, unverified, in WATCH): Baobab (baobab.com 403; Viola page does not show it), Wiklof Holding (wiklof.ax not reachable from this session's network), Bra Invest Cks AB (no site found), moAIs (403; Statista table did not render), Suroeste de Supermercados (brand not found).
+Sites that refused and alternatives used: arcesium.com 429 -> Wikipedia; carta.com 403 -> Wikipedia; tableau.com 403 -> Wikipedia; spberner.com 503 -> elEconomista ranking only; boisetmateriaux.fr 503 -> OpenGate pages + search; aguasanbenedetto.es 503.
+WebSearch used 4 of 6 (Assent funding, Bois & Materiaux owner, Ascable Recael, Suroeste de Supermercados). Statista FT ranking rows could not be re-opened (JS table), so PantherX revenue rests on the lead's FT/Statista figure.
+signals_checked yes for 26 of 36 MAIN records.

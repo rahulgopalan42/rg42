@@ -1,0 +1,25 @@
+h62_queue - queue researcher, 29 Nov 2026. INPUT in_h62.jsonl: 80 lines (Clay i/c rows 44, k03_nordics 14, k04_cee 13... k14_italy_iberia2 13 - counts by found_by approximate). All 80 accounted for.
+
+RESULT: MAIN 30 / WATCH 16 / DUPS 34 (80).
+MAIN (route): Grupo Ubesol A, Grupo Suardiaz A, Pladur A, Foodiverse (ex-Verdifresh) A, Granada La Palma A, Alueuropa A, Lactiber A, Colorobbia A, Vivicta A (EUR ~1bn revenue, Agilitas buy-out 2025), Bergendahls A, Espersen A, Davidsen A (Kesko subsidiary), Troms Kraft A, OneSubsea A (JV, trades as SLB OneSubsea; conf low), GasNet A (ČEZ-led), Market Építő A, B+N Referencia A, Linas Agro A (subsidiary of listed Akola Group; borderline), Valgroup A (BRL 7.61bn), VMG Group A (EUR 341m), Vistra C, VITRONIC C, Voyage Privé B (EUR 130m revenue, 30% net margin), WatchGuard C (Girona FC partner), Wafasalaf C, Vedanta Zinc International C, Vulcan Mozambique C (weak, conf low), VMZINC C (2017 data), VEDAN Enterprise C (HK-listed subsidiary; check parent listing), WAM Turkey C (conf low).
+
+DUPS by reason:
+- already delivered / in master (check.py, incl. with website or parent): UVEX safety (uvex b02), Ahlsell Danmark, Geodis Sweden, Normal Norge, x-kom, VELFAC (DOVISTA), Ng Kiwi Vest (NorgesGruppen), Vinda SEA, Vitakraft France, W2M, Wadi Degla, Danfoss Power Solutions, Watsons Thailand, Luckia Games (b02 as Grupo Luckia - only caught when checked WITH website luckia.es; plain name said NEW), Huveproject (Huvepharma b02), E2 Hungary (MET Group).
+- F1 partner: Akzo Nobel Sweden Finance (AkzoNobel/Sikkens; also a finance vehicle).
+- listed: Dom Development (WSE), Vista Alegre (Euronext Lisbon; delisting approved by AGM 29 May 2026, completion not confirmed - REVISIT).
+- not a separate company (national entity / unit of listed group): E.ON Polska, ABB Sp. z o.o., Lear Poland II, Roche Polska, Avery Dennison Iberica, Sage Spain, Mondi SCP, ELMŰ Hálózati (E.ON), FCC Servicios Medio Ambiente Holding (FCC), VINCI Energies Portugal, Cheminova (FMC Rønland), WavePlus (WaveFront Berhad, ex-ATA IMS), Votorantim Siderurgia (now ArcelorMittal Brasil).
+- not a commercial prospect: Estibarna (Barcelona port labour pool), Hofor Fjernvarme (municipal utility HOFOR).
+
+WATCH: Vector Capital (AUM USD 3.7bn < 5bn), VTC Unternehmer (no AUM), VAGAS.com, Velnik India (listing unknown), Vinphaco (listing unknown), WebMD (no figure; parent Internet Brands delivered b03), VERNICOLOR, VANAD, VANYO, Velocity Financial, VIBRO-LASER, Vic Lawrence, Volt Management Services, Virgin Trains Ticketing, Walraven, Artxibet 2022. Most rest only on a Clay revenue bracket that is implausible for the staff count (4-217 staff).
+
+no page (lead figure kept, unverified): VANAD Group (503), Velocity Financial (503), Virgin Trains Ticketing (virg.in does not resolve, virgin.com 403), Walraven (403 x3), Artxibet 2022 (503), Vic Lawrence (title only). Also failed but researched via alternatives: luckia.es 451 / luckia.com 503 (es.wikipedia), gasnet.cz 403 (cs.wikipedia), lactiber.com no DNS (lactiber.es), cheminova.dk 503 (da.wikipedia), vulcan.co.mz no DNS (mining-technology.com), colorobbia.es 503 (colorobbia.com), estibarna.es 503, huveproject.com no DNS (EMIS via search).
+
+Hosts that did not resolve (may need allowing): www.lactiber.com, www.huveproject.com, www.virg.in, www.vulcan.co.mz, saladeimprensa.vale.com.
+
+WebSearch used: 5 of 6 (Vivicta owner, Huveproject, Vista Alegre listing, Vulcan owner, VMZINC owner).
+
+Signals: read news/press pages for most MAIN records (signals_checked yes on 20 of 30); no dated news found or page not opened for Granada La Palma, Bergendahls, Espersen, Colorobbia, GasNet, B+N, Linas Agro, Voyage Privé, Vulcan, WAM.
+
+Leads for a later run (not researched here, check.py NEW): VTC portfolio companies Baettr Holding (EUR 260m, 1,200 staff), JK-Gruppe (EUR 150m, 480 staff), Sesotec (EUR 100m, 620 staff) - source https://www.vtc.de/ ; Fedrus International (VMZINC owner); Colorobbia Holding is written as the prospect for Colorobbia España; Foodiverse for Verdifresh (partner Taylor Farms is IN MASTER); Pladur parent Etex delivered b03; Agilitas (Vivicta owner) delivered b02.
+
+Notes: elEconomista, largestcompanies.com and Coface figures are entity-level revenue of the legal entity named in the input, kept as reported; the year is not stated on largestcompanies rows. Clay brackets are never used as reported figures.

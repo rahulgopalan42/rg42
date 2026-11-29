@@ -1,0 +1,65 @@
+Clay discovery stream, batch 3, KEY clay_j09d2_funded_band_us_rest (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09d_funded_band_us_rest (read its NOTES first). Tools: mcp__Clay__search-companies + load-more-search-results
+only. No enrichment, no render, no WebSearch, no WebFetch.
+Exclusion list: j09d's list (clay_j01c, j01g, j01h, j07) plus every domain and name in v2/discovery/clay/clay_j09*.jsonl
+(2,124 domains, 2,162 names; v2/batches/b03/scratch_cla/j09d2_excl.json). Saver: scratch_cla/j09d2_save.py.
+OUT: v2/discovery/clay/clay_j09d2_funded_band_us_rest.jsonl (68 rows, appended after every page). Pages read: 10 (the cap).
+
+Query: j09d's Q3 unchanged except split one industry at a time (task line). Base filter: company_type in ("Privately Held",
+"Partnership","Self Owned"), company_size in ("201-500","501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M",
+"25M-75M"), locations.any(country_name = "United States" and is_headquarters = true and state_or_province is_not_null and
+state_or_province not_in (CA, WA, OR, CO, UT, NY, MA, NJ, PA, VA, MD, DC, CT)).
+j09d's Q3 had been read p0-p3 as one combined query; the split queries were therefore started at page 0 and the rows already saved
+by j09d were dropped by the exclusion list (this is how "from page 4" was honoured without re-saving any row).
+
+Query : pages : rows returned : excluded as earlier-key repeats : non-US leaks (not saved) : saved : more remained?
+D1 Medical Equipment Manufacturing : 3 (p0-p2) : 44 : 16 : 2 (Wuhan Zoncare, China; DialysisTajhiz, Iran) : 26 : NO - FINISHED
+D2 Biotechnology Research : 2 (p0-p1) : 31 : 11 (+1 domain repeat: Laureate = patheon.com as Gallus) : 0 : 19 : NO - FINISHED
+D3 Semiconductor Manufacturing : 1 : 2 : 2 (Marketech USA, Ambiq) : 0 : 0 : NO - FINISHED
+D4 Financial Services : 2 (p0-p1) : 40 : 15 : 5 (CoinEx and IC Markets Global CN, Seychelles; 24markets, Mauritius;
+   Astra Ionos, Nigeria; JP Integra, Cayman) : 20 : YES - UNFINISHED (continue at p2)
+D5 Technology, Information and Internet : 2 (p0-p1) : 40 : 37 (p0 all 20 were j09d Q3 rows) : 0 : 3 : YES - UNFINISHED (continue at p2)
+
+Counts by funding_range (saved rows):
+D1 Medical (26): unknown 25; $1M-$5M 1 (Caerus)
+D2 Biotech (19): unknown 18; $100M-$250M 1 (True Health, Frisco TX)
+D4 Financial Services (20): unknown 20
+D5 Tech/Internet (3): unknown 3
+All (68): unknown 66; $100M-$250M 1; $1M-$5M 1.
+
+Counts by check status (disc_check.py): NEW 65, ALREADY DELIVERED 2 (ClearCorrect India, American Property Guard), POSSIBLE 1
+(The Gerber Company vs Gerber Collision & Glass: different companies by their own descriptions - a Delaware-registered VC/asset
+manager vs a collision repair chain).
+By query: D1 NEW 25 / DELIVERED 1; D2 NEW 19; D4 NEW 18 / DELIVERED 1 / POSSIBLE 1; D5 NEW 3.
+
+Leads worth a researcher (Clay rows and the company's own Clay text only; unverified):
+- True Health (truehealthdiag.com, Frisco TX): Clay funding $100M-$250M; diagnostics and health management services. Only NEW row
+  in this run with a funding range of $50M+.
+- Next Day Access (Bartlett TN): national accessibility-installation brand with local providers in the US and Canada (franchise).
+- U.S. Medical Glove Company (Harvard IL): stated capacity 2B gloves a year.
+- Tax Defense Network (Jacksonville FL, 144 staff), Mortgage Financial Services (Southlake TX, 126), Town Square Mortgage (Dallas,
+  134), Hallmark Home Mortgage (Fort Wayne, 201), TITAN Armored (Columbus OH, 100+ vehicles, 500+ financial institutions):
+  no figure; scale only from staff counts.
+- ReBiz (Cleveland, "global team of 400"), VetClaims.AI (Austin, 210 staff), Metronet Business (Evansville; business arm of
+  Metronet fibre, 250+ communities in 16 states per its own text; Metronet's ownership must be checked before it is used).
+Not prospects as they stand (own descriptions): Rural 1st (tradename of Farm Credit Mid-America: the co-operative is the
+prospect), Proper Rate (JV of Guaranteed Rate and @properties; excluded anyway as a repeat), CJ BIO America (CJ CheilJedang,
+listed), Gallus / Laureate (Patheon legacy pages), Tristate Biomedical (part of Radon Medical Imaging), CROW CREEK (Rehab Medical
+division), Bruno Vision Care (Bruno Farmaceutici subsidiary), American Property Guard (a LERETA company), SiteLock (Sectigo;
+repeat), Glycogene USA (arm of a Chinese company), KKOG Global (cannabis; describes a crypto coin - compliance check needed).
+Most rows in D1 p1-p2, D2 p1 and D4 p1 are shells or agents with 0-15 staff in employee_count despite the 201-500 size band
+(Delaware/Wyoming registered addresses are common): low value.
+
+Still unfinished (exact parts for a follow-up run, same base filter):
+1. D4 Financial Services from page 2 (p0-p1 read).
+2. D5 Technology, Information and Internet from page 2 (p0-p1 read; p0 was entirely j09d Q3 repeats, p1 gave 3 new).
+3. The rows with no founding year (task line part 2): not started. Same filter with "year_founded is_null" in place of
+   "year_founded >= 2005", one industry at a time (Medical Equipment, Biotechnology Research, Financial Services, Technology,
+   Information and Internet, Semiconductor Manufacturing; and Software Development / Computer and Network Security, which j09d
+   ran with founded >= 2005 only).
+4. Carried from j09d and still not run: IT Services pages 1+ (and without the employee-count filter); annual_revenue IS NULL in the
+   same band; company_size "1,001-5,000" / "51-200" in the same revenue brackets.
+Medical Equipment, Biotechnology Research and Semiconductor Manufacturing are now paged to the end for this band and region.
+Observation: in the remaining US states the low-revenue, 201-1,000-staff band of medical/biotech/semis is small (77 rows in all)
+and its funded companies were already taken by j09d; the new rows here are almost all "Funding unknown", so this band adds names
+but few funding leads. The one new $100M+ lead (True Health) sat in Biotechnology Research below the rows j09d had read.
