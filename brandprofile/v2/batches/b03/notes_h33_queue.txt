@@ -1,0 +1,44 @@
+h33_queue (queue mode), 29 Nov 2026. INPUT in_h33.jsonl: 80 lines, all handled (MAIN 29, WATCH 18, DUPS 33).
+
+check.py run on every name with and without website, and on legal-suffix-free, English, trading and parent names
+(e.g. Monex, Helen Energy, Cachaça 51, Borden Dairy, Wirtualna Polska, Grupo Cobra, Hettich, Menzies Aviation, LEGO).
+Nan Shan Life is NOT the "Nanshan Group" delivered in b03 (that is the Chinese group); kept.
+
+Figures confirmed on ranking pages opened this session:
+- elEconomista national ranking 2024 sales, pages 12 and 13 (all 12 Spanish leads confirmed).
+- Exame Melhores e Maiores 2026 data (all 10 Brazilian leads confirmed, FY2025 net revenue and net profit).
+- Coface CEE Top 500 2025 PDF (Metalimex, EME Aero, KITE and the CEE national entities; turnover, net profit, staff). PDF deleted after reading.
+- largestcompanies.com Finland list confirmed Helen Oy EUR 664,092k (year not stated). The Norway and Denmark lists did not
+  return the Schibsted / KIRKBI rows: those two figures are the lead's, marked not re-confirmed.
+- Nan Shan Life 2024 annual report (company PDF): total assets > NT$5.6tn, net income NT$42.5bn, "not a TWSE/TPEx-listed company".
+
+MAIN (29): Helen, Schibsted Media, Monex, Mozilla, Bigfer, Tedagua, Cia Müller de Bebidas, Althaia, Leitesol, Madem, Ibema,
+Junto Seguros, CEAMSA, Aquambiente, Bioetanol Galicia, Grupo Solitium, Elaborados Naturales de la Ribera del Ebro, Metalimex,
+EME Aero, KITE, NIRU Group, Nan Shan Life Insurance, Borden Dairy (lead "National Dairy Holdings"; Wikipedia redirects to Borden
+Dairy; revenue c.2018, flagged), KIRKBI (family office of LEGO owners; established conflict), Moxa (Route C), Mozarc Medical
+(Route A parent backing), MTS Globe (Route C), Natali (Route C), Mostaza (Route C).
+Several Spanish/Brazilian MAIN rows have ownership "requires verification" (company sites did not open) and conf low.
+
+WATCH (18): Ther Gold Participações (holding, business unknown), Tess Defence (possible single-programme JV), L.N.P.L.R.
+Guadalajara (unidentified dairy entity), NAS (2021 data; nas.aero shows a server placeholder: check absorption into Menzies
+Aviation, on the master), Mother's Market (11 stores), NEXE, NearU, Muqawlat, NIC Global Sourcing, Nidec Instruments, Mygrant
+Glass, Nacional Gás, Narbutas, Nathan & Nathan, Nettorama, Nizam Sons, MR PORTER (no brand-level figure; strong fit),
+MSB Vietnam (listing not confirmed).
+
+DUPS (33): listed 7 (Hexatronic, Borregaard, MRV&CO, Namchow, Sopharma, STS S.A. via STS Holding, DIGI Romania via Digi
+Communications); already delivered 3 (Lux Med, Scan Global Logistics, NCC); on master 1 (Media Markt Canarias via
+MediaMarktSaturn); Russian 1 (Norilsk Nickel Harjavalta); not a commercial prospect 1 (NHK); merged away 1 (New Leaf);
+not a separate company 19 (national entities, plants, divisions and AIE of Essity, Money.pl/WP, Morgan Sindall, Mota-Engil x2,
+Renault, L'Oréal, Celestica, Generali, Sandvik, Volvo, Yara, Fujifilm Diosynth, Sungwoo Hitech, Tigar/Michelin, Nidec
+Conversion, Nintendo Israel, Bandepe/Santander, Pitágoras/Cogna).
+
+No page (WATCH with lead figure unverified): Nacional Gás (503), Narbutas (cookie banner only), Nathan & Nathan (404),
+Nizam Sons (503). Hosts that do not resolve from this session: www.aquambiente.es, www.emeaero.com.
+Sites that refused or returned nothing: ceamsa.com, tess-defence.com, cia-muller.com.br, cachaca51.com.br, ibema.com.br,
+juntoseguros.com, schibsted.com (fetch tool blocked; plain request worked), sopharma.bg, msb.com.vn investors.
+
+News pages read (signals_checked yes): Schibsted, Monex, Mozilla (Wikipedia events), Tedagua, KITE, Nan Shan Life, Moxa,
+MTS Globe, Mygrant, Nidec Instruments, MR PORTER. Others "no".
+WebSearch used: 4 of 6 (Nan Shan ownership, Moxa, MR PORTER/LuxExperience, STS Holding listing).
+Open questions: whether a family office (KIRKBI) belongs on the list; whether Nidec units count separately; Tedagua's parent
+Grupo Cobra already delivered (kept and marked).

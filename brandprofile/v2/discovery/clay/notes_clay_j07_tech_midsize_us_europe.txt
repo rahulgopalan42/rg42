@@ -1,0 +1,63 @@
+Clay discovery stream, batch 3, KEY clay_j07_tech_midsize_us_europe (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Every query: company_type in ("Privately Held","Partnership","Self Owned"), year_founded >= 1995, HQ filter
+locations.any(country_name ... and is_headquarters = true). No revenue bracket used. Clay shows no total result count.
+"7 industries" = Software Development, Technology Information and Internet, Computer and Network Security, IT Services and
+IT Consulting, Financial Services, Biotechnology Research, Telecommunications.
+OUT: v2/discovery/clay/clay_j07_tech_midsize_us_europe.jsonl (200 rows, appended after every page). Pages read: 10 (the cap).
+Plan used: breadth over depth (one page per country group) so no country is left at zero; every part is UNFINISHED.
+
+Query : pages read : rows saved : more remained?
+Q1 US, 1,001-5,000, Software Development + Computer and Network Security : 2 (p0-p1) : 40 : YES - UNFINISHED
+Q2 United Kingdom, 501-1,000 + 1,001-5,000, 7 industries : 1 : 20 : YES - UNFINISHED
+Q3 Germany, 501-1,000 + 1,001-5,000, 7 industries : 1 : 20 : YES - UNFINISHED
+Q4 France, 501-1,000 + 1,001-5,000, 7 industries : 1 : 20 : YES - UNFINISHED
+Q5 Netherlands + Sweden, Norway, Denmark, Finland, Iceland, both bands, 7 industries : 1 : 20 : YES - UNFINISHED (no Norwegian row on p0)
+Q6 Spain + Italy + Switzerland, both bands, 7 industries : 1 : 20 : YES - UNFINISHED
+Q7 Canada, both bands, 7 industries : 1 : 20 : YES - UNFINISHED
+Q8 US, 501-1,000, 7 industries : 1 : 20 : YES - UNFINISHED
+Q9 US, 1,001-5,000, Technology Information and Internet + IT Services + Financial Services + Biotechnology Research + Telecommunications : 1 : 20 : YES - UNFINISHED
+Results come back roughly in descending order of Clay's revenue bracket, so the pages read hold the companies Clay rates largest.
+The low-revenue / high-funding companies of the Atera kind sit on later pages: that is the main reason to continue.
+
+Left for a follow-up run (suggested order, each split until it can be paged to the end):
+- US 1,001-5,000 Software Development + Security: pages 2+ (split by state group: CA; NY/NJ/MA; TX/FL/GA; rest; then by industry).
+- US 1,001-5,000 other 5 industries: pages 1+ (split Financial Services vs IT Services vs the rest; Biotechnology Research and
+  Telecommunications did not appear on p0 at all - run them alone).
+- US 501-1,000, 7 industries: pages 1+ (split by industry and state group; it is the largest unread part).
+- UK, Germany, France, Canada: pages 1+ each; split 501-1,000 vs 1,001-5,000 and Software/Internet vs IT Services vs Financial
+  Services/Biotech/Telecom.
+- Netherlands and the Nordics: run Netherlands, Sweden, Denmark, Norway, Finland separately (Norway returned nothing on p0).
+- Spain, Italy, Switzerland: run each country separately (Italy and Switzerland only 3 rows each on the shared page).
+
+Counts by check status (disc_check.py): NEW 87, IN MASTER 67, ALREADY DELIVERED 34, POSSIBLE 6, F1 PARTNER 6 (total 200).
+By query: Q1 NEW 10 / MASTER 21 / DELIVERED 7 / POSSIBLE 1 / F1 1; Q2 NEW 8 / MASTER 8 / DELIVERED 2 / POSSIBLE 1 / F1 1;
+Q3 NEW 9 / MASTER 5 / DELIVERED 4 / POSSIBLE 2; Q4 NEW 12 / MASTER 5 / DELIVERED 3; Q5 NEW 6 / MASTER 10 / DELIVERED 4;
+Q6 NEW 9 / MASTER 4 / DELIVERED 5 / POSSIBLE 1 / F1 1; Q7 NEW 7 / MASTER 5 / DELIVERED 6 / F1 2; Q8 NEW 10 / MASTER 6 / DELIVERED 2 /
+POSSIBLE 1 / F1 1; Q9 NEW 16 / MASTER 3 / DELIVERED 1.
+F1 PARTNER flags: Smartsheet (McLaren), Infobip (Haas), Fever (Formula 1), Cohere (Aston Martin), 1Password (Red Bull Racing),
+Glassdoor. POSSIBLE: Axtria, Tide (matched Tide Construction - probably a different company, review), Flix (FlixBus delivered b02 -
+same company), Mercedes-Benz.io (Mercedes-Benz group), T-Systems Iberia (T-Systems on master), Scale (Scale AI on master's 48-tab note).
+Counts by funding_range, all rows: Funding unknown 98; $250M+ 37; $100M-$250M 34; $50M-$100M 14; $25M-$50M 7; $10M-$25M 6;
+$5M-$10M 1; $1M-$5M 1; Under $1M 2.
+Counts by funding_range, NEW rows: Funding unknown 58; $250M+ 6; $100M-$250M 11; $50M-$100M 6; $25M-$50M 2; $10M-$25M 3; Under $1M 1.
+
+Data notes for the queue researchers (descriptions are the companies' own words; confirm on an independent page):
+- Funding or scale stated in descriptions (NEW unless marked): Brevo "$179M in ARR in 2024"; Fin (founded
+  as Intercom) "surpassed $400M in annual recurring revenue" - Fin and Intercom are two Clay pages of ONE company (fin.ai / intercom.com),
+  research once; Fuse Energy "raised $210m"; VISEO "EUR 360 millions in revenue in 2023"; SISL Global "turnover in excess of $225 m";
+  PURVIEW "group revenues approaching $100m"; Digital Virgo "revenues exceeding $400 million" (IN MASTER);
+  Copenhagen Infrastructure Partners "raised EUR ~43 billion" (fund capital, not equity; ALREADY DELIVERED); Aviso Wealth "~$110 billion
+  AUA/AUM"; BairesDev "bootstrapped since 2009, profitable since day one"; Dalux "grown organically without external loans".
+- Listed or part of a group despite "Privately Held" in Clay (from their own descriptions): Gemini (NASDAQ: GEMI), Wiz ("now part of
+  Google Cloud"), Tink (wholly owned subsidiary of Visa), Scaleway (subsidiary of the iliad Group), STACKIT (Schwarz Group),
+  SAP Fioneer (backed by SAP and Dediq), SAP Hybris (old page, now SAP Customer Experience), Mercedes-Benz.io, Replicon (part of
+  Deltek), Intelliswift (an LTTS company), Crédit Agricole Technologies et Services (Crédit Agricole IT), BBVA Technology en Europa,
+  T-Systems Iberia, Zinnia (an Eldridge Industries business), Ness (KKR portfolio), Arcesium (D. E. Shaw / Blackstone JV),
+  Mozilla (owned by the Mozilla Foundation), Proton (governed by the Proton Foundation), Ateko (backed by Bell), FireEye (old page of
+  Trellix), TIER Mobility (now Dott). Klarna and BioNTech are NEW in check.py but should be checked for a stock listing before research.
+  CPP Investments is a state pension fund manager (Partnership in Clay).
+- Size bands are not reliable on their own: Cozzera International (9 staff) and Themesoft (141), Ampstek (295), SISL Global (192)
+  appear in the 501-1,000 / 1,001-5,000 bands; Nothing (31,103) and Hotmart (12,597) in 501-5,000.
+- Revenue brackets look wrong for some: E-Solutions and BETWEEN Group at "500K-1M" with 800-2,000 staff; HMD at "500K-1M";
+  Mollie "5M-10M"; Tide "10M-25M"; Sigma Software "5M-10M".

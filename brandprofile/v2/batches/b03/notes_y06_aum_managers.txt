@@ -1,0 +1,56 @@
+NOTES y06_aum_managers (MODE sweep, brief_b04.md), 29 Nov 2026
+AUM route (USD 5B+) beyond the private equity and pension lists. DISC: v2/batches/b03/disc_y06_aum_managers.jsonl (1,768 rows, 1,328 with an AUM figure of USD 5B+).
+Counts: "already known" = found.py KNOWN (register, batch 3 research, older sheet); "listed, F1 partner or on the master" = IN MASTER, ALREADY DELIVERED, F1 PARTNER or LISTED?.
+"Not found anywhere" is the found.py answer on the name as printed on the source; the figure after "added" is what went into DISC after the
+variant and affiliate review (same brand as a listed, master, F1 or known group, branch offices, service firms, duplicates); every left-out
+name and the reason is in scratch_y06/variant_drops.txt.
+
+SOURCE | Financial Advisor magazine 2025 RIA Survey & Ranking, firms with USD 5B+ total assets at end-2024 (reprint) https://waverly-advisors.com/wp-content/uploads/2025-FAs-RIA-SURVEY-AND-RANKINGS.pdf | companies on it: 98 | already known: 14 | listed, F1 partner or on the master: 6 | not found anywhere: 78 | of those with a qualifying figure: 78 (added 75)
+SOURCE | SEC Investment Adviser firm roster, Form ADV, registered advisers, roster of 2 Nov 2026: every adviser with regulatory AUM (Item 5F(2)(c)) of USD 5B+, 2,103 advisers grouped by name into 1,921 firms https://www.sec.gov/data-research/sec-markets-data/information-about-registered-investment-advisers-exempt-reporting-advisers | companies on it: 1,921 | already known: 223 | listed, F1 partner or on the master: 199 | not found anywhere: 1,499 | of those with a qualifying figure: 1,499 (added 1,218; 94 matched a listed, master or F1 name on their first words, 166 were affiliates of listed or known groups on manual review, 3 TIAA entities, the rest merged; 70 rows from other sources gained the SEC AUM figure)
+SOURCE | PERE 100 / PERE 200, June 2026 (PERE magazine reprint) https://bgo.com/hubfs/BGO/PDFs/Media/PERE%20100.pdf | companies on it: 169 (of 200; 31 rows did not parse from the PDF layout) | already known: 33 | listed, F1 partner or on the master: 38 | not found anywhere: 98 | of those with a qualifying figure: 0 on the source (added 94; 15 now carry an SEC AUM figure)
+SOURCE | PERE Credit 100, 2026 (reprint) https://bgo.com/hubfs/BGO/PDFs/Media/PERE%20Credit%20100.pdf | companies on it: 97 | already known: 34 | listed, F1 partner or on the master: 25 | not found anywhere: 38 | of those with a qualifying figure: 0 on the source (added 34; 9 now carry an SEC AUM figure)
+SOURCE | Wikipedia, List of asset management firms (worldwide section) https://en.wikipedia.org/wiki/List_of_asset_management_firms | companies on it: 240 | already known: 117 | listed, F1 partner or on the master: 112 | not found anywhere: 11 | of those with a qualifying figure: 0 (added 11, several flagged as probably listed or historic)
+SOURCE | Wikipedia, List of hedge funds (top 20 by P&I hedge fund AUM June 2025, notable firms by region) https://en.wikipedia.org/wiki/List_of_hedge_funds | companies on it: 152 | already known: 94 | listed, F1 partner or on the master: 57 | not found anywhere: 1 | of those with a qualifying figure: 0 (Quantum Fund, a fund, left out)
+SOURCE | Wikipedia, Mutual funds in India: top 20 fund houses by average AUM Jul-Sep 2026 (AMFI data) https://en.wikipedia.org/wiki/Mutual_funds_in_India | companies on it: 20 | already known: 1 | listed, F1 partner or on the master: 2 | not found anywhere: 17 | of those with a qualifying figure: 17 (added 11; Kotak and Mirae are on the master or delivered under other names, Invesco, HSBC, Franklin Templeton, Motilal Oswal are brands of groups already on the register; HDFC, Nippon India, Aditya Birla Sun Life, UTI and Canara Robeco AMCs are flagged as probably listed)
+SOURCE | VAV, Swiss association of asset and wealth management banks, members https://www.vav-abg.ch/en/members | companies on it: 23 | already known: 2 | listed, F1 partner or on the master: 3 | not found anywhere: 18 | of those with a qualifying figure: 0 (added 12)
+SOURCE | FINMA list of authorised banks and securities firms, Swiss banks in supervisory categories 1-4 (branches and banks about to cease left out) https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/xlsx/beh.xlsx | companies on it: 94 | already known: 12 | listed, F1 partner or on the master: 18 | not found anywhere: 64 | of those with a qualifying figure: 0 (added 34; 7 are in FINMA categories 1-3, an indicator of CHF 15bn+ assets or CHF 20bn+ AuM; cantonal and Raiffeisen banks flagged as state-owned or co-operative)
+SOURCE | BVI, German fund association, full members https://www.bvi.de/en/about-us/members/members/ | companies on it: 116 | already known: 3 | listed, F1 partner or on the master: 25 | not found anywhere: 88 | of those with a qualifying figure: 0 (added 32 independent or German-group managers; the rest are German branches or KVGs of listed, master or known groups)
+SOURCE | AFG, French asset management association, member list of 30 Apr 2026 https://www.afg.asso.fr/app/uploads/2026/04/Membres-AFG_-20260430-1.pdf | companies on it: 397 | already known: 18 | listed, F1 partner or on the master: 16 | not found anywhere: 363 | of those with a qualifying figure: 0 (added 246; 117 left out: law, audit, consulting and data firms, and French branches of listed or known groups)
+SOURCE | PEI group top-10 tables: Infrastructure Investor 100 https://www.infrastructureinvestor.com/infrastructure-investor-100/ , PDI 200 https://www.privatedebtinvestor.com/pdi-200/ , PDI infrastructure debt https://www.privatedebtinvestor.com/infrastructure-debt-ranking/ , PEI 300 https://www.privateequityinternational.com/pei-300/ , PERE Credit and real estate debt pages | companies on it: 29 | already known: 6 | listed, F1 partner or on the master: 21 | not found anywhere: 2 | of those with a qualifying figure: 0 (added Infranity with capital raised; BNP Paribas AM Alts is a listed group's brand)
+SOURCE | advratings.com top hedge funds / asset managers / wealth managers https://www.advratings.com/top-hedge-funds | companies on it: 15 (US hedge fund list; asset and wealth pages carry the global giants) | all already known or listed | not found anywhere: 0 | of those with a qualifying figure: 0
+
+Total checked: about 3,370 names (3,130 distinct firms after the SEC name grouping). Not found anywhere: 2,277 by printed name; 1,768 in DISC after review; 1,328 of them carry a USD 5B+ AUM figure
+(1,218 SEC regulatory AUM = evidence "verified" (regulator); 75 FA magazine self-reported = "estimate"; 11 India AMFI via Wikipedia = "estimate";
+24 PERE / PERE Credit rows enriched with SEC AUM).
+
+Caveats for the queue researchers
+- SEC regulatory AUM is gross: for private-fund managers it includes uncalled commitments and leverage; for wealth firms it includes
+  non-discretionary assets. It is still AUM as filed with the regulator (dated 2 Nov 2026 roster; filings are annual).
+- Ownership was not researched: ownership_hint is "other" unless the name or source showed it. Many SEC advisers are affiliates of banks,
+  insurers or listed managers that the prefix review did not catch (for example AlTi Tiedemann, Kayne Anderson Rudnick (Virtus), CIBC Private
+  Wealth, Infrared, Epoch, Benefit Street Partners, PineBridge, Sculptor, Brandes, Stone Ridge). Confirm the parent and listing first.
+- Names starting like a listed or master brand were kept when they look like different firms and say so in `why`
+  (e.g. Mercer Global Advisors, First Pacific Advisors, Cooke & Bieler, Stone Ridge, Odyssey Investment Partners, Energy & Minerals Group).
+- One-adviser-per-group: where a firm has several SEC advisers the largest is the row and the others are named in `figure`.
+
+Sources that would not open and what I tried instead
+- IPE Real Assets Top 150 real estate investment managers (realassets.ipe.com, HTTP 405 on every article) and the paid full ranking: used PERE 200 and PERE Credit 100 reprints instead.
+- ICMIF Global 500 mutual insurers (icmif.org PDFs, HTTP 403 with two user agents and via WebFetch): not replaced; mutual insurers' asset managers appear partly through SEC (e.g. Penn Mutual, Thrivent, already on the master) and BVI/AFG (Alte Leipziger, AG2R, Covea, Groupama, Malakoff Humanis, Klesia, PRO BTP).
+- Full PDI 200 / PEI Private Credit 200 and Infrastructure Investor 100 tables (behind registration; pages show top 10 only): used the top-10 tables plus SEC, which lists most US and many UK credit and infrastructure managers by AUM.
+- ANBIMA ranking of Brazilian asset managers (JavaScript app, no static table), AMFI AUM pages (404), Association of Swiss Private Banks (connection refused), Liechtenstein Bankers Association (connection refused / 404), PIMFA UK members (404), JITA Japan member list (no member names in static HTML), Chile Superintendencia de Pensiones AFP list (page opened, no manager list), AMAFORE Mexico (HTTP 429).
+- Barron's top RIA and Forbes/SHOOK lists (paywalled): the FA magazine ranking and the SEC roster cover the same firms with figures.
+
+Comparable sources not reached (for a follow-up sweep)
+- SEC exempt reporting advisers roster (ia11022026-exempt.zip, same page): venture and private fund managers that report private fund assets only.
+- Asian Private Banker AUM league table; Hubbis; Scorpio Partnership private banking benchmark; Bloomberg / Family Wealth Report multi-family office lists.
+- National fund associations not opened: Assogestioni (Italy), Inverco (Spain), DUFAS (Netherlands), IA (UK), Swiss Asset Management Association, KOFIA (Korea), AMAC (China), HKIFA (Hong Kong), IMAS (Singapore), FSC (Australia), ANBIMA (Brazil, needs the API), AMIB (Mexico), Gulf regulators' licensed manager lists (DFSA, ADGM FSRA, CMA Saudi).
+- Infrastructure Investor 100 and IPE Real Assets top 100 infrastructure managers in full; Pensions & Investments largest money managers (paywall).
+
+What this sweep kept finding that the earlier streams had missed
+The gap is the large US independent and private-equity-backed wealth manager and the mid-sized institutional or alternatives boutique: firms
+with USD 5-100B of regulatory AUM that never raised venture money, publish no revenue, and are known only in their trade (RIAs such as
+SageView, Focus Partners Wealth, Fiducient, Aspiriant, Homrich Berg, Gresham; credit and real estate managers such as ACORE, Pretium,
+Rialto, Kennedy Lewis, Harrison Street, Crow Holdings Capital, LBA Realty; quant and multi-strategy hedge funds below the famous names).
+They sit on regulator rosters and trade rankings rather than in funding databases, so the Clay revenue brackets and Crunchbase would not
+surface them. In Europe the same pattern holds for mutual-insurer and state-bank asset managers (France, Germany) and Swiss regional and
+private banks, which no database lists by AUM.

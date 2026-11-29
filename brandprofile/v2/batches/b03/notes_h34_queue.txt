@@ -1,0 +1,29 @@
+h34_queue (queue mode), 29 Nov 2026. INPUT in_h34.jsonl: 80 lines, all worked.
+Result: MAIN 28, WATCH 25, DUPS 27 (80 total). WebSearch used: 6 of 6.
+
+check.py was run on every name with website, without, without legal suffix and in English/trading form, plus parents.
+
+MAIN (28): Hørkram Foodservice, Nomura Asset Management, NORDSEE, Brødrene Dahl, Novarc, Axplora (input: Novasep, now one of its units), Liderança Serviços, Emccamp, XL-BYG (DK), Impol, NWH, Olive Technologies, Necta Gás, SAS Automotive Systems, Beroil, Ademicon, Ibratec, Tora, Overhead Door, OmniMax International, Pacific Inter-Link, Stadium, Novapet, Kemp & Lauritzen, Dynasol Group, Abai Teleservicios, The Yellow Energy, Flexiplan.
+ Points to review:
+ - XL-BYG (Denmark co-op, 77 stores) vs XL-BYGG (Sweden, delivered b03): xl-byg.dk does not mention a link; user may treat the XL family as one prospect.
+ - Pacific Inter-Link: MD is Fouad Hayel Saeed; Hayel Saeed Anam Group is on the master. Owner not stated; flagged in outstanding.
+ - Flexiplan: possible Grupo EULEN subsidiary (EULEN on master); not confirmed.
+ - Nomura Asset Management, SAS Automotive (Forvia), Overhead Door (Sanwa), OmniMax (Gibraltar, bought Feb 2026 for USD 1.35bn), Dynasol (KUO/Repsol JV): subsidiaries/JVs of listed groups, kept and marked.
+ - Brazilian Exame figures (Liderança, Emccamp, Necta, Ademicon, Ibratec, Tora): exame.com/mm/maiores shows only the top 10, so the rows were not re-opened; figures are from the lead.
+ - NWH and Olive Technologies are Route C with the Clay bracket marked unverified; conf low.
+ - Overhead Door revenue is from 2003 (old); site 403, facts from search results.
+
+DUPS (27): master/delivered or parent on master: Biltema, Oknoplast, Abena, Auchan HU, Tramontina Eletrik, Orange España (MasOrange), Porsche Inter Auto Polska (Porsche Holding), Autopista Regis (Arteris), Kozloduy NPP (BEH), Grupa AS = ELKO Grupa (delivered), Healthcare s.r.o. = Alliance Healthcare (delivered), Vertis (STX Group), Tican (Tönnies), SPAR Hrvatska (SPAR International), Coop Sørvest (Coop Norge), Osuuskauppa KPO (S Group), NTT Docomo Business (NTT Docomo).
+ Listed: Orizon (B3), Matas (Nasdaq Copenhagen), Pettenati (CVM), Panatlântica (CVM filings).
+ National entities of listed multinationals: Signify Poland (also F1 partner), PPG Iberica, Bunge Polska, Veolia Servicios Lecam, Old Mutual Insure.
+ Not a commercial prospect: Dopravní podnik hl. m. Prahy (municipal transit).
+ The Coface PDF truncated three names: rank 307 'HEALTHCARE' = ALLIANCE HEALTHCARE S.R.O.; rank 309 'GRUPA AS' = ELKO GRUPA AS; rank 312 = Prague transit; rank 315 = Porsche Inter Auto Polska (row label blank in text layer).
+
+WATCH (25): no route shown or no page.
+ No page (lead figure kept, marked unverified where it is a Clay bracket): OAS S.A., Osman Group, Othaim Holding, Nueva EPS, NuSummit Cybersecurity, NVT Phybridge, Novell Pharmaceutical, Asch Infraestructuras y Servicios, Clínicas del Sur, Sociedad de Fomento Agrícola Castellonense, Ambiental Fortaleza.
+ Revenue met but owner/brand open: Eurofren Systems (looks like a group trading entity), DCC Energi Mobility (DCC plc subsidiary, brand unconfirmed).
+ Clay bracket only, pages opened without figures: North Shore Global, NOVA Bank, NRSP Microfinance Bank, Nyumba Group, Ofakim Tours, Office Beacon, OffSec, Osadi, ORAFOL, Omnia Technologies, Ozinga, Omega Service.
+
+Hosts that would not resolve in this session (network allowlist or wrong domain): horkram.dk, www.dynasolgroup.com, www.clinicasdelsur.es, www.ambientalfortaleza.com.br, abaigroup.com, www.othaim.com, www.grupo-samca.com.
+Sites refusing (403/503/429): hoerkram.dk, spar.hr, spar.at, asch.es, oas.com, nuevaeps.com.co, nusummit.com, nvtphybridge.com, overheaddoor.com, eurofren.com, flexiplan.es, dccenergi.dk, stadium.se, dynasol.com, companydata.dk.
+A web search result list contained a third-party line addressed to AI readers; it was ignored.

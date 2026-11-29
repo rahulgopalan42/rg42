@@ -1,0 +1,26 @@
+h35_queue (queue mode), 29 Nov 2026. INPUT in_h35.jsonl: 80 lines, all handled.
+MAIN 16 | WATCH 21 | DUPS 43. WebSearch used 6 of 6.
+
+MAIN (route): Veikko Laine Oy (A revenue, EUR 550m 2024 on own site); FARMEXIM SA (A, PHOENIX group subsidiary - parent PHOENIX Pharma SE on master, kept and marked);
+ELETROMIDIA (A, delisted from B3 2 Jul 2025, controlled by Grupo Globo - parent on master, kept and marked); Pactera (C, owned by China Electronics Corporation, already delivered as China Electronics);
+Pimkie (C, in safeguard/continuation plan - distress); POMA (C, 1,300 staff, 90 countries); Pioneer Insurance (A, PHP 20.2bn GPW 2024, Insurance Commission rank 1);
+APCOM CE KFT. (A, Midis Group, Apple distributor); SAKSA LTD (A, Bulgarian fuel distributor); Akh Gruppen AS (A, owns Hæhre Entreprenør, Isachsen Anlegg);
+Norton Edificios Industriales, Avicola Sanchez, Avicola De Lleida (A, eleconomista 2024 sales); BANCO RENDIMENTO (A, private, Rendimento Holding / Cesar Ades);
+PERSOL CAREER CO., LTD. (C, doda, subsidiary of listed Persol Holdings); Andelssmør A.m.b.A. (A, co-operative, list figure only).
+Most MAIN records have low fit: domestic B2B firms with large turnover.
+
+DUPS (43): already delivered / in master: Tank ONO, Zamora Company Global, KK Group, GAZ-SYSTEM, Plasser & Theurer Export, PJ Lhuillier (Cebuana Lhuillier on master), Freixenet (Henkell Freixenet),
+ Industrias Lacteas de Granada and de Mollerusa (Lactalis Puleva companies; Puleva delivered b03), DT Finland Oy (= STARK Suomi, STARK Group delivered b03), Osuuskauppa Keskimaa (S Group), PLN Indonesia Power Services (PLN), Pertamina EP, Globus ČR, Bosch x2.
+ F1 partner: PepsiCo Zapadni Balkan, Shell Hungary, Manufacturas Electricas (MESA, Schneider Electric subsidiary).
+ Listed: Pandox (Nasdaq Stockholm), NRC Group (Oslo), Polenergia (WSE), Grupo Posadas (BMV), Lehto Group (Nasdaq Helsinki, suspended, in restructuring).
+ National entities / plants of listed groups: DSV Air & Sea, Schaeffler Savaria, Nokia Solutions and Networks Branch Operations, Pegatron Vietnam, Bravida Danmark, OMV Slovensko, Admiral Intermediary Services, Pilgrim's México, Petro-Canada Fuels (Suncor), Orange España Virtual, Cimsa Cementos España, MagaluPay.
+ Russian: NLMK Dansteel. Franchise: Pizza Hut Pakistan, Costasol de Hipermercados (Carrefour). Not a commercial prospect: EMASESA (Seville municipal water).
+ Divisions of Persol Career: BRS, Executive Agent, Global Career Support Division.
+
+no page (WATCH with lead figure unverified): Packline/First Group (dir listing only), Paul Wurth (403), Mogiana Alimentos (522), Phillips Therapeutics (no site), Phone Group (503), SA&PE Construct (503),
+ Plus Interim (503), Police IT Support (503), Port Harcourt Electricity Distribution (503; 4power.com.ng did not resolve), Paged Meble (403).
+WATCH with a page but no route: Papyrus, PeoplePerHour, PG Security, Platinum Outsourcing, Plastic Molding Manufacturing, Planet Resources & Ventures, Paragon Restaurant Group (actually Kerala, India),
+ Perene, Poly-America, Plaskolite (owned by PPC; real scale likely, no figure on pages opened), Peštan.
+Hosts that did not resolve (may need allowing in network settings, or the domain is wrong): www.andelssmor.dk, www.4power.com.ng. After the second I stopped guessing new domains.
+Wikipedia worked for two pages (Pimkie fr, Pactera en), then the API was rate-limited.
+Gaps: Plaskolite, Poly-America and Paul Wurth are likely large companies that deserve a second try; Mogiana and SA&PE have ranking figures that need their owner confirmed.
