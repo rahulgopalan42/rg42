@@ -13,13 +13,21 @@ injects it; scripts send a placeholder. Never print or store a key. 830 credits 
 - batch_fb.py (from fb/make_batch_fb.py): builder -> 'FINAL PUBLIC BATCH - Complete.zip' (python3.13 -I batch_fb.py [--dry]); then verify_pkg.py.
 - Before building: run calendar_fix.py / oxford_fix.py / and_fix.py on fb/rows/*.json, no_grid_fix (prefix differs: adapt), and a QC like qc13.py.
 
-## Research status at 16:45 UTC 29 Nov (paused: account hit its usage limit, resets Mon 30 Nov 04:00 UTC)
-Complete chunks: 000-023, 027, 028, 029, 032. Partial (rows saved / 10): 024 (6), 026 (3), 030 (6), 031 (3), 033 (3), 034 (9), 037 (3), 038 (6), 039 (3).
-Not started: 025, 035, 036, 040, 041, 042-105.
-To continue: launch general-purpose background agents, max 20 at once (hard limit), one per chunk, with the standard prompt
-("Your full task instructions are in the file <scratchpad>/fb/prompts/fb_XXX.txt ..."). For a PARTIAL chunk add: "The output file already holds
-some finished brands from an earlier run that was cut off. Read it first, keep those rows exactly as they are, and build only the brands from
-your chunk file that are missing from it." Do not resume the old agents (their context is large and no longer cached).
-Each agent uses about 350k tokens and 25 minutes. After each wave run `bash fb/tick.sh 200 70` (search all new brands, enrich score >= 70).
-When all research is done: enrich everything in rank order as far as credits allow (`enrich --max <balance> --min 0`), then build, verify, send.
-Declined so far: ZTE, Quectel, Fiberhome (US lists), EchoStar (Chapter 11).
+## Status at about 21:30 UTC 29 Nov
+User topped up Apollo: 4,385 lead credits were left at 20:40 UTC (cycle ends 2 Dec 2026 16:31 UTC, so finish enrichment before then).
+Now enriching every researched brand (`enrich --max N --min 0`), not only score >= 70. Credits used in this job so far: see fb/contacts/log.json.
+Research: chunks 000-050 complete; 051-070 running or launched; 071-105 not started. Keep 20 agents running (hard limit), launch the next
+chunk each time one finishes, with the standard prompt in this file's "To continue" note.
+Loop after each few completions (run the steps as separate commands, never tick.sh):
+  python3.13 -I fb_contacts.py search ; python3.13 -I fb_contacts.py enrich --max 400 --min 0 ; python3.13 -I fb_contacts.py final
+  python3.13 -I fb_contacts.py research 3   (free: wider company-name search for brands with fewer than 3 contacts; then enrich + final again)
+Contact audit (do it again before the final build): list kept people whose employer domain and email domain both differ from the brand
+domain, read them, and drop wrong companies with  python3.13 -I fb/drop_enriched.py "<user_name>" "<org fragment | *fb>" "<reason>"
+(this also writes fb/contacts/block.json so the picker skips that employer). Wrong companies found so far: K Line Europe GmbH (dental
+aligners) for "K" Line; kubotastore.pl and Escorts Kubota for Kubota; MTG (other firms) for MTG Co.; FILA GROUP (Italian stationery) for FILA;
+Smiths Detection for Smiths Group; Doosan Bobcat India. Bare "General Manager" titles are no longer picked.
+QC: python3.13 -I fb/qc_fb.py [--fix] [--all]. Builder: python3.13 -I fb/make_batch_fb.py (regenerates batch_fb.py), then
+python3.13 -I batch_fb.py [--dry]. Hold rule now also catches PENDING TAKEOVER / PENDING MERGER; brands with no contact go to their own
+"TEMPLATE ONLY, no contacts" folders at the very end. Do not copy contact files to the repo (classifier denied it); rows and scripts only.
+Declined so far: ZTE, Quectel, Fiberhome (US lists), EchoStar and Getty Images (Chapter 11), Asiana.
+

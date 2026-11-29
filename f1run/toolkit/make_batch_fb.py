@@ -22,13 +22,19 @@ rep = [
  ("    r = byuser.get(it['user_name']) or bykey.get(key(it['brand']))", "    r = byuser.get(it['user_name'])"),
  # ranking: the chance score already includes affordability and open door, so no extra capacity penalty
  ("    cap = next((x for x in fl if x.startswith('Capacity:')), '')\n    if re.search(r'hard caution', cap, re.I): sc -= 20\n    elif re.search(r'firm caution', cap, re.I): sc -= 8\n", ""),
- ("HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY)')", "HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY|ACQUIRED|PENDING ACQUISITION)')"),
+ ("HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY)')", "HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY|ACQUIRED|PENDING ACQUISITION|PENDING TAKEOVER|PENDING MERGER)')"),
  ("ws.append(['Priority', 'Batch', 'Folder', 'Sheet tab', 'Brand (your sheet)', 'Email name', 'Priority score', 'Why this rank', 'Status', 'Contacts', 'Mail merge to use', 'Sent? (tick)', 'Key flags'])",
   "ws.append(['Priority', 'Batch', 'Folder', 'Sheet tab', 'Brand (your sheet)', 'Email name', 'Chance score', 'Why this rank', 'Status', 'Contacts', 'Mail merge to use', 'Sent? (tick)', 'Key flags', 'Can afford (30)', 'F1 fit (30)', 'Appetite (25)', 'Open door (15)'])"),
  ("                   'Template + contacts' if kx else 'Template only (no contacts found)', kx, mmu, '', key_flags])",
   "                   'Template + contacts' if kx else 'Template only (no contacts found)', kx, mmu, '', key_flags] + [(r.get('priority') or {}).get(k, '') for k in ('affordability', 'fit', 'appetite', 'open_door')])"),
  ("    ws.append(['-', '-', '-', r['_tab'], r['_user'], r['brand'], '', '', 'Not built: ' + reason[:300], 0, '-', '', ''])", "    ws.append(['-', '-', '-', r['_tab'], r['_user'], r['brand'], '', '', 'Not built: ' + reason[:300], 0, '-', '', '', '', '', '', ''])"),
  ("for wsx, widths in ((ws, [9, 10, 34, 22, 30, 26, 9, 70, 30, 9, 26, 11, 100]),", "for wsx, widths in ((ws, [9, 10, 34, 30, 30, 26, 9, 70, 30, 9, 26, 11, 100, 9, 9, 9, 9]),"),
+ # no-contact brands get their own TEMPLATE ONLY folders (max 40 brands each), after the CHECK FIRST folders
+ ("kx = len(CBx[r['brand']]['people']); h = r['_tier'] >= 2", "kx = len(CBx[r['brand']]['people']); h = r['_tier']"),
+ ("if cur and (n + kx > lim or h != held): out.append(cur); cur = []; n = 0", "if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 40)): out.append(cur); cur = []; n = 0"),
+ ("""    chk = all(r['_tier'] >= 2 for r in b)\n    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"CHECK FIRST - " if chk else ""}priority""",
+  """    chk = all(r['_tier'] >= 2 for r in b); tonly = all(r['_tier'] == 3 for r in b)\n    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"TEMPLATE ONLY, no contacts - " if tonly else "CHECK FIRST - " if chk else ""}priority"""),
+ ("f'Batch {i:02d}' + (' (check first)' if chk else '')", "f'Batch {i:02d}' + (' (template only)' if tonly else ' (check first)' if chk else '')"),
 ]
 for a, b in rep:
     assert a in s, a[:70]

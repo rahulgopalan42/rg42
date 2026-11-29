@@ -94,15 +94,16 @@ def score(title, brand=''):
     if 'founder' in t and not (isceo or 'president' in t or 'chair' in t): return 0, '', False, ''
     chief = 'chief ' in t or re.search(r'\bc[mcrbgd]o\b', t) is not None
     vp = any(k in t for k in ('vice president', ' vp', 'svp', 'evp', 'avp', 'head ', 'head,', ' lead ', 'vice-president'))
-    director = 'director' in t; mgr = 'manager' in t
+    gm = 'general manager' in t
+    director = 'director' in t or (gm and any(k in t for k in ('marketing', 'brand', 'communication', 'sponsor', 'public relations', 'corporate affairs', 'advertising'))); mgr = 'manager' in t
     s, kind, fam = 0, '', ''
     if spons: s, kind, fam = (104 if (chief or vp or director) else 90 if mgr else 0), 'mk', 'spons'
     elif 'chief marketing' in t or re.search(r'\bcmo\b', t) or 'chief brand' in t: s, kind, fam = 100, 'mk', 'cmo'
     elif 'chief communication' in t or 'chief corporate affairs' in t: s, kind, fam = 88, 'mk', 'comms'
     elif any(k in t for k in ('chief commercial', 'chief revenue', 'chief growth', 'chief customer', 'chief sales')) or re.search(r'\b(cco|cro)\b', t): s, kind, fam = 85, 'cm', 'cm'
     elif isceo: s, kind, fam = 86, 'dm', 'dm'
-    elif (re.search(r'\bpresident\b', t) and not vp) or 'managing director' in t or 'chief operating' in t or re.search(r'\bcoo\b', t) or 'chairman' in t or 'general manager' in t or 'chief strategy' in t:
-        s, kind, fam = (76 if 'general manager' not in t else 66), 'dm', 'dm'
+    elif (re.search(r'\bpresident\b', t) and not vp) or 'managing director' in t or 'chief operating' in t or re.search(r'\bcoo\b', t) or 'chairman' in t or 'chief strategy' in t:
+        s, kind, fam = 76, 'dm', 'dm'
     elif 'marketing' in t: s, kind, fam = (95 if vp else 82 if director else 45), 'mk', 'mkt'
     elif 'brand' in t: s, kind, fam = (93 if vp else 80 if director else 40), 'mk', 'brand'
     elif any(k in t for k in ('communications', 'communication', 'corporate affairs', 'public relations', 'external affairs', 'public affairs')): s, kind, fam = (86 if vp else 74 if director else 35), 'mk', 'comms'
@@ -130,13 +131,29 @@ EXEC_TITLES = ["chief executive officer", "ceo", "president", "managing director
 MKT_TITLES = ["marketing", "brand", "communications", "sponsorship", "sponsorships", "partnerships", "advertising", "corporate affairs", "public relations"]
 STATUS = ['verified', 'likely to engage']
 
-def find_org(name):
-    r = call('/mixed_companies/search', {'q_organization_name': name, 'per_page': 5, 'page': 1})
-    orgs = (r or {}).get('organizations') or (r or {}).get('accounts') or []
-    for o in orgs:
-        if norm(name) and (norm(name) in norm(o.get('name')) or norm(o.get('name')) in norm(name)):
-            return o.get('id') or o.get('organization_id'), o.get('primary_domain'), o.get('name')
-    return None
+GEN = set('group company corporation holdings holding international global industries industrier inc plc ltd limited corp co sa ag se nv ab spa the oyj asa as bv gmbh kk tbk bhd pte llc lp sab cv de publ'.split())
+EXTRA_OK = GEN | set('sales foods food americas europe brasil usa uk us north america asia pacific india china japan mexico canada australia germany france italy spain brands corporate hq headquarters worldwide'.split())
+def toks(s): return [w for w in re.split(r'[^a-z0-9]+', plain(re.sub(r'\(.*?\)', '', s or ''))) if w and w not in GEN]
+
+def find_orgs(b):
+    """Apollo company records that are this brand or a plainly named unit of it (name + country/region word). Returns up to 4 (id, domain, name)."""
+    names = []
+    for n in (b['brand'], re.sub(r'\(.*?\)', '', b['brand']).strip(), ' '.join(toks(b['brand'])), ' '.join(toks(b['user_name']))):
+        if n and n.lower() not in [x.lower() for x in names]: names.append(n)
+    bt = toks(b['brand']); lb = label(b['domain']); found = {}
+    if not bt: return []
+    for n in names[:3]:
+        r = call('/mixed_companies/search', {'q_organization_name': n, 'per_page': 10, 'page': 1})
+        for o in ((r or {}).get('organizations') or []) + ((r or {}).get('accounts') or []):
+            oid = o.get('id') or o.get('organization_id'); ot = toks(o.get('name'))
+            if not oid or not ot or oid in found: continue
+            exact = ot == bt
+            dom = bool(lb) and label(o.get('primary_domain') or '') == lb
+            sub = len(ot) > len(bt) and ot[:len(bt)] == bt and all(w in EXTRA_OK or REGION.fullmatch(w) for w in ot[len(bt):])
+            if exact or dom or sub: found[oid] = (0 if (exact or dom) else 2, o.get('primary_domain'), o.get('name'))
+        if any(v[0] == 0 for v in found.values()): break
+    ranked = sorted(found.items(), key=lambda kv: kv[1][0])[:4]
+    return [(k, v[1], v[2]) for k, v in ranked]
 
 def search_brand(b):
     pool = {}; note = ''
@@ -152,21 +169,22 @@ def search_brand(b):
         if len(pool) < 6: run(base, {'person_titles': MKT_TITLES + ['commercial', 'general manager'], 'person_seniorities': ['vp', 'head', 'director', 'manager'], 'per_page': 100})
     if b['domain']: sweep({'q_organization_domains_list': [b['domain']]})
     if sum(1 for p in pool.values() if score(p.get('title'), b['brand'])[0] >= 70) < 5:
-        org = find_org(b['brand'])
-        if org and org[0]:
-            before = set(pool); sweep({'organization_ids': [org[0]]})
+        orgs = find_orgs(b)
+        if orgs:
+            before = set(pool); sweep({'organization_ids': [o[0] for o in orgs]})
             for k in pool:
                 if k not in before: pool[k]['_fb'] = True
-            if len(pool) > len(before): note = f'also searched by company name: {org[2]} ({org[1]})'
+            if len(pool) > len(before): note = 'also searched by company name: ' + '; '.join(f'{o[2]} ({o[1]})' for o in orgs)
     ppl = [{'id': p['id'], 'first_name': p.get('first_name'), 'last': p.get('last_name_obfuscated') or p.get('last_name'), 'title': p.get('title'), 'org': (p.get('organization') or {}).get('name'), 'fb': bool(p.get('_fb'))} for p in pool.values()]
     return {'domain': b['domain'], 'pool': ppl[:400], 'note': note, 'at': time.strftime('%Y-%m-%d %H:%M')}
 
 def cands_of(b, srch):
-    out = []
+    out = []; blk = load(f'{D}/block.json', {}).get(b['user_name'], [])
     for p in srch.get('pool') or []:
+        if blk and (('*fb' in blk and p.get('fb')) or any(f != '*fb' and f in (p.get('org') or '').lower() for f in blk)): continue   # manual audit block list
         sc, kind, reg, fam = score(p.get('title'), b['brand'])
         if sc <= 0: continue
-        if p.get('fb') and norm(plain(p.get('org'))) != norm(plain(b['brand'])) and not GLOBAL.search(' ' + plain(p.get('title')) + ' '): sc = min(sc, 62)   # found under a subsidiary record
+        if p.get('fb') and toks(p.get('org')) != toks(b['brand']) and not GLOBAL.search(' ' + plain(p.get('title')) + ' '): sc = min(sc, 62)   # found under a subsidiary record
         if fam == 'dm' and named_in(b.get('text') or '', p): sc += 10                                                    # the research names this person (e.g. as CEO)
         out.append({**p, 'score': sc, 'kind': kind, 'regional': reg, 'fam': fam})
     out.sort(key=lambda c: -c['score'])
@@ -235,12 +253,29 @@ def valid(m, b):
     if (m.get('email_status') or '').lower() not in ('verified', 'likely to engage', 'likely_to_engage'): return False, f"email status {m.get('email_status')}", rec
     lb, lo, le = label(b['domain']), label(org.get('primary_domain') or ''), label(em.split('@')[1])
     nb, no = norm(plain(b['brand'])), norm(plain(org.get('name')))
-    org_ok = (lb and lo == lb) or (nb and no and (nb[:8] in no or no[:8] in nb)) or (len(lb) >= 4 and lo and (lb in lo or lo in lb))
+    ta, tb = toks(b['brand']), toks(org.get('name'))
+    org_ok = (lb and lo == lb) or (nb and no and nb == no) or bool(ta and tb and (ta == tb[:len(ta)] or tb == ta[:len(tb)])) or (len(lb) >= 4 and lo and (lo.startswith(lb) or lb.startswith(lo))) or (lb and le == lb)
     if not org_ok: return False, f"current employer in Apollo is {org.get('name')} ({org.get('primary_domain')})", rec
     cur = [h for h in (m.get('employment_history') or []) if h.get('current') and h.get('organization_name')]
     if cur and not any(norm(plain(h['organization_name']))[:6] in no or no[:6] in norm(plain(h['organization_name'])) for h in cur): rec['flag'] = 'current job list does not show this company'
     if not (le == lb or le == lo or (len(lb) >= 4 and (lb in le or le in lb))): rec['off_domain'] = em.split('@')[1]
     return True, '', rec
+
+def cmd_research(minc):
+    """free: search again, with the wider company-name fallback, every brand whose final list has fewer than minc people"""
+    S = load(SF, {}); fin = load(f'{D}/final.json', {}); n = 0; grew = 0
+    for b in brands():
+        u = b['user_name']
+        if u not in S or S[u].get('re2') or len((fin.get(u) or {}).get('people') or []) >= minc: continue
+        old = {p['id'] for p in S[u].get('pool') or []}
+        new = search_brand(b); new['re2'] = True
+        ids = {p['id'] for p in new['pool']}
+        for p in S[u].get('pool') or []:
+            if p['id'] not in ids: new['pool'].append(p)
+        if len(new['pool']) > len(old): grew += 1
+        S[u] = new; n += 1
+        if n % 10 == 0: save(SF, S); print('re-searched', n, u, len(new['pool']), flush=True)
+    save(SF, S); print('research done: brands', n, 'with new candidates', grew, 'calls', dict(calls))
 
 def cmd_search():
     S = load(SF, {}); n = 0
@@ -320,6 +355,7 @@ if __name__ == '__main__':
     ENR = load(EF, {})
     a = sys.argv[1:]
     if a[0] == 'search': cmd_search()
+    elif a[0] == 'research': cmd_research(int(a[1]) if len(a) > 1 else 3)
     elif a[0] == 'enrich':
         mx = int(a[a.index('--max') + 1]); mn = float(a[a.index('--min') + 1]) if '--min' in a else 0
         cmd_enrich(mx, mn)

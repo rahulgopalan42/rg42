@@ -37,7 +37,7 @@ dec = lambda r: bool(r.get('skip') or any(str(x).startswith('DECLINED') for x in
 declined = [r for r in order if dec(r)]; live = [r for r in order if not dec(r)]
 CB = {r['brand']: C.get(r['_user'], {'people': [], 'note': ''}) for r in order}
 # ---- priority ranking ----
-HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY|ACQUIRED|PENDING ACQUISITION)')   # case-sensitive: plain 'Compliance:' notes are information, not holds
+HOLD = re.compile(r'^(HARD HOLD|HOLD|ON HOLD|COMPLIANCE HOLD|CHECK BEFORE|ALREADY|ACQUIRED|PENDING ACQUISITION|PENDING TAKEOVER|PENDING MERGER)')   # case-sensitive: plain 'Compliance:' notes are information, not holds
 def rank_key(r):
     p = r.get('priority') or {}; sc = float(p.get('score') or 0) + float(DEC.get('priority_adj', {}).get(r['_user'], 0))
     fl = [str(x) for x in r.get('flags', [])]
@@ -56,8 +56,8 @@ for n, r in enumerate(live, 1):
 def pack(rs, CBx, lim):           # strict order: never move a lower-ranked brand ahead
     out = []; cur = []; n = 0; held = False
     for r in rs:
-        kx = len(CBx[r['brand']]['people']); h = r['_tier'] >= 2
-        if cur and (n + kx > lim or h != held): out.append(cur); cur = []; n = 0   # held brands get their own folder
+        kx = len(CBx[r['brand']]['people']); h = r['_tier']
+        if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 40)): out.append(cur); cur = []; n = 0   # held brands get their own folder
         held = h; cur.append(r); n += kx
     if cur: out.append(cur)
     return out
@@ -74,8 +74,8 @@ ORDER = ['B2B', 'B2B no reference', 'B2C', 'B2C no reference']
 GRP = lambda r: ('B2C' if (r.get('variant') or 'B2B').upper().startswith('B2C') else 'B2B') + ('' if r.get('market_reference') else ' no reference')
 for i, b in enumerate(batches, 1):
     n = sum(len(CB[r['brand']]['people']) for r in b); tag = 'FB'
-    chk = all(r['_tier'] >= 2 for r in b)
-    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"CHECK FIRST - " if chk else ""}priority {b[0]["_rank"]} to {b[-1]["_rank"]} ({n} contacts)'
+    chk = all(r['_tier'] >= 2 for r in b); tonly = all(r['_tier'] == 3 for r in b)
+    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"TEMPLATE ONLY, no contacts - " if tonly else "CHECK FIRST - " if chk else ""}priority {b[0]["_rank"]} to {b[-1]["_rank"]} ({n} contacts)'
     d = f'{root}/{folder}'; os.makedirs(d)
     json.dump(b, open(f'fb/build/{tag}{i:02d}_rows.json', 'w'), indent=1)
     json.dump({'rows': [{'brand': r['brand'], 'people': CB[r['brand']]['people']} for r in b]}, open(f'fb/build/{tag}{i:02d}_contacts.json', 'w'), indent=1)
@@ -102,9 +102,9 @@ for i, b in enumerate(batches, 1):
         imp = [x for x in fl if re.search(r'HOLD|resign|PENDING|ACQUIRED|ALREADY|1260H|Entity List|USER INSTRUCTION|Same house|Reputation|Capacity: (hard|firm)|HQ override|Existing F1|former F1|SPORTFIVE|sanction|COMPLIANCE|CHECK BEFORE|DUPLICATE|RENAMED|not formed|Identity', x, re.I)]
         key_flags = ' | '.join(dict.fromkeys([x[:170] for x in (fl[:1] + imp)]))[:600]
         mmu = (f'Mail merge {names.index(GRP(r)) + 1} - {GRP(r)}' if kx and GRP(r) in names else '-')
-        ws.append([r['_rank'], f'Batch {i:02d}' + (' (check first)' if chk else ''), folder, r['_tab'], r['_user'], r.get('email_name') or r['brand'], r['_score'], (r.get('priority') or {}).get('reason', ''),
+        ws.append([r['_rank'], f'Batch {i:02d}' + (' (template only)' if tonly else ' (check first)' if chk else ''), folder, r['_tab'], r['_user'], r.get('email_name') or r['brand'], r['_score'], (r.get('priority') or {}).get('reason', ''),
                    'Template + contacts' if kx else 'Template only (no contacts found)', kx, mmu, '', key_flags] + [(r.get('priority') or {}).get(k, '') for k in ('affordability', 'fit', 'appetite', 'open_door')])
-    summ.append((f'Batch {i:02d}' + (' (check first)' if chk else ''), folder, f"{b[0]['_rank']}-{b[-1]['_rank']}", len(b), n, '; '.join(f'{k}. {g} ({c})' for k, (g, c) in enumerate(mm, 1)), ', '.join(r['_user'] for r in b[:6]) + (' ...' if len(b) > 6 else '')))
+    summ.append((f'Batch {i:02d}' + (' (template only)' if tonly else ' (check first)' if chk else ''), folder, f"{b[0]['_rank']}-{b[-1]['_rank']}", len(b), n, '; '.join(f'{k}. {g} ({c})' for k, (g, c) in enumerate(mm, 1)), ', '.join(r['_user'] for r in b[:6]) + (' ...' if len(b) > 6 else '')))
 for r in declined:
     reason = re.sub(r'^DECLINED:\s*', '', str(r.get('skip') or next(x for x in r['flags'] if str(x).startswith('DECLINED'))))
     ws.append(['-', '-', '-', r['_tab'], r['_user'], r['brand'], '', '', 'Not built: ' + reason[:300], 0, '-', '', '', '', '', '', ''])
