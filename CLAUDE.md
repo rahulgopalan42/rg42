@@ -100,6 +100,22 @@ Standing points from it:
   The user also asked me to confirm the file is the new brands under the latest parameters without the brands on the shared
   links; I confirmed that and told them what is still open (Crunchbase not run, the research queue, news read for 4,098 of 6,797)
   and that 698 of the 6,797 come from batch 1 of 27 Nov. If they say batch 1 should go too, remove it.
+- FOURTH INSTRUCTION, 29 Nov 2026 16:09 UTC (`brandprofile/v2/INSTRUCTION-NO-CRUNCHBASE-DEPENDENCY.md`, verbatim; read it): the user
+  found Atera missing (unlisted, about USD 102M raised, valued about USD 500M). Cause: sector tasks were told to leave venture
+  start-ups to the Crunchbase stream, Crunchbase never ran, and the Clay searches asked only for revenue of USD 200M+ (Clay shows
+  Atera at revenue "10M-25M", funding "$50M - $100M"; Clay cannot filter on funding). The user's rules now: nothing may depend on
+  Crunchbase or on any one database or stream, and research does not wait for 1 Dec; every financial route gets its own discovery
+  route; venture-backed discovery through investor portfolios and funding publications in twelve regions, cumulative equity with NO
+  date limit (equity only, no double counting); Clay by indicators other than revenue; audit every earlier instruction for
+  deferrals; test-case audits by category; finish the ~8,500 backlog AND keep discovering (the 2,500 estimate is not a target);
+  measure completeness by sources and miss rates; ten deliverables including a coverage matrix and a blind-spot assessment.
+  Working rules: `brandprofile/v2/brief_b04.md` (overrides older briefs). Tasks: "Fourth instruction" section of
+  `batches/b03/tasks.md` (56 tasks: v01-v21 investor portfolios, y01-y11 one sweep per route, k21-k28 registries, clay_j01-j08,
+  x13-x14 test cases, a01 instruction audit) plus x09-x12. Launch order `batches/b03/pending.txt` with `tools/nx.sh`; sweep
+  results are queued for research with `tools/discq.py <next h number>`; log in `launch_log.md`; `tools/snap.py` commits research
+  files while agents run. Crunchbase, when available, is only an extra validation source.
+  Unresolved wording: this instruction repeats "rank every qualified company within its sector by outreach priority", while the
+  user asked the same afternoon for Tier 1 to Tier 5 order. Kept: tier first, priority score inside a tier; the user was told.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.

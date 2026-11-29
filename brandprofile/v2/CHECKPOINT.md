@@ -15,6 +15,29 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/tier_sort.py reports/F1-New-Brands-Research-Only.xlsx reports/F1-New-Brands-Research-Only.xlsx`, then `tools/vcons.py`,
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
+## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
+The user's "Mandatory Research Correction" (`INSTRUCTION-NO-CRUNCHBASE-DEPENDENCY.md`) governs everything from here; rules in
+`brief_b04.md`. State at the start: 20 agents running (x09-x12 funding audits, h11 Atera, a01 instruction audit, x13 and x14 test
+cases, v01 v02 v05 v06 v07 v08 v09 v10 v11 v12 investor portfolios, y01a funding totals, clay_j01); 82 keys left in
+`batches/b03/pending.txt` (40 more discovery tasks, then r46-r67, g17-g24, clay_i13-i23).
+How to run it (each time an agent finishes):
+1. `bash tools/nx.sh "<key that finished>: <its result in a few words, with source miss rates>"` prints the next key; launch it with
+   Agent (general-purpose, opus, background): `KEY: <key>. Read /home/user/rg42/brandprofile/v2/batches/b03/prompts/<key>.txt and do
+   exactly what it says.` Keep 20 running. `tools/snap.py` must be running (it commits and pushes research files).
+2. When several sweeps (v, y, k2x, x09-x14) have finished: `<venv python> -I tools/discq.py <next free h number>` writes in_hNN files
+   and prompts and puts them in pending.txt ahead of the r and g files. Next free h number on 29 Nov: 12.
+3. Clay j files: after each, the rows are in `discovery/clay/<key>.jsonl` with check statuses; queue the new ones whose funding range
+   is USD 50M or more, or staff 2,000+, with `queue.py` (check its tier rule covers funding_range) or a small script like discq.py.
+4. Backlog not yet in any queue file: about 6,180 register names with a qualifying figure: `queue.py b03 80 <n> 17 e --tier0` and
+   `... 25 g --tier0 --gap-regions`; then names with no figure but staff or sites of scale (alternative-indicator route).
+5. Read `batches/b03/a01_instruction_audit.md`, `notes_x13_*.txt`, `notes_x14_*.txt` when they exist: every group of companies they
+   show as uncovered needs a task (add to tasks.md, prompt, pending.txt). Loop until new sources show few misses.
+6. Deliver (CLAUDE.md "What the user wants delivered", "Sort order and summary", "File access"): duplicate review and fact checks,
+   `deliver.py b03`, `consolidated.py ... --research-only --plain`, `tools/tier_sort.py`, `tools/vcons.py`, `.xls`, list page; plus
+   the new deliverables: coverage matrix, register, Clay versus web breakdown, blind-spot assessment, limitations, parent list.
+   A script for the coverage matrix does not exist yet (to write: from the register, research records, notes SOURCE lines).
+Safety net: a check-in is scheduled for 30 Nov 04:20 UTC (after the weekly usage reset) and the 1 Dec 00:10 UTC continuation stays.
+
 **Names the user asked about, 29 Nov 15:50 UTC**: "Would Atera, RH (Luxury Furniture), show up based on the parameters set".
 Atera: unlisted, total equity funding about USD 102M (Series A USD 25M, Series B USD 77M in July 2021 at about USD 500M), so it
 meets Route A on funding; it was in no register (a miss: Clay and the web streams did not find it; the Crunchbase funding search
