@@ -13,6 +13,14 @@ injects it; scripts send a placeholder. Never print or store a key. 830 credits 
 - batch_fb.py (from fb/make_batch_fb.py): builder -> 'FINAL PUBLIC BATCH - Complete.zip' (python3.13 -I batch_fb.py [--dry]); then verify_pkg.py.
 - Before building: run calendar_fix.py / oxford_fix.py / and_fix.py on fb/rows/*.json, no_grid_fix (prefix differs: adapt), and a QC like qc13.py.
 
+## Status at 18:45 UTC 29 Nov
+The account hit the weekly limit for the main model again at about 18:30 UTC (all 20 agents failed, HTTP 429, resets 04:00 UTC 30 Nov).
+User said "Run again". Research agents are now launched with model "opus" (Agent tool `model: "opus"`), which has its own allowance,
+so the main model's allowance is kept for the build. Chunks 000-067 complete; 068-087 running on opus; 088-105 not started.
+If opus agents fail on a limit too, wait for the reset and relaunch (never resume old agents).
+User topped up Apollo: 4,385 lead credits at about 17:00 UTC; 2,345 used in this job so far (241 of them before the top-up); cycle ends
+2 Dec 2026 16:31 UTC, so finish enrichment before then.
+
 ## Status at about 21:30 UTC 29 Nov
 User topped up Apollo: 4,385 lead credits were left at 20:40 UTC (cycle ends 2 Dec 2026 16:31 UTC, so finish enrichment before then).
 Now enriching every researched brand (`enrich --max N --min 0`), not only score >= 70. Credits used in this job so far: see fb/contacts/log.json.
