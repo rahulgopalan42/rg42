@@ -35,8 +35,33 @@ METHOD AND DECISIONS
 - Taiwan Sugar shows "traded_as 1237.TW" on Wikipedia; listing status unclear, not researched.
 - Land Bank of Taiwan has a TWSE stock code for reporting but states "Overseas Listings: None"; it is 100% state (Ministry of Finance
   directors); qualified on profit before tax.
-- QNET: route met through its Manchester City and CAF sponsorships, but its own site carries scam and misinformation advisories;
-  flagged in "compliance", confidence low.
-- Lotto New Zealand, Land Bank, Rest and ART qualify financially but have weak F1 fit (domestic only); fit scores reflect that.
+- QNET: researched (Man City and CAF sponsorships; site carries scam advisories) but later removed to DUPS because parent QI Group is
+  on the master.
+- Lotto New Zealand, Land Bank and Rest qualify financially but have weak F1 fit (domestic only); fit scores reflect that.
 
 COUNTS (filled in at the end, see below)
+- DISC: 514 names (NEW 333, LISTED 126, IN MASTER 28, POSSIBLE 19, ALREADY DELIVERED 4, F1 PARTNER 4); stage: 29 researched, 90 left out,
+  395 not researched. About 100 further candidate names were run through check.py from my own candidate lists (see DUPS).
+- DUPS: 95 lines (IN MASTER / ALREADY DELIVERED / F1 PARTNER / aliases). Three were found only on a re-check AFTER research and removed
+  from MAIN: Australian Retirement Trust (delivered b01; the first check under "ART Australian Retirement Trust" had said NEW),
+  NZ Post (master has "New Zealand Post"), QNET (parent QI Group is on the master).
+- MAIN: 20 (Route A 16, Route C 4). WATCH: 8 (Ovolo, Ocean Alexander, Synology, G.Skill, Shin Kong Mitsukoshi, Skyline Enterprises,
+  HamiltonJet, Icebreaker). By country (MAIN): New Zealand 10, Hong Kong 4, Taiwan 3, Australia 3.
+- signals_checked "yes" on 11 of 20 MAIN records; the rest are "no" because the newsroom was blocked or not reached.
+- Strongest F1 fits: Klook, Li & Fung, MEAN WELL, Airport Authority Hong Kong, ANZCO Foods, Rip Curl, Tait Communications.
+  Weak fits that qualify only on money: Lotto NZ, Land Bank of Taiwan, Transpower, Tegel, Pushpay, Rest Super.
+
+NOT DONE / GAPS
+- Fewer than the 45-record target (28 MAIN+WATCH). Causes: CommonWealth/CRIF Taiwan rankings blocked or paywalled, Wikipedia rate
+  limiting (each page took 20-90 s), and many company sites refusing automated access.
+- Taiwan unlisted large companies not researched (no figures reachable): Quanta Cloud Technology, SPIL (ASE subsidiary; only 2013
+  revenue on Wikipedia), Giga Computing, Pacific SOGO, Hi-Life, I-Mei, Chun Shui Tang, Formosa Automobile, Luxgen (now under Foxtron),
+  Taipei Financial Center Corp (Taipei 101), Taoyuan International Airport Corp (state, site blocked), TIPC, Taiwan Water,
+  Taiwan Railway, Bank of Taiwan, the other 2025 unlisted top-100 names (Hon Precision, Syntec (check.py says listed), etc.).
+- Hong Kong not researched: Octopus (script-rendered site), ZA Bank, Mox, Nanyang Commercial Bank (Cinda subsidiary; no figures found),
+  Shanghai Commercial Bank (about 50 branches in HK, US, UK, China; no figures), TAL Apparel, Wah Kwong, Shun Hing, Dah Chong Hong
+  (Wikipedia still says listed), HashKey (listing status not confirmed), Hongkong Post (government department).
+- New Zealand Top 200 NEW names not researched: Foodstuffs South Island, Farmlands, Ballance, Ravensdown, Tatua (NZD 535m), Oji Fibre
+  Solutions, HEB Construction, Haier/Fisher & Paykel Appliances, Suntory Oceania (ex-Frucor), Powerco (different from the master's
+  VW "PowerCo"), Kaingaroa Timberlands, Waikato-Tainui, TSB, SBS, RealNZ, and others in DISC.
+- Australia second pass not done in depth: Cbus, QIC, Gandel Group, Pedders, Seafolly, Aesop (L'Oreal), Bupa Australia, Ladbrokes AU.
