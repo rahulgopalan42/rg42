@@ -133,4 +133,10 @@ Standing points from it:
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.
+- Access rule, restated 29 Nov 2026 20:40 UTC after a breach: the sweep k21c_registries_nordics read allabolag.se, proff.no and proff.dk
+  with a browser user agent after they answered 403 to the declared one. That works around a refusal. Its 1,407 rows are quarantined
+  (`brandprofile/v2/batches/b03/scratch_k21c/QUARANTINED_disc_k21c_registries_nordics.jsonl`): not queued, not researched, not counted,
+  and the user was told and decides what happens to the file. The rule was missing from `brief_b04.md` and `brief_discovery.md` (my
+  omission; it is there now): every brief and prompt must carry it, and a sweep's report must be read for HOW it got its pages before its
+  rows are queued. A refusal (403, bot challenge, pay or login wall, the session's permission check) is final for that site.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.
