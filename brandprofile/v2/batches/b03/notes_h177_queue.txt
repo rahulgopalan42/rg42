@@ -1,0 +1,46 @@
+h177_queue (queue mode), 29 Nov 2026. INPUT in_h177.jsonl: 80 lines, all handled.
+MAIN 45 | WATCH 23 | DUPS 12. All lines parse as JSON; no name appears twice across the three files.
+
+check.py: every name run with website, without, without legal suffix, and English forms (State Forest Management Centre, Riga Heat,
+Pauls Stradins hospital, DAI, SPA, HCVT, etc.). No IN MASTER / ALREADY DELIVERED hit on an input company itself. POSSIBLE matches
+reviewed and kept as different companies: Cowbells (not Cowbell cyber), Kearney & Company PC (not Kearney consulting on the master),
+PATA (not Patagonia / Patanjali), Delle Venezie (not Consorzio Integra), Voortman Steel Machinery (not Voortman Cookies), Omnia Exterior
+(not listed Omnia Holdings). Parents checked: Banijay Group N.V. LISTED?; Dongfeng on master (Epicland left out); Elah Dufour already
+delivered (GR Generale Ristorazione left out).
+
+Rankings opened to confirm lead figures: Washington Technology Top 100 2026 (federal prime obligations: recorded as an estimated
+revenue proxy, NOT revenue), ColoradoBiz Top 200 2024 (self-reported 2023 revenue), Walls & Ceilings Top 50 2026 (company-submitted
+or ENR estimate: recorded as estimated), Roofing Contractor Top 100 2026 (self-reported), IPA 500 2026, Definitive Healthcare home
+health NPR, Lursoft regional/Top 100 lists, De Makers Top 100 PDF (only part of it rendered: Moba and Tobroco rows read; others
+from the lead), Forbes Portugal (Sogenave), newmoney.gr (Discount Markt). Estonian EMTA and Latvian data.gov.lv figures taken
+from the lead (official open data; not re-downloaded).
+
+Left out (DUPS):
+- not a commercial prospect: Noblis (nonprofit), RTI International (nonprofit), RMK (state forest body), Paula Stradins hospital
+  (state hospital), Ecopilas (foundation, EPR scheme)
+- listed / not separate: Nelnet Government Services (part of listed Nelnet), Dreamworld (core of ASX-reporting Coast
+  Entertainment), Epicland (Dongfeng EV brand, Dongfeng on master), Das Örtliche (joint directory brand with DTM)
+- duplicates within input: Kearney & Company (= Kearney & Company PC), Madara 89 grupa (= Firma Madara 89)
+- part of already-delivered group: GR Generale Ristorazione (Elah Dufour)
+
+WATCH: 23, mostly federation sponsors/licensees with no scale figure (BetPanda, CoinPoker, Deepcoin, Evest, Hedg, EMW Global,
+brinkertlück, DENHAM, Hillberg & Berk, G500, Delle Venezie consortium, GEPA, Gadget.group, FYEO, Cowbells) and trading
+vehicles with official turnover but under ten staff and no page (Ab Bunkering, Supergate, B2Services, AVRORA BALTIC; Nordic Milk
+64 staff).
+
+No page (written to WATCH with lead figure marked unverified): Ab Bunkering, Nordic Milk, Supergate, B2Services (Estonian
+domains parked or not resolving; Estonian e-Business Register and teatmik/inforegister searches returned empty forms or 404),
+H.O. Zimman (503), GAE Engineering (503), Grupo Gamma (empty page), AVRORA BALTIC (domain does not resolve).
+Refused sites (403, not retried, no workaround): deepcoin.com, coinpoker.com.
+Own site unavailable but other pages used: Omnia Exterior (503; roofingcontractor.com), Stronghouse (no domain; roofingcontractor.com),
+Advantaged Solutions (503; tribalbusinessnews.com), Lancer (503; Washington Technology only), Americare (domain parked; Definitive),
+National Construction Enterprises (domain parked; W&C list; conflicting IBISWorld estimate USD 99M in a search snippet: conf low),
+Latgran (503; Lursoft; activity unconfirmed).
+Hosts that did not resolve (may be absent, not blocked): stronghouse.com, greenwoodind.com (greenwoodindustries.com worked),
+americare.com, b2services.ee, abbunkering.ee, avrorabaltic.lv.
+
+WebSearch used: 5 of 6 (Omnia, Stronghouse, NCE, Advantaged Solutions, Lancer).
+
+Caveats: many US federal contractors qualify only on federal prime obligations (SPA, IRT, DLT, DAI, TechFlow, Advantaged, Lancer):
+not revenue, so the build may treat them as unverified. Ownership is "requires verification" for most Dutch and Latvian manufacturers
+(sites do not state owners). News pages read where they existed (signals_checked yes on 21 MAIN records).
