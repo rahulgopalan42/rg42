@@ -1,0 +1,43 @@
+h155_queue NOTES (29 Nov 2026). Input: in_h155.jsonl, 80 lines, all worked through.
+Result: MAIN 41, WATCH 29, DUPS 10 (80 total). All lines parse as JSON; no name appears twice across the three files.
+check.py run on every input name, then again on trading names, English forms and with websites (all NEW apart from the dups below).
+
+Researched to MAIN (41):
+- France, dealer groups (11): Groupe Guyot (CODIVA), Groupe Hamecher, Groupe Espace 3000, Groupe Trujas, Réseau Sofipel, Groupe Central Autos,
+  Groupe Théobald (low), Vikings Auto (low: site match to the ranked "Vikings Automobiles" not proved), Groupe Fabre, Groupe Met (low), Passion Automobiles (low).
+- Japan (9): PFU (Ricoh 80%), Ashikaga Bank (Mebuki FG), Hitachi Power Solutions, Minebea Access Solutions, Ryubo Group, NSG Group (owns sports businesses incl.
+  Albirex Niigata per coki), Yotsuba Milk Products, Kashiwabara Corporation, Katolec.
+- United States / Canada (11): JTM Food Group, Kayem Foods, Superior Farms, Maple Leaf Farms, Steuben Foods, Hershey Creamery, United Dairy, Facility Solutions Group,
+  Bay Alarm, Kastle Systems, Hensall Co-op (Route C: 30+ sites, customers in 40+ countries; revenue only from 2011).
+- Australia (7): Petro National (ENEOS, listed parent), Prouds the Jewellers (James Pascoe Group), Deicorp, MedHealth, Heathgate Resources / Quasar Resources
+  (General Atomics; parent on master, kept and marked), OneFortyOne, Jowett Motor Group.
+- China (3): Xinhuachang Group (CXIC), Changfa Group, Jimin Kexin.
+
+WATCH (29): Prime Meats (Norsan), Colorado Premium, Eddy Packing, CIRI, Koniag (2016 Wikipedia figures only), TFG Retailers, Golden M NSW, Aristotle Holding,
+Habit Financial Services, 10 Chinese ranking names (Anhui Huayuan Pharmaceutical, Xiamen Fangsheng Zhonghe, Sichuan Haitian Investment, Wupo Technology,
+Jiangxi Jinye Datong, Xinyuan Cocoon Silk, Guangdong Dianbai Construction, Xiamen Jiasheng Foreign Trade, Anhui Minghua Investment, Jiadu Group),
+French Legrand / Horizon / David Gerbier, Japanese Hokkaido Energy, Meisho (Kanazawa), ABC (Shizuoka), Gifu Plastic, ITI (Nagasaki), Ebuyer (bought out of
+administration by listed Frasers Group, Aug 2025), GK Group (2008 figure, site 403).
+
+Left out (DUPS 10):
+- Already delivered (5): Walker Precinct (Walker Corporation, b02), Kinetic TCO (Kinetic Group, b02; link inferred from name), CDC Management (CDC Data Centres, b03;
+  inferred), ABN Residential WA (ABN Group, b02; ABR business names Dale Alcock), Maxi-Tankers (Refuelling Solutions, b02; ABR names + redirect to rfs.com.au).
+- Kokubu Tohoku: regional arm of Kokubu Group (delivered b03).
+- Listed (1): Olba Healthcare Holdings (now OLBA DVx Healthcare, IR / share-price pages).
+- Part of another company (3): Guangdong Yongjin Metal (listed Yongjin Technology), Jiangxi Luxshare Intelligent Manufacture (listed Luxshare), Guangxi Xinfa
+  Aluminium & Power (Xinfa Group, on master).
+
+Figures resting on one ranking or estimate (say so in scoring): every French dealer (Journal de l'Automobile ranking, kind estimated), the coki-based Japanese
+records (Ashikaga, Minebea Access, Ryubo group, NSG, Yotsuba, Kashiwabara, Katolec), the Chinese provincial rankings (CNPP reproductions), Steuben and United Dairy
+(Dairy Foods estimates *), Kastle and FSG (SDM / Electrical Wholesaling estimates; both also carry Route C indicators). Reported on a company page: PFU,
+Hitachi Power Solutions. Provisioner meat rows carry no EST marker (company-reported). Australian figures are ATO tax-transparency totals (verified registry).
+
+No page (sites refused or not found): norsan.com (403), coloradopremium.com (bot challenge), eddypacking.com (525), gkgroup.co.uk (403), ebuyer.com (503),
+onefortyone.com.au (503; used onefortyone.com), jmkx.com (503), gifu-pla.co.jp, hokkaido-energy.co.jp, ryubo.co.jp (used ryubo.jp), cfgroup.com.cn (403),
+xinyuansilk.com (503), scht.com.cn (verification page), recherche-entreprises.api.gouv.fr (proxy closed the connection), most Chinese ranking names (no site found).
+All refusals treated as final; no workaround used.
+WebSearch used: 6 of 6 (Jimin Kexin, OneFortyOne, Golden M, Jowett Motor Group, Groupe Fabre, Met Automobiles).
+
+Signals: news or newsroom pages read for 17 MAIN records (signals_checked yes); the rest "no" (no newsroom found or not read).
+Open for a follow-up: owners of Théobald, Vikings Auto, Passion Automobiles, Met, MedHealth, Deicorp, OneFortyOne, Kastle, FSG, JTM, Maple Leaf Farms, Steuben,
+Hershey Creamery, Katolec, Kashiwabara, Ryubo Holdings; identities of TFG Retailers, Golden M, Aristotle, Habit; company pages for the Chinese WATCH names.
