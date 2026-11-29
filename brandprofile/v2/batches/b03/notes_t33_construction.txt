@@ -1,0 +1,54 @@
+NOTES t33_construction (batch 3, 29 Nov 2026) - contractors, EPC/engineering, concession operators, building materials, housebuilders
+
+== FILES ==
+MAIN 23 (Route A 14, Route C 9), WATCH 1 (Brisa), DISC 661, DUPS 248. Every line parses as JSON; no name repeated within a file.
+signals_checked "yes" on 18 MAIN records, "no" on 5 (FAKRO, Internorm, Republic Cement, Rabot Dutilleul, SRMB: news page not opened or refused).
+
+== BEFORE STARTING ==
+- 805 Construction / Building Products companies were already researched in b01-b03 (scratch_t33/researched.py): mostly US ENR
+  contractors and design firms, UK/Ireland/Australia contractors, Japanese housebuilders, NEXCOs. I targeted what they left:
+  Europe (DE, FR, IT, AT, PL, BE), Turkey, Gulf, China, India, SEA, Africa, LatAm and building-materials brands.
+- No notes_t33 existed; nearest notes read: t55_gap_industrial_property, t13_real_estate, t44 (names only).
+
+== SOURCES ==
+- The one WebSearch: "ENR 2025 Top 250 International Contractors full list" -> found the full ENR 25 Aug 2025 issue hosted by Ghella
+  (https://ghella.com/sites/default/files/2025-08/DDN-Top250.pdf): Top 250 International + Top 250 Global Contractors tables
+  (2024 revenue). Parsed 361 distinct firms (incl. ~20 design/CM firms from side tables whose revenue columns may be mis-assigned:
+  treat Drees & Sommer, Sidara, RINA, PM Group, Ehaf etc. figures in DISC as unreliable). PDF deleted after parsing.
+  check.py on the 361: NEW 178 (26 with older-sheet note), IN MASTER 42, ALREADY DELIVERED 71, LISTED? 50, POSSIBLE 19, F1 1 (AtkinsRéalis).
+- Own candidate lists c1-c3 (~300 names; regional/sub-sector gap list): check.py + peer-file check against every b01-b03 MAIN/WATCH/in_ file.
+- The fetch helper used company sites (stdlib urllib, declared UA), plus WebFetch. Wikipedia API answered 429 at once; WebFetch on
+  Wikipedia 404'd on guessed titles, so no Wikipedia data was used.
+
+== MAIN by subsector / region ==
+Concessions: ASTM Group (IT, Gavio/Ardian, EUR 4.6bn), PLUS Malaysia (Khazanah/EPF), Brisa (WATCH: EBITDA EUR 817m, owners hidden).
+Contractors: Itinera (IT, ASTM), Ghella (IT, family), IC İçtaş (TR), Kuzu Grup (TR), Makyol (TR), Pomerleau (CA), Zech Group (DE),
+  Köster (DE, EUR 1.37bn), Rabot Dutilleul (FR/BE).
+Materials: Etex (BE, EUR 3.7bn), FAKRO (PL), Colacem (IT), DOVISTA (DK/VKR), Laminam (IT, Alpha PE; Lamborghini partner to 2029),
+  Internorm (AT), TAMKO (US; Kansas City Chiefs partner), Republic Cement (PH, CRH/Aboitiz JV), Super Cérame (MA, Ynna),
+  SRMB Srijan (IN), Maha Cement (IN, My Home), Newpearl (CN).
+Strongest F1 cases: Laminam (Lamborghini co-brand), ASTM (sports sponsor; IT/BR/US), Etex (46 countries), Ghella (AU/IT/Americas),
+  TAMKO (already buys NFL rights), IC İçtaş (Saudi).
+
+== CAVEATS ==
+- ENR figures are total 2024 revenue incl. subsidiaries; Itinera also has EUR 2.3bn 2025 from its site. ASTM and Itinera overlap (parent/sub).
+- Ownership to confirm: IC Holding (IC İçtaş), Makyol shareholders, Ynna Holding listing status, Newpearl (joint-stock, IPO status),
+  Etex family holding, Pomerleau post-2023. Maha Cement's parent My Home Group is on the master (POSSIBLE): kept as own brand.
+- PLUS Malaysia is also queued in in_g01 (not yet researched there): keep one.
+- Fit is low for PLUS, Republic Cement, Super Cérame, Maha, SRMB, Köster (no home race / B2B domestic); recorded to cover the regions.
+
+== LEFT OUT / NOT WRITTEN (opened but not enough) ==
+Terreal (now Wienerberger), Ege Seramik (listed), Varmora (IPO prospectus on site), Pizzarotti and Dar Group (on master as Impresa
+Pizzarotti / Sidara), Urbacon (Qatar one = UCC Holding, already done), Bayburt Group (Russia exposure - check first).
+Opened, no owner/figures: BCEG (CNY 120bn output, owner not on page), Yoshino Gypsum, Fujita (Daiwa House sub), NIPPO (listing
+unclear), Woh Hup, HBK, Almabani, Melón, ICA, Mannington, Minto, Tridel, Cala, MI Windows/MITER, Metrostav, Munck, Demathieu Bard,
+Léon Grosse, Keraben, BMI, Brookfield Residential (listed parent), Kharafi (503), Comsa/Salcef/Hent/Devki/Redcon/Ricons (403/502/SSL).
+
+== NOT REACHED ==
+350 DISC names not researched, incl. ENR NEW Chinese provincial SOEs (BUCG, Shanxi CIG, Hunan CIG, Jiangsu Zhongnan, Longxin
+(queued f14), Zhongyifeng (queued f09)), Turkish contractors (Esta, TAV Construction, Çalık Enerji, YDA, Ant Yapı, Aslan, Metag,
+Sembol, Polat, Tepe, Yüksel), Italian (Salcef, ICM, Trevi listed), CHEC/CRBC/CCECC/Sinohydro, Gulf (Midmac, Redco, Galfar Al Misnad),
+LatAm (InterCement, Queiroz Galvão, Helvex, Salfacorp), Africa (Setraco, RCC, Devki, National Cement, Mombasa Cement), Japan (Hanshin
+Expressway, UBE Mitsubishi Cement, Kajima Road, Taisei Rotec), Korea (Woomi, Ssangyong E&C), US housebuilders (Ashton Woods, Shea,
+Drees, Highland). Global Cement top-producer list and Wikipedia country lists were not opened. Under the 45-record target: time spent
+on JS-only or blocked sites. Nothing here is exhaustive.

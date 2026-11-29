@@ -1,0 +1,76 @@
+t35_state_tourism - batch 3, MODE sector (state-owned enterprises and government-backed commercial brands). 29 Nov 2026.
+Stream: Independent web research. WebSearch used: 0 of 1. WebFetch and curl only.
+
+COUNTS
+- MAIN 40 (Route A 35, Route C 5), WATCH 6, DISC 303 lines, DUPS 127 lines.
+- check.py run on about 330 names (candidate lists in five calls, then every MAIN/WATCH name with and without website plus aliases,
+  then every not-researched DISC name). DISC check field: NEW 167, IN MASTER 54, ALREADY DELIVERED 44, F1 PARTNER / GP partner 17,
+  POSSIBLE 11, LISTED 10.
+- Two records removed after the final alias check: Azerbaijan Airlines (ALREADY DELIVERED b01) and NZ Post (IN MASTER as New Zealand Post).
+- signals_checked: yes 24, no 16 (no = only an about page or a Wikipedia article without recent history was available).
+
+MAIN BY SUBSECTOR
+- Tourism boards and destination authorities (18): Tourism Australia, VisitBritain, Brand USA, Destination Canada, Korea Tourism
+  Organization, Hong Kong Tourism Board, JNTO, Atout France, Tourism New Zealand, Tourism Malaysia, Royal Commission for AlUla,
+  RAK Tourism Development Authority, Embratur, Tourism Ireland, South African Tourism, Greek National Tourism Organisation, Turespaña,
+  General Entertainment Authority (Riyadh Season).
+- Free zones / financial centres / ports (5): DMCC, DIFC, Qatar Financial Centre, Tanger Med, Saudi Ports Authority (Mawani).
+- Postal (5): La Poste Groupe, USPS, Royal Mail (EP Group-owned), China Post, Korea Post, Correios (6 incl. Correios).
+- Railways and transport (5): VIA Rail, China State Railway Group, Taiwan Railway Corporation, Iarnród Éireann, RTA Dubai.
+- Lotteries (3): Nederlandse Loterij, Lotto New Zealand, Lotterywest.
+- Airlines (3): Royal Brunei Airlines, SalamAir, Air Niugini.
+- WATCH: Jebel Ali Free Zone (parent DP World is an F1 partner), Keretapi Tanah Melayu, Soudah Development, Air Tanzania, Uganda
+  Airlines, PTT (Turkey).
+- Strongest F1 cases: DMCC (global investor roadshows, Crypto.com partner), DIFC, QFC, Brand USA, Tourism Australia, VisitBritain,
+  Destination Canada, Turespaña, Tourism Malaysia (past Manchester United/Chelsea deals), South African Tourism (proposed R1bn
+  Tottenham deal, 2023), AlUla (La Dolfina polo), GEA/Riyadh Season, USPS (NHL sponsor 2026, DHL contract), Royal Mail.
+
+QUALIFICATION CAVEATS
+- Most tourism boards qualify on Route A "documented state financial backing" only: the page states government funding or statutory
+  status, but no budget figure was found (exceptions: Atout France EUR 80m, HKTB HKD 613.6m 2008-09, Brand USA USD 250m 2022 Act).
+  These are government agencies rather than companies; the user should decide whether they belong on a company list.
+- Old figures flagged in records: Korea Post 2013, Correios 2021, La Poste 2021, Irish Rail 2019, Taiwan Railway 2008, RTA 2016,
+  Mawani 2012, Lotto NZ 2019/20.
+- No fixed conversion rate in the brief for NZD, AZN, TZS, UGX, MYR: usd_m left null where needed (Uganda Airlines USD figure is
+  the page's own).
+- DIFC ownership wording (Government of Dubai) is inferred from its status as a Dubai special economic zone; Tanger Med ownership
+  split not stated.
+- Postal records carry a DHL (F1 logistics partner) category note.
+
+F1 / GRAND PRIX CHECK
+- Left out as GP partners from v2/f1_gp_partners_2026.json: Department of Culture and Tourism Abu Dhabi, ADGM, Yas Island/Miral,
+  Bahrain EDB, BAPCO, Victorian Government, Tourisme Montréal, Steiermark Tourismus, Visit Singapore, LVCVA, Visit Qatar.
+- Baku City Circuit partner page could not be read (404 / script-rendered); AzAL was then found ALREADY DELIVERED anyway.
+- No MAIN record showed its own F1 or GP deal on pages opened. Correios sponsored Jordan in 1994 (historical, noted).
+
+SOURCES USED (names given)
+- Own candidate lists by subsector (tourism boards, free zones, giga-projects, airlines, lotteries, postal, rail) run through check.py.
+- v2/f1_gp_partners_2026.json and v2/f1_extra.json for GP exclusions.
+- Official sites opened: thebrandusa.com (about, press releases), visitbritain.org (about, sitemap), tourism.australia.com/en/about,
+  destinationcanada.com, english.visitkorea.or.kr, lapostegroupe.com (news, press releases), about.usps.com RSS,
+  internationaldistributionservices.com (press releases, interim results), dmcc.ae (about, news), difc.com/about, jafza.ae,
+  tangermed.ma, qfc.qa, rcu.gov.sa, soudah.sa, nederlandseloterij.nl/over-ons, lotterien.at/unternehmen, tga.gov.tr.
+- Wikipedia (via WebFetch, spaced): ~35 articles (each record cites its page).
+
+COULD NOT OPEN
+- tourismnewzealand.com (403), discoverhongkong.com (403), visitdubai.com DET page (404), expocitydubai.com and dwtc.com about (404),
+  kezad.ae (503), dafz.ae (empty), rakez.com (no facts), bakucitycircuit.com partners (404), several Wikipedia titles 404 (ENIT,
+  Turismo de Portugal, Switzerland Tourism, Malta Tourism Authority, Hungarian Tourism Agency, TGA, AlUla, Austrian Lotteries).
+  Wikipedia API via curl is rate-limited (429); WebFetch to Wikipedia worked.
+
+NOT RESEARCHED (in DISC, stage "not researched", about 125 NEW names)
+- Tourism: Visit Dubai/DET, Visit Malta, Hungarian Tourism Agency, Turismo de Portugal, ENIT, GoTürkiye, Azerbaijan Tourism Board,
+  Switzerland Tourism, Austria, Germany, Egypt, Morocco, Macao, Sharjah, Oman, Bahrain BTEA (check Bahrain GP page), Jordan,
+  Kazakhstan, Mexico, Peru, Colombia, Philippines, Vietnam, Sri Lanka, Mauritius, Seychelles, Destination NSW, Queensland,
+  VisitScotland, Fáilte Ireland, Visit Florida, Visit California, NYC Tourism.
+- Free zones / IPAs: DAFZ, RAKEZ, KEZAD, Dubai South, SAIF Zone, Ajman FZ, QFZA, SCZONE, Expo City Dubai, DWTC, ADNEC, investment
+  promotion agencies (mostly ministries; low eligibility).
+- Saudi giga-projects: King Salman Park, Saudi Downtown, Rua Al Madinah, Jeddah Central, Aseer, KSIA, Matarat, Red Sea International.
+- Postal: Saudi Post SPL, Emirates Post (7X), Correos de México, Pos Indonesia, Magyar Posta, ELTA, Barid Al-Maghrib.
+- Rail: Vy, TCDD, Hafeet Rail. Airlines: Air Senegal, Air Côte d'Ivoire, Air Tahiti Nui, Druk Air, Nepal Airlines, Air Seychelles,
+  MIAT, Iraqi Airways, Turkmenistan Airlines, Lao Airlines, KM Malta Airlines, Bamboo, Air Cairo.
+- Lotteries: Lotto Hessen, WestLotto, Lotto Baden-Württemberg, Caixa Loterias, Lotería Nacional (Mexico).
+- Sovereign industrial champions were mostly IN MASTER or ALREADY DELIVERED (EDGE, Roketsan, Baykar, Viettel, State Grid, Statkraft,
+  Vattenfall, EDF, LKAB, COMAC, FAW, Pertamina, PLN, Codelco, Pemex, OCP, QatarEnergy); national oil companies left to t18.
+- Wikipedia "lists of government-owned companies by country" and sovereign fund portfolio pages were not used as list sources in
+  this run (time went to research); a later run should extract them. Nothing here is exhaustive.

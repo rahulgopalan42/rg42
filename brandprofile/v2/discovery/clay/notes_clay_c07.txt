@@ -1,0 +1,58 @@
+clay_c07 NOTES (batch 3, MODE clay, deeper paging; countries Kuwait, Morocco, Nigeria)
+Run date: 29 Nov 2026. Search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+
+Query form for every country (no industry filter):
+select from companies where locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+Caps: 1B+ group (1B-10B,10B-100B,100B-1T) P1=3 pages; 500M-1B P2=2; 200M-500M P3=2.
+
+Pages read and where each query stopped (21 pages, 362 rows):
+KUWAIT
+- 1B+ : 1 page, 19 rows. hasMore=false -> query complete.
+- 500M-1B : 2 pages, 20 + 17 rows. hasMore=false after page 2 -> query complete.
+- 200M-500M : 2 pages, 20 + 20 rows. hasMore=TRUE after page 2 -> UNFINISHED (page cap reached; page 3 onward not read).
+MOROCCO
+- 1B+ : 3 pages, 20 + 20 + 6 rows. hasMore=false after page 3 -> query complete.
+- 500M-1B : 2 pages, 20 + 20 rows. hasMore=TRUE after page 2 -> UNFINISHED (page 3 onward not read).
+- 200M-500M : 2 pages, 20 + 20 rows. hasMore=TRUE after page 2 -> UNFINISHED (page 3 onward not read).
+NIGERIA
+- 1B+ : 3 pages, 20 + 20 + 20 rows. hasMore=TRUE after page 3 -> UNFINISHED (page 4 onward not read).
+- 500M-1B : 2 pages, 20 + 20 rows. hasMore=TRUE after page 2 -> UNFINISHED (page 3 onward not read).
+- 200M-500M : 2 pages, 20 + 20 rows. hasMore=TRUE after page 2 -> UNFINISHED (page 3 onward not read).
+All pages the task allowed were read; nothing was skipped for lack of room. Six queries stopped at the
+page cap with more pages left (listed above); a later run can continue them with the same filters.
+
+Data quality observations (rows saved as given, filtering left to the next step):
+- Clay's revenue bracket is unreliable in these countries: many 1B+ rows are 1-10-person pages, job boards,
+  associations, churches, a political movement, individual MLM consultants (Morocco 1B+ pages 2-3 and
+  Nigeria 1B+ pages 2-3 are almost entirely such noise). Real large groups surface mainly in 500M-1B and
+  200M-500M (e.g. OCP and Royal Air Maroc are bracketed 500M-1B).
+- Several rows are national entities of multinationals (AXA Assurance Maroc, Saint-Gobain Maroc, Servier
+  Maroc, DXC Morocco, Huawei Enterprise N. Africa, Airtel Nigeria, Ecobank Nigeria, PwC Nigeria, SANY West
+  Africa, Godrej Nigeria, Hayat Kimya Nigeria, Mindray Morocco, REMAX) - these will mostly fall out under
+  the "national sales entity" rule. Subsidiaries with their own identity are kept with the parent named in
+  desc (e.g. SEBN-MA / Sumitomo Electric, Fujikura Automotive Morocco, GTR / Colas, BYMARO / Bouygues,
+  SOGEA Maroc / VINCI, Crown Flour Mill / Olam, Multipro / Kellogg Tolaram, Jibal / Polmlek, JESA / OCP+Worley).
+- Rows describing themselves as listed or Plc (Kuwait Finance House "KSE: KFIN", Jazeera Airways "Listed on
+  Boursa Kuwait", Presco Plc, Ikeja Electric Plc, Food Concepts Plc, CIH Bank, Sonasid) are kept; the check
+  step flags only some of them.
+- Duplicates within the file: AINSI MAROC GROUP (2 pages), SGTM (2 pages), Emzor (2 pages), Tectra (2 pages),
+  ECCBC (group + Morocco), Kuwait Hospital etc. Left in for the later dedup.
+
+disc_check.py result on v2/discovery/clay/clay_c07.jsonl (362 rows):
+  NEW 323, POSSIBLE 16, IN MASTER 13, LISTED 5, ALREADY DELIVERED 3, F1 PARTNER 2.
+  IN MASTER: Alshaya Group, Alghanim Industries, Al Mulla Group, BuKhamseen Holding, Ali Abdulwahab Al Mutawa,
+  ALSAYER Group, Al-Bahar Group, AAW Pharma & Medical, Royal Air Maroc, Akwa Group, AJE Big Bottling,
+  Nestoil, Air Peace. ALREADY DELIVERED: Kout Food Group, OCP Group, Dangote Industries.
+  F1 PARTNER: ENI Group (Moroccan staffing firm - false match to Eni/Alpine; should be reviewed as NEW),
+  PwC Nigeria. Several POSSIBLE flags are fuzzy false matches (Phone Group~PhonePe, Workforce Group~WorkForce
+  Software, Jobberman~Jobber, Clarion Times~Clario, Bridgegap~Bridge, ARMA~Armacell) and need a manual look.
+
+Notable NEW candidates of apparent scale (from Clay data only, not verified): Kuwait - KIPCO, NAS National
+Aviation Services, Mohammed Abdulmohsin Al-Kharafi & Sons, KCC Engineering, First Kuwaiti, EQUATE, KDD,
+Alyasra Fashion, Xcite (Alghanim), Masaha (Fouad Alghanim), Dhow Intl Holding, Hassan Abul, Midas Furniture.
+Morocco - Intelcia, Marjane Group, COPAG, YNNA, Saham Group, TGCC, SGTM, ECCBC, Les Domaines Agricoles,
+Delassus, Unimer, CIMAF, Kitea, Marwa, Electroplanet, Koutoubia, Cooper Pharma, Pharma 5, Bacha Coffee,
+Kenzi Hotels. Nigeria - BUA Group, Sahara Group, TGI Group, Leadway, Food Concepts, Renaissance Africa Energy,
+Globacom (POSSIBLE), NLNG, Promasidor, SIFAX, Arik Air, AOS Orwell, Emzor, Eat'n'Go, GIG Logistics, Konga,
+Setraco, Heirs Insurance, Ikeja Electric, Abuja Electricity Distribution.

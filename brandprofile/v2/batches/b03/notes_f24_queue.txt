@@ -1,0 +1,32 @@
+f24_queue NOTES (batch 3, queue mode, 29 Nov 2026). Input: in_f24.jsonl, 80 lines. WebSearch used: 0 (limit 0). WebFetch only.
+
+Duplicate check: every input name run through check.py with and without its website, plus forms without legal suffix and English/short forms
+(e.g. Stelco, Swire Coca-Cola, TAFE, TenneT, Walsh Group, VodafoneThree, America Movil, Keenfinity, Taishan Sports, Tecloman). Every
+written MAIN/WATCH name re-checked at the end: all NEW except Norm Holding = POSSIBLE (Normal, Normet) - different companies, kept.
+
+RESEARCHED - MAIN (30): Eldorado Brasil Celulose, Lojas Cem, Livelo, Comerc Energia, Arteris, Aksam Otogong, Peninsula Tours, Çelikler Taahhüt,
+Çimtaş Boru (Cimtas Pipe), Erçal Group, SEDAŞ, Trakya Bölgesi Doğal Gaz Dağıtım, Yavuz Gıda (covers two input lines: Fortune 500 and İSO 500),
+Norm Holding, Evkur, Steel Warehouse, STN Cerámica, Style Textile, Tel Telecomunicações, Telecon, Keenfinity (researched from the input row
+TELEX, a Keenfinity product brand), The Heico Companies, The Broe Group, The Chatterjee Group, Total Safety, Tolko Industries, TPF,
+The Trump Organization (compliance flag: owned by the sitting US President's family), T&T Supermarket, Trendy International Group (stale data).
+RESEARCHED - WATCH (11): Železiarne Podbrezová, Gruppo Sunino, Taishan Artificial Turf, Techstars, Telementum Global, The Kings Toys,
+The Well Leatherware, TheExperts, Xingsheng Youxuan, VANCL, Meicai (the Chinese three have only 2014-2021 valuations and no current scale).
+
+LEFT OUT - DUPS (29): in master / delivered: Stelco, Stena Drilling (Stena AB), Swire Coca-Cola USA, TAFE, TenneT Netherlands, Walsh Group,
+Three UK (VodafoneThree), Bradesco Gestão de Saúde (Bradesco Seguros). Listed: TOTVS, Vamos, Dimed (Panvel), Oncoclínicas (listing NOT
+confirmed on a page: IR site 403). F1 partner: Telmex (Infinitum with Cadillac F1 on escuderiatelmex.com). Not a separate company: Raízen Mime,
+EDP ES, Zurich Previdência, HDI (Brazil), STIHL USA, Tesla India, Thales Cybersecurity Services, SWM International (Mativ; link not confirmed
+on a page), Tecloman Europe, TELEX. Russian: Stolplit, Group of Companies PRO, MMK Metalurji (site title "MMK"; ownership text did not load).
+No operating company / not commercial: TelcoConsultingGroup and Synophic Worldwide (parked domains), Totalforsvarets Cybersikkerhetskonferanse.
+
+NOT RESEARCHED (10, no page could be opened): PORTO EXPORTACAO (company not identified; site does not resolve), Vatan Kablo (site 503),
+Kadooğlu Yağ (site empty / 404), Shouqi (site does not resolve; Wikipedia 404), Youxia Motors (DNS failure), Firstp2p (503), Huimin.cn (504),
+Apus Group (site showed only a title), Tharco (503), TFI TAB Food Investments (tabfoods.com and tabgida.com.tr 502/503).
+
+Signals: newsroom pages checked for Eldorado Brasil, Arteris, Norm Holding, Steel Warehouse, STN Cerámica, Tolko, TPF, Trump Hotels,
+T&T Supermarket (Wikipedia), Taishan, Podbrezová. Others signals_checked "no" (sites JS-only, 403/503 or no news page found).
+Gaps: most Turkish rows rest on the Fortune 500 Türkiye company page only (no website listed there); many Clay rows have only the Clay bracket
+plus company-page scale indicators (Route C). Hosts that did not resolve in this session: ri.dimed.com.br, ri.panvel.com, ri.vamos.com.br,
+www.bancodobrasil.com.br, www.portoexportacao.com.br, www.shouqiyc.com. Leads worth a later run: STIHL (parent), Taishan Sports Industry
+Group, Chengdu Tecloman, Lummus Technology and Haldia Petrochemicals (TCG portfolio), Enka/Çimtaş group.
+Scratch files: scratch_f24/ (builder script and input JSON only; no web pages saved).

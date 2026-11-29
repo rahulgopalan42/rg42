@@ -1,0 +1,32 @@
+r36_queue - batch 3 queue researcher - 29 Nov 2026
+INPUT: in_q36.jsonl, 80 lines, all processed in file order. WebSearch: 0 used (limit 0). WebFetch only. No git.
+Duplicate check: check.py run on all 80 names plus about 95 aliases, websites, parents and names without legal suffixes.
+
+RESEARCHED - MAIN (22): Internacional De Alcoholes (A), Shearer's Foods (C), Grupo Haganá (C), Grupo LAFISE (C), Grupo Malasa (C),
+Gym80 (C), SmartRental Group (C), Grupo Pernambucanas (A), Smartwings (C), Model Holding (A), Grupo ROGGIO (C), Quimidroga (A),
+Grupo Zorro Abarrotero (C), South African Airways (A), Spangler Candy Company (C), Halogen Security (C), H3C (C),
+Hankyu Hanshin Express (C), Stern-Wywiol Gruppe (C), Otto's (A), Sterilgarda (A, 2017 revenue - older than 3 years), Grupo Protege (C).
+Note: several Clay rows qualify on Route C via LinkedIn headcount plus the Clay modelled revenue bracket (marked estimated); treat as low confidence.
+RESEARCHED - WATCH (14): Haglöfs (SEK 976m 2022, Route B band, no stated support), Yema, Soprole (parent Grupo Gloria is on the master),
+Brennan IT, Zeno-Watch Basel, Soneva, Holmes Place (check vs TASE-listed Holmes Place International), Star Clippers, STA Jets,
+Robson Civil Projects, St Lukes Health, Hammer Sport, Sosro, Exea Quorum (looks like a holding/pass-through; ranking fell 208 -> 2,876).
+
+LEFT OUT (DUPS, 28):
+- listed: Grupo Profarma (B3), Warrix Sports (SET), Grupo SURA (BVC/NYSE ADR), Grupo Televisa (BMV/NYSE), Grupo Éxito (BVC), Siegfried (SIX), Impulse Fitness (SZSE 002899)
+- not a separate company: Prysmian Cables Spain, Roche Farma, Sanofi Aventis, HAFELE España (Häfele on master), Eni España (F1 partner Eni),
+  Guardian Glass Asia Pacific (regional entity; Guardian Glass itself is NEW and could be queued), Thermomix Australia (Vorwerk on master),
+  Jowa (Migros Industrie), Soufflet (InVivo), H+ (Hakuhodo network), IMG Arena (Sportradar), HSN (QVC Group brand; Chapter 11 April 2026)
+- duplicates of master / delivered: AKD New South Wales (AKD delivered b02), Iberia Express (Iberia on master), Grupo Modelo, Qemetica (= Ciech), Distribuciones Froiz
+- other: Ecoembes (not a commercial prospect), Hamster Kombat (no operating company; compliance concerns), Meli Participaciones (holding vehicle), Hanergy (delisting, court cases, insolvencies)
+
+NOT RESEARCHED (16) - no page could be opened:
+Platform Consolidated Group, National Can Industries, Shaw Of Australia, Enrich Health Group, Montague Bros (Holdings), Central Security Distribution (403),
+Cheap As Chips (HTTP 423), Porter Equipment Australia, Quattro Automotive, Australian Merino Exports, B & W Rural (guessed domains did not resolve; Wikipedia not tried
+for these small firms); GrupoSC Distribuidora de Medicamentos (site 403); Grupo Trinity (site 403); Summit Aviation (summitaviation.com is an
+FAA-publications firm, not the charter operator - identity unresolved); Gulf Recruitment (domain parked/for sale - may be defunct); Hanil Science
+Industrial (site returned no content; 4 LinkedIn staff).
+All Australian IBISWorld rows carry 2020-22 revenue of AUD 150-158m (about USD 100m), i.e. Route B band only, older than three years.
+
+Pages used: company sites, en/es/pt/de/it/id Wikipedia, ranking-empresas.eleconomista.es company pages, hosteltur.com ranking, privatejetcardcomparisons.com
+2025 ranking, set.or.th quote page. Signals pages: checked where noted (signals_checked yes on 12 MAIN records); many company sites had no dated newsroom content.
+Gaps: revenue missing for most Route C records; ownership "requires verification" on several (Haganá, LAFISE, Model, H3C, Pernambucanas, Spangler).

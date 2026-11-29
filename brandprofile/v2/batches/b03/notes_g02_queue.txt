@@ -1,0 +1,34 @@
+g02_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: in_g02.jsonl, 80 lines. All 80 names run through check.py with name, name+website, name without legal suffix and English/alias form where relevant (args in scratch_g02/args.json).
+WebSearch: 0 used (limit 0). Many company sites returned 503/403/404 or redirects; Wikipedia used where the site failed. No whole pages saved; the Valora Analitik Supersociedades 1000 xlsx was read in memory only to identify ranking rows.
+
+RESULT
+MAIN (route met): D1 (Koba Colombia), PetroRetail, Almatyinzhstroy, KazakhBitum, Gulser Computers, Kazpetrol Group, QAPCO, Alimentos Finca, Miki Corporation,
+  Ikeja Electric, Trinidad Petroleum Holdings, Cresol, Pharmacity, Ninja (Saudi), Engen, Lamprell, OWNDAYS, Vinmec, The Medical City, TEB, Dexa Medica,
+  FORDAYS, UVACO, Bifa, Korozo Group, Teknik Alüminyum, Akdeniz Chemson, Racafé, Incauca, Amazonas Energia, Canel's, Best World International, Foodland Super Market.
+WATCH (no route shown): Siam Motors Group, Çalık Enerji, AFRAS, Parksons Packaging, Tok&Stok, Sovico Group, Al Jawhara Group, Al Tayyar Egypt, Viva (Nuevatel Bolivia).
+DUPS: see dups_g02_queue.jsonl (listed: Paz, Navan, Chedraui, Coca-Cola FEMSA, Tiv Ta'am, CFG Bank, AEON Co (M), Unipar, Aura Minerals; national units of
+  multinationals: BofA Merrill Lynch Brazil, Liberty Costa Rica, Accenture Philippines, AEON Delight Malaysia, ING Türkiye, Orange Botswana, Comcel/Claro,
+  Jerónimo Martins Colombia, Nexa Recursos; EMGESA = Enel Colombia (listed); holding vehicle: Americas Mining Corp; already delivered: Avianca;
+  master groups: Alfardan Hospitality, AG Facilities Solutions (Al Ghurair), Kharafi National (M.A. Kharafi); not a commercial prospect: Infonavit).
+
+FLAGS FOR REVIEW
+- Best World International (MAIN, conf low): SGX listing status could not be checked; if still listed move to DUPS.
+- TEB: shareholders add to 100% (TEB Holding 55%, BNP Paribas 44.98%, KTO 0.02%) but tr.wikipedia carries a Borsa Istanbul template: confirm on KAP.
+- Canel's: Wikipedia names it a past regional sponsor of the Renault F1 team; check.py does not flag it as a current partner.
+- Input mismatches: "Ninja" input website was ninjakitchen.com (SharkNinja) but Clay description and research are the Saudi quick-commerce Ninja (ninja.sa);
+  "Foodland" input HQ Thailand but website/Clay data are Foodland Hawaii (US) - researched as Hawaii, Thai Foodland not researched;
+  "Viva" Clay description is the UAE discounter Viva (Landmark Group, on the master) while the input row is Bolivia's Nuevatel - researched as Bolivia;
+  "AURA" Clay description is Aura Group Qatar (F&B) while the ranking row is Aura Minerals (listed) - Aura Group Qatar not researched;
+  "Liberty" Clay description/website is Liberty London (IN MASTER).
+- Clay revenue brackets for several Gulf/Egypt rows (AFRAS, Al Jawhara, Al Tayyar, AlfiaPay, Al Majal) look implausible against Clay headcounts; not used as qualifying.
+- Kazakhstan rows: KZT not in the fixed rate list; input usd_m kept. Forbes Kazakhstan ranks 37/38 do not follow revenue order as printed.
+- COP figures: no fixed rate; input usd_m kept.
+
+NOT RESEARCHED (no page about the company could be opened, so no record written)
+Nursan Kablo (nursan.com.tr 503), Softex Indonesia (403), Al Bawani Services (bawani.com is Al Bawany Al Omran Contracting - identity not confirmed),
+Arab African International Bank (site rejected request; Wikipedia 404), Petro Ivoire (redirect/404), Sarten (503), Al Majal Al Arabi Group (empty page),
+B.TECH Egypt (about page 520; homepage gave no company facts), Sumifru Philippines (503), DİLEK GIDA ÜRETİM VE PAZARLAMA (dilek.com.tr is Fatih Dilek Gıda,
+a pastry chain - identity not matched to the TRY 13.1bn ranking row), American Hospital Dubai (403/404), AlfiaPay (no website; Clay shows 1 employee),
+Alliance in Motion Global (404/503).
+Signals: news/press pages opened for Ninja, Cresol, Siam Motors, Pharmacity, Çalık, Dexa, Korozo, Akdeniz Chemson, Racafé, Amazonas Energia, Viva; others signals_checked "no".
