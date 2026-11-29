@@ -1,0 +1,75 @@
+Clay discovery stream, batch 3, KEY clay_j05f2_scale_india_lower_floor (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05f_scale_india. Query = j05f's Q1 unchanged except the staff floor lowered from 2,000 to 500:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 500
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and industry in (<j05f group, same lists>) and locations.any(country_name <part> and is_headquarters = true)
+  (Bangladesh/Sri Lanka and Pakistan: all industries.) IT and finance groups not run (already read by j05f).
+Tools: mcp__Clay__search-companies and load-more-search-results only. No enrichment, render, WebSearch, WebFetch or git.
+OUT: v2/discovery/clay/clay_j05f2_scale_india_lower_floor.jsonl, 124 rows. Helper: v2/batches/b03/scratch_cla/save_j05f2.py
+(leaves out any row whose domain or LinkedIn URL is already in v2/discovery/clay/clay_j05*.jsonl); page log scratch_cla/log_j05f2.txt.
+Descriptions in rows are shortened from the Clay description (company's own words; figures quoted as stated).
+Pages read: 10 (the cap). The floor-500 query is a different result set from j05f's floor-2000 query, so each part was run from p0;
+rows j05f (or another j05 run) had already saved were skipped, not re-saved.
+
+Part : pages : rows returned : saved (rest already in j05 series) : more remained?
+1 India Manufacturing group (23 industries)          : 3 (p0-p2) : 60 : 40 : YES - unfinished after p2
+2 India Retail and Food group (17 industries)         : 2 (p0-p1) : 40 : 32 : YES - unfinished after p1
+3 India Health and Education group (17 industries)    : 1 : 17 : 13 : NO - complete (one education row only: Be10x)
+4 India Construction/Real Estate/Transport/Logistics/Utilities group (20 industries) : 1 : 10 : 7 : NO - complete
+5 Bangladesh + Sri Lanka (all industries)              : 2 (p0-p1) : 22 : 20 : NO - complete (10 Bangladesh, 10 Sri Lanka saved)
+6 Pakistan (all industries)                            : 1 : 20 : 12 : YES - unfinished after p0
+Note: a few rows HQ'd elsewhere came back from India queries (AF Construction UAE, Safir Hotels Kuwait, United Towel Exporters and
+Haier Pakistan); kept with their Clay country.
+
+Counts by funding_range (saved rows):
+ 1 Manufacturing 40: Funding unknown 34; $250M+ 1 (Sanmar - already delivered); $100M-$250M 2 (EKA; Euler Motors - delivered);
+   $25M-$50M 2 (GREW Solar; Livguard - master); $10M-$25M 1 (Mahindra First Choice Wheels)
+ 2 Retail/Food 32: Funding unknown 26; $50M-$100M 1 (Blue Tokai); $25M-$50M 3 (Chaayos, Massive Restaurants, Della Resorts);
+   $10M-$25M 1 (VRB Consumer/Veeba); $1M-$5M 1 (BOX8)
+ 3 Health/Education 13: Funding unknown 11; $50M-$100M 1 (Molbio Diagnostics); $25M-$50M 1 (Trivitron)
+ 4 Construction etc. 7: Funding unknown 6; $25M-$50M 1 (Urbanrise)
+ 5 Bangladesh+Sri Lanka 20: Funding unknown 20
+ 6 Pakistan 12: Funding unknown 12
+ All 124: Funding unknown 109; $250M+ 1; $100M-$250M 2; $50M-$100M 2; $25M-$50M 7; $10M-$25M 2; $1M-$5M 1.
+ NEW rows (105): Funding unknown 93; $100M-$250M 1 (EKA, subsidiary of Pinnacle Industries - lead only: confirm equity vs debt);
+   $50M-$100M 2 (Blue Tokai, Molbio - exceptional-band leads, confirm cumulative equity); $25M-$50M 6; $10M-$25M 2; $1M-$5M 1.
+
+Counts by check status (disc_check.py, 124 rows): NEW 105, POSSIBLE 6, ALREADY DELIVERED 9, IN MASTER 2, LISTED 2.
+ ALREADY DELIVERED: Euler Motors, Hero Cycles, SRMB Steel, The Sanmar Group, Balaji Wafers, Cinnamon Grand Colombo, Jetwing Hotels,
+   Cinnamon Life, Zones IT Solutions. IN MASTER: Livguard, Hamilton Housewares (Milton). LISTED: Avalon Technologies (correct);
+   PYRAMID (La Pyramid Hospitalities, Ambala - likely a name collision with a listed "Pyramid"; reviewer to check).
+ POSSIBLE (reviewer to decide): KOHLER India (Kohler Co. on master - country unit, leave out); Matrix Comsec (matched to Matrix, Alpine
+   F1 partner - different company, Indian surveillance maker, treat as NEW); The Clarks Hotels (Clarks on master Clay Leads - check);
+   Equinox Labs (vs Equinox Group - different, treat as NEW); Bloom hotels (vs Bloomberg/Bloomreach/Bloom Education - different);
+   Gazi Group (vs Gazi Metal, b03 - check whether same Bangladeshi group).
+
+NEW rows that need care on their own row's words (a Clay row is a lead, not a fact):
+- Listed or listed parent - leave out unless shown otherwise: CS TECH Ai (Ceinsys, BSE/NSE), IFAD Autos PLC (row: public since 2004),
+  Illusion Dental Lab (Laxmi Dental, listed), Vedanta Sesa Goa (Vedanta), Bureau Veritas India, Capital Foods (Tata Consumer),
+  VISION RX LAB (EssilorLuxottica), Expert Global (Alten), JazzWorld (VEON/Jazz), Cinnamon properties (John Keells), Sysco LABS (Sysco),
+  7-Eleven GSC (Seven & i), Safir Hotels (KIPCO). Check listing: Exicom (Exicom Tele-Systems listed 2024), Kirloskar Pneumatic,
+  ILS Hospitals (GPT Healthcare), UTL (Fujiyama Power Systems), Kamal Mills, DWP Group (Dandot Cement), HNB Finance, Asia Asset Finance,
+  Global Brand PLC, Godrej Jersey (Godrej Agrovet), Jaypee Hotels (Jaiprakash Associates), Devyani Food Industries (RJ Corp), MTR Foods (Orkla).
+- Subsidiaries of foreign groups (rule 7, parent to record): Hitachi Hi-Rel (Hitachi), Fuji Electric India, NUMERIC (Legrand), SMS group
+  India (SMS group, family), Wilo Mather and Platt (WILO SE), Roca India (Roca, private), thyssenkrupp/TKIL Industries (owner to verify),
+  Haier Pakistan (JV Ruba / Haier), AMW Sri Lanka and AF Construction (Al-Futtaim, private), Zones (Zones Inc.), Medline India (GCC).
+- Indian group members: EKA (Pinnacle Industries), Montra Electric (Murugappa Group, TI Clean Mobility), Mahindra First Choice (Mahindra),
+  Cybernet (Lakson Group), Nitol Motors (Nitol-Niloy Group), Uttara Motors (Uttara Group), Summit Communications (Summit Group),
+  SriLankan Catering (SriLankan Airlines, state-owned), Amrit Bottlers and SLMG Beverages (both Ladhani family - may be one prospect).
+- Figures stated in rows (company's own words, to confirm): Synthite "turnover of USD 220 million, 3000 employees"; SRMB "turnover of
+  over INR 2,500 crore" (already delivered); AF Construction "turnover of over AED 2 Billion"; Nitol Motors "71% market share of commercial
+  vehicles"; Summit Communications 6,570+ towers, 59,000+ km fibre; Okaya 31,000+ dealers; Hero Cycles 5.2 million cycles a year.
+- Not operating brands / out of scope: captive centres (7-Eleven GSC, Medline India, Sysco LABS); AROON AVIATION and Vikas Group have
+  only generic descriptions; Salsoft is mostly a jobs page.
+
+Still unfinished (for a follow-up run, same query, floor 500):
+- India Manufacturing group from p3 (hasMore true after p2; 60 rows read so far).
+- India Retail and Food group from p2 (hasMore true after p1).
+- Pakistan (all industries) from p1 (hasMore true after p0).
+- Not run at all: Nepal, Bhutan, Maldives at floor 500; India residual (industry is_null or outside the groups) at floor 500; and
+  the company_size-only variant without any employee floor that j05f listed.
+Finding: lowering the floor to 500 opens Indian manufacturing, food, hospitality and medtech operators that the 2,000 floor missed
+(124 of 169 rows returned were not yet in the j05 series and 105 of 124 are NEW against the master and deliveries), but Clay funding
+data is almost empty for them (109 of 124 "Funding unknown"): these are family- and group-owned companies, to be qualified by revenue
+or scale indicators, not funding. Clay revenue "75M-200M" is again a default for this size band and says nothing.
