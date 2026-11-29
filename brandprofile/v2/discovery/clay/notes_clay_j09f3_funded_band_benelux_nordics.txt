@@ -1,0 +1,70 @@
+Clay discovery stream, batch 3, KEY clay_j09f3_funded_band_benelux_nordics (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09f_funded_band_europe (its Q3 NL+BE and Q4 Nordics had stopped after p0).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, render, WebSearch or WebFetch.
+Saver: v2/batches/b03/scratch_cla/j09f3_save.py. It leaves out any domain (or, if there is no domain, any name) already in
+v2/discovery/clay/clay_j09*.jsonl, and removes repeats inside this file.
+OUT: v2/discovery/clay/clay_j09f3_funded_band_benelux_nordics.jsonl (135 rows). Pages: 10 (the cap), counting the two p0 calls.
+
+Query: the j09f query unchanged: company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500",
+"501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M"), industry in the 8 j09a industries,
+locations.any(country_name in (...) and is_headquarters = true).
+p0 of each part had to be requested again to get a task id for paging. Its rows are the ones clay_j09f already saved, so
+none of them was saved again.
+
+Query : pages read : rows saved : more remained?
+Q3 Netherlands + Belgium : p0 (repeat, not saved), p1, p2, p3, p4 : 71 (p1 18, p2 17, p3 20, p4 16) : YES - UNFINISHED from p5
+   (left out: 2 rows on p1 already in j09 files, 2 on p2, 1 on p4; 1 repeat domain zorgi.be; OPO, a broker regulated by
+   ASIC/FSCA/FSA with no country, was not saved, the same call clay_j09f made).
+Q4 Sweden + Denmark + Norway + Finland : p0 (repeat, not saved), p1, p2, p3, p4 : 64 (p1 17, p2 18, p3 19, p4 10) : NO -
+   p4 returned hasMore=false, so the Nordic part is FINISHED (about 91 results in all).
+   (left out: 3 rows on p1 already in j09 files, 1 on p2, 1 on p3; 2 repeat domains: stacc.com, mapon.com).
+
+Counts by funding_range
+Q3 NL+BE (71): Funding unknown 67; $25M-$50M 2 (Betty Blocks, Studytube); $1M-$5M 2 (IntellectEU, mYngle).
+Q4 Nordics (64): Funding unknown 59; $100M-$250M 1 (Nordtech Group); $10M-$25M 1 (TouchELX); $5M-$10M 2 (Stingray Marine
+   Solutions, Inexchange); Under $1M 1 (Contentor).
+NEW rows (127): unknown 118; $100M-$250M 1; $25M-$50M 2; $10M-$25M 1; $5M-$10M 2; $1M-$5M 2; Under $1M 1.
+
+Counts by check status (disc_check.py): NEW 127, POSSIBLE 7, LISTED 1 (total 135). No IN MASTER or ALREADY DELIVERED rows,
+because the earlier j09 files already held those.
+By part: Q3 NEW 66 / POSSIBLE 4 / LISTED 1; Q4 NEW 61 / POSSIBLE 3.
+My reading of the POSSIBLE and LISTED rows (to be decided in the duplicate review):
+- The.NextGen vs NextGen Healthcare: different (a Dutch IT contracting firm in Elevation Group).
+- Bridge Global vs Bridge (stablecoin): different.
+- Switchjobs vs Switch: different (a Leiden staffing firm).
+- Serit vs Seriti Resources: different (a Norwegian IT group).
+- Solution (thesolution.dk) vs Solutions by stc: different.
+- Google InMarket Leads vs Google: NOT Google. It is a lead-list product of Fastbase / leadsbase and not a prospect.
+- OmegaLab vs Omega: different.
+- LISTED: Fast Four / Zone & Co. Fast Four was acquired in 2022 by Zone & Co, a US NetSuite partner. Its own text does not
+  say whether Zone & Co is listed; I think the match is with some other company. Review.
+
+Leads with a Clay funding range of $25M+ (leads only; the equity totals need an independent page):
+Nordtech Group ($100M-$250M; a Nordic buy-and-build vertical SaaS group), Betty Blocks ($25M-$50M), Studytube ($25M-$50M).
+Scale stated in the companies' own Clay text (NEW; leads, not verified): Pearl Group (500+ consultants, offices in 9
+countries), Evidi (nearly 500 staff in NO/SE/DK), Egiss (1.6 million end-users on contract, 180+ countries), Stacc (110+
+financial institutions; a Knowit spin-out), XTEL (backed by Bain Capital; 400+ CPG brands), ZORGI (in 90%+ of Belgian hospitals,
+400+ staff; part of KEYES / Ethias Group), Colabo (450+ Oracle consultants; Cronos Group), Quistor (calls itself Europe's largest
+Oracle partner), Nextview (top-50 Salesforce partner), FRENDY (300 experts), alfa1 group (300+ in seven countries), Your.Online
+(a founder-first platform that buys online brands), Sensio (220 staff in seven countries).
+Not prospects as they stand (from their own text): Cygni (Accenture), Puzzlepart (Crayon Group, listed in Oslo), Enoro (Hansen
+Technologies, ASX), Telia Inmics-Nebula (merged into Telia), Nebius Academy Latam (Nasdaq: NBIS; already in j09f), Axians Data &
+AI (Axians / VINCI Energies), Inexchange (Visma Group), Vergic (Puzzel), Insocial (Spotler), DIAS Software (Blinqx), Relator (RD
+Velho), TenICT (AnylinQ), Optimizers (Orisha Commerce), Mapon Finland/Sweden and ABAX Danmark/Belgie (country units: the
+prospect would be the parent, Mapon/Draugiem Group or ABAX), Adaptive Recognition Nordic (a regional unit).
+Not companies: ITNEXT (a content platform), ENFIELD and VeriDevOps (EU research projects), Dannelsesregionen (an education
+network), FIIF (an industry forum), Portfolio Management Network, SAP CONTROLLING (a freelancer community).
+To check: VisionLabs (visionlabs.ai, Amsterdam) - face recognition. Its own text does not say where it comes from; my
+understanding is that VisionLabs began in Russia, and the brief excludes Russian companies. Check ownership before research.
+Brown Eagle BE says its group headquarters are in Dubai (JAFZ), so it is not a Dutch company.
+
+Quality of the data: from p3 on, both parts were mostly shells. Many rows show 0-10 staff in employee_count against a size band
+of 201-500, as clay_j09f found, so the size band is not reliable. The revenue bracket also marks almost every row "25M-75M".
+Yield of funded rows was low: 9 of 135 rows have any Clay funding range, and only 1 is $100M+.
+
+Left for a follow-up run:
+- Q3 Netherlands + Belgium from p5 on (hasMore=true at p4). Low value: p3-p4 were mostly small consultancies and shells. If it
+  is run, split NL and BE apart and run Software Development / Tech-Internet without IT Services, which fills most of the rows.
+- Not attempted in this series for these countries: Medical Equipment, Biotechnology and Semiconductors on their own (not one
+  appeared on p1-p4 of either part, apart from Ordamed, a distributor); company_size "51-200" and "1,001-5,000"; revenue
+  IS NULL; year_founded IS NULL; revenue "75M-200M" at 201-1,000 staff.
