@@ -1,0 +1,43 @@
+h166_queue NOTES (29 Nov 2026)
+Input: 80 lines (in_h166.jsonl: 27 Japan coki prefectural rankings, 27 China cnpp ranking reproductions, 26 Australia ATO tax-transparency rows).
+All 80 accounted for: MAIN 59, WATCH 7, DUPS 14.
+check.py run on every name, then on websites, English/romanised forms, Chinese and Japanese names, trading names (ABR business names) and parents
+(Isetan Mitsukoshi, Imabari, Pioneer, Nippon Seiki, Citizen, H.I.S., Shagang, Wudeli, Huayou, Meilan, Autosports, Endeavour, Precision Castparts, Midfield, Maughan Thiem, Mossop ...).
+
+MAIN (59):
+- Japan 23. Figures from coki prefectural "famous companies" rankings (re-opened for every company; kind "estimated"). Name corrections from the
+  pages: Koraku = 公楽, Miyazaki Onsendo = 温仙堂, Fujimura = 藤村, Seikodo = 星光堂薬局, Kagaya = カガヤ (steel frames, not diversified),
+  Ares = Super Kid discount stores (sector corrected to retail). Company sites opened: Echigo Kotsu (news read: data leak Oct 2026),
+  Kyushu Sanko (H.I.S. parent per 2012 history entry; Roasso Kumamoto uniform partner 2026/27), Marutomo (consolidated JPY 24.4bn FY3/2026,
+  459 staff, 7 plants: verified), Toa Pharmaceutical, Kaneryo Kaiso, Sadenko (451 staff). Parent on master / delivered, kept and marked:
+  Minaminippon Shipbuilding (Imabari, master). NS Advantech is NOT on Nippon Seiki's group list (owner unknown).
+- China 22. Figures confirmed on the CNPP reproductions of provincial ACFIC private-enterprise rankings (Jiangxi, Henan, Xi'an, Guangdong,
+  Yichun, Shanghai, Guangxi, Wuhan, Anhui services, Sichuan) and the Hainan Enterprise Confederation Top 100. Only the ranking was opened:
+  conf low, signals_checked no. Hainan Nongken commercial logistics: Hainan list includes SOEs; state ownership is an inference.
+  Guangdong Xinhuayue is a 股份公司 (listing not checked). Older figures: Nanshi and Hubei Changjiang Electric (2023).
+- Australia 14. ATO 2024-25 total income (kind reported) plus ABR entity record for each. Business identified on a page for Steel Builder
+  (250+ AU / 1,500+ global staff), Siltech PMR, Athena (Athena Home Loans; AUD 200m equity per Broker Daily May 2021: Route A funding),
+  Westpork (~50% of WA pork, 20,000 sows), MGM Bulk, Polyaire (South Sydney Rabbitohs partner), E&S Trading (family, 11 sites), GEG
+  (Grosvenor Engineering; master's "Grosvenor Group" is the real-estate group), Northpoint Toyota (Ducala; 300+ staff), WASA
+  (Precision Castparts per footer; PCC already delivered: kept and marked), Aurora Dairies, Direct Couriers. Ron Finemore Transport and
+  Surdex Steel: no page (site DNS failure / 503); kept on ATO + ABR, business from name, conf low.
+
+WATCH (7, Australia): AMG Headquarters Twelve (= Sydney BMW single dealership, owner unknown), Strategic Gas Market Trading, Black Rhino
+Group, PWTK Holdings, Ilwella, Two Choose Two Capital, Enbeear: verified ATO income but operating business not identified (several look
+like holding vehicles).
+
+DUPS (14): Sendai Mitsukoshi (single store, listed Isetan Mitsukoshi); Sony Storage Media (Sony manufacturing base); Yamagata Koku Denshi
+(JAE production subsidiary); Tohoku Pioneer (absorbed by Pioneer 1 Oct 2026); Shagang Anyang Yongxing (Shagang delivered b01); Wudeli
+Xinxiang Flour (Wudeli on master); Guangxi Huayou New Material (wholly owned by SSE-listed Huayou Cobalt); Haikou Meilan airport company
+(airport trades as HKEX 00357; state); Abnormal Security (= Abnormal AI, master); Maughan Thiem (delivered b03); Mossop Group (delivered
+b03); Midfield Trading (probable Midfield Group, delivered b02; SA address differs: link not confirmed); New Centenary (Autosports Group,
+ASX); Dorrien Estate Winery (Endeavour Group, ASX).
+
+no page (written from the lead's registry figure, business unconfirmed): Ron Finemore Transport, Surdex Steel (MAIN, conf low); the 7 WATCH rows.
+Refused / unavailable: finemores.com.au (DNS EAI_AGAIN x2), surdex.com.au 503, ichiyamamart.com 503, isaac-net.co.jp 503, blackrhinogroup.com.au 503;
+not resolving: chuetsu-tsuun.co.jp, ns-advantech.co.jp, tohoku-pioneer.co.jp, cfd.citizen.co.jp, yamadari.co.jp, super-kid.co.jp, grosvenoreng.com.au,
+mclarensydney.com.au, ilwella.com.au, aurorafarms.com.au; echigo-kotsu.co.jp/company 404; athena.com.au/about-us 410; sydneybmw.com.au empty.
+Domains for most Japanese and Chinese companies were guessed; Chinese company sites were not tried (earlier runs found them mostly unreachable).
+Open points: Kyushu Sanko current owner (H.I.S.?); Echigo Kotsu listing/owner; Sadenko link to Kyushu Electric; Steel Builder's foreign parent;
+Athena rounds after 2021; owner of Sydney BMW entity; business of the 7 WATCH entities; listing of Guangdong Xinhuayue.
+WebSearch used: 5 of 6 (Tohoku Pioneer parent, Athena funding, Autosports/Sydney dealerships, Meilan airport, Guangxi Huayou).
