@@ -1,0 +1,31 @@
+t20_food_brands - batch 3, sector mode (packaged food, confectionery, snacks, soft drinks, water, coffee/tea, pet food, bakery)
+Run 27-29 Nov 2026 (interrupted by a usage limit and resumed). Independent web research. WebSearch used: 1 of limit.
+
+COUNTS
+MAIN 40, WATCH 3 (Community Coffee, Midwestern Pet Foods, Löfbergs), DISC 184 lines, DUPS 119 lines.
+Names run through check.py (name, name|website, name without legal suffix via t20_chk.py): about 330
+(100 Candy Industry Top 100, 79 Colombia Supersociedades rows, ~150 others). Approx: IN MASTER/ALREADY DELIVERED/F1/POSSIBLE-same ~120; NEW ~200.
+
+SOURCES (names yielded)
+- Candy Industry Global Top 100 2026, snackandbakery.com/candy-industry/2026/global-top-100-candy-companies: 100 (all in DISC; revenue figure = Route A basis for most confectionery MAIN records).
+- Supersociedades 1000 largest 2024 (Valora Analitik xlsx): 79 food/drink rows (Colombia) in DISC; Casa Luker, Harinera del Valle, Levapan already MAIN in k28, not repeated.
+- Company sites, reports: Europastry Annual Report 2025 (PDF), Pfanner Geschäftsbericht 2025 (PDF), Riegelein facts page, ICAM economics/news, Tohato/Kabaya/UHA company profiles, Mattoni 1873, Kotányi, CBC, Fini, Sunshine Mills, Herr's, Georgia Nut, Frankford, Spangler, PIM, Baronie, Millano, Bifa, Community Coffee, Midwestern, Löfbergs, Novamex/Jarritos.
+- elEconomista company page: AMC Natural Drinks (EUR 535.8m 2024).
+- Pool of earlier DISC files (all batches) scanned for Food & Beverage NEW names: 860 not-researched names exist there; not re-written.
+
+QUALITY FLAGS (read before using)
+- Many confectionery records rest on the Candy Industry revenue figure (year not stated) and have signals_checked "no".
+- Ownership not stated on any page opened ("requires verification"): Europastry, AMC Natural Drinks, Kabaya (left Nihon Kabaya Ohayo Holdings 2024), UHA Mikakuto, Mattoni 1873, Novamex, Vidal, Valor, Elah-Dufour, American Licorice, PIM Brands, Baronie, Canel's, Dulces de la Rosa, Amos Food, Elvan. Conf low/medium accordingly.
+- CBC: Signal dates not shown on its news page. Another researcher (t47) has "The Central America Bottling Corporation" in WATCH; mine is MAIN Route C - merge.
+- Novamex = maker of Jarritos; r23 queue has "Jarritos" in WATCH - merge.
+- CBL Group (Ceylon Biscuits) researched but withdrawn: k20 already has Ceylon Biscuits Limited in MAIN.
+- Toms Group (Denmark): check.py IN MASTER as "TOMS" (looks like the US shoe brand); left out, flagged in DUPS.
+- Shearer's Foods: Route C indicators (12 plants, ~4,400 staff) but owner not stated; DISC only.
+- Dilmah: left out, parent Ceylon Tea Services appears to be a listed PLC structure (not confirmed).
+- Russian names on Candy list (United Confectionery Manufacturers, Slavyanka, Hlebprom) excluded. Roshen not researched (compliance screening needed).
+- COP converted at 0.000245 (rate not in brief table).
+
+COVERAGE
+Covered: confectionery worldwide (Candy Top 100 in full), European family snacks/bakery/juice/water/spices, US private candy/snacks/pet food, Japan confectionery, Colombia food list, Central America bottling, Mexico candy.
+Thin or not reached: Middle East (Masafi, Al Rabie, Aujan pages gave no figures; Aujan in t47), Africa (Promasidor, Kevian, Rite Foods, Twizza: sites unreachable/blocked from this session), India/Bangladesh (Wagh Bakri, Akij unreachable; PRAN-RFL in r16, Balaji/Patanjali/MDH in k19/k20), China (Ganten blocked 445, Baixiang 403), SE Asia (Sinar Sosro unreachable, Khong Guan no figures), Brazil, Eastern Europe beyond Mattoni/Millano. Pet food Europe (Affinity, United Petfood, Saturn, Monge) not finished: no figures on pages opened. Food Engineering Top 100, Beverage Digest and Wikipedia lists not used (Wikipedia rate-limited; several articles returned 404).
+Unresearched NEW DISC names: most of the 79 Colombian rows (e.g. Productos Ramo - site blocked, Trululu, Super de Alimentos, Aldor, Torrecafé Águila Roja), Candy list names below USD 150m (Route B needs support), Neuhaus (in r31 queue), Hotel Chocolat (ownership page 404), Pokka Sapporo (revenue not on page).
