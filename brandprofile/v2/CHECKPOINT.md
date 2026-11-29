@@ -16,7 +16,29 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 20:06 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:03 UTC, one .xls card:
+**STATE AT 29 Nov 2026 20:26 UTC (newest; the paragraphs below are kept for the history).** Nothing sent since 20:05. A test
+build stands at about 9,770 qualified and 2,680 to verify. Done since 20:06: (a) z04 applied: `batches/b03/ver_z04.jsonl` (28
+patches), 8 names into `manual_dups.json`, Emerging Travel Group / Sinai Cement Company / Dreamport into `hold_extra.txt`, and
+SPI Group (Stoli Group) and Tequila Patron held too (w22, h98). (b) Two build rules in `build.apply_patch`: a ver record marked
+`listed` comes off unless its note says "own shares do not trade"; a ver record whose note recommends removal, or (verified
+nothing) calls the database figure implausible / clearly wrong / not credible / fictional, comes off (43 records). (c)
+`tools/qh.py 148 30` queued 2,143 names in h148-h174 (next free h number: 175). (d) Six follow-up sweeps added to tasks.md with
+prompts: y14_europe_funding_rankings, k21b_registries_europe_west, k21c_registries_nordics, k27b_registries_india_korea,
+y07c_sponsors_federations (all five launched), y15_us_private_revenue_lists (waiting). (e) `tools/newpairs.py` run at 20:25: 142
+master pairs (pairs_new.txt -> d12_dedupe_master6 -> dec_master_7.jsonl) and 131 within pairs (within_07 -> d13_dedupe_within_g ->
+dec_within_07.jsonl); both keys are at the head of pending.txt. WHEN BOTH ARE BACK: `dedupe_apply.py b03`, build with --hold,
+tier_sort, vcons, to_xls, cmp_xls, send, list page, coverage, commit. Tell the user: Cesar Iglesias and the 43 implausible
+database rows are gone from Verification Required; the z04 removals; the names held. Next check-in 21:03 UTC
+(trig_01UdDucVj9rpHFh1vyAqnVSH). The snap.py task ends about 20:41 UTC: restart it. CAUTION: `nx.sh` pops a key every time it is
+called, also when used only to write a note: launch every key it prints, or put the key back at the head of pending.txt.
+STILL OPEN FOR A z05 FACT CHECK: Kelvion (SLB), Turkish Cargo, Polpaico, PRefChem, Vetco Gray, Optimum Healthcare IT, Boyd Watterson
+AUM, Arabi Company, IQ-EQ, Kampf / LAMILUX / Salcomp, Sungard / 11:11 Systems, SanCor Salud, Elektromreza Srbije, INKA / Pindad alias,
+21 k25 rows that look listed, Deep Sea Management, EEX (Deutsche Boerse), Energypac (Dhaka listing), Darwish Interserve, KoRo, KRI KRI
+listing, ICONIQ AUM, Herbion (Russian link), Slutsk (Belarus, state-owned, sells to Russia), Neoenergia, OneLogix, Granngarden /
+Lindcorp / Connect Bus, Vista Alegre (research as non-public once the delisting is confirmed), EVERSANA re-check. USER DECISION
+PUT TO THE USER AT 20:17: RedBird Capital (holds a stake in the Alpine F1 team; left out).
+
+**STATE AT 29 Nov 2026 20:06 UTC.** SENT at 20:03 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 9,314 qualified (High 10, Medium 756, Watchlist 6,225, Low 2,323; Tier 1 174,
 Tier 2 599, Tier 3 2,056, Tier 4 3,479, Tier 5 925, no tier 2,081) and 2,560 on Verification Required; list page version 7.
 SENT at 20:05 UTC, second card: `reports/F1-Research-Coverage-and-Register.xlsx` (counted 3 minutes later, so it says 9,358
