@@ -1,0 +1,39 @@
+h130_queue NOTES (29 Nov 2026). INPUT in_h130.jsonl: 60 lines, all handled.
+
+RESEARCHED
+MAIN 21: Garanti BBVA Kirala (ex Filo), Tekfen Insaat (Tekfen Construction), Seval Kablo, Aras EDAS, ISTAC, Metro Istanbul,
+Autorola Group (recorded under the group: the input "Autorola Motorlu Araclar ..." is its Turkish subsidiary; national entity = one prospect;
+qualifying figure is the Turkish subsidiary's Fortune Turkiye net sales), Sichuan Gaojin (Goldkinn Foods), Haoyisheng (Good Doctor Group), Quanyou,
+Zhejiang Cathaya International, Fujian Fenan, XW Bank (Sichuan Xinwang Bank), Phone World, Liansheng Paper (Longhai), Guizhou Heli Supermarket,
+Harbin Zhongyang Hong, IPZS, IREL, Indonesia Re (Route A on documented state backing, no figure), INVAP (Route C).
+WATCH 19: 8 Chinese ranking names with no company page (Jining Jiulong, Fujian Minyi, Fujian Rongqi, Qinshi, Xiamen Jianpan, Jiangxi Jiarun,
+Guixi Xinhaotai, Haite Group), Treccani (EUR 26m 2017; CDP only 7.4%), ICSC (Credito Sportivo), TH Resorts (Hotelturist), Hotel Bellevue Palace,
+Hotel Indonesia Natour, idD Portugal Defence, INCM, IIFCL, INDUMIL, INTERCARGO, Iraqi Telecommunications and Post Company.
+
+LEFT OUT (DUPS 20)
+Already delivered (b03): Yunus Market, Tarim Kredi Tedarik, Assemcorp, Koyuncu Elektronik, Tan Oto. In master: Merinos, CMS Jant, Bellona,
+Hongxing Erke (Fujian Hongxingerke), Peak (Fujian Pike Group = Peak Sport Products).
+Part of another company: Celikler Seyitomer (plant of delivered Celikler Holding), Sichuan SF Express (SF Group, listed/delivered),
+Inner Mongolia Zhonghuan Crystal (TCL Zhonghuan plant, listed), Hohhot Xuyang Zhongran (China Risun Group, HKEX 1907).
+Listed: Noksel Celik Boru (BIST; IPO prospectus on its IR page).
+Not a commercial prospect: HCWW Egypt, Investissement Quebec, Invitalia, Israel Airports Authority, Israel Port Authority.
+
+NO PAGE (WATCH with the lead's figure marked unverified)
+Jining Jiulong, Fujian Minyi Construction, Fujian Rongqi Construction, Qinshi Group, Xiamen Jianpan, Jiangxi Jiarun, Guixi Xinhaotai, Haite Group
+(ranking page opened and states the figure, but no company page, registry or press page found to confirm ownership/listing/business);
+Hotel Indonesia Natour (site down), idD Portugal Defence (site down), INTERCARGO (script-only site), Iraqi Telecom (site refused).
+
+SOURCES AND ACCESS
+Ranking pages opened: cnpp.cn reproductions of Fujian ACFIC 2026 top 100 (3575608), Sichuan ACFIC 2026 top 100 (3575304), Zheshang 2026 top 500 (3571793),
+Inner Mongolia 2026 top 100 (3571367), CCFA 2026 China Chain Top 100 (3558122); Fortune Turkiye 500 2025 company pages (index.php?p=334802&fcode=...).
+Refused / not used: autorola.com.tr (403 to WebFetch: final, not retried); itpc.gov.iq (Cloudflare 403); jiulonggroup.com and hrbzyh.com (bot challenges,
+and not confirmed to be the companies); baike.baidu.com returned no content. Did not respond: noksel.com.tr, arasedas.com, tekfen.com.tr,
+metro.istanbul, idd.pt, israports.co.il, hotelindonesianatour.com, celikler sites. Wikipedia returned 429 several times (used sparingly).
+WebSearch used 6 of 6 (Phone World, XW Bank, Haite, Liansheng, Zhongyang Hong, Guizhou Heli).
+Caution: the WebFetch summariser misread "年销售额近100亿" on cathaya.cn as RMB 100bn; raw text checked: nearly RMB 10bn.
+
+OPEN POINTS
+Owners not confirmed for Seval Kablo, Aras EDAS, Gaojin, Haoyisheng, Quanyou, Cathaya (page says diversified ownership; input hint state-owned),
+Fenan, Heli, Autorola Group. Treccani's input framing as a CDP company is wrong (7.4% minority). The input website for Istituto per il Credito
+Sportivo (icsc.it) is a different body; correct site creditosportivo.it. Indonesia Re's financial report is an image PDF: no figure extracted.
+News pages read (signals_checked yes) for 10 of 21 MAIN records.

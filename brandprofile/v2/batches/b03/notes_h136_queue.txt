@@ -1,0 +1,33 @@
+h136_queue (queue researcher), 29 Nov 2026. INPUT in_h136.jsonl: 60 lines, all processed.
+Result: MAIN 28, WATCH 15, DUPS 17 (60 total, one line per input company).
+
+check.py: every name run with website (where given), without, without legal suffix, and in an English or short form, plus parent names.
+ Hits: Alp Havacilik (delivered b03), Elba Basincli Dokum (delivered b03), Marks & Spencer (F1 partner, Williams), PKP Intercity (delivered b03; parent PKP S.A. kept in MAIN and flagged),
+ Fufeng Group / LB Group / Fosun (listed), Public Warehouse Organization -> 'Public' (Aston Martin partner; a different company).
+
+MAIN (28)
+ Route A revenue, verified: PKP S.A. (PLN 11.7bn 2024, KRS via pl.wikipedia), POST Luxembourg (EUR 985m 2025, EBITDA EUR 159m, annual report page), Poșta Română (EUR 360m, company report Jan 2025).
+ Route A state backing: Polski Fundusz Rozwoju (revenue only USD 108M; outstanding whether a state development fund is a prospect).
+ Route C: Pošta Srbije (14,000+ staff, 1,550+ post offices).
+ Route A revenue, estimate (ranking): Turkey (Fortune Türkiye 500 / CRIF) Aksu Grup (Aksu Piliç), KTM Kimyevi Maddeler, Acran Boğaziçi Kimya, SAR Elektronik;
+  Brazil (IRTT TOP 300 via Diário do Comércio) Livraria Leitura, Super Maxi; China ACFIC provincial private top-100 lists (CNPP reproductions, rows re-read) 14 companies; CCFA supermarket top 100: Taoxiaopang, Huishang Hongfu, Linni.
+ The Chinese records are thin: no company page opened for any of them (Baidu Baike refused, qcc.com bot check); owner, parent listing and business model unconfirmed, conf low. Qiyang (Chengdu) Investment Management may be a holding vehicle.
+ The Fortune Türkiye 500 page opened but its rows below the top ranks load dynamically, so Turkish figures were not re-read (kind estimated), as in earlier queue runs.
+
+WATCH (15)
+ No figure on a page: PWPW, Polski Rejestr Statków, Naftoport (one indicator only), Posta Shqiptare, Port of Varna, İzmir Alsancak Limanı (TVF set up a new port company in 2026).
+ Below thresholds: QV (NZD 44.1m revenue).
+ no page (lead figure kept, unverified): Platform Turizm (platformturizm.com.tr did not resolve), Ahmet Ak Gıda (no site found), Kayatur Filo Kiralama (empty site), İstanbul Şehir Hatları (sehirhatlari.istanbul 403 bot challenge: refused, not retried),
+  Sadık Otomotiv Akaryakıt (sadikotomotiv.com.tr is a Ford parts dealer in Balıkesir, identity not confirmed), Okyanus Enerji Üretim İnşaat (okyanusenerji.com.tr is a port haulage firm, probably not the ranked company),
+  Empresa Eléctrica Quito (site 503), Public Warehouse Organization Thailand (PHP error page).
+
+DUPS (17)
+ delivered: Alp Havacılık, Elba Basınçlı Döküm. listed: Aycan Entegre Gıda (IPO prospectus on its site), Akhan Un (CMB-approved prospectus and post-IPO reports).
+ brand is F1 partner: Marka Mağazacılık (operates marksandspencer.com.tr). listed / holding: Sichuan Tuopai Shede Group (parent of Shede Spirits 600702.SH, Fosun-controlled since 2020).
+ not a separate company: Longbai Sichuan Mining (LB Group), Inner Mongolia Fufeng Biotech (Fufeng Group), Yihai Kerry Guanghan plant, Sichuan Tianhua Shidai Lithium (Tianhua New Energy group), Yunnan Fangda Vanadium-Titanium (Fangda group, being injected into listed Fangda Special Steel).
+ in liquidation: Polska Agencja Rozwoju Turystyki (since 2014). not a commercial prospect: Radio France, Radio New Zealand, Radio Television of Serbia, Polskie Radio, Qazaqstan RTRK.
+
+Refused sites (final, not worked around): pfr.pl (403), prs.pl (Cloudflare 403 after the home page), rejestr.io (bot challenge), sehirhatlari.istanbul (bot challenge), leitura.com.br (403), baike.baidu.com (security check), qcc.com (JS challenge). pl.wikipedia returned 429 after several reads.
+WebSearch used: 3 of 6 (PWPW revenue: nothing; Tianhua Shidai owner; Fangda Fantai owner).
+News pages read (signals_checked yes): PKP, POST Luxembourg, Poșta Română, Aksu Grup, Livraria Leitura (ranking article), İzmir port (TVF portfolio). Not read for the rest.
+Not researched: none.
