@@ -1,0 +1,27 @@
+h159_queue NOTES (29 Nov 2026). INPUT in_h159.jsonl: 80 lines, all handled.
+MAIN 29 | WATCH 26 | DUPS 25. WebSearch used: 6 of 6.
+
+check.py run on every input name, on Chinese and English forms and on trading names found (CoinSpot, Scenic, Pirtek, Hyne, Nova Systems, Alspec, Bertocchi, CHC, Freightways, Tencent Music, Sunwave, Tian Lun Gas, Sumitomo Forestry ...).
+
+Researched, MAIN (29):
+ Japan: Rubycon, Memolead, Muramoto Construction, KAKUTO (角藤), TOKIN (Yageo/KEMET subsidiary), Elena (Sasebo supermarket), Niigata Unyu, CP Kasei, Japan Farm (Mitsubishi Corp group), Miyachiku, Shikoku Gas, Fujisaki, Nakazawa Ujiie Yakugyo, Fuji Transport, Tokyo Roki.
+ Australia (entities identified from ABR business names): CoinSpot (= Casey Block Services Pty Ltd), Hyne Group (= Mayflower Enterprises), Nova Systems (= Nova Aerospace), Heat and Control (US group; AU subsidiary figure), Strandbags, Henley Homes (Sumitomo Forestry group; parent listed, kept and marked), Cater Care, Servco Pacific (Hawaii; AU dealership figure), Fitzroy Australia Resources (Argo Queensland 70%, Nov 2025), Oriental Merchant, B&E Foods (NOT Bertocchi), Mesh & Bar.
+ China: Brunp Recycling (parent not stated on site; tied to CATL - verify), Henan Mine Crane (sells into Russia: compliance check).
+ Low-confidence MAIN (own site refused/503/unresolved, figure from coki only, ownership unverified): CP Kasei (403), Miyachiku (503), Shikoku Gas (503), Fujisaki (503), Nakazawa Ujiie, Fuji Transport, Tokyo Roki (domain not found; input hint 'Toyota Boshoku' NOT confirmed), Mesh & Bar (no site; facts from search summary).
+ Most Japanese and Australian MAIN records are domestic B2B or regional retail firms: fit rated low.
+
+Left out, DUPS (25):
+ F1 partner / partner group: Cognition AI (Aston Martin); Kugou (Tencent Music Entertainment, ownership not confirmed on a page).
+ Master / already delivered: Wanxiang Resources (Wanxiang Group on master); Scenic (Ash 302 Pty Ltd trades as Australian Scenic Holdings); Pirtek (Birubi Point Pty Ltd renamed Pirtek Corporation); A S P Aluminium (probably Alspec - NOT confirmed, re-check).
+ Listed: Yamashita Ika Kikai (TSE 9265 holding), Pagoda/百果园 (IR section; exchange not shown on page), Henan Tianlun (operating business = Tian Lun Gas HKEX 01600), Juwang (subsidiary of listed Sunwave).
+ Not a separate company: ENEOS Wakayama refinery, Toyota Boshoku Tohoku, Koito Kyushu, Oita Canon Materials, Ricoh Industry, Tohoku Hatsuden Kogyo, Nippon White Farm (Nippon Ham group, not Nissui as the input hinted), Tower Partners Semiconductor (inside Tower Semiconductor), Gunma Toyota (Toyota dealer), FinDreams Battery Changsha (BYD), Tianneng Henan, Guangxi Zhongwei (CNGR), Yongxing Guiyan (Sino-Platinum), Yarra Journey Makers (Transdev/John Holland tram franchise JV), Info Management Services (now Freightways Express Australia).
+
+WATCH (26):
+ JA Kochi: figure is produce handled for members, not revenue.
+ no page (identity/owner not established; lead figure kept, marked unverified):
+  Australia: Grosnecca Agriculture Holdings, Agtrade International, Mulawa Holdings, Kin Power Group, Dengkol, Australia Ocean Logistics (ABR shows no business name for any), Q. Automotive Group, Australian Motor Group (amg.com.au is Australian Meat Group, different), Lloyd Helicopter Services (owner unknown; if CHC it is a duplicate), Outdoor Supacentre (site 503).
+  China (provincial private-enterprise rankings opened and figures confirmed; no company page found): Henan Lantian Group, Huabang Holding, Jiangxi Aoxing Technology, Shanghai Xiangyuanyuan Information Consulting, Yingtan Dingchen, Shanghai Pudong Wire & Cable, Jiangxi Jinhui Lithium, Guangxi Guixin Steel, Hainan Jinhai Pulp & Paper (APP site 503), Inner Mongolia Dongyuan, Shanghai Mianlian E-commerce, Shenzhen Guofu Gold, Xi'an Huoda Network, Henan Wanda Aluminium, Anhui Weida Construction.
+  Note: the Shanghai rank numbers in the input (87, 89, 91) refer to the 长三角民营服务业企业100强 sub-list, not the general list.
+
+Sites refused or not reachable: cpkasei.co.jp 403; compalyze.co.jp 403; fujisaki.co.jp, shikoku-gas.co.jp, miyachiku.jp, nwf.co.jp, job.mynavi.jp, outdoorsupacentre.com.au, app.com.cn, casa.gov.au 503; kugou.com 'Access Deny'; DNS not resolved: tokyo-roki.co.jp, tokyoroki.co.jp, shikokugas.co.jp, nakazawa-ujiie.co.jp, fuji-transport.co.jp, tpsemico.com, fitzroyaustralia.com(.au), meshandbar.com.au, lantiangas.com, huabangholding.com, guofugold.com; huoda56.com 400. baike.baidu.com returned no content.
+Not researched: none.

@@ -1,0 +1,38 @@
+h118_queue notes (29 Nov 2026). Input: in_h118.jsonl, 80 lines. All 80 accounted for: MAIN 56, WATCH 5, DUPS 19.
+check.py run on every name with and without website, plus suffix-free / English / parent forms (Tosyalı, Aman, Abastible, Copec, Kazancı, NTT DATA, Döhler, TeamLease, General Catalyst, KLJ).
+WebSearch used: 5 of 6 (TeamLease Digital parent; Charleroi shareholders; PTP DIS owner; Mengjinyuan listing; Taisheng listing).
+
+RESEARCHED - MAIN (56)
+- AUM managers (10), each AUM confirmed on the adviser's SEC Form ADV Part 1A PDF (reports.adviserinfo.sec.gov): Torchlight, Linonia, GC Wealth (General Catalyst unit), Sabal, Saluda Grade, Millstreet, Prospect Ridge, Fairmount, Trium, Chenavari. All just above USD 5B; fit low.
+- India: KLJ Group (one record for K.L.J. Polymers / KLJ Organic / KLJ Petroplast / KLJ Plasticizers; Crisil combines them; group ~Rs 10,000 crore FY25); Pipeline Infrastructure Ltd (Brookfield-sponsored trust; FY26 revenue Rs 3,817 crore from company results PDF; loss-making); Aravali Power (NTPC/HPGCL/IPGCL JV; figures unverified, ICRA 404); BVFCL, Bridge and Roof, BECIL (state CPSEs, Route A state backing).
+- State-owned elsewhere: BKI Indonesia, Boreal Kasvinjalostus (Finnish state 65%; scale unknown), Brussels South Charleroi Airport (public 51.68%, SAVE 48.32%; 10.5M passengers 2024).
+- Romania (topfirme filed-accounts directory, 2024): Farmacia Tei (RON 1.41bn), Romstal Imex (RON 1.14bn), Electrogrup (RON 1.05bn), Punctual Comimpex (RON 1.22bn, tobacco). Note: the lead's EUR figures did not match the RON on the page; I used the page RON at EUR 1 = RON 4.97 (assumed, rate not in the brief).
+- Serbia (Biznis.rs top-99, 2024): PTP DIS (now 100% owned by Aman d.o.o., April 2026), Star Import, Štampa Sistem.
+- Colombia (Supersociedades open data, FY2025): Detergentes Ltda, Dislicores, Colgas (51% Abastible since 2011).
+- Brazil (ABRAS 2026 PDF): Irmãos Lopes, Formosa, Cometa, Jacomar, Lopes, Ítalo, R.M.C.; DMA Distribuidora (Epa, Mineirão; BRL 8.9bn, Diário do Comércio).
+- Turkey (TİM top-1000 exporters 2025 PDF): Re-ma Metal Tekstil, Akınal Sentetik, Noordzee, Vatan Kablo, Cemre Shipyard; Gold Harvest (İSO figure from the lead, not reopened).
+- China (ACFIC top-500 / Inner Mongolia top-100 / CADA dealer TOP100, all as reproduced by cnpp.cn): Fujian Yikun, Suzhou Jiangnan Chemical Fibre, Jiangxi Hefeng, Zhejiang Libo, Inner Mongolia Yidong, Shanxi Gengyang, Baotou Huading Copper, Taisheng Technology; dealers Shanghai Puzhibao, Jiangsu Weijie, Chengdu Xingang, Shandong Guangwei. Only the ranking page was opened for these: ownership, listing status and news were not checked. Yidong and Taisheng are joint-stock companies, so their listing status especially needs checking.
+- US: Burke Construction Group (ENR Top 400 row confirmed; no company site found).
+
+WATCH (5): Braithwaite & Company (site empty), Broadband Infrastructure Company (403), Unicom Holding (2024 standalone RON 474M, about USD 105M; the lead's EUR 238M was not confirmed), Taha Pazarlama ve Mağazacılık (identity unknown; taha.com.tr is a different company), Valjaonica bakra Sevojno (listing status unconfirmed).
+
+LEFT OUT - DUPS (19)
+- Already delivered b03: Odeon Turizm, Kayseri Elektrik, Onsa Rafineri, Altınbaş Kıymetli Madenler, Aksa Elektrik Satış.
+- On the master: Döhler Gıda (Döhler); Tosçelik Spiral Boru (Tosyalı group, Tosyalı Demir Çelik on master); NTT GDC India (NTT DATA).
+- Listed: Mengjinyuan Gold & Jewelry (HKEX 2585).
+- Not a separate company: TeamLease Digital (listed TeamLease Services), Performance Chemiserve (Deepak Fertilisers captive plant), Bunge India (Bunge Global), Inner Mongolia Baofeng Coal-based New Materials (Baofeng Energy plant entity).
+- Same prospect as KLJ Group: KLJ Organic, KLJ Petroplast, KLJ Plasticizers.
+- Insolvency: Getica 95 Com (insolvency opened 21.10.2026).
+- Not a commercial prospect: BHAVINI (state reactor developer), BPF (Portuguese national promotional bank).
+
+LEAD ERRORS FOUND
+- The lead figures for TeamLease Digital (Rs 11,156 crore), Performance Chemiserve (Rs 10,274 crore) and the four KLJ entities are group or parent totals, not the entity's own figure.
+- The Romanian EUR conversions in the leads are inconsistent with the RON on the page. Unicom Holding was overstated about 2.3 times.
+
+NO PAGE / SITES REFUSED (public sources used instead, nothing worked around)
+- Refused 403: torchlight.com, chenavari.com, romstal.ro, teamlease.com, bbi.co.za, epa.com.br. 530: sabalinvestmentholdings.com.
+- Unreachable (502 / connection reset / certificate mismatch): bhavini.nic.in, punctual.ro, valjaonica.com, ptpdis.rs, starimport.rs, stampasistem.rs, detergentes.com.co, re-ma.com.tr, akinal.com.tr, vatankablo.com, italosupermercados.com.br, supermercadosrmc.com.br, cometasupermercados.com.br, dmadistribuidora.com.br.
+- Not readable: the ICRA rationale pages load their body through an internal call, so they were not used. brussels-charleroi-airport.com is in simplified security mode and its annual report PDF was not served.
+- No own site found: Burke Construction, Irmãos Lopes, Star Import, Štampa Sistem, the 12 Chinese companies (not attempted beyond the ranking pages).
+
+SIGNALS: news page read (signals_checked yes) for 11 MAIN records. The rest are "no", mostly because no site opened or the site has no news page.

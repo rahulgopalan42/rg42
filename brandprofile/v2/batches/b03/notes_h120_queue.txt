@@ -1,0 +1,64 @@
+h120_queue - queue researcher, 29 Nov 2026. INPUT in_h120.jsonl: 68 lines, all handled.
+
+RESULT: MAIN 46 (Route A 43, B 2: Cinia, Millenium Pro Design; C 1: Central Warehousing Corporation), WATCH 13, DUPS 9.
+signals_checked "yes" on 13 MAIN records; the rest "no" (company site unreachable or no news page).
+
+check.py was run on every name with and without its website, and on short / English / trading names (Lynk & Co, Svenska Spel,
+Cassa Depositi e Prestiti, PetroSA, Ocensa, KoçZer parent, Higa Atacado, etc.).
+
+LEFT OUT (DUPS 9)
+- Duplicates: Köksan Pet Ve Plastik Ambalaj (IN MASTER as Köksan); MADECENTRO S.A.S. (ALREADY DELIVERED b03 as MADECENTRO COLOMBIA,
+  same NIT 811028650 in datos.gov.co); Multinet Kurumsal Hizmetler (ALREADY DELIVERED as Multinet Up, same company per multinet.com.tr);
+  Ipek Agro Gida (ALREADY DELIVERED as İpek Agro).
+- Listed: Tts (Transport Trade Services) - Bucharest Stock Exchange, ticker TTS (bvb.ro).
+- Not a separate company: Sichuan Lingkeqichezhizao (Lynk & Co manufacturing entity; Lynk & Co IN MASTER); CEF (Pty) Ltd (state energy
+  holding; operating subsidiary PetroSA already delivered).
+- Closed: Casino Cosmopol (site redirects to Svenska Spel 'permanently closed' notice).
+- Not a commercial prospect: Civipol (Interior Ministry cooperation operator, donor-funded projects).
+
+WATCH 13 and why
+- No route shown / weak: Alphapoint (one-employee adviser, AUM mostly non-discretionary; aggregator data only); Central Electronics
+  (INR 639 crore from a Wikipedia infobox, Route B band, no support on a page); Central Cottage Industries (small, no figure); Casa de
+  Moneda de Chile (no figure); Cinecittà Luce (no figure, owner unconfirmed); Plantagro-com (FY2023 USD 197M but FY2024 USD 85M and a
+  loss; sector corrected to Agriculture - CAEN 0111); SSL Lukavac (BAM 404m but identity/owner unconfirmed, probably a single plant);
+  Oleoducto de Colombia (probably a single-asset pipeline vehicle in the Ecopetrol group); Zhongjia Automobile Manufacturing (ACFIC
+  revenue confirmed as 中嘉汽车制造（成都）, probably the Volvo/Geely Chengdu plant - unconfirmed).
+- No page (lead figure unverified): Wainwright Investment Counsel (503 both hosts); Cement Corporation of India (503 / 403 / wiki 404);
+  Bilkom Bilişim Hizmetleri (503 both hosts); Casino d'Aix-les-Bains (host did not resolve).
+
+SOURCES USED
+- ACFIC 2026 China Manufacturing Private Enterprise Top 500 (cnpp.cn/focus/3572584.html, released 2 Oct 2026 per page): ranks 435-452
+  read; 11 rows confirmed. The page does not name the revenue year. 有限公司 entities cannot themselves be exchange-listed; listed
+  subsidiaries were not checked.
+- CADA 2026 dealer TOP100 (cnpp.cn/focus/3555339.html) and CCFA 2026 chain Top100 (cnpp.cn/focus/3558122.html): rows confirmed.
+- ABRAS 2026 ranking PDF (superhiper.abras.com.br/pdf/325.pdf): too large for WebFetch; streamed with curl into pdftotext in memory
+  (not saved); all 8 Brazilian rows confirmed with stores, sales area and staff.
+- topfirme.com filed-accounts pages for the 7 Romanian companies. NOTE: the lead's "2024" figures were the 2023 turnover for TTS,
+  Millenium Pro Design and Plantagro-com; 2024 turnover was lower (Millenium RON 574m, Plantagro RON 382m). RON converted at 4.97/EUR
+  x 1.10 (RON is not in the brief's fixed list).
+- biznis.rs top-99 BiH (FY2023) and Serbia (FY2024) rankings: rows confirmed. BAM at 1.95583/EUR.
+- datos.gov.co Supersociedades 10,000 largest (Socrata query): TPL Gas FY2025, ODC FY2024, Madecentro NIT.
+- SEC registered-adviser AUM (lead): not re-opened; used as the regulator figure. Own sites opened for the advisers.
+- Yingfa Ruineng: eastmoney article on its Hong Kong IPO refiling (Mar 2026) - prospectus revenue 2025 RMB 8.71bn vs ACFIC RMB 18.8bn:
+  big mismatch, flagged in outstanding. If the HK IPO completes it becomes listed.
+
+REFUSED / UNREACHABLE (recorded, not worked around)
+- 403: trimaisonline.com.br, sameday.ro, sisecam.com, maigoo.com, cciltd.in, gazeteoksijen.com.
+- 503: jcinvests.com, wainwrightinvestment.com (both), cementcorporation.co.in, cewacor.nic.in, celindia.co.in, cinecittaluce.it,
+  cinecitta.com, zcpipe.com, qunsheng.com, bilkom.com.tr (both).
+- Did not resolve: casino-aixlesbains.com, jugoimport.com, guangbo.com, higaatacado.com.br, supermercadodafamilia.com.br, ttsgroup.ro.
+- Baidu Baike returned an empty shell.
+
+NO PAGE (company's own page never opened; record rests on the ranking / registry row): 11 ACFIC Chinese manufacturers, 3 CADA dealers,
+2 CCFA chains (Quanfuyuan, Xinxing), 7 Brazilian grocers except Peruzzo, Tabac Xpress, Bio Eel, Delivery Solutions, Millenium Pro
+Design, Jugoimport-SDPR, TPL Gas (site opened, no owner). Ownership "requires verification" on these.
+
+OPEN POINTS
+- Delivery Solutions S.A. (Bucharest courier, 1,326 staff): possibly the Sameday courier of the eMAG group - unconfirmed.
+- Lecoo (来酷): described as a Lenovo offline brand (Lenovo is a current F1 partner) - stake unconfirmed; category conflict recorded.
+- Aikya: Pinnacle Investment Management Group affiliate (stake not stated; Pinnacle listing not checked on a page).
+- KoçZer (Zer Merkezi Hizmetler): subsidiary of listed Koç Holding; revenue likely includes pass-through purchasing.
+- Vintage Investment Partners: own site USD 4.8bn vs SEC regulatory AUM USD 5.53bn.
+- Jugoimport-SDPR: defence exporter; compliance check needed; state ownership not confirmed on a page.
+
+WebSearch used: 6 of 6 (Alphapoint, 中嘉汽车, 英发睿能, 中财管道, 来酷科技, KoçZer).
