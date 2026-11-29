@@ -16,7 +16,25 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 21:48 UTC (newest).** Nothing new sent since 21:40. Twenty running. Queued at 21:44-21:47: `verq.py 52 8`
+**STATE AT 29 Nov 2026 22:03 UTC (newest).** SENT at 21:58 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+12,099 qualified (High 10, Medium 799, Watchlist 7,729, Low 3,561; Tier 1 185, Tier 2 676, Tier 3 2,580, Tier 4 4,788, Tier 5
+1,672, no tier 2,198) and 2,744 on Verification Required; list page version 11. SENT at 22:01: the coverage workbook rebuilt
+(`reports/F1-Research-Coverage-and-Register.xlsx`; it counts 12,179 qualified, 2,749 to verify, register 113,537, not yet
+researched 85,011, sources 1,755, miss 41%). The build carries the reviews d18 (`dec_master_10.jsonl`) and d19
+(`dec_within_10.jsonl`); next reviewer names: d20 -> dec_master_11.jsonl, d21 -> within_11 / dec_within_11.jsonl (copy d18 / d19).
+New in this build: h131, h138-h147, h165, h167-h173, ver_w44, w46-w51, w53 and whatever else was finished by 21:55.
+RUNNING at 22:03 (twenty): h174-h179, w52, w54, w56-w59, z06, o01-o07. NEW at 21:57: `tools/ownq.py` + `tools/owner_prompt.txt`:
+an owner check of the 284 rows that are on the list on a ranking page alone (low confidence, no verified owner; China 213,
+Japan 71): o01-o02 are an evenly drawn sample of 80 (use them for the error rate to report), o03-o08 the rest; results
+`ver_oNN.jsonl` merge through `build.patches` (listed / not a separate company / closed come off, owners and parents are filled
+in). o08 is back (4 companies: 3 owners confirmed, none off). Remember the build's own rule: a record whose only sources are
+ranking pages shared by 15+ records is `_discovery_only` (a lead, on no tab: about 2,080 rows "Read off a ranking only: still to
+assess" in the register), so most Chinese ranking-only MAIN records the researchers report are NOT on the list. Corrected at
+21:53: `h166_queue.jsonl` (22 records had the RMB amount in words ten times too high; usd_m was right). After z06 and the owner
+checks are back: apply z06 like z05, then the next cycle (newpairs, d20/d21, build, send both workbooks). Pending after the
+running ones: r46-r67, g17-g24, clay_i13-i23 (41 keys); next free numbers h181, w60, o09. Check-in 22:27 UTC.
+
+**STATE AT 29 Nov 2026 21:48 UTC.** Nothing new sent since 21:40. Twenty running. Queued at 21:44-21:47: `verq.py 52 8`
 (w52-w59: the last 272 unverified-figure names; the verification queue is now EMPTY) and `qh.py 175 20` (h175-h180: 411 names with a
 threshold figure from the follow-up sweeps k21b, y07c, y15, k27b, y14; every one of those sweeps' notes was read for how it got
 its pages first). Next free numbers: h181, w60. `z06_final_checks` launched at 21:47 (33 questions: every flag since z05 and the

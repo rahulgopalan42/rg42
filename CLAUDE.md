@@ -128,7 +128,11 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 21:40 UTC, 11,877 qualified and 2,711 to verify; coverage workbook 21:14 (counted 21:12, says 11,189).
+  Latest interim files: 21:58 UTC, 12,099 qualified and 2,744 to verify; coverage workbook 22:01 (counted 22:00, says 12,179).
+  A record whose only sources are ranking pages shared by 15 or more records is a lead, not a list row (`build._discovery_only`:
+  about 2,080 "read off a ranking only"); the 284 ranking-only rows that ARE on the list (their page is shared by fewer) are
+  getting an owner check (`tools/ownq.py`, `tools/owner_prompt.txt`, `ver_oNN.jsonl`), because a researcher found three of six
+  such Chinese companies to be plants of listed groups.
   Build rules since 20:10: a company the verification look found listed, or far below the database figure, comes off.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
@@ -150,5 +154,6 @@ Standing points from it:
   Do not loosen the access rule yourself: at 21:35 UTC the session's permission check refused an edit that would have told researchers a
   page's own list feed is acceptable when nothing refused. The briefs keep the strict wording, a page's data feed stays off limits, and
   33 Korean rows that k27b read through a chamber board's list feed are set aside (`scratch_final/HELD_k27b_korcham_rows.jsonl`) until
-  the user decides. Whether such feeds may be read is the user's decision, not mine.
+  the user decides. The same goes for 71 y15 rows read from the chart embeds of a Supply House Times article
+  (`scratch_final/HELD_y15_embedded_table_rows.jsonl`). Whether such feeds may be read is the user's decision, not mine.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.
