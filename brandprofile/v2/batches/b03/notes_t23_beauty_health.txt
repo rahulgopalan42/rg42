@@ -1,0 +1,40 @@
+t23_beauty_health - batch 3, sector mode (beauty, skincare, fragrance, haircare, salons, consumer health, supplements, sexual wellness, oral care, direct selling)
+Runs: 28 Nov 2026 (cut off by usage limit) and 29 Nov 2026 (resumed). WebSearch used: 1 of 1.
+
+SOURCES (names they gave)
+- Direct Selling News Global 100, 2026 and 2025 lists (https://www.directsellingnews.com/global-100-lists/): 51 names written to DISC with revenue.
+- WWDJapan reprint of WWD Beauty Inc Top 100 2025 (wwdjapan.com/articles/2463409): ranks 1-11 only (all listed/known); rest paywalled. wwd.com redirects to a Tollbit paywall.
+- cosmorning.com Korean report on WWD Top 100: ~20 names, mostly already delivered in b02.
+- yellowwoodpartners.com: 1 name. Happi Top 50 and Beauty Packaging Top 20: HTTP 403.
+- batch 2 DISC (s12_consumer) beauty names that were never researched, re-checked here.
+- Analyst candidate names (~190) across all subsectors and regions, run through check.py; marked in DISC "not extracted from a list page".
+- Research pages: en/de/fr/ja/ko/pt Wikipedia articles and a few company sites (omnilife.com, urgo-group.fr, cynosure.com).
+
+COUNTS
+- Names run through check.py: about 330 (plus website/alias/suffix variants of every MAIN/WATCH name).
+- DUPS lines 134 (IN MASTER ~70, ALREADY DELIVERED ~35, F1 PARTNER 1 (Elemis), LISTED 12, aliases/divisions, 1 Russian).
+- Notable catch: "OMNILIFE" returned NEW but "Grupo Omnilife" is IN MASTER - removed from MAIN. "Wipro Consumer Care" is a division of Wipro Enterprises (IN MASTER).
+- DISC lines 239. Researched ~55. MAIN 37 (Route A 20, B 1, C 16). WATCH 9.
+- Left out: Patanjali Ayurved (compliance: misleading-advertising case), Sothys (EUR 35.5M), Sebapharma (no route), Faberlic (Russian).
+
+MAIN: PM-International, Scentsy, DHC, Naris Cosmetics, Nippon Menard Cosmetic, Great Clips, Charlotte Tilbury Beauty, Dollar Shave Club, LELO, Longrich Bioscience,
+Fenty Beauty, CPL Aromas, GNC, Lush, Aesop, Pechoin, Beauty Pie, Queisser Pharma, Orthomol, Hermes Arzneimittel, Heinz-Glas, Dr. Theiss Naturwaren, Klier Hair Group,
+Urgo Group, Verescence, Goodai Global, Provalliance, POLA, Miki Shoji, Toni & Guy, Jequiti, Kneipp, Embelleze, Arkopharma, Combe Incorporated, Market America, Sunrider International.
+WATCH: Lumene, Kylie Cosmetics, Cynosure Lutronic, Arbonne, Kayali, Space NK, Shaklee, Juice Plus, Avon International.
+Strongest F1 cases: Charlotte Tilbury (already funds F1 Academy drivers), Goodai Global (USD 1.07bn revenue, profitable, US push, IPO plans), PM-International (FitLine, ATP and
+ski-federation sponsor), Great Clips (NASCAR sponsor), Heinz-Glas and Verescence (B2B hospitality with perfume houses), Fenty Beauty (LVMH sister conflict flagged), Dr. Theiss and Orthomol (Bundesliga sponsors).
+
+FLAGS
+- Several figures are old (Pechoin 2019, Market America 2016, Sunrider 2009, Great Clips 2013, Provalliance 2012, Kneipp 2010): marked in outstanding, conf low.
+- Urgo EUR 1bn is a headline ("surpassed the EUR 1 billion mark") with metric unstated - marked inferred.
+- "Menard" alone matches Menards (US retailer) in the master: different company. "MIKI" POSSIBLE vs Mikimoto: different company.
+- Wikipedia rate-limited (HTTP 429) for direct requests from the 29 Nov session; WebFetch still worked.
+
+NOT REACHED / UNRESEARCHED
+- DISC NEW not researched (~150), including: DSN names LifeWave, Hy Cite, Plexus, Princess House, Greenway Global, UVACO, APLGO, Tenlead, FORDAYS, Naturally Plus,
+  BearCere'Ju, Giffarine, New Image, Hinode, ASEA (company sites are script-only; no Wikipedia pages); Infinitus (only parent Lee Kum Kee page found, IN MASTER);
+  Middle East fragrance houses (Ajmal, Rasasi, Al Haramain, Abdul Samad Al Qurashi - sites 403, no Wikipedia); India (CavinKare, VLCC, Lotus Herbals, Naturals);
+  Turkey (Golden Rose, Eyup Sabri Tuncer); China colour cosmetics (Carslan, Colorkey, Judydoll, Joocyee); Korea (Craver, Torriden, d'Alba status); aesthetics (Teoxane, Candela,
+  Lumenis, Sinclair); packaging (Stoelzle, Quadpack, HCP, Pochet, Lumson, Virospack); fragrance houses (Expressions Parfumees, Eurofragance, Drom, Bell); contract makers
+  (Chromavis, Ancorotti, Voyant, Gotha); US prestige brands (Augustinus Bader, Supergoop, Tatcha, Drunk Elephant); salons (WellBiz, Hand & Stone, Dessange); oral care (Curaden, TePe).
+- Not opened: WWD Top 100 full list, Happi Top 50, Nutrition Business Journal lists. Africa barely covered. Not exhaustive.

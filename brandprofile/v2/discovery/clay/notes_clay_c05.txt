@@ -1,0 +1,53 @@
+clay_c05 (batch 3, MODE clay, deeper paging, country line) - 29 Nov 2026
+Countries: Saudi Arabia; United Arab Emirates; Qatar.
+Filter on every query: locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held","Partnership","Self Owned"); no industry filter.
+Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch.
+Page caps for a country line: P1=3, P2=2, P3=2. 13 pages read, 260 rows saved (rows appended after every page).
+Descriptions are shortened excerpts of the Clay text (owner/parent sentences kept); nothing added from memory.
+
+Query                                            pages  rows  hasMore at stop
+Saudi Arabia HQ | 1B-10B,10B-100B,100B-1T          3      60    true  (unfinished, P1 cap reached)
+Saudi Arabia HQ | 500M-1B                          2      40    true  (unfinished, P2 cap reached)
+Saudi Arabia HQ | 200M-500M                        1      20    true  (unfinished: 1 of 2 pages, context)
+UAE HQ | 1B-10B,10B-100B,100B-1T                   3      60    true  (unfinished, P1 cap reached)
+UAE HQ | 500M-1B                                   2      40    true  (unfinished, P2 cap reached)
+UAE HQ | 200M-500M                                 0       0    NOT RUN (context)
+Qatar HQ | 1B-10B,10B-100B,100B-1T                 1      20    true  (unfinished: 1 of 3 pages, context)
+Qatar HQ | 500M-1B                                 1      20    true  (unfinished: 1 of 2 pages, context)
+Qatar HQ | 200M-500M                               0       0    NOT RUN (context)
+
+Not reached (a later run can resume with the same queries): Saudi 200M-500M page 2; UAE 200M-500M pages 1-2;
+Qatar 1B+ pages 2-3; Qatar 500M-1B page 2; Qatar 200M-500M pages 1-2. Qatar is the main gap.
+
+disc_check.py result (260 rows): NEW 153, IN MASTER 44, ALREADY DELIVERED 23, POSSIBLE 26, LISTED 7, F1 PARTNER 7.
+NEW by country: Saudi Arabia 70 / UAE 54 / Qatar 29.
+F1 PARTNER flags: Qiddiya, PwC Middle East, Etihad, ADNOC Logistics & Services, DAMAC Properties, G42, Qatar Airways.
+
+Observations for the research step (from Clay descriptions only, not verified):
+- Clay's company_type tag is unreliable here too. Rows that describe themselves as listed or units of listed groups:
+  SIPCHEM (Tadawul since 2006), Cenomi Retail / AFG Retail (Tadawul 4240), ADNOC L&S ("publicly listed"), Swvl (NASDAQ),
+  Veolia ME (Euronext VIE), Protiviti ME (Robert Half, NYSE RHI), Panda Retail and Savola Foods (Savola Group), Emdad (Elm),
+  Elm itself, Americana Restaurants, Nahdi, Dr Sulaiman Al Habib, flynas, ACWA, ADES, TAQA, Al Rajhi Takaful, Arabian
+  Oud? (check), Kent/Kentz, Lulu Retail, NMDC Energy, Dukhan Bank, Alfardan (Aamal link via Al Faisal) - verify each.
+- State / PIF / sovereign entities (eligible only if they meet the rules): NEOM, Oxagon, Qiddiya, SEVEN, ROSHN, New Murabba,
+  KAFD, SAMI, SAFE (PIF), Albawani (PIF portfolio), Riyadh Air, Saudi Railway, Jasara, Emirates, Etihad, flydubai, dnata,
+  Dubai Holding, Jumeirah, Ejadah, EGA, PureHealth / Daman, G42, Qatar Airways, Qatar Aviation Services, GIB.
+- National units of foreign groups (apply the national-entity rule): PwC ME, KPMG ME, Landmark Arabia, Sinopec Engineering
+  Saudi, Crowne Plaza Riyadh, Kaplan MENA, Dahua MENA, Veolia ME, ENGIE Solutions ME, Protiviti ME, Knight Frank MENA,
+  Elsewedy Electric UAE, Eulen ME, G4S Qatar, almajal G4S, Marriott Business Council Qatar, Kempinski Doha, Fosroc-Mannai.
+- Junk or mis-tagged rows to drop: "لايوجد" (Galactic Tiles), Saudi Projects, Saudi Employment, Saudi Jobs / KSA Jobs,
+  UAE jobs site (5twz), Gulf Recruitment, KILONEWTONS, Abu Alnaga, Five Continents, Dogschewy, World Cup Qatar, QIMC,
+  APEX Qatar, Al Ahed (7 staff), Almaha (6 staff). Al Sraiya Holding is Qatar-based though tagged Saudi.
+- Promising unlisted / own-brand names for research (Clay text only):
+  Saudi: noon, MBC Group, Alkhorayef (distributes John Deere, Volvo, Castrol, Yamaha), Petromin, alfanar, Olayan Saudi Holding,
+  Al Muhaidib, Algihaz, Ajlan & Bros, Rezayat, Abunayyan, Nesma / Nesma & Partners, El Seif, Saudi Binladin, Almabani,
+  SMSA Express, Al-Watania Poultry, Nada Dairy, Tabuk Pharmaceuticals, Saudi German Health, Arabian Oud, ABYAT, Ninja,
+  Armah Sports, upsource, 2P, Zahran FM, Alesayi Holding, AIC Steel (Attieh).
+  UAE: Majid Al Futtaim, Al-Futtaim, Al Ghurair, Al Habtoor (Bentley/McLaren/Bugatti dealer), Al Tayer (Ferrari/Maserati
+  dealer), Juma Al Majid, Chalhoub, Apparel Group, Azadea, GMG (sport retail), IFFCO, Americana Foods, Kerzner / Atlantis /
+  One&Only, Rotana, GEMS Education, Azizi, Binghatti (Bugatti/Mercedes branded residences), DAMAC Group, Sobha, Kitopi,
+  Careem, NAFFCO, GFG Alliance / LIBERTY Steel (motorsport steels), Dodsal, Lamprell, GAC, Transguard, VFS Global, Group AMANA,
+  ALEC, Arabian Construction Co, Life Pharmacy, BEEAH, Al Shirawi, HSA Group, Descon (HQ Lahore per text).
+  Qatar: Power International Holding, Al Faisal Holding, Alfardan Automobiles (BMW/MINI/Rolls-Royce importer), Aljaber Group,
+  Midmac (QIPCO), Qcon, Galfar Al Misnad, HBK, Redco, Aura Group, GIG Gulf, Mannai InfoTech, Shelter Group.
