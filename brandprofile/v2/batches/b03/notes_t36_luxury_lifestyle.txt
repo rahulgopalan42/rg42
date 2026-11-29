@@ -1,0 +1,31 @@
+NOTES: t36_luxury_lifestyle (batch 3, sector mode, independent web research), 29 Nov 2026
+
+SOURCES (names extracted into DISC)
+- Comité Colbert maisons list https://www.comitecolbert.com/membres/?type=maisons : 95 names (cultural institutions skipped)
+- Altagamma members https://altagamma.it/members : 123 names
+- Walpole members https://www.thewalpole.co.uk/walpole-members : ~140 names (museums, theatres, media, universities skipped)
+- Wikipedia List of large sailing yachts (first 100k chars only) : 21 builders; List of motor yachts by length (first 100k chars) : 12 builders
+- Wikipedia List of sports car manufacturers : 33 (active, non-defunct, larger) names
+- Wikipedia List of loudspeaker manufacturers : 26 premium-audio names
+- Wikipedia Private members' club : 7 clubs
+- BOAT International Global Order Book 2026 PDF (cdn.boatinternational.com, Jan 2026 issue): top-20 builder ranking text, 15 names
+- Analyst-proposed names checked and opened on company/Wikipedia pages (not from a list): ~47 (Sotheby's, Tanaka, Nobu, Cipriani, Tao, Goyard, Farfetch, etc.)
+- WebSearch: 1 of 1 used (Global Order Book 2026 ranking).
+- Failed/blocked: Deloitte GPLG page (no company table; 2023 edition already used in b02), boatinternational.com and superyachttimes.com (405/403), santonishoes.com (403), investors.sohohouse.com (host not resolvable from this session: needs allowing in network settings), northdata/societe.com (financials paywalled), several guessed Wikipedia titles (404).
+
+COUNTS
+- DISC 512 lines, all run through check.py (names; MAIN/WATCH names re-run with website and aliases, no legal suffixes in use).
+- check: NEW 418, IN MASTER 31, ALREADY DELIVERED 22, F1 PARTNER 7, LISTED 10, POSSIBLE 24. DUPS 126 (dups + brands of master/F1 parents, listed brands).
+- Researched: 55 (MAIN 20, WATCH 11, no route / left out after research 24).
+- MAIN (20): Sunreef Yachts, Givenchy, Boucheron, Christian Dior Couture, Alexander McQueen, Abercrombie & Kent, Tanaka Precious Metals, Santoni, Pomellato, Martell, Sotheby's, Christian Louboutin, Nobu Hospitality, Cipriani, Tao Group Hospitality, TASAKI, Asprey, Farfetch, Goyard, Burmester Audiosysteme. Route A 10, B 1, C 9.
+- WATCH (11): Abeking & Rasmussen, Berluti, Baccarat, Soho House (take-private completion unverified), Annabel's, Berry Bros. & Rudd, Rivoli Group (meets C but owner not stated), Burgess Yachts, Montage International, A.P.C., Maybourne Hotel Group.
+- Left out after research: H.Stern (2017 Lava Jato plea agreement: compliance), Vakko (BIST listed), Koenigsegg (master), Perrier-Jouët (same subsidiary as F1 partner G.H. Mumm), Moët Hennessy wine/cognac houses, OTB brands (OTB in master), McIntosh/Sonus Faber (Bose in master).
+
+FLAGS
+- Many LVMH/Kering/Pernod subsidiaries: category_conflict recorded (LVMH is an F1 global partner; Gucci joins Alpine 2027; G.H. Mumm/Chivas Regal). Check contract scope before outreach.
+- Several figures come from French/Italian Wikipedia infoboxes (registry-derived) and some are older than three years (Dior FY2021, TASAKI FY2016, Louboutin valuation inferred from Exor's 2021 stake). Labelled in fin.period/kind.
+- Signals: many records have signals_checked from Wikipedia history sections only; company newsrooms were opened for Sunreef, Rivoli and Maybourne. A&K, Louboutin, Santoni, Asprey, Baccarat, Burgess, Annabel's have signals_checked "no".
+
+NOT REACHED / UNRESEARCHED
+- 333 NEW DISC names not researched (19 of them already researched elsewhere in batch 3). Priority: yacht yards (Overmarine/Mangusta, Palumbo, Bilgin, Tankoa, Cantiere delle Marche, Next Yacht Group, Lürssen-group Nobiskrug, Golden Yachts, ADM), Italian Altagamma members (Isaia, Corneliani, Vhernier, René Caovilla, Giorgetti, Boffi, Gessi, Fantini, Fazioli, Allegrini, Feudi di San Gregorio, Ca' del Bosco, Lefay, Villa d'Este, Lungarno), French Colbert maisons (Mellerio, J.M. Weston, Bernardaud, Pierre Frey, Alain Ducasse, Pierre Hermé, Potel et Chabot, Airelles, Delamain), UK Walpole members (Corinthia, Gleneagles, Grantley Hall, The Lanesborough, Cowdray, Purdey, Garrard, Smythson, Manolo Blahnik, Edward Green, Turnbull & Asser, Savoir Beds, Vispring, Fitzdares, Scott Dunn), audio (KEF/GP Acoustics, Monitor Audio, PMC, Wilson Audio, JL Audio, Canton), supercars (Radical, Ginetta, Hennessey, Zenvo, RUF, Wiesmann, De Tomaso), clubs (5 Hertford Street, CORE Club, Home House, Groucho), Gulf/Turkey/Latin America luxury (Damas, Liali, Paris Gallery, Ajmal, Atasay, Zen Diamond, Clase Azul).
+- Regions: Europe, US, Japan, Gulf partly covered; no local-language list pages opened for China, Korea, India, South-East Asia, Africa or Latin America luxury. Altagamma/Colbert/Walpole were the main lists; Deloitte GPLG 2025, Morgan Stanley watch tables and Boat International Top 20 table (image) not read. Nothing here is exhaustive.

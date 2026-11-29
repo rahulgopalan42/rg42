@@ -1,0 +1,31 @@
+k13_dach2 - Germany, Austria, Switzerland second pass (batch 3). Run date 29 Nov 2026. Mode: country.
+
+COUNTS
+- MAIN (k13_dach2.jsonl): 34. WATCH: 4 (Manthey, Mansory, Almdudler, Sacher). DUPS: 226 lines. DISC: 619 names.
+- Names run through check.py: ~620 (all DISC names, plus every MAIN/WATCH name again with website, without website, without legal suffix and with aliases; only CHRIST returned POSSIBLE, matched to unrelated Christie's/Christopher Ward).
+- DISC by check: NEW 312 (42 researched, 70 left out because another batch 3 run already holds them, 200 not researched); IN MASTER 128; ALREADY DELIVERED 80; POSSIBLE 51; LISTED 38; F1 PARTNER 10.
+- Removed after writing: Black Forest Labs and Fischer Sports (check.py IN MASTER when re-run with site/alias); Frédérique Constant, Energie AG Oberösterreich, Doka, Silhouette, Underberg (written meanwhile by other batch 3 runs r17, t10, f13, r13, t37). Bünting group kept: its tea brand sits in watch_r10_queue.
+- Below the 45-record target: the high-visibility DACH names are almost all already on the master, delivered, or held by the 780 DACH records other batch 3 runs wrote.
+
+SOURCES (names given)
+- Die Deutsche Wirtschaft: summer 2026 family-business ranking article (~55 names, mostly ranks only), Top 30 family retailers (30 with revenue), Top 10 Bavaria (10 with revenue), 69th Top-1000 article (12), DACH family-firm article (16). The full Top 1000/10,000 lists are password-protected or sold as Excel files: not used.
+- trend TOP 500 Austria: the ranking sits behind a paid portal; only the 2025 commentary article (~21 names) and the teaser page (11 names) were readable.
+- Handelszeitung Top 500 Switzerland: no public page found (URLs 404; 1 WebSearch used, no list). FAZ/Welt Top 500: not reached.
+- German Wikipedia via WebFetch (curl to Wikipedia gets HTTP 429) for company figures; company websites and newsrooms (Kröswang, Beresa, Tyczka, Bünting, Umdasch, bfl.ai, GRAWE, CSS, Hoval, New Yorker, Auktion & Markt, Ochsner Sport, BMV, Der Kreis, Cteam, Homanit).
+- Most DISC names come from candidate lists I compiled myself and checked with check.py; their source field says so (no list page).
+- WebSearch: 1 of 2 used.
+
+COVERAGE
+- Germany: family retail, Mittelstand industry, food, luxury retail, automotive dealers and tuners, fuel trade, grid construction, gases.
+- Austria (thinnest earlier coverage; many NEW names): utilities (Kelag, Salzburg AG, TIWAG, illwerke vkw, Wien Energie), insurance (GRAWE), banking (Hypo Vorarlberg), food (Kröswang, Handl Tyrol), auction (Dorotheum).
+- Switzerland/Liechtenstein: CSS, Hoval, Akris, Bernina, Gübelin, Ochsner Sport.
+
+CAVEATS
+- signals_checked is "no" on many records (Wikipedia-only research, no news page opened); these need a newsroom pass.
+- Several figures are older than three years and flagged in the record: Wien Energie 2019, Hüttenes-Albertus 2019, Akris 2011, Gübelin 2017, Lambertz 2020/21, flaschenpost 2019.
+- DDW retail revenue figures carry no stated year (published May 2026). DER KREIS figure is probably member purchasing volume. Kelag shows 0.91% free float; confirm it is not traded. Wien Energie's parent Wiener Stadtwerke was delivered in b02. Ochsner Sport's ultimate owner is unverified.
+
+NOT RESEARCHED (priority NEW names in DISC)
+- Austria: Spitz, Darbo (about 2% free float, listing unclear), Wiesbauer, Hasslacher, Pfeifer, Mayr-Melnhof Holz, Rohrdorfer, Team 7, Palmers, Kaindl, Intersport Austria, Leder & Schuh/Humanic, Römerquelle, Bartenstein, Kastner, Vöslauer.
+- Switzerland: Les Ambassadeurs, Embassy, Huber (LI), Ramseier, Bernina peers, Globus Travel (site 403).
+- Germany: Engelhorn, Stromer (CH), Marvel Fusion, Techart, Ruf, Sinn, Bergzeit, Lieken, Kamps, Hengstenberg, OTG, Kemmler, Förch, Hahn+Kolb, Reca Norm, Keuco, Aluplast, Gealan, Weinor, Leitz, Vulkan, TII Group, Hoberg & Driesch, Siegfried Jacob, Christian Lühmann, Contraf-Nicotex-Tobacco, Dr. Sasse, RHM, Tessner, Günther Holding, Heinrich Fip, Knittel, Milchwerk Jäger, Surmann, Kuttenkeuler, Löffelhardt, Behr AG.

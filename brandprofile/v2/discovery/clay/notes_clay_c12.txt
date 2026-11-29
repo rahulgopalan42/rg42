@@ -1,0 +1,51 @@
+clay_c12 NOTES (batch 3, MODE clay, deeper paging; the pages clay_c09 did not reach: Mexico 200M-500M; Argentina all groups)
+Run date: 29 Nov 2026. Search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+
+Query form, exactly as clay_c09 used it (no industry filter):
+select from companies where locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+
+Pages read: all 9 assigned, 180 rows saved (20 per page), appended after every page. No page repeats clay_c09
+(no name overlap with clay_c09.jsonl; no duplicate names inside this file).
+
+MEXICO
+- 200M-500M : pages 1 and 2, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap (page 3 onward not read).
+ARGENTINA
+- 1B+ (1B-10B,10B-100B,100B-1T) : pages 1-3, 20+20+20 rows. hasMore=TRUE after p3 -> UNFINISHED at the cap.
+- 500M-1B : pages 1 and 2, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap.
+- 200M-500M : pages 1 and 2, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap.
+All four queries still had more pages when stopped (a later run could read Mexico 200M-500M p3+, Argentina 1B+ p4+,
+500M-1B p3+, 200M-500M p3+).
+
+disc_check.py result (180 rows): NEW 128, IN MASTER 24, POSSIBLE 18, ALREADY DELIVERED 6, F1 PARTNER 3, LISTED 1.
+  Mexico (40): NEW 30, IN MASTER 4, POSSIBLE 4, ALREADY DELIVERED 1, F1 PARTNER 1.
+  Argentina (140): NEW 98, IN MASTER 20, POSSIBLE 14, ALREADY DELIVERED 5, F1 PARTNER 2, LISTED 1.
+  (Counts by query tag. Rows under Argentina/Mexico queries that carry another Clay country: Cencosud = Chile,
+  Team Pro = Colombia, Grupo VILASECA = Ecuador.)
+
+Data quality observations (rows saved as given; filtering left to the next step):
+- Clay's "Privately Held" is unreliable. Rows whose own description says listed: Pampa Energia (BYMA "PAMP"),
+  Edenor (BYMA EDN, NYSE ADS), IEnova (BMV, now Sempra Infraestructura); Corporacion America's airport arm is NYSE CAAP.
+  Others are well-known listed companies the check did not all flag (e.g. YPF, Mercado Libre, Banco Galicia, Banco
+  Macro, Supervielle, BBVA Argentina, Banco Patagonia, Banco Hipotecario, TGS, Cencosud, Aeropuertos GAP, Holcim
+  Mexico parent); the research step must confirm listing status from a page before delivery.
+- Large share of national entities / units of multinationals, mostly out under the national-entity rule: PwC/KPMG
+  Mexico and Argentina, Holcim Mexico, ENGIE Mexico, Publicis Mexico, Linde Latam Norte, Petco Mexico, Miniso Mexico,
+  C&A Mexico, Carrefour Argentina, Jumbo Retail Argentina (Cencosud), ManpowerGroup/Manpower/Experis Argentina,
+  Randstad Argentina, Movistar Argentina, Movistar Empresas, Claro Argentina, Santander Argentina, ICBC Argentina,
+  Securitas, Verisure, Baker McKenzie, Dentons, TUV NORD, Xylem LATAM, Loctite Latam, +Vision (EssilorLuxottica),
+  Goodyear, Bridgestone, Pilkington, Huawei Enterprise, DPD, Amanco Wavin (Orbia), UL Solutions, Burger King
+  Argentina, Makro Argentina (SHV), Dia Argentina, Raizen Argentina, La Caja (Generali), Europ Assistance.
+- Subsidiaries with their own identity, parent named in desc: OCESA (Live Nation), Scitum (Telmex / Grupo Carso),
+  Tecpetrol and Techint E&C (Techint Group), AXION energy (Pan American Energy), PECOM (Perez Companc),
+  Galicia Seguros (Grupo Financiero Galicia), SAIEP = La Anonima, Elite Professional (CMPC), Allus (Contax),
+  LG Semillas (Limagrain), Cerveceria y Malteria Quilmes (not stated in desc), Cablevision-Fibertel (Telecom).
+- Clay's employee and revenue figures are loose: many Argentina 1B+ page 2-3 rows show 10,001+ size with 3-100
+  employees (TUV NORD, Loctite, UL Solutions, Estudio Gottifredi, M3K, Balphin, Red Federal, AGEERA); these are
+  almost certainly misbracketed and should not be treated as $1B+ companies.
+- Noise / non-companies: AGEERA (non-profit association), Red Federal (non-profit network), Team Pro (Amway
+  distributor network), Amway Argentina row (description is a coaching firm), (anonimo) ad agency (51-200 staff),
+  Grupo Indalo (desc "."), Universidad Autonoma de Guadalajara and Hospital Italiano (institutions).
+- Possible internal duplicates left for the later dedup: Securitas Argentina / Securion; La Anonima / SAIEP;
+  Grupo Sancor Seguros / Sancor Seguros; Sempra Infraestructura / IEnova; Manpower Argentina / ManpowerGroup Argentina;
+  Movistar Argentina / Movistar Empresas Argentina.

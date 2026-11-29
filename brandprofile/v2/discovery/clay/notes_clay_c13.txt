@@ -1,0 +1,44 @@
+clay_c13 NOTES (batch 3, MODE clay, deeper paging: the 11 pages clay_c10 did not reach)
+Run date: 29 Nov 2026. Search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+
+Filters exactly as clay_c10 (no industry filter):
+select from companies where locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+None of these pages had been saved by clay_c10 (it never started Colombia 500M-1B / 200M-500M or Peru).
+
+Pages read (11 pages x 20 rows = 220 rows, all saved after each page):
+COLOMBIA
+- 500M-1B   : p1, p2 read. hasMore=TRUE after p2 -> UNFINISHED at cap (p3+ not read).
+- 200M-500M : p1, p2 read. hasMore=TRUE after p2 -> UNFINISHED at cap.
+PERU
+- 1B+ (1B-10B,10B-100B,100B-1T): p1, p2, p3 read. hasMore=TRUE after p3 -> UNFINISHED at cap.
+- 500M-1B   : p1, p2 read. hasMore=TRUE after p2 -> UNFINISHED at cap.
+- 200M-500M : p1, p2 read. hasMore=TRUE after p2 -> UNFINISHED at cap.
+Every query still had more pages; a later run could continue each from page 3 (Peru 1B+ from page 4).
+
+disc_check.py result (220 rows): NEW 161, IN MASTER 34, POSSIBLE 17, LISTED 4, ALREADY DELIVERED 2, F1 PARTNER 2.
+All 220 lines parse as JSON.
+- ALREADY DELIVERED: TIVIT LATAM, Applus+ America Latina (b02).
+- LISTED: Grupo Aval, Riopaila Castilla, Credicorp, Ferreycorp.
+- F1 PARTNER: PwC Colombia (Formula 1); "Lab House" (Peru, a 2-person home lab, matched Mercedes partner by name: false match, check by hand).
+
+Data quality observations (rows saved as Clay gives them; filtering left to the next step):
+- Peru 1B+ pages 2 and 3 are almost all noise: tiny pages (1-60 staff) with a 10,001+ size and 1B+ bracket
+  (associations, consultancies, student clubs, chess academy, job boards). Also Dentons Peru shows country "Argentina",
+  Regatea shows "Chile". Real Peru 1B+ names are on page 1 only (Intercorp, SPSA, Talma/Grupo Sandoval, Danper, Viru,
+  Agrovision, Corporativo Overall, Liderman, ISEG, FuXion, AENZA, UNNA, Grupo DC, Southern Peru).
+- Descriptions that self-declare listing or a listed parent: Conconcreto (BVC since 2010), Massy Energy Colombia (Massy Group,
+  BVC), WSP Peru (TSX), Luz del Sur (S.A.A.), Cementos Pacasmayo (SAA), Cartavio (S.A.A.), Southern Peru (Southern Copper),
+  Minera Bateas (Fortuna Mining), Mission Produce Peru, Hortifrut Peru, Cementos Argos, Celsia (Grupo Argos), SURA AM (Grupo SURA),
+  Bancolombia, Davivienda, Banco de Bogota, Banco de Occidente, Grupo Nutresa / Noel / Cia Nacional de Chocolates, Alicorp,
+  BBVA, Itau, Santander, Banco Falabella, Saga Falabella, Ripley, Claro, Enel Peru (Actis), Arca Continental Lindley.
+- National entities of multinationals (likely out under the national-entity rule): Bavaria (AB InBev), Grupo Familia (Essity),
+  BBVA, Itau, Santander, Scotiabank Colpatria/Davibank, PwC, Makro Colombia (SHV), OXXO Colombia (FEMSA), Holcim ABS, SGS Peru,
+  OHLA Peru, Mota-Engil Peru, Sacyr Peru, WSP, Manpower/Experis, Zoomlion, Sany, KLN, Servier, JMC, CFMOTO, Olympikus, Air Products.
+- Subsidiaries with own identity (parent in desc): Postobon (Organizacion Ardila Lulle), Seguros Bolivar / Constructora Bolivar
+  (Grupo Bolivar), Colsanitas / Sanitas Peru (Keralty), e-Hunters (El Tiempo), Talma (Grupo Sandoval), Supermercados Peruanos,
+  InkaFarma, Farmacias Peruanas, Interseguro, Oechsle, Promart, Real Plaza, NGR, Financiera Oh!, Sip (all Grupo Intercorp),
+  Rimac (Breca), Mibanco / Pacifico Seguros / BCP (Credicorp), Vitapro, Industrias del Envase (BO Packaging).
+- Non-commercial bodies: Cafam, Colsubsidio, Comfama (cajas de compensacion), Camara de Comercio de Bogota, Profamilia,
+  Universidad del Norte, Coomeva / Colanta (co-operatives), Nueva EPS.
+- Within-file duplicates: Colsanitas / Keralty; Comfama / Comfama Empleo; InkaFarma / Farmacias Peruanas; Credicorp / BCP / Mibanco.

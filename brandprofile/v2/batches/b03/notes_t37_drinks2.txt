@@ -1,0 +1,52 @@
+t37_drinks2 - notes (batch 3, 29 Nov 2026). Mode: sector. WebSearch used: 1 of 1.
+
+SCOPE: alcoholic drinks second pass (family brewers, distillers, wine groups, sake/shochu, baijiu, tequila, RTD) plus soft, functional,
+energy drinks and water. Earlier runs had covered much of this: b02 s03 (16 MAIN, 11 WATCH), and in batch 3 about 70 drinks companies
+in r-queue, k-country, t20, t47 and u-subsidiary files. I checked every candidate against those batch 3 files and against the batch 3
+queue inputs (in_q*.jsonl) and left those names to their owners.
+
+OUTPUT
+- MAIN 15: GT's Living Foods (C), Deutsch Family Wine & Spirits (C), Underberg Group (B), Highland Spring (C), Alexandrion Group (C),
+  Fratelli Martini (A, 2018 revenue), Karlsberg Brauerei (A, EUR 394m 2024), Franken Brunnen (A, EUR 170m 2023), Ice River Springs (C, 2017-20 data),
+  Japan Sangaria Beverage (A, FY2019), Lion (C, Kirin subsidiary), Bavaria S.A. (C, AB InBev subsidiary), Kompania Piwowarska (A, 2018; sister
+  Peroni is an F1 partner), Cervecería y Maltería Quilmes (A, 2006 transaction value), Hamada Shuzo (B).
+- WATCH 12: Talking Rain, Kizakura, Kiku-Masamune, Hombo Shuzo, JDB Group, Egger Getränke, Kingstar (Jinxing) Brewery, Bodyarmor, Staropramen,
+  Mai Dubai (parent DEWA listed - confirm), Industrias Licoreras de Guatemala, Unkai Shuzo.
+- DUPS 129. DISC 279 (researched 34 incl. 2 removed after a final check; left out ~150; not researched ~95).
+- Removed after the final re-check of every written name: Acqua Minerale San Benedetto (delivered b01 as "San Benedetto") and Labatt
+  (IN MASTER). check.py also misses some variants: Grupo Jumex, Champagne Taittinger, Castel Group, Langjiu were caught only by name variants.
+
+SOURCES (names yielded)
+- check.py runs: about 330 names in 7 calls.
+- Batch 3 DISC files of other researchers (filtered for drinks, NEW, not researched): ~330 lines, about 45 usable (Van Pur, Uludağ, Tru Blu,
+  Tasman Liquor and others; most were queued in in_q*.jsonl, so left to those runs).
+- WebSearch (1): Beverage Industry Top 100 beverage companies. The ranking tables (bevindustry.com 2024 chart, 2025 article, June 2026 digital
+  edition) did not render via WebFetch or curl (table loaded by script); 0 names.
+- Company Wikipedia articles (en, de, it, ja, zh, ro, pl, pt, es, fr) and company sites: see each record's sources.
+- Failed / not usable: claseazul.com and lucasbols.com (age gates), uludag.com.tr (503), jdbchina.com (405), jnc.cn (title only), argeawine.com
+  (host not allowed), 404s for many guessed Wikipedia titles (Deutsch Family, Califia Farms, Spindrift, Moha, Twizza, Jafora-Tabori, Big Shock,
+  Rite Foods, Happy Dad, Uncle Nearest, Ilhwa, Mey İçki, Asahi Europe, Fecovita, Catena Zapata, Boisset, Roxane, Gruppo Lunelli, Argea,
+  Waldemar Behn, Industrias Licoreras (es), Guotai (zh), Clase Azul (es); en "Clase Azul" is an album).
+
+REGIONS COVERED
+- Europe (DE, IT, UK, RO, PL, CZ, AT), North America (US, CA), Japan, China, Australia/NZ, Latin America (CO, AR, GT), Gulf (UAE).
+- Thin or not reached: Africa (Keroche left out for tax-evasion findings; others DISC only), India (DISC only), Korea (Ilhwa page failed),
+  South-East Asia (main names already in batch 3 or queued), Turkey (Uludağ, Kızılay queued; wineries DISC only), tequila (Clase Azul blocked),
+  baijiu (Jiannanchun, Xifeng, Jing Brand, Guotai, Jiangxiaobai: no corporate figures on open pages).
+
+CAVEATS
+- Older figures flagged in `period`: Fratelli Martini 2018, Sangaria FY2019, Kompania Piwowarska 2018, Quilmes 2006 transaction, Hamada 2018 revenue,
+  Ice River 2017-2020, GT's 2019 valuation, JDB 2010-12.
+- Listing not stated on a page for Sangaria, Hamada, Kizakura, Kiku-Masamune, Hombo, Unkai (all believed unlisted family companies) - confirm.
+- Subsidiaries of listed groups (Lion/Kirin, Bavaria/AB InBev, Quilmes/Ambev, Kompania Piwowarska/Asahi, Staropramen/Molson Coors,
+  Bodyarmor/Coca-Cola, Mai Dubai/DEWA) are included under the batch 3 rule; marketing decisions sit with the parent.
+- BrewDog left out: UK and Ireland business sold to Tilray in a pre-pack administration (Mar 2026).
+- Hijos de Rivera (Estrella Galicia 0,0), TC Pharmaceutical (Red Bull majority owner), Chivas Brothers and Champagne Taittinger are F1-linked: in DUPS.
+- Ferrari Trento (Gruppo Lunelli) gave check.py POSSIBLE against Ferrari; its current F1 status was not verified - left unresearched in DISC.
+
+NOT REACHED / REMAINING
+- Did not reach 45 MAIN+WATCH (27). Most remaining NEW drinks names either publish no figures, sit behind age gates, or have no Wikipedia article.
+- Priority DISC names for a next pass: Clase Azul, Jing Brand, Jiannanchun, Xifeng, Guotai, Jiangxiaobai, Lucas Bols (current owner), Groupe Roxane
+  (Cristaline), Boisset, Argea/Botter, Catena Zapata, Fecovita, Grupo Mariposa, Califia Farms, Suja, Spindrift, Health-Ade, Stateside Brands,
+  Tasman Liquor, Mey Diageo, Moha Soft Drinks, Rite Foods, Twizza, Jafora-Tabori, Welch's (co-op revenue), Kronenbourg.
+- Not opened: Drinks International Millionaires' Club, IWSR, ProWein exhibitor list, national brewers' association lists. Nothing here is exhaustive.
