@@ -1,0 +1,44 @@
+h22_queue - queue researcher, 29 Nov 2026. INPUT in_h22.jsonl: 80 lines, all worked.
+
+Every name was run through check.py with and without its website. Variant names were checked too: without the legal suffix, the brand or English form, and the parent.
+
+RESULT: MAIN 18, WATCH 15, DUPS 47 (80 in total).
+
+MAIN (18):
+- Route A, revenue: Fujita Corporation, Kave Home, Euskal Kirol Apostuak, Leche Celta, Lunelli, Grupo Maringá, Sucroal, Constructora Marval, Minex, GEN-I, Galbani, Groupe Fournier, Fujian Nanping Aluminium.
+- Route C: Forescout, GANT, GAF, Fundermax, General Trading Company (GTC).
+
+Points to know about the MAIN records:
+- Fujian Nanping Aluminium: its revenue is inferred. It is the controlling shareholder (母公司) of listed Sichuan Furong Technology, which reported CNY 1.04bn revenue for H1 2024 alone. The record has low confidence.
+- Groupe Fournier: the latest stated revenue is EUR 341m for 2017, which is old and flagged.
+- Forescout: Advent bought it at USD 29.00 a share in Aug 2020. The total value of about USD 1.4bn is my calculation, not a stated figure, so I used Route C (1000+ staff, offices in 11 countries).
+- Parents already on the master or delivered:
+  - Leche Celta: parent Lactogal is on the master.
+  - GANT: parent Maus Frères was delivered in b03.
+  - GAF: parent Standard Industries is on the master.
+  These are kept as separate brands and the parent is recorded on each record.
+- Euskal Kirol Apostuak: betting operator. The Kirolbet brand name is not confirmed on a page.
+
+WATCH (15):
+- No route met: Fresh Prints (310 staff; the Clay bracket is not credible), Fresh Thyme Market (70 stores), Food Concepts PLC (its shares trade on Nigeria's NASD OTC, which is the open OTC question; the revenue is a Clay bracket only), Grupo Disco del Uruguay (2011 deal of USD 746m but no operating figure), Fortune Grand Technology (Clay bracket only; listing status not checked).
+- 'no page' (no page about the company would open, so the lead's figure is kept and marked unverified): FERRO + MINERACAO, SISNERGY, U&M, AZULK, AMBIENTAL CEARA, Fucom LLC, Galfar Al Misnad, GDH TLV, GenAI Goldmine, Generación Industrial.
+  - Domains that do not resolve: ferromineracao.com.br, sisnergy.com.br, ferromais.com.br, gdhtlv.com, genaigoldmine.com. These were guessed or given domains, so they may simply not exist.
+  - Sites that returned 503 or 403: azulk.com, galfarqatar.com.qa, generacion-industrial.com, uem.com.br, umsa.com.br. fucom.com returned an empty page.
+
+DUPS (47):
+- ALREADY DELIVERED: Fini, Coordinadora, STARK, Stokrotka, Radisson Hotel Group, EDICOM, Auteco (x2), Cooke (Culmarex), Aydem (GDZ), Moravia Steel (Třinec), Aleatica (Concesionaria Mexiquense).
+- IN MASTER: Quirónsalud (Idcsalud Móstoles), FrieslandCampina, REWE, Hyundai Capital, Cargill, Kaufland, Coop Danmark (365discount), MUFG Bank.
+- F1 PARTNER: Brembo, 3M, Schneider Electric.
+- National entity or branch of a listed multinational: Flex, Herbalife, L'Oréal, FPT, Chemours, Skanska, Plexus, Centrica, Novartis, Telia (x2), Sandvik, Taylor Wimpey, Fortum, MOL, American Tower, Hyatt, Generali, Foxconn plant (Fushan), Galicia Seguros.
+- Listed: Yara International ASA.
+- Holding vehicle: R12 Kapital, Eletron S.A.
+- Russian: FUN&SUN (former TUI Russia).
+
+Signals: I read the news page for Forescout, Fujita, Fundermax, Lunelli, Marval and GEN-I. For the other MAIN records the site would not open or has no news page, and they carry signals_checked "no".
+
+WebSearch: 5 of 6 used (Forescout deal, Culmarex owner, FUN&SUN, Eletron, Nanping Aluminium).
+Wikipedia: answered for some pages and returned 404 for others.
+
+Not done:
+- Exame (Brazil) and Coface PDF rows were not re-opened, except Coface for GEN-I and Třinec, which I extracted locally.
+- The Supersociedades xlsx was not re-opened; the Colombian figures are as the lead gave them.

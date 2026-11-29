@@ -1,0 +1,31 @@
+h24_queue (queue mode), 29 Nov 2026. INPUT v2/batches/b03/in_h24.jsonl: 80 lines, all handled.
+MAIN 27 | WATCH 12 | DUPS 41. WebSearch used: 6 of 6 (Inversiones Int Colombia, Gaseosas Colombianas, B3 tickers MMAQ4/VSTE3, Grupo Orbis, Seabras, Vanti).
+check.py run on every name, with website, on stripped / English / trading names and on parents (Daimler Truck, Tesco, Barclays, PwC, Komatsu, Santander, Sonepar, T-Mobile, AkzoNobel etc.).
+
+RESEARCHED - MAIN (route):
+ Route A revenue: Grupo Azvi (EUR 1,099m, year not stated); Ramédicas (COP 949.7bn 2025); Empresa de Energía de Pereira; Inversiones Int Colombia (brands unknown, loss-making);
+   Neopro (co-operative-owned buying group); Amara NZero (parent "large international group" unnamed - if Sonepar it is IN MASTER); Granja Bailón; Open Digital Services (probably Santander group, F1 partner: marked);
+   Gruppo Saviola (EUR 757m); NEK EAD (EUR 1,665m 2024; parent BEH ALREADY DELIVERED: marked); GECO (EUR 1,670m 2024; tobacco/lottery distributor); Vanti (COP 4.69tn 2025 press via search; Brookfield ~75%, GEB 25%);
+   Grupo Samca (EUR 1.5bn from company text in Clay row: unverified); Coopercarga; Orquídea Alimentos (Tondo S/A); Tok&Stok (Estok; Mobly deal completion unconfirmed).
+ Route C indicators: Groupe Ozone (8,500 staff, 1,200 vehicles; Morocco - master "Ozone Group" is the Indian ozone.in, different); Grupo Autoglass; Grupo Marquise; Grupo Omatapalo (Angola, not Venezuela);
+   RCS Tecnologia; Grupo Saesa; Grupo Julià; Gualapack (sister Guala Closures ALREADY DELIVERED: marked); Grupo Humano; Consultores de Empresas; Grupo L (Teylem S.A.).
+ WATCH: Grupo Almar (Clay only); Grupo Melo (possible Latinex listing unchecked); Grupo Carvalho (identity unclear: grupocarvalho.com.br is a franchising holding).
+
+LEFT OUT (DUPS 41):
+ listed (8): Aker ASA, Betsson AB, Grupo CAP, SRV Yhtiöt, Minasmáquinas (B3 MMAQ3/4), Veste (B3 VSTE3), Alamos Gold, (Outotec: merged into Metso).
+ closed / merged (3): Outotec Oyj, Grupo Pullmantur (liquidated 2021), Grupo Orbis (coatings sold to AkzoNobel 2022; rest is Grupo Imsa).
+ not a separate company / national entity of a multinational (20): Daimler Truck México, Air Liquide Ibérica, TechnipFMC Norge, Tesco Stores SR, Tesco Stores ČR, ENGIE Romania, Samsung Electronics Slovakia,
+   Axalta México, Repsol Colombia, Serbia Zijin Copper, TP (México), Endeavour Silver México, Hershey's México, OMV Hungária, Polestar Performance, Provident México, Quadra Commodities Spain,
+   Gaseosas Colombianas (Postobón/OAL system), Telmex do Brasil, Grupo Komatsu Cummins.
+ on master / delivered / F1 (8): Grupo Ficohsa (delivered), Circet (delivered), Cytiva (delivered), Ejner Hessel (delivered), Grupo Empresarial Costa (Piensos Costa delivered), Afore Sura (SURA AM in master),
+   Barclays México (F1), PwC México (F1), POLSKA S.A. = T-Mobile Polska (F1).
+ not a commercial prospect (2): Ruter AS (Oslo transport authority), Sociedad Informática del Gobierno Vasco (EJIE).
+
+NO PAGE (written to WATCH with the lead figure): Grupo Alvorada (domain does not resolve); Seabras; Austral Seguradora; Moinhos Cruzeiro do Sul (domains do not resolve);
+ Embutidos Caseros Collell (503 twice); Royal Supermercados (placeholder page); Guardforce Security Thailand (403; probably Nasdaq-listed Guardforce AI subsidiary); Ouro Fino (403; probably B3-listed OFSA3);
+ Actividades Integrales Costa Brava (no site found).
+NOT RESEARCHED: none.
+
+Gaps: ownership unconfirmed for Azvi, Autoglass, Ozone, Marquise, Omatapalo, RCS, Saesa, Ramédicas, EEP, Gualapack, Consultores de Empresas, Coopercarga, GECO; revenue for Route C records rests on Clay brackets.
+ Wikipedia and several Brazilian investor sites refused (404/403). Vanti figures come from search-result summaries of La República / Infralogic, not pages opened.
+Leads for later (NEW in check.py): Quadra Commodities (Geneva, turnover '1.75 B'); Grupo Imsa (Colombia, Saldarriaga family); Hypper Brands (Brazil franchising).

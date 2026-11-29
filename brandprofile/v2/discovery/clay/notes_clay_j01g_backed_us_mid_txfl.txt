@@ -1,0 +1,59 @@
+Clay discovery stream, batch 3, KEY clay_j01g_backed_us_mid_txfl (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01c_backed_us_mid (state split (c) Texas + Florida, extended with Georgia, North Carolina, Virginia, DC and Maryland
+as the task line says).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01g_backed_us_mid_txfl.jsonl (159 rows, appended after every page; saver
+v2/batches/b03/scratch_cla/j01g_save.py, which drops any row whose domain (or name) is already in clay_j01c_backed_us_mid.jsonl).
+
+Query (one):
+select from companies where company_type in ("Privately Held","Partnership","Self Owned") and description contains
+("backed","investors","funded","raised") and company_size = "201-500" and year_founded >= 2000 and
+locations.any(state_or_province in ("Texas","Florida","Georgia","North Carolina","Virginia","District of Columbia","Maryland")
+and is_headquarters = true)
+Pages read: 10 (p0-p9, the page cap). Rows returned: 200. Rows already in clay_j01c and not saved: 40 (p0 20, p1 20).
+Within-run repeat not saved: 1 (MorganFranklin Cyber, second LinkedIn page of Arcova, same domain arcova.com).
+Rows saved: 159 (p2 20, p3 19, p4-p9 20 each). hasMore was still TRUE after p9: UNFINISHED.
+
+Left for a follow-up run (same query, cannot be resumed by taskId in a new session):
+- Split by state so each part can be paged to the end: (a) Texas alone (most rows here were Texas; may need a further split by
+  industry group: software / financial services / energy / real estate / other); (b) Florida; (c) Georgia + North Carolina;
+  (d) Virginia + DC + Maryland. Pages 11+ of this combined query were not reached.
+- Quality note: from p4 onward rows were mostly small real-estate managers, IT staffing firms, law firms, hotel managers and
+  LinkedIn pages tagged 201-500 with employee_count 1-60; "contains" matches "backed by experience / warranty" etc. Yield of funded
+  companies after p3 was low; later pages are likely lower still.
+- Still not attempted (from j01c notes): sizes 501-1,000 and 51-200 with the same tokens; other state groups (California is j01e,
+  NY/NJ/MA/CT is j01f; IL/CO/WA and all other states remain).
+
+Counts by check status (disc_check.py): NEW 145, POSSIBLE 9, ALREADY DELIVERED 4, F1 PARTNER 1 (total 159).
+- ALREADY DELIVERED: DoubleLine (b03), Branch (b02), Sagis Diagnostics (b03), Weller (b02).
+- F1 PARTNER: TENEX.AI (tenex.ai, AI-native MDR, Sarasota FL). The flag may be a name collision; the queue should confirm against the
+  roster in brief_check.md before dropping it.
+- POSSIBLE (name-overlap only; all look like different companies except INDEVCO): Advance Solutions Corp. (vs AdvancedMD etc.),
+  Click / clickdimensions.com (vs ClickUp), Hengst Filtration North America (vs North), S.F.E. Group (vs Specialized),
+  INDEVCO Packaging Solutions (master has "INDEVCO Group" = its parent: treat as a duplicate/subsidiary of a master name),
+  Champion Energy Services (vs Champion), Paramount Hospitality Management (vs Paramount+), Northrop Realty (vs North),
+  The Trenches Global (vs Trench Group).
+Counts by funding_range, all rows: Funding unknown 139; $250M+ 2; $100M-$250M 6; $50M-$100M 4; $25M-$50M 3; $10M-$25M 1;
+$5M-$10M 1; $1M-$5M 3.
+Counts by funding_range, NEW rows: Funding unknown 127; $250M+ 2; $100M-$250M 6; $50M-$100M 3; $25M-$50M 2; $10M-$25M 1;
+$5M-$10M 1; $1M-$5M 3.
+
+Leads worth the queue's time (Clay description or range only; to confirm on an independent page):
+- Funding stated in the description: Aalo Atomics ($300M+ raised; first criticality July 2026), OJO Labs (more than $140M raised),
+  FieldPulse ($50M Series C 2025; range $50M-$100M), Relive ($7M; small).
+- Funding range $100M+: restor3d, IQ Fiber (PE-backed), Dominion Financial, OfficeSpace Software (Vista Equity, Resurgens),
+  Eagle Creek Renewable Energy (wholly owned by Ontario Power Generation, a provincial state-owned utility), Encino Energy ($250M+;
+  CPPIB JV with $1B+ commitment; EAP bought Chesapeake's Utica assets for $2.0B in 2018), Evergreen Residential ($250M+).
+- AUM / transaction scale stated: Nitya Capital ($3.0B AUM, $10B+ transactions), InvestRes ($1B+ AUM), Reliant Real Estate Management
+  (self-storage portfolio valued at ~$1.6B), Realty Austin Compass ($15.6B sales in 2024; partner of Compass, which is listed),
+  Guidance Residential ($10B+ financing provided).
+- Revenue bracket 500M-1B or 1B+ in Clay (bracket is an estimate): Private Client Select (1B-10B).
+- Parent named in the description (listing status of parent to check): StarTech Networks (Growval International), BB Americas Bank
+  (Banco do Brasil, listed), Click (Volaris Group), TPH&Co. (Perella Weinberg, listed), Eagle Creek (Ontario Power Generation),
+  AppRiver (OpenText, listed), ShelfGenie (Neighborly), Reverse Mortgage Solutions (Mortgage Assets Management), INTEGRITY Global
+  Security (Green Hills Software), FAM Construction (JV of Ferrovial, listed, and Allan Myers), KoMiCo USA (MiCo Group, Korea),
+  NauticStar Boats (Outdoor Network, 2026), BitRaser (Stellar), Hengst NA (Hengst), Guidance Residential (Guidance Financial Group),
+  CC Polymers (three PET/PTA producers), Intrepid (VitalSource), Raymond James Investment Management (Raymond James, listed).
+- Not operating brands / not eligible types, left in for the filter: Coltala Holdings, SUMMIT SQUARE EB5, High River Resources
+  (PE firm), Vitana (DSO investor platform), CyManII (DOE-funded institute), City Wide San Antonio (one franchise market).
+- Motorsport note: Armando Montelongo Companies says it supported a car in the Indianapolis 500 (2010) and has a motorsports company.
