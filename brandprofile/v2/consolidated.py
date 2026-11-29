@@ -44,6 +44,9 @@ def held():
     """names in a name-overlap pair that the duplicate review (dedupe_apply.py) has not decided yet: an interim build leaves them
     out, so nothing that might repeat a master name or another row is sent before it is checked"""
     sd = os.path.join(H, 'batches', 'b03', 'scratch_dedupe'); out = set(); dec = set()
+    hx = os.path.join(H, 'hold_extra.txt')                # names a researcher flagged for a fact check (listing, owner, F1 link): 'name | what to check', one a line
+    for l in (open(hx, encoding='utf-8') if os.path.exists(hx) else []):
+        if l.strip() and not l.startswith('#'): out.add(norm(l.split('|')[0].strip()))
     if not os.path.isdir(sd): return out
     for fp in glob.glob(os.path.join(sd, 'dec_*.jsonl')):
         for x in B.read_jsonl(fp):

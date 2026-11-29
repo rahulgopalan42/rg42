@@ -61,6 +61,7 @@ def apply_patch(d, p):
             d[f] = list(d.get(f) or []) + [x for x in add if json.dumps(x, sort_keys=True) not in have]
     for f in ('ownership_type', 'parent_immediate', 'parent_ultimate', 'parent_listed', 'pe_swf_owner', 'parent_backing', 'employees', 'countries', 'stores_or_sites'):
         if clean(p.get(f)) and clean(p.get(f)).lower() not in ('unknown', 'requires verification', 'not found'): d[f] = p[f]
+    if clean(p.get('verified')).lower() in ('closed', 'not a separate company'): d['_ver_out'] = clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
     if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
     for f in ('signals', 'sponsorships'):
         have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
@@ -166,6 +167,7 @@ def load(only=None):
         if st in ('dup', 'f1'): excluded.append((nm, ('Already delivered: ' if src.startswith('delivered') else 'Already on the master: ' if st == 'dup' else 'Holds a current F1 deal: ') + src, d['_cluster'])); continue
         if RUSSIA.search(clean(d.get('hq_country'))): excluded.append((nm, 'Russian company (geographic exclusion)', d['_cluster'])); continue
         if clean(d.get('f1_deal')): excluded.append((nm, 'Holds a current F1 deal (found when its news was read): ' + clean(d['f1_deal']), d['_cluster'])); continue
+        if d.get('_ver_out'): excluded.append((nm, 'Left out at the verification look: ' + d['_ver_out'], d['_cluster'])); continue
         if d.get('_own_listing'): excluded.append((nm, 'Its shares trade on an exchange (found when its news was read): ' + d['_own_listing'], d['_cluster'])); continue
         own = clean(d.get('ownership_type')).lower()
         if st == 'listed' and 'subsidiary' not in own and not re.search(r'(?i)\b(private|unlisted|not listed|family|founder|partnership|state|mutual|co-op)', own + ' ' + clean(d.get('outstanding'))):

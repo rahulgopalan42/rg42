@@ -79,7 +79,7 @@ ROUTE_TASKS = {'Equity funding (USD 100M+; exceptional 75-100M)': 'v01-v22 inves
 
 def sheet(wb, title, cols, rows, widths, wrap=(), first=False, freeze='A2'):
     ws = wb.active if first else wb.create_sheet(); ws.title = title[:31]; ws.append(cols)
-    for r in rows: ws.append([('' if v is None else v) for v in r])
+    for r in rows: ws.append([('' if v is None else v.lstrip('=+ ') if isinstance(v, str) and v[:1] in '=+' else v) for v in r])       # a text that starts with = would be read as a formula
     for j, w in enumerate(widths, 1):
         ws.column_dimensions[get_column_letter(j)].width = w
         h = ws.cell(1, j); h.font = Font(bold=True, color='FFFFFF'); h.fill = HEAD; h.alignment = Alignment(wrap_text=True, vertical='center')
@@ -102,7 +102,7 @@ def num(v):
 
 def main(path):
     tmp = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'coverage_build.xlsx')
-    rows, W, made = C.main(tmp, research_only=True, plain=True); Q = [t[3] for t in rows]              # the prospect list exactly as the lead workbook has it
+    rows, W, made = C.main(tmp, hold=True, research_only=True, plain=True); Q = [t[3] for t in rows]              # the prospect list exactly as the lead workbook has it
     D = B.load('b03'); Q3, W3, I3, tab3 = B.classify(D['recs']); X = B.classify.discovered
     R, raw = X2.register(D, Q3, W3, I3, X, 'b03'); leads = X2.clay_leads(R, 'b03')
     qn = {norm(B.clean(d['name'])) for d in Q}; wn = {norm(B.clean(d['name'])) for d in W}
