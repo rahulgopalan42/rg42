@@ -1,4 +1,4 @@
-"""Usage: consolidated.py <out.xlsx> [--record]
+"""Usage: consolidated.py <out.xlsx> [--record] [--research-only] [--plain]
 Every new brand in one workbook, in the format of the public-company master (22 columns, one tab per sector, rows by score):
 the research of every batch under the revised methodology, plus the qualifying brands of the user's older 48-tab sheet that are not
 on the master, re-scored under the same rubric (older.py). Tabs: All New Brands (the cross-sector ranking), one numbered tab per
@@ -6,7 +6,9 @@ sector (ranked), Verification Required (no financial route shown yet). Four colu
 (so unresolved finances or ownership stand apart from fully qualified prospects), Where It Came From, Your Marking on the Older
 Sheet and Template Already Built. A row whose brand already has a template on the user's trackers is filled green.
 --record writes v2/delivered/older.json (the older-sheet brands delivered here count as delivered from then on).
-Brands on the sheets the user named on 29 Nov 2026 are taken off last (user_removed.py); user_removed_applied.json lists them."""
+Brands on the sheets the user named on 29 Nov 2026 are taken off last (user_removed.py); user_removed_applied.json lists them.
+--research-only leaves the older-sheet brands out (only what the research found); --plain writes no colour on rows or tabs.
+The lead deliverable since 29 Nov 2026: consolidated.py <xlsx> --research-only --plain."""
 import glob, json, os, re, sys
 from collections import Counter
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
@@ -56,7 +58,7 @@ def held():
             p = [x.strip() for x in l.split(' | ')]
             if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
     return out
-def main(path, record=False, hold=False, keep_user=False):
+def main(path, record=False, hold=False, keep_user=False, research_only=False, plain=False):
     D = B.load(None); Q, W, I, tab = B.classify(D['recs'])
     keys = set()
     for d in Q + W + I: keys |= {norm(B.clean(d['name'])), loose(B.clean(d['name']))}
@@ -92,12 +94,18 @@ def main(path, record=False, hold=False, keep_user=False):
         Q = [d for d in Q if not off(al(d), 'ranked')]; W = [d for d in W if not off(al(d), 'verification')]
         old = [d for d in old if not off([d['name'], d['_brand']], 'ranked, older sheet')]
         json.dump(took, open(os.path.join(H, 'user_removed_applied.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    rows = [(d['A']['total'], d['sector'], research_cells(d), d) for d in Q] + [(d['A']['total'], d['sector'], older_cells(d), d) for d in old]
+    out_old = [] if research_only else old                  # --research-only: the older-sheet brands still set the scores, but are not written
+    rows = [(d['A']['total'], d['sector'], research_cells(d), d) for d in Q] + [(d['A']['total'], d['sector'], older_cells(d), d) for d in out_old]
     rows.sort(key=lambda t: (-t[0], -t[3]['A']['fin'], -t[3]['A']['fit'], str(t[2][0]).lower()))
     wl = [research_cells(d, watch=True) for d in W]             # before the extra columns are added to the writer's header
     P.COLS = P.COLS + EXTRA; P.WIDTH = P.WIDTH + [26, 34, 30, 46]; n22 = len(P.COLS) - len(EXTRA)
+    P.PLAIN = plain
     def paint(ws, L):
         g = 0
+        if plain:                                              # no colour at all on the rows or the tabs: the user read the colours as markings (29 Nov)
+            for i, c in enumerate(L, 2):
+                if c[n22 + 3]: ws.cell(i, n22 + 4).alignment = P.WRAP
+            return 0
         for i, c in enumerate(L, 2):
             ws.cell(i, n22 + 1).fill = STATUS_FILL.get(c[n22], STATUS_FILL['Fully qualified'])
             if str(c[n22 + 3]).startswith('Yes'):
@@ -122,5 +130,5 @@ def main(path, record=False, hold=False, keep_user=False):
     print('templates built (green):', sum(1 for t in rows if str(t[2][n22 + 3]).startswith('Yes')), '| insufficient', len(I))
     return rows, W, made
 if __name__ == '__main__':
-    rows, W, made = main(sys.argv[1], '--record' in sys.argv, '--hold' in sys.argv)
+    rows, W, made = main(sys.argv[1], '--record' in sys.argv, '--hold' in sys.argv, research_only='--research-only' in sys.argv, plain='--plain' in sys.argv)
     for t, k in made: print(f'  {t}: {k}')

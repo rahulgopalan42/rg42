@@ -31,7 +31,8 @@ Standing points from it:
 - Priority scores: missing information is not negative evidence. Since 28 Nov the rubric scores an unknown at the midpoint, and
   buying intent nobody researched takes the average found among researched companies, never zero; High still needs a confirmed, dated
   signal. Researchers read each company's news page (`v2/brief_b03.md` point 10, `v2/brief_signals.md`). Never raise a score without evidence.
-- The lead deliverable is one workbook for every new brand: `brandprofile/v2/consolidated.py <xlsx>` (public-company format, a ranked
+- (Superseded on 29 Nov 2026 by "What the user wants delivered" below.) Until then the lead deliverable was one workbook for every
+  new brand: `brandprofile/v2/consolidated.py <xlsx>` (public-company format, a ranked
   tab per sector, the cross-sector ranking, Verification Required, plus Qualification Status, Where It Came From, the user's marking
   and Template Already Built at the right; template rows green).
 - Limits met on 28 Nov: 20 subagents at once (hard); the machine has 4 CPUs, so the Workflow tool runs only 2 agents at a time: use
@@ -74,4 +75,21 @@ Standing points from it:
   `tools/remove_rows.py`, because a fresh build re-words two text cells on other rows. Before a build run `user_removed.py report`
   and decide its near matches (an alias never removes a row by itself: six of seven alias matches were other companies or parents).
   If the user names more sheets, run `user_removed.py extract` again with every sheet.
+- What the user wants delivered, 29 Nov 2026 15:25 UTC (verbatim, after I sent the 11,518-brand file): "What have you done? I've
+  asked you to remove the name of the brands that were there in the two sheets that were shared with you. But all you've done is
+  you've just given me a sheet with everything marked in green. What I've asked for you to do is just give me the new brands that
+  you've generated based on the research agent, uh, and not include the brands from those two sheets." So the lead deliverable is
+  now ONLY what the research found, minus the two sheets: `reports/F1-New-Brands-Research-Only.xlsx`, 6,797 qualified brands
+  (batch 1 698, batch 3 6,099; High 10, Medium 689, Watchlist 4,833, Low 1,265) on 47 sector tabs plus All New Brands and
+  Verification Required (1,707). The 4,721 older-sheet brands are NOT in it (they stay in `reports/F1-New-Brands-All-Sectors.xlsx`,
+  which is no longer sent unless the user asks). No colour anywhere except the header: no green rows, no green tabs, no status or
+  priority fills. I could not find what was "all green" (the file renders normally; my reading, not confirmed: the green tabs, the
+  green template rows and the green High / Confirmed / Fully qualified cells looked like markings), so colour stays off. Build:
+  `consolidated.py <xlsx> --research-only --plain`; the 29 Nov file was cut from the delivered workbook with
+  `tools/remove_rows.py <in> <out> - --drop-older --plain` so no score moved. The list page shows the same 6,797.
+  My mistake to learn from: the user had said "new brands that were created"; I guessed the wider reading and only offered the
+  narrow one. When "new brands" is ambiguous, it means the brands the research generated.
+- Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
+  one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
+  duplicate review and fix the patch matching before the next full build.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

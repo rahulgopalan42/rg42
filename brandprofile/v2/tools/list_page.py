@@ -47,9 +47,11 @@ def main(xlsx, out):
     with open(os.path.join(out, 'brands.json'), 'w', encoding='utf-8') as f:
         f.write('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in recs) + '\n]\n')
     here = os.path.dirname(os.path.abspath(__file__)); html = open(os.path.join(here, 'list_page.html'), encoding='utf-8').read()
+    nnew = sum(1 for r in q if r[7] == 0); nold = len(q) - nnew
+    split = (f'<b>{nnew:,}</b> were found by the new research and <b>{nold:,}</b> are from your older sheet, re-scored.' if nold else
+             'All of them were found by the new research; brands on your Batch 2 and Wave 1 sheets and brands from your older sheet are not included.')
     built = datetime.datetime.fromtimestamp(os.path.getmtime(xlsx), datetime.timezone.utc); date = f'{built.day} {built:%b %Y}'
-    for k, val in {'__NQ__': f'{len(q):,}', '__NV__': f'{len(v):,}', '__NS__': str(len(sectors)), '__NNEW__': f'{sum(1 for r in q if r[7] == 0):,}',
-                   '__NOLD__': f'{sum(1 for r in q if r[7] == 1):,}', '__DATE__': date, '__SECTORS__': json.dumps(sectors, ensure_ascii=False), '__STATUS__': json.dumps(status, ensure_ascii=False)}.items():
+    for k, val in {'__NQ__': f'{len(q):,}', '__NV__': f'{len(v):,}', '__NS__': str(len(sectors)), '__SPLIT__': split, '__DATE__': date, '__SECTORS__': json.dumps(sectors, ensure_ascii=False), '__STATUS__': json.dumps(status, ensure_ascii=False)}.items():
         html = html.replace(k, val)
     assert '__' not in re.sub(r'__proto__', '', html), 'a placeholder was left in the page'
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)

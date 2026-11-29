@@ -38,6 +38,7 @@ h1 { font-family: var(--display); font-weight: 600; font-size: 30px; line-height
 .views button { font: 600 13px var(--text); padding: 7px 12px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); color: var(--muted); cursor: pointer; }
 .views button[aria-pressed="true"] { background: var(--band); border-color: var(--band); color: var(--band-ink); }
 .filters { display: grid; grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr)); gap: 8px; }
+.filters.four { grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); }
 .filters label { display: flex; flex-direction: column; gap: 3px; min-width: 0; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .filters input, .filters select { font: 400 14px var(--text); letter-spacing: 0; text-transform: none; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; min-width: 0; width: 100%; box-sizing: border-box; }
 :is(input, select, button):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
@@ -89,7 +90,7 @@ main.wrap { padding-block: 8px 40px; }
 
 <header class="band"><div class="wrap">
   <h1>F1 New Brands</h1>
-  <p><b>__NQ__</b> qualified non-public brands across <b>__NS__</b> sectors, none on your master sheet. <b>__NNEW__</b> were found by the new research and <b>__NOLD__</b> are from your older sheet, re-scored. Ranked by priority score. Built __DATE__.</p>
+  <p><b>__NQ__</b> qualified non-public brands across <b>__NS__</b> sectors, none on your master sheet. __SPLIT__ Ranked by priority score. Built __DATE__.</p>
 </div></header>
 
 <div class="bar"><div class="wrap">
@@ -120,7 +121,7 @@ main.wrap { padding-block: 8px 40px; }
   var PRI = ['High', 'Medium', 'Watchlist', 'Low', 'To verify'];
   var PRI_NOTE = ['High (75 to 100)', 'Medium (55 to 74)', 'Watchlist (35 to 54)', 'Low (below 35)'];
   var STATUS = __STATUS__;
-  var PAGE = 200, all = [], hits = [], shown = 0, view = 0;
+  var PAGE = 200, all = [], hits = [], shown = 0, view = 0, hasOld = false;
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var num = function (n) { return n.toLocaleString('en-US'); };
@@ -131,7 +132,7 @@ main.wrap { padding-block: 8px 40px; }
 
   // record: [name, headquarters, sector, priority, score, reach, status, source, template, description, list, rank]
   function rowHtml(r) {
-    var tags = '<span>' + esc(STATUS[r[6]]) + '</span><span>' + (r[7] ? 'From your older sheet' : 'New research') + '</span>' + (r[8] ? '<span class="tpl">Template already built</span>' : '');
+    var tags = '<span>' + esc(STATUS[r[6]]) + '</span>' + (hasOld ? '<span>' + (r[7] ? 'From your older sheet' : 'New research') + '</span>' : '') + (r[8] ? '<span class="tpl">Template already built</span>' : '');
     return '<div class="row"><div class="rk">' + r[11] + '</div><div class="co"><div class="nm">' + esc(r[0]) + '</div><div class="ds">' + esc(r[9]) + '</div><div class="tags">' + tags + '</div></div>' +
       '<div class="hq">' + esc(r[1]) + '</div><div class="sec">' + esc(SECTORS[r[2]] || '') + '</div><div class="pr"><span class="chip p' + r[3] + '">' + PRI[r[3]] + '</span></div>' +
       '<div class="sc"><span class="lbl">Score </span>' + r[4] + '</div><div class="rch">' + esc(r[5]) + '</div></div>';
@@ -173,7 +174,8 @@ main.wrap { padding-block: 8px 40px; }
   });
 
   fetch('brands.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
-    all = data; all.forEach(function (r) { r[12] = fold(r[0] + ' ' + r[1]); r[13] = fold(r[0]); });
+    all = data; all.forEach(function (r) { r[12] = fold(r[0] + ' ' + r[1]); r[13] = fold(r[0]); if (r[7] === 1) hasOld = true; });
+    if (!hasOld) { $('fsrc').parentNode.hidden = true; $('fsrc').parentNode.parentNode.className = 'filters four'; }
     apply();
   }).catch(function () {
     $('count').textContent = 'The list did not load'; $('rows').innerHTML = '<p class="note">The list did not load. Close this page and open it again.</p>';

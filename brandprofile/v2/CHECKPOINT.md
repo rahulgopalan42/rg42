@@ -6,7 +6,14 @@ Read first: `INSTRUCTION-COVERAGE-AND-PRIORITISATION.md` (the user's third instr
 `batches/b03/tasks.md` (every task), `batches/b03/launch_log.md` (what each run returned, every audit miss rate, every
 "F1 CHECK" / "FINAL CHECK" flag), `batches/b03/pending.txt` (what is still to launch, in priority order).
 
-**Update, 29 Nov 15:10 UTC**: the user asked for the brands on two of their sheets to be removed (CLAUDE.md, "Removal
+**Update, 29 Nov 15:35 UTC: WHAT THE USER HAS NOW**: `F1-New-Brands-Research-Only.xls` (from `reports/F1-New-Brands-Research-Only.xlsx`):
+only the brands the research found, 6,797 qualified (batch 1 698, batch 3 6,099), no brands from the user's two sheets, no
+older-sheet brands, no colour. The user rejected the 11,518-brand file sent at 15:10 (CLAUDE.md, "What the user wants delivered").
+Every later delivery follows that: after step 3 below, build the lead file with
+`consolidated.py reports/F1-New-Brands-Research-Only.xlsx --research-only --plain`, send THAT as the single .xls card and build the
+list page from it.
+
+**Update, 29 Nov 15:10 UTC** (superseded by the paragraph above): the user asked for the brands on two of their sheets to be removed (CLAUDE.md, "Removal
 instruction"). The list is now 11,518 qualified brands (batch 1 698, batch 3 6,099, older sheet 4,721; High 11, Medium 769,
 Watchlist 8,902, Low 1,836; 212 green template rows), Verification Required 1,707. Sent as .xls and on the list page. The figures
 in the next paragraph are the morning's, before the removal.

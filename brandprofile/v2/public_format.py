@@ -18,6 +18,7 @@ SHORT = {'Industrial Machinery & Equipment': 'Industrial Machinery', 'Media, Ent
          'Building Products & Materials': 'Building Products', 'Medical Devices & Diagnostics': 'Medical Devices'}
 FILLS = {k: PatternFill('solid', fgColor=v) for k, v in {'High': 'C6EFCE', 'Medium': 'FFEB9C', 'Watchlist': 'FCE4D6', 'Low': 'EDEDED', 'To Verify': 'FCE4D6', 'Confirmed capacity': 'C6EFCE',
                                                           'Indicative capacity': 'FFF2CC', 'Unverified capacity': 'FCE4D6'}.items()}
+PLAIN = False    # True: no colour on the data rows (consolidated.py --plain); the header keeps its fill
 HEAD = PatternFill('solid', fgColor='1F3864'); WRAP = Alignment(wrap_text=True, vertical='top'); TOP = Alignment(vertical='top')
 MONEY = '[>=1000000000]$#,##0.00,,,"B";[>=1000000]$#,##0,,"M";$#,##0'; LONG = {5, 11, 12, 13, 15, 16, 17, 18, 19, 21}
 IDX = {c: B.COLS.index(c) for c in COLS if c in B.COLS}
@@ -43,7 +44,7 @@ def sheet(wb, title, rows, first=False):
         for j in range(1, len(COLS) + 1): ws.cell(i, j).alignment = WRAP if j in LONG else TOP
         if isinstance(ws.cell(i, 8).value, (int, float)): ws.cell(i, 8).number_format = MONEY
         ws.cell(i, 22).number_format = '0.0'
-        for j in (4, 20):
+        for j in (() if PLAIN else (4, 20)):
             fl = FILLS.get(ws.cell(i, j).value)
             if fl: ws.cell(i, j).fill = fl
     return ws
