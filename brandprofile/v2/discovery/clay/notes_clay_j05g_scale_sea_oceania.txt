@@ -1,0 +1,87 @@
+Clay discovery stream, batch 3, KEY clay_j05g_scale_sea_oceania (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue (its "SE Asia + Australia/NZ" part stopped after p0 with more remaining; its "Japan, Korea,
+China, Taiwan, HK, Macao, Mongolia" part gave only 11 rows). Tools: mcp__Clay__search-companies and load-more-search-results only.
+No enrichment, no render, no WebSearch/WebFetch, no git. Helper: v2/batches/b03/scratch_cla/save_j05g.py (skips rows whose LinkedIn
+URL is already in clay_j05_scale_no_revenue.jsonl, so j05's own rows are not saved twice).
+OUT: v2/discovery/clay/clay_j05g_scale_sea_oceania.jsonl, 123 rows. Pages read: 10 (the cap).
+
+Queries
+Q1 (j05 base, unchanged): company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name in (<list>) and is_headquarters = true)
+Q1-norev (task: East Asia again WITHOUT the revenue condition): company_type as Q1, estimated_employee_count >= 2000,
+  company_size in ("5,001-10,000","10,001+"), no annual_revenue condition, locations.any(country_name in (<list>) and is_headquarters = true)
+
+Part : pages : rows returned : rows saved (new to the Clay stream) : more remained?
+Q1 Indonesia                                              : 1 (p0) : 17 : 11 (6 were in j05) : NO - complete
+Q1 Australia, New Zealand                                 : 1 (p0) :  8 :  4 (4 in j05)      : NO - complete
+Q1 Singapore, Malaysia                                    : 1 (p0) : 10 :  3 (7 in j05)      : NO - complete
+Q1 Vietnam, Thailand, Philippines, Cambodia, Myanmar, Laos, Brunei : 1 (p0) : 9 : 6 (3 in j05) : NO - complete
+Q1-norev Japan                                            : 1 (p0) : 17 : 15 (Recruit Co. and Yusen Logistics were in j05) : NO - complete
+Q1-norev South Korea                                      : 1 (p0) :  4 :  4 : NO - complete
+Q1-norev China, Hong Kong, Taiwan, Macao, Mongolia        : 4 (p0-p3) : 80 : 80 : YES - UNFINISHED (hasMore true after p3)
+So Q1 for South-East Asia and Oceania is now paged to the end: 44 rows in all, of which j05 had 20 (j05's "hasMore" on that part
+was the last page boundary, not a large remainder). Australia/NZ gave only 8 rows under Q1: Clay's company_type/revenue tagging
+keeps most large Australian private companies out of this query, not a sign the market is exhausted.
+
+Test asked by the task (was the thin East Asia result caused by the revenue filter?): YES for the most part. j05 got 11 rows for all of
+East Asia with the revenue condition; without it, size 5,001+ alone gives 17 Japanese, 4 Korean and 80+ Chinese/HK/Taiwanese rows
+(China part not finished). Almost every one of these rows carries a Clay bracket of 500M-1B or above (1B-10B, 10B-100B, 100B-1T),
+which the Q1 condition excluded; their head-counts are large (Huawei 143,169, NTT DATA 61,783, OPPO 56,454, ByteDance 49,897).
+Japan and Korea stay thin even without the condition (17 and 4 rows): most large Japanese and Korean companies are tagged
+"Public Company" in Clay, and many private ones have LinkedIn staff counts under 2,000. Note that for this route the revenue bracket
+is no longer "low", so these rows qualify (if at all) through revenue or scale, not the alternative-indicator route.
+
+Left for a follow-up run:
+- Q1-norev China/HK/Taiwan/Macao/Mongolia p4+ (rows came back roughly by bracket; later pages will hold 500M-1B and lower). Split by
+  country (China alone; Hong Kong alone; Taiwan alone) and then by company_size ("10,001+" then "5,001-10,000") if needed.
+- Q1-norev for size "1,001-5,000" in Japan, Korea, China, Taiwan, Hong Kong (not run; task limited the test to 5,001+).
+- Q1-norev (5,001+) for SE Asia and Oceania (Indonesia, Australia, Singapore, Malaysia, Thailand, Philippines, Vietnam) to see what the
+  revenue condition hid there too (not in this task; the same effect is likely).
+- Australia/NZ without the employee-count floor (company_size only), by industry.
+
+Counts by check status (disc_check.py, 123 rows): NEW 60, ALREADY DELIVERED 23, IN MASTER 22, POSSIBLE 11, LISTED 5, F1 PARTNER 2.
+By part: Indonesia NEW 11; Australia/NZ NEW 1 / DELIVERED 2 / MASTER 1; Singapore-Malaysia NEW 2 / POSSIBLE 1;
+Vietnam-Thailand-Philippines NEW 3 / DELIVERED 1 / POSSIBLE 1 / LISTED 1; Japan NEW 2 / MASTER 4 / DELIVERED 3 / POSSIBLE 3 / LISTED 2 / F1 1;
+Korea NEW 2 / DELIVERED 2; China-HK-Taiwan NEW 39 / MASTER 17 / DELIVERED 15 / POSSIBLE 6 / LISTED 2 / F1 1.
+F1 PARTNER: PwC Japan (PwC), ByteDance. LISTED: Filinvest Land, Mitsui Chemicals, MODEC, HNA Technology, China Securities.
+POSSIBLE (reviewer to decide): GoTyme (= GoTyme Bank, delivered b03: same group, likely a repeat), Personal Collection (name collision
+with "Persona": different company), LINE (collision with "Linear"; LINE is LY Corporation's), NTT DOCOMO BUSINESS (master has NTT Docomo:
+likely same group), SMBC Group (row says SMFG shares trade: leave out), CHINT (master has Chint New Energy), Epic Group (collision with
+Epicor/Epic Systems: different company), Bosch China (Bosch on master), bilibili Group (row says NASDAQ: BILI; HKEX: 9626: leave out),
+John Swire & Sons (master "Left Out"), Lee Kum Kee (China) Trading (Lee Kum Kee on master).
+
+Counts by funding_range, all rows: Funding unknown 107; $250M+ 8; $100M-$250M 3; $25M-$50M 1; $10M-$25M 1; $1M-$5M 1; Under $1M 2.
+NEW rows: Funding unknown 52; $250M+ 3 (United Imaging Healthcare, Pharmaron, Lianjia); $100M-$250M 1 (Agricultural Bank of China);
+$25M-$50M 1 (Sunshine Insurance); $10M-$25M 1 (Asiainfo); Under $1M 2 (Fisher & Paykel Appliances, CMC Global).
+
+Data notes for the queue researchers (descriptions are the companies' own words; a Clay row is a lead, not a fact):
+- Listing status stated or implied in the row itself, NEW by check.py but likely out: Pharmaron (row: "Stock Code: 300759.SZ/3759.HK"),
+  J&T Express (row: "Stock Code: 1519.HK"), 东方财富 / East Money (row's website is a stock quote page, sz300059). Verify on a page before
+  anything else: Korean Air, Agricultural Bank of China ("wholly state-owned" per row), Shanghai Pudong Development Bank, Evergreen Line
+  (trading name of the Evergreen Group's container lines incl. Evergreen Marine Corp. (Taiwan)), United Imaging Healthcare, TCL CSOT,
+  SAIC-GM-Wuling, Sunshine Insurance, Home Credit China, Asiainfo, Vanke Service, Lianjia.
+- Descriptions name a parent (rule 7): Mandiri Tunas Finance (PT Bank Mandiri (Persero) Tbk 51%, PT Tunas Ridean Tbk 49%), PT Sinarmas
+  Multifinance and MyRepublic ID (Sinar Mas Group), Telkomsigma (Telkom Group), PT Cipta Kridatama (ABM Investama / TMT; was in j05),
+  PT Amerta Indah Otsuka (Otsuka), Chemco Harapan Nusantara (R&D with Nissin Kogyo), Mie Gacoan (PT Pesta Pora Abadi), Astra Daihatsu Motor,
+  Mitsubishi Motors Krama Yudha Indonesia, OPPO Indonesia (OPPO), inspiro (Altius Link, KDDI / Mitsui & Co.), Yusen Logistics SAO Region
+  (Yusen Logistics, Tokyo), Reed Elsevier Philippines (RELX; in j05), CMC Global (CMC Corporation), Filinvest Land (Filinvest Development
+  Corporation), Sony Mobile (Sony), NTT DOCOMO BUSINESS (formerly NTT Communications), SK Engineering & Construction (SK ecoplant),
+  Hyundai Engineering, Gammon Construction (Jardine Matheson and Balfour Beatty), Langham Hospitality (Great Eagle Holdings), DFS Group
+  (LVMH majority, Robert Miller), Leighton Asia (CIMIC Group), Fleet Management (The Caravel Group), Sunda International (member company
+  Leshushi listed on HKEX Nov 2025; the group itself is not stated as listed), Bosch China (Bosch), JINGDONG Logistics and JDT (JD.com),
+  Ping An Technology (Ping An Group), Cainiao (no parent in row), Home Credit China (Home Credit N.V.), China Top Credit 中腾信 (CITIC PE),
+  华润万家 / CR Vanguard (China Resources, state-owned), 中信保诚人寿 (50/50 CITIC Group and Prudential plc), China Securities (CITIC
+  Securities and China Jianyin), Vanke Service (China Vanke), Sinopec International Petroleum Service (Sinopec Oilfield Service, SSC),
+  富士康C次集团 (Foxconn Technology Group), HNA Technology (HNA Group), FAW-Volkswagen, SAIC Volkswagen, BMW Brilliance, SAIC-GM-Wuling
+  (joint ventures), Alcatel-Lucent Shanghai Bell (row: central SOE under SASAC), Bestseller Fashion Group China (Holch Povlsen family),
+  完美(中国) / Perfect China (Perfect Resources, Malaysia).
+- Partnerships (professional services networks): PwC Japan, PwC China, KPMG China, Ernst & Young (China), BDO China Shu Lun Pan;
+  ABeam Consulting is a company. Keep as leads only if the professional-services scope covers them.
+- Not operating companies in the usual sense or poor rows: Synapxe (national HealthTech agency, Singapore), PSA Singapore (port operator;
+  owner not stated in the row), "Chinese Telecom" (description "-", no domain: probably a junk page), Anbang Insurance (taken over and
+  restructured; check whether it still trades under that name), Ele.me 饿了么 (row says funding USD 2.34bn incl. USD 1.25bn from Alibaba
+  and Ant in 2016: a figure to confirm, and its current ownership).
+- Names: ten Chinese-script names are kept exactly as Clay gives them; an English gloss was added in a separate field "gloss_en"
+  (researcher's gloss, not a Clay value). Descriptions were cut to the opening and any ownership sentence, as brief_clay.md asks.

@@ -1,0 +1,69 @@
+Clay discovery stream, batch 3, KEY clay_j09g_funded_band_india (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Base query (as clay_j09a, for India): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(country_name = "India" and is_headquarters = true), one industry at a time.
+Extra part from the task line: company_size "1,001-5,000" with the same revenue brackets.
+OUT: v2/discovery/clay/clay_j09g_funded_band_india.jsonl (174 rows, appended after every page). Calls: 10 (the cap; one returned 0 rows).
+Helper: v2/batches/b03/scratch_cla/j09g_save.py (dedupes by domain within the file; descriptions shortened to one line).
+Read first: notes_clay_j06 (its Q1/Q2 read India 1,001-5,000 for some industries without a revenue bracket; no India 201-1,000 part)
+and notes_clay_j07 (no India part); notes_clay_j05f_scale_india (India 5,001+ staff band). 9 rows here share a domain with an
+earlier Clay file and carry "also_in" (clay_j03 4, clay_b 1, clay_j07 1, clay_j01b 1, clay_j05f 1, clay_j06 1).
+
+Query : pages read : rows saved : more remained?
+Q1 Software Development, 201-1,000 : 3 (p0-p2) : 60 : YES - UNFINISHED (largest part; continue from p3)
+Q2 Financial Services, 201-1,000 : 1 : 20 : YES - UNFINISHED (continue from p1)
+Q3 Technology, Information and Internet, 201-1,000 : 1 : 20 : YES - UNFINISHED (continue from p1)
+Q4 Computer and Network Security, 201-1,000 : 1 : 20 : YES - UNFINISHED (continue from p1)
+Q5 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing (one query), 201-1,000 : 1 : 20 : YES - UNFINISHED
+Q6 IT Services and IT Consulting, 201-1,000 : 1 : 20 : YES - UNFINISHED (continue from p1)
+(Q7) 1,001-5,000, Software Development only, founded>=2005, same brackets : 1 call : 0 rows : NO - Clay holds no row in this band
+Q8 1,001-5,000, all 8 industries together, NO founding-year filter, same brackets : 1 : 14 : NO - FINISHED (hasMore false)
+So the 1,001-5,000 part is complete: Clay gives almost every Indian 1,001-5,000 firm a revenue bracket of 75M+; only 14 rows sit
+in the low brackets, mostly NBFCs and size-band errors (LabelOps 8 staff, Prajapati NexaTech 1 staff).
+
+Left for a follow-up run (exact queries as above): Q1 from p3; Q2, Q3, Q4, Q5, Q6 from p1. If any part runs past 10 pages, split
+by company_size ("201-500" then "501-1,000"). Not run: year_founded IS NULL variant of Q1-Q6 (in j09a this found funded firms the
+base query cannot return); annual_revenue IS NULL for India 201-1,000; revenue "75M-200M" for India 201-1,000; Telecommunications.
+
+Counts by funding_range per part (all rows):
+Q1 Software: unknown 46; $50M-$100M 1; $25M-$50M 3; $10M-$25M 5; $5M-$10M 4; $1M-$5M 1
+Q2 Financial Services: unknown 8; $250M+ 1; $100M-$250M 2; $50M-$100M 4; $25M-$50M 1; $10M-$25M 4
+Q3 Tech/Internet: unknown 7; $50M-$100M 2; $25M-$50M 2; $10M-$25M 7; $1M-$5M 2
+Q4 Security: unknown 18; $5M-$10M 2
+Q5 Biotech/Medical/Semis: unknown 17; $50M-$100M 1; $10M-$25M 1; $5M-$10M 1
+Q6 IT Services: unknown 19; $1M-$5M 1
+Q8 1,001-5,000: unknown 11; $50M-$100M 1; $10M-$25M 2
+All rows: unknown 126; $250M+ 1; $100M-$250M 2; $50M-$100M 9; $25M-$50M 6; $10M-$25M 19; $5M-$10M 7; $1M-$5M 4.
+NEW rows: unknown 121; $250M+ 1; $100M-$250M 1; $50M-$100M 8; $25M-$50M 5; $10M-$25M 19; $5M-$10M 7; $1M-$5M 4.
+
+Counts by check status (disc_check.py): NEW 166, ALREADY DELIVERED 4, POSSIBLE 3, IN MASTER 1 (total 174).
+By part: Q1 NEW 59 / POSSIBLE 1; Q2 NEW 17 / DELIVERED 2 / MASTER 1; Q3 NEW 19 / DELIVERED 1; Q4 NEW 20; Q5 NEW 18 / DELIVERED 1 /
+POSSIBLE 1; Q6 NEW 19 / POSSIBLE 1; Q8 NEW 14.
+Not NEW: ALREADY DELIVERED Cashfree (b02), Neo Wealth and Asset Management, EloElo, Croissance Clinical Research (b03); IN MASTER CoinDCX.
+POSSIBLE to decide: ARCON (matched Arconic - a different company; ARCON is an Indian PAM security vendor: keep), Absolute (absolute.bio,
+matched Absolute Hotel Services / Absolute Security - different companies: keep), TekIT Software Solutions (matched Hamdard
+Laboratories (India) - unrelated: keep, though a small staffing firm).
+
+NEW rows with a Clay funding range of $50M+ (leads; confirm the equity total on an independent page):
+DMI Finance ($250M+), Raise Financial Services ($100M-$250M; Dhan), Classplus ($50M-$100M in Clay, but its own description states
+USD 160M raised to date), Credgenics, Refyne India, smallcase, Gaana (Times Internet subsidiary; Tencent backing), Bizongo,
+Concept Medical, Saarathi Finance (all $50M-$100M).
+Descriptions stating funding Clay does not show: INDmoney (USD 143M from Tiger Global, Steadview, Dragoneer, Sixteenth Street;
+Clay says $10M-$25M), 4baseCare (Series B INR 128 crore in 2026; Clay unknown), EloElo (USD 50M; already delivered).
+Other funded NEW names worth research despite low Clay bands: GoKwik (Sequoia, Matrix, RTP), Jar (Tiger Global), Propelld,
+Easebuzz, Atlys, Kale Logistics, Bolt.Earth, ShopDeck, Pronto and Snabbit (2024-25 quick-service start-ups), HealthPlix, Cropin,
+CredAble, WebEngage, CashKaro, True Balance (SoftBank, Naver), Trustt (Khosla), BetterPlace, ZestMoney.
+Listed or subsidiary (rule 7; confirm before research): Unicommerce (own description: listed on NSE/BSE), Muthoot Capital Services
+(says listed on BSE), Arman Financial Services and TechD Cybersecurity "Limited" (listing to check), Mettl (Mercer / Marsh McLennan),
+iamneo (majority NIIT Ltd), Gaana (Times Internet), L&T Semiconductor Technologies (Larsen & Toubro), CG Semi (CG Power and Industrial Solutions JV),
+Shilpa Biologicals (Shilpa Medicare), CRIF India (CRIF, Italy), Tyger Home Finance (ex-Adani Housing Finance; owner to confirm),
+Aspiring Minds (SHL), AFour (Alten), Value Point Systems (Noventiq), Happay (MakeMyTrip link to confirm), Get It Rent (Innovatiview).
+Captive centres, not prospects as they stand: BCE Global Tech (Bell Canada), Nissan Digital India, Nexteer India Technical Center,
+NationsBenefits India, Xcitium India, AMPHENOL (Amphenol Interconnect India), InSnap (Spokesly Inc).
+Size bands are unreliable: many 201-1,000 rows show under 100 staff (TeamsWork.In 41, TalentRabbit 31, ASD Cyber Security 36,
+Codeology AI 11, Cyber Forensic and Investigation 8, Get It Rent 25, Aviin 33); agencies and staffing firms dominate Q1, Q4, Q6.
+Data note: Refyne India's Clay domain is only page.link (a redirect host), left blank; Auxein Medical's Clay domain is a linkpop page
+(left blank; its description gives auxein.com as email domain); Croissance's LinkedIn slug "fenergo-us" looks mismatched.
+Revenue-bracket note: as in Israel, Clay places well-funded Indian firms (Raise, smallcase, INDmoney, Classplus, DMI Finance) at
+10M-75M; the bracket is not a guide to scale for venture-backed Indian firms.

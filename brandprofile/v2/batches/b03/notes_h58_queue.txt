@@ -1,0 +1,29 @@
+h58_queue (queue researcher, 29 Nov 2026). INPUT in_h58.jsonl: 80 lines, all handled.
+Result: MAIN 26, WATCH 13, DUPS 41. WebSearch used: 5 of 6.
+
+check.py run on every input name with and without website, plus parent, trading and English names (Boon Rawd, SOCAR, Soprema, Wismo,
+MAV, PPF Group, NKG, Power International, SIAC Construction, Ramboll, Sirti were already known; see DUPS).
+
+MAIN (route): Schmidt + Clemens (A revenue; lead was its Spanish entity Schmidt-Clemens Spain), Solvia (A), Cadena SER (A; lead
+"Sociedad Espanola De Radiodifusion"), Arrocerias Pons (A), Manzanilla Olive / Oleand (A), Persentili Internacional (A), Optica del
+Penedes (A, conf low: no company page opened), Granitor (A), Simoldes (A), Sodalis Group (A), Grupa Specjal (A), JIP vychodoceska (A,
+conf low: no company page), Agrolok (A), CETIN (A; parent PPF Group is on the master, kept and marked), Vestjyllands Andel (A),
+Skanemejerier (A), Euro Pool Group (A; lead was La Palette Rouge Iberica, recorded under the group), stow Group (A), Sotreq (A:
+audited 2024 revenue BRL 12.87bn, net profit BRL 837m, 84.6% Pertos Participacoes; strongest find of this file), Sport Dimension (C),
+Sonai Dairy (C), Siddiqsons Group (C), SOCADEL (C, distressed state utility), Stavebniny DEK (C, low), Sterilite (C, low), St Michel (C).
+Coface CEE Top 500 rows give 2023/2024 turnover, net profit and staff (columns read from scratch_k04/coface.txt).
+
+WATCH: Shinbo, SOC Experts, Sip, Agrokasa, Star Services, SSW Advanced Technologies, Mobile AS (turnover conflict NOK 5.39bn list vs
+173.6m registry summary), Sinai Cement (own EGX listing to check), and under 'no page':
+  Sino-US United MetLife Insurance (metlife.com.cn 503 x2), State Grid Brazil Holding (site 403, pt.wikipedia 404),
+  Supermercados Stock (stock.com.py 503 x2), Slutsk Cheese-Making Plant (complimilk.com redirects to localhost), SmartCash PSB (403; airtel.africa 403).
+
+DUPS: listed 3 (Bogdanka, SGTM, plus A1 Bulgaria via parent); national entities / plants of multinationals 24; already known
+(master or delivered) 9; closed 1 (SmartLynx, insolvent Dec 2025); Russian 1 (SPLAT, Moscow address); not a commercial prospect 3
+(Stealth LinkedIn placeholder, Yle, shopinist domain for sale); Almaraz-Trillo AIE (joint operating vehicle).
+"BULGARIA JSC" was a truncated Coface row: rank 412 is A1 BULGARIA JSC.
+
+Not researched: none. Sites that would not open: prisa.com, cadenaser.com, arroceriaspons.com (used .es), granitor.se (header overflow),
+oleand.com (used oleand.es), sgtm-maroc.com (bot wall), casablanca-bourse.com, opticadelpenedes.com, empresite (429).
+Leads for others: Euro Pool Group and Schmidt + Clemens group are new parents; Intrum (Solvia), PRISA (SER), Grupo HAME (Agrokasa),
+Pertos Participacoes (Sotreq) owners still to verify.
