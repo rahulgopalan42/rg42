@@ -1,0 +1,34 @@
+r40_queue (batch 3, queue mode) - NOTES, 29 Nov 2026
+INPUT: v2/batches/b03/in_q40.jsonl, 80 lines, all checked with check.py (plus alias, legal-suffix-free and website variants).
+WebSearch: 0 used (limit 0). WebFetch only. Many company sites refused (403/503) and several Wikipedia titles were 404; elEconomista rate-limited (429) at first, later worked.
+
+RESEARCHED
+MAIN (25): Zipair Tokyo (C), Madsack Mediengruppe (A), M+R Spedag Group (A), IXL Learning (C), Abercrombie & Kent (C), Yeo Valley (C),
+ Agravis Raiffeisen (A), Grupo Acerero (C), Finsa (C), Grupo Collado (C), Grupo CICE (C, weak: two rankings), Grupo Gayosso (C),
+ Groupe E (A), Maurten (C), Jindal Power (C), Al Dahra (C), Adani Airport Holdings (C), Aeropuertos Argentina (C),
+ ANA Aeroportos de Portugal (C), Royal Commission for AlUla (A: state backing + sponsorship), Zus Coffee (C), Molten (C),
+ Primor (A, via Primor Investment Management sales), JFE Engineering (C), Grupo Chufani (C; sector corrected from Retail to Construction).
+WATCH (9): El Cid Resort, Jones Capital, Mojo Concerts, MOMO (input "Momo" ambiguous; MOMO S.r.l. assumed), JOEY Restaurant Group
+ (Clay data only), Aspen Skiing Company, Grupo Altex, İşler Kitabevleri, Dulces de la Rosa.
+
+LEFT OUT (DUPS, 39)
+ In master / delivered: Sonepar Spain, Grupo Caliente, Grupo Coppel, John Lewis & Partners, McFit (RSG Group), XS Energy (Amway),
+  Grupo Empresarial Ángeles (now Grupo Vazol), Hotelplan Group (now DERTOUR), Ib Opco Holding (Iberia holding), Met Energia España (MET Group),
+  IXIS Securities (Natixis alias).
+ Listed: Grupo Aeroméxico (NYSE Nov 2025), Grupo Accel (BMV), Aevis Holding (SIX), JINGDONG Logistics (HKEX), Jio (NSE/BSE Oct 2026).
+ Not a separate company: Bayer Hispania, Netflix España, Enel Iberia, Aguas Danone, ISS Schweiz, JBS Australia, ISUZU Group Thailand,
+  J&T Express Brasil, J&T Express Thailand, Mizuno Golf, J&J Innovative Medicine, JioSphere, Wagen Group Retail España,
+  Modelo Continente International Trade (link to Sonae from name only; page 410), ADQ Food & Agriculture.
+ Not a commercial prospect: Spital Wallis, Adif-Alta Velocidad, İş Sağlığı ve Güvenliği Genel Müdürlüğü, Jollibee new, Job Hunt Live,
+  Jobs of Maldives, J. L. Harrison & Sünn, İş İlanları.
+
+NOT RESEARCHED (no page could be opened; no line written)
+ MACFit (macfit.com and macfit.com.tr 403; no Wikipedia article found), Farmacéuticos Maypo (site 503 repeatedly),
+ Grupo Alerta (grupoalerta.com is a parked domain), JAL International Co. Ltd. (jalint.com.sa 403), Asia Jet (asiajet.com does not resolve),
+ Al Islami Foods (site 503 / empty), Izhar Group of Companies (izhar.com shows only a heading; about page 404).
+
+GAPS
+ Few revenue figures for Mexican Expansión 500 names (ranking page has no figures): Route C rests on rank + site scale, conf low.
+ Ownership "requires verification" for most Mexican firms, Maurten, Molten, IXL, Al Dahra.
+ Newsroom checks failed for Agravis (404), Madsack (blocked), Adani Airports (no dated news), Aeropuertos Argentina.
+ Clay USD 1B-10B brackets on small LinkedIn pages are frequently data errors (see DUPS).

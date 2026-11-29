@@ -1,0 +1,32 @@
+h04_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_h04.jsonl, 72 companies from the Hurun Global Unicorn Index 2026 (valuation USD 1bn, list valuation date 1 Jan 2026, published 25 Jun 2026) that no stream had found.
+Method: company sites first, then zh/en Wikipedia (en Wikipedia returned 429 several times). WebSearch: 0 used. No Apollo, no Crunchbase. Scratch helpers in scratch_h04/ (no pages saved).
+check.py run on every name, alias, website and suffix-stripped / English form: no IN MASTER, ALREADY DELIVERED or F1 PARTNER hits.
+ - Place / PLACE: POSSIBLE against Place Services Inc. (b02) - a Georgia contractor, a different company: kept.
+ - TuringQ: POSSIBLE against Turing (US AI firm) - different: kept.
+ - Juma: POSSIBLE against Juma Al Majid Group - different (Juma here is 驹马物流), but not researched (see below).
+Overlap inside batch 3 (not yet delivered, for the dedupe step): reMarkable also in x07_audit_unicorns.jsonl; Terawatt Infrastructure also in sig_s27.jsonl.
+
+RESEARCHED
+MAIN (52, all Route A on the Hurun valuation unless another metric is named):
+ DataSnipper (profitable, USD 100M Series B), Exterro, Glia (ARR > USD 100M, profitable), Fabric (Get Fabric), Heven AeroTech, Ideogram, Interos, JupiterOne, Kikoff,
+ MinIO (USD 103M Series B at USD 1bn), Luminance, NewsBreak, Paystand, PLACE (USD 100M Series A at USD 1bn, Goldman Sachs), Prodege, reMarkable (private shares; NOK 500M bond only),
+ SheMed, Terawatt Infrastructure, Touchlight, Vise, Zama, Zebec Network, The Row (2024 stake sale at ~USD 1bn), PromptQL (Hasura; > USD 135M raised), Dune, Unstoppable Domains,
+ Flashbots, io.net, Genesis Molecular AI (ex Genesis Therapeutics; USD 200M Series B), Gaoji Health (Cowell Health; 18,000+ pharmacies), FOR-U Smart Freight, Geneseeq,
+ Lansus Technologies, Leqee Group, Mengxiang Technology, QBoson, Qingteng Cloud Security, TuringQ, TalkingData, Westwell, Desano Pharmaceuticals, X-EPIC, Ruigu Group, QCC (Qichacha),
+ Quwan Technology (TT Voice; esports league rights and TTG club), SenseCare (SenseTime subsidiary, parent listed), Coco Cartoon, Hefu Noodle (CNY 1.6bn raised; loss-making),
+ Shuyi Shaoxiancao, Qian Dama (Money Aunt), Shanghai Cell Therapy Group, Scivita Medical.
+WATCH (1): Pat McGrath Labs - Chapter 11 in Jan 2026, sold to GDA Luma Capital Management Apr 2026; the USD 1bn valuation predates the bankruptcy.
+DUPS (0).
+Listing checks: none of the researched companies shows its own shares trading. To confirm before use: QBoson (Pre-IPO round done, A-share listing tutoring filed), Lansus (prospectus-style
+ wording on site: possible HK filing), Westwell (check HK IPO status), Scivita (no stock code on site), Geneseeq (investor contact line, no stock code).
+Most valuations rest on Hurun alone; funding pages were found only for DataSnipper, MinIO, PLACE, Genesis, PromptQL, Hefu, Qian Dama, The Row, Paystand (small rounds only: Hurun figure unexplained).
+Signals pages: signals_checked "yes" for 33 MAIN records, "no" for the rest (news page missing, script-only or blocked).
+Weak fits: most are domestic Chinese or niche B2B/crypto companies; stronger F1 cases are reMarkable, Westwell, MinIO, DataSnipper, Quwan, Glia, Luminance.
+
+NOT RESEARCHED (19; no page could be opened - site blocked, script-only, domain unknown, no Wikipedia article; WebSearch not available):
+ Greater Bay Technology (巨湾技研), Harmay (话梅; site script-only), Velobotics / Idriverplus (智行者; idriverplus.com 404, velobotics.com Cloudflare), INS Land (新电英雄),
+ Jinsheng New Energy (金晟新能), Juma (驹马物流), Linkdoc (零氪科技; linkdoc.com placeholder), Neusoft Reach (东软睿驰; reachauto.com empty), Qingdian Photovoltaic (清电光伏),
+ Qiyuanxin (启源芯动力), Ringpai (瑞派宠物; ringpai.com script-only), Tongchuang Purun (同创普润), TriApex (鼎泰药研; triapex.com empty), Xin Lian Technology (信联科技),
+ Yuze (宇泽), Zeron (零一汽车; 01auto.com Cloudflare), IntraBio (403), ZaiNar (empty response), Rentberry (Cloudflare).
+ A run with WebSearch or Crunchbase could find their sites; Neusoft Reach (Neusoft subsidiary), Greater Bay Technology, Zeron and Qiyuanxin look the most relevant to F1 (automotive / EV).

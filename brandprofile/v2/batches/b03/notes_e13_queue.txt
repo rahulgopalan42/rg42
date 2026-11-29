@@ -1,0 +1,43 @@
+e13_queue (batch 3, queue mode), 29 Nov 2026. INPUT v2/batches/b03/in_e13.jsonl: 80 lines, all processed.
+WebSearch: 0 used (limit 0). Pages opened with WebFetch / a plain HTTP fetch (text only, nothing saved to disk).
+check.py run on every input name, with website where given, and on the name without legal suffix, the English form, trading names and parents.
+
+RESULT: MAIN 27, WATCH 0, DUPS 46, not researched 7 (27 + 46 + 7 = 80).
+
+MAIN (27): Hongshi (CN cement, CNY 52.8bn sales 2025), Dali Foods (CN, privatised 2023), Holding Slovenske Elektrarne (state),
+mAbxience (Fresenius Kabi subsidiary: see caveat), Koch Cos., Oak Harbor Freight Lines, TCI Transportation, Red Classic
+(Coca-Cola Consolidated subsidiary), Leonard's Express, Trans-System, C3 Engenharia (Route C), Eurobike (BR premium car dealer),
+Oxyzo (low confidence: own site refused), Sempra Infraestructura, Clarus (NZ gas; Gas Services NZ input line), Caja Huancayo
+(Route C, municipal), Levapan, Magnetron, Racional Engenharia, Copisa, EGTC Infra (loss-making), Camusat (Route C, Equistone),
+Awanui (formerly APHG NZ Investments), CANAR (Route C, low confidence), The Big Table Group (formerly Casual Dining Group, Route C),
+Productos Ramo, Viação Piracicabana (Exame entry "VIACAO PIRACICABA"; name match to verify).
+Route C records rest partly on a Clay revenue bracket; it is recorded as "estimated", never as reported.
+
+CAVEATS
+- mAbxience: own brand and management, but its parent Fresenius Kabi is IN MASTER and former co-owner Insud Pharma is on the
+  master (Clay Leads). Kept as a subsidiary brand under the brief; drop it if the user counts parent matches.
+- Clarus: check.py says LISTED? because a US company named Clarus is listed; the NZ Clarus is a different company. Owner not on the pages opened.
+- Sinosteel Equipment & Engineering went to DUPS as trading through listed Sinosteel Engineering & Technology (SZ 000928); the
+  holding link was not shown on a page opened. Re-check if needed.
+- Few signals: most US trucking, Colombian and Brazilian sites have no newsroom, or show only awards. signals_checked = "no" where no news page opened.
+
+DUPS (46): in master / already delivered 9 (Rossmann PL, Cargolux, Hitachi Energy SE, PGZ, Rema/REMA 1000, Ixom, Canpack, APM
+Terminals Algeciras, Aceites Manuelita), Candia (brand of Sodiaal, in master), Worley Sydney (repeat line), Velesstroy (Russian);
+listed 14 (Valmet, Konecranes, Norwegian, Unimot, Worley, Legend Biotech, CBA, Cyfrowy Polsat, Sanxing Medical Electric,
+Heilan/HLA, Yitai Coal, Cal-Comp (via SET CCET), Camuzzi Gas Pampeana (BYMA CGPA2), Sinosteel Engineering); national entities or
+parts of a multinational 19 (Philip Morris NZ, JTI Polska, Bayer MX, Naturgy MX, Traton MX, CPKC MX, Martinrea MX, Mexichem
+Colombia, BOC NZ, JB Hi-Fi NZ, DNB Liv, MAPFRE Resseguros, Endesa Medios y Sistemas, Carelon PH, CA Immobilier, CAE Parc Aviation,
+CBS China Bank Savings, Agbar (agbar.es redirects to Veolia), CADvizor (a software product)); not a commercial prospect 1 (Isdefe, medio propio).
+
+NOT RESEARCHED (7, no page about the company could be opened):
+- China Jiangsu Int'l Econ. and Tech. Coop. Group: cjic.com.cn 503, cjicgroup.com TLS failure, zh.wikipedia 404.
+- Yanjian Group: yanjian.com is an unrelated Confluence login; no other site found without search.
+- COMERCIAL INTERNACIONAL DE EQUIPOS Y MAQUNARIA (Colombia): possibly Navitrans (navitrans.com.co opened), but no page links the legal name to the brand.
+- USINA SANTA ADELIA: site 503 / TLS / proxy 502; pt.wikipedia 404.
+- Celeros Flow Technology: celerosft.com 403; no Wikipedia article.
+- Capital Wine & Spirits (US, Clay): capitalwine.com is an unrelated Albany wine shop; real company not identified.
+- Catering Care Company (Kuwait, Al Yamama group): no site found (cateringcare.com blank, .com.kw proxy 502).
+Hosts that did not resolve in this session: www.viacaopiracicaba.com.br, www.casualdininggroup.com, www.thebigtablegroup.com.
+
+Regions covered: China, Slovenia/CEE, Spain, Mexico, Colombia, Brazil, Peru, Argentina, New Zealand, US, UK, France, Kuwait,
+Philippines, Taiwan, Korea, India, Nordics.

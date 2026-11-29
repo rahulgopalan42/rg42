@@ -1,0 +1,19 @@
+r44_queue (batch 3, queue mode) - input in_q44.jsonl, 80 lines. Verified 2026-11-29. WebSearch: 0 used (limit 0). Wikipedia API returned 429 for every call; company sites and elEconomista used instead.
+
+RESEARCHED
+MAIN (19): Gatwick Airport (C), Distribucion Supermercados (A), Chi Limited (C), Global Jet (C), Nobel Biocare (A, subsidiary of listed Envista), Matthew Clark Bibendum (C, low conf), SABAG (A), Spaeter (A), MAXAM (A), Coca-Cola Beverages Northeast (C, Kirin subsidiary), Hamad International Airport (C, Qatar Airways Group - established F1 conflict), Carnicas Cinco Villas (A, low conf), Medasource (C, low conf), Family Cash (A), Costa Group (C), Menasha Corporation (C), A.H. Meyer & Cie (A), Internova Travel Group (C), Merle Norman Cosmetics (C, low conf).
+WATCH (5): Precision Fuel & Hydration, Queensberry Promotions, Church Brothers Farms, Match52 (Clay bracket not credible), Go Türkiye (TGA funding not documented on pages opened; would be Route A state backing like the t35 tourism boards).
+signals_checked = yes for 12 records; no where no news page could be opened.
+
+LEFT OUT (DUPS, 45)
+- In master / already delivered: Mary Kay, Hamilton Bonaduz, Melaleuca, Meril, Messer Americas, WB Electronics (WB Group), Masterfoods (Mars), Riusa II (RIU), Restel (Grupo Hotusa), Coca-Cola Sabco (CCBA), Tragsatec (Tragsa), Schwalbe (Ralf Bohle), Hotel Lotte, Goldcar (Europcar Mobility Group).
+- F1 partner / F1 brand: Mercado Livre Brasil, Mercedes-AMG, Mercedes-Benz USA, MBRDI India, McLaren Golf.
+- Already researched in batch 3 by others: CBC, Marmon, Mauser, CJ Foodville, Recaro, MCC Label (Multi-Color), Riese & Müller, Airport Authority HK, Salewa (Oberalp), HK Tourism Board, Incheon Airport, Cristal Union, MedPlast (Viant).
+- Not a separate company: Adidas España, WPP Media Spain, Cellnex Finance, Medline México, MEDLOG Oceania, Renault Suisse, JTI Iberia, Merck Healthcare, Daimler Truck España, ISS Facility Services Spain, Second Spectrum (Genius Sports), Maxwell Leadership Español.
+- Not a commercial prospect: Metropolitan Water District of Southern California.
+
+NOT RESEARCHED (11, no page about the company could be opened)
+Marvel International Tobacco Group (marvel-itg.com 429; Ukrainian - check sanctions/Russia links), RCN Televisión (canalrcn.com 403), Recognition Music Group (404), See Tickets (403), Meritz Securities (503/cert; check if delisted into Meritz Financial Group), Meesho (403; check whether listed on NSE/BSE), Coca-Cola Southwest Beverages (host not resolvable / 502), Coca-Cola Beverages Philippines (503/cert), Merlyn Motion Group Casino (502), MEB / mebcourses.com (host not resolvable), Magazine zum Globus (globus.ch 403).
+
+GAPS: Ownership not stated on pages opened for Distribucion Supermercados (trading banner unidentified), Matthew Clark Bibendum (site links to C&C Group policies), MAXAM, Costa Group, Chi Limited, SABAG, Spaeter, Family Cash, Menasha. Swiss input figures (CHF 6xxm 2022) come from the de.wikipedia Swiss top-500 list and could not be re-checked. Little profitability data found anywhere.
+Scratch files: check.py outputs in scratch_r44/ (check1.txt, check2.txt); fetch helpers kept in the session scratchpad.
