@@ -1,0 +1,59 @@
+x11_audit_funding_asia - batch 3 audit, 29 Nov 2026. Completeness cross-check of Asia-Pacific funding lists (scope for x09-x12: unlisted operating companies with total equity funding USD 100M+ or ONE round of USD 75M+ since 1 Dec 2024) against the master, delivered batches and every batch 3 / discovery file (v2/found.py).
+
+COUNTING RULES
+- "listed on it" = names the source gives at or near the scope (for round trackers: every round of USD 75M+ in Dec 2024 - Nov 2026; for top-20 tables: every row).
+- "unlisted and qualifying" = meets the scope on the source's OWN figure (a round of USD 75M+ or a cumulative/valuation figure the page states), is not flagged LISTED? or F1-only, and is a funding round (acquisitions, debt and loan-type deals and rows without an amount are excluded). Fixed rates of brief_discovery.md (JPY 0.0067, KRW 0.00073, CNY 0.14, AUD 0.66): USD 75M = JPY 112億 = KRW 1,027억 = CNY 536m = AUD 114M.
+- "already known" = found.py IN MASTER, ALREADY DELIVERED, F1 PARTNER, or KNOWN (b03 register, researched, older sheet), plus three same-brand units of a known parent (Huaneng Renewables -> China Huaneng Group delivered; Jinchuan Nickel-Cobalt -> Jinchuan Group delivered; Seres Automobile -> SERES on the register; Binance Japan -> Binance on the master).
+- Listing status was taken only from check.py/found.py (LISTED?); I did not mark any company as listed from memory.
+
+STEP 1 (prior use, grep of v2/batches/*/notes_*.txt): inc42 used only for one education company (b02 s06); Entrackr tag pages used by k09 for single companies, not its funding round-ups; INITIAL "Japan Startup Finance 2025" used by x03 but only the 11 names visible in text (the top-20 table is an image; read in full here) - the 2026 H1 table is unused; tracxn, techinasia, e27, dealstreetasia, 36kr, itjuzi, startup-db, thevc, innoforest, platum, cutthrough, smartcompany: no prior use.
+
+SOURCE | Inc42 Funding Galore weekly funding tables, Dec 2024 - Nov 2026 (about 100 weekly articles, 1,986 round rows read from the RSS full text https://inc42.com/tag/funding-galore/feed/ and ?paged=2..5; rounds of USD 75M+ kept) | listed on it: 44 | unlisted and qualifying: 43 | already known: 39 | not found anywhere: 4 | miss rate: 9%
+Not found: Ema (USD 77 Mn Series B, Sep 2026; may be US-headquartered); Freehand (USD 75 Mn, Jul 2026); PB Health (USD 218 Mn seed, May 2025, PB Fintech-incubated hospital chain); ToneTag (USD 77.5 Mn Series B, Feb 2025, figure as stated by Inc42 - looks inconsistent with a USD 3.8 Mn round in Feb 2026, verify)
+  Excluded from qualifying: Leap Finance (USD 100 Mn debt). Secondary rounds (PhonePe, InMobi) kept: both are known.
+
+SOURCE | DealStreetAsia SE Asia Deals Barometer, monthly "Top Deals" tables Dec 2024 - Mar 2026 (16 reports, https://www.dealstreetasia.com/dealsbarometer/report-se-asia-<mon>-<yyyy>/ ; Apr - Oct 2026 reports not found at that address) | listed on it: 16 | unlisted and qualifying: 16 | already known: 10 | not found anywhere: 6 | miss rate: 38%
+Not found: Mets Logistics (PH, USD 121m PE, Dec 2024); Nhi Dong 315 (VN, USD 135m, Feb 2025); AddVita (SG, USD 89m PE, May 2025); Meey Land Group (VN, USD 80m PE, May 2025); Amperesand (SG, USD 80m Series A, Nov 2025); KAST (SG, USD 80m Series A, Mar 2026)
+
+SOURCE | DealStreetAsia China Deals Barometer, monthly top-deal tables Dec 2024 - Jun 2025 (7 reports with text tables, https://www.dealstreetasia.com/dealsbarometer/report-china-<mon>-<yyyy>/ ; later months not readable) | listed on it: 53 | unlisted and qualifying: 48 | already known: 37 | not found anywhere: 11 | miss rate: 23%
+Not found: Kuayue-Express Group / KYE (USD 891.2m, JD Logistics, Dec 2024 - researched to MAIN); Changan Kaicheng (USD 285m A); Inventchip Technology (USD 137.5m C1); Shenghuabo Electric Appliance (USD 109.1m); XCMG Automobile (USD 886.9m strategic); Gaolu Group (USD 150m, Orion Capital Asia); Omnisun Information Materials (USD 101.6m B); LY Steel Electromagnetic Material (USD 206.8m); iStar Group (USD 109.9m); SpatiX (USD 137.5m B); Shanghai Yuyuan Jewelry & Fashion Group (USD 246.3m)
+  Excluded from qualifying: Yonghang Technology, Wanda Hotel, Ximalaya (acquisitions); SJ Semiconductor (LISTED?); Beijing Hyundai Motor (JV trading under the listed Hyundai brand). Counted known via parent: Huaneng Renewables, AVATR (master Avatr), BAIC BJEV (BAIC BluePark, older sheet).
+
+SOURCE | IT Juzi (IT桔子) Q1 2025 top 20 financings of CNY 1bn+, via 36Kr https://www.36kr.com/p/3260855024386177 | listed on it: 20 | unlisted and qualifying: 17 | already known: 9 | not found anywhere: 8 | miss rate: 47%
+Not found: XCMG Automobile (CNY 6.444bn); China Fusion Energy 聚变能源 (CNY 1.75bn capital increase, CNNP and Zhejiang Energy); Qianli Intelligent Driving 千里智驾 (CNY 1.5bn); Lianggang/LY Steel Electromagnetic 涟钢电磁 (up to CNY 1.5bn); Ruiqiao Dingke 瑞桥鼎科 (CNY 1bn+ A); Lizhu Biotech 丽珠生物 (CNY 1bn); Sanchip/Inventchip 瞻芯电子 (nearly CNY 1bn C); Naili New Materials 纳力新材料 (CNY 1bn A+)
+  Excluded: Shengyuan Lithium and Sky Tianyi 瀚天天成 (no amount stated); SJ Semi (LISTED?). Shenzhen CSOT counted known (TCL CSOT on the register).
+
+SOURCE | IT Juzi 2025Q3 top 20 Chinese AI start-ups by funding (table image read), via 36Kr https://www.36kr.com/p/3512943368346756 | listed on it: 20 | unlisted and qualifying: 10 | already known: 9 | not found anywhere: 1 | miss rate: 10%
+Not found: Qianli Intelligent Driving (CNY 15亿)
+  Below scope on the list figure and not found (in DISC): Tiantong Weishi 天瞳威视, Zero One Automobile 零一汽车, METiS 剂泰医药, Noetix 松延动力, BetterYeah AI.
+
+SOURCE | INITIAL / SPEEDA "国内スタートアップ資金調達額上位20社" 2025 full year (https://initial.inc/articles/japan-startup-finance-2025) and 2026 H1 (https://initial.inc/articles/japan-startup-finance-2026h1), table images read | listed on it: 38 | unlisted and qualifying: 9 | already known: 9 | not found anywhere: 0 | miss rate: 0%
+Not found: none among qualifying (qualifying = Mujin, Shizen Energy, LayerX, Interstellar Technologies, Binance Japan, Spiber, Preferred Networks, Sakana AI, Turing [JPY 98億 + 68.2億 across the two tables]).
+  Japan rarely produces rounds of USD 75M+: 29 of 38 rows are below scope on the page's figures; 20 of them are found nowhere and are in DISC flagged "check total funding" (e.g. Gaudiy JPY 91.5億, Third Intelligence 90.1億, Utaite 70億, Starlight Engine 56.3億, Karuizawa Distillers 54億, JPYC, Bitkey, Elephantech, WOTA).
+
+SOURCE | InnoForest (혁신의숲) "2025년 500억원 이상 투자를 유치한 스타트업 20곳" https://www.innoforest.co.kr/report/423/ plus its monthly 투자결산 reports Dec 2024 - Oct 2026 (report ids 322-593; megadeals of KRW 1,000억+ named in text) | listed on it: 30 | unlisted and qualifying: 12 | already known: 9 | not found anywhere: 3 | miss rate: 25%
+Not found: Inno Lithium 이녹스리튬 (KRW 1,719억, Jul 2025); Holiday Robotics 홀리데이로보틱스 (KRW 1,500억 Apr 2026 and 1,550억 Jul 2026); The Black Label 더블랙레이블 (KRW 1,200억 at KRW 1조 valuation, May 2026 - researched to MAIN)
+  Excluded: Affinit (loan-type), CHA Biotech (LISTED?). 2026 monthly reports from Aug 2026 show only headline names in text.
+
+SOURCE | SmartCompany "Biggest Australian startup raises of 2025" https://www.smartcompany.com.au/startupsmart/biggest-australian-startup-raises-2025/ (Startup Daily's 2025 top-10 gives the same names) | listed on it: 10 | unlisted and qualifying: 5 | already known: 4 | not found anywhere: 1 | miss rate: 20%
+Not found: RayGen (AUD 127 million total Series D, Apr 2025)
+  Airwallex is an F1 PARTNER (counted known, logged in DUPS).
+
+SOURCE | Cut Through Venture quarterly reports, public pages: largest rounds Q2 2026 and Q3 2026, valuations Q1 2026 (https://www.cutthrough.com/insights/cut-through-quarterly-2q-2026 , -3q-2026 , -1q-2026) | listed on it: 32 | unlisted and qualifying: 5 | already known: 5 | not found anywhere: 0 | miss rate: 0%
+Not found: none among qualifying (Firmus, Airwallex, AdvanCell, Cover Genius, Heidi = Heidi Health on the master).
+  Below scope and not found (in DISC): Constantinople, Liquid Instruments, Everlab, Osti, Neara (valued AUD 1.1B = USD 726M). Earlier 2025 Cut Through pages carry no names in text (lists are in the gated PDF).
+
+TOTALS: 9 source lines, 165 qualifying rows, 34 not found (30 distinct companies after overlaps between the China sources), overall 21%. Lowest: Japan and Australia (0%), India (9%); highest: mainland China state-linked and corporate-backed rounds (IT Juzi Q1 47%, DSA China 23%) and South-East Asian private equity rounds (38%). The China and SEA misses are mostly state-backed subsidiaries, PE deals and industrial companies, not venture start-ups.
+
+FILES
+- MAIN x11_audit_funding_asia.jsonl: 2 (Kuayue Express / KYE, Route A revenue CNY 30bn+ 2025; The Black Label, Route B KRW 1,200억 at KRW 1조 valuation). Both NEW on check.py.
+- DISC disc_x11_audit_funding_asia.jsonl: 87 lines (every NOT FOUND name with figure and source, plus false matches and excluded rows with the reason in "why").
+- DUPS dups_x11_audit_funding_asia.jsonl: 3 (Airwallex F1 PARTNER; SJ Semiconductor and CHA Biotech LISTED?).
+- WATCH: none.
+- Scratch: v2/batches/b03/scratch_x11/ (parsed round rows as JSON, table images, small scripts).
+
+NOT DONE / SOURCES THAT WOULD NOT OPEN
+- Entrackr weekly funding reports (site redesigned; category and feed 404); Tracxn public lists (404); e27 (403); Tech in Asia (paywalled, feed shows recent items only); THE VC (thevc.kr 403) and Wowtale (403); STARTUP DB rankings (404); DealStreetAsia India barometer (tables are images; Inc42 used instead); DealStreetAsia SEA/China barometer for Apr - Oct 2026 (not at the URL pattern, no index found).
+- No separate Hong Kong or Taiwan list (HK rows appear inside the DSA China tables); New Zealand not covered.
+- Totals-based qualification (USD 100M cumulative with no single USD 75M round) could not be tested from round lists; such names are in DISC as "below scope on the list figure - check total funding".
+- Research: only the two largest / most F1-relevant misses were researched; the other 28 qualifying misses are in DISC, not researched (priority: XCMG Automobile, Shanghai Yuyuan Jewelry & Fashion, Changan Kaicheng, China Fusion Energy, Holiday Robotics, PB Health, Mets Logistics, RayGen).
