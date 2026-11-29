@@ -1,0 +1,73 @@
+x05_audit_industry_b: completeness audit (batch 3), retail, luxury, food and beverage, beauty. 29 Nov 2026.
+Method: v2/brief_audit.md. Every company on each list was run through v2/found.py (names in 50s); every NOT FOUND ANYWHERE name was
+re-checked under its trading name, brand or parent (for example "Edeka-Verbund" -> Edeka Zentrale, "Great American Outdoors" -> Bass Pro
+Shops, "Cris Conf" -> Pinko) before being counted. "Unlisted and qualifying" = own shares do not trade (subsidiaries with their own brand
+included; divisions without their own identity and listed companies excluded) and the list's own figure meets Route A (every company on
+these lists is above USD 150M revenue). Listing status of companies that found.py already knows was judged from the list and found.py's
+flags; it does not change the miss count. WebSearch used: 1 of 1 (to locate the Deloitte luxury report).
+
+Usage check (step 1): grep of v2/batches/*/notes_*.txt
+- Deloitte Global Powers of Retailing: USED by b02 s09 (2025 edition, FY2023 Top 250, partial: "many rows lost their company name").
+  Closest unused alternative: NRF/Kantar Top 50 Global Retailers 2026 (nobody used it). Because b02's extraction was partial, the
+  2025 Top 250 was also re-read completely (coordinate-based PDF parse, all 250 rows) as a second check; it is reported separately.
+  The newest edition on deloitte.com is still 2023 (FY2021); no 2026 edition found.
+- Deloitte Global Powers of Luxury Goods: USED by b02 s18 (2023 edition, FY2022 Top 100, 74 names, beauty companies not extracted).
+  The 2026 edition ("Global Powers of Luxury 2026") was opened: it is a survey report with NO company ranking (its foreword says the ten
+  earlier editions were the financial ranking). There is no newer ranking, so the 2023 Top 100 was re-read in full as the closest
+  available source, flagged as previously used.
+- Food Engineering Top 100: b02 s13 could not open it; b03 t20 did not use it. Unused: the 2026 edition was read through its embedded
+  data table.
+- WWD Beauty Inc Top 100: b02 s12 and b03 t23 used only the cosmorning.com article (about 20 names) and WWDJapan (ranks 1-11); wwd.com
+  redirects automated readers to a Tollbit paywall (not bypassed). The full 2025 table (all 100 rows) is in the article's attachment
+  (Hangul .hwp file), read here for the first time. Happi Top 50 and Beauty Packaging Top 20: HTTP 403 (tried as alternatives).
+
+SOURCE | Food Engineering 2026 Top 100 Food and Beverage Companies, https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies (table https://public.flourish.studio/visualisation/30022713/embed) | listed on it: 100 | unlisted and qualifying: 28 | already known: 28 | not found anywhere: 0 | miss rate: 0%
+  Not found: none. Unlisted names: Mars, Cargill, Lactalis, Dairy Farmers of America, Ferrero, Suntory, Arla, Land O'Lakes, FrieslandCampina,
+  Red Bull (F1), Muller, McCain, J.R. Simplot, Danish Crown, Perdue, OSI, Schreiber, Oetker, Sodiaal, Agropur (delivered), DMK (register),
+  Wonderful, Rich Products, Barilla (F1), Koch Foods, E&J Gallo, Bacardi, CHS. Fonterra treated as listed (found.py flag; units trade).
+  The 9 NOT FOUND names are all listed (Anadolu Efes, Asahi, Coca-Cola FEMSA, Gruma, McCormick, Molson Coors, Monster, Smithfield/WH, Uchimos): in DISC as left out.
+
+SOURCE | NRF / Kantar Top 50 Global Retailers 2026 (alternative to Deloitte GPR), https://nrf.com/research-insights/top-retailers/top-50-global-retailers/top-50-global-retailers-2026 | listed on it: 50 | unlisted and qualifying: 22 | already known: 22 | not found anywhere: 0 | miss rate: 0%
+  Not found: none. (Aspiag Service is the Italian Despar operator of SPAR Osterreich, which is IN MASTER; Despar Italia ALREADY DELIVERED;
+  counted as known, in DISC as a regional entity. Walgreens Boots Alliance counted as unlisted and known; its ownership was not re-verified.)
+
+SOURCE | Deloitte Global Powers of Retailing 2025, FY2023 Top 250, full re-read (used partially by b02), https://www.ehu.eus/Jarriola/Docencia/EcoEsp/deloitte-global-powers-of-retailing-2025.pdf | listed on it: 250 | unlisted and qualifying: 94 | already known: 94 | not found anywhere: 0 | miss rate: 0%
+  Not found: none after alias checks. Of the 94: IN MASTER 61, ALREADY DELIVERED 11, F1 partner 1 (Jumbo), batch 3 register or user's older
+  sheet 21 (El Corte Ingles among them; the master notes it as a Spanish Grand Prix partner). Excluded as not a company: Defense Commissary Agency (US federal appropriated agency); excluded as a division: Berkshire
+  Hathaway retail operations. found.py's index flags NORMA (k13 register) as LISTED because it matches the listed Norma Group: a
+  false listing flag in that DISC line, worth correcting by whoever owns k13.
+
+SOURCE | Deloitte Global Powers of Luxury 2026, https://www.deloitte.com/content/dam/assets-shared/docs/industries/consumer/2026/global-powers-of-luxury-goods-2026.pdf | listed on it: 0 | unlisted and qualifying: 0 | already known: 0 | not found anywhere: 0 | miss rate: n/a (no company ranking in this edition)
+
+SOURCE | Deloitte Global Powers of Luxury Goods 2023, FY2022 Top 100, full re-read (used by b02 s18), https://www.deloitte.com/content/dam/assets-shared/docs/industries/consumer/2024/gx-global-powers-of-luxury-goods-2023.pdf | listed on it: 100 | unlisted and qualifying: 43 | already known: 43 | not found anywhere: 0 | miss rate: 0%
+  Not found: none after alias checks (Chopard -> IN MASTER, Tumi -> F1 partner, Cris Conf -> Pinko delivered, Damas -> register,
+  Revlon/Elizabeth Arden -> Revlon delivered). L'Oreal Luxe and Unilever Prestige Beauty are divisions of listed groups: not eligible.
+
+SOURCE | WWD Beauty Inc Top 100 Beauty Companies 2025 (full table via cosmorning.com attachment), https://cosmorning.com/news/download.html?no=53408&atno=40170 (article https://cosmorning.com/mobile/article.html?no=53408) | listed on it: 100 | unlisted and qualifying: 52 | already known: 47 | not found anywhere: 5 | miss rate: 10%
+  Not found (unlisted, WWD figure above USD 150M): Chando Group (China, USD 666m; researched to MAIN), AS Beauty (US, USD 450m),
+  Luxury Brand Partners (US, USD 436m), Guthy-Renker (US, USD 390m), Naterra International (US, USD 381m).
+  Also not found but NOT counted, status unverified: Befra (Mexico, USD 445m; site does not resolve from this session) and Joy Group
+  (China, USD 428m; identity not established). If both prove unlisted the rate is 7 of 54 = 13%.
+  Also not found but NOT counted as qualifying: three investors whose WWD figure is portfolio-company sales, not their own revenue:
+  Yellow Wood Partners (AUM USD 2.9bn on its site, below the USD 5bn route), Manzanita Capital (no AUM published; its brand Diptyque is
+  ALREADY DELIVERED) and Aurea Group (no AUM published; its brand The Body Shop is IN MASTER). Kering Beaute counted as known through
+  its house Creed (IN MASTER); its reported change of owner was not verified.
+  Listed and not found (DISC, left out): Kose, Victoria's Secret, Oddity Tech, Edgewell, Yunnan Botanee, Mao Geping, Shanghai Jahwa, Marubi.
+
+TOTAL across the five lists with a ranking: unlisted and qualifying 239 (with overlaps between lists), not found anywhere 5: about 2%.
+The batch 3 register plus master is close to complete for the large retail, food and luxury names; the gap is in mid-sized beauty
+(USD 350-700m), mostly US private brand houses and Chinese domestic groups.
+
+FILES
+- MAIN x05_audit_industry_b.jsonl: 1 (Chando Group: family-owned, RMB 4.60bn revenue 2024, profitable, HK IPO filing Oct 2025; signals_checked yes).
+- WATCH: 0. DUPS: 0 (no researched candidate was a duplicate).
+- DISC disc_x05_audit_industry_b.jsonl: 81 lines = every NOT FOUND ANYWHERE name that alias checks did not resolve, with figure and
+  source: 64 LISTED (left out); 6 not eligible or below a route (Berkshire retail, DeCA, L'Oreal Luxe, Unilever Prestige Beauty,
+  Yellow Wood Partners, Kering Beaute); 1 regional entity (Aspiag); 1 delivered alias (Cris Conf = Pinko); 1 researched (Chando);
+  8 NEW not researched (Guthy-Renker, Naterra, AS Beauty, Luxury Brand Partners, Befra, Joy Group, Manzanita Capital, Aurea Group).
+
+NOT DONE
+- AS Beauty, Luxury Brand Partners, Guthy-Renker, Naterra, Befra, Joy Group not researched (ownership pages, revenue beyond WWD's estimate).
+- Chando: confirm it has not listed in Hong Kong since the Oct 2025 filing; no employee count; no marketing head named.
+- No unused luxury ranking exists after Deloitte stopped its Top 100; WWD.com itself was not read (paywall).
+Scratch files (parsed tables, parsers): v2/batches/b03/scratch_x05/.

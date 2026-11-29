@@ -1,0 +1,71 @@
+x03_audit_asia_mea - batch 3, MODE audit, 29 Nov 2026. Brief: v2/brief_audit.md. Independent web research.
+Task: Forbes Middle East Top 100 Arab Family Businesses; Hurun or Fortune India unlisted lists; a Japanese and a Korean unlisted-company
+ranking; an African top-company ranking - in each case one the notes show was not used.
+
+SOURCE SELECTION (step 1, grep of v2/batches/*/notes_*.txt)
+- Forbes ME Top 100 Arab Family Businesses 2025 WAS used (k05, k23, c02 ...). Closest unused alternative: the 2024 edition of the same list.
+- Burgundy Private Hurun India 500 2024 WAS used (k19, full PDF); the 2025 edition was not reachable (hurunindia.com is a script app; I did not
+  query its API). Used instead: ASK Private Wealth Hurun India Unicorn and Future Unicorn Report 2025 (not in any notes), via press coverage.
+- Japan: Toyo Keizai / TSR / Teikoku unlisted rankings are paywalled or not public (k15). Used instead two unused valuation/funding
+  rankings: Hurun Global Unicorn Index 2026 (Japan rows) and INITIAL "Japan Startup Finance 2025" top-20 funding table (text-visible names only).
+- Korea: no public unlisted revenue ranking found (CEO Score / NICE not reachable without search). Used Hurun Global Unicorn Index 2026 Korea rows
+  (k16 used only the Wikipedia unicorn list; k18 used Hurun for China only).
+- Africa: Jeune Afrique Top 500 and The Africa Report Top 500 are paywalled / 403; Brand Africa 100 and Brand Finance Africa need registration.
+  Used instead Forbes Africa "Africa's Richest People 2024" (the companies named as sources of wealth), not in any notes.
+- The Hurun Global Unicorn Index 2026 was read in full (1,602 rows, the page's own list endpoint, same method as k10); 157 rows with
+  headquarters in India, Singapore, Israel, South Korea, Japan, UAE, Indonesia, Thailand, Seychelles, Philippines, Saudi Arabia, Nigeria,
+  Vietnam, Uzbekistan, Turkey, Malaysia, Senegal, Mauritius, Kenya and Egypt were checked. China rows were left out (covered by k10/k18).
+
+COUNTING RULES
+- "unlisted and qualifying" = names on the source minus those found to be listed, holding vehicles, historic names, non-regional groups
+  or companies with no figure meeting a route. Ranking figures are the source's own (Hurun valuations are Hurun estimates).
+- "already known" = IN MASTER, ALREADY DELIVERED, F1 PARTNER, or KNOWN in found.py (incl. the user's older sheet and aliases I checked:
+  Maya -> Maya, Molbio -> Molbio Diagnostics, Aragen -> Aragen Life Sciences, InCred Finance -> InCred, Sharpa Robotics -> Sharpa,
+  Envision Digital -> Envision Group (master), ANI Technologies -> Ola Cabs, RMA Watanya -> RMA Assurance, Dangote Refinery -> Dangote
+  Petroleum Refinery, Groupe Brandt -> Brandt, FinanceCom -> O Capital Group, MASIC -> IN MASTER).
+- found.py false matches corrected: "T2" (Japan, t2.auto) matched a Nigerian operator called T2 -> treated as NOT FOUND;
+  "Fattal Group" (Lebanon) matched Fattal Holdings (Israel, listed) -> treated as NOT FOUND; "Al Ghurair Investment" is close to master name
+  Al Ghurair Group but is a separate company (Forbes ranks both, #6 and #9; different websites al-ghurair.com vs alghurair.com) -> NOT FOUND.
+
+SOURCE | Forbes Middle East Top 100 Arab Family Businesses 2024, https://www.forbesmiddleeast.com/lists/top-100-arab-family-businesses-2024/ | listed on it: 99 | unlisted and qualifying: 98 | already known: 96 | not found anywhere: 2 | miss rate: 2%
+  Not found: Al Ghurair Investment (MAIN, Route C: 28,000+ staff, 8 countries); Fattal Group (Lebanon; probable - site empty, no figure; DISC).
+  Left out: Jarir Marketing (listed, Tadawul 4190). Rank 49 missing on the page. The page gives no figures.
+SOURCE | Hurun Global Unicorn Index 2026, rows for India, South-East Asia, Japan, Korea, Middle East, Turkey, Central Asia, Africa, https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=unicorn&num=E9A16F3H | listed on it: 157 | unlisted and qualifying: 156 | already known: 151 | not found anywhere: 5 | miss rate: 3%
+  Not found: HyalRoute (Singapore, USD 3.4bn; website is a host placeholder, status unverified); Scroll.io (Seychelles, USD 1.8bn, Ethereum L2);
+  AI.Tech (Dubai, USD 1.5bn; WATCH - self-described holding company/startup studio); Clean Planet (Tokyo, USD 1.1bn; MAIN, Route A on the
+  Hurun estimate); Advanced Dig. Gaming (Abu Dhabi, USD 1.0bn; website not identified).
+  Left out: GO Inc. ("Go Taxi", listed per its own IR page). By country: Japan 9 rows, 1 listed, 1 miss (13%); South Korea 16 rows, 0 misses (0%);
+  India 61 rows, 0 misses after alias checks; Singapore 20, 1 miss; UAE 7, 2 misses; Philippines/Indonesia/Thailand/Vietnam/Malaysia 15, 0 misses.
+SOURCE | Hurun Global Unicorn Index 2026, Japan rows only (Japanese unlisted ranking), same url | listed on it: 9 | unlisted and qualifying: 8 | already known: 7 | not found anywhere: 1 | miss rate: 13%
+  Not found: Clean Planet. (Subset of the line above; do not add the two lines together.)
+SOURCE | Hurun Global Unicorn Index 2026, South Korea rows only (Korean unlisted ranking), same url | listed on it: 16 | unlisted and qualifying: 16 | already known: 16 | not found anywhere: 0 | miss rate: 0%
+  (Subset of the Hurun line above.)
+SOURCE | INITIAL Japan Startup Finance 2025, top-20 funding raised 2025 (names visible in text only; table is an image), https://initial.inc/articles/japan-startup-finance-2025 | listed on it: 11 | unlisted and qualifying: 10 | already known: 8 | not found anywhere: 2 | miss rate: 20%
+  Not found: T2 (autonomous trucking; MAIN, Route A, cumulative funding JPY 16.5bn+, equity/debt split to confirm); UPSIDER (corporate cards,
+  Mizuho Bank subsidiary; MAIN, Route B). Left out: Axelspace (IPO 2025). Only 10 of the 20 ranked names are readable, so this is a partial list.
+SOURCE | ASK Private Wealth Hurun India Unicorn and Future Unicorn Report 2025, via https://www.mansworldindia.com/lifestyle/india-s-unicorn-surge-11-new-startups-join-elite-club-in-2025-check-out-the-most-valuable-unicorns , https://www.tice.news/tice-trending/indias-most-funded-future-unicorns-hurun-report-2025-reveals-the-leaders-of-tomorrow-10261904 , https://india.entrepreneur.com/news-and-trends/india-adds-11-new-unicorns-in-2025-aitech-becomes-fastest/497057 , https://startuptalky.com/news/top-10-most-valuable-unicorns-in-india-2025 | listed on it: 45 | unlisted and qualifying: 45 | already known: 44 | not found anywhere: 1 | miss rate: 2%
+  Not found: Ai.tech (same company as AI.Tech above; WATCH). Only 45 of the report's 73 unicorns and 150 future unicorns are named in the
+  articles I could open (yourstory.com 403). Some of these (e.g. Lenskart, Groww, Meesho, PhysicsWallah) may have listed since the July 2025
+  cut-off; listing status was not re-verified, which could lower the denominator slightly.
+SOURCE | Forbes Africa, Africa's Richest People 2024 (companies named as sources of wealth), https://www.forbesafrica.com/billionaires/2024/02/16/billionaires-list-africas-richest-people-in-2024 | listed on it: 50 | unlisted and qualifying: 18 | already known: 18 | not found anywhere: 0 | miss rate: 0%
+  The 18: Dangote Industries, Dangote Petroleum Refinery, Globacom, BUA Group, Mansour Group, African Rainbow Capital, Cevital, MeTL, Econet Group,
+  Cassava Technologies, Liquid Intelligent Technologies, Akwa Group, Afriquia, O Capital Group, RMA Assurance, Orange Maroc, De Beers, Brandt.
+  Not found but not shown to qualify (no figure on any page I opened): Conoil Producing (site 503), Man Capital (investment firm), Fireblade
+  Aviation, Collins Property Group, Mamelodi Sundowns. The rest are listed companies, non-African groups or historic names.
+  This is a list of people, not companies; it is the closest unused African source I could open.
+
+TOTAL (main lines only, Japan/Korea subsets excluded): unlisted and qualifying 327 summed across sources (Indian names overlap between the two Hurun lines, so fewer distinct companies) | not found anywhere 10 lines = 9 distinct companies (Al Ghurair Investment, Fattal Group,
+HyalRoute, Scroll.io, AI.tech, Clean Planet, Advanced Digital Gaming, T2, UPSIDER) | overall miss rate 10/327 = about 3%.
+Reading: the master plus batch 3 cover large Gulf family groups, Indian unicorns, Korean unicorns and African billionaire groups almost
+completely. The misses sit in Japanese start-ups (funding ranking 20%, small sample) and second-tier Gulf/SEA names.
+
+FILES
+- MAIN x03_audit_asia_mea.jsonl: 4 (Al Ghurair Investment C, T2 A, UPSIDER B, Clean Planet A). signals_checked yes for T2, UPSIDER, Clean Planet;
+  no for Al Ghurair Investment (its newsroom and about pages did not render).
+- WATCH watch_x03_audit_asia_mea.jsonl: 1 (AI.tech).
+- DUPS dups_x03_audit_asia_mea.jsonl: 6 (Jarir listed, GO listed, Envision Digital, Sharpa Robotics, Maya Innovations, MASIC).
+- DISC disc_x03_audit_asia_mea.jsonl: 363 lines (every name from the five sources, with figure and check result).
+- Scratch: v2/batches/b03/scratch_x03/ (name lists, found.py output, Hurun JSON, scripts).
+WebSearch used: 1 of 1 (Hurun India unicorn report 2025). No Apollo. No figures from memory.
+NOT DONE: Fattal Group, HyalRoute, Scroll.io, Advanced Digital Gaming not researched (no usable page); 2025 Burgundy Private Hurun India 500,
+Fortune India unlisted subset, a Korean revenue-based unlisted ranking and a paywall-free African top-500 were not reachable.
