@@ -1,0 +1,58 @@
+clay_c04 (batch 3, MODE clay, deeper paging, country line) - 28-29 Nov 2026
+Countries: Philippines; Taiwan; Hong Kong.
+Filter on every query: locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held","Partnership","Self Owned"); no industry filter.
+Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch.
+Page caps for a country line: P1=3, P2=2, P3=2. 18 pages read, 319 rows saved (rows appended after every page).
+The run was cut off by a usage limit on 28 Nov after Taiwan 500M-1B page 1; resumed 29 Nov with no rows lost.
+
+Query                                          pages  rows  hasMore at stop
+Philippines HQ | 1B-10B,10B-100B,100B-1T        3      60    true  (unfinished, P1 cap reached)
+Philippines HQ | 500M-1B                        2      40    true  (unfinished, P2 cap reached)
+Philippines HQ | 200M-500M                      1      20    true  (unfinished: 1 of 2 pages, skipped page 2 for context)
+Taiwan HQ | 1B-10B,10B-100B,100B-1T             2      39    false (COMPLETE: page 2 had 19 rows)
+Taiwan HQ | 500M-1B                             2      40    true  (unfinished, P2 cap reached)
+Taiwan HQ | 200M-500M                           1      20    true  (unfinished: 1 of 2 pages, context)
+Hong Kong HQ | 1B-10B,10B-100B,100B-1T          3      60    true  (unfinished, P1 cap reached)
+Hong Kong HQ | 500M-1B                          1      20    true  (unfinished: 1 of 2 pages, context)
+Hong Kong HQ | 200M-500M                        1      20    true  (unfinished: 1 of 2 pages, context)
+
+Not reached (each would be page 2 of its query): Philippines 200M-500M, Taiwan 200M-500M, Hong Kong 500M-1B,
+Hong Kong 200M-500M. A later run can resume with the same queries.
+
+disc_check.py result (319 rows): NEW 216, IN MASTER 49, ALREADY DELIVERED 7, POSSIBLE 22, LISTED 22, F1 PARTNER 3.
+NEW by country: Philippines 93 / Taiwan 60 / Hong Kong 63.
+F1 PARTNER flags: DXC Technology Philippines, PwC Philippines, PwC Acceleration Center Manila (global parents' deals).
+
+Observations for the research step (from Clay descriptions only, not verified):
+- The Clay company_type tag is unreliable. Rows describing themselves as listed or as units of listed groups include:
+  PLDT (PSE:TEL, NYSE:PHI) and Smart (PLDT), Ginebra San Miguel and San Miguel Global Power (SMC), BPI, Metrobank, PSBank,
+  RCBC, PNB, Chinabank, AUB, SM Supermalls and SMEDD (SM Prime), Megaworld, Cebu Pacific, DMCI (DMCI Holdings), Makati
+  Development Corp (Ayala Land), MIESCOR (Meralco), Robinsons Bank (JG Summit), Megawide, EDC; Taiwan: WPG Holdings (TSE:3702),
+  WT Microelectronics, Tripod, Arcadyan (Compal), Cyntec (Delta), Askey (ASUS), Darfon, ECS, Team Group, Senao (TPEx 3558),
+  Continental Engineering (CHC 3703), China Motor, Evergreen Line, Tigerair Taiwan (China Airlines), QMI, Chimei Innolux unit;
+  Hong Kong: Hutchison Ports (CK Hutchison), CITIC Pacific (267.HK), Win Hanverky (3322), Evergreen Products (1962.HK),
+  NWS (659), Goldin Financial, Sino Group (listed arms), Langham (Great Eagle), SAE Magnetics (TDK), K-PARCEL (KLN).
+- National units of foreign groups (apply the national-entity rule): Accenture/WNS/transcosmos/ING Hubs/Carelon/Arch/DXC/
+  PwC/KPMG/SGV PH, McDonald's PH (note: 100% Filipino-owned franchisee GADC), Pru Life UK, AXA PH/HK, Watsons PH, Home Credit PH,
+  Phoenix Contact TW, Edenred TW, Starbucks TW, Decathlon TW, AVK TW, Kingston Far East, Curves TW, Hitachi Vantara APAC,
+  Clifford Chance AP, LF Logistics (Maersk), Otto International, Tongyi Lab (Alibaba), Keeta (Meituan), Yahoo HK.
+- Junk or mis-tagged rows to drop: Oil (oil.com), Omeleto, Lundsholt Dohme AS Poland, Royal House of David, BuyerConnect+,
+  ACEKNIGHT, Mega Holdings, PUR30/Alpha Global System, The Power of Thoughts / ED PLAN 2.0, Empowered Consumerism 2020,
+  Silverlight, GCCC Philippines (association), Interior Lifestyle China (trade fair), Mercury Taiwan Holdings, DITO CME,
+  BOTEC, MUST Garment (no data), Space Shuttle (Mexico), Envision ESS (China HQ), YC INOX TR, universities and hospitals.
+- Promising unlisted / subsidiary-with-own-brand names for research (Clay text only):
+  Philippines: Aboitiz Group, FAST Logistics, J&T Express PH, Prince Retail, KCC Malls, S&R (Kareila), AIM Global, Okada Manila,
+  Philippine Airlines / PAL Express (Lucio Tan), PJ Lhuillier / Cebuana Lhuillier, LBC Express, Unilab, The Medical City,
+  Maynilad, NGCP, Pioneer Insurance, First Balfour, Coca-Cola Europacific Aboitiz, Solar Philippines, Emapta, MicroSourcing,
+  KMC Solutions, Sumifru, ABS-CBN, Mayer Steel Pipe, FFCruz.
+  Taiwan: Cooler Master, BenQ, CoCo Fresh Tea & Juice, Sushi Express, EVERRICH Duty Free, Nan Shan Life, Shin Kong Life,
+  TransGlobe Life, Yungching Realty, Fusheng (air compressors) and Fusheng Precision (golf club OEM), Wonderland (Nuna/Joie),
+  Ching Luh, Freetrend, Apache Footwear, Shyang Shin Bao, Sports City, RSI, Sheico (wetsuits), E-One Moli Energy (Molicel cells
+  for high-performance EV), Tymphany (automotive audio), CHIMEI, LCY, Grobest, Morrison Express (SG Holdings), Taiwan High Speed
+  Rail, Vedan, Namchow, TutorABC, Maxim Label.
+  Hong Kong: Swire (John Swire & Sons), HAECO, Swire Coca-Cola, AS Watson, Rosewood Hotel Group, Lee Kum Kee, Maxim's, DFS
+  (LVMH), Lalamove, POIZON, Anglo-Eastern, Fleet Management (Caravel), Wallem, Li & Fung / Fung Group, Esquel, TAL, Epic Group,
+  Hop Lun, Lawsgroup, Polygroup, Biel Crystal, Lei Shing Hong / LSH Auto (Mercedes-Benz dealer group), Dah Chong Hong, Gammon,
+  Leighton Asia, Jardine Schindler, Crown Worldwide, EV Cargo, QIMA, Hayco, GP Batteries, Guardforce, Hong Kong Airlines,
+  HK Express (Cathay), The Executive Centre, Gaw Capital, Lane Crawford, CASETiFY, Qi Group, SML, Global Sources.

@@ -1,0 +1,27 @@
+NOTES: t22_fashion2 (batch 3, sector mode) - apparel and footwear outside luxury. Runs of 28 and 29 Nov 2026 (first run cut off by a usage limit, resumed).
+
+COUNTS
+- MAIN 34 (Route A 14, Route B 1, Route C 19); WATCH 6; DUPS 11; DISC 177 lines.
+- Names run through check.py: about 330 (names, with website, and legal/alias forms). Most well-known private apparel names (Skechers, Carhartt, Deichmann, ECCO, Mayoral, Kiabi, KiK, s.Oliver, Engelbert Strauss, Patagonia, Beams, Joma, Hummel, Macron, Diadora, Golden Goose, Clarks, Aldo, Ariat, Red Wing, Cole Haan, Arturo Calle, Havan, Khaadi, Charles & Keith, Gymshark, New Look, River Island, L.L.Bean, Fashion Nova, Fox Racing, Vineyard Vines, Esquel, MAS, Brandix, Shahi) came back IN MASTER or ALREADY DELIVERED and are not in DISC.
+- F1 PARTNER: Reiss, Castore, TravisMathew, Pepe Jeans, Alpinestars, Sparco, Tomorrowland (DUPS). Listed: Vakko, Zoff/Intermestic (DUPS).
+- Skipped because another batch-3 researcher already wrote them: Artistic Milliners, Sanko Tekstil, Calik Denim, Leonisa, Salewa/Oberalp, Takko, Silhouette, Mykita, Wortmann, Authentic Brands Group, Gina Tricot, Norrona, L-Fashion Group, Salsa Jeans, Dressmann, Schoeffel (r32), Calcados Beira Rio (f11).
+
+SOURCES (all company or Wikipedia pages; no list page yielded a table)
+- en/de/fr/es/pt/tr/ja Wikipedia articles, one per company (about 45 opened; about 20 guessed titles 404).
+- Company sites: vuoriclothing.com, keenfootwear.com, soorty.com, kigili.com (404), penti.com (about + investor relations), others 403/404 (tal-apparel.com did not resolve, hirdaramani.com 403, marchon.com 403, ortaanadolu.com suspended, vicunha.com empty).
+- ISO 500 (Turkey) 2025 list: table is loaded by a POST API; the request was denied by the session's permission system, so no Turkish ranking names were extracted. Wikimedia opensearch API rate-limited after a few calls; stopped.
+- WebSearch: 0 of 1 used.
+
+COVERAGE
+- Covered: US (activewear, workwear, pop-culture retail, resort and heritage menswear), UK (menswear, lifestyle), France (lingerie, childrenswear, menswear, outdoor, sportswear), Germany (value retail, comfort footwear, skiwear), Switzerland (Rieker), Netherlands (Suitsupply), Spain/Portugal (footwear, accessories), Turkey (Colin's, Penti), Japan (Moonstar, Mikihouse), Philippines (Penshoppe; Bench WATCH), Singapore (Love Bonito WATCH), Brazil (Pernambucanas, Lupo), Mexico (Flexi).
+- Thin or not reached: China (Urban Revivo, Bananain, Ubras, Kailas, Pelliot - pages 404), Korea (K2 Korea/Eider, Nepa), India (Walkaroo, VKC, Rare Rabbit, Kalyan Silks - no figures), Pakistan/Bangladesh/Sri Lanka exporters (Soorty, Epyllion, Pacific Jeans, Hirdaramani - no figures or blocked), Africa (Studio 88, Cottonil), Gulf (Redtag), value chain (Chang Shin, TAL, Elevate Textiles, Vicunha, Santana, Candiani, Orta Anadolu), eyewear (Marchon, Charmant, Bolle), Mexico (Andrea, Price Shoes, Charly, Cuadra), Colombia (Studio F, Offcorss).
+
+FLAGS
+- Many figures are older than three years (Brooks Brothers, Suitsupply, Celio, Charles Tyrwhitt, Mikihouse, Lupo, Phase Eight, Colin's): labelled in fin.period; conf lowered.
+- Ownership to verify: Le Coq Sportif (Airesis vs Dan Mamane after 2025 takeover), Penti (IPO prospectus heading on IR page; Carlyle stake), Lupo (2021 IPO plan), Moonstar, Penshoppe.
+- Compliance notes: Colin's and Etam have historic Russian market exposure (both non-Russian companies). Esquel left out (UFLPA ban, and on master).
+- Category conflict: FatFace's parent Next owns Reiss (McLaren partner).
+- Ara Shoes: check.py matches the legal name 'Ara AG' to Australian ARA Group (b02); different company, alias removed.
+- signals_checked is "no" for Speedo, Aigle, Rieker, Charles Tyrwhitt, Suitsupply, Parfois, Pernambucanas, Lupo, Mikihouse, Phase Eight (no newsroom or recent events found); others use Wikipedia recent-events sections.
+
+UNRESEARCHED (DISC stage "not researched", 132 NEW names) - highest priority: K2 Korea, Nepa, Urban Revivo, Bananain, Chang Shin, TAL Apparel, Elevate Textiles, Studio 88, Redtag, Walkaroo, Charly, Andrea, Kigili (2,200 staff, 265 stores; owner unknown), Vibram, Keen, Marchon, Bluestar Alliance, WHP Global, Quince, True Classic. Nothing here is exhaustive.

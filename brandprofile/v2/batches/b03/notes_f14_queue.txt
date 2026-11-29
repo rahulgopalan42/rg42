@@ -1,0 +1,22 @@
+f14_queue (batch 3, queue mode) - input v2/batches/b03/in_f14.jsonl, 80 lines. Run interrupted by a usage limit on 28 Nov and resumed 29 Nov.
+check.py run on every name with and without website, without legal suffix, and on English/short forms (scratch_f14/check1.txt).
+
+RESEARCHED -> MAIN (28): Cleveland Brothers, MacAllister Machinery, Blanchard Machinery, AMECO, Accès Industrie, Dumas Mining, Dunapack Packaging,
+E.G.O. Group, Cirhyo, Porc Armor Évolution, The Originals, Feder, Interval, Coop et Vous (groupe-coop.coop redirects here; low conf), EXFO, Altadia Group
+(input row Esmalglass-Itaca), ESSENS, EPSA Group, Enviva, Edison, İpragaz, Namet (FLAG: may be listed or a bond issuer - verify on KAP), ASAŞ,
+Kazan Soda (parent WE Soda / Ciner Group on master - possible duplicate via parent), Grupo Águia Branca, THY Opet (JV; parent Opet delivered b02),
+ALZ Grãos (JV; shareholder AMAGGI is on master), Handan Zhengda Steel Pipe Group.
+WATCH (4): Epyllion Group, El Sewedy Industrial Group, Emirates Business Group, Etcare (Clay brackets implausible; no route shown).
+
+LEFT OUT -> DUPS (26): in master/delivered: Wumart, Çaykur, Três Corações, Duravit US, Bradesco Vida e Previdência, Timbro (= Timbro Trading).
+Listed: DSBJ, Movida, Rumo, Eletrobras (now Axia), EDP Renewables, Mindray, Fujian Baihong (Billion Industrial, HKEX; not page-verified).
+Not separate: Gerdau Aços Longos, EDF power solutions NA, Enerfín (statkraft.es; Statkraft on master), Eurovia France, Eiffage Energía Sistemas,
+ENGIE India, Epson America, Epson do Brasil, Tokio Marine (Brazil), Eviden DFIR Americas, EF Contract (brand of Engineered Floors - parent NEW, worth a later run).
+Other: Dubai World (government holding vehicle), brint.com row (not a company).
+
+NOT RESEARCHED (no page could be opened; WebFetch returned 503 with Retry-After 86400, DNS failures or 522 from mid-run): APR Energy (site 522 x3),
+Jinao Technology (Hubei) Chemical, Longxin Construction Group, Hebei Xinwuan Steel Xinhui Metallurgy, Jiyuan Wanyang Smelting, Lishi Group,
+Shenzhen Kingvav (Jinyafu), Wantong Haixin, Zhiyuan Holding, Chongqing New Opal, Chengdu Jiaolong Port, Shiheng Special Steel, Hunan Bochang,
+Silian Venture Group, Yeşilyurt Demir Çelik (DNS failure), Balıkesir Elektromekanik (BEST; correct domain not found), Kroman Çelik (503),
+CAL 54, CVCNF, Capel La Quercynoise, Entremont Alliance (all 503; Entremont may be a Sodiaal brand - Sodiaal is on master), ES Enclosures (DNS; 1 employee per Clay).
+All passed check.py as NEW. Baidu Baike and zh.wikipedia gave nothing. Signals: newsroom pages opened where available; many sites render no dated news.
