@@ -36,6 +36,16 @@ Standing points from it:
   and Template Already Built at the right; template rows green).
 - Limits met on 28 Nov: 20 subagents at once (hard); the machine has 4 CPUs, so the Workflow tool runs only 2 agents at a time: use
   background agents and the launch list in `brandprofile/v2/batches/b03/launch_log.md`.
+- Batch 3 was delivered on 29 Nov 2026 with a cut-off (13,092 brands in `reports/F1-New-Brands-All-Sectors.xlsx`). The run used up the
+  account's weekly usage allowance on 28 Nov (about 140 researcher runs of roughly 250k tokens each) and resumed when the user said
+  "Try again". What is open and how to continue: `brandprofile/v2/CHECKPOINT.md`; helper scripts: `brandprofile/v2/tools/`. Deliver
+  first, then continue: a build takes a minute and can be re-sent, so the user should never wait on research for a file.
+- Before any build: duplicate review of name-overlap pairs (`tools/newpairs.py`, reviewer prompts `batches/b03/prompts/d0*`, then
+  `dedupe_apply.py b03`) and a fact check of every flagged listing, Russian link and F1 tie on a source page (`prompts/z0*`). The
+  29 Nov reviews removed 37 master repeats the exact check had missed.
+- Open questions the user has not answered: whether K-OTC (and similar over-the-counter) companies count as non-public; whether an
+  F1 Academy deal counts as an F1 partnership; whether to keep subsidiaries whose parent is on the master or holds an F1 deal (they
+  are kept and marked).
 - Send files with the file card in the conversation. Do not put files in the user's Google Drive: I did so once on 28 Nov 2026 without
   asking and the user said they do not want that.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

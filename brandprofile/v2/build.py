@@ -10,6 +10,8 @@ import check as C
 from register import norm, loose, dom
 FMT = json.load(open(os.path.join(H, 'format.json'), encoding='utf-8'))
 DATE = '27 Nov 2026'
+BATCH_DATE = {'b01': '27 Nov 2026', 'b02': '27 Nov 2026', 'b03': '29 Nov 2026'}      # when each batch was checked and built; a new batch adds its own date
+def bdate(d): return BATCH_DATE.get(d.get('_batch'), DATE)
 CLUSTER = {'d01_asset_wealth': 'asset management, wealth management and private banks', 'd02_private_equity': 'private equity and alternative investment firms',
            'd03_industrial_europe': 'industrial and manufacturing, Europe', 'd04_industrial_row': 'industrial and manufacturing, outside Europe',
            'd05_logistics_aviation': 'logistics, shipping, private aviation, aerospace and space', 'd06_mining_chemicals': 'mining, metals, materials and chemicals',
@@ -319,13 +321,13 @@ def row(d, watch=False):
          figline(M, 'marketing_spend') or 'Not Disclosed', clean(d.get('reach')).title() or 'Not recorded',
          clean(d.get('markets')) + (' Expansion: ' + clean(d['expansion_markets']) if clean(d.get('expansion_markets')) else ''), rationale,
          periods[-1] if periods else 'Not stated', '; '.join(srcs[:5]) or 'None recorded',
-         f'Not on the 2025-26 F1 partner roster (checked {DATE}). Category check: {conflict}', a['conf'], '; '.join(n for n in notes if n) or 'None flagged', round(a['fit'] / 30 * 100, 1), (clean(d.get('conf')) or 'medium').title(),
+         f'Not on the 2025-26 F1 partner roster (checked {bdate(d)}). Category check: {conflict}', a['conf'], '; '.join(n for n in notes if n) or 'None flagged', round(a['fit'] / 30 * 100, 1), (clean(d.get('conf')) or 'medium').title(),
          onsheet, d.get('tab', d['sector']), d['sector'], clean(d.get('subsector')), own, parent_cell(d),
          'Pre-revenue' if re.search(r'(?i)pre-revenue|no revenue yet', clean(d.get('desc')) + ' ' + clean(d.get('outstanding'))) else 'Selling',
          (f"Route {a['route']}: {a['route_why']}" if a['route'] != 'none' else 'No route met yet'), ev, evsrc, sp,
          '; '.join(sig['capital']) or 'None found', '; '.join(sig['ipo']) or 'None found', '; '.join(sig['geographic']) or 'None found', '; '.join(sig['marketing'] + sig['other']) or 'None found',
          min(4, len(cats)), ('Yes: ' + clean(d['expansion_markets'])) if clean(d.get('expansion_markets')) else ('Yes: see new regions' if sig['geographic'] else 'Not found'),
-         f"Revised methodology, batch {d['_batch'][1:].lstrip('0') or '1'} ({DATE}). Found through: {d.get('_via') or 'Independent web research'}. Research: {CLUSTER.get(d['_cluster'], d['_cluster'])}", f'New: added on {DATE}']
+         f"Revised methodology, batch {d['_batch'][1:].lstrip('0') or '1'} ({bdate(d)}). Found through: {d.get('_via') or 'Independent web research'}. Research: {CLUSTER.get(d['_cluster'], d['_cluster'])}", f'New: added on {DATE}']
     assert len(c) == len(COLS), (len(c), len(COLS))
     return c
 SUPCOLS = ['Company', 'Website', 'Other Names', 'Sector', 'Subsector', 'Secondary Sector', 'Description', 'Products and Services', 'Business Model', 'Target Customers', 'Ownership Structure', 'Immediate Parent',
@@ -356,7 +358,7 @@ def suprow(d):
          g('category_conflict'), clean(acc.get('roles')), clean(acc.get('owner_led')), clean(acc.get('structure')), a['fin'], a['fin_parts']['affordability'], a['fin_parts']['reliability'], a['fin_parts']['strength'],
          a['fin_parts']['marketing'], a['fit'], a['intent'], a['access'], a['total'], a['priority'], d.get('rank_sector', ''), d.get('rank_all', ''), g('compliance'), g('outstanding'),
          '; '.join(clean(u) for u in (d.get('sources') or []) if clean(u)), g('verified') or '2026-11-27',
-         f'Checked {DATE}: not on the master spreadsheet' + ('; it is on your older 48-tab sheet' if sheet else ''), CLUSTER.get(d['_cluster'], d['_cluster']), d.get('_via') or 'Independent web research', clean(d.get('discovery_source'))]
+         f'Checked {bdate(d)}: not on the master spreadsheet' + ('; it is on your older 48-tab sheet' if sheet else ''), CLUSTER.get(d['_cluster'], d['_cluster']), d.get('_via') or 'Independent web research', clean(d.get('discovery_source'))]
     assert len(c) == len(SUPCOLS) == len(SUPW), (len(c), len(SUPCOLS), len(SUPW))
     return c
 if __name__ == '__main__':

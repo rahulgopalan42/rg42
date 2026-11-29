@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Commits and pushes the research files while researchers write them, and keeps `git status` clean in between.
+Only the files that changed since the last cycle have their skip-worktree flag lifted, and only for the moment of the commit."""
+import os, subprocess, sys, time
+SP = os.path.dirname(os.path.abspath(__file__)); REPO = '/home/user/rg42'; BR = 'claude/f1-sponsorship-prospects-3esslw'
+PATHS = ['brandprofile/v2/batches/b03', 'brandprofile/v2/discovery/clay', 'brandprofile/v2/discovery/crunchbase']
+MSG = "Batch 3 research snapshot\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01TE8a9ptd2NGPUtY6iZfzkb"
+def git(*a, inp=None): return subprocess.run(['git', '-C', REPO] + list(a), input=inp, capture_output=True, text=True)
+def scan():
+    out = {}
+    for p in PATHS:
+        d = os.path.join(REPO, p)                              # top-level research files only: researchers' scratch folders and saved pages stay local
+        for f in os.listdir(d):
+            fp = os.path.join(d, f)
+            if os.path.isfile(fp) and f.endswith(('.jsonl', '.txt', '.md', '.json')):
+                st = os.stat(fp); out[os.path.relpath(fp, REPO)] = (st.st_mtime_ns, st.st_size)
+    return out
+stop = os.path.join(SP, 'snap.stop')
+if os.path.exists(stop): os.remove(stop)
+seen = {}                                                  # first cycle treats everything as changed, which also picks up anything missed
+while not os.path.exists(stop):
+    now = scan(); changed = [p for p, v in now.items() if seen.get(p) != v]
+    if changed and not os.path.exists(os.path.join(REPO, '.git', 'index.lock')):
+        z = '\0'.join(changed)
+        git('update-index', '--no-skip-worktree', '-z', '--stdin', inp=z)          # untracked paths are ignored with an error line; fine
+        git('add', '-f', '--pathspec-from-file=-', '--pathspec-file-nul', inp=z)
+        if git('diff', '--cached', '--quiet').returncode != 0:
+            git('commit', '-q', '-m', MSG, '--pathspec-from-file=-', '--pathspec-file-nul', inp=z)
+        git('update-index', '--skip-worktree', '-z', '--stdin', inp=z)
+        for d in (2, 4, 8, 16):
+            if git('push', '-q', 'origin', BR).returncode == 0: break
+            time.sleep(d)
+        seen = now
+    open(os.path.join(SP, 'snap.last'), 'w').write(time.strftime('%H:%M:%S', time.gmtime()) + f' changed {len(changed)}\n')
+    for _ in range(36):
+        if os.path.exists(stop): break
+        time.sleep(5)
+print('stopped')

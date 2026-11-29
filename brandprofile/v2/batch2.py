@@ -162,7 +162,7 @@ def extras(D, Q, W, I, X, batch):
     gp = os.path.join(H, 'batches', batch, 'gaps.txt')
     if os.path.exists(gp): gaps = [l.rstrip() for l in open(gp, encoding='utf-8') if l.strip()]
     empty = [s for s in B.SECTORS if s not in sec]
-    SUM = [(f'Formula 1 prospects, non-public companies: revised methodology, research batch {bn} ({B.DATE}): Clay, Crunchbase and independent web research',),
+    SUM = [(f'Formula 1 prospects, non-public companies: revised methodology, research batch {bn} ({B.BATCH_DATE.get(batch, B.DATE)}): Clay, Crunchbase and independent web research',),
            [f"{n:,} genuinely new qualified companies, ranked; {len(W):,} on the financial verification watchlist; {len(leads):,} unconfirmed Clay leads; {len(X):,} read off rankings and still to assess. "
             f"None is on your master spreadsheet (PRIVATE NEW- 27_11) or in batch 1: every name was checked against every tab of the master and against batch 1 by name, alias and website, before research and again when this file was built."],
            [f"The central discovery register holds {len(R):,} different companies found by the three streams. The Research Coverage tab shows what each stream contributed and what became of every name."], [],
