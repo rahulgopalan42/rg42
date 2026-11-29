@@ -133,7 +133,7 @@ STATUS = ['verified', 'likely to engage']
 
 GEN = set('group company corporation holdings holding international global industries industrier inc plc ltd limited corp co sa ag se nv ab spa the oyj asa as bv gmbh kk tbk bhd pte llc lp sab cv de publ'.split())
 EXTRA_OK = GEN | set('sales foods food americas europe brasil usa uk us north america asia pacific india china japan mexico canada australia germany france italy spain brands corporate hq headquarters worldwide'.split())
-def toks(s): return [w for w in re.split(r'[^a-z0-9]+', plain(re.sub(r'\(.*?\)', '', s or ''))) if w and w not in GEN]
+def toks(s): return [w for w in re.split(r'[^a-z0-9]+', plain(re.sub(r'\(.*?\)', '', s or '')).replace('.', '')) if w and w not in GEN]
 
 def find_orgs(b):
     """Apollo company records that are this brand or a plainly named unit of it (name + country/region word). Returns up to 4 (id, domain, name)."""
@@ -150,9 +150,8 @@ def find_orgs(b):
             exact = ot == bt
             dom = bool(lb) and label(o.get('primary_domain') or '') == lb
             sub = len(ot) > len(bt) and ot[:len(bt)] == bt and all(w in EXTRA_OK or REGION.fullmatch(w) for w in ot[len(bt):])
-            if exact or dom or sub: found[oid] = (0 if (exact or dom) else 2, o.get('primary_domain'), o.get('name'))
-        if any(v[0] == 0 for v in found.values()): break
-    ranked = sorted(found.items(), key=lambda kv: kv[1][0])[:4]
+            if exact or dom or sub: found[oid] = ((0 if o.get('primary_domain') else 1) if (exact or dom) else 2, o.get('primary_domain'), o.get('name'))
+    ranked = sorted(found.items(), key=lambda kv: kv[1][0])[:6]
     return [(k, v[1], v[2]) for k, v in ranked]
 
 def search_brand(b):
@@ -207,10 +206,11 @@ def label(dom):
     return parts[-2] if len(parts) >= 2 else (parts[0] if parts else '')
 
 def keep_saved(b):
-    out = []
+    out = []; blk = [f for f in load(f'{D}/block.json', {}).get(b['user_name'], []) if f.startswith('@')]
     for p in b['saved']:
         em = (p.get('email') or '').lower()
         if '@' not in em: continue
+        if any(em.endswith(f) for f in blk): continue   # manual audit: saved contact belongs to another company
         s, kind, reg, fam = score(p.get('title'), b['brand'])
         l1, l2 = label(em.split('@')[1]), label(b['domain'])
         ok = (not b['domain']) or l1 == l2 or (len(l2) >= 4 and (l2 in l1 or l1 in l2)) or norm(b['brand'])[:6] in norm(em.split('@')[1])
@@ -266,9 +266,9 @@ def cmd_research(minc):
     S = load(SF, {}); fin = load(f'{D}/final.json', {}); n = 0; grew = 0
     for b in brands():
         u = b['user_name']
-        if u not in S or S[u].get('re2') or len((fin.get(u) or {}).get('people') or []) >= minc: continue
+        if u not in S or S[u].get('re3') or len((fin.get(u) or {}).get('people') or []) >= minc: continue
         old = {p['id'] for p in S[u].get('pool') or []}
-        new = search_brand(b); new['re2'] = True
+        new = search_brand(b); new['re2'] = True; new['re3'] = True
         ids = {p['id'] for p in new['pool']}
         for p in S[u].get('pool') or []:
             if p['id'] not in ids: new['pool'].append(p)
