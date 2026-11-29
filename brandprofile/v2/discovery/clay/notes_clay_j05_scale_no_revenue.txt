@@ -1,0 +1,83 @@
+Clay discovery stream, batch 3, KEY clay_j05_scale_no_revenue (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Task: operational scale without a high revenue bracket (alternative-indicator route), all regions. Tools: mcp__Clay__search-companies
+and load-more-search-results only. No enrichment, no render, no WebSearch, no git.
+Base query (Q1) for every part:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")   [added to keep out job-board pages with inflated counts, the j04 lesson]
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(<region or country list> and is_headquarters = true)
+Clay gives no total result count. OUT: v2/discovery/clay/clay_j05_scale_no_revenue.jsonl, 180 rows. Pages read: 10 (the cap).
+Helper: v2/batches/b03/scratch_cla/save_j05.py.
+
+Part : pages read : rows saved : more remained?
+LATAM (region)                                                        : 2 (p0,p1) : 40 : YES - UNFINISHED
+NAM (region)                                                          : 2 (p0,p1) : 40 : YES - UNFINISHED
+UAE, Saudi, Qatar, Kuwait, Oman, Bahrain, Turkey, Egypt, Nigeria, Kenya, South Africa, Morocco, Israel, Ghana, Ethiopia,
+  Algeria, Jordan, Lebanon, Iraq, Pakistan                            : 1 (p0) : 20 : YES - UNFINISHED
+Germany, Austria, Switzerland, Netherlands, Belgium, Luxembourg, Poland, Czechia, Hungary, Romania : 1 : 9 : NO - complete
+UK, Ireland, France, Spain, Portugal, Italy, Greece, Sweden, Norway, Denmark, Finland, Iceland      : 1 (p0) : 20 : YES - UNFINISHED
+India, Bangladesh, Sri Lanka, Nepal                                   : 1 (p0) : 20 : YES - UNFINISHED
+Singapore, Indonesia, Vietnam, Philippines, Malaysia, Thailand, Australia, New Zealand, Cambodia, Myanmar : 1 (p0) : 20 : YES - UNFINISHED
+Japan, South Korea, China, Taiwan, Hong Kong, Macao, Mongolia         : 1 : 11 : NO - complete
+Observation: the two "complete" parts returned only 9 and 11 rows, which is far fewer than the real number of private 2,000+ staff
+companies in Germany or Japan; Clay's coverage of these markets under this filter (company_type + low/empty revenue bracket) is thin,
+possibly because many of them carry a higher Clay revenue bracket (not tested). Not a sign the market is exhausted.
+Most rows (106 of 180) sit in Clay's "75M-200M" bracket; results come back roughly by bracket, so later pages hold the lower and
+empty brackets.
+
+Left for a follow-up run (pages p1+ / p2+ of every UNFINISHED part, split as the task line asks by country and industry):
+- NAM p2+: split United States by industry (Software Development; Financial Services / Investment Management; Hospitals and Health
+  Care; Restaurants / Retail; Motor Vehicle / Manufacturing; Law Practice; IT Services) and Canada separately.
+- LATAM p2+: Brazil alone (by industry), Mexico alone (Mexico gave NO row in p0-p1: check), then Colombia, Chile, Peru, Argentina,
+  Ecuador, Central America.
+- Middle East / Africa p1+: Gulf (UAE, Saudi) separately; Turkey; Israel (no Israeli row in p0); Africa (Nigeria, Kenya, South Africa,
+  Egypt, Morocco: only Egypt appeared); Pakistan.
+- UK-France-Southern Europe-Nordics p1+: UK alone, France alone, Spain/Portugal, Italy, Nordics.
+- India p1+: by industry (IT Services, Financial Services, Manufacturing, Retail/Food).
+- SE Asia/Oceania p1+: Indonesia alone, Australia/NZ alone, Singapore/Malaysia, Vietnam/Thailand/Philippines.
+- Not run at all: Eastern Europe beyond Poland/Czechia/Hungary/Romania (Bulgaria, Serbia, Croatia, Slovakia, Baltics, Ukraine),
+  Central Asia, Caribbean; the size bands 5,001-10,000 and 10,001+ on their own (would surface the largest headcounts first).
+
+Counts by check status (disc_check.py, 180 rows): NEW 88, ALREADY DELIVERED 47, POSSIBLE 24, IN MASTER 15, F1 PARTNER 3, LISTED 3.
+By part: LATAM p0 NEW 13 / DELIVERED 4 / POSSIBLE 2 / MASTER 1; LATAM p1 NEW 11 / POSSIBLE 4 / DELIVERED 4 / F1 1;
+NAM p0 NEW 7 / POSSIBLE 5 / MASTER 4 / DELIVERED 3 / F1 1; NAM p1 NEW 10 / DELIVERED 5 / MASTER 3 / POSSIBLE 2;
+ME-Africa NEW 11 / DELIVERED 4 / POSSIBLE 3 / MASTER 2; Central Europe NEW 2 / DELIVERED 2 / POSSIBLE 2 / MASTER 2 / LISTED 1;
+West-South-North Europe NEW 8 / DELIVERED 8 / POSSIBLE 3 / LISTED 1; India NEW 9 / DELIVERED 5 / POSSIBLE 3 / MASTER 2 / LISTED 1;
+SE Asia-Oceania NEW 11 / DELIVERED 8 / MASTER 1; East Asia NEW 6 / DELIVERED 4 / F1 1.
+Check-status caution: "Meta" (now Insi, Brazilian IT consultancy, insi.com) was flagged F1 PARTNER by name collision with Meta
+Platforms; it is a different company and should be treated as NEW. Kotak Neo (two Clay pages) and Volcan Compañía Minera (two Clay
+entities) appear twice each: one prospect each.
+Counts by funding_range, all rows: Funding unknown 145; $100M-$250M 13; $250M+ 10; $50M-$100M 6; $25M-$50M 1; $10M-$25M 2;
+$5M-$10M 1; $1M-$5M 1; Under $1M 1.
+Counts by funding_range, NEW rows: Funding unknown 77; $100M-$250M 5; $250M+ 1; $50M-$100M 3; $25M-$50M 1; $10M-$25M 1.
+NEW rows with $100M+ in Clay (lead only; confirm equity vs debt): MBRF, Contabilizei, Vitaldent, Regal, PRODUBANCO - Grupo Promerica,
+Grupo Yamaha Brasil. NEW $50M-$100M: TPI Composites, Juhayna Food Industries, WIS International.
+
+Data notes for the queue researchers (descriptions are the companies' own words; a Clay row is a lead, not a fact):
+- Clay's revenue bracket is clearly too low for many rows (the point of this route): e.g. Hager states EUR 3bn turnover with Clay
+  "500K-1M"; Expleo states EUR 1.4bn+ with "75M-200M"; Åhléns states SEK 4.8bn; Chick-fil-A, Koch, Discount Tire, Epicor, Diligent,
+  Neuberger (USD 613bn AUM), Hines (USD 90.9bn AUM), HSFT (USD 900bn AUA) all carry low or empty brackets.
+- Listing status to verify on a page (check.py flagged, or the row itself says so): EMSTEEL Group (its own row says "public joint
+  stock company (ADX: EMSTEEL)" - leave out), Hyundai Motor India (check.py LISTED), Springer Nature and Accelya (check.py LISTED),
+  plus Juhayna Food Industries, MBRF, Volcan Compañía Minera, Togg, Regal and TPI Composites, whose listing status the rows do not
+  state and which a researcher should confirm before anything else. Ciber Global says it is now HTC Global Services.
+- Descriptions name a parent (rule 7): Cervecería Nacional and Backus (AB InBev), Minera Chinalco Perú (Chinalco, state-owned China),
+  Minera Las Bambas (MMG / Guoxin / CITIC Metal), Antamina (BHP, Glencore, Teck, Mitsubishi JV), Collahuasi (Anglo American,
+  Glencore, Mitsui), Oyu Tolgoi (Rio Tinto / Government of
+  Mongolia / Turquoise Hill), Hancock Iron Ore (formed from Atlas Iron and Roy Hill; owner not stated in row), Hyundai Motor Brasil / America / India (Hyundai Motor Company), Toyota Argentina,
+  Subaru of America, PT Suzuki Indomobil, Grupo Yamaha Brasil, Yamaha Corporation of America, Ajinomoto do Brasil, PT Amerta Indah
+  Otsuka, Bridgestone do Brasil, Daimler India CV (Daimler Truck), Morris Garages India (SAIC), Delta Electronics India, Bosch
+  Türkiye / Bosch Hungary, Dawlance (Arçelik), Contour Software (Constellation Software), Reed Elsevier Philippines (RELX), Dell EMC
+  (Dell Technologies), DRiV (Tenneco), Compuware (BMC), Yemeksepeti (Delivery Hero), HungerStation (Delivery Hero), Trojan
+  Construction (Alpha Dhabi Holding PJSC), EMSTEEL (ADQ), DOMITYS (AG2R LA MONDIALE), Åhléns (Axel Johnson), KK Group (A.P. Moller
+  Holding), Boardriders Europe (Groupe Beaumanoir), Orange España, Claro Ecuador (América Móvil), Personal (Telecom Argentina),
+  AXA COLPATRIA (AXA), Bank of Singapore (OCBC), CITIC Securities International (CITIC Securities), Kotak Neo (Kotak Securities),
+  HDFC securities, Godrej Capital (Godrej), Asahi Beverages, LION (Kirin), MediaMarkt Nederland (MediaMarkt; parent not stated in row), Decathlon
+  Sports India, Barings (MassMutual), Accolite/Bounteous (New Mountain Capital), Accelya (Vista Equity Partners), Gloria (Grupo Gloria), Tesalia cbc (cbc group), PT Cipta Kridatama (ABM Investama / TMT), Haidri Beverages (PepsiCo franchisee),
+  CEER (PIF), Worldpanel by Kantar.
+- Not operating companies in the usual sense, or likely out of scope: GIC (Singapore sovereign fund), AustralianSuper (pension fund),
+  Jieyue United (no description; domain aixinrenshou.com), inwi (Clay country France; Moroccan operator), Ciber Global (closed page),
+  grofers (rebranded to Blinkit), Pertemps (domain linktr.ee), PROTECCIÓN S.A. (domain linktr.ee), Contabilizei (Clay domain
+  inhire.com.br is a careers site).
+- Law firms in the rows (Hogan Lovells Cadwalader, Sheppard, Proskauer Rose) are partnerships: keep as leads only if the brief's
+  professional-services scope covers them.

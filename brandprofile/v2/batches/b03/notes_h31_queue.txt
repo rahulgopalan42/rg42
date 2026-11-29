@@ -1,0 +1,45 @@
+h31_queue - queue researcher, 29 Nov 2026. INPUT v2/batches/b03/in_h31.jsonl, 80 lines, all worked.
+
+RESULT: MAIN 30, WATCH 11, DUPS 39 (30 + 11 + 39 = 80 input lines; MACO UK, Totem Towerco Spain, Kesko etc. are recorded under their group name with the input name as an alias).
+check.py was run on every input name with website and without, then on the name without legal suffix, the English or trading form, and parent names
+(Ultrapar, Cellnex, Orange, Boels, Loxam, S Group, Penta, Zoho, Landmark Group, Fortna, Insud Pharma, RHI Magnesita, McDonald's and others). Final check on all written names: all NEW
+(Anaconda Farinha de Trigo matches Anaconda, the AI company, by name only: a different company).
+
+Figures re-checked on the source pages this session:
+- elEconomista national ranking page 12 (2024 ranking): all ten Spanish rows confirmed.
+- Exame Melhores e Maiores 2026, ?pagina=84 (ranks 831-840): confirmed. Ultracargo (830) and Paschoalotto (841) were not on that page: figure from the lead.
+- Coface CEE Top 500 2025 PDF (pdftotext): confirmed. The lead had cut off two names: "HEALTHCARE ROMANIA SRL" is ALLIANCE HEALTHCARE ROMANIA SRL and
+  "ELECTRONICS ROMANIA SRL" is SAMSUNG ELECTRONICS ROMANIA SRL. Both went to DUPS. Net profit and employees were taken from the same rows.
+- largestcompanies.com (Sweden, Finland): pages not re-opened (one aborted); figures from the lead, year not stated.
+
+MAIN by route: A revenue 20 (Spain 9, Brazil 4, Persson Invest, Ramirent, Oktan, Dr.Max, Pražská plynárenská, Marchesini, MBL);
+A funding 1 (Malt: EUR 110m from three disclosed rounds, last round June 2021, figure added up from the rounds); A parent backing 1 (MBV: MB put in VND 3,500bn);
+C 8 (MACO, Madeta, Markwins, Master Group of Industries, Max Fashion, Maxcess, MCB Islamic Bank, Mediterránea).
+Parent or sister company on the master or already delivered (kept and marked): Dr.Max (Penta Investments on master), Max Fashion (Landmark Group on master),
+Ultracargo (sister Ultragaz on master), Ramirent (Loxam delivered b01).
+
+LEFT OUT (DUPS 39):
+- already delivered or on the master: Ellevio, Kesko Senukai, Manchester City (City Football Group), Action Poland, Mapei India, Menasha Packaging, Piwowarska,
+  Osuuskauppa Arina (S Group), Unimed Campo Grande, Cramo (being renamed Boels Rental), Alliance Healthcare Romania, MHS (renamed Fortna), Chemo Research (Insud Pharma)
+- listed: Boozt, Mekdam Holding, Grupa Kęty, Europris, Mundial (MNDL3), Sansuy (SNSY3/5, also in judicial recovery)
+- national entity, division or reseller of a listed or master group: Manpower Argentina (also an F1 partner), Canon España, Mowi Poland, Tesla Motors Denmark, E.ON Sverige,
+  Skanska Talonrakennus, Samsung Electronics Romania, Mannai InfoTech, Mega We Care East Africa, Haitong (Brazil), Magnesita (Brazil), On Tower (Cellnex),
+  Mahindra Partners, ManageEngine Israel (Zoho)
+- F1 partner brand: McDonald's Thailand, McDonald's UAE
+- closed or insolvent: Marsh Supermarkets (2017), Justo & Bueno (2022-23), Meeting Point International (insolvency June 2024)
+- not a commercial prospect: Helse Møre og Romsdal HF (public hospital trust)
+
+NO PAGE (WATCH, lead figure kept): Paschoalotto (site 403, no Wikipedia article); Schio (site 503 / did not resolve); Kroma Energia (site under construction;
+kroma.com.br is another company); Auto Handel Centrum Grupa Cichy (403/503); Master Textile Mills (503). The Exame and Coface figures for the first four were verified;
+they are on WATCH because nothing shows what the company does, who owns it, or whether its shares trade.
+Other WATCH (no route met): Macdonald & Company, Maof, Maroquinerie Thomas, Masaha Equipment, Master Halco, Matthews REIS. Their Clay brackets of USD 500M-1B
+are not backed by any page.
+
+WEAK POINTS (also in each record's 'outstanding'):
+- Most Spanish rows: no company website found. Owner and group come from infonif.economia3.com registry data (parent names, not ultimate owners).
+- The Clay revenue bracket "USD 500M-1B" was wrong for several companies (Malt, Macdonald, Maof, Maroquinerie Thomas). It is not used as a qualifying figure anywhere.
+- News pages read (signals_checked yes): 13 of 30 MAIN. Many sites refused (403/503) or had undated news.
+- Owner of Exlabesa, CHM, Morlan, Maxcess, MBL and Yudigar's parent HMY not confirmed.
+- Parent listing for MBV (MB), MCB Islamic (MCB Bank) and Mediterránea (Sodexo) not confirmed on a page opened: marked "requires verification".
+- Marchesini: the qualifying figure is the SpA's own accounts (EUR 369m, 2024). The group's EUR 591m (2023, Forbes Italia) was seen only in a search result.
+WebSearch used 5 of 6: On Tower, Sansuy, MBV, Marchesini, Meeting Point. Scratch files are in scratch_h31/.
