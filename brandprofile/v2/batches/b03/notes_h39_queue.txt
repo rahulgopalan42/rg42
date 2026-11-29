@@ -1,0 +1,36 @@
+h39_queue - queue researcher, 29 Nov 2026. INPUT in_h39.jsonl: 80 lines, all accounted for.
+Result: MAIN 47, WATCH 12, DUPS 21 (80). check.py run on every name with and without website, without legal suffix, and on trading / English / parent names.
+
+RESEARCHED - MAIN (47): Sertion, ClearCourse, SarvaGram, Yunnan Provincial Investment Holdings Group, Hendy Automotive, Steven Eagell Holdings,
+Park's of Hamilton (Holdings), Statom Holdings, Avove, Echobot (now Leadfeeder / Dealfront; EUR 180M Great Hill investment 2022), Kautex
+(Textron subsidiary; Industrial segment sale to Kingswood Capital affiliate for USD 1.2bn agreed 18 Nov 2026), Avenue5 Residential (Route C),
+Volta (AI infrastructure; CB Insights valuation only), HarperCrewe, Eurocept Homecare, Albar's agencies (Route C, ZoomInfo), Snabbit, smallcase,
+Secure Code Warrior, Ardara (PIF backing, thin), Grin Therapeutics, Honest Health (financing type not stated), RAW Charging, Inshorts, Myinvestor
+(parent Andbank already delivered: kept and marked), Tujia.com, Watson Petroleum (now Watson Fuels; Route C, revenue from 2010), GGM Gastro
+International, Sachsenmilch (parent Theo Müller IN MASTER: kept and marked), AE Wealth Management, First Manhattan Co., Kovitz Investment Group
+Partners (AUM rows confirmed in the FA RIA ranking PDF), Camp Bow Wow (Route C), Castleton Commodities International (Route C), Haarslev Industries,
+Zenwork, Brightside Windows (NBA jersey patch; sponsorship route, thin), AutoBrains Technologies, United Petroleum Transports, ESL Fuels,
+WIKA (Alexander Wiegand), DelVal Flow Controls (Route C, Clay), DT Global (Route C), Kommunalkredit Austria, BUG MultiSystem (Route C), DNA Script
+(USD 315M stated total), Miroma Group.
+RESEARCHED - WATCH (12): Lev Ohev (7-site cinema chain; ZoomInfo figure implausible), Borchetta Bourbon (IndyCar race naming linked to owner),
+Balcan Innovations (site content unreadable), ASMA Capital (no AUM, news from 2018), bproauto, eRoad Software, Cortland, Readymix Industries Israel
+(probably CEMEX's Israeli company: national entity question), Al Saif Trading Agencies, Shandong Port Group, Shaanxi Non-ferrous Metals Holding
+Group, Xinhua Union Metallurgy Holding.
+
+LEFT OUT - DUPS (21):
+ listed: Ionic Digital (Nasdaq IOND, direct listing 28 Jul 2026), Chemring (LSE CHG; input name garbled), OXB (LSE OXB).
+ not a separate company / acquired: Atrium Innovations (Nestlé Health Science, IN MASTER), Amaala (Red Sea Global destination, delivered b01),
+   Banco Modal (XP Inc.), Tubulis (now part of Gilead), EvolutionaryScale (now part of Biohub, non-profit), Camelot UK Lotteries (Allwyn, F1 partner).
+ already on master / delivered: Shepherd Group, Höffner, Landcorp (Pāmu), AlUla, Cteam, ISN, Exotech (= Exotec), Qdama, Tyczka, Tripledot, Ambilight TV (TP Vision).
+ not a commercial prospect: FIEMG (industry federation).
+
+NO PAGE (lead figure kept, marked unverified, in WATCH): Shandong Port Group, Shaanxi Non-ferrous Metals Holding Group, Xinhua Union Metallurgy Holding
+ (finance.sina.com.cn 503; zh.wikipedia 404; baike.baidu.com returned empty shells; group sites did not resolve or 403); Al Saif Trading Agencies
+ (alsaif.com.sa did not resolve); bproauto (site 503); eRoad Software (ersoft.cn 404). Partly unopened: Avove (site 503: owner unknown), Hendy
+ (site empty; Companies House search confirmed the entity), Kovitz (site 522), Cortland (title only).
+
+WebSearch used: 4 of 6 (Ionic Digital listing, Kautex sale, WIKA figures, DNA Script funding).
+Hosts that did not resolve in this session: www.yunnaninvestment.com, www.shandong-port.com, www.alsaif.com.sa.
+Signals (news page) read for 20 of 47 MAIN records; the rest are marked signals_checked "no".
+Open questions: Volta name collides with Volta Charging (F1 partner) and Volta Motor - different company per its site, flag for review.
+Kautex: the USD 1.2bn deal value covers the whole Textron Industrial segment. Readymix Israel and Sachsenmilch need a parent decision.
