@@ -1,0 +1,47 @@
+h131_queue - queue researcher, 29 Nov 2026. INPUT v2/batches/b03/in_h131.jsonl: 60 lines, all handled.
+WebSearch used: 5 of 6.
+
+RESEARCHED
+MAIN (34): Ithala Development Finance Corporation (A, state backing; operating income only ~USD 87M), Jernhusen (A revenue),
+Jasa Raharja (A revenue), Jasindo (A revenue), ASF Otomotiv (A revenue), Doğan Trend Otomotiv (A revenue; Doğan Holding subsidiary),
+İstgüven (A revenue; Istanbul municipality company, ~10,000 staff), Mitaş Industry (A revenue + 3,000 staff; owner not confirmed),
+Konkan Railway (A revenue FY2022-23, Wikipedia only), KUKE (B premium PLN 529.1m + record profit + State Treasury backing),
+KESH (C: 3.4 TWh output 2025 + multi-plant fleet), Korea Land and Housing (A state backing: KRW 40tn government capital),
+Eletrozema / Lojas Zema (A revenue BRL 2.1bn), Fudi and Nongfu Liu Xiansheng (A, CCFA ranking), and 17 Chinese companies
+on the Fujian, Sichuan, Inner Mongolia and Yunnan 2026 private-enterprise top-100 tables (A revenue; ranks and figures checked on
+the cnpp.cn tables; own sites not opened, so business, owner and listing rest on the ranking and the name: conf low).
+WATCH (12): Karnataka Antibiotics & Pharmaceuticals (revenue USD 55M), Jute Corporation of India (USD 73M), Kopalnia Soli Wieliczka
+(1.91m visitors, no revenue found), Kopalnia Soli Bochnia, Kazpost / QazPost, Jirama, Kenya Broadcasting Corporation,
+Kenya Railways, Kintex, Japan Alcohol, TR Doğal Enerji, Assemcorp Yapı Mühendislik.
+
+LEFT OUT (DUPS 14)
+Already delivered / master: Eczacıbaşı Yapı Gereçleri (= VitrA, delivered), Ruha Elektrik, Kiptaş, Termopet, Peninsula Tours,
+Çimtaş Boru, Norm Cıvata (= Norm Holding), Coşkunöz Metal Form (master), Afşin Elbistan Elektrik (single-plant company of Çelikler
+Holding, delivered; NOT state-owned as the lead said).
+Listed: Göknur Gıda (Borsa Istanbul IPO), Kayseri Şeker (Borsa Istanbul; owner is a beet growers' co-operative, not the Turkey
+Wealth Fund as the lead said), Jiangxi Guoguang (SSE 605188), Xiamen Jihong (listed per check.py).
+Not a commercial prospect: JOGMEC (government incorporated administrative agency).
+
+LEAD CORRECTIONS
+- Afşin Elbistan: lead said state-owned; Wikipedia says plant A was sold to Çelikler Holding in 2018.
+- Kayseri Şeker: lead said Turkey Wealth Fund portfolio; the company site says it belongs to the Kayseri Pancar Ekicileri Kooperatifi
+  and is listed.
+- Jasa Raharja / Jasindo: IDR is not in the brief's rate table; I used IDR 16,100 per USD and said so in the records.
+
+NO PAGE / REFUSED
+- mitas.com.tr: TLS certificate expired, not bypassed; used mitasindustry.com instead.
+- gem.wiki: 403 (final); used en.wikipedia Afşin-Elbistan page instead.
+- finansial.bisnis.com: 403 (final); used Kontan, Suara, Okezone.
+- en.wikipedia.org: 429 rate limit after two pages (Kazpost, the second Konkan read).
+- Did not open: asuransijasindo.co.id / jasindo.co.id (503 / no connect), konkanrailway.com, kopalniasoli.pl (503), istguven.com.tr (no DNS;
+  istguven.istanbul worked), japanalcohol.co.jp, trdogalenerji.* (guessed), Assemcorp Yapı (guessed domains), Jute Corp English pages.
+- Script-rendered (no text for an automated reader): kintex.bg, qazpost.kz, sk.kz portfolio list, lh.or.kr financial reports,
+  Fortune Türkiye 500 pages after the first ten rows (so the Turkish revenue rows themselves were not read; ASF confirms its Fortune 500
+  membership on its own site).
+
+OPEN QUESTIONS FOR THE LEAD
+- Several state bodies (Ithala, Konkan Railway, LH, KESH, İstgüven, Jasa Raharja) qualify on paper but have no commercial reason to buy
+  Formula 1; fit is rated near zero. Whether public corporations of this kind belong on the list is the user's call.
+- Assemcorp Yapı Mühendislik may belong to the Assemcorp group (Assemcorp Elektronik delivered b03): not established.
+- Chinese ranking companies: listing status not checked on exchange pages; Fujian Xiangxin (股份有限公司) and Hulunbuir Meat (股份) are the
+  likeliest to need a listing check.
