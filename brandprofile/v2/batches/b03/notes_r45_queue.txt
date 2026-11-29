@@ -1,0 +1,28 @@
+r45_queue (batch 3, queue mode) - input in_q45.jsonl, 80 lines. Verified 29 Nov 2026. WebSearch: 0 used (WebFetch only). No git.
+
+check.py run on every input name plus aliases (name without legal suffix, website, parent names).
+
+RESEARCHED - MAIN (16): Select Sport (C), Metthier (C), Vroon Group (C), Jetcraft (C), SSK (A, JPY 42.8bn revenue FY Jul 2026),
+Sprinter Megacentros Del Deporte (A, EUR 668m), Myntra (B), MS GALLEON Group (A, NAV EUR 7bn+), Kansai Airports (C, ORIX/VINCI JV),
+Ab Azucarera Iberia (A, input EUR 646m), TEG (C), NAFFCO GROUP (C), Logitravel (C), Noel Alimentaria (A, EUR 698m),
+Möbel Höffner (C), Queserias Entrepinares (A, input EUR 644m).
+RESEARCHED - WATCH (13): Military Network, Dengo Chocolates, Sport City, Jetfly, JetSetGo, Money Inc., Duda Farm Fresh Foods,
+STATSports, Stilo (F1 helmet supplier, no figures), Stöckli, Erikli (Nestlé Waters 60%), Nan Yang Textile Group, MONIN.
+
+LEFT OUT (DUPS, 44): listed (MongoDB, Mapfre, Flughafen Zürich, Minor Hotels Europe & Americas/NH, Movida, Mytheresa/LuxExperience,
+Patentes Talgo, MRV, Dimes); national entities of multinationals (Abbott, Repsol Peru, GE Wind, Mindray NA, MinebeaMitsumi Thailand,
+Nissan Iberica, Mobis India, Lilly, Instituto Grifols, Huawei España, Amazon Online Spain, Nagase Asia Pacific, Mölnlycke FR/US);
+part of master/delivered brands (Seur/Geopost, Lidl Reisen/Lidl, Coceda/Damm, Nikole/Inditex-Lefties, Mohegan Sun, Nando's);
+not commercial (Saudi ministry, NBP, Macao tourism office, FNC Colombia, Morocco Play Expo event); acquired (Sportlogiq by Teamworks);
+brand of listed group (Srixon); already researched in batch 3 by others (Iryo, DLG, DLF Seeds, Teamworks, Jet Edge, Mitsubishi Fuso,
+Elvan Gıda, NASCAR).
+
+NOT RESEARCHED (7, no page could be opened): Cuétara (Mexico; site shows only a 2020 COVID notice), MINAMAS PLANTATION (minamas.com
+parked; SD Guthrie site does not name it - likely Indonesian arm of listed SD Guthrie, unconfirmed), Jetex (site 503 throughout),
+Valencia Trading Office (elEconomista company page 410; not on ranking page 4), Multiplier Brand Solutions (503, LinkedIn 403),
+Elite Agro (503; Ghitha site DNS failure), MUST GARMENT CORP LTD (domain parked, LinkedIn 403).
+
+Gaps: signals checked only for Select, Vroon, Jetcraft, STATSports, Stilo, TEG, SSK, Entrepinares, Noel; newsroom pages for NAFFCO,
+Höffner, Azucarera, MS Galleon failed. Ownership unconfirmed for Metthier, SSK, NAFFCO, TEG, Logitravel (El Corte Inglés link?),
+MS Galleon (owner not named). Clay USD 1B-10B brackets for Military Network and Money Inc. are implausible.
+Pages used: company sites, elEconomista ranking page 4 and company pages, en/es/pt/tr Wikipedia.
