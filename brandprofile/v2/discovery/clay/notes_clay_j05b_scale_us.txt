@@ -1,0 +1,65 @@
+Clay discovery stream, batch 3, KEY clay_j05b_scale_us (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue: United States only, split by industry, base query Q1 of j05 unchanged:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name = "United States" and is_headquarters = true) and industry in (<part>)
+Tools: mcp__Clay__search-companies only (no load-more was needed). No enrichment, no render, no WebSearch, no git.
+OUT: v2/discovery/clay/clay_j05b_scale_us.jsonl, 49 rows, 49 distinct names. Helper: v2/batches/b03/scratch_cla/save_j05b.py.
+Pages read: 10 (the cap) = 9 industry parts + 1 control page.
+
+Part (industry values) : pages : rows saved : more remained?
+1 Software Development : 1 : 4 : NO - complete
+2 Financial Services, Investment Management, Banking, Insurance, Capital Markets : 1 : 6 : NO - complete
+3 Hospitals and Health Care, Hospitals, Medical Practices, Home Health Care Services, Mental Health Care, Medical Equipment Mfg,
+  Pharmaceutical Mfg : 1 : 1 : NO - complete
+4 Restaurants, Retail, Food and Beverage Services / Retail / Manufacturing, Retail Apparel and Fashion, Retail Groceries,
+  Retail Motor Vehicles, Consumer Services : 1 : 6 : NO - complete
+5 Motor Vehicle Mfg, Automotive, Manufacturing, Industrial Machinery Mfg, Chemical Mfg, Machinery Mfg, Aviation and Aerospace
+  Component Mfg, Appliances/Electrical/Electronics Mfg, Plastics Mfg, Packaging and Containers Mfg, Fabricated Metal Products,
+  Semiconductor Mfg, Defense and Space Mfg : 1 : 6 : NO - complete
+6 Law Practice, Legal Services, Accounting, Business Consulting and Services, Staffing and Recruiting, Human Resources Services,
+  Advertising Services, Facilities Services : 1 : 5 : NO - complete
+7 IT Services and IT Consulting, Information Technology and Services, IT System Custom Software Development, Computer and Network
+  Security, Telecommunications, Data Infrastructure and Analytics, Technology Information and Internet, Internet Publishing,
+  Information Services : 1 : 8 : NO - complete
+8 Construction, Building Construction, Civil Engineering, Engineering Services, Specialty Trade Contractors, Building Equipment
+  Contractors, Real Estate, Commercial Real Estate, Truck Transportation, Transportation/Logistics/Supply Chain and Storage,
+  Freight and Package Transportation, Airlines and Aviation, Ground Passenger Transportation, Warehousing and Storage, Maritime
+  Transportation : 1 : 2 : NO - complete  (task listed Construction and Transportation separately; merged into one page because
+  each was expected to be small - it returned 2 rows in all)
+9 Every other industry (industry not_in the 72 values of parts 1-8) : 1 : 11 : NO - complete
+Control: US with no industry filter, p0 : 1 : 0 saved (all 20 rows already in parts 1-9) : hasMore true (not paged; the 9 parts
+  together cover every industry and each returned hasMore false, so the remaining control pages can hold only the same 49 rows).
+Industry values were accepted as written (no value rejected).
+
+Finding: under Q1 the US universe in Clay is small - 49 companies across all industries, every part complete in one page.
+The j05 "NAM" part (2 pages, 40 rows, hasMore) therefore was mostly these US rows plus Canada/Mexico; 38 of the 49 rows here
+were already in j05's OUT, 11 are new to this stream. The small count is a property of Clay's data under this filter
+(company_type set + low/empty revenue bracket + 2,000+ staff), not of the US market: most large US private companies carry a
+higher Clay revenue bracket and were reached by the revenue-based Clay runs. Nothing is left unfinished for the US under Q1.
+Possible follow-ups (not run): US with estimated_employee_count 1,000-1,999 under the same revenue condition; US with
+company_size in ("5,001-10,000","10,001+") and no revenue condition (the j05g-style test); Canada alone (task clay_j05c).
+
+Counts by check status (disc_check.py, 49 rows): NEW 22, ALREADY DELIVERED 9, POSSIBLE 9, IN MASTER 8, F1 PARTNER 1.
+Counts by funding_range, all rows: Funding unknown 35; $250M+ 5; $50M-$100M 4; $100M-$250M 3; $10M-$25M 1; $1M-$5M 1.
+Counts by funding_range, NEW rows: Funding unknown 16; $50M-$100M 3 (WIS International, TPI Composites, Catapult Learning);
+  $250M+ 1 (Regal); $100M-$250M 1 (Physio); $1M-$5M 1 (Right At School).
+NEW rows not in j05's OUT: GC Services, Lazy Dog Restaurant & Bar, Aptive Environmental, ShipStation Global, Right At School,
+  Physio, Catapult Learning.
+
+Data notes for queue researchers (row descriptions are the companies' own words; a Clay row is a lead, not a fact):
+- Parents named in rows (rule 7): Hyundai Motor America (Hyundai Motor Company), Subaru of America (Subaru), Yamaha Corporation of
+  America (Yamaha Corporation, Japan), Dell EMC (Dell Technologies - listed; likely a brand of the parent, not a separate prospect),
+  DRiV (Tenneco), Compuware (BMC), Barings (MassMutual, minority MS&AD), Catapult Learning (division of FullBloom), Physio (row text
+  names Select Medical), GC Services (now powered by InteLogix), Ciber Global (now HTC Global Services), YP (formerly AT&T
+  Interactive / AT&T Advertising Solutions; current owner not stated in row).
+- Listing status to confirm on a page: Regal (Clay "$250M+" funding; parent not stated in row), TPI Composites (row does not state
+  listing status), Physio / Select Medical.
+- Check-status cautions: Perk flagged F1 PARTNER (Audi) by check.py - confirm it is the same company (perk.com, travel and spend,
+  formerly TravelPerk). POSSIBLE matches look like the same companies in most cases (Neuberger = Neuberger Berman; Chick-fil-A;
+  Hogan Lovells Cadwalader = merged Hogan Lovells; Sheppard = Sheppard Mullin; Koch = Koch Industries) - treat as duplicates;
+  Firebirds Wood Fired Grill (vs "Firebird"), DRiV (vs Drivalia / DriveNets), ISMG (vs Infor) and Sutherland Global Services
+  (vs Sutherland) are name collisions needing a look.
+- Odd rows: Sutherland Global Services Ltd has domain facebook.com; Ciber Global page "will close soon".
+- Law firms (Hogan Lovells Cadwalader, Proskauer, Sheppard) are partnerships.
