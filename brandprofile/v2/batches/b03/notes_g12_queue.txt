@@ -1,0 +1,45 @@
+g12_queue (batch 3, queue mode), 29 Nov 2026. INPUT in_g12.jsonl: 80 companies (Turkey ISO 500 / Fortune 500 Türkiye, Brazil Exame Melhores e Maiores 2026,
+Colombia Supersociedades 1000, Mexico Expansión 500 2026, and Clay rows for the Gulf, Egypt, India, Pakistan, Latin America).
+WebSearch: 0 used (limit 0). WebFetch only. Wikipedia was tried only where the company site failed; several Wikipedia pages returned 404.
+check.py was run on every name, on name + website, and on short / suffix-free / English forms (Casa Luker, Luker, ACWA Power, Adani,
+Equatorial Energia, Arauco, Bavaria, Mac Pollo, Centelsa, Patprimo, Banorte, Empresas Copec, Gestamp, Almaviva, Bupa, etc.).
+
+RESEARCHED
+MAIN (25): Gülçiçek (MG International Fragrance), Cigás, Casa Luker, Koluman Otomotiv Endüstri, Mioro, CENS (Grupo EPM), Seguros Afirme,
+Al Sahel Contracting (C), Al Sraiya Hotels & Hospitality (C), Transay, Al-Ayuni Investment and Contracting (C), World Medicine İlaç, Metal Group,
+Alkan Holding (C), Üniteks, GIGA+ (Alloha Fibra) (C), Siman (C), Corporación Dinant (C), Beyçelik Gestamp, Nuh'un Ankara Makarnası,
+The Elite Flower, Altipal, Care Plus, Adani Electricity (C), Mac Pollo (Avidesa de Occidente).
+  Route A rows rest on the reported ranking revenue given in the input (kept as a fin entry, kind "reported"). Route C rows rest on the Clay
+  bracket (kind "estimated") plus at least one independent indicator from a page opened.
+  Strongest prospects on fit: The Elite Flower (42,000 staff, 7 countries, US/Canada/UK buyers), Al Sraiya (hotels in Doha, London, Munich,
+  Washington; Hospitality Qatar sponsor), World Medicine (5,000 staff, 65 countries, sponsorship activity), Casa Luker (B2B chocolate in 40+
+  countries), Al Sahel / Al-Ayuni (Gulf contractors for Emaar, Meraas, DAMAC, ROSHN).
+WATCH (7): Acarsan Holding, Al Ahly Momkn, Al Barakah Holding, Al Jassra Group, La Segunda, Al Jaber & Partners (actually a law firm; Clay
+  bracket implausible), Alojaimi Industrial Group. All Clay-only with no second scale indicator on the pages opened.
+
+LEFT OUT (DUPS, 25)
+  In master / delivered: ACTOM Power Transformers (ACTOM), AlWazzan Group, Alfanar Engineering Services (Alfanar), AlmavivA Experience
+  (Almaviva Group, b02), Unimed Fortaleza (Unimed), Al Jaber Engineering (POSSIBLE Al Jaber Group; ownership not shown, verify).
+  F1 partner groups / national entities: Goldman Sachs do Brasil, HP Colombia, Banco Mercedes-Benz do Brasil, Allstate India.
+  Listed: Acwa (ACWA Power), Aguas Andinas, Consorcio ARA, Fibra Danhos, RLH Properties (verify), Eucatex (verify), Copec (Empresas Copec),
+  Acerías Paz del Río (BVC PAZRIO), LOG-IN (B3; MSC's SAS Shipping 73.51%, verify still listed).
+  Not a separate company: Arauco do Brasil, Cervecería del Valle (Bavaria), Empresa de Navegação Elcano (Brazilian branch of Grupo Elcano;
+  Grupo Elcano itself is NEW and worth a look), Centelsa / Cables de Energía y de Telecomunicaciones ('Centelsa by Nexans'), Equatorial
+  Transmissão (Equatorial group; parent site refused, verify).
+  Not a commercial prospect: Liconsa (Mexican federal social-supply company on gob.mx).
+
+NOT RESEARCHED (23): no page could be opened (HTTP 503/500/429, DNS failure, empty JS shell, or the guessed domain belonged to someone else):
+  AESA (A-Evangelista), Afroze Textiles, Esentia Energy Systems (esentia.com 403; esentia.com.mx is an unrelated wellness site),
+  Çelikler Orhaneli Tunçbilek Elektrik, AIC Steel, Abalıoğlu Balık ve Gıda (abalioglu.com.tr is the Denizli Abalıoğlu group: textiles, paper,
+  energy; link to the fish company not shown), Al Bandary Real Estate (bre.com.qa does not resolve), Profuturo Afore, Comercial Card (site
+  redirects to a payment security page), Nevsac Metal, Al Kimam Holding, Al Nasr Holding (empty page), Gecelca, Manufacturas Eliot
+  (patprimo.com does not name its owner), Aljasser Holding, Afore XXI Banorte, Almabani General Contractors (title only), Almacenes La 14
+  (status: possibly in liquidation, not verified), Angelina Colombo, Altunkaya Group Global (domain does not resolve), Pier Agro Gıda,
+  AI & Data-Driven Digital Marketing In Israel (no website; looks like a mis-parsed Clay record), Al-Shorouk Construction (alshorouk.net
+  redirects to alshorouk.com, which refused: may be the newspaper).
+
+GAPS
+  Ownership is "requires verification" for most Turkish, Colombian and Gulf rows: the sites do not name shareholders.
+  Few sites carry dated news; signals_checked is "no" where no news page existed or opened.
+  Care Plus: confirm the parent (if Bupa, already delivered in b01, it is a subsidiary brand with its own identity).
+  Adani Electricity: own site refused (403); facts come from the parent's site.

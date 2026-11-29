@@ -1,0 +1,54 @@
+x04_audit_industry_a (batch 3, MODE audit). Verified 2026-11-29. WebSearch used: 1 of 1 (ENR Top 150 Global Design Firms). Wikipedia: 4 fetches, spaced.
+Every check run with v2/found.py. Counting rule: "unlisted and qualifying" = companies on the source whose own shares do not trade and that meet a route
+(source figure, or Route C indicators on a page opened); "already known" = of those, IN MASTER, ALREADY DELIVERED, F1 PARTNER or KNOWN to batch 3.
+Listed companies, divisions of listed groups without separate identity, and Russian-linked EuroChem are not counted as qualifying.
+
+SOURCE CHOICE (step 1 of brief_audit.md)
+- Automotive News Top 100 global suppliers: not used by anyone, but autonews.com refuses (403, as t27/s10 also found). Used the other named source,
+  Berylls by AlixPartners Top 100 Supplier Study 2026 (nobody used it: grep "berylls" = 0 hits).
+- ENR Top 250 Global Contractors: ALREADY USED by t33_construction (Ghella-hosted ENR PDF). Closest unused alternative: ENR 2026 Top 150 Global Design
+  Firms (grep "top 150 global" = 0 hits). Ranks and names are on enr.com; the revenue PDF did not open, so figures for misses come from other pages.
+- Armstrong Top 25 freight forwarders (s19) and Transport Topics Top 100 logistics / for-hire (s19, t17) ALREADY USED. Closest unused alternative:
+  Armstrong & Associates Top 50 Global 3PLs 2026 (gross logistics revenue, USD m).
+- C&EN Global Top 50: cen.acs.org refused (406/404; t07 also got 406). Used the C&EN Global Top 50 tables reproduced on Wikipedia "List of largest
+  chemical producers" (2021 sales and 2018 sales tables). Dated: the newest table is 2021 sales.
+
+SOURCE | Berylls by AlixPartners Top 100 Supplier Study 2026 (revenue 2025, EUR m), https://www.berylls.com/wp-content/uploads/2026/08/TOP100-Supplier-Study-2026-EN.pdf | listed on it: 100 | unlisted and qualifying: 27 | already known: 24 | not found anywhere: 3 | miss rate: 11%
+  Not found: BHAP / Beijing Hainachuan Automotive Parts (EUR 8,623m; MAIN), TI Automotive (EUR 4,698m; MAIN; note: this is the April 2025 combination of
+  ABC Technologies and TI Fluid Systems, and ABC Technologies is on the register under the old name, so on a lenient reading the miss rate is 2/27 = 7%),
+  ZF Foxconn Chassis Modules (EUR 3,732m; DISC only, no own website reachable).
+  Known unlisted on it: Bosch, ZF, Yazaki, Clarios, Flex-N-Gate, Brose, Dräxlmaier, Eberspächer, SK On, Webasto, Grupo Antolin, Mubea, Dowlais/GKN Automotive, Huawei (IN MASTER);
+  HORSE Powertrain, Marelli, CITIC Dicastal (ALREADY DELIVERED); Tenneco (F1 PARTNER); Astemo, Panasonic Automotive Systems (PAS/Mobitera), Benteler, Harman,
+  Freudenberg, Mann+Hummel (batch 3 register). Other NOT FOUND names are listed companies (Magna, Aisin, HASCO, Sumitomo Electric, Luxshare-ICT,
+  Fuyao, ZC Rubber, Huizhou Desay SV) or a segment of listed thyssenkrupp: written to DISC as left out.
+
+SOURCE | Armstrong & Associates Top 50 Global 3PLs 2026 (gross logistics revenue, USD m), https://www.3plogistics.com/3pl-market-info-resources/3pl-market-information/aas-top-50-global-third-party-logistics-providers-3pls-list/ | listed on it: 50 | unlisted and qualifying: 25 | already known: 23 | not found anywhere: 2 | miss rate: 8%
+  Not found: COSCO Shipping Logistics & Supply Chain (USD 8,989m; DISC only: site content behind a script check), CIMC Wetrans Logistics Technology (Group)
+  (USD 3,808m; CNY 26.793bn 2025 on its site; MAIN).
+  Known unlisted on it: CEVA (F1 PARTNER); GEODIS, DACHSER, Rhenus, Logisteed, Uber Freight, Hellmann, Savino Del Bene, Gebrüder Weiss, Arvato (IN MASTER);
+  TQL, LX Pantos, Toll Group (ALREADY DELIVERED); WWEX, Yusen Logistics, Beon, Kintetsu World Express, Penske Logistics, Echo, NFI, AIT, AWOT, SAIC Anji (register/older sheet).
+  Other NOT FOUND names are listed companies or divisions of listed groups (DHL Supply Chain & Global Forwarding, Maersk Logistics, Expeditors, UPS SCS, KLN,
+  Schneider, Landstar) or DP World (F1 partner): DISC, left out.
+
+SOURCE | ENR 2026 Top 150 Global Design Firms (ranked by 2025 design revenue), https://www.enr.com/toplists/2026-Top-150-Global-Design-Firms-1 and -2 | listed on it: 150 | unlisted and qualifying: 103 | already known: 99 | not found anywhere: 4 | miss rate: 4%
+  Not found and qualifying: Ineco (EUR 511m 2025; MAIN), FS Engineering ex-Italferr (EUR 378.8m 2023; DISC), ILF Consulting Engineers (3,700+ staff, 45+ offices;
+  DISC), Colliers Engineering & Design (3,500+ staff, 85+ offices; parent not stated on its site; DISC).
+  Not found, unlisted, but NOT counted because no figure could be obtained: CISPDR Corporation / Changjiang Design Group (rank 80), Tongji Architectural Design
+  (Group) (rank 115), Central South Architectural Design Institute (rank 144), Intertek-PSI (rank 54, unit of listed Intertek, site 403). If all four qualify,
+  the miss rate is 8/107 = 7%. ID&E Holdings (rank 63) is the Tokyo-listed holding of Nippon Koei: left out.
+  Known: 79 IN MASTER / ALREADY DELIVERED (mostly US employee-owned design firms from the ENR Top 500 work in b01-b02) and 20 on the batch 3 register
+  (Egis, Sinomach, TRC, Tractebel, SETEC, Enppi, NIRAS, BUCG, KCI, INGEROP, Beca, ECS, RINA, Meinhardt, PM Group, Actalent, Fichtner, TPF, China Triumph, Dorsch).
+  Not counted as qualifying (listed or listing unclear): China Energy Engineering, China Railway Design, Pacific Consultants, and all listed groups.
+
+SOURCE | C&EN Global Top 50 chemical companies, 2021 and 2018 sales tables as reproduced on https://en.wikipedia.org/wiki/List_of_largest_chemical_producers | listed on it: 60 | unlisted and qualifying: 5 | already known: 5 | not found anywhere: 0 | miss rate: 0%
+  Unlisted on it: INEOS (F1 PARTNER), Syngenta Group, Chevron Phillips Chemical, Indorama Corporation (ALREADY DELIVERED), Borealis (IN MASTER).
+  EuroChem (register) not counted (Russian-founded group). ExxonMobil Chemical and Shell chemicals are divisions of listed groups.
+  NOT FOUND names are all listed (Toray, Evonik, Hanwha Chemical = Hanwha Solutions) or defunct (DowDuPont): DISC, left out.
+  Caveat: the table is 2021 data; a current C&EN or ICIS Top 100 (not openable here) would add more unlisted mid-size producers.
+
+TOTAL across the four sources: unlisted and qualifying 160, not found anywhere 9, combined miss rate 6%.
+
+FILES: MAIN x04_audit_industry_a.jsonl = 4 (BHAP, TI Automotive, CIMC Wetrans, Ineco; all signals_checked yes). DISC disc_x04_audit_industry_a.jsonl = 36
+(every NOT FOUND ANYWHERE name, including listed ones marked left out). No WATCH or DUPS lines were needed.
+NOT DONE: full records for COSCO Shipping Logistics, ZF Foxconn Chassis Modules, FS Engineering, ILF, Colliers Engineering & Design (DISC, not researched);
+figures for the three Chinese design institutes and Intertek-PSI; BHAP's and CIMC Wetrans' own listing status needs a registry check (no stock code seen).
