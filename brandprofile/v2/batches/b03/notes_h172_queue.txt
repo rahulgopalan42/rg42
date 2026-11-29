@@ -1,0 +1,58 @@
+h172_queue NOTES (29 Nov 2026)
+Input: 80 lines (in_h172.jsonl), all China, all from the y12d_china_provincial sweep (CNPP reproductions of provincial ACFIC private-enterprise
+rankings: Liuzhou, Yichun, Xiamen, Guangxi private and private manufacturing, Hainan private, Wuhan private manufacturing 2024/2025, Anhui
+private services, Sichuan private services, Xi'an, Shaanxi; plus the all-ownership 2026 Hainan enterprise top 100 and the 2026 China
+printing and packaging top 100).
+All 80 accounted for: MAIN 66, WATCH 2, DUPS 12.
+
+check.py: run on every input name, on English and brand forms (Peak, IPASON, Hiway, Tianlala, Xiluohui, Luobawang, Tengmao, Nongboshi, Yijiupi,
+DeepWay, Landa, Luyuan, Intime, Li Auto, NVC, Leo Paper, Rongcheng ...), with websites where known, and on parents (CNOOC, China BlueChemical,
+Xiamen C&D, China Coal, Shanghai Tobacco Group, Gree, New Hope, Gujing, Hainan Nongken, Hainan Rubber, Haigang). found.py on the names the
+sweep flagged as possible register overlaps. Results: Peak Sport Products IN MASTER; Leo Paper Group, Shanghai Tobacco Group and Rongcheng Group
+(Tianjin) ALREADY DELIVERED b03; DeepWay, Yijiupi, Intime Retail, NVC Lighting, New Hope Group, KE Holdings on the older sheet only (allowed).
+
+Figure check: every company's row and revenue (万元) were re-found on the CNPP ranking pages named in its source (fetched with curl's default
+agent, all 14 pages answered 200). kind "estimated" (provincial federation ranking), as in h166. Ranking membership on a 民营 (private) list is
+recorded as evidence of private ownership; the owner is named only where a page names it.
+CNPP brand pages (registry block: company type, founding date, registered capital, address, and the brand's own profile) were found from links
+on the ranking pages for 18 companies and read: Ruidaxin, Zonglan, Hugui (嘻螺会), IPASON/Pansheng, Hiway, Tianlala (Huiwang), Fufeng,
+Yunlizhi (New Hope Group subsidiary), Pinggang (Xinguigang group, 1.2m t), Heshan Leo (wholly owned by Leo Paper -> DUPS), Haitian Pharma,
+Huanghelou, Yaodu RCB (unlisted joint-stock), Jinmao Titanium (unlisted), Taihe Baisheng, Xingfu Pharma, Jinfang Property, Tianyuan (unlisted,
+RMB 1.8bn 2022, 1,600 staff).
+Company sites opened: hhljy.com (profile, news: Wuhan Marathon activity Mar 2026; 古井集团 in its own name), tianlala.com (8,000+ stores,
+700+ overseas; Nov 2026 launches), ipason.com (procurement win Apr 2026, Alibaba.com tie-up Nov 2026), yunlizhi.cn (no dated news), deepway.com,
+luyuan.cn (publishes interim results -> listed group), gree.com (Landa = Gree sub-brand), chinabluechem.com.cn (HKEX 3983, Hainan base),
+nvc-lighting.com.cn (online channels).
+WebSearch used 6 of 6: DeepWay listing x2 (re-filed HKEX May 2026, no listing found; revenue RMB 3.96bn 2025 read on Sina Finance), Yijiupi
+funding (36Kr project page read: USD 100m + USD 80m rounds itemised, more undisclosed; marked unverified), Xiamen Pike Trading (nothing on the
+entity itself), Hainan Rongcheng (Rongcheng New Materials NEEQ 873053 annual report read: Hainan Rongcheng Group = former Hainan Rongcheng
+Investment, family-linked shareholder; NOT the delivered Tianjin Rongcheng; kept MAIN), Beike Naohai (nothing).
+Renamed in MAIN to the trading brand: Feixishenxiang Automobile -> DeepWay; Anhui Huiwangcanyinguanli -> Tianlala; Yijiupixinxijishu -> Yijiupi;
+Bozhouyaodounongcunshangyeyinhang -> Bozhou Yaodu Rural Commercial Bank; Qinghuaderenxianxingfuzhiyao -> Xi'an Xingfu Pharmaceutical
+(original names kept in aliases).
+
+MAIN (66): Route A on the ranking revenue for all; DeepWay also on reported prospectus revenue; Yijiupi also on itemised equity (unverified).
+signals_checked yes for Huanghelou, Tianlala, IPASON; no for the rest (no news page found). conf medium for DeepWay, Yijiupi, Tianlala, IPASON,
+Huanghelou; low for the rest. Most are regional B2B firms with low fit, stated as such.
+Open points: Huanghelou's holder (古井集团 in its name vs ranking as private / registry "natural-person invested"); DeepWay listing after May
+2026; Hainan Nongken Industrial, Hainan Haisheng Shipping, Hainan Haijian (all-ownership list only: owner unknown, may be state); Taifeng Shenghe
+(Hainan) may belong to Shaanxi Taifeng Shenghe Holding Group (discovery register); Fuyang Shangsha, Youshi Express, Haobang Food are joint-stock
+companies whose NEEQ status was not checked; several Anhui "road transport" companies may report gross freight billings (not stated).
+
+WATCH (2): Wuhan Xinjin Investment Management, Guangxi Weizhuang Investment Group: ranking figure confirmed but no operating business
+identified (look like holding vehicles).
+
+DUPS (12): Xiamen Pike Trading (probable Peak Sport sales company, master; link from the name), CNOOC Fudao (CNOOC fertiliser base; China
+BlueChemical HKEX 3983), C&D (Hainan) International (Xiamen C&D group, 600153), Wuhu NVC e-commerce (NVC sales entity), Shanghai Tobacco
+Packaging Printing (state, Shanghai Tobacco Group delivered), Anhui Intime Commercial (Intime regional entity), China Coal Sales Haikou (listed
+China Coal), Heshan Leo Printing (Leo Paper, delivered), Hefei Li Auto sales (listed), Wuhan Landa Compressor (Gree), Guangxi Luyuan EV (listed
+Luyuan Group plant), Shaanxi Beike Naohai brokerage (probable KE Holdings entity; link from the name only).
+Not separate prospects but possibly worth a later look as parents: Intime (older sheet), NVC Lighting (older sheet; listing to confirm), Gujing.
+
+no page (written from the ranking and, where noted, a CNPP registry block only): 46 of the 66 MAIN rows have no company page; listed in each
+record's outstanding field.
+Refused / unavailable: baike.baidu.com 403 (refused, not retried); yijiupi.com 403 (refused, not retried); landacompressor.com 403 (refused);
+peaksport.com.cn returned an empty page; DNS / unreachable: hiwaytech.com, fufeng.com.cn, nongboshi.com, jinfangwuye.com, jfwy.com, zlxl.cn,
+xiluohui.com, hnnk.com.cn, rongcheng.com.cn, huoda.com, haitianpharm.com, xingfuzhiyao.net, chinagxtm.com, tengmao.com, yaodubank.com,
+ydrcb.com; zonglan.com is an unrelated news portal; CNPP's site search returns unrelated brand ads (not used). zh.wikipedia had no article.
+Pages read with WebFetch or curl's default agent only; no browser user agent. Rongcheng report PDF read from the WebFetch download with pdftotext.
