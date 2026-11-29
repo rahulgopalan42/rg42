@@ -1,0 +1,30 @@
+h71_queue (queue mode), 29 Nov 2026. INPUT in_h71.jsonl: 80 lines, all handled.
+check.py run on every name with website, without, without legal suffix and in English/short forms, plus parent names (Cengiz Holding, Salesforce, Heineken, Europ Assistance, Genstar, Accenture...).
+
+RESEARCHED
+MAIN 35 (route A 29, route C 6): Hartela, Durak Fındık, Şireci Tekstil, Başhan Agro Gıda, Çayeli Bakır, Noksel Çelik Boru, Şa-Ra Enerji, Granja San Miguel, MTorres, Ignacio González Montes, Stone Point Capital, Alan Biller and Associates, Orion Advisor Solutions (input: Orion Portfolio Solutions), Bayview Asset Management, American Beacon Advisors, Contentful, Consulting Engineers Group (C), Felix Schoeller Group, Gretsch-Unitas, BOS, IREKS, Sewan, UnaFinancial, Guangdong Holdings, Guangdong Rising Holdings, GRINM Group, BGRIMM Technology Group, Guangdong Provincial Railway Construction Investment Group, Dorra Group (C), CyberCX (C), Dafiti (C), Copeinca (C), Reebok, Gonvarri Industries (C; researched in place of its plant Gonvauto Navarra), Aspens Services.
+WATCH 13: Rodenbach, Tervis, Sagres, Concrete Plus, Construmart, Cooperativa Dos Pinos, Multitiendas Corona, César Iglesias, CyD Ingeniería, CVC Corp Argentina, COTMAC, Mollo Noleggio, AirX.
+
+LEFT OUT (DUPS 33)
+- already delivered / on master (10): Optima (b01, same optima-packaging.com), Galletas Noel (b03), Krohne (b03), NIRAS (b03), SBB (b02), Coroplast (b03), Rema 1000 (master), TTS Tooltechnic = Festool (master), Unibet = Kindred (master), Redion = Europ Assistance Spain (b02).
+- not a separate company (12): Saltoki Logistika Araba, Eulen Servicios Sociosanitarios, Capital International (Capital Group, b01), Coway Malaysia, Crédit Agricole Technologies et Services, Crown Bevcan Türkiye, Towers Watson Investment Services, Talcid (Bayer brand), Technip Norge, Dallah Hospital, Gonvauto Navarra, TUDN.
+- listed (5): Ferbasa (B3), Corem (Nasdaq Stockholm), Aceros Arequipa (BVL), Sinofuse (Shenzhen 301031), Cheryong Electric (KOSDAQ 033100).
+- not a commercial prospect / vehicle / unidentifiable (6): COMFAMA (caja de compensación), Fujian Radio Film and TV Group and Guangdong Radio and Television (public institutions, 事业单位), ConstructionPlacements (careers media site), Holding 2 AS (head-office holding vehicle), "Cybersecurity" (generic LinkedIn name).
+- Near matches judged different companies (kept): BGRIMM vs delivered B.Grimm (Thailand); Gretsch-Unitas vs delivered GU (Fast Retailing); Guangdong Holdings vs delivered GDH (Thai film studio GDH 559); Felix Schoeller vs master "Felix" (neobank); Corona Chile vs listed Corona Corporation (Japan); Crown Bevcan vs delivered Crown Group Holdings (Australia; left out anyway as Crown Holdings entity).
+
+FLAGS FOR REVIEW
+- Contentful: acquired by Salesforce (closed 1 Sep 2026, about USD 1.5bn); Salesforce is a current F1 partner: category_conflict established.
+- Sagres (WATCH): Heineken logo on the brewer's site; Heineken is the F1 beer partner.
+- Çayeli Bakır: parent Cengiz Holding is on the master (kept and marked); ISO 500 shows 100% foreign capital: ownership to reconcile.
+- UnaFinancial (formerly Robocash Group): consumer short-term lender; Russian link NOT checked on a source page: put through the z0 fact check.
+- Şireci Tekstil: site lists Russia among export markets (exports only; company is Turkish).
+- CVC Corp Argentina (WATCH): may be the national entity of a listed Brazilian group; check and move to DUPS if so.
+- Granja San Miguel, Ignacio González Montes, Gonvarri: revenue from the elEconomista ranking (EUR 143-145m, USD 157-159m, just over the USD 150M line).
+- Orion: input website destinationsfunds.com is an Orion fund brand; the record uses orion.com. Capital International and Towers Watson inputs carried wrong websites (podcasts.apple.com, threads.net).
+
+NO PAGE (written to WATCH with lead figure marked unverified): Rodenbach (rodenbach.be /, /en, /nl 404), Cooperativa Dos Pinos (cookie notice only), Multitiendas Corona (corona.cl did not resolve; es.wikipedia 404), César Iglesias (403), CyD Ingeniería (503), CVC Corp Argentina (cvc.com.ar did not resolve), COTMAC (307/503), Mollo Noleggio (404s), AirX (404; airxcharter.com did not resolve).
+Partly blocked, recorded from ISO 500 only: Başhan Agro Gıda, Noksel (company sites 503). Guangdong Holdings and Guangdong Rising official sites 503: Wikipedia (en/zh) used. Hosts that did not resolve: ri.ferbasa.com.br, www.cvc.com.ar, www.airxcharter.com, www.corona.cl (EAI_AGAIN).
+
+signals_checked: yes for 20 MAIN records, no for 15 (news page not reachable or not found).
+WebSearch used: 6 of 6 (Contentful acquisition, Cheryong listing, Ignacio González Montes, Holding 2 AS, Reebok owner, Gonvauto/Gonvarri).
+Not researched: none.
