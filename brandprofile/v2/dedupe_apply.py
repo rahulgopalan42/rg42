@@ -28,7 +28,11 @@ for k, p in ctx.items():
     dec = B.clean(x.get('decision')).upper(); why = B.clean(x.get('why'))
     if dec == 'DIFFERENT': continue
     rec.append({'kind': 'master', 'a': p[0], 'b': p[1], 'b_where': p[2], 'decision': dec, 'why': why})
-    if dec == 'SAME': manual[p[0]] = [p[0], f'the same company as "{p[1]}" ({p[2]}): {why}']
+    if dec == 'SAME':
+        # the existing name is only on the older-sheet delivery record: since 29 Nov 2026 the lead file is research-only, so the research
+        # record is the one that stays and the older-sheet brand is the repeat (it was wrongly the other way round until 19:40 UTC that day)
+        if 'older' in p[2]: older[p[1]] = [p[1], f'the same company as "{p[0]}" (new research), which is kept: {why}']
+        else: manual[p[0]] = [p[0], f'the same company as "{p[1]}" ({p[2]}): {why}']
     elif dec in ('PARENT', 'SUBSIDIARY'):
         related[norm(p[0])] = ('Parent of' if dec == 'PARENT' else 'Subsidiary or brand of') + f' "{p[1]}", which is already with you ({p[2]}): {why}'
     else: unsure.append(('master', p[0], p[1], p[2], why))

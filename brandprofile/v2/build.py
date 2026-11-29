@@ -36,14 +36,14 @@ for _i in range(1, 100):                                    # batch 3 keys (see 
 _B3 = {'t': 'batch 3 sector research: ', 'u': 'batch 3 subsidiaries and portfolio companies: ', 'k': 'batch 3 country research: ', 'x': 'batch 3 cross-check against an unused ranking: '}
 def cluster_label(k):
     if k in CLUSTER: return CLUSTER[k]
-    q = re.match(r'^([rfgeh])(\d\d)_queue$', k)
+    q = re.match(r'^([rfgeh])(\d\d\d?)_queue$', k)
     if q: return {'h': 'Unicorn-index companies no stream had found, file ', 'r': 'Research queue carried over from batch 2, file ', 'f': 'Large companies found on rankings in batch 3, file ', 'g': 'Under-covered regions queue, file ', 'e': 'Large companies found on rankings in batch 3 (second set), file '}[q.group(1)] + q.group(2)
     m = re.match(r'^([tukx])\d\d_(.+)$', k)
     return (_B3[m.group(1)] + m.group(2).replace('_', ' ')) if m else k
 class _Labels(dict):
     def get(self, k, default=None): return cluster_label(k) if isinstance(k, str) else default
 CLUSTER = _Labels(CLUSTER)
-FILE_OK = re.compile(r'^(watch_|dups_)?[a-z]\d\d_[a-z0-9_]+$')
+FILE_OK = re.compile(r'^(watch_|dups_)?[a-z]\d\d\d?_[a-z0-9_]+$')        # two or three digits: research files run past 99 (h100 ...) since 29 Nov 2026
 def _related():
     """parent and subsidiary links found by the duplicate review (dedupe_apply.py): kept on the list, and the row says so"""
     R = {}
@@ -59,7 +59,9 @@ def apply_patch(d, p):
         if add:
             have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
             d[f] = list(d.get(f) or []) + [x for x in add if json.dumps(x, sort_keys=True) not in have]
-    for f in ('ownership_type', 'parent_immediate', 'parent_ultimate', 'parent_listed', 'pe_swf_owner', 'parent_backing', 'employees', 'countries', 'stores_or_sites'):
+    if p.get('void_fin'): d['fin'] = [f for f in (d.get('fin') or []) if not (isinstance(f, dict) and clean(f.get('metric')).lower() in [clean(m).lower() for m in p['void_fin']])]   # a figure a fact check found does not describe today's company
+    if clean(p.get('checked_note')): d['_checked'] = (d.get('_checked', '') + ' | ' if d.get('_checked') else '') + clean(p['checked_note'])
+    for f in ('ownership_type', 'parent_immediate', 'parent_ultimate', 'parent_listed', 'pe_swf_owner', 'parent_backing', 'employees', 'countries', 'stores_or_sites', 'hq_city', 'hq_country', 'desc', 'subsector'):
         if clean(p.get(f)) and clean(p.get(f)).lower() not in ('unknown', 'requires verification', 'not found'): d[f] = p[f]
     if clean(p.get('verified')).lower() in ('closed', 'not a separate company'): d['_ver_out'] = clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
     if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
@@ -309,6 +311,7 @@ def row(d, watch=False):
     rationale = clean(d.get('fit_rationale')) + (' Why now: ' + why_now + '.' if why_now else '') + (' Customer overlap: ' + clean(d['customer_overlap']) + '.' if clean(d.get('customer_overlap')) else '')
     conflict = clean(d.get('category_conflict')) or 'not assessed'
     notes = [a['conf_why'], 'Investment tier basis: ' + a['tier_why']] + a['flags']
+    if d.get('_checked'): notes.append('Checked on a page: ' + d['_checked'])
     ld = S.leads(d) if S.STRICT else []
     if ld: notes.append('Database or unconfirmed figure, not counted until a page confirms it: ' + '; '.join(f"{S.LABEL.get(k, k)} about {money(v)}" + (f" ({clean(o)[:70]})" if clean(o) else '') for k, v, o, src in ld[:3]))
     if clean(d.get('outstanding')): notes.append('Still to verify: ' + clean(d['outstanding']))
