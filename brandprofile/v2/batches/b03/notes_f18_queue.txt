@@ -1,0 +1,34 @@
+f18_queue (queue mode), researched 29 Nov 2026. INPUT in_f18.jsonl: 80 lines. WebSearch limit 0 (none used); WebFetch and curl only.
+Every name was run through check.py with and without website, without legal suffix and in English/short form (variant list in scratch_f18/variants.txt).
+
+RESEARCHED - MAIN (19): Kelvion (A, USD 4.1bn SLB acquisition agreed Aug 2026), Kinnarps (C; input row was Kinnarps Portugal, record is Kinnarps AB),
+Koehler Group (C; input "Koehler Paper"), Klöckner Pentaplast (C; out of Chapter 11 Jan 2026), Lean Solutions Group (C), Keller Williams Realty (C),
+Kipaş Holding (A, USD 1bn turnover stated on own site), HES Hacılar Elektrik / HES Kablo (A), Yaşar Birleşik Pazarlama (A), TEI - TUSAŞ Motor Sanayii (A),
+TÜRASAŞ (A, state-owned), Sanipak (A; ex-Eczacıbaşı Tüketim Ürünleri - parent Eczacıbaşı Holding IN MASTER, own brands Selpak/Solo), Galeri Kristal (A, low conf:
+entity match to Kilit group to verify), Tarım Kredi Yem (A), KoçSistem (A, low conf, own site 403), Yes Oto Kiralama (A, low conf: brand/site not found),
+Kaptan Demir Çelik (A), VLI (A), EISA (A, low conf: only the Exame ranking entry was opened).
+Turkish figures and employees/profit ratios from fortuneturkey.com company pages; Brazilian figures from the Exame Melhores e Maiores JSON on exame.com/mm/maiores/.
+TEI: likely parent Turkish Aerospace Industries is IN MASTER - flagged in record.
+
+RESEARCHED - WATCH (2): Kastrati (no figures beyond Clay bracket; site counters empty), Kimpton Hotels & Restaurants (IHG brand; no scale data opened; site 403).
+
+LEFT OUT (DUPS, 40 lines):
+- In master / delivered / F1 partner: Kiran Gems, Köksan, Lakson Group, Leprino (Leprino Foods), Les Grands Chais de France NL, Kal Tire Mining (Kal Tire), KNAPP North America
+  (Knapp, b01), Komatsu Europe (Komatsu F1 partner), KnitWell Group (Talbots, Ann Taylor/LOFT/Lane Bryant, Chico's on master), ECB (B8) and BSBIOS (Be8 in master).
+- Listed (verified on stockanalysis.com or own site): Kalyan Jewellers, Tupy, Cyrela, Dahua, Henan Mingtai, Fujian Wanchen, BNB, Ampla Energia, Agibank (AGI Inc), Yangzijiang Shipbuilding.
+- Holding vehicles of listed operating brands: Suzhou Gold Mantis Group (002081), Jiangsu Zhongchao Investment Group (002471).
+- Not separate companies: Bradesco Financiamentos, Bradesco Auto, Mapfre Seguros (Brazil), Lafarge France, Lafarge Iraq, Knauf Insulation France, Lactalis USA,
+  Kinross Tasiast (single mine), KGHM International, Legrand Data Center Solutions, Neoenergia Elektro; VLI Multimodal = duplicate of VLI.
+- Restructured: Lecta (split into Torraspapel, Cartiere del Garda, Adestor, Polyedra - those could be researched separately).
+- Excluded: Russian (Central Moscow Depository, Tatspirtprom); Iranian, sanctions (Kaveh Glass, Kayson).
+LEADS NOTED: Groupe Lactalis (parent of Lactalis USA) checks NEW on check.py; Lecta's successor companies.
+
+NOT RESEARCHED (19; no line written because no page about the company could be opened):
+- Chinese ACFIC Top 500 private groups (7): Risun (Richu) Industrial Group 日出实业, Ruigang Lian Group 瑞钢联, Tangshan Donghua Steel 唐山东华, Ningbo Boyang Holding 宁波博洋,
+  Hebei Guanfeng Metallurgical 河北冠丰, Jiangsu Huahong Industrial 江苏华宏, Jiangyin Changsanjiao Steel 江阴长三角. No website in input, no search allowed, guessed domains
+  were parked/expired, Baidu Baike returns no content to the fetcher, Wikipedia rate-limited. (China Risun Group 1907.HK at risun.com is a different company, 旭阳.)
+- Turkish İSO 500 rows with dead sites (3): Çimko Çimento (cimko.com.tr and sanko.com.tr unresolved), Başhan Agro (bashan.com.tr 503), Beypi (beypi.com.tr unresolved; beypi.com unrelated).
+- Sites refused or down (3): LAZ Parking (403), KCM AD (kcm2000.bg JS-only / 503), Kerneos (kerneos.com shows only "Hello World"; Imerys sites 403/unresolved).
+- Clay rows with tiny headcounts and unreachable or parked sites (6): Jinyuan Company (Egypt, 4 staff, startup), Jorden Ceramic & Hardware, Kate & Mark, Lamusoul Ventures,
+  Lakshyafoodindia, L&E cosmétique (lae-cosm.com is a parked gambling page). Their Clay USD 1B-10B brackets are not credible.
+Network notes: dahuasecurity (en.), be8.com.br, imerys-aluminates.com, ri.ampla.com did not resolve in this session.

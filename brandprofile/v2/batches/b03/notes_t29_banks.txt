@@ -1,0 +1,56 @@
+NOTES t29_banks (batch 3, sector mode, 29 Nov 2026) - independent web research
+Scope: state-owned, co-operative, savings-bank, family-owned, foreign-owned subsidiary (own brand), development and private banks, all regions.
+
+== COUNTS ==
+MAIN 42 (Route A 17, Route C 25). WATCH 6. DUPS 68 lines. DISC 420 lines (49 researched; 167 left out; 204 not researched).
+check.py results on DISC: NEW 316, IN MASTER 47, ALREADY DELIVERED 9, F1 PARTNER 8, LISTED? 24, POSSIBLE 16.
+About 470 names run through check.py (with and without website, plus aliases of every MAIN/WATCH record).
+Removed after writing: PenFed (IN MASTER as "PenFed Credit Union"), Land Bank of the Philippines (already MAIN of peer k07_sea_anz).
+Peer check: compared with every b01-b03 MAIN/WATCH file; ~210 banks already covered by other runs (Sparkassen, Turkish participation
+banks, Ethiopian, Australian customer-owned, LBBW, DZ, Helaba, Rabobank, Norinchukin, NongHyup, BNDES, Caixa etc.) were not repeated.
+WebSearch: 1 of 1 used (S&P largest banks).
+
+== MAIN / WATCH BY REGION ==
+Europe 17: KfW, BayernLB, NORD/LB, Hamburg Commercial Bank, Targobank, Caisse des Dépôts, BoursoBank, Cassa Depositi e Prestiti,
+ Caixa Geral de Depósitos, Novo Banco, BNP Paribas Fortis, Zürcher Kantonalbank, PostFinance, SBAB, ČSOB, Tatra banka, Chase UK, Aldermore
+ (+ WATCH BIL). North America 6: City National Bank, Arvest, Apple Bank, CoBank, Export Development Canada, Farm Credit Canada (+ WATCH Emigrant).
+Latin America/Caribbean 8: Banco de la Nación Argentina, Banco Provincia, BancoEstado, BROU, Banreservas, Banco Popular Dominicano,
+ Grupo Promerica, Grupo Ficohsa, Grupo LAFISE (+ WATCH Banco Original). Asia 7 (Land Bank PH removed): China Guangfa Bank, China Development Bank, Shanghai
+ Commercial Bank, Nanyang Commercial Bank, Bank of Taiwan, Shoko Chukin Bank, Bank Simpanan Nasional (+ WATCH DBJ, JBIC).
+Caucasus/Africa: Ameriabank, Centenary Bank (+ WATCH Kapital Bank).
+Strongest F1 cases: City National (Vegas Golden Knights arena naming, LA Galaxy; Las Vegas GP), Targobank (DFB-Pokal partner to 2026,
+ bought OLB for EUR 2bn Jan 2026), BoursoBank (sponsored GP Explorer motorsport event 2025; 9m clients), PostFinance (long-time ice-hockey
+ sponsor), Shoko Chukin (privatised June 2025; Japanese SME/auto supply chain), Novo Banco (BPCE takeover 2025), Chase UK, Aldermore,
+ Kapital Bank (Baku; sister PASHA Real Estate is an Azerbaijan GP event supporter).
+Eligibility flags for the user: Chase UK and BNP Paribas Fortis trade under the listed parent's brand (subsidiary's own shares do not trade);
+ BIL kept in WATCH for a UK NCA money-laundering finding; Emigrant in WATCH (2025 lending-discrimination judgment).
+
+== SOURCES (names yielded) ==
+- WebSearch -> en.wikipedia.org/wiki/List_of_largest_banks (S&P Global MI April 2026 table): 100 names (all in DISC; almost all listed
+  or covered by peers; China Guangfa researched). spglobal.com, wikiwand and economipedia pages: 403.
+- Researcher candidate list (no list page; ~330 names across all regions) run through check.py; recorded in DISC with source noted.
+- Wikipedia (en, de, es, pt, fr, cs, sk, sv, nl, zh, ja, tr) company articles, one per record (URLs in records); company sites:
+  cdb.com.cn (news), kapitalbank.az, grupoficohsa.com, lafise.com (+ about), cresol.com.br, cgbchina.com.cn (garbled), bna.com.ar (500).
+- Failed: hcob-bank.com press (404), cobank.com/news (404), ababank.com (403), zand.ae (empty), Wikipedia pages for SECU, Providus,
+  Zand, MYbank, Ficohsa (en/es), Banco General, Coopeuch, Hauck Aufhäuser Lampe (404).
+
+== CAVEATS ==
+- Many records rest on one Wikipedia article plus its history section; signals_checked "yes" means that page's recent-events part was read.
+  Newsroom pages were not opened for most records. Signals before Dec 2024 were moved to `outstanding`.
+- Old figures flagged in `period`: City National (2015 deal), Arvest (2018), CoBank (2019), CDB (2018), CGB (2022), Shanghai Commercial
+  (2017), Bank of Taiwan (2017), BSN (2019), EDC (2018), Nanyang (2015 deal), Shoko Chukin (FY2022), Ameriabank (2022).
+- CGD, BROU, CoBank are Route A on state backing / net income (net income stated, not EBITDA). Currencies not in the brief's table (DOP, PHP,
+  CZK, HKD, UGX, MYR, ARS, AMD) were left unconverted (usd_m null).
+- Policy banks (CDB, KfW, CDP, CDC, EDC, FCC, DBJ, JBIC) qualify financially but have weak sponsorship precedent: fit scores are low.
+
+== NOT REACHED ==
+- 204 NEW DISC names not researched, notably: US credit unions (SECU, Alliant, RBFCU, VyStar, Suncoast, Desert Financial), FirstBank, Beal,
+  Bremer, Dollar Bank, FHLBanks; Canada (Servus, Meridian, Tangerine, Laurentian); UK (Allica, Handelsbanken plc, Principality, Cynergy);
+  Germany (ING Deutschland, Consorsbank, Schwäbisch Hall, Hauck Aufhäuser Lampe, VW Bank, BMW Bank, SaarLB); Austria (RLB NÖ-Wien, Hypo NOE,
+  bank99, Steiermärkische); Switzerland (Aargauische KB, Bank Cler); CEE (Slovenská sporiteľňa, VÚB, CIB, CEC, DSK, UBB, Oschadbank, PBZ,
+  Air Bank, J&T Banka, BGK); Gulf (Al Hilal, Zand, Liv, Saudi EXIM, D360, QDB); Egypt (AAIB, Agricultural Bank); Turkey (Emlak Katılım,
+  Burgan, ING Türkiye, TEB - listing to verify); Africa (Providus, Union Bank Nigeria, DBSA, Land Bank SA, Algerian state banks, BFA, BIC);
+  Asia (Hengfeng, MYbank, aiBank, PayPay Bank, au Jibun, SMBC Trust, Tokyo Star, K Bank, Korea Exim, Taipei Fubon, ABA Bank, BAAC, GH Bank,
+  Bank of Ceylon, Sonali, Indian co-operative banks); LatAm (Banco Ciudad, Banco General, BHD, Coopeuch, Banco Consorcio, Bancóldex,
+  Banco Caja Social, Banobras, Banco del Bienestar, Bx+, Produbanco - part of Promerica, Banesco).
+- The Banker Top 1000 not opened; S&P full Excel not opened. Nothing here is exhaustive.
