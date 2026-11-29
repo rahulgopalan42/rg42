@@ -1,0 +1,51 @@
+h37_queue NOTES (29 Nov 2026). INPUT in_h37.jsonl: 80 lines, all worked.
+Result: MAIN 47, WATCH 12, DUPS 21. WebSearch used 6 of 6 (GAC listing, ESR take-private, Infocom tender, Simetrik rounds, Sociolla funding, Element Labs).
+check.py run on every name, with website, without legal suffix and under trading/English names (GAC, Changan, TrustFord, Danel, ESR, Wealthspire, Mecha Comic, Central Lechera Asturiana, etc.).
+
+MAIN (47): J M Smith Corporation, K Health, Avantus (C), Able UK, Norican, Downing, Niyo, Coopertradição, Axiom Math AI, Vivino,
+Netlight, AARP, Ford Retail, Capital on Tap (C), Aureos Infrastructure Services, ESR Group (input name e-Shang Redwood), Integral UK,
+Captions, Markoil, Vizion Network, Infocom, Wealthspire (input name Fiducient Advisors; fiducient.com redirects to wealthspire.com),
+Siempelkamp, Norma Lebensmittelfilialbetrieb, MCAP, Restore Hyper Wellness (C), Guesty, Nexthop, EverWind Fuels, Gunnebo, Scapia,
+Seequent, Simetrik (B), Arda Industries, Medikabazaar, 2K (C), Acerbis (C), Digital Nasional, OBOPAY, Corporacion Alimentaria Peñasanta,
+Brightsun Travel, ANE Logistics, Berlin-Chemie (parent Menarini is IN MASTER: kept and marked), Medical Mutual, Sociolla, Element Labs, PayFacto.
+
+WATCH (12): Fincantieri Marine Group, OfficeSpace, Integrichain, Abdera Therapeutics, Advise Énergie, ACX, Lawnstarter, Nxwind Unus,
+Radia, Aeternus Funerales, Noble Corporation, Marcura.
+
+DUPS (21):
+- master / delivered: Focus Partners Wealth (alias of Focus Financial Partners), Globus Gruppe, Thredd (ex Global Processing Services),
+  Feser-Graf Automobil Holding (b02), Lithia Motors Group UK (same group as Jardine Motors Group, b03).
+- F1 partner: Arctic Wolf Networks; Aconex (part of Oracle).
+- listed: Figma, The Danal Group, Grupo Panvel, LendInvest; CureVac (now controlled by listed BioNTech).
+- not a separate company: Desjardins Financial Security Investments, CIBC Private Wealth Advisors, National Bank of Canada Capital Markets,
+  ACTIVE Al Maryah (single site), ArcelorMittal Tubular Products Al-Jubail (single mill), Grupo Big - Brasil (absorbed by Carrefour Brasil).
+- holding vehicle: Guangzhou Automobile Industry Group (brand belongs to listed GAC Group).
+- compliance: China South Industries Group (US sanctions / PLA-linked list).
+- not a commercial prospect: Hameshakem (WZO / Ministry of Welfare social employment company).
+
+No page (written to WATCH with the lead's figure unverified): Fincantieri Marine Group (site 403, group pages silent), Abdera Therapeutics
+(503), Advise Énergie (domain does not resolve; advise.fr 503; aja.fr 404), Aeternus Funerales (404), Nxwind Unus (no website; Beauhurst
+shows seed stage, 5-9 staff: may be a project/holding vehicle), Radia (one Wikipedia line only).
+Sites that would not open and what was used instead: jmsmith.com/smithdrug.com 503 (Wikipedia, Forbes profile); curevac.com and BioNTech IR 403
+(Wikipedia); 2k.com 403 (take2games.com); aarp.org 403 (Wikipedia); sociolla.com 403 (BeautyMatter); grupocentrallecheraasturiana.es 503
+(es.wikipedia Central Lechera Asturiana); markoil.es does not resolve (elEconomista company page); lendinvest.com 403 (Wikipedia);
+blackstone.com 403 (WebSearch summary); mexicobusiness.news 502 and seedtable 403 (Simetrik extension rests on a search summary).
+
+Corrections to the leads:
+- e-Shang Redwood is ESR Group: taken private from HKEX on 3-4 Jul 2025, so it is now eligible.
+- Fiducient Advisors now trades as Wealthspire (Wealthspire Institutional, formerly Fiducient Advisors LLC). Owner not stated; check.py marks
+  NFP and Aon as F1 partners, so a possible conflict is recorded.
+- Downing: the Beauhurst entry is the Liverpool-area family property developer (downing.com), not Downing LLP (downing.co.uk); sector changed to Real Estate.
+- Vizion Network is a UK accident-repair network (sector Automotive & Mobility, not software).
+- Arda Industries is AI manufacturing software (Software, not Utilities). Element Labs is the Israeli AI-chip company (Caesarea), not the
+  US LM Studio firm at elementlabs.ai.
+- Guesty: Wikipedia gives HQ Tel Aviv and USD 110M total (to Apr 2021); the lead's US HQ and any KKR round are unconfirmed.
+- Capital on Tap: Dealroom's USD 594M likely includes debt/securitisation, so it is in MAIN on Route C indicators, not on funding.
+- Simetrik: confirmed equity about USD 81M (Route B); with the Jun 2025 USD 30M extension (search only) about USD 111M.
+- Infocom: Blackstone's JPY 275.8bn tender offer (Jun 2024) found; completion and delisting not confirmed on a page.
+- ANE Logistics: DealStreetAsia headline says the USD 1.8bn delisting completed (Feb 2026); the company's own site still shows 09956.HK.
+- Gunnebo: Altor and Stena Adactum own it (gunnebo.com); agreed to sell Entrance Control to ASSA ABLOY (Aug 2026), so it will shrink.
+- Ford Retail: parent Ford is a current F1 partner (Red Bull Ford): kept, conflict recorded as established.
+
+Open: Netlight ownership/listing (investor page names no exchange); Markoil's single shareholder; Medikabazaar news page not read;
+Niyo, Scapia, MCAP, Medical Mutual, Norma, Digital Nasional, Sociolla, Ford Retail, OBOPAY have signals_checked "no".
