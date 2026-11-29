@@ -69,7 +69,7 @@ task line gives them: words in the description, staff numbers, staff growth, ind
 `company_type in ("Privately Held", "Partnership", "Self Owned")`, and save every row in the `brief_clay.md` row format, putting
 `total_funding_amount_range_usd` in "funding_range" and the query in "query". Never require a revenue bracket unless your task says so.
 A query with more results than you can page is split by country, then by `company_size`, until each part can be paged to the end;
-say in NOTES which parts were left unfinished. Page cap: 60 pages in total. OUT `v2/discovery/clay/<KEY>.jsonl`, appended after every
+say in NOTES which parts were left unfinished. Page cap: 10 pages per run (corrected on 29 Nov: Clay rows are long and a first run ran out of room after 10 pages). Use the most selective query first, stop cleanly at 10 pages, and list in NOTES exactly which queries, countries and size bands remain so a follow-up run can take them. OUT `v2/discovery/clay/<KEY>.jsonl`, appended after every
 page. Then `<python> -I v2/disc_check.py <OUT>`. NOTES `v2/discovery/clay/notes_<KEY>.txt`: each query, pages read, rows saved, whether
 more remained, counts by funding range, counts by check status. Final report under 120 words.
 
