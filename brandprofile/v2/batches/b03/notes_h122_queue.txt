@@ -1,0 +1,32 @@
+h122_queue NOTES (queue mode, 29 Nov 2026). INPUT in_h122.jsonl: 69 lines, all handled.
+check.py run on every name with and without website, without legal suffix, and on English / trading / parent names.
+
+RESEARCHED: MAIN 29, WATCH 31, DUPS 9 (69 total).
+MAIN by group: SEC AUM managers 8 (Sentry Management, Aquatic, True North Advisors, Constellation Wealth Advisors/Quadrant, Quiet Capital, Sofinnova Investments, Cove Hill, Mantle Ridge; AUM from the SEC Form ADV roster file, 5F(2)(c)); state-owned 6 (COMIBOL, Correo Argentino, CorreosChile, COTECMAR, Cotton Corporation of India, DAMRI); China 2 (Nanjing TICA, Jinshahe; ACFIC 2026 list + own sites); Colombia 2 (SPR Buenaventura, GENSA; Supersociedades open dataset re-queried); Brazil 3 (Andorinha, Nosso Atacarejo, Superviza; Ranking ABRAS 2026 PDF); Romania 6 (Unicarm Supermarket, Madirom Prod, Rodbun Grup, Elit, Macromex, Agricola International; filed accounts on topfirme.com); Serbia/BiH 2 (Sport Vision, FIS Vitez; Biznis.rs tables + own sites).
+
+LEFT OUT (DUPS): already delivered 2 (Aksa Elektrik Perakende = delivered b03; Newrest Services Colombia = Newrest, delivered b03); part of a delivered company 2 (Integrity Alliance = Integrity Wealth of Integrity Marketing Group, b01; DB Energie = Deutsche Bahn, b01); not a commercial prospect 3 (coparion: single EUR 275m VC fund in realisation phase; Mercado Central de Buenos Aires: public market body; Czech Television: licence-fee public broadcaster); listed-parent or holding 2 (Jiangyin Mould & Plastic Group = holding of SZSE-listed Jiangnan Mould & Plastic Technology; Yunnan Yuneng = subsidiary of SZSE-listed Hunan Yuneng).
+
+WATCH reasons:
+- below threshold / weak: Agroind Cauaceu (2024 turnover USD 134.6m, loss-making; FY2023 USD 176m), Ropharma Logistic (lead's figure was 2023; 2024 USD 83.6m, 4 staff, group entity), Căile Ferate Române (budget-funded rail infrastructure manager, commercial mandate not shown).
+- NO PAGE (figure confirmed on a ranking/registry/regulator file, company site refused or unreachable):
+  - SEC: Ashoka WhiteOak Capital (whiteoakcapitalpartners.com, whiteoakindia.com, mf.whiteoakamc.com all 403 = refused), Western Wealth Management (durableadvisor.com 509; westernwealthmanagement.com empty).
+  - China ACFIC: Jingbo (Hainan) New Materials, Jiangxi Jinye, Jiangsu Jiangnan Industrial, Tangshan Zhengfeng, Heilongjiang Hongzhan, Zhejiang Yongli, Weifang Special Steel, Wuzhou Jinsheng Copper (guessed domains parked, dead or a different company).
+  - China CCFA retail: Shizu, Tangshan Department Store, Jiangsu Jimailong, Guangdong Jiarong (jiarong.cn shows only a title), Guangdong Tianfu.
+  - China CADA dealers: Hunan Litian, Hezhong Huijin, Quanzhou Huaao, Hongxu, Hunan Jiucheng.
+  - Colombia: Partners Telecom Colombia (WOM brand not confirmed; in reorganisation with negative equity), Discolmedica, Derivados y Fracciones de Palma.
+  - Brazil: S. Pires, M.N. Supermercados, Osmar Nicolini.
+  - Serbia: Auto Čačak. Argentina: Corredores Argentinos (no page at all; one list only, unverified).
+
+FLAGS FOR REVIEW:
+- Lead figures corrected: Romanian leads overstated EUR values (RON converted at about 4.43); recomputed at RON 4.97/EUR and EUR 1.10 (RON is not in the brief's rate table). Ropharma Logistic lead used the 2023 figure.
+- Constellation Wealth Advisors: SEC legal name Quadrant Capital Group LLC; link to Constellation Wealth Capital (Chicago RIA investor) not confirmed.
+- Sofinnova Investments (Menlo Park) is not Sofinnova Partners (Paris).
+- Madirom Prod: RON 802m turnover with 55 staff under a bicycle-manufacturing code; activity needs checking.
+- Sport Vision: site carries a "notice of company name change" whose text did not render; Serbian entity figure only.
+- Integrity Alliance DUPS rests on its ADV website integritywealth.com matching Integrity's "Integrity Wealth" arm (integrity.com/wealth/); integritywealth.com itself 403.
+- State-owned MAIN records qualify on documented state ownership only (no revenue on opened pages): COMIBOL, Correo Argentino, CorreosChile, COTECMAR, Cotton Corporation of India, DAMRI. GENSA ownership not stated (site format suggests public).
+- Elit: elit.ro is an unrelated auto-parts firm; Elit meat site is mezeluri.ro (elitcugir.ro redirects).
+
+Refused sites (final, not worked around): integritywealth.com 403, whiteoakcapitalpartners.com 403, whiteoakindia.com 403, mf.whiteoakamc.com 403, aquatic.com/investors 403, litiangroup.com (bot challenge on parking redirect).
+WebSearch used: 3 of 6 (TICA site, Jiangyin Mould holding structure, Yunnan Yuneng parent). The ABRAS PDF and one SZSE annual report were downloaded to scratch_h122 only to extract rows, then deleted.
+Signals: news pages read where they opened (signals_checked "yes" on 12 MAIN records); most domestic companies show no dated sponsorship or marketing signal.
