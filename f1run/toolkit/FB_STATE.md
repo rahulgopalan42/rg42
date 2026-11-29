@@ -13,6 +13,17 @@ injects it; scripts send a placeholder. Never print or store a key. 830 credits 
 - batch_fb.py (from fb/make_batch_fb.py): builder -> 'FINAL PUBLIC BATCH - Complete.zip' (python3.13 -I batch_fb.py [--dry]); then verify_pkg.py.
 - Before building: run calendar_fix.py / oxford_fix.py / and_fix.py on fb/rows/*.json, no_grid_fix (prefix differs: adapt), and a QC like qc13.py.
 
+## Status at about 21:00 UTC 29 Nov: research complete, final build running
+All 106 chunks done (000-067 on the main model, 068-105 on opus). 1,055 rows, 9 declined (ZTE, Quectel, Fiberhome, EchoStar, Asiana,
+Standard BioTools, Braskem, FACC, Zijin). Getty Images kept as an on-hold build (user asked for it on 3 Nov). Contacts final: 4,109 people,
+41 brands with none. Build: python3.13 -I batch_fb.py -> 'FINAL PUBLIC BATCH - Complete.zip'; verify_pkg.py "<pkg root>" 1046.
+APOLLO CREDIT LESSON: /mixed_people/api_search is free, but /mixed_companies/search (the company-NAME fallback and the `research` command)
+costs about 1 credit per call. This job logged 3,657 enrichment credits, but the account shows about 4,400 used in total (about 740 on
+company searches). 226 lead credits were left at 21:00 UTC; the cycle resets 2 Dec 2026 16:31 UTC. Do not run `research` or the name
+fallback again without counting those calls as credits and telling the user.
+Hand-checked extra domains live in fb/contacts/extra_domains.json (`python3.13 -I fb_contacts.py extra`); wrong-company blocks in
+fb/contacts/block.json; reviewed off-domain pairs in fb/contacts/audit_ok.json. Contact files stay out of the repo.
+
 ## Status at 18:45 UTC 29 Nov
 The account hit the weekly limit for the main model again at about 18:30 UTC (all 20 agents failed, HTTP 429, resets 04:00 UTC 30 Nov).
 User said "Run again". Research agents are now launched with model "opus" (Agent tool `model: "opus"`), which has its own allowance,

@@ -55,7 +55,7 @@ def brands():
         dom = re.sub(r'^https?://', '', str(r.get('domain') or '').strip().lower()).split('/')[0].split(' ')[0].replace('www.', '')
         saved = prior.get(f"{it['src_tab']}|{it['src_row']}", {}).get('saved', [])
         txt = plain(' '.join(str(x) for x in fl) + ' ' + str(r.get('legal_name') or '') + ' ' + ' '.join(str(x) for x in (r.get('sources') or [])[:0]))
-        out.append({'user_name': it['user_name'], 'brand': r.get('brand') or it['brand'], 'domain': dom, 'score': float((r.get('priority') or {}).get('score') or 0),
+        out.append({'user_name': it['user_name'], 'extra': load(f'{D}/extra_domains.json', {}).get(it['user_name'], []), 'brand': r.get('brand') or it['brand'], 'domain': dom, 'score': float((r.get('priority') or {}).get('score') or 0),
                     'saved': saved, 'hq': r.get('hq') or '', 'text': txt})
     return out
 
@@ -167,6 +167,7 @@ def search_brand(b):
         run(base, {'person_titles': MKT_TITLES, 'person_seniorities': ['c_suite', 'vp', 'head', 'director'], 'per_page': 100})
         if len(pool) < 6: run(base, {'person_titles': MKT_TITLES + ['commercial', 'general manager'], 'person_seniorities': ['vp', 'head', 'director', 'manager'], 'per_page': 100})
     if b['domain']: sweep({'q_organization_domains_list': [b['domain']]})
+    for d in b.get('extra') or []: sweep({'q_organization_domains_list': [d]})          # the brand's other own domains, checked by hand
     if sum(1 for p in pool.values() if score(p.get('title'), b['brand'])[0] >= 70) < 5:
         orgs = find_orgs(b)
         if orgs:
@@ -257,6 +258,8 @@ def valid(m, b):
     nb, no = norm(plain(b['brand'])), norm(plain(org.get('name')))
     ta, tb = toks(b['brand']), toks(org.get('name'))
     org_ok = (lb and lo == lb) or (nb and no and nb == no) or bool(ta and tb and (ta == tb[:len(ta)] or tb == ta[:len(tb)])) or (len(lb) >= 4 and lo and (lo.startswith(lb) or lb.startswith(lo))) or (lb and le == lb)
+    xl = {label(d) for d in b.get('extra') or []}
+    if xl and (lo in xl or le in xl): org_ok = True
     if not org_ok: return False, f"current employer in Apollo is {org.get('name')} ({org.get('primary_domain')})", rec
     cur = [h for h in (m.get('employment_history') or []) if h.get('current') and h.get('organization_name')]
     if cur and not any(norm(plain(h['organization_name']))[:6] in no or no[:6] in norm(plain(h['organization_name'])) for h in cur): rec['flag'] = 'current job list does not show this company'
@@ -278,6 +281,18 @@ def cmd_research(minc):
         S[u] = new; n += 1
         if n % 10 == 0: save(SF, S); print('re-searched', n, u, len(new['pool']), flush=True)
     save(SF, S); print('research done: brands', n, 'with new candidates', grew, 'calls', dict(calls))
+
+def cmd_extra():
+    """free: search again the brands that have hand-checked extra domains"""
+    S = load(SF, {}); n = 0
+    for b in brands():
+        if not b.get('extra') or S.get(b['user_name'], {}).get('x1'): continue
+        old = S.get(b['user_name'], {}).get('pool') or []
+        new = search_brand(b); new['re2'] = new['re3'] = new['x1'] = True
+        ids = {p['id'] for p in new['pool']}
+        new['pool'] += [p for p in old if p['id'] not in ids]
+        S[b['user_name']] = new; n += 1; print('extra', b['user_name'], len(old), '->', len(new['pool']), flush=True)
+    save(SF, S); print('extra done', n)
 
 def cmd_search():
     S = load(SF, {}); n = 0
@@ -358,6 +373,7 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'search': cmd_search()
     elif a[0] == 'research': cmd_research(int(a[1]) if len(a) > 1 else 3)
+    elif a[0] == 'extra': cmd_extra()
     elif a[0] == 'enrich':
         mx = int(a[a.index('--max') + 1]); mn = float(a[a.index('--min') + 1]) if '--min' in a else 0
         cmd_enrich(mx, mn)

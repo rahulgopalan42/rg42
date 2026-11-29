@@ -32,3 +32,12 @@ def getty():
                 g['flags'].insert(1, 'HOLD: Getty Images is in Chapter 11 (prepackaged case filed 21 Oct 2026, not yet emerged on 29 Nov 2026). Built on hold because you asked for a Getty template on 3 Nov; do not send until it emerges.')
             R[i] = g; json.dump(R, open(f, 'w'), indent=1, ensure_ascii=False); print('fixed Getty Images: on-hold version restored'); return
 getty()
+
+# Audience index wording: "132% as likely" reads oddly; use the standard index form.
+def idx(r):
+    a = r.get('f1_audience') or ''
+    b = a.replace('Fans are 132% as likely to buy premium versions, 126% as likely to research online before buying and 131% as likely to have a high income.',
+                  'Fans are more likely than the general population to buy premium versions (index 132), research online before buying (126) and have a high income (131).')
+    if b != a: r['f1_audience'] = b; return True
+    return False
+edit('Mohawk Industries', idx); edit('Masco', idx)
