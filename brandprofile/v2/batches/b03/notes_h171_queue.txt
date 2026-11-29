@@ -1,0 +1,35 @@
+h171_queue NOTES (29 Nov 2026)
+Input: in_h171.jsonl, 80 lines, all from y12d_china_provincial (CNPP reproductions of Chinese provincial/city private-enterprise rankings, the 2026 Hainan Top 100 Enterprises list and the Hurun Global Unicorn Index 2026).
+All 80 accounted for: MAIN 68, WATCH 0, DUPS 12.
+
+check.py: every input name, the Chinese registered name read off the ranking, English forms, websites where found, and parents/brands
+(Shougang, HNA, Hainan Airlines, Five Star Appliance, FinDreams, Gotion, Lonking, Sany, Intime, Sinotrans, Meizu, Gree, NaaS, Beijing Electronics, Geehy).
+Hits: Beidian IC and Geehy (already delivered b03), Xingji Meizu (delivered as DreamSmart), Shougang Group (parent of Shougang Zhixin, delivered: kept and marked),
+SANY Truck delivered (Sanyi Intelligent Equipment kept, link to SANY not confirmed), Lonking and Sinotrans listed.
+
+Ranking pages re-opened for every row (all reached with the declared research agent; figures matched by rank and value):
+cnpp 3515218 Liuzhou 2024; 3528647 Yichun 2024; 3565728 Hainan Top 100 Enterprises 2026 (2025 revenue; includes SOEs and branches); 3505789 Inner Mongolia 2024;
+3534825 Xi'an 2025; 3535140 Hainan private 2025 (rank only, no revenue: revenue for Fushan, Gudi, Xin Zhujiang taken from 3565728); 3527931 Anhui services 2025 (values in 100m yuan);
+3530335 Wuhan manufacturing 2025 (rank only: revenue taken from the 2024 Wuhan list 3513091, FY2023); 3530284 Guangxi manufacturing 2025; 3530278 Guangxi Top 100 2025;
+3530329 Sichuan manufacturing 2025; 3530310 Xiamen 2025; 3558841 Hurun Global Unicorn Index 2026.
+Corrections: Liuzhou Huating and Liuzhou Shuangfei - input figures match the 2025 Guangxi Top 100 (269957 / 229095, FY2024), not the Liuzhou list (188575 / 168242, FY2023); cited Guangxi.
+Input "Yushengxuye" is a typo of 誉升锗业 (germanium) on one page: one company.
+
+MAIN researched beyond the ranking (signals_checked yes where a news page was read):
+- XMC / 新芯股份 (xmcwh.com): revenue RMB 4.258bn 2024 from withdrawn STAR prospectus (qq.com, May 2026); IPO terminated 19 May 2026; Optics Valley state investor taking control (eastmoney, Jun 2026). conf medium.
+- TankeBlue 天科合达 (tankeblue.com): sites, news 2025. Funding total not found.
+- Fetch (fetch.com, US): Hurun USD 2.38bn; USD 110m Morgan Stanley facility is DEBT, recorded as debt_funding; news read. Equity total not on an opened page.
+- Newlink 能链 (newlink.com): investors, GMV RMB 100bn+ (not revenue), network size; NaaS subsidiary Nasdaq-listed per site; group unlisted.
+- Chenrui Optics 辰瑞光学: AAC optics arm appears as 诚瑞光学 on press pages (RMB 1.658bn equity Oct 2020; 2021 revenue RMB 2.422bn, losses). Identity 辰瑞 = 诚瑞 NOT confirmed.
+- Chang'an Airlines (zh.wikipedia: Hainan Airlines 68.87%, 11 aircraft); Hainan Bank (zh.wikipedia infobox, shareholders 2022).
+Ranking-only (conf low, signals_checked no): the other 57 provincial-list companies plus Shougang Zhixin, Rongtong Gaoke, Tuduoduo, Del Technology (Hurun only).
+Ownership "requires verification" / notes: Hainan Guangyao Chenfei (广药 group?), Hainan Zhongyu, Guangxi Shidai Xinneng (时代?), Anhui Shengshi Xinxing Gree (Gree distributor?), Sanyi (SANY?);
+five 股份 companies whose listing was not checked (Jianghao, Lefusi, Jiahe Biotech, Jinxiu Qiancheng, Anhui Garments I/E).
+
+DUPS (12): 3 already delivered; Dinglong listed (300054.SZ); 7 regional/plant/branch entities (JD Five Star Anhui, China Unicom Hainan, FinDreams Wuhan, Gotion Yichun,
+Lonking Jiangxi, Intime Xi'an, Sinotrans container Hainan) - FinDreams, Gotion, Intime, Sinotrans by name only; one typo duplicate.
+Follow-up suggestion: Intime Department Store (银泰百货) itself is NEW on check.py.
+
+Sources refused / not reachable: baike.baidu.com and baike.com 403 (final, not retried); zh.wikipedia 429 after a few pages (rate limit); qcc/tianyancha not tried (login).
+Guessed company domains failed for nearly all provincial-list firms (no DNS), so websites are blank. WebSearch used: 3 of 6.
+no page: none written to WATCH; every company has at least the ranking page.
