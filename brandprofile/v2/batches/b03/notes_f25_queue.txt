@@ -1,0 +1,34 @@
+f25_queue (batch 3, queue mode), 29 Nov 2026. INPUT in_f25.jsonl: 80 lines, all processed. WebSearch: 0 used (WebFetch only).
+check.py: every name run with and without website, without legal suffix and in English/short form, plus parents and trading names
+(Round Room, TCC, Kara Holding, Grupo Ferrarin, Axoy, Ali Group, Khazanah, Quebecor, Mimir, Hedin, NSG, Cengiz, SCG ...): scratch_f25/names.txt, check_out.txt.
+In-batch duplicates checked by name and domain against all other batch 3 output files.
+
+RESEARCHED
+MAIN (24): UEM Group (Khazanah); Vidéotron (Quebecor); Welbilt (Ali Group); Victra; Round Room (Wireless Zone + TCC; covers input row Wireless Zone LLC);
+  Windermere; Vallarta Supermarkets; Utopia Industries; Willow Bridge; XL-BYGG (SHL main partner); Agrofel (Grupo Ferrarin); YTL Cement; Yüksel Holding;
+  Turkey (Fortune 500 Türkiye 2025 profiles opened): Yörükoğlu Süt, Likit Kimya, Karafiber (Kara Holding), Arkem Kimya, Hasmer Otomotiv, Tarım Kredi Süt,
+  Tekkeli Gıda, GAZDAŞ, Havaş (TAV Airports), ABY Plastik; Eti Alüminyum (ISO 500).
+  Most relevant for F1: Vidéotron (Canadian GP home market), UEM Group (airports/expressways, state-owned), Welbilt, Havaş, Yüksel (Qatar).
+  Weak fits kept because a route is met: GAZDAŞ, Arkem, ABY, Tarım Kredi Süt, Willow Bridge, Vallarta, XL-BYGG (Sweden only).
+  Route C on Clay bracket plus one sourced indicator (low confidence): Victra, Vallarta, Willow Bridge, YTL Cement.
+WATCH (10): Weichert, US Group, U.S. Silica, Vidrios Lirquén, USE Link, Trillora, Vora Ventures, Y Combinator, VVF LLC, VP Brands International.
+
+LEFT OUT (DUPS, 38)
+  In master / delivered: Triumph, VKR, Aydın Kuruyemiş, Wolseley, Yves Rocher, Pacheco (DPSP), Wieland Metal Services, Würth do Brasil, İstikbal (b02), Värnamo (Hedin, b02).
+  Listed: YDUQS, Cury, Banestes (B3), Weilong Food (HKEX 9985).
+  Not a separate company: Nexans Türkiye, Banco Carrefour (prov.), Verso (Billerud), Hospital Esperança (prov.), VINCI Concessions, Repsol Sinopec Brasil,
+   Wavin France, Wavin Sweden, AngloGold Ashanti Brasil, Yaskawa Canada, Yokogawa Italia, Yongjin Vietnam, ZMARTBUILD (SCG), TRAX Energy Solutions.
+  Other: RWE & Turcas Güney (single-project JV, prov.); Verizon 4G Wireless (merged into A Wireless); WordPress and XS Quang Binh (not a commercial prospect).
+  Already researched in batch 3: WeWork, Yeşim, Atakarejo, Termomecanica, Icatu, Yuexing, Automattic (WordPress).
+
+NOT RESEARCHED (8). No page about the company could be opened:
+  Trident Energy (site 403 on every page; no Wikipedia article) - strong candidate, PE-backed upstream oil and gas, retry.
+  Brazil: Tambasa (403/503), Copasul (JavaScript page, no content), LM Transportes (503), Simple Way (simpleway.com.br is a different IT firm in Cuiabá;
+   Exame's Simple Way has the same revenue as LM Transportes, so it is probably LM's holding: verify). Their Exame 2026 figures meet Route A.
+  Wireless Advocates (site 500; may have closed), Vinepack (domain parked/for sale), WMB Nutritional (site under construction).
+
+FLAGS: Eti Alüminyum may belong to Cengiz Holding (IN MASTER) - user to decide. Hasmer sells Mercedes-Benz (established conflict). Victra and Round Room sell
+Verizon (Miami GP Event Supporter). Vidéotron revenue is 2021. Round Room revenue is 2017. YTL Cement: parent YTL Corp and Malayan Cement are listed;
+confirm YTL Cement's own shares do not trade. Havaş's parent TAV Airports is listed. FVÖK figures in Turkish records are EBIT, recorded as profitability basis only.
+Many Clay brackets look implausible (Vidrios Lirquén, USE Link, VP Brands, WMB, Vinepack, TRAX).
+Sources used: Fortune 500 Türkiye profiles, company sites, en.wikipedia (UEM Group, Vidéotron), stockanalysis.com.

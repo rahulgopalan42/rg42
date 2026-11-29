@@ -1,0 +1,19 @@
+f23_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: in_f23.jsonl, 80 lines (ACFIC 2025 China Top 500 private, Fortune 500 Türkiye 2025, ISO 500 2025, Exame Melhores e Maiores 2026, Forbes Agro100 2025, Wikipedia unicorn list, Clay brackets).
+check.py run on every name, with website, without legal suffix, Chinese/English forms and parent names (scratch_f23/names.txt, check_out.txt). WebSearch: 0 used. No git.
+
+RESEARCHED - MAIN (25): Sofidel; SitusAMC; Standish Management; Spie batignolles; Akedaş Elektrik Dağıtım; Akkim Kimya; Gemlik Gübre (Yıldırım Group); Vosmer Otomotiv; Termopet; Baymina Enerji (low confidence: 29 employees, may be a single-plant vehicle - verify before use); POSCO Assan TST; Tiryaki Agro (input entity Tiryaki Perakende Gıda); Porto Sudeste; CTG Brasil; Serena Energia (LISTING NOT CONFIRMED - GIC/Actis logos suggest take-private; verify B3 status before use); Cia Lincoln Junqueira; Chehaoduo (Guazi); Ziroom (low); SFR; Solarig; SIJ Group (ownership not verified - check beneficial owners/sanctions); Shokz; Specialty Building Products (SBP); SPI Group (Stoli); Soorty.
+Turkish revenue/operating profit/employees from Fortune 500 Türkiye company pages (FVÖK recorded as metric "ebitda": it is operating profit, flagged in value_orig).
+RESEARCHED - WATCH (6): Sokolovská uhelná; Starline Windows; Stanhome France (check Groupe Rocher ownership - IN MASTER); SIS Industries; Shouju Industrial (SJ Group); Social Capital. Clay USD 1-10bn brackets are not credible for most of these.
+
+LEFT OUT (DUPS, 33): IN MASTER/alias: SEW-EURODRIVE India, SEW-EURODRIVE Turkey, Tereos Açúcar & Energia, BMC Otomotiv, Shah FIBC (Abul Khair), Panagro (Torku / Konya Şeker), Sound United (now Harman). Already in batch 3: Select Milk Producers (t19), Sev.en (t55), Xiaohongshu (k18/t43), Lalamove (k18/t43/u07), AYD Otomotiv (t27), Kipaş Mensucat (Kipaş Holding f18), Soprema France (t51). Listed: Yongxing Special Materials (SZ 002756), Severn Trent, Sigdo Koppers. Not separate: SIJ Acroni, Itaú Consignado, EDP São Paulo, Raízen Power, Rumo Malha Paulista, Aperam Inox América do Sul, BancoSeguro (PagBank/UOL), SMC Turkey, Sonoco SL, Somfy Projects, Square Textiles Division. Single-project: Norte Energia (Belo Monte), Sizewell C, SEPC Power. Not a company: Stealth Startup, Sri Lanka Equity (parked domain).
+
+NOT RESEARCHED (16, no page about the company could be opened):
+- Chinese ACFIC names: Nanjing Xinhuahai, Yingtan Copper Industry Development Investment, Tianjin Yuantai Derun Steel Pipe, Shanxi Jinxiu Daxiang Agriculture, Zhucheng Foreign Trade, Huaqiao Phoenix (sites 503 / not resolving; Baidu Baike returned an empty page); Fujian Zongteng (zongteng.net in maintenance; GoodCang and YunExpress sites list Zongteng only as a related link, so the relationship was not confirmed).
+- ZongMu Technology, WeDoctor: only the Wikipedia unicorn list opened (valuations 2021); company sites refused (503/567) and Wikipedia articles 404; listing status unknown.
+- EVORA (Brazil, Exame rank 255; evora.com.br 503 - identity unconfirmed); Serede (serede.com.br 503 twice); SoEnergy International (403).
+- İstgüven İstanbul Güvenlik (Fortune page: TRY 15.25bn sales, 9,815 employees; own site does not resolve; name suggests an Istanbul municipal company - if so it is not a commercial prospect; verify).
+- Assemcorp Yapı Mühendislik (Fortune page: TRY 15.1bn sales, 4 employees, TRY 14.1bn exports; assemcorp.com is a different firm, AssemCorp Elektronik).
+- Shaun Company (domain does not resolve; 2 LinkedIn employees); SIS functional furniture (no website; 6 employees; description "Nothing").
+Hosts that did not resolve: www.istguven.com.tr, www.linkolnjunqueira.com.br, www.jxdxgroup.com, www.spi-group.com, www.squaregroup.com, shaun-company.com.
+All lines in MAIN, WATCH and DUPS parse as JSON; no name appears twice.

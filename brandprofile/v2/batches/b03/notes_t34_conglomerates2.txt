@@ -1,0 +1,56 @@
+t34_conglomerates2 - batch 3, MODE sector (family conglomerates and holding groups, second pass). 29 Nov 2026. Independent web research.
+
+COUNTS
+- MAIN 8 (all Route C), WATCH 4, DUPS 501 lines, DISC 1,397 lines.
+- DISC check.py results: NEW 821, IN MASTER 308, LISTED? 105, POSSIBLE 76, ALREADY DELIVERED 76, F1 PARTNER 11.
+  Stages: researched 13, left out 678, not researched 706.
+- The target of 45 MAIN + WATCH was NOT reached (12). Main reason: almost every family group and well-known unlisted
+  group affiliate in scope is already on the master, delivered in b01/b02, or researched by another b03 run (k15-k29, u01-u09,
+  queue runs). Of about 330 hand-picked group names and group subsidiaries checked, roughly two thirds were IN MASTER/DELIVERED
+  or already in b03, and most of the remaining NEW ones had no openable page with figures.
+- Removed after writing: Astemo (ex Hitachi Astemo; already in k15_japan MAIN under the new name) and Bepensa (IN MASTER under the
+  bare name; "Grupo Bepensa" had passed as NEW). Lesson applied afterwards: bare name, legal name and new/old names checked for every record.
+- WebSearch used: 1 of 1 (Expansión 500 2025 full list). Wikipedia rate-limited curl (HTTP 429); WebFetch reached Wikipedia but many
+  guessed titles 404'd.
+
+SOURCES (names extracted)
+- en.wikipedia.org/wiki/List_of_conglomerates, in-scope countries only: 492 names (Africa, South/South-East/East Asia, Gulf, Turkey,
+  Latin America). Most famous groups were IN MASTER or delivered; NEW ones were mainly listed groups.
+- familybusinessindex.com (EY / University of St.Gallen Global 500 Family Business Index 2025; data read from the site's script bundle):
+  241 private family businesses with revenue and headcount. Nearly all IN MASTER or outside the scope regions; written to DISC with figures.
+- Expansión 500 (2025) full name list via tusbuenasnoticias.com: 498 names (no figures on that page). k06/c02 had already used it;
+  NEW unlisted names not in b03 were researched first.
+- Researcher candidate lists (group subsidiaries: Korean chaebol units, Japanese affiliates, Mexican/Colombian/Central American group
+  companies, Pakistan/Bangladesh/Egypt/Nigeria group names from k20/k25 NEW "not researched" rows): about 330 names through check.py.
+- Pages opened for research: Wikipedia (en/es/ko) articles via WebFetch; company sites pantaleon.com, bepensa.com, aleatica.com,
+  ruhrpumpen.com (history, facilities), condumex.com.mx, iamsa.com.mx and others (most returned script-rendered pages with no figures).
+
+MAIN: Grupo Pantaleon (Guatemala sugar, 17,700 staff, 5 countries), Telmex (América Móvil sub; figures 2010), Organización Ardila Lülle
+(Colombia, 40,000 staff; its Postobón arm is on the master - user to decide), Aleatica (toll roads Mexico/S. America/Europe; owner not
+named on page), Ruhrpumpen (Monterrey family pump maker), Hanwha Philly Shipyard (US, 2,000 staff), Grupo IAMSA (Mexico buses, 24,000
+staff; owns Viva Aerobus which is on the master; 2024 COFECE sanction), Grupo Condumex (Carso cable/harness maker; AFL pattern).
+WATCH: Sigma Alimentos (eligibility: parent ALFA reorganised 2024-25, Sigma may now be the listed entity), Ferromex (no figures),
+Peugeot Motocycles (Mutares, no figures), Mahindra Aerostructures (Airbus contracts, no figures).
+Strongest F1 cases: Condumex, Aleatica, Telmex, IAMSA (consumer travel promotions for Mexico City GP).
+
+QUALITY FLAGS
+- Several Route C cases lean on the Expansión 500 listing as one indicator. Telmex headcount is from 2010.
+- signals_checked "yes" usually means the Wikipedia history section or the company news page; "no" for OAL, Ruhrpumpen, Condumex.
+- No marketing head identified for any record.
+
+NOT REACHED / REMAINING (all in DISC as NEW, not researched)
+- Pakistan: Dalda Foods, PARCO Gunvor, Master Motors, Sigma Motors, Super Asia, Adamjee, JS Group, Army Welfare Trust, Daewoo Express,
+  K&N's, Haier Pakistan (sites gave no figures; Wikipedia rate-limited).
+- Bangladesh: Sajeeb, Bengal, Gazi, Pride, Rangs, Karnaphuli, Kallol, HRC, Nasir, Eskayef, Ifad, Runner, Anwar.
+- Egypt: Bavarian Auto Group, B.TECH, Abu Auf, Cottonil, Egyptian Steel, Kandil Steel, Fresh, Hyde Park, Rowad, Bahgat, MNT-Halan,
+  Paymob, Misr Insurance, Unionaire, Sabbour. Nigeria: Elizade, Rite Foods, Ibeto, Emzor, Promasidor, Indorama Eleme, Rack Centre.
+- Latin America: CMI (Guatemala), Grupo Calleja, Grupo Ramos, Grupo Vicini, Colombina (listing unverified), Carvajal, Bagó, Roggio,
+  Peñaflor, Rassini, JK Tornel, Global HITSS, CICSA, Bio Pappel, Grupo Collado, Royal Holiday, Waldo's, Kekén, Profuturo, Suburbia,
+  Spin by OXXO, GNP Seguros (probably listed as S.A.B.: verify).
+- Korea/Japan: HL Klemove, SCK Company (Starbucks Korea), SSG.com, Shinsegae/Hyundai Duty Free, EUKOR, Nepa, bhc, 42dot, SK Specialty,
+  LG Magna e-Powertrain, POSCO Flow, Yogiyo, Panasonic Energy, Fujitsu General.
+- India/SEA: Lucas TVS, Tata Steel Nederland, AM Green, JSW Neo Energy, Triputra, Uratex, Saha Group, Nutifood, Sovico.
+- About 600 NEW names from the conglomerate and Expansión lists are listed companies or national entities of multinationals that
+  check.py did not flag; they stay "not researched" and should not be used without a listing check.
+- Not opened: Forbes country rich lists, Hurun Global, national family-business rankings for Pakistan, Bangladesh, Egypt, Nigeria.
+Nothing here is exhaustive.
