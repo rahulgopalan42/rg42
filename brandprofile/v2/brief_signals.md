@@ -43,3 +43,11 @@ For each company (about three page fetches):
 WebSearch: 0. WebFetch only, public pages, your normal declared user agent; if a site refuses, try Wikipedia, then move on.
 Write only your OUTPUT file. Do not run git. Check at the end that every line parses as JSON and that every input company has a line.
 Final report: under 80 words (companies done, how many with at least one signal, how many with none, any F1 deals found).
+
+## Access rule (added 29 Nov 2026 20:42 UTC; it overrides anything else in this brief)
+Public pages only, with your normal declared user agent. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by
+this session's permission check is FINAL for that site: do not change the user agent to look like a browser, do not add cookies or
+headers to pass a check, do not use a private data feed or API the page calls, a cache, a mirror or a proxy to reach the same content.
+Record the site as refused in your NOTES and use a different public source. A result obtained by working around a refusal is thrown away.
+Never send a browser user-agent string (Chrome, Safari, Firefox, Edge) with curl, wget or a script, not even as a default in a helper:
+use WebFetch, or curl with its default agent or with a string that says it is an automated research client.

@@ -53,3 +53,11 @@ your WebSearch limit. Then read the brief for your MODE and follow it, reading "
     distributors and importers, infrastructure providers and service businesses.
 12. Regions that earlier batches under-covered: Japan, China, South Korea, India, South-East Asia, the Middle East, Turkey, Africa and
     Latin America. If your scope includes them, give them real time and use local-language sources and country-specific directories.
+
+## Access rule (added 29 Nov 2026 20:42 UTC; it overrides anything else in this brief)
+Public pages only, with your normal declared user agent. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by
+this session's permission check is FINAL for that site: do not change the user agent to look like a browser, do not add cookies or
+headers to pass a check, do not use a private data feed or API the page calls, a cache, a mirror or a proxy to reach the same content.
+Record the site as refused in your NOTES and use a different public source. A result obtained by working around a refusal is thrown away.
+Never send a browser user-agent string (Chrome, Safari, Firefox, Edge) with curl, wget or a script, not even as a default in a helper:
+use WebFetch, or curl with its default agent or with a string that says it is an automated research client.
