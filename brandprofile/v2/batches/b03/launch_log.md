@@ -305,3 +305,19 @@ file (research-only, plain, tier-sorted, Summary tab), send the .xls and refresh
 Backlog on this date: 2,358 names in queued r and g files and about 6,180 more on the register with a qualifying figure, none
 researched yet; about 30% of researched names have qualified (last ten r, g and e files: 29%, 30%, 31%).
 
+launched: h11_queue | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: a01_instruction_audit | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: x13_testcases_venture | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: x14_testcases_other | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v08_israel | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v02_us_growth_pe_tech | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v01_us_vc | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v05_uk_ireland | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v06_dach_benelux_nordics | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v07_france_south_cee | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v11_india | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v09_china_hk_tw | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v10_japan_korea | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: v12_sea_anz | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: y01a_funding_totals_americas | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
+launched: clay_j01_backed_americas | finished: fourth-instruction wave 1 start (29 Nov 16:35 UTC)
