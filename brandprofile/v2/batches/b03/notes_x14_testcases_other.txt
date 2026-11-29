@@ -1,0 +1,83 @@
+x14_testcases_other - missing-company audit, test sets 4 to 8 (29 Nov 2026)
+
+Method: five sets of 20 companies, picked from pages opened today, not from our files. Each name was put through v2/found.py with its
+website. A company counts as found when found.py gives anything other than NOT FOUND ANYWHERE: master, delivered, F1, listed, any
+batch 3 file, the older sheet, or "close to master name". DISC: disc_x14_testcases_other.jsonl (100 rows, with "test_set" and the
+found.py answer in "why" and "check").
+Rows with "criterion not re-verified today" are well-known companies that were all found. I did not open a page for them today, so
+their figure is "none". Every miss has a page from today, listed below.
+
+Pages used: Wikipedia, List of largest private non-governmental companies by revenue; licornesociety.com list of French bootstrapped
+startups; pragmaticengineer.com bootstrapped companies (only small firms); italianwatchspotter.com and monochrome-watches.com reports
+of Morgan Stanley x LuxeConsult 2025; triton-partners.com portfolio; advantagepartners.com portfolio and news; investcorp.com
+portfolio and company pages; nicho.co.jp IR; netlight.com/investor; abacus.ch portrait; metl.net; chiquinho.com.br; the brand pages
+of Richemont, Kering, LVMH, Volkswagen Group, Tata Motors, Coca-Cola, CJ, Take-Two, EA and Lenovo; huxiu.com store counts
+(Zhaimen Canyan data); press reports of the 2025 Guizhou Top 100 enterprises (Lao Gan Ma).
+Would not open: sifted.eu (403), S&P Global PE ranking (403), die-deutsche-wirtschaft family list (paywalled Excel), Hahn & Co, PEP
+and MBK portfolio pages (404), furukawadenchi.co.jp (403), zipair.net (403), habibs.com.br (403), Wikipedia API (rate-limited).
+WebSearch used: 6 of 8.
+
+HIT RATES
+Set 4, profitable bootstrapped companies with revenue of USD 75M+: found 17 of 20 (85%); 14 outside the US.
+  Misses: Netlight (Sweden; SEK 2,982M revenue in 2025 on its investor page; the page does not say who owns it), Abacus Research
+  (Switzerland; owner-managed, about 850 staff; revenue not published), 37signals (US; no figure found).
+Set 5, family-owned companies with revenue known only from an estimate: found 19 of 20 (95%); 14 outside the US.
+  Miss: Lao Gan Ma (China; CNY 5.391bn in 2024 from the 2025 Guizhou Top 100 ranking; the company publishes nothing).
+Set 6, private equity-backed companies: found 15 of 20 (75%); 18 outside the US.
+  Misses: Nihon Chouzai (Japan; net sales JPY 360,512M in FY2025; delisted 19 Dec 2025 after Advantage Partners' tender offer;
+  fully confirmed), The Furukawa Battery, Lion Specialty Chemicals and Rhythm Automotive Group (Japan; current Advantage Partners
+  buyout holdings since Dec 2025, Jun 2026 and May 2026; revenue not confirmed), Zacco (Denmark; Investcorp 2024, 450+ staff;
+  revenue not disclosed).
+Set 7, subsidiaries with their own brand whose parent's shares trade: found 18 of 20 (90%); 16 outside the US. Cupra counts as found:
+  found.py says NOT FOUND, but the master holds "SEAT (incl. Cupra)".
+  Misses: Rockstar Games and 2K (US; labels of Take-Two Interactive, on take2games.com). Zynga, from the same page, is on the
+  register.
+Set 8, companies that qualify only on operational indicators: found 17 of 20 (85%); 16 outside the US.
+  Misses: Wallace (Huashi; China; 19,482 stores at end-2025), Zhengxin Chicken Steak (China; 10,127 stores at end-2025, 12,455 by
+  the company's count in Jun 2026), Chiquinho Sorvetes (Brazil; 1,007+ franchised stores). Each has one confirmed indicator; the
+  second is not confirmed.
+All five sets: 86 of 100 found. Of the 14 misses, the criterion is fully confirmed for Nihon Chouzai, Lao Gan Ma, Rockstar Games and
+2K; partly confirmed for 8 (Netlight, Furukawa Battery, Lion Specialty Chemicals, Rhythm, Zacco, Wallace, Zhengxin, Chiquinho);
+not confirmed for 2 (Abacus Research, 37signals).
+
+WHY EACH MISS HAPPENED (which source would have found it; did an earlier task use that kind of source?)
+- Nihon Chouzai, Furukawa Battery, Lion Specialty Chemicals, Rhythm Automotive: the portfolio and news pages of a Japanese buyout
+  firm (Advantage Partners) and the TSE delisting notices. Tasks v20_pe_asia_row (Advantage Partners, JIP, Polaris and others) and
+  y05_acquisitions_buyouts (the Japanese MBO wave) name exactly these sources, but neither has a DISC file yet: not run. No earlier
+  task used them.
+- Zacco: Investcorp's current portfolio. v20 lists Investcorp; not run. Investcorp's other current holdings also come back
+  NOT FOUND (Metra, Emway, REDA Gulf, 20Cube, Guardian Fire Services, Netop, NSEIT, NuSummit, Epipoli, Mo Xiaoxian, Jianuo,
+  PT Multitrend; revenue not on the pages). They are not in the test set.
+- Netlight, Abacus Research: national lists of partner-owned consultancies and owner-managed software houses (Swedish and Swiss
+  rankings, investor or "about" pages). No earlier task targeted bootstrapped or partner-owned firms in the Nordics or Switzerland.
+- 37signals: US bootstrapped software. Found only through press, and it has no published figure. The earlier tasks left
+  bootstrapped software to Clay's revenue bracket.
+- Lao Gan Ma: Chinese provincial top-100 enterprise rankings (here Guizhou). k18_china_b names "provincial champions" and
+  k25_registries_asia_a the ACFIC top 500. Lao Gan Ma is below the national cut-offs, and no task paged a provincial list.
+- Rockstar Games, 2K: the brand or label pages of listed game publishers (Take-Two; EA's Respawn and Criterion are also NOT FOUND).
+  The subsidiary tasks (u02, u04, u05) took group subsidiaries but not publisher labels or studios. Note: EA was being taken private
+  in 2025-26, so check whether its studios still have a listed parent.
+- Wallace, Zhengxin Chicken Steak: Chinese chain-store rankings by store count (Zhaimen Canyan / 窄门餐眼 top 10). The restaurant
+  tasks used revenue lists, so franchise chains with huge networks and no published revenue were missed. Lucky Cup, Mie Gacoan,
+  Pardos Chicken and Habib's from the same kind of list are also NOT FOUND (not verified, not in the set).
+- Chiquinho Sorvetes: Brazilian franchise rankings (ABF). No task used franchise-association rankings for Latin America.
+
+GROUPS THE MISSES POINT TO
+1. Japanese take-privates and carve-outs owned by domestic buyout firms (Advantage Partners, JIP, Polaris, Integral, J-STAR), plus
+   2024-26 TSE delistings. Run v20 and y05.
+2. Mid-market PE holdings of Gulf and Asian buyout firms (Investcorp, Gulf Capital, Asian mid-market funds): many names, revenue rarely
+   published, so they need an EBITDA or indicator route.
+3. Labels and studios inside listed game and media publishers (Take-Two, EA, Ubisoft, Embracer, Sony, Tencent studios).
+4. Franchise and chain networks with thousands of sites and no revenue (Chinese tea, coffee and fast-food chains; Indonesian,
+   Brazilian and Andean food franchises). Source: store-count rankings and franchise associations, not revenue lists.
+5. Partner-owned and owner-managed mid-size firms in the Nordics, Switzerland and the Benelux (consultancies, ERP houses).
+6. Chinese provincial and city top-100 enterprise rankings, for family firms below the national top-500 cut-off.
+Method findings:
+(a) found.py matched MYM, Miebach and MeTL only when the website was given. With the bare name they came back NOT FOUND. Always pass
+    the domain.
+(b) Alias brands such as Cupra (master: "SEAT (incl. Cupra)") and Lamborghini (master: "Automobili Lamborghini") are missed
+    under the bare brand name. Use the duplicate review, not found.py alone.
+(c) check.py did not flag some listed companies during scouting (Yonghui, Barbeque Nation, Okada Aiyon, which is still on the
+    Prime Market, and a few others). Its listed-company list has gaps for Asia.
+Not done: the figures for the 86 found companies were not re-verified today; Japanese revenue for Furukawa, Lion Specialty and
+Rhythm (sites blocked).

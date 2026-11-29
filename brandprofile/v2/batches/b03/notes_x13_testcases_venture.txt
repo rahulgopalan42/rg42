@@ -1,0 +1,78 @@
+x13_testcases_venture - MODE testcases, 29 Nov 2026
+Three test sets of 20 companies each, built only from pages opened today (none from our own files). All 60 checked with v2/found.py on
+29 Nov 2026. Rows are in disc_x13_testcases_venture.jsonl with "test_set" and the found.py answer in "why".
+WebSearch calls used: 8 of 8.
+
+SOURCES OPENED (test-case material)
+SOURCE | Inc42 Indian Soonicorn Tracker (156 companies valued USD 200M to <1B, total funding column) https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/ | used for set 1 and as the candidate pool for sets 2 and 3
+SOURCE | Inc42 company funding pages https://inc42.com/company/<slug>/funding/ (rounds by date, amount, type) | about 50 opened; the round lists for 36 test companies come from them
+SOURCE | CTech (Calcalist) monthly Israeli funding round-ups and the 2025 quantum round-up (articles hyiso2xvwl, byjsvszqzx, hy8t7fcobe, d1lau0oxq, bk15be00mbg, ry00l6xla1e)
+SOURCE | African Exponent "Top 10 most funded African startups in 2026" (28 Oct 2026)
+SOURCE | The Big Deal Top 100 intro (Sep 2025) (only about 17 names are on the free page)
+SOURCE | PR TIMES / STARTUP DB 2025 annual Japanese funding ranking (only the top 3 are on the page)
+SOURCE | Venionaire DealMatrix Series C archive, pages 7 and 10 (European Series C rounds, 2020-2021)
+SOURCE | English Wikipedia: Brainly, Vivino, Ada Health, Yoco (Yoco not used: about USD 94M at the fixed ZAR rate), Omio
+Would not open (403 or 404): Sifted rankings, Seedtable, Dealroom, Craft, CB Insights, Tracxn company pages, Startup Nation Central Finder
+(closed by SNC on 31 Aug 2026), excite / webtan copies of STARTUP DB, Wikipedia pages for tado and Frubana (no article), Chipper Cash.
+These sources are biased towards India (36 of 60 companies) because Inc42 was the only source found today that gives round-by-round
+histories for many companies on open pages. That makes set 2 and set 3 mainly an Indian test. The 10-outside-the-US rule is met in
+every set: set 1 has 0 US companies, set 2 has 1 (Safe Security), set 3 has 2 (HackerRank, Zenwork).
+
+RESULTS PER SET (found = any found.py answer other than NOT FOUND ANYWHERE)
+Set 1 (USD 100M+ equity, last known valuation below USD 1B or undisclosed): found 19 / 20, not found 1, hit rate 95%
+   on master or already delivered 12 (NephroPlus, Yulu, GIVA, Quantum Machines, Classiq [as Classiq Technologies], Vega, Spiro,
+   M-KOPA, Mujin, Turing, Moonfare, DICE); on the batch 3 discovery register, not researched 1 (Arya.ag); ONLY on the user's older
+   sheet 6 (Cashify, Truemeds, Port, ScaleOps, DNA Script, Sendcloud); not found 1 (ZutaCore).
+Set 2 (USD 100M+ over 4+ rounds, none USD 75M+): found 20 / 20, hit rate 100% (95% at the first check, see EKA Mobility)
+   on master or delivered 3 (Battery Smart, HomeLane, Safe Security); on the discovery register, not researched 16 (AgroStar,
+   Qure.ai, Mswipe, smallcase, SolarSquare, LambdaTest, BankBazaar, Niyo, Navina, Rupeek, SarvaGram, Third Wave Coffee, Scapia,
+   EKA Mobility, Snabbit, magicpin; 12 of the 16 come from the v11_india sweep, 4 from k09, y01c, t40, v08); only on the older sheet
+   1 (MedGenome).
+Set 3 (USD 100M+ raised, last round before 2023): found 20 / 20, hit rate 100%
+   on master or delivered 6 (Practo, Brainly, Ada Health, OPay, Andela, Unacademy); on the discovery register, not researched 6
+   (Cuemath, Classplus, Turtlemint, Omio, INDmoney, Zupee); Clay database lead only 1 (HackerRank); ONLY on the older sheet 7
+   (Inshorts, FarEye, CleverTap, Zenwork, Vivino, Medikabazaar, Progcap).
+All 60: 59 found (98%). Only 21 are on the master or already delivered. 23 are on a discovery register but not yet researched.
+14 are known ONLY from the user's older sheet. 1 is a Clay lead. 1 was not found.
+Name checks: the older-sheet rows for Turing (the Tokyo company), Vega (Tel Aviv), Port and ScaleOps are the same companies as the test
+cases (location and description match). The master's "Turing" and "Vega" rows carry no website, so it is not certain which Turing or
+Vega the master means. The older sheet also holds a second Turing (San Francisco).
+
+EVERY MISS AND WHY
+- ZutaCore (Israel, liquid cooling for AI data centres; USD 100M Series C at a USD 600M valuation, per CTech's June funding round-up).
+  It would have been found by Israeli monthly funding round-ups (CTech / Calcalist, Globes) or by data-centre cooling supplier lists.
+  Earlier tasks: t44_datacentres_infra researched data-centre infrastructure and did not find it. CTech appears in the notes of only
+  k05 and h11, for single companies. v08_israel lists CTech round-ups as a source but has not written NOTES yet, and ZutaCore is not
+  in disc_v08_israel. Funding round-ups as a source type (one page = 20 to 30 rounds) have not been read month by month for Israel.
+- EKA Mobility (India, electric buses; USD 103.94M over 4 corporate and undisclosed rounds, Inc42): NOT FOUND ANYWHERE at the first
+  check on 29 Nov. When found.py was re-run while this file was written, it was found in disc_v11_india, which the v11 sweep running
+  in parallel had appended in the meantime. Inc42 lists two of its rounds as "corporate rounds" (investor not named on the page), so it may
+  be backed by a corporate parent (not verified). Only a funding-tracker source found it: no sector task (t27_auto2 and the EV
+  tasks) had it.
+"Near misses" that are worth as much as misses for the deliverable:
+- The 14 companies known only from the older sheet (Cashify, Truemeds, Port, ScaleOps, DNA Script, Sendcloud, MedGenome, Inshorts,
+  FarEye, CleverTap, Zenwork, Vivino, Medikabazaar, Progcap) were not found by any batch 3 research stream. CLAUDE.md says the lead
+  workbook (Research-Only, 29 Nov) does not contain the older-sheet brands. So none of these 14 reaches the user unless they are
+  delivered from the older-sheet route.
+- 23 of the 60 sit on a discovery register "not researched yet". They are found but not delivered until a queue researcher takes
+  them up.
+
+GROUPS THE MISSES POINT TO
+1. Venture-backed companies whose funding came in old rounds (last round 2021-2022) and that no longer appear in current funding
+   news: in set 3, 7 of 20 are known only from the older sheet and none was found by a batch 3 sweep or sector task. The sweeps look
+   at current portfolios and recent round-ups, so a company that stalled after 2022 is found only by a cumulative-total source
+   (soonicorn trackers, "most funded" rankings, Inc42 / Tracxn-style company pages).
+2. Mid-size Indian venture companies valued USD 200M to 1B (the Inc42 Soonicorn Tracker group, 156 names). Before v11 they were found
+   mostly by the older sheet. Since v11 most are on the register but not researched. The tracker itself was not used by any task
+   (x11 used Inc42's Funding Galore weekly tables for rounds of USD 75M+ only, which by construction misses set 2).
+3. Israeli venture-backed infrastructure and hardware companies that raise one large round and appear only in monthly round-ups
+   (ZutaCore). Israeli software companies of the same kind (Port, ScaleOps) were found only by the older sheet.
+4. European venture-backed companies with a single USD 100M+ round in 2021 and nothing since (DNA Script, Sendcloud, Vivino): known
+   only from the older sheet. The European sweeps and the Europe funding audit (x10, y01b) did not surface them.
+5. Companies funded through "corporate rounds" (EKA Mobility; investor not verified): they look like venture companies in funding trackers but
+   sit outside VC portfolios and outside sector lists.
+Limits of this test: most of the material is Indian (Inc42), and Japan, Korea, China, South-East Asia and Latin America are almost
+absent because their open pages would not load or give no cumulative totals. Five Israeli set 1 companies (Vega, Port, ZutaCore,
+ScaleOps, plus Classiq's total) rest on single-round figures in round-ups. Navina's "four or more rounds" is not confirmed on the page
+(total USD 100M, Series B USD 22M, Series C USD 55M). Inc42 page totals include debt: the figures in DISC are equity sums worked out
+from the rounds, and Inc42's AgroStar and Cashify tables list one round twice.

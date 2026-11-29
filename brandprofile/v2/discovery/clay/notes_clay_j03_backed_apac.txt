@@ -1,0 +1,74 @@
+Clay discovery stream, batch 3, KEY clay_j03_backed_apac (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch.
+Every query: company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 150, HQ filter
+locations.any(country_name ... and is_headquarters = true). No revenue bracket used.
+OUT: v2/discovery/clay/clay_j03_backed_apac.jsonl (180 rows, appended after every page; repeats across queries not re-saved).
+Pages read: 10 (the cap). Progress log: v2/batches/b03/scratch_cla/progress_j03.txt.
+
+Token forms: phrase form ("venture-backed","Series B","Series C","Series D","Series E","Series F") and single-token form
+("backed","investors","funded","raised") both accepted. All 14 country names accepted (incl. "South Korea", "Hong Kong",
+"Taiwan", "Vietnam"). As in j01/j02, "backed" matches generic text ("backed by 30+ years", "backed by SBI"), so the
+single-token form brings many banks, brokers, units of listed groups, media and professional firms.
+
+Query : pages read : rows saved : more remained?
+1. All 14 APAC countries, phrase form : 3 (p0-p2) : 47 (47 results) : no, COMPLETE
+2. India, single-token form, company_size 1,001-5,000 / 5,001-10,000 / 10,001+ : 2 : 40 : YES - UNFINISHED (pages 3+)
+3. Singapore, single-token form, all sizes : 1 : 18 (+2 repeats of Q1 not re-saved) : YES - UNFINISHED
+4. Indonesia, Vietnam, Philippines, Malaysia, Thailand, single-token form : 1 : 17 (+3 repeats) : YES - UNFINISHED
+5. Japan, South Korea, single-token form : 1 : 18 (+2 repeats) : YES - UNFINISHED
+6. mainland China, Hong Kong, Taiwan, single-token form : 1 : 20 : YES - UNFINISHED
+7. Australia, New Zealand, single-token form : 1 : 20 : YES - UNFINISHED
+
+Left for a follow-up run (single-token form, emp >= 150, privately held):
+- India: size 1,001+ from page 3 (taskId mcp-task_0tp9vb82xWsaAAFv9vc was the last page read); sizes 501-1,000 and 201-500
+  not started (the largest part; add year_founded >= 2000 to cut generic "backed by" rows).
+- Singapore page 2 onwards (split by company_size 201-500 / 501-1,000 / 1,001+).
+- Indonesia, Vietnam, Philippines, Malaysia, Thailand page 2 onwards: run each country separately (Vietnam and Thailand
+  had no row on page 1), then by company_size.
+- Japan and South Korea page 2 onwards, separately. English tokens find few Japanese companies; local-language tokens not tried
+  (Japanese 資金調達, 出資, シリーズB; Korean 투자 유치, 시리즈B, 투자사) - a follow-up should test them.
+- China, Hong Kong, Taiwan page 2 onwards, separately (Taiwan had no row on page 1); Chinese tokens (融资, 轮融资, 投资方) not tried.
+- Australia and New Zealand page 2 onwards, separately, then by company_size.
+- Countries in the wider region not in the task line and not run: Pakistan, Bangladesh, Sri Lanka, Cambodia, Myanmar, Mongolia.
+
+Counts by check status (disc_check.py): NEW 115, ALREADY DELIVERED 32, IN MASTER 22, POSSIBLE 8, LISTED 2, F1 PARTNER 1 (total 180).
+By query (NEW / all): Q1 phrase 39/47; Q2 India 21/40; Q3 Singapore 11/18; Q4 SE Asia 11/17; Q5 JP+KR 9/18; Q6 CN+HK+TW 14/20;
+Q7 AU+NZ 10/20.
+Counts by funding_range, all rows: Funding unknown 98; $250M+ 16; $100M-$250M 17; $50M-$100M 12; $25M-$50M 14; $10M-$25M 9;
+$5M-$10M 7; $1M-$5M 6; Under $1M 1.
+Counts by funding_range, NEW rows: Funding unknown 61; $250M+ 4; $100M-$250M 9; $50M-$100M 10; $25M-$50M 13; $10M-$25M 8;
+$5M-$10M 5; $1M-$5M 5.
+Countries (all rows): India 62, Singapore 25, Australia 18, Indonesia 16, South Korea 15, Hong Kong 15, China 8, Japan 7,
+Philippines 5, Malaysia 4, New Zealand 3, Thailand 2 (Vietnam and Taiwan 0).
+
+POSSIBLE rows to decide: Voithru (vs Voith - different companies), slice (slice small finance bank delivered in b03 - likely the
+same company), Cactus Communications (vs "Cactus" on master - check which), Marks and Spencer Reliance India (M&S is a Williams F1
+partner; JV with Reliance), SMBC Group (SMBC Aviation Capital delivered - different entity, and SMFG is listed), The Sandbox (vs
+SandboxAQ - different), Heidi (Heidi Health on master - same company), Stan. (vs StanCorp etc. - different).
+LISTED flags: ONE (check.py flag; ONE Championship is described as private - possibly a name clash), Philippine National Bank (PSE-listed).
+F1 PARTNER: PwC Philippines (PwC network is a Formula 1 partner).
+
+Data notes for queue researchers (company's own words in Clay, to confirm on an independent page):
+- NEW rows whose description states a qualifying figure: Perfios is ALREADY DELIVERED; among NEW: Classplus ($160Mn raised to
+  date), YouTrip (over US$110 million raised), GudangAda (US$135 million series B total), INDmoney ($143Mn invested), Tongdun is not
+  NEW; Liulishuo (Series C over $100M; its parent LAIX was NYSE-listed), Danke Apartment ($170M in 2018 rounds; the company's 2020
+  collapse should be checked), Amartha (Clay $250M+, revenue 500M-1B), Ajaib (unicorn, Clay $100M-$250M), BYJU'S (Clay $250M+,
+  insolvency to check), PhysicsWallah (IPO status to check), Honasa (listed on NSE - Clay type wrong), Hop Lun is not NEW.
+  Revenue-route candidates among NEW (Clay bracket, unverified): Novell Pharmaceutical (500M-1B), MicroSourcing (500M-1B),
+  Healthscope (500M-1B; Brookfield-owned, receivership to check), Ecom Express (1B-10B; acquisition by Delhivery to check),
+  Metacube (200M-500M), ANSR (200M-500M), Diamondpick (200M-500M), Birla Opus (Grasim / Aditya Birla brand), FIT HUB (200M-500M),
+  LoadShare (200M-500M), Chai Point (200M-500M), Freedom Property Investors and Mitti / SafetyCulture (75M-200M), EcoCeres,
+  Hero Esports (Savvy Games and Tencent investors), Hayco is not NEW.
+  Other figures: Beam Mobility ($93M Series B - exceptional band), Heidi ($96.6M raised - POSSIBLE), FuriosaAI (more than $246M - not
+  NEW), Karrot ($205M raised, $2.7B valuation - not NEW), Avaada (US$1.3B equity 2023 - not NEW).
+- Not eligible or not operating brands, left in for the filter: investor firms (Venture Catalysts, Antler, MBK Partners, HSG,
+  Brinc, Gaw Capital, QIC - Queensland Government, Permodalan Nasional Berhad - Malaysian state fund manager), public broadcaster
+  NHK, professional networks (PwC Philippines, Mori Hamada & Matsumoto law firm), units of listed groups (Citi India, Nikon India,
+  vivo India, realme India, Isuzu Australia, Isuzu Philippines, Bank of Singapore - OCBC, Mox Bank - Standard Chartered, BOCI -
+  Bank of China, CITIC Securities International, China CITIC Bank International, Nomura AM, Amova AM - Sumitomo Mitsui Trust,
+  Kakaopay Securities, HDFC securities, Kotak Neo, SBI General, Stan. - Nine Entertainment, Tech in Asia - SPH Media,
+  The Economic Times - Times Group, China Harbour Engineering - CCCC), and Clay rows typed "Privately Held" for listed companies
+  (One97 / Paytm, Adani Green Energy, Shyam Metalics, Honasa, Agricultural Bank of China, Philippine National Bank, SMBC Group).
+  Listing status here is from the descriptions and my general knowledge, to flag for checking; not verified in this session.
+- Duplicate profiles: Nikko Asset Management Group / Amova Asset Management (renamed 1 Sep 2025).
+- Aviasales: Thai HQ in Clay but Russian-founded with Russian investors (iTech Capital, Elbrus Capital) - Russian-link check needed.
