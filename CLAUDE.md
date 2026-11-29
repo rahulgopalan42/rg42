@@ -116,6 +116,12 @@ Standing points from it:
   files while agents run. Crunchbase, when available, is only an extra validation source.
   Unresolved wording: this instruction repeats "rank every qualified company within its sector by outreach priority", while the
   user asked the same afternoon for Tier 1 to Tier 5 order. Kept: tier first, priority score inside a tier; the user was told.
+- Unverified figures, since 29 Nov 2026 17:40 UTC (the user: "Keep financially unverified companies on a separate research
+  watchlist", "Verify Clay's ownership and financial classifications using independent sources"): a figure resting on a database
+  row (Clay bracket, ZoomInfo ...), a Failory total or no page counts for nothing (`score.unverified_figure`); the company goes to
+  Verification Required unless something else qualifies it. This moves 453 rows of the 6,797 the user has off the ranked tabs and
+  leaves 611 ranked on indicators alone with no tier: SAY SO when the next file is sent. They are being re-checked (`tools/verq.py`,
+  `brief_verify.md`, `ver_wNN.jsonl`); a page-stated figure puts a company back.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.

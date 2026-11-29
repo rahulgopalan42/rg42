@@ -36,6 +36,29 @@ def months_ago(d):
 def num(v):
     try: return float(v)
     except Exception: return None
+# Fourth instruction, 29 Nov 2026: "Keep financially unverified companies on a separate research watchlist" and "Verify Clay's ...
+# financial classifications using independent sources". A figure that rests on a database row (a Clay revenue or funding bracket,
+# ZoomInfo, Growjo and the like), on Failory's funding totals (no source given, may include debt; none of 24 checked could be
+# confirmed) or on no page at all (a lead, a candidate list, memory) is UNVERIFIED: it meets no route, sets no tier and earns no
+# points. It is shown in the notes as a lead. A company left with no route goes to Verification Required until a page confirms it.
+# Estimates by a named ranking or trade publication (Hurun, Forbes, IBISWorld, IRN100 ...) are credible estimates and still count.
+WEAK_HOST = re.compile(r'(?i)^https?://([a-z0-9-]+\.)*(failory\.com|zoominfo\.com|growjo\.com|rocketreach\.co|leadiq\.com|datanyze\.com|owler\.com|apollo\.io|clay\.com|signalhire\.com|lusha\.com|kompass\.com)(/|$)')
+WEAK_WORD = re.compile(r'(?i)\bclay (revenue |funding |staff )?(bracket|estimate|row|range|search|company search)|\(clay[ ,)]|\bclay\)|^\s*clay\b|bracket \(clay|\bzoominfo\b|\bgrowjo\b|\bfailory\b')
+def unverified_figure(f):
+    """True when the figure rests on a database row, a weak aggregator or no page. A company's own LinkedIn page stating its turnover
+    is the company's statement (kind "reported"); a LinkedIn address on an estimate is only where a Clay row pointed."""
+    src = str(f.get('source') or '').strip(); kind = str(f.get('kind') or 'reported').lower(); orig = str(f.get('value_orig') or '')
+    if WEAK_HOST.search(src) or WEAK_WORD.search(src) or (kind != 'reported' and WEAK_WORD.search(orig)): return True
+    if not src.lower().startswith('http'): return kind != 'reported' or not src
+    return kind != 'reported' and 'linkedin.com' in src.lower()
+def leads(d):
+    """the unverified figures of a record, for the notes: [(metric, usd_m, what the lead said, where it came from)]"""
+    out = []
+    for f in d.get('fin') or []:
+        if isinstance(f, dict) and str(f.get('metric') or '').strip() and num(f.get('usd_m')) is not None and unverified_figure(f):
+            out.append((str(f['metric']).strip().lower(), num(f['usd_m']), str(f.get('value_orig') or ''), str(f.get('source') or '')))
+    return out
+STRICT = True      # False reproduces the scoring of the builds up to 29 Nov 2026 (for comparison only)
 def metrics(d):
     """the latest usable figure for each metric: {metric: (usd_m, period, kind, source, value_orig, published)}"""
     out = {}
@@ -43,6 +66,7 @@ def metrics(d):
         if not isinstance(f, dict): continue
         m = str(f.get('metric') or '').strip().lower(); v = num(f.get('usd_m'))
         if not m or v is None: continue
+        if STRICT and unverified_figure(f): continue
         y = year(f.get('period')) or year(f.get('published')) or 0
         cur = out.get(m)
         if cur is None or y > (year(cur[1]) or year(cur[5]) or 0) or (y == (year(cur[1]) or 0) and v > cur[0] and m in ('equity_funding',)):

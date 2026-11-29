@@ -36,14 +36,28 @@ How to run it (each time an agent finishes):
    `deliver.py b03`, `consolidated.py ... --research-only --plain`, `tools/tier_sort.py`, `tools/vcons.py`, `.xls`, list page; plus
    the new deliverables: coverage matrix, register, Clay versus web breakdown, blind-spot assessment, limitations, parent list.
    A script for the coverage matrix does not exist yet (to write: from the register, research records, notes SOURCE lines).
-7. BEFORE THE NEXT BUILD (found 29 Nov 16:59 UTC): queue researchers are writing MAIN records whose only qualifying figure is an
-   unconfirmed ranking total (Failory, Hurun, ZoomInfo) and saying "unverified" in `exception_note` (h14: 25 of 42). The user's rule is
-   that financially unverified companies sit on the watchlist. Add the rule to build.py / classify: a record with no figure of kind
-   "reported" whose exception_note says unverified goes to Verification Required, and count how many that moves. Also re-check the
-   names researchers dropped as "listed" or "closed" from memory (notes of v08, v09, v02): they must be confirmed on a page.
+7. UNVERIFIED FIGURES (rule in force since 29 Nov 17:40 UTC, `score.unverified_figure`): a figure that rests on a database row (Clay
+   revenue or funding bracket, ZoomInfo, Growjo ...), on a Failory total or on no page at all meets no route, sets no tier and earns
+   no points; the row's notes show it as a lead ("Database or unconfirmed figure, not counted until a page confirms it"). Estimates
+   by a named ranking or trade publication (Hurun, Forbes, IBISWorld, IRN100) still count; so does a turnover the company states on
+   its own LinkedIn page. Effect on the records of 29 Nov: 1,103 change; 453 batch 1 and 3 rows that were ranked go to Verification
+   Required and 611 stay ranked on indicators of scale alone (Route C, no tier). Test build 17:40 UTC with the research finished by
+   then: 7,138 qualified, 2,206 to verify (the file the user has: 6,797 and 1,707). `score.STRICT = False` reproduces the old scoring.
+   These 1,064 companies are queued for a verification look: `tools/verq.py <first w number> <files>` writes `in_wNN.jsonl` and
+   `prompts/wNN_verify.txt` (brief `brief_verify.md`, 35 companies a file, also reads the news page); results `ver_wNN.jsonl` are
+   merged by `build.patches` (page-stated figures, indicators, ownership, listing). Done: `verq.py 1 14` (w01-w14, 490 companies);
+   574 left: `verq.py 15 17`.
+   STILL TO DO BEFORE A BUILD: re-check the names researchers dropped as "listed" or "closed" from memory (notes of v08, v09, v02,
+   v16, y04: about 37 listed names check.py did not flag): they must be confirmed on a page; sample the "national entity" exclusions.
    Order for the no-figure portfolio names (about 20,000): named by two or more investors, buyout-owned, on a selective list
    (Next40/120, Future Fifty, NEXT Unicorn, pre-unicorn cohorts, Hurun gazelles), then growth-investor portfolios, then seed ones:
    add that ordering to queue.py for tiers 1 and 2 before running `tools/qh.py <n> <count> --tier1`.
+8. FOLLOW-UP TASKS added 17:30 UTC from the gaps the first wave named (tasks.md "Follow-ups from the first wave"): y03b (sources that
+   state EBITDA), y05b (buyout and delisting lists not reached), y08c (consumer scale in Asia, Middle East, Africa, Latin America),
+   y08d and y08e (scale lists that would not open), y12a (labels and studios inside listed groups), y12c (Nordic and Alpine
+   owner-managed firms), y12d (Chinese provincial lists), y13 (Japan and Korea funding), v22 (portfolios that would not open),
+   x15 (venture test cases outside India). Still without a task: the ~555 "no page" companies on WATCH (re-queue with other
+   sources), UEFA / ICC / AFC / CAF / CONMEBOL sponsor pages, Inc. 5000.
 Safety net: a check-in is scheduled for 30 Nov 04:20 UTC (after the weekly usage reset) and the 1 Dec 00:10 UTC continuation stays.
 
 **Names the user asked about, 29 Nov 15:50 UTC**: "Would Atera, RH (Luxury Furniture), show up based on the parameters set".

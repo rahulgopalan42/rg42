@@ -52,7 +52,16 @@ def _related():
     return R
 RELATED = _related()
 def apply_patch(d, p):
-    """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md"""
+    """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md.
+    A verification look (ver_*.jsonl, brief_verify.md) can also add figures a page states, indicators of scale and ownership facts."""
+    for f in ('fin', 'alt_indicators'):
+        add = [x for x in (p.get(f) or []) if isinstance(x, dict) and clean(x.get('source')).startswith('http')]
+        if add:
+            have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
+            d[f] = list(d.get(f) or []) + [x for x in add if json.dumps(x, sort_keys=True) not in have]
+    for f in ('ownership_type', 'parent_immediate', 'parent_ultimate', 'parent_listed', 'pe_swf_owner', 'parent_backing', 'employees', 'countries', 'stores_or_sites'):
+        if clean(p.get(f)) and clean(p.get(f)).lower() not in ('unknown', 'requires verification', 'not found'): d[f] = p[f]
+    if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
     for f in ('signals', 'sponsorships'):
         have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
         d[f] = list(d.get(f) or []) + [x for x in (p.get(f) or []) if isinstance(x, dict) and json.dumps(x, sort_keys=True) not in have]
@@ -78,7 +87,7 @@ def apply_patch(d, p):
     have = set(d.get('sources') or []); d['sources'] = list(d.get('sources') or []) + [u for u in (p.get('sources') or []) if isinstance(u, str) and u not in have]
 def patches():
     P = {}
-    for p in sorted(glob.glob(os.path.join(H, 'batches', '*', 'sig_*.jsonl'))):
+    for p in sorted(glob.glob(os.path.join(H, 'batches', '*', 'sig_*.jsonl')) + glob.glob(os.path.join(H, 'batches', '*', 'ver_*.jsonl'))):
         for x in read_jsonl(p):
             if clean(x.get('name')): P.setdefault(norm(clean(x['name'])), []).append(x)
     return P
@@ -298,6 +307,8 @@ def row(d, watch=False):
     rationale = clean(d.get('fit_rationale')) + (' Why now: ' + why_now + '.' if why_now else '') + (' Customer overlap: ' + clean(d['customer_overlap']) + '.' if clean(d.get('customer_overlap')) else '')
     conflict = clean(d.get('category_conflict')) or 'not assessed'
     notes = [a['conf_why'], 'Investment tier basis: ' + a['tier_why']] + a['flags']
+    ld = S.leads(d) if S.STRICT else []
+    if ld: notes.append('Database or unconfirmed figure, not counted until a page confirms it: ' + '; '.join(f"{S.LABEL.get(k, k)} about {money(v)}" + (f" ({clean(o)[:70]})" if clean(o) else '') for k, v, o, src in ld[:3]))
     if clean(d.get('outstanding')): notes.append('Still to verify: ' + clean(d['outstanding']))
     if clean(d.get('distress')): notes.append('Strain noted: ' + clean(d['distress']))
     if RELATED.get(norm(clean(d['name']))): notes.append(RELATED[norm(clean(d['name']))])
