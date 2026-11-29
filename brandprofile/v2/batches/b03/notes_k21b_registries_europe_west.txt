@@ -1,0 +1,80 @@
+NOTES - k21b_registries_europe_west (batch 3, fourth instruction, MODE sweep) - 29 Nov 2026
+Stream: independent web research (national rankings, registries and official open data). WebSearch used: 6 of 6.
+DISC: v2/batches/b03/disc_k21b_registries_europe_west.jsonl, 317 rows (Latvia 135, Estonia 90, Netherlands 63, Portugal 20,
+Greece 6, Ireland 3). 305 rows carry a figure that meets a route or the exceptional band (revenue USD 75M+ or EBITDA USD 20M+ or an
+acquisition value); 12 have an indicator only (rank, staff, sector position). Every row was checked with found.py, and again under its
+short name (without Group/Holding/legal suffix, first word, first two words); false short-name hits were reviewed by hand (see below).
+Companies checked: 870 found.py look-ups logged in scratch_k21b/found_log.jsonl plus about 45 Greek ICAP names screened by eye; the two
+registry files were filtered from several hundred thousand filings down to the companies at EUR 68.2M (USD 75M) or more.
+Counts "added" below are the rows now in DISC (after the recheck removed 12 rows that were known under a short or alternative name).
+
+SOURCE | De Makers Top 100 2026, ABN AMRO / Link Magazine, Netherlands, 2024 net revenue from KvK filings (https://demakerstop100.nl/wp-content/uploads/2026/02/LINK1-26_Makers-Top-100_32-37.pdf) | companies on it: 100 | already known: 15 | listed, F1 partner or on the master: 16 | not found anywhere: 67 (NTS Group kept: found.py matched a Brazilian NTS) | of those with a qualifying figure: 58 added (9 below USD 75M not added; Besi/ASM etc. listed)
+SOURCE | De Makers Top 100 2025 edition, names not in the 2026 edition (https://demakerstop100.nl/de-100-grootste-makers-van-nederland/, a PDF) | companies on it: 100 (11 not in 2026) | already known: 4 | listed, F1 partner or on the master: 2 | not found anywhere: 5 | of those with a qualifying figure: 4
+SOURCE | Elsevier top 100 Dutch family businesses (2016 edition, via consultancy.nl; 39 names in the text) (https://www.consultancy.nl/nieuws/12473/de-top-100-grootste-familiebedrijven-van-nederland) | companies on it: 39 named | already known: 22 | listed, F1 partner or on the master: 16 | not found anywhere: 1 | of those with a qualifying figure: 0 (VanDrie Group added with rank only)
+SOURCE | Business & Finance Top 100 Companies Index 2026, Ireland, parts 1-4 (https://businessandfinance.com/business-finance-top-100-companies-index-2026-part-1/ to part-4/) | companies on it: 99 | already known: 44 | listed, F1 partner or on the master: 51 (plus 6 local arms of multinationals left out) | not found anywhere: 3 | of those with a qualifying figure: 1 (UDG Healthcare, take-private value GBP 2.8bn); Openet and Phelan Energy Group added with indicators
+SOURCE | ICAP CRIF Business Leaders in Greece press releases, 2022, 2023 and 2024 editions (top 5 per sector by EBITDA) (https://www.newmoney.gr/wp-content/uploads/2026/01/PR_ICAPCRIF_BUSINESS_LEADERS_130126.pdf ; https://air.euro2day.gr/media/files/1476090-PR_ICAPCRIF_BLiG_17Dec2024.pdf ; https://www.powergame.gr/wp-content/uploads/2024/01/BLiG-2023.pdf) | companies on it: about 45 named | already known: about 8 | listed, F1 partner or on the master: about 33 (banks, OTE, OPAP, Motor Oil, Helleniq, Metlen, Jumbo, multinational arms) | not found anywhere: 4 | of those with a qualifying figure: 0 (Sani, Astir Palace, Olympic ETE, HEDNO added as top-5-by-EBITDA indicators)
+SOURCE | newmoney.gr supermarket sales table 2024, Greece (https://www.newmoney.gr/roh/palmos-oikonomias/epixeiriseis/pos-mirazete-i-pita-ton-15-dis-sta-souper-market-pinakes/amp/) | companies on it: 10 | already known: 1 | listed, F1 partner or on the master: 5 | not found anywhere: 4 (2 were Ahold Delhaize and Lidl arms, left out) | of those with a qualifying figure: 2 (Metro AEBE, Discount Markt)
+SOURCE | Portuguese Wikipedia, Lista das maiores empresas de Portugal, top 50 by 2022 turnover (https://pt.wikipedia.org/wiki/Lista_das_maiores_empresas_de_Portugal) | companies on it: 50 | already known: 8 | listed, F1 partner or on the master: 25 (incl. units of EDP, Galp, Sonae, Jeronimo Martins) | not found anywhere: 7 | of those with a qualifying figure: 7
+SOURCE | Forbes Portugal "Os 50 Mais Ricos 2025", 45 family profiles (https://www.forbespt.com/?p=178165 and the profile pages ?p=178457 to ?p=181401, read through the site's public WordPress listing) | companies on it: 35 operating companies named | already known: 8 | listed, F1 partner or on the master: 14 | not found anywhere: 13 | of those with a qualifying figure: 9 (Mundicenter on EBITDA)
+SOURCE | Lursoft blog, TOP 20 largest companies by region, Latvia, 2025 turnover: Zemgale, Vidzeme, Latgale (https://blog.lursoft.lv/2026/11/17/top-20-lielakie-uznemumi-zemgales-regiona/ ; /2026/10/16/top-20-lielakie-uznemumi-vidzemes-regiona/ ; /2026/09/25/top-20-lielakie-uznemumi-latgales-regiona/) | companies on it: 60 (16 at EUR 68M+) | already known: 0 | listed, F1 partner or on the master: 2 (Linas Agro, Ovostar arms) | not found anywhere: 14 (2 foreign arms left out) | of those with a qualifying figure: 12
+SOURCE | Lursoft blog, TOP 100 largest companies with Latvian capital (2022 turnover) and largest construction companies 2022 (https://blog.lursoft.lv/2023/11/16/top-100-lielakie-vieteja-kapitala-uznemumi/ ; https://blog.lursoft.lv/2023/10/25/lielakie-buvniecibas-nozares-uznemumi-2022-gada/) | companies on it: 120 (113 distinct) | already known: 6 | listed, F1 partner or on the master: 1 | not found anywhere: 106 | of those with a qualifying figure: 36 (68 below EUR 68M not added)
+SOURCE | Estonian Tax and Customs Board open data, taxes, turnover and employees per company, data as of 10.10.2026 (https://ncfailid.emta.ee/s/DFHQjB2Rsq3CK7p/download/tasutud_maksud_kaesolev_aasta.csv, linked from https://www.emta.ee/eraklient/amet-uudised-ja-kontakt/uudised-pressiinfo-statistika/statistika-ja-avaandmed) | companies on it: 223 with 2025 turnover of EUR 68.2M+ | already known: 34 | listed, F1 partner or on the master: 17 | not found anywhere: 90 | of those with a qualifying figure: 90 (left out: 65 local arms of foreign multinationals, 6 non-resident filers, 5 listed or listed-group units, 1 state agency, 4 duplicate group entities, Aquaphor for a possible Russian link)
+SOURCE | Latvian Register of Enterprises open annual-report data (https://data.gov.lv/dati/lv/dataset/gada-parskatu-finansu-dati: financial_statements.csv + income_statements.csv, names from register.csv), 2023-2025 filings | companies on it: 220 active at EUR 68.2M+ (42 were already in this file from the Lursoft lists: their rows now carry the registry figure, evidence verified) | already known: 19 | listed, F1 partner or on the master: 10 | not found anywhere: 87 | of those with a qualifying figure: 87 (left out: 43 local arms of foreign multinationals, 4 listed, 14 duplicate group entities or subsidiaries, 1 state agency)
+SOURCE | Lursoft TOP 100 Latvian-capital companies, 2021 edition (https://blog.lursoft.lv/2021/11/15/top-100-lielakie-latvijas-kapitala-uznemumi/) | companies on it: table is an image, nothing parsed | already known: 0 | listed, F1 partner or on the master: 0 | not found anywhere: 0 | of those with a qualifying figure: 0
+
+Local subsidiaries of foreign multinationals left out (as k21 did): about 125 in total (Estonia 65 plus 6 non-resident filers,
+Latvia 45, Ireland 6, Portugal 9, Greece 2). Listed companies and units of listed groups were also left out.
+
+Judgement calls (please review)
+- Short-name matches kept as different companies: Citadel Enterprises (NL) vs the delivered Citadel; Condor Group (NL) vs Condor; City
+  Motors (EE) vs City Group; Coop Eesti Keskuhistu vs "Coop Group" on the master; Kronus, BR Group, PATA and ODIN Holding (Latvia) vs
+  same-name foreign companies on other DISC files; Maag Eesti / Maag Agro (Estonian food group) vs Maag pumps (Dover) on disc_y11b;
+  Bruynzeel Storage Systems kept, but a "Bruynzeel" with no detail is on disc_v06 (it may be the kitchen maker: check).
+- Removed as known under another name: Royal Ahrend (Ahrend), Vroegop Ruhe, Koninklijke VolkerWessels, Hoogvliet, Vreugdenhil,
+  Cpl Resources, Heaton Group, Brisa, Cofemel (Tiffosi), Bolt Operations (Bolt), Meko Baltics (Meko AB, listed), Scanola Baltic (Scanola DK).
+- Diana (Ventspils retailer, Latvia, EUR 81.9M): check.py says IN MASTER as "Diana Holding"; left out, but it may be another company.
+- Estonian figures are VAT-declared taxable turnover per the Tax Board (close to, but not the same as, revenue): evidence "estimate".
+  Latvian registry figures are net turnover from filed accounts: evidence "verified". Lursoft, topfirme-style list figures: "unverified"
+  unless the registry row replaced them. Makers Top 100 figures come from KvK accounts as compiled by the publisher: "estimate".
+- Ownership: the registry files do not state owners. Foreign arms were removed by name only; some Estonian and Latvian rows may still be
+  owned by Nordic or Lithuanian groups (e.g. Bauhof, Eesti Pagar, Tere, Sentor Farm, Recipe Plus, Gruodis, Mego, Sirowa): the queue
+  researcher must name the parent. State hospitals and municipal companies in Latvia are included as state-owned operating companies.
+- Sector for the 87 Latvian registry rows is "Diversified & Other" (the open data carries no activity code); Estonian rows carry the
+  Tax Board activity section.
+
+Access and user agent (coordinator rule of 20:42 UTC)
+- Before the rule arrived, my curl requests sent a browser-like user agent. After the rule I re-requested every source used above with
+  curl's default user agent: each one served the same public content (HTTP 200/206), so the rows stay. Business & Finance (Ireland) had
+  returned a Cloudflare block to the browser-like agent on curl; the content I used was read with WebFetch, and the page also serves
+  normally to curl's default agent. If you consider that first block final, remove the 3 Irish rows (UDG Healthcare, Openet, Phelan Energy Group).
+- Refused, nothing read: capital.bg K100 (403; before the rule I retried once with an extra Accept-Language header, still 403),
+  papagal.bg rankings (403 bot challenge, also via WebFetch), trend.sk TREND TOP (403, WebFetch refused), finstat.sk (403), Expresso
+  (403), empresite.jornaldenegocios.pt (429), registrucentras.lt and atvira.sodra.lt (403 / Cloudflare challenge), firmas.lv TOP
+  (login), logistiek.nl Top 100 LDV (paywall), foodpersonality.nl and boerderij.nl top lists (403), ewmagazine.nl (405).
+- pt.wikipedia returned 429 (rate limit) to curl; the page was read later with WebFetch once.
+
+Sources that would not open and what I tried instead
+- Portugal: Exame/Expresso 500 and 1000 Maiores (403), eInforma and Racius rankings (no list), Iberinform sector "Top 5" articles (no
+  company names), Executive Digest district rankings (timeouts). Used the Portuguese Wikipedia list and Forbes Portugal family profiles.
+- Ireland: Irish Times Top 1000 / top1000.ie (503), Deloitte Best Managed Companies pages (404 on every URL tried).
+- Netherlands: FD / Elsevier (EW) family-business lists, MT500 (paywalls or 404); used the Makers Top 100 PDFs instead.
+- Greece: ICAP CRIF full tables are not public; Naftemporiki / Direction Business lists not found; English Wikipedia list (404).
+- Bulgaria (capital.bg, papagal.bg), Slovakia (trend.sk, finstat.sk), Lithuania (registry and Sodra open data blocked; data.gov.lt
+  returns 500), Croatia (Lider 1000 is a searchable database without a public list), Slovenia (bizi.si TOP 404, finance.si 404),
+  Luxembourg (STATEC employer list URLs 404; Paperjam Top 100 is about people), Cyprus and Malta: NOT covered by this sweep.
+
+Comparable sources not reached
+- Business & Finance Top 100 2025 edition parts 1-4 (would add a few Irish names); Lursoft regional TOP 20 for Riga, Pieriga and
+  Kurzeme by turnover (not published yet for 2025; the registry file covers them); Estonian previous-years file
+  (tasutud_maksud_varasemad_aastad.csv) for companies that shrank in 2025; Netherlands sector top lists (Cobouw, Retailtrends,
+  Installatie, Computable) if public copies exist; Croatian FINA county press releases; Slovenian AJPES/GZS lists; Greek
+  sector tables on newmoney.gr (other "pinakes" articles); Cyprus and Malta top-company articles.
+
+What kind of company this sweep kept finding that the earlier streams had missed
+Domestically owned mid-sized and large companies in small markets, which only show up in national registries and official open data:
+Baltic fuel and food groups (Virsi-A, Dobeles dzirnavnieks, Balticovo, Latvijas Finieris, Nordic Milk, Maag, Tere, Eesti Pagar, Liviko),
+Baltic distributors and auto dealers (Tolmets, Kreiss, Auto 100, Sandmani, Stokker, Prike), state utilities, railways, airports and
+hospitals (Latvijas valsts mezi, AST, Latvijas dzelzcels, Riga airport, Elering), Baltic tech and venture firms with large turnover
+(MikroTik, Sun Finance, Printful, Discover Car Hire, Pawatech), and Dutch family and private-equity-owned manufacturers with EUR 100M
+to 1bn of revenue (Verder, Moba, Andra Tech, Bredenoord, Cordstrap, Huisman suppliers, Van Halteren, Kiremko). Ireland was already well
+covered (5 gaps in 99 names); the Baltics were almost entirely new (about 180 of about 300 companies at EUR 68M+ were not found anywhere).

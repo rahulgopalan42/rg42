@@ -1,0 +1,27 @@
+h150_queue (queue researcher, 29 Nov 2026). INPUT in_h150.jsonl: 80 lines, all worked through.
+Result: MAIN 38 (Route A 37, Route C 1), WATCH 12, DUPS 30. Every name run through check.py with and without website, without legal suffix and under English/trading names. WebSearch used: 2 of 6 (Pairi Daiza revenue/visitors; Car Lovers identity).
+
+RESEARCHED - MAIN (38)
+Japan: JATCO (Nissan 75%, JPY 574.2bn FY2025), Japanet Holdings (unlisted; owns V-Varen Nagasaki, Nagasaki Velca, Stadium City; Sint-Truiden stake 2025), Kasumi (U.S.M.H subsidiary, JPY 280.7bn), TSUMUGU HOLDINGS (= Hokuyaku Takeyama Holdings, renamed 2026), Vitalnet (Vital KSK subsidiary; coki figure only -> low conf).
+US: Bongards (co-op), Shehadey Family Foods (Dairy Foods estimate), Indiana Packers, Cooper Farms, Land O'Frost, Carl Buddig (Provisioner Top 100), Uscreen (USD 150M PSG growth investment 2025, company page), Chugach Alaska (USD 813.5M 2024, company release).
+Norway (Brønnøysund accounts opened via API): YES-EU, SG Armaturen, Viken Fiber, Nymo (JJ Ugland), RøhneSelmer (loss-making), Sinkaberg, Malorama, NTE (19 municipalities).
+Belgium: Pairi Daiza (2.87m visitors, ~900 staff, press kit; revenue EUR 139-157m from registry/ranking sites), EEG Group (site: EUR 200m, 820 staff), Impextraco (Route C: Trends revenue + Thailand/Brazil subsidiaries).
+France (Journal de l'Automobile top-100 2025): Car Lovers (ex LS Group; sells McLaren, Alpine, Lamborghini; own racing teams - best fit in this file), Groupe RCM, Groupe GCA, Eden Auto, Groupe Bernard, Tressol Chabrier. Signals from journalauto.com site search pages.
+UK (NI): W&R Barnett (input "Barnetts"), Henderson Group, LCC Group (Irish News / Ulster Business Top 100).
+Australia: M Resources (site: "$2 Billion Annual Revenue", 8 countries), Australian Grain Export, Loan Market Group (ATO figures from the lead; ATO page not reopened).
+Other: Unit Group Turkey (input Unit Investment N.V.; IFC equity USD 137.5M, Oct 2015 capital increase; Aysal family), Sree Kumaran Thangamaligai (input Gajaananda Jewellery Mart; ICRA OI Rs 2,962.6 cr FY2026).
+
+WATCH (12): Luyckx; Meat For You; POPELIN APOTHEKEN; Dumont-Wautier (check whether part of Lhoist, IN MASTER); Menouquin; AGF Trading Mandelvallei; Oakbridge Pty Limited; Ocwen Energy; Loc Global; Tower Software Engineering; Al Manara Water (lead's USD 146M is wrong: IATI shows ~EUR 27m commitment repeated across transaction lines); Hunan Caixin Financial Holding.
+
+LEFT OUT - DUPS (30)
+Already delivered / in master: Organic Valley; Agri-Mark (= Cabot Creamery); Inner Mongolia Huineng (= Huineng Holding Group); JA Zen-Noh Kumiai Feed (JA Zen-Noh); Hafele India (Häfele); SKH Marelli (Marelli); Daihatsu Motor Kyushu (Daihatsu); Norfersk (Nortura-owned private-label packer); Industry Super (holding of IFM Investors).
+Listed: Banorte; Maruichi Sansho (code 8228); Nelcast (BSE/NSE); Weilai Group (= NIO); Xuhui Group (CIFI).
+Not a separate company: Motorola Mobility Wuhan (Lenovo, F1 partner); Aeon Tohoku; Jiangsu Shidaixin (CATL); Sunshine Life (Sunshine Insurance); Zijin International (Zijin Mining); CRRC Zhuzhou Institute (CRRC).
+Vehicles / single projects: Mendubim Solar SPV (loan, not equity); three TVS InvIT warehouse SPVs (Revanza Sullurpet, Siruvapuri Murugan, Sri Meenatchi); Kudgi Transmission; RMZ City Estates; GLOBAL PARTNERSHIP FOR ETHIOPIA (Safaricom Ethiopia holding); DARP NPL Return (Santander Brasil SPV); Holding Davivienda Internacional; Voltalia Management International.
+
+NO PAGE (company site would not open; lead figure kept, marked unverified): Meat For You, POPELIN APOTHEKEN, Dumont-Wautier, Menouquin, AGF Trading Mandelvallei (only Trends Top pages opened); Oakbridge Pty Limited, Ocwen Energy, Loc Global, Tower Software Engineering (only ABR records opened); Hunan Caixin (only CNPP ranking table); Al Manara Water (only IATI record).
+Sites that refused automated requests: corporate.japanet.co.jp (403, used ja.wikipedia), kasumi.co.jp/news (403), rohneselmer.no (403), malorama.no (503), proff.no (blocked), lhoist.com (no text), zijinmining.com, hnchasing.com.
+
+check.py false positives (explained, kept): Indiana Packers ~ Hamdard (unrelated); Groupe Bernard ~ Groupe Bernard Hayot (different, Martinique); "Unit | unit.com.tr" ~ delivered Unit (unit.co, US fintech) - recorded as "Unit Group Turkey" (NEW); Oakbridge Pty Limited ~ Oakbridge Insurance Agency (US, different); Al Manara ~ Almana Group (different).
+
+Open points: ownership not stated on any page for Indiana Packers, Cooper Farms, Buddig, YES-EU, SG Armaturen, Viken Fiber, RøhneSelmer, Malorama, EEG, M Resources, AGE, Loan Market, RCM, GCA, Eden Auto; news pages not read for 18 MAIN records (signals_checked "no"). Car Lovers website not found.
