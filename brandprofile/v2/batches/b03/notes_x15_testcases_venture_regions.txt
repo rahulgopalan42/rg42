@@ -1,0 +1,65 @@
+x15_testcases_venture_regions - MODE testcases, 29 Nov 2026
+Three test sets of 20 venture-backed companies, built only from pages opened today (none from our own files). All 60 checked with
+v2/found.py on 29 Nov 2026, also under short, brand and former names (Instabee, ImCheck, Upsun, Unico IDtech, Tiendanube, InfinitePay,
+Payclip, Pure Harvest, Wave Mobile Money, Moove Africa, TymeBank, TeamApt, Furiosa, Beam Mobility, Annalise.ai, Firmus Technologies,
+テラチャージ). found.py was run BEFORE this file's DISC rows were written, so no answer comes from x15 itself.
+Rows: disc_x15_testcases_venture_regions.jsonl ("test_set", found.py answer in "why"). WebSearch calls used: 8 of 8.
+
+SOURCES OPENED
+SOURCE | tech.eu Funding Explorer, ranked by capital raised, pages 15, 22, 30, 38 https://funding.tech.eu/companies?page=N | companies on it: 100 | used for set 1 (20) and Bizzabo (set 2). Page totals in EUR, may include debt, rounds not itemised
+SOURCE | TechCrunch "Latin America's biggest startups based on valuation" (updated 5 May 2025) | 14 companies | 10 used (set 2)
+SOURCE | Forbes Middle East "MENA's Top 50 most-funded startups 2022" | 50 names, totals only for the top 5 | 4 used
+SOURCE | African Exponent "Top 10 African startups by valuation in 2026" (25 Oct 2026) | 10 | 5 used (Flutterwave, Andela, OPay, MNT-Halan, PalmPay not used: no round amount, partial listing or used by x13)
+SOURCE | Seoulz "Korea top 10 scale-ups 2026" | 10 | 6 used
+SOURCE | Forbes Australia "15 companies that banked the lion's share of $11 billion" (FY2021-22, 23 Sep 2022) | 15 | 8 used (A$152M+ only; Scalapay left out: Italian business)
+SOURCE | SmartCompany "Biggest Australian startup raises 2025" | 12 | 3 used
+SOURCE | TechNode / Tracxn SEA payments (30 Jul 2026), Entrepreneur India / Tracxn SEA EV start-ups (Aug 2026) | 4 named + 16 | 2 used (Airwallex, Beam)
+SOURCE | Toyo Keizai monthly funding rankings (2025/09/12, 2026/01/23; paywalled after 2 names each) | 4 visible | 1 used (Terra Charge; Mujin and Turing used by x13; T2 cumulative JPY 11.0B is below USD 100M)
+SOURCE | English Wikipedia: Linktree (round list)
+Opened but no usable figures: Inc42 "Ten most funded startups in Indonesia" (Oct 2016; Go-Jek/Tokopedia now listed as GoTo, others small or closed), Nairametrics Africa 2025 top 10 (2025 amounts, mostly debt).
+Would not open: e27 (403, healthtech decade review and SEA top-funded lists), startuplist.africa top 100 (429), TechCabal 2025 valuation table (403), Wikipedia Sendbird and Go1 (404, no article). Search-only (not opened, not used): The Big Deal top 100 (MNT-Halan, Sun King, d.light, OPay, TymeBank totals), Dealroom, Seedtable, StartupBlink, STARTUP DB.
+
+RESULTS PER SET (found = any answer other than NOT FOUND ANYWHERE; each company counted once at its most advanced status)
+Set 1 Europe outside the UK: found 20 / 20, hit rate 100%; nowhere 0
+   on the master or delivered 8 (Tibber, Docplanner, Sword Health, tado, Multiverse Computing, CoachHub, Monta, Wandercraft)
+   on the register, not yet researched 7 (Instabox [as Instabee], Imcheck [as ImCheck], Pitch, Platform.sh, Deepki, Scality, Chrono24)
+   only on the user's older sheet 5 (Perpetual Next, Taxfix, Seon, Refurbed, Paack)
+   Last round before 2023 (tech.eu date): 10 of 20 (Perpetual Next, Taxfix, Instabox, Imcheck, Tibber, Pitch, Platform.sh, Deepki, Docplanner, Scality).
+Set 2 Latin America, Middle East, Africa: found 20 / 20, hit rate 100%; nowhere 0
+   on the master or delivered 13 (Rappi, Nuvemshop [delivered as Tiendanube], Bitso, CloudWalk, Kavak, Tabby, Tamara, Yassir, Wave, Interswitch, Moove, Tyme Group, Moniepoint)
+   on the register, not yet researched 5 (Creditas, QuintoAndar, Loggi, Clip, Pure Harvest Smart Farms)
+   only on the user's older sheet 2 (Unico [as Unico IDtech; the register's "Unico" is UNICO Group Inc., a US insurance agency], Bizzabo)
+   Last round before 2023: 11 of 20 on the pages (Creditas, Unico, Rappi, QuintoAndar, Nuvemshop, Bitso, CloudWalk, Loggi, Wave, Interswitch, Bizzabo);
+   Creditas is in doubt (our register cites a 2025 Series G extension), so 10 safe.
+Set 3 South-East Asia, Korea, Japan, Australia: found 20 / 20, hit rate 100%; nowhere 0
+   on the master, delivered or F1 partner 15 (Rebellions, FuriosaAI, Upstage, DEEPX, Sendbird, Cyara, Go1, Immutable, Employment Hero, Canva, Linktree, Harrison.ai, Firmus; F1 partners Airwallex, Rokt)
+   on the register, not yet researched 2 (Beam [as Beam Mobility], Medit)
+   only on the user's older sheet 3 (Terra Charge, SimPRO, Synchron)
+   Half-rule NOT confirmed for set 3: Linktree's last round is 2022 (Wikipedia round list); seven Australian companies (Cyara, Go1, Immutable,
+   Employment Hero, Canva, SimPRO, Rokt) show only a FY2021-22 round on the page and later rounds were not checked. No set 3 company is
+   shown to have no round of USD 75M+.
+All 60: 60 found. 36 on the master, delivered or F1 partner; 14 on a register but not researched; 10 only on the user's older sheet; 0 nowhere.
+
+EVERY MISS AND WHY
+No company was NOT FOUND ANYWHERE. The near misses are the 10 older-sheet-only companies (not in the research-only lead workbook, so they reach the
+user only through the older-sheet route) and the 14 register-only companies (found, not delivered until a queue researcher takes them):
+- Perpetual Next, Taxfix, Seon, Refurbed, Paack, Bizzabo: a cumulative-funding ranking that can be paged (tech.eu Funding Explorer, 1,317 pages, filter
+  by country, "exited" filter) would have found them; no task has paged it. Taxfix, Perpetual Next: last round 2022, so current round-ups miss them.
+- Unico (Brazil): found only under "Unico IDtech"; a Latin American valuation/unicorn list or Brazilian funding press would have found it. Name collision
+  with a US insurance agency makes the exact check unreliable.
+- Terra Charge (Japan): Japanese-language monthly funding rankings (Toyo Keizai, STARTUP DB) that print cumulative totals.
+- SimPRO, Synchron (Australia): Australian annual "biggest raises" lists (Forbes Australia, SmartCompany).
+- Register-only: Instabee, ImCheck, Pitch, Platform.sh, Deepki, Scality, Chrono24 (European portfolio sweeps v05-v07, t01, t36); Creditas, QuintoAndar,
+  Loggi (k27_brazil), Clip, Pure Harvest (k23_gulf_groups), Beam (t48), Medit (v20). The research queue, not discovery, is the gap here.
+
+GROUPS THE MISSES POINT TO
+1. European venture companies whose last round was 2018-2022 (Taxfix, Perpetual Next, Scality, Pitch, Platform.sh, Deepki): found by the older sheet or
+   by portfolio sweeps but not researched. A paged cumulative ranking (tech.eu Funding Explorer) lists hundreds more of them with totals and last-round dates.
+2. Brazil's 2021 unicorn cohort (Creditas, QuintoAndar, Loggi, Unico): only on the register from k27 or under another name; none researched.
+3. Companies known under a second brand or former name (Nuvemshop/Tiendanube, Instabox/Instabee, Platform.sh/Upsun, Unico/Unico IDtech): duplicate and
+   status checks depend on the alias being on file.
+4. Australian and Japanese venture companies found only on the older sheet (SimPRO, Synchron, Terra Charge): national annual raise lists and
+   Japanese-language cumulative rankings have not been read as sources.
+Limits: hit rates are high partly because set 2 and set 3 draw on famous-name lists (valuation rankings, top 10s); set 1 is the more demanding test.
+Most figures are single rounds or page totals from secondary pages (evidence "estimate" or "unverified"); tech.eu totals may include debt. Set 3 does
+not meet the half-old-round requirement on confirmed dates. South-East Asia is thin (2 companies) because e27 and Tracxn lists would not open.

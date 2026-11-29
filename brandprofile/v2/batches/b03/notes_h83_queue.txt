@@ -1,0 +1,28 @@
+h83_queue - queue researcher, 29 Nov 2026. INPUT in_h83.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN 35: Route A 24 (revenue: CRT Metal, Teknopanel, Imbat Madencilik, Kumas Manyezit, Gold Harvest, Isabellenhutte Heusler, HBK, Thomas Group, Swarovski Optik, GRAF, R-Biopharm, HIMA, SCHLENK, Strukton Rail, Hansa Borg Bryggerier, Andersen Biler, Tigros; EBITDA: Teknika Plast; AUM: Hirtle Callaghan, Alkeon, Pemberton, Garcia Hamilton, Fundsmith, Bandhan Mutual Fund); Route C 11 (Hannoversche Volksbank, Healthspan, Tata Hitachi, Tirolez, The Social Hub, TAO Digital Solutions, Steren, Stemac, Super Lagoa, System Soft Technologies, Grupo MSLZ).
+  Route C records resting on a Clay revenue bracket plus one sourced indicator are marked unverified in exception_note (Tata Hitachi, Tirolez, Stemac, Super Lagoa, System Soft, Grupo MSLZ, TAO, Steren).
+WATCH 24: SFF Holding (list NOK 2.9bn vs NOK 791m at operating company), Bjornedalen Invest (holding, operating brand unknown), Ingman Group (no page), H&H International Investment and Three Fifty Eight Investment Group (SEC AUM verified, but no commercial business visible: possibly family offices), sponsorship-only leads with no scale (Grupo Dental Clinics, Grupo Eigra, Hinaco, Hegmanns Gruppe, Hexafun, Highland, H.O. Zimmon, Hiro Clark, Honav USA), Clay rows with only a bracket or implausible bracket (Suizo Argentina, Sundry Markets, Supermercados Bravo, Supermercados Mambo, Talent Corner, Teachers Recruiter), 11:11 Systems (successor of Sungard AS).
+
+LEFT OUT (DUPS 22)
+- already delivered / on master: Zeppelin Norway (Zeppelin b03), J. Schmalz (b01), Zwiesel Fortessa (= Zwiesel Kristallglas b03), SURA Investments (SURA AM master), FMR IM UK (Fidelity master), SYSTRA India, The Economic Times (Times Group master), The Hoxton (Ennismore b03), TIMAC Agro Brasil (Groupe Roullier b03), Tosyali Algerie (Tosyali master).
+- listed: Impax (LSE IPX), Sunway Healthcare (Bursa, IPO 18 Mar 2026).
+- F1 partner: HP Inc Danmark.
+- not a separate company: Sumitomo Chemical Latin America, CRH Concrete A/S, Suzuki Motorcycle India, Tech Data Finland, Supermarket News (Informa), Tivoli Hotels (Minor Hotels brand), Selvaag AS (holding of listed Selvaag Bolig).
+- closed/renamed: Sungard Availability Services.
+- not a commercial prospect: The Premier League (rights holder).
+
+NO PAGE (written to WATCH with lead figure unverified): Ingman Group, Hegmanns Gruppe, Hexafun, Highland, The Alternative Bank (403), The Nairobi Hospital (503), Tiendas TuTi (403), H&H International Investment.
+Sites refusing requests where another source was used: hbkworld.com (403; Weltmarktfuhrerindex profile used), fundsmith.co.uk/.com (403; SEC IAPD used), andersen-biler.dk (503; proff.dk), sff.no (503; proff.no), zwiesel-glas.com (403; zwieselfortessa.us), tivolihotels.com (403; minorhotels.com).
+
+POINTS FOR REVIEW
+- HBK: parent Spectris was delivered in b03; HBK may be treated as the same prospect.
+- Strukton Rail: Swedish arm of the Dutch Strukton group (check.py NEW); the group may be the better prospect, owner not confirmed.
+- Hansa Borg: Royal Unibrew ownership inferred from links, not stated.
+- Kumas Manyezit: OYAK logo on site; ownership not confirmed.
+- Bandhan MF AUM is the lead's Wikipedia/AMFI figure, not reopened; Tigros store openings and revenue come from press/search pages, tigros.it gives no text.
+- Swarovski Optik and GRAF: figures from Weltmarktfuhrerindex list pages (profile slugs not found), year not stated.
+- Clay brackets of USD 200M-500M were implausible for several small firms (Talent Corner, Teachers Recruiter, Super Lagoa): treat the clay_c02/i09 brackets with caution.
+
+WebSearch used: 5 of 6 (Bjorndalen Invest, Bandhan AMC, Sunway Healthcare listing, Social Hub funding, Tigros). Scratch helpers in scratch_h83/ (record writer, text fetcher); no web pages saved.
