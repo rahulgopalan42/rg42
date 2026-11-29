@@ -16,6 +16,27 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
+**STATE AT 29 Nov 2026 19:45 UTC (newest; the 19:00 paragraph below is kept for the history).** SENT at 19:35 UTC, one .xls card:
+`reports/F1-New-Brands-Research-Only.xlsx` with 8,446 qualified (High 10, Medium 735, Watchlist 5,699, Low 2,002; Tier 1 169,
+Tier 2 580, Tier 3 1,933, Tier 4 3,086, Tier 5 775, no tier 1,903) and 2,350 on Verification Required; list page version 6. Built
+with `--hold` after `tools/newpairs.py` (349 held: pairs_new 281 and within_05 254, since decided by d08 and d09 and applied with
+`dedupe_apply.py b03`). The coverage workbook was NOT rebuilt (the user has the 18:50 one): rebuild it at the next milestone.
+Applied since 19:00: z03 fact check (13 removed through manual_dups.json kind "out", 32 corrected or confirmed through
+`batches/b03/ver_z03.jsonl`, Cresyn / Mobly / Flexiplan still in `hold_extra.txt`); d06-d09 duplicate reviews.
+THREE FAULTS FOUND AND FIXED THIS HOUR (do not repeat them):
+(1) `deliver.py` run while researchers were running rewrote the register: check.py answered "already delivered (older)" or
+"(b03)" for new names from 18:52 to 19:05. Restored from git; `register.py` now skips delivered/older.json; `tools/olderfix.py`
+took the wrong dups lines out; 13 names re-researched (h106, h107). NEVER run deliver.py while researchers run.
+(2) `build.FILE_OK` accepted only two-digit file numbers, so h106 and h107 were not read. Fixed (two or three digits).
+(3) `dedupe_apply.py` excluded a research record that the review found SAME as an older-sheet delivery name (45 records). Under
+the research-only rule the research record stays; fixed; the 45 are in the next build (they were held, never lost).
+CLAY, what the runs show: the funded band (201-1,000 staff, revenue 5M-75M stated, founded 2005+) is close to exhausted for the
+US (4 funded leads in 304 follow-up rows), the UK, Benelux and the Nordics; still productive for Canada, Latin America, the Gulf,
+Africa, Asia-Pacific and Germany/France (unfinished parts listed in each notes file). Japan and Korea are thin in Clay under any
+filter. The "largest head-count without a floor" variant is noise. Clay staff counts are LinkedIn counts (far below real).
+NEXT: next build when another ~15 research files are in: `tools/newpairs.py` -> d-review prompts for the new pairs (copy d08 / d09
+with the next dec_master_N / dec_within_NN names) -> `consolidated.py ... --hold` -> tier_sort -> vcons -> to_xls -> cmp_xls -> send;
+then `tools/coverage.py` and its .xls. Queue: `tools/qh.py 106+` is TAKEN by the two re-queue files: use `qh.py 108 <n>`.
 **STATE AT 29 Nov 2026 19:00 UTC.** The session stalled from about 18:10 to 18:40 UTC (every researcher had finished and nothing
 relaunched them; the user wrote "Try again" and "run from where you left off"); 20 researchers are running again and
 `tools/snap.py` was restarted at 18:41 (background task, two-hour limit: restart it at 20:40).
