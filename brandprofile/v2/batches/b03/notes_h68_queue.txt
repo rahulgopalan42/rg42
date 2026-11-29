@@ -1,0 +1,34 @@
+h68_queue - queue researcher, 29 Nov 2026. INPUT in_h68.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (38): Bahwan CyberTek (C), BairesDev (C), Balanz Capital (C), Benner (C), Beontag (C), BIA Group (C), Bidvest International Logistics (C),
+Bilim Ilac (C), Bona AB (A revenue, list estimate), BeFly (C), Biogenesis Bago (C), Cambridge Investment Research (A revenue USD 2bn),
+Sanders Capital (A AUM), ICONIQ (A AUM, SEC roster), Innocap (A AUM; recorded under the group name, Irish adviser as alias),
+Sammons Financial Group (A AUM; input was its asset-management adviser), BASF PETRONAS Chemicals (C; established conflict: PETRONAS),
+Blue Express (C, low), HexClad (A revenue estimate + NY Yankees sponsorship), Bistek Supermercados (A revenue BRL 3bn),
+BRAWO Group (A revenue EUR 435m 2025), Reka Bitkisel Yaglar (A), Park Cam (A EBITDA), Ferpa Cimento (A EBITDA), Gumustas Madencilik (A EBITDA),
+Maxion Inci Wheel Group (A; JV with listed Iochpe-Maxion), Clasol, Escorxador Torrent i Fills, Hijos de Juan de Garay (A revenue, elEconomista
+filed accounts 2024; owners not found), Binatural (A), Setna iO (A), Radius Elnet (A; owner not stated, possibly Andel - on master),
+CECEP, CIECC, CISRI (A state backing), Babel (A revenue EUR 162.5m 2025; Mubadala Capital majority - Mubadala is an F1 partner, recorded as
+potential conflict), Golub Capital (input "Gc Opal Advisors" = Golub's SEC adviser; input website glassdoor.com was a Clay mismatch;
+check.py LISTED? matches the listed BDC, not the manager), Azentio (C, low; own site 503 all session).
+WATCH (14): Bhanzu, Celestron, BIGO, BaytonGroup, DL Chemicals, Gilbert Rugby, E-fran, Consorcio Aristos, China Construction Technology
+Consulting, China Forestry Group, China Grain Reserves (Sinograin), Azure Partner, Bar and Bench, TEDA Nangang Group.
+
+LEFT OUT (DUPS 28)
+Already delivered: Marius Pedersen, Syntegon, Rosenberger, Multivac, Handtmann, WAGO, Heidenhain, Vetter, Pro Yem (part of Matli Holding, b03).
+In master: BDO South Africa (BDO), Famila (Bartels-Langness).
+Listed: Citycon, Richful (Xinxiang Richful), Sojo Electric (Beijing SOJO), HDFC Mutual Fund (HDFC AMC).
+Not a separate company: SAP Danmark, Sandoz A/S, Schaeffler VLS Spain, Naturgy Finance Iberia, BBVA Technology en Europa, Sofra (Compass
+Group Turkiye), Nordic Sugar (Nordzucker), Atria Sverige (Atria Oyj), Iberinox Recycling Plus (Aperam Recycling), B&M Automoviles Espana
+(Mitsubishi importer), Birla Opus (Grasim / Aditya Birla, delivered b02).
+Not a commercial prospect: Visit Central Florida (public body); China Electronics Technology Group (military-industrial SOE; sanctions to verify).
+
+NO PAGE (lead figure kept as unverified, in WATCH): Azure Partner, E-fran (403), Consorcio Aristos, China Construction Technology Consulting,
+China Forestry Group, China Grain Reserves (503), TEDA Nangang Group, BIGO (only the company name on bigo.sg; ir.joyy.com 403), DL Chemicals (bot check).
+
+GAPS
+- signals_checked "no" on 22 MAIN records (no news page found or it would not load); owners unconfirmed for Clasol, Torrent i Fills, Garay, Reka,
+  Park Cam, Binatural, Setna iO, HexClad, Beontag, Benner, Balanz, ICONIQ, Innocap, Radius Elnet.
+- Several Clay revenue brackets (Bar and Bench, Bhanzu, Azure Partner) are not credible and were not used.
+- WebSearch used 4 of 6 (Cambridge, Babel, GC Opal, Azentio).

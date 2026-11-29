@@ -1,0 +1,45 @@
+h73_queue (queue researcher), 29 Nov 2026. INPUT in_h73.jsonl: 80 lines, all handled.
+Result: MAIN 43 (Route A 35, Route C 8), WATCH 19, DUPS 18. WebSearch used: 3 of 6 (Fitesa, Flormar, Rikshem).
+check.py run on every name with and without website, plus suffix-free, English and parent names (Jiangsu Hi-Tech, Shandong Hi-Speed,
+Aerzen, Joh. Winklhofer, ST Engineering, Grupo Boticario, Cinepolis, Groupe Rocher, Renfe, Metsa Group, Hoppecke, Evora, Grupo Fleury etc.).
+
+RESEARCHED
+MAIN Route A (revenue): Melike Tekstil, Yavuzkan Hazel Findik, Agir Haddecilik, Pamukkale Kablo, Camsan Entegre Agac, Er Yem Gida (ISO 500 FY2025 pages,
+  100% private per ISO), Elbe Flugzeugwerke, DF World of Spices, Aerzener Holding, iwis, Anton Paar, Siempelkamp, Treibacher (Weltmarktfuehrerindex;
+  iwis, Siempelkamp, Treibacher not visible on ranking page 1, figure rests on lead), Extia (EUR 253m on own site), Fitesa (USD ~1.1bn trade press via
+  search snippet), Zukan, Danosa Group, Giro Gh, Tecnobit, Yelmo Films (elEconomista page confirmed), SG Car Choice (FT/Statista row only), Rikshem
+  (SEK 3,647m rental income FY2025, Cision year-end report; owners AP4 and AMF).
+MAIN Route A (EBITDA): Dollvet Biyoteknoloji, Dalgakiran Makina (ISO second 500 FAVOK).
+MAIN Route A (AUM, SEC Form ADV roster): MissionSquare Investments (USD 73.9bn AUM&A on own site), GW&K, Catalyst Strategic Solutions (CUSOURCE LLC),
+  Lightspeed Venture Partners, Vestmark Advisory Solutions.
+MAIN Route A (state backing): Jiangsu High-Tech Investment Group, Nam Kwong Group, Potevio Group (all low confidence, Wikipedia SOE/SASAC lists only),
+  Shandong Hi-Speed Group (group unlisted; seven listed subsidiaries; owns a basketball club), Shanghai Airport Authority, Nuclep.
+MAIN Route C: ENEX (450+ Shell stations), Esmax (300+ stations; Aramco-branded programmes), Etiya, Etjca Group, Etstur, Excitel Broadband, FLORMAR
+  (PE consortium bought it from Groupe Rocher, 2024), Aramon (SD Huesca main shirt sponsor + 4 resorts).
+WATCH: En Obra, en world Japan, Estagio Online, ETAFASHION, EXAME, Excel (DR), Falconi, Farmer's Choice, FIBRASA, FIT HUB (Clay bracket only, no
+  independent figure); One Nordic AB, EH Group AB (no page); All Ads, Alucoil, Apolis, ASC Edinburgh, Atomik, Austral, Autoverhuur Meerschaert
+  (sponsorship leads with no scale evidence).
+
+LEFT OUT (DUPS)
+Listed: GNI Group (TSE 2160), Dynacons (BSE/NSE), Aditya Birla Sun Life Mutual Fund (ABSL AMC, NSE). Already known: Hoppecke (delivered b03),
+  Renfe Mercancias (Renfe delivered b01), Metsa Tissue AB (Metsa Group delivered b03), CBRE IM Indirect (CBRE IM on master).
+National entities / units of listed or master groups: Implenia Norge, GE Vernova Renovables Espana, Prysmian Group Finland, Hilton Foods Sverige,
+  ICG Investments (ICG plc, LSE), Eudora (Grupo Boticario unit, IN MASTER), FEMME (Grupo Fleury lab).
+Not commercial prospects: Fiesp (industry federation), NAV Brasil (air navigation service), PortosRio (port authority).
+Insolvent: Flybondi (concurso de acreedores 5 Oct 2026).
+
+MARKED FOR REVIEW
+- Esmax: if Aramco (F1 global partner) owns it, category is blocked; ownership not confirmed on a page.
+- ENEX: Shell-branded (Ferrari fuel partner) - category blocked.
+- Yelmo Films: check whether the parent is Cinepolis (IN MASTER).
+- FLORMAR: Groupe Rocher (IN MASTER) brand until 2024; now PE-owned, so kept.
+- Elbe Flugzeugwerke: part of ST Engineering's network (ST Engineering listed); equity split not stated on page.
+- GW&K: possible stake of a listed group (Affiliated Managers Group) not confirmed.
+- Potevio: may have been folded into another central SOE; not confirmed.
+
+NO PAGE (company's own site failed; figure from lead or one list page)
+js-hti.com (DNS), potevio.com (DNS), namkwong.com.mo (412), dfworldofspices.com (DNS), yavuzkan.com.tr, pamukkalekablo.com.tr, odemisyem.com.tr,
+giro.es, onenordic.se, sgcarchoice.com (503), dalgakiran.com, anton-paar.com, tecnobit.es, grupooesia.com, yelmocines.es, flybondi.com (403),
+largestcompanies.com (500). Hosts that did not resolve may need allowing in network settings: www.js-hti.com, www.potevio.com, www.dfworldofspices.com.
+
+Signals: news page read (signals_checked yes) for 16 of 62 MAIN/WATCH records; most others had no dated news or no page would open.

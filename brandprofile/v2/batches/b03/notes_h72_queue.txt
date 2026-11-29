@@ -1,0 +1,49 @@
+h72_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h72.jsonl: 80 lines, all processed.
+
+RESULT: MAIN 26, WATCH 22, DUPS 32 (26+22+32 = 80).
+check.py was run on every name with website, without, without legal suffix and in English/brand form, plus parents
+(scratch_h72/check.txt). WebSearch: 7 queries were run against a limit of 6 (Eika/Fremtind, MIO Partners, Tenaron, Guangxi Non-ferrous, Dexian,
+Emerging Travel Group, Gasco listing). The seventh (Gasco) went over the limit.
+
+MAIN (26): Hengst (Hengst Filtration), KERN-LIEBERS, Tyrolit, BHTC, BYmyCAR, Domingo Alonso Group, Papel Aralar, Brass & Fittings SL,
+NTEX, Hartwall, SATO, Orkide (Küçükbay), Özkan Steel, Saray Alüminyum, Recydia, Barrow Hanley Global Investors, Tenaron Capital
+Management, Groupe Wanty, ad hoc Gruppe, Guangxi Automobile Group, Jiangsu Broadcasting Corporation, Dexian, detikcom, ECG Engineering
+Consultants Group, EMCO Qatar, Mindgruve.
+Entity changes: Rno Bymycar Barcelona -> recorded as group BYmyCAR (Cosmobilis); Domingo Alonso Tenerife -> Domingo Alonso Group;
+Hugo Kern und Liebers -> KERN-LIEBERS; Küçükbay -> Orkide brand; Saray Döküm -> Saray Alüminyum.
+
+LEFT OUT (DUPS 32):
+- already delivered / master: Bürkert Werke (b03), Stern-Wywiol (b03), Fazer Makeiset (Fazer b02), UVEX WINTER (uvex b02), Disney+ Hotstar
+  (JioStar, master), Almaxtex (Yeşim Grup b03), DOPET (Al Ahed Holding b02).
+- listed: Wealthfront (Nasdaq WLTH), MAS Financial (NSE/BSE), Modetour (KOSDAQ 080160), MacroAsia (PSE MAC), Dr Sulaiman Al Habib (Tadawul
+  4013), Electro-Alfa (BVB, BET index), Empresas Gasco (Santiago GASCO).
+- not a separate company: HPE Sverige, SAP Svenska, ISS Hazır Yemek (ISS), Nordex Blades Spain, CAF Investment Projects, Tecnicas en Vehiculos
+  Automoviles (ALSA/Mobico), Ofi Tarım (ofi/Olam), Dia Argentina (DIA), Elsewedy PSP (Elsewedy Electric), SB Investment Advisers (SoftBank).
+- merged/closed: Eika Forsikring (into Fremtind, Oct 2024), DISYS (now Dexian), Guangxi Non-ferrous Metals (bankrupt/liquidated 2016).
+- not a commercial prospect: Acuamed, Hemobrás, Infraero, MIO Partners (captive McKinsey office, joining Neuberger Berman), Jiangsu Guoxin
+  Investment Group (state holding vehicle).
+
+WATCH (22): N1 A/S, Pinestone Asset Management, USI Advisors, Wilms NV, A&L Mechanical, AIM Building and Maintenance, AIFIT, Xiwang Group,
+IMBEL, Emerging Travel Group, Emergys, Dawn Bread, Dreamport, Dr. Ziauddin Hospital, DISNAKERJA, Modiami (Emploi & Recrutement), EMPREGO,
+Empregos.com.br, Christian Tour, Just Quality International Foods, Diavaz, DINET.
+
+NO PAGE (written to WATCH with lead figure marked unverified): N1 A/S (n1.dk 403, list page 500), Pinestone (403 x2), USI Advisors (503),
+AIM Building and Maintenance (domain did not resolve), Dawn Bread (403), Dreamport (403), EMPREGO (403), Christian Tour (403, no wiki),
+Just Quality International Foods (503 x2), Diavaz (403 x2), DINET (503 x2).
+
+FLAGS FOR THE FACT CHECK (z0*):
+- Emerging Travel Group: Russian link (grew out of Ostrovok.ru; a profile lists a Moscow office). Kept in WATCH, not MAIN.
+- Dreamport: member-earning travel model, possible MLM.
+- detikcom: parent CT Corp is IN MASTER (Capacity To Confirm); kept as subsidiary and marked.
+- Tyrolit: historically Swarovski group (Swarovski delivered b01); current owner not confirmed (site 403).
+- BHTC: being integrated into AUO Mobility Solutions (AUO listed in Taiwan); brand may disappear.
+- USI Advisors: probably USI's retirement arm (USI delivered b02; usi.com footer "USI, an Aon company"); if confirmed, move to DUPS.
+- Dexian revenue (USD 1.3bn+, 2023) seen only in search-result summaries; dexian.com 403.
+
+LEADS FOR A LATER RUN (not in input, check NEW): ofi (olam food ingredients; Olam Group listed, ofi itself unlisted), Fremtind Forsikring
+(Norway, owned by SpareBank 1, DNB, Eika), Cosmobilis (BYmyCAR parent), Dorsch Global (ECG parent), AUO Mobility Solutions.
+Also on the elEconomista page read (ranks 1640-1660): Gonvauto Navarra, M Torres Diseños Industriales, Zukan, Food Delivery Brands,
+Giro GH, Tecnobit, Yelmo Films (not checked; for a sweep).
+
+News pages: read for BHTC, ad hoc Gruppe, Özkan Steel, Orkide, ECG, EMCO, Emergys, Guangxi Auto (Wikipedia history), Wanty (Wikipedia);
+not available (404/403 or empty) for Hengst, NTEX, Domingo Alonso, Barrow Hanley, Hartwall, Saray and others (signals_checked "no").

@@ -1,0 +1,36 @@
+h69_queue (queue researcher, 29 Nov 2026). INPUT in_h69.jsonl: 80 lines, all handled.
+Result: MAIN 38, WATCH 15, DUPS 27. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix, under brand/parent names; found.py run on inputs.
+
+MAIN (38): Seval Kablo, Mitaş Group, Mescier Demir Çelik, Sunrise Foods International, CANiK (Samsun Yurt Savunma), WE Soda (input Eti Soda; Eti Soda is a WE Soda plant),
+ China National Agricultural Development Group, China National Pharmaceutical Group, China National Salt Industry Corp, China Resources Recycling Group,
+ Frydenbø Group (input Frydenbø Automotive AS), F9 Distribution, Octaviano Palomo, Aluminios del Maestre, Trasmed GLE, SWARCO, ACO Group, HAIX, Heise Gruppe,
+ Hofmann Personal, Grupo Amenabar, Hellas Direct, Tires Easy, ABA Centers, Wingstop UK, DELO, Nexus Technologies, PTMA Financial Solutions (Public Trust Advisors),
+ Wealthspire (input Wealthspire Institutional), Fort Washington Investment Advisors, III Capital Management, ProShares, Blue Star Group, Borusan Cat,
+ Bosch Pharmaceuticals (Pakistan; unrelated to Robert Bosch), Bram Offshore, Brasal, Brooksource.
+WATCH (15): Helmsauer Gruppe, Heylen Vastgoed, HOLMER (EXEL Industries brand; index figure looks group-level), China Silk Corporation, BOC International,
+ Bonafide, Bonanza Satrangi, Bralima, Brasif Máquinas, BURN Manufacturing, Business Standard, Business Umbrella, Cactus Communications, CAFU, Capitole.
+
+Left out (DUPS 27):
+ already delivered / on master: Saltoki Cornella (Saltoki b03), Grupo DISA (DISA b02), Mercer Global Advisors (Mercer Advisors b01), KÇS (Kipaş Holding b03),
+   Skretting España (Nutreco), Bvlgari Hotels & Resorts (Bulgari), C&A México (C&A; now Grupo Alfar licensee).
+ listed: Kardemir (BIST), VAT Vakuumventile (VAT Group, SIX), Forbo International (SIX), Alnera (SZSE 301613), Burjeel Hospital (ADX), Nippon India Mutual Fund (NAM India listed).
+ not a separate company: Bucher Landtechnik (Bucher Industries), Alfa Laval Kolding, Crayon AB (now SoftwareOne), Gestamp Palencia, Telefonica Global Technology, Hidraqua (Veolia).
+ holding vehicles: Blanc und Fischer Familienholding (BLANCO and E.G.O. delivered), Jotunfjell Partners AS.
+ not a commercial prospect: China Reform Holdings, Codeba, Codern, Västtrafik, Telge AB.
+ not a company: Buscando Recolocacao.
+
+Subsidiaries whose parent is on the master or delivered (kept and marked): WE Soda (Ciner Group, master Capacity To Confirm), Trasmed GLE (Grimaldi Group),
+ Fort Washington (Western & Southern), Borusan Cat (Borusan Holding, master Left Out). Wingstop UK's majority investor Sixth Street is delivered b01. SWARCO is a
+ Swarovski-family sister of Swarovski (b01), a different company.
+Compliance: WE Soda - Turkish investigation into Ciner Group (Sept 2025; WE Soda says it was not a subject). CANiK - firearms maker, category effectively barred.
+Unlisted parent with listed subsidiaries: China National Pharmaceutical Group (Sinopharm brand shared with HKEX-listed Sinopharm Group), CNADC, China Salt.
+
+no page (lead figure kept, marked unverified): China Silk Corporation (429/name only), Bonafide (title only), F9 Distribution (own site 503; Finnish trade register
+ confirmed only the company and line of business), Octaviano Palomo and Aluminios del Maestre (no website found; registry pages behind paywall; revenue from
+ elEconomista ranking only; Alumasa shows 14 staff, which is odd against EUR 147m).
+Weak figures to recheck: ABA Centers (site shows 13 centres in MA/NH against USD 301M on the FT row), Nexus Technologies (Statista page showed no rows),
+ Tires Easy (17 staff), Hellas Direct (currency of the FT figure). Clay brackets were kept only as "estimated" fin rows; Route C used where two page indicators exist.
+
+Leads for later runs: Grupo Alfar (C&A México licensee, Mexico); ARPA, B.PRO and KUGEL groups of Blanc & Fischer (not delivered); Empresas Brasif group;
+ Eight Eleven Group (Brooksource parent); ELNA Holdings (Bralima buyer); the operating company behind Jotunfjell Partners' NOK 3.8bn consolidation.
+Hosts that did not resolve: www.nipponindiaim.com, www.canik.com.tr, www.codern.gov.br, www.aluminiosdelmaestre.com, www.octavianopalomo.com (the last two probably do not exist).

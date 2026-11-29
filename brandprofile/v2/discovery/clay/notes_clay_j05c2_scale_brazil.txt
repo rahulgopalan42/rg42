@@ -1,0 +1,52 @@
+Clay discovery stream, batch 3, KEY clay_j05c2_scale_brazil (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05c_scale_canada_latam (its NOTES read first). Base query Q1 unchanged:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name = "Brazil" and is_headquarters = true)
+  plus one industry group per part (below).
+Tools: mcp__Clay__search-companies and load-more-search-results only. No enrichment, no render, no WebSearch, no git.
+How "from page 5 on" was handled: the j05c taskId chain was lost, so Brazil was split by industry as the task line asks, and
+every row whose domain (or name, where Clay gives no domain) is already in v2/discovery/clay/clay_j05*.jsonl was left out
+(helper v2/batches/b03/scratch_cla/save_j05c2.py). The split parts cover the whole Brazil result set, so the rows j05c never
+reached (its p4 onward) are the rows not already saved.
+OUT: v2/discovery/clay/clay_j05c2_scale_brazil.jsonl, 4 rows. Pages read: 7 of the 10-page cap.
+
+Part (industry group) : pages read : rows returned : already in j05 series (skipped) : rows saved : more remained?
+A Food (Food and Beverage Services / Mfg, Food Production, Dairy, Beverage, Baked Goods, Meat, Farming, Animal Feed,
+  Food and Beverage Retail)                                     : 1 (p0) : 14 : 12 : 2 : NO - complete
+B IT / internet (IT Services and IT Consulting, Information Technology and Services, Technology Information and Internet,
+  Software Development, Custom Software, Network Security, Data Infrastructure, Internet Marketplaces, Desktop/Mobile
+  Software, Computer Networking, Computer Hardware)             : 1 (p0) : 17 : 17 : 0 : NO - complete
+C Finance (Financial Services, Banking, Insurance, Credit Intermediation, Capital Markets, Investment Management/Banking,
+  Insurance Agencies, Funds and Trusts, Holding Companies, Accounting) : 1 (p0) : 12 : 11 : 1 : NO - complete
+D Telecom, industrial and manufacturing (Telecommunications and carriers, Industrial Machinery, Mining, Construction, Civil
+  Engineering, Building Construction, Manufacturing, Motor Vehicle, Appliances/Electronics, Oil and Gas, Chemicals,
+  Machinery, Automotive, Textiles, Personal Care, Engineering Services, Utilities, Power Generation)
+                                                                : 2 (p0-p1) : 37 : 36 : 1 : NO - complete
+E Every other industry (industry not_in A-D)                   : 1 (p0) : 4 : 4 : 0 : NO - complete
+F industry is_null                                              : 1 (p0) : 0 : 0 : 0 : NO - complete
+Total: 84 Brazil rows under Q1 (j05c had saved 80 of them in p0-p3), 4 not saved before. Brazil under Q1 is now FINISHED:
+j05c's "hasMore true after p3" hid only about 4 more rows, not a large unread block.
+
+Counts by funding range (saved rows): every part Funding unknown - A 2, C 1, D 1 (B, E, F: no saved rows).
+Counts by funding range, all 84 rows returned (incl. skipped), by part:
+  A: MBRF $100M-$250M, 13 unknown. B: Contabilizei and Loft $100M-$250M, Zup $1M-$5M, 14 unknown. C: 12 unknown.
+  D: Vero and Grupo Yamaha Brasil $100M-$250M, V.tal $250M+, 34 unknown. E: 4 unknown.
+  => Funding unknown 77, $100M-$250M 5, $250M+ 1, $1M-$5M 1 (total 84). All of the funded rows were already saved by j05/j05c.
+Counts by check status (disc_check.py, 4 saved rows): NEW 4.
+
+Saved rows (a Clay row is a lead, not a fact):
+- Divino Fogão (divinofogao.com.br), restaurant franchise, row: 180 restaurants, ABF member; Clay type Partnership. NEW.
+- Chiquinho Sorvetes (chiquinho.com.br), ice-cream franchise, row: more than 1,000 units. NEW.
+- GRB Services do Brasil (grbsf.com.br), credit recovery / collections; row names no owner. NEW.
+- SUMIDENSO DO BRASIL (sumidenso.com.br), automotive wiring harnesses; row: part of the Sumitomo Wiring Systems group
+  (Japan) - a subsidiary; confirm immediate and ultimate parent and whether the parent's shares trade (rule 7). Likely out
+  as a unit of a larger group, but kept as a lead.
+None of the four has a figure in the row that meets a threshold; they rest on the staff indicator (Route C) only.
+
+Still unfinished / not run (for a follow-up, outside this task's parts):
+- Brazil with estimated_employee_count 1,000-1,999 (or the j05e2-style lower floor of >= 500) under the same Q1 - the
+  floor of 2,000 LinkedIn staff is what keeps Brazil at 84 rows.
+- Brazil size bands 5,001-10,000 and 10,001+ without the revenue condition (the j05g/j05h test) - not run here.
+- Brazil with annual_revenue "200M-500M" and above is outside Q1 by design (covered by earlier revenue-based Clay runs).

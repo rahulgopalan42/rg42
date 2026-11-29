@@ -1,0 +1,77 @@
+Clay discovery stream, batch 3, KEY clay_j09f4_funded_band_alpine_south_east (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09f_funded_band_europe (its Q5 CH+AT, Q6 ES+IT+PT and Q7 PL+EE had stopped after p0).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, render, WebSearch or WebFetch.
+Saver: v2/batches/b03/scratch_cla/j09f4_save.py (copy of j09f3_save.py). It leaves out any domain (or, with no domain, any name)
+already in v2/discovery/clay/clay_j09*.jsonl and removes repeats inside this file.
+OUT: v2/discovery/clay/clay_j09f4_funded_band_alpine_south_east.jsonl (117 rows). Pages: 10 (the cap), counting the three p0 calls.
+
+Query: the j09f query unchanged: company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500",
+"501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M"), industry in the 8 j09a industries,
+locations.any(country_name in (...) and is_headquarters = true).
+p0 of each part had to be requested again to get a task id for paging; its rows are the ones clay_j09f saved, so none was saved again.
+
+Query : pages read : rows saved : more remained?
+Q5 Switzerland + Austria : p0 (repeat, not saved), p1, p2, p3 : 41 (p1 20, p2 16, p3 5) : NO - p3 returned hasMore=false,
+   so the CH+AT part is FINISHED (about 66 results in all).
+   (left out: EUQuality already in a j09 file; leaks not saved as in j09f: Digital Workspace Business Channel (Indonesia/VMware),
+   RETECH LATAM (Colombia), International Service Center (US), Oval Atelier (no country).)
+Q6 Spain + Italy + Portugal : p0 (repeat, not saved), p1, p2 : 38 (p1 19, p2 19) : YES - UNFINISHED from p3.
+   (left out: emocional.com and Einzelnet, already in j09 files.)
+Q7 Poland + Estonia : p0 (repeat, not saved), p1, p2 : 38 (p1 18, p2 20) : YES - UNFINISHED from p3.
+   (left out: FABRITY and R&D Viessmann Climate Solutions PL, already in j09 files.)
+
+Counts by funding_range
+Q5 CH+AT (41): Funding unknown 39; $5M-$10M 1 (DIH Technology); $1M-$5M 1 (Wecan).
+Q6 ES+IT+PT (38): Funding unknown 29; $100M-$250M 1 (Tinexta Infocert); $50M-$100M 1 (StratioBD); $25M-$50M 3 (Amenitiz,
+   Sesame HR, Infraspeak); $10M-$25M 1 (CrowdFarming); $5M-$10M 1 (Cuatroochenta); Under $1M 2 (BMAT, InnoWave).
+Q7 PL+EE (38): Funding unknown 37; $10M-$25M 1 (SISU GROUP; its own text: "Backed by EUR 21M in secured funding").
+NEW rows (107): unknown 95; $100M-$250M 1; $50M-$100M 1; $25M-$50M 3; $10M-$25M 2; $5M-$10M 2; $1M-$5M 1; Under $1M 2.
+
+Counts by check status (disc_check.py): NEW 107, POSSIBLE 5, ALREADY DELIVERED 4, IN MASTER 1 (total 117).
+By part: Q5 NEW 38 / POSSIBLE 3; Q6 NEW 33 / DELIVERED 2 / POSSIBLE 2 / MASTER 1; Q7 NEW 36 / DELIVERED 2.
+IN MASTER: ARMIS Group. ALREADY DELIVERED (b03): The Level Group, Coderland, Huawei Enterprise Polska, #TeamWazdan.
+POSSIBLE, my reading (decide in the duplicate review):
+- Scandit Latam vs Scandit: SAME brand - a Latin American page of Scandit (Scandit is on the master 48-tab sheet entry); leave out.
+- SwissHelios vs SWISS: different (a small Vaud software outsourcer).
+- Good AI vs Goodai Global (delivered b03): Clay text is a Geneva group of AI researchers/investors with no domain; probably
+  different, but too thin to be a prospect either way.
+- Integer Consulting vs Integer Holdings: different (a Lisbon IT outsourcer).
+- Santander Consumer Finance Global Services: a Santander Group unit (Santander is a current F1 partner). NOT a prospect.
+
+Leads with a Clay funding range of $25M+ (NEW; leads only, equity totals need an independent page):
+Tinexta Infocert ($100M-$250M; part of Tinexta - my understanding is that Tinexta S.p.A. is listed on Euronext Milan; check
+before research), StratioBD ($50M-$100M), Amenitiz ($25M-$50M; own text "over $50M raised"), Sesame HR ($25M-$50M),
+Infraspeak ($25M-$50M).
+Scale stated in the companies' own Clay text (NEW; leads, not verified): Anexia (500 employees, 300,000 customers, 100+ data
+centre locations in 70 countries), Zattoo (2 million monthly active users, 11 countries), Specific-Group (500+ staff in 11
+countries, owner-managed), proaxia (350+ staff, 500+ customers), BMAT (processes EUR 3 billion of royalties a year - royalty
+volume, not revenue), Facephi (subsidiaries in APAC, EMEA, LATAM; 30+ countries), The Level Group (runs Dolce & Gabbana and
+Vivienne Westwood e-commerce; already delivered), S2E (430 staff), VirtusLab (500+ engineers), Edvantis (400+), Integer
+Consulting (350), askblue (358 in Clay), DIH Technology (parent of Hocoma and Motek).
+To check for listing (my understanding, not from the Clay text): DIH (DIH Holding US trades on Nasdaq), Facephi and
+Cuatroochenta (BME Growth, Spain). Confirm before research.
+Not prospects as they stand (from their own text): Keepler (part of Accenture), Enginium (Gi Group Holding unit), Dimatica
+(Grupo Sermicro / Cobra IS), ATM Grupo Maggioli (Maggioli group), SEAT CODE (SEAT / Volkswagen Group), Common MS (part of
+Globant since 2024), HN Services Portugal (Groupe HN unit), Holisticon Poland (Nexer Group), Redge Technologies (Play Group),
+SOLWIT (ALTEN Group), B3 Consulting Poland (B3 Consulting Group AB), EPICO-IT Poland (EPICO-IT A/S), SDC Poland (now Netcompany
+Banking Services), IBA Poland (IBA Group), PZU Tech (PZU Group), Pekao CoNext (Bank Pekao), DAZN Poland (DAZN unit; the
+prospect would be DAZN itself), Nexelem (VirtusLab), Akademia Craftware (Craftware programme), brightONE Poland (renamed infinIT
+Codelab in 2018), Parato (Swisscom/SwissDigiNet JV), Einzelnet (Unikal; already in j09), OWT (Swisscom; j09f).
+Not companies or shells: CEE Digital Alliance (an agency alliance), Good AI, NexaBit Lab (Telegram bot), Gravit Open Network
+Foundation (testnet), Gewel (1 staff), Dealsh (1 staff), EUQuality, EOD+ (2 staff), bbv Group (2 staff in Clay), Kou Mobility
+Group (3 staff).
+To check: WorkNest Technologies (Israeli outstaffer with Ukraine offices - not Russian on its text), OrientSwiss / ZoodPay
+(BNPL in MENA and Central Asia).
+
+Quality of the data: from p2 of each part the rows were mostly small consultancies and shells; employee_count is often far
+below the 201-500 band (bbv 2, EOD+ 2, Gewel 1, Nexelem 1), so the size band is not reliable. Almost every row is "25M-75M".
+Yield of funded rows was low: 12 of 117 rows have any Clay funding range; 1 is $100M+ (Tinexta Infocert, likely a listed group).
+
+Left for a follow-up run:
+- Q6 Spain + Italy + Portugal from p3 (hasMore=true at p2). If run, split by country (ES, IT, PT) and run Software Development /
+  Tech-Internet apart from IT Services, which fills most rows.
+- Q7 Poland + Estonia from p3 (hasMore=true at p2). Same split (PL, EE). Low value expected: p2 was mostly shells and units.
+- Q5 CH+AT is finished.
+- Not attempted in this series for these countries: Medical Equipment, Biotechnology and Semiconductors on their own (only DIH
+  and Spineart appeared); company_size "51-200" and "1,001-5,000"; revenue IS NULL; year_founded IS NULL; revenue "75M-200M"
+  at 201-1,000 staff.
