@@ -1,0 +1,36 @@
+h173_queue NOTES (29 Nov 2026)
+Input: 80 lines (in_h173.jsonl), all China, all from y12d_china_provincial (CNPP reproductions of provincial / city ACFIC private-enterprise
+rankings, Hainan Top 100 and the Printing Manager packaging Top 100). All 80 accounted for: MAIN 74, WATCH 4, DUPS 2.
+check.py run on every input name, on Chinese registered names, English forms and parents/brands (Aima, Camel, Lingyi iTech, Haid, JD.com,
+Nepstar, Huatian, Jiangxi Copper, Sitejiu, Maoren, Good Doctor ...): all NEW except the listed parents (LISTED?: Aima, Camel, Lingyi, Haid,
+Jiangxi Copper). found.py: only their own disc_y12d rows.
+
+Ranking pages re-opened (13): cnpp 3534825 (Xi'an 2025), 3527931 (Anhui services 2025; page says data year '204', read 2024), 3530284
+(Guangxi manufacturing 2025), 3530288 (Guangxi services 2025), 3532695 (Shaanxi 50, entrepreneurs' association), 3515218 (Liuzhou 2024),
+3530336 (Sichuan services 2025), 3575319 (Sichuan services 2026: NO per-company revenue, only entry threshold RMB 12.99亿 = 1.299bn:
+those 17 rows carry an "at least" figure), 3566156 (printing & packaging 2026: data year not stated; Fujian Xinye marked 国有企业),
+3528647 (Yichun 2024, 2023 revenue), 3513091 and 3530335 (Wuhan 2024/2025; 2025 has no revenue), 3565728 (Hainan 2026).
+Every figure re-read from the page; Chinese names recorded in aliases. Kind "estimated", exception_note says "unverified beyond the
+ranking": one ranking reproduction per company is the only source for 72 of 74 MAIN rows (conf low, signals_checked no).
+
+MAIN notes: Huayiwei Electronics = Huayi Microelectronics (华羿微电子): power MOSFETs; controlled by Huatian Electronics Group; SZSE-listed
+Huatian Technology proposed (10 Feb 2026) to buy 100% for RMB 2.996bn (eastmoney) - signal recorded, conf medium. Sitejiu (四特酒): baijiu
+brand, site opened (founded 1952 state distillery, restructured 2005), owner not stated, news undated. Sector corrections from list
+industry codes: Sitejiu Alcoholic Drinks; Shanggao Yusheng footwear; Yifeng Jiuyu lithium; Runtong recycling; Zhihu Yunshang paper;
+Xingbang Huyu games; three packaging firms Packaging & Printing; HR firms Staffing & HR. "Shanxi" names are Shaanxi (陕西).
+Flags in outstanding: Chengdu Jiangtong Jinhao (江铜 = possible Jiangxi Copper unit, ownership 'requires verification'); Heshuo Logistics
+(和硕 / Pegatron link not checked); Beihai Jinzai, Guangxi Weinian, Sannuo, Yuxiao Xijun, Baoxun: same-name groups not checked; possible
+pairs: Anhui Huoda / Anqing Huoda (rank 80, not in input), Chengdu Lvke / Sichuan Daze Lvke. 股份有限公司 with listing not checked:
+Changanhua, Wuhu Anqi, Baifei Dairy, Sichuan Dongchen, Good Doctor Cloud, Chongqing Kaicheng, Maoren.
+
+WATCH (4, held as probable units of listed or national groups, link not confirmed): Guilin Lingyi Manufacturing (Lingyi iTech 002600?),
+Guigang Haida Feed (Haid 002311? not found in a Haid disclosure), JD Guanghan Xincheng Trading (JD.com?), Sichuan Haiwang Xingchen
+pharmacy chain (regional company of Nepstar; group would be the prospect).
+DUPS (2): Guangxi Aimacheye (wholly owned subsidiary of SSE-listed Aima Technology, cninfo); Camel Group South China Battery (plant of
+SSE-listed Camel Group, 70% at 2012 formation, current stake not confirmed).
+
+no page / refused: weiziyuan.com 503, maoren.com 503, huayimicro.com DNS not resolving, baike.baidu.com returned only its title.
+Other company sites were not guessed (pinyin names, no websites in input). Not researched: none.
+WebSearch used: 6 of 6 (Aima, Camel, Lingyi, Haid, JD Guanghan, Huayi/Huatian).
+Possible error elsewhere (not my file): scratch_h166/build.py writes "RMB {wan/10000:.2f}bn", which overstates the RMB text tenfold
+(570,608 万元 is RMB 5.71bn, not 57.06bn); usd_m there is correct. The same slip may be in other y12d researchers' value_orig text.
