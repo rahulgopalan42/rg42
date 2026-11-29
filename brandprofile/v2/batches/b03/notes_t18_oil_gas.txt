@@ -1,0 +1,32 @@
+t18_oil_gas (batch 3, sector mode) - notes. Researcher run 28-29 Nov 2026 (interrupted by a usage limit on 28 Nov, resumed 29 Nov).
+
+OUTPUT COUNTS
+MAIN 30 (Route A 17, Route C 13; no Route B) | WATCH 8 | DISC 877 lines | DUPS 80.
+signals_checked: yes for 30 records, no for 8 (site blocked or no newsroom: CNPC, Yanchang, Hilcorp, Motiva, AVIA International, Apex Oil, CountryMark, Placid; also Petroprix, OKKO).
+WebSearch used: 0 (limit 1). Wikipedia: 4 raw-wikitext requests, spaced.
+
+SOURCES USED (names extracted)
+- Wikipedia "List of automotive fuel retailers" (raw) - ~460 entries
+- Wikipedia "List of oil exploration and production companies" (raw) - 234
+- Wikipedia "List of largest oil and gas companies by revenue" (raw) - 164 with revenue figures (latest table column)
+- Forbes America's Largest Private Companies 2026 (JSON behind forbes.com/lists/largest-private-companies) - 214 rows, 16 oil/gas/convenience used in DISC with revenue estimates
+- AVIA International member list (avia-international.com/avia-firmen) - 76 member companies in 15 countries
+- Fortune Global 500 company profiles (revenue, profit, employees) for Sinopec Group, CNPC, Yanchang, CPC
+- Researcher-seeded candidates (traders, lubricants, offshore contractors, LNG shipping, marine fuels, NOCs, independents) - 123, each run through check.py; company sites opened for those researched
+Not opened: CSP Top 202 (HTTP 403); NACS lists; PIW ranking (paywalled, not tried).
+
+CHECK RESULTS (877 DISC names): NEW 677, POSSIBLE 65, LISTED 62, IN MASTER 43, ALREADY DELIVERED 21, F1 PARTNER 9.
+Many "NEW" on the Wikipedia lists are in fact listed companies or brands of listed/F1 groups (e.g. EOG, Cheniere, Esso); check.py does not catch them; they are left "not researched".
+Left out with reason (in DISC/DUPS): Trafigura (US guilty plea 2024 and Swiss bribery conviction Jan 2025 per Wikipedia), Varo Energy (merged into VaroPreem; Preem delivered b02), Hunt Oil (Hunt Consolidated in master), Mercuria (POSSIBLE master), Dangote refinery (Dangote Industries delivered), Wafi Energy (Shell licensee), KCA Deutag (now Helmerich & Payne, listed), United Refining (Catsimatidis/Red Apple Group in master), Tengizchevroil and Brunei Shell (upstream JVs of F1-partner groups), Calik Enerji (EPC/utility scope), Siplec/Primagaz/Calor (master parents), Plenergy (delivered b02).
+Also already researched by other batch 3 researchers and so skipped here: Petrol Ofisi, Engen, Astron, ENAP, Sonangol, Pluspetrol, Z Energy, Seaoil, Unioil, Uno-X, Taiyo Oil, Kygnus, ROWE, Penrite, Amsoil, Colonial Group, NNPC, Naftogaz, Petrobangla and others (see b03 files).
+
+SUBSECTORS / REGIONS COVERED
+NOCs and state groups (China x3, Taiwan, Suriname, Ecuador, Bolivia, Kazakhstan-owned Rompetrol); private producers (Hilcorp, MND); refiners (Irving, Motiva, Ergon, EET Fuels, Placid, CountryMark); fuel retail (Alexela, Olerex, AVIA, Picoty, Hass, PRIO, Petroprix, Gabriels, OKKO, Emarat); lubricants/base oils (SK Enmove, Eurol); trading (BB Energy, Freepoint); marine fuels (Monjasa); LNG/FSRU and shipping (Höegh Evi, GasLog); midstream (Tallgrass, Apex Oil, Sprague); offshore contractors (Allseas, Heerema).
+Regions: North America, Europe (Baltics, Benelux, France, Czechia, Portugal, Spain, UK, Romania), Middle East (UAE), China/Taiwan/Korea, Latin America (Suriname, Ecuador, Bolivia), East Africa.
+
+GAPS / NOT DONE
+- Target of 45 MAIN+WATCH not reached (38). 677 NEW DISC names not researched.
+- Thin: Japan, India, South-East Asia, Turkey, West Africa, Mexico/Argentina retail, Gulf private groups, Central Asia (Uzbekneftegaz site JS-only), oilfield services (Edison Chouest blocked), commodity traders Hartree and Castleton (sites refused/unavailable), Bunker Holding (site down), Motorex/Red Line (JS sites), Ceylon Petroleum (empty page), KAR Group (wrong domain).
+- Several records lack revenue (Route C used) and some ownership remains unverified (those are in WATCH).
+- MND revenue is in CZK, not in the fixed conversion table, so usd_m is empty.
+- Sinopec Group and CNPC share their brands with listed subsidiaries (Sinopec Corp, PetroChina); flagged in 'outstanding'.

@@ -1,0 +1,52 @@
+NOTES t24_retail2 (batch 3, sector mode; run 28-29 Nov 2026, interrupted once by a usage limit and resumed)
+Scope: retail chains second pass - supermarkets, discounters, convenience, DIY, electronics, pharmacy, department stores, duty free,
+e-commerce in North America, Asia, Middle East, Africa, Latin America, Eastern Europe.
+
+== FILES ==
+MAIN 33 (Route A 25, Route C 8), WATCH 11, DISC 348, DUPS 107. All lines parse as JSON; no company twice in MAIN/WATCH.
+Every MAIN/WATCH name, website and alias run through check.py, and cross-checked against all other b03 MAIN/WATCH/queue files.
+Removed after that re-check: Altex (already in k04_cee as "Altex Romania"), Mills Fleet Farm (IN MASTER as Fleet Farm),
+Grupo Muffato (ALREADY DELIVERED b01). Logged in DUPS. Tops Markets left out (subsidiary of Northeast Grocery, on master).
+La Anonima (listed BCBA: PATA) and Simple Mart (listed parent TWSE 2945) left out.
+
+MAIN: Walgreens, Nordstrom, PEP, China Resources Vanguard, H Mart, Smart & Final, Giant Tiger, Save-On-Foods, Princess Auto, Bealls,
+Boscov's, Royal Farms, P.C. Richard & Son, Von Maur, Variety Wholesalers, Blain's Farm & Fleet, Keells, Shwapno, Rozetka, EVA, Comfy,
+Norfa, Polomarket, Fantastico, Hruska, Hi-Life, Mega Mart, Osher Ad, Abt Electronics, Big Y, Dierbergs Markets, Lunds & Byerlys, Technopolis.
+WATCH: Home Hardware, Rutter's, Seafood City, Sedano's, Super Selectos, Tienda Inglesa, Konga, Mustafa Centre, Landers Superstore,
+Patel Brothers, Gaisano Capital.
+
+Flags:
+- Strongest F1 cases: Walgreens (Sycamore take-private USD 10bn, Aug 2025; DOJ opioid settlement Apr 2025), Nordstrom (family +
+  Liverpool take-private USD 6.25bn, May 2025; FY2024 revenue USD 15.0bn, profitable), Big Y (USD 3.04bn 2025, expanding), H Mart (US/Canada/UK).
+- Save-On-Foods: parent Jim Pattison Group is on the master - user decision whether the subsidiary brand counts separately.
+- Currencies outside the fixed table (UAH, RON, BGN, CZK, TWD, ILS, BDT): usd_m left null; route reasoning stated in qualifying_metric.
+- Stale figures (flagged in period/qualifying_metric): CR Vanguard 2021, Giant Tiger 2021, Boscov's 2021, Variety Wholesalers 2021,
+  Abt 2021 est., Von Maur 2019, Lunds & Byerlys 2019, Mega Mart 2017, Hi-Life 2020, Technopolis 2020, Smart & Final 2022, Bealls 2022.
+- Many records have signals_checked "yes" but no dated signal: the Wikipedia history/recent sections showed none. Company newsrooms
+  were not opened for most (time); a later pass could lift buying-signal coverage.
+- Ukraine names (Rozetka, EVA, Comfy) operate in a war zone - noted in compliance.
+
+== SOURCES ==
+- en.wikipedia List of supermarket chains in Asia (about 60 names to DISC), ... in Africa (about 15), ... in South America (about 25).
+- Names from analyst knowledge (flagged in DISC "why"): about 250, all run through check.py.
+- Research pages: en/es/pt/zh/ko/uk/ro/pl/bg/cs/he Wikipedia articles; pepkor.co.za (PEP page, media releases); superselectos.com.
+- Not opened: NRF Top 100, Deloitte GPR and Supermarket News Top 50 (b02 already used NRF and Deloitte; time went to research).
+- WebSearch used: 0 of 1.
+- Failed (404/403/503): Wikipedia titles for Sun Art, Shinsegae DF, Delhi Duty Free, Apollo Pharmacy, Kazyon, Quickmart, Korzinka,
+  Abdul Samad Al Qurashi, Al-Fatah, Boonthavorn, Waltermart, Villa Market, Kero, Grupo Ramos, Ta-Ta, CCN, Auto Mercado, Coborn's, Weee!;
+  homehardware.ca (403), grupocalleja.com (503).
+
+== COUNTS ==
+DISC 348: NEW 213, IN MASTER 67, ALREADY DELIVERED 32, POSSIBLE 27, LISTED 7, F1 PARTNER 2 (Fanatics, Qatar Duty Free).
+Researched 46 -> MAIN 33, WATCH 11, left out after research 2 (plus 3 removed as duplicates of other files/master).
+US/Canada are heavily covered by the master: most large private US grocers and c-stores are IN MASTER or delivered.
+
+== NOT REACHED (NEW, not researched) ==
+Gulf/Saudi: Farm Superstores, Sarawat, Tamimi (POSSIBLE), Grand Hyper, Al Maya, Viva, Abdul Samad Al Qurashi. Africa: Kazyon, Seoudi,
+Hyperone, Oscar, Metro Markets (Egypt), Quickmart, Kero, Prince Ebeano, Justrite, Woermann Brock, Chipiku. Asia: Korzinka, Galmart,
+Al-Fatah, Chase Up, Naheed, Meena Bazar, Agora, Arpico, city'super, Hanaro Mart, A.mart, Boonthavorn, Waltermart, Villa Market,
+Lion Super Indo, MM Mega Market, Econsave, Abenson, Chaldal, KSP, Shinsegae Duty Free, Sunrise Duty Free, Delhi Duty Free, Apollo Pharmacy.
+LatAm: Grupo Ramos, CCN/Supermercados Nacional, Auto Mercado, La Colonia, Super Kompras, Waldo's, Zaffari, Bahamas, Diarco,
+Maxiconsumo, Hipermaxi, Fidalga, Ketal, Colsubsidio, Grupo Vierci, Salemma, Tiendas Vega, Ta-Ta, London Supply.
+Eastern Europe: Varus, Foxtrot, Iki, 2 Nabiji. US: Weee!, Coborn's, Tops (out), El Super, Raymour (other file).
+Duty free and pure e-commerce were only lightly covered. Nothing here is exhaustive.

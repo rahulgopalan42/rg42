@@ -1,0 +1,42 @@
+r33_queue notes (queue mode, input in_q33.jsonl, 80 lines). Run 28 Nov 2026, cut off by a usage limit, resumed 29 Nov 2026.
+WebSearch: 0 used (limit 0). WebFetch only: company sites, en/de/hu Wikipedia.
+
+Counts: MAIN 21, WATCH 22, DUPS 30, not researched 7 (80 total).
+
+MAIN (21): Pick Szeged, Wastequip, Wessex Water, Foundry, Debrunner Koenig Holding, Prince Hotels, DuMont, Yorkshire Water,
+Princess Hotels, G4S, Gameloft, Red Roof Inn, Red Planet Hotels, Spalding, Speedo, Zep, Pågen, CoCo Republic,
+Galen College of Nursing, FullBloom, Mimosa Homes.
+  Strongest F1 cases: Zep (NASCAR primary sponsor, new PE owner Truelink and new CEO in Apr 2026), Gameloft (Asphalt racing
+  games, EUR 303m revenue 2025), Pick Szeged (prior McLaren one-race deal 2008, handball naming sponsor), Prince Hotels (13 countries).
+  User decisions needed: G4S (parent Allied Universal is on the master) and Speedo (parent Pentland Group is on the master);
+  both were kept as separate brands and flagged in category_conflict/outstanding.
+  Older figures (more than three years old) used for Route A: Wessex Water (2020), Yorkshire Water (2020/21), DuMont (2017),
+  G4S (2019), Red Planet (funding to 2016); IBISWorld 2022 revenue used for CoCo Republic and Mimosa Homes (Route B).
+
+WATCH (22): Sergio Tacchini, Downtown Music (now UMG/Virgin, Feb 2026), Sinn, Prime Jets, Polarbröd (SEK 1.4bn, no Route B
+support), WIN Waste Innovations (12 WtE plants; only one sourced indicator), Pompeian, Snickers Workwear (consider Hultafors Group
+instead), Eleiko, Quark Expeditions, Tamedia (input figure looks like TX Group's), Erima, Erreà, Quely, Pickup Coffee, Speake-Marin,
+DT Swiss, Australian Plastic Profiles (Legrand), Gilmac, Garden City Plastics, Recharge Petroleum (BP distributor), Fuel
+Distributors of WA.
+
+DUPS (30): master/delivered/F1 partner: Cisco Switzerland, Forvis Mazars US, Burger King Spain, Cepsa Gas Comercializadora (Moeve),
+BP Gas & Power Iberia, R&R Ice Cream (Froneri b02), Skis Rossignol and Dynastar (Rossignol b02), GALLO, GAMA Holding (POSSIBLE match
+to "Gama Construction" in master Clay Leads tab, left out pending user confirmation).
+National entities / divisions of listed groups: Amazon Spain Fulfillment, Stadler Rail Valencia, Eiffage Energia, Ayvens Spain,
+TotalEnergies Clientes, Sagane (Naturgy), BT Switzerland, Realme Mobile Australia, FPT Korea, FDJ Gaming Solutions, Gallaher Sweden.
+Listed: Galicia Bank (brand of Grupo Financiero Galicia, NASDAQ/BYMA GGAL).
+Not commercial: Luzerner Kantonsspital, Benetas (not-for-profit), Fresher Jobs, Friskin's, Gabon Academy, Frontier Africa Reports,
+Gamma Recruitment (Clay brackets not credible).
+Closed: Barbeques Galore (liquidation 2026).
+
+Not researched (no page could be opened; no line written):
+- Priester Aviation (site returned 503 twice; Wikipedia 404)
+- Spaceframe Buildings (guessed domains do not resolve)
+- Pebmac (pebmac.com.au does not resolve)
+- F Mayer (Imports) (fmayer.com.au does not resolve; fmayer.com parked)
+- Bild Infrastructure (bild.com.au 403)
+- G & S Research, Inc. (gs-research.com does not resolve; LinkedIn 403)
+- Friday ice-cream / Gomaa for Manufacturing Ice Cream (Egypt; LinkedIn 403, no site)
+
+signals_checked = "no" on many records: newsroom pages returned 404/403 or were not reached; buying signals for those are unresearched,
+not absent.

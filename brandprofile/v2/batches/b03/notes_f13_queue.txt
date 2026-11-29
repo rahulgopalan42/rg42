@@ -1,0 +1,45 @@
+f13_queue (queue mode, batch 3) - notes
+Input: v2/batches/b03/in_f13.jsonl, 80 lines. Run started 28 Nov 2026, cut off by a usage limit, resumed 29 Nov 2026.
+WebSearch: 0 used (limit 0). WebFetch and curl on public pages only. Wikipedia en worked for a few pages; zh.wikipedia returned 429; Baidu Baike returned an empty shell.
+
+Duplicate check: every name run through v2/check.py with its website, without it, without its legal suffix, and in English form
+(Chinese names also in Chinese). Also checked parents and aliases (Tendam, DPSP, Claro, Laing O'Rourke, Hapvida, WH Group, Cosan, Umdasch, Logisnext, Imagica, Tekfen, Doğanlar, etc.).
+
+RESEARCHED
+MAIN (48: 32 Route A, 16 Route C)
+- US/Europe: Congruex (C), Connectivity Source (C), Cooper's Hawk (C), Oleon (C), Select Plant Hire (C), Coroplast Group (C, low),
+  Proman (C), Safic Alcan (A), Kelly Tractor (A), Equipment Depot (A), Skyworks (C), Rental Equipment Investment Corp / REIC (C),
+  Wagner Cat (C, low), Warren Cat (A), CSC Generation (A), Pixelogic Media (A), CoorsTek (C), Doka (C), SMT Africa / SMT Holding (C, low),
+  Valfrance (A), Gif (A), Bourgogne du Sud (A), Blue Whale (A).
+- Turkey (Fortune 500 Türkiye / İSO 500 pages + company sites): Mengerler, Gümüşdoğa, Kadooğlu Petrolcülük, Toros Tarım (Tekfen), Yücel Boru, Altınmarka (all A).
+- Asia/LatAm: Creative Group India (C), Damro (C), CUMBRA (C, low).
+- China (16, all A, conf low): Sanhe Huifu, Kenli Petrochemical, Panhua, Zhejiang Qiancheng, Sanbao, Dahan, Hebei Qianxihe, Zhejiang Zhongcheng,
+  Shenzhen Tongluowan, Tiansong, Rongmin, Fuchunjiang Communications, Jinggong Holding, Dongfang Hengxin, Hebei Xinghua Steel, Jindong.
+  Only the ACFIC 2025 Top 500 list (PDF, sxhhy.com) could be opened: it confirms name, province and revenue; 2026-list names show their 2025-list
+  figure as a second fin entry. Company sites were unreachable or unknown through the proxy; business lines, owners, listing of joint-stock
+  entities (Sanbao, Qiancheng, Qianxihe are 股份有限公司) and websites all still need verification. Fit ratings for these are provisional.
+WATCH (4): COSTA NOVA Industria (Clay bracket implausible), Crane Group (family investment office, no AUM/revenue), Diamond Fabrics (group-level
+  figures only), WE / WE Fashion (input website we.co is WeWork - Clay mismatch; no WE Fashion scale figure found).
+
+LEFT OUT (DUPS 26)
+- In master / F1: Şenpiliç, Konya Şeker, Covirán, DPSP (Drogarias São Paulo Pacheco), Delaware North, Claro NXT (Claro = Alpine partner),
+  Cortefiel (brand of Tendam, in master), Santa Adria (holding consolidating DPSP - same revenue; requires verification).
+- Listed: Inovance (SZSE 300124), Shuanghui (SZSE 000895 / WH Group), Iochpe-Maxion (B3), 3tentos (B3), Compass Gás e Energia (23% free float;
+  requires verification).
+- Not a separate company: DIGI Romania, Digi Spain (Digi Communications, listed), Yara Brasil, Delta Electronics Mexico, Cuckoo Indonesia,
+  Teco Turkiye, Crescent Tools (brand of Apex Tool Group), Intermédica (Hapvida), Dogtas International (sales page of Doğanlar's Doğtaş brand).
+- Not a commercial prospect: Designer Rewards Program, Czech Power Industry Alliance (association, ceased 31 Mar 2026).
+- Same company twice: COSTA NOVA (= COSTA NOVA Industria), second Gümüşdoğa line.
+
+NOT RESEARCHED (2)
+- CRBS (Brazil, Exame rank 107): no page about it could be opened (Exame shows only top 10); believed linked to Ambev but not verified.
+- Dohme Energy (Croatia, Clay): no website, LinkedIn text "Hi", 8 staff; nothing to open.
+
+GAPS / for a later run
+- Signals were checked (news page read) for only 9 MAIN records; many sites had undated or unrendered newsrooms (Doka, Oleon, Cooper's Hawk).
+- Laing O'Rourke (parent of Select Plant Hire) is IN MASTER; Select kept as its own brand - user may treat it as covered.
+- CSC Generation's portfolio brand Backcountry is IN MASTER; CSC kept as the holding.
+- Candidates seen but not researched: Apex Tool Group (parent of Crescent), Sapphire Group (Pakistan), Doğtaş (check listing), Umdasch Group.
+- Listing status still to confirm: Tekfen Holding (parent of Toros), Logisnext (Equipment Depot), Imagica Group (Pixelogic), Cumbra/AENZA,
+  Proman's link to Consolidated Energy Limited.
+Scratch files: v2/batches/b03/scratch_f13/ (add.py, variants.py, china.py, extracted IRN100 and co-op Top 100 and ACFIC 2025 text).

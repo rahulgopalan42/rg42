@@ -1,0 +1,48 @@
+k06_latam - batch 3, MODE country (Latin America; Mexico second pass first). Runs of 28-29 Nov 2026 (interrupted once by a usage limit and resumed).
+
+SOURCES
+- Expansión "Las 500 empresas más importantes de México 2026" (revista 1339, June 2026, PDF linked from expansion.mx/revista-digital-junio-2026):
+  https://cdn-3.expansion.mx/f5/0d/e40f3ec64e44aab0bc757a1f985e/expansion-1339-v3-compressed.pdf
+  All 500 rows parsed (2025 net revenue, MXN m; flag a=audited, p=preliminary, e=Expansión estimate; footnotes used for group links).
+  All 500 written to DISC and run through check.py: NEW 395, IN MASTER 42, POSSIBLE 25, LISTED? 20, ALREADY DELIVERED 12, F1 6.
+  Every row is above USD 150m (MXN 2,727m at 0.055), so Route A is met by the list figure; 'e' figures recorded as kind "estimated".
+  The PDF and extracted text were deleted after parsing; only the parsed rows (scratch_k06/e500.json) are kept.
+- Researcher candidate list for Chile, Peru, Argentina, Central America, Caribbean, Ecuador (~85 names), all run through check.py
+  (many IN MASTER / ALREADY DELIVERED: SKY, Derco, Breca, Rímac, Qroma, TASA, Cosapi, Yanbal, Roemmers, Bagó, Swiss Medical, PAE, Coto,
+  Poma, León Jimenes, Ron Barceló, BAC, Bacardi...). One Clay company search (Chile, private, USD 200m+): mostly listed or national
+  entities, used only as a cross-check.
+- Company websites for identity, ownership clues and news. WebSearch used 1 of 2. Wikipedia not used (rate limit).
+
+COUNTS
+- DISC 581 (500 Expansión + 81 candidate-list lines). DUPS 92. MAIN 33. WATCH 4.
+- MAIN by country: Mexico 28, Peru 2 (Camposol, Danper), Argentina 1 (Lemon), Central America 1 (Grupo Q), plus Mexico GEA group.
+  WATCH: Bodega Norton (AR), Federación Patronal (AR), Grupo Universal (DR), Salcobrand (CL).
+- Listed companies caught that check.py marked NEW: GBM (ticker GBMO), Promotora Ambiental (BMV since 2005). GNP Seguros left out (S.A.B.;
+  parent BAL delivered). Coppel left to queue run (in_s20). Klar, Nadro, Bankaool, Mifel already in batch 3 files.
+
+CAUTIONS (read before delivery)
+- Many Expansión NEW rows are BMV-listed (Chedraui, Soriana, Liverpool, Elektra, Alsea, Gentera, La Comer, Herdez, Quálitas, Lamosa,
+  Traxión, Fibras, etc.): check.py does not flag them. They were NOT researched and stay "not researched" in DISC; do not use DISC NEW
+  as eligibility.
+- Ownership: most Mexican company sites do not name owners. Records say "requires verification" rather than guess. El Cid Resorts and
+  RUBA have Investor Relations pages (unreadable / bonds?): verify that no equity trades. Bio Pappel's site says it listed on NYSE in 1994:
+  left out pending verification. Ammper's parent INVEX Controladora may be listed (subsidiary eligible either way).
+- Grupo Empresarial Ángeles: its brand Hospital Angeles appears on the Mexico City GP partner page (check.py note); Hospital Angeles put
+  in DUPS, the group kept in MAIN with the conflict stated. Christus Muguerza noted against the same.
+- Viakable: parent Xignux is on the master (as Xignux S.A. de C.V.); included as an independently branded subsidiary, flagged.
+- Seguros Argos and GMX share footer links (possible common group). INTERprotección revenue is an Expansión estimate likely counting premiums.
+- signals_checked = yes only for: Viakable, Afirme, Christus Muguerza, Axity, FINSA, Grupo GP, Camposol, Danper, Grupo Cuprum, Lotería Nacional.
+  Many sites blocked or were dynamic (Tresguerras, Waldo's, Grupo Hermes, Grupo Indi, HYCSA, Konfío, Royal Holiday, Copec, Arauco).
+
+NOT DONE / GAPS
+- Expansión NEW and unresearched (largest unlisted-looking first): Grupo Hermes, Tresguerras, Waldo's, Konfío, Grupo Indi, Grupo Omega,
+  HYCSA, Compusoluciones, Grupo Royal Holiday, Grupo Pasa, Rassini, Grupo Altex, Valores ABC, Energéticos Dos Águilas, Super del Norte,
+  Consupago, Maypo, KUA, Grupo Martex, Bancrea, Thona, HIR, General de Seguros, A.N.A., Patrimonial Vida, Collectron, Grupo Collado,
+  Operadora Hotelera Norte 19, Grupo Hema, Carvid, Kapital, Autobuses IAMSA, Fábrica de Papel San Francisco, Grupo Caliente (master has
+  Caliente; Caliplay entity NEW - check), state entities (Infonavit, Fovissste, Capufe, ASA, AICM, Banobras, Banjército, Diconsa, Liconsa).
+- No ranking list opened for Chile, Peru, Argentina, Central America or the Caribbean (América Economía, Merco not reached); those rely on
+  the candidate list. Copec/Arauco/Abastible (Empresas Copec subsidiaries), Viña Errázuriz, Catena Zapata, Grupo Peñaflor, Grupo Terra,
+  CMI, Pantaleón, Vicini, Ramos, Brugal, Brubank, Belo, Grupo Roble, Motta, Grupo Rey (shareholder notices - check listing), Dinant
+  (compliance check needed) remain unresearched in DISC.
+- Brazil not re-worked (k27 and queue inputs cover it). Below the 45-record target: 37 written.
+Nothing here is exhaustive.
