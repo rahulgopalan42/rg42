@@ -1,0 +1,34 @@
+f19_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: in_f19.jsonl, 80 lines (Clay brackets plus ACFIC Top 500 Private 2025, ISO 500 / Fortune 500 Türkiye 2025 and Exame Melhores e Maiores 2026 rows).
+check.py run on every name with and without website, without legal suffix, in English/short form and on parents/brands (Arc International, Altice, Kazancı, Nippon Paint, Corona, Savencia, DSBJ, WOM Group etc.).
+WebSearch: 0 used (limit 0). WebFetch and direct page fetches only; no whole pages saved.
+
+RESEARCHED - MAIN (24): Lowes Foods (C), Lucart (A), Arc International (Luminarc) (A), Lyca Mobile (C, distress and HMRC issues flagged), Macawber Beekay (B),
+WOM Group (C; replaces Magna Specialty Steel, a WOM facility), Mahmood Group (C), Marussia Beverages (A; Russian distribution arm flagged), Marvin (C), Mead Lumber (C),
+MEO / Altice Portugal (A; revenue 2014 only, 2023 raid flagged), MEVGAL (C; researched parent of MEVGAL USA), MFLEX (C), Milacron (C), Les Maîtres Laitiers du Cotentin (A),
+Cooperalfa (A), Grupo Gazin (A), Gedik Piliç (A), Aksa Power Generation (A, strongest fit), Asil Çelik (A), Filli Boya / Betek Boya (A, Nippon Paint subsidiary), Summa (A),
+Beyçelik Gestamp (A, JV), Çelikler Holding (A; researched parent of Çelikler Seyitömer).
+RESEARCHED - WATCH (8): Long & Foster (Berkshire HomeServices), LvlUp Ventures, Majesto, Marble and Granite, masymas (Fornés), MegasPower, Mesa Power Solutions, MNC Actuaries.
+
+LEFT OUT - DUPS (34 lines):
+ IN MASTER / ALREADY DELIVERED: Mutlu Makarnacılık, Malabar Group, Marcegaglia, Meghna Group, Mercuria, İstikbal; brands/national arms of registered companies: Miele Nederland,
+ Monkey Shoulder (William Grant), Munksjö (Ahlstrom), Murrelektronik Norway, Mansfield Plumbing (Corona).
+ Listed: JSL, ISA Energia, CBA, Banco ABC Brasil, CCS Supply Chain (瑞茂通), iSoftStone.
+ Not a separate company: LG Business Europe, LG Electronics B2B MEA, Makino (US arm of Makino Milling), Magna Specialty Steel (WOM facility), Milkaut Profesional (Savencia),
+ LYCRA Brand Brasil (The LYCRA Company), Banco Volkswagen (VW Financial Services, F1 partner), ArcelorMittal Brasil, Coelce (Enel), Celpe (Neoenergia),
+ Energisa Mato Grosso, ISA Capital (holding vehicle), Jingmen GEM (GEM Co.), Baoye Group Anhui (Baoye Group).
+ Not a commercial prospect: Türkiye Kömür İşletmeleri (state institution), İSFALT (Istanbul municipality), Movimento Plástico Transforma (ABIPLAST/Braskem initiative).
+
+NOT RESEARCHED (15; no page about the company could be opened):
+ China (company sites unknown/unreachable, zh.wikipedia 404 or 429 rate limit, Baidu 403): Wuxi Huadong Heavy Machinery Group (the listed 无锡华东重型机械股份有限公司, hdhm.com,
+ is a related name; the group's own status unverified), Jiangyin Jiangdong Group, Changzhou Chemical Light Industry Materials, Jinpeng Holding Group, Hangzhou Qingyun Holding,
+ Lianfeng Steel (Zhangjiagang) (lianfengsteel.com is a different Shandong trader), Xiamen Jincheng Metal Resources, Fujian Minhai Energy, Hengzun Holding.
+ Turkey: Altın Ateş Kimya (site is a 2008 HTTrack placeholder), Palgaz (site 503/unreachable).
+ Brazil: TAG - Transportadora Associada de Gás (ntag.com.br 403; no Wikipedia article).
+ Others: Matrix Packaging (no website in input; guessed domains 502; check.py POSSIBLE vs F1 partner 'Matrix' unresolved), Merideon Capital (site 502), my way (mywayeg.me not resolvable).
+ Hosts that failed DNS from this session: www.altice.pt, mevgalusa.com, mywayeg.me, www.isfalt.com.tr, www.gedikpilic.com.tr.
+
+CANDIDATES FOR A LATER RUN (parents found NEW in check.py): The LYCRA Company (Wilmington DE), Kazancı Holding,
+ Beyçelik Holding, Altice (group), Sastre Holding.
+CAVEATS: Many Clay brackets (USD 1B-10B) are clearly wrong for small firms (LvlUp, Majesto, Marble and Granite, MNC Actuaries, Macawber Beekay); those were recorded as
+ estimates only. Signals were checked on newsrooms where they exist; signals_checked = "no" where no news page could be read.

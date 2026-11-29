@@ -1,0 +1,36 @@
+f20_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_f20.jsonl, 80 lines, all worked through. check.py run on every name with and without website, without legal suffix,
+in English/short forms and on parent names (scratch_f20/chk.py, chk_out.txt). No name was IN MASTER / ALREADY DELIVERED itself except via
+parents/aliases (C6 Bank, Bradesco Seguros, Unimed, Solar Coca-Cola, RSPL, Eczacıbaşı, Cloud Software Group, Scale AI, AMAGGI).
+
+RESEARCHED
+MAIN (31): Turkey - Tan Oto, Tekfen İnşaat, Yunus Market, Tarım Kredi Tedarik ve Üretim, Asil Çelik, AssemCorp, Koyuncu Elektronik,
+Yeniköy Kemerköy (YK Enerji). Brazil - RodOil, NovaAgri (Toyota Tsusho), Cibra Fertilizantes. China - Xizi United Holding, Taikai Group
+(site: 2025 revenue CNY 34.3bn), Jinluo meat (sponsors China women's volleyball/football), and 10 from the ACFIC 2025 Top 500 list only
+(Hubei Xinzi, Guangzhou Maydos, Jiangsu Jiangzhong, Anhui Lingtong, Ningbo Aohui, Jiangsu Dajing, Xizi International, Henan Jiyuan
+Steel, Zhejiang Guotai, Hainan Yisheng) - conf low: websites unknown/unreachable, business lines, owners and listing of parents unverified.
+Clay rows - My Wireless, NIBCO, NBTC Group, OTC Industrial Technologies, Oldcastle BuildingEnvelope, Papier-Mettler, Outfitters (Route C).
+WATCH (4): Nishat Linen, Orient Textile Mills, Override Ventures, Nature's Logic (no route; Clay brackets implausible).
+
+LEFT OUT (DUPS, 40)
+- listed: Next plc, NOS, OHLA, Banco BMG (B3 BMGB4).
+- duplicates via master/delivered: C6 Consignado, Bradseg, Unimed Participações, Seguros Unimed, NetScaler, Outlier, Esan (Eczacıbaşı),
+  Namaste India Foods (RSPL), AMAGGI LDC Zen-Noh holding; BP Bunge Bioenergia duplicated BP Bioenergy within the input.
+- not a separate company / brand: Omron India, Nifco e-Powertrain, nVent Hoffman, Natura Campus, Autoliv Cankor, Erdemir Çelik Servis,
+  Maxion İnci, Autorola Türkiye, Norsa (Coca-Cola bottler in Solar Coca-Cola territory; link not stated on a page), BP Bioenergy,
+  Paper Excellence Brasil (rebranding to Domtar), National Recognition Products (Taylor).
+- not commercial prospects: Fundação Bradesco, İSTAÇ (Istanbul municipality), NFT page, Oscorp, Oil and Gas Jobs, Rigzone, Namya, Netcamp,
+  NXNmarketer, Nasra Electric, Nexyt.
+- compliance: Padideh Shimi Paydar (Iran), Xinjiang Nongliushi Aluminium (XPCC; sanctions noted from knowledge, not re-verified),
+  Odebrecht E&C (Lava Jato; not re-verified).
+
+NOT RESEARCHED (5): NRGi (nrgi.dk proxy tunnel failures / bot check), Noman Group (nomangroup.com shows an empty directory),
+NORBREEZE COLLECTIVE ASIA (input site is pandora.net; norbreeze.com empty), neemuae (neem.ae empty), OLIMP VODKA (olimp.ua is an
+unrelated site).
+
+GAPS: WebSearch 0; Wikipedia rate-limited; WebFetch returned 503 for many hosts so curl text extraction was used. Tekfen İnşaat parent
+(Tekfen Holding, TKFEN listed on KAP) not confirmed on a page. Several Turkish turnover figures may be trading volume (AssemCorp, Koyuncu).
+Signals checked on 8 MAIN records only; owners unknown for most Turkish, Brazilian and Chinese rows. Possible follow-ups: Autorola Group
+(Denmark), Domtar/Paper Excellence group, Tarım Kredi Holding.
+Sources used: Fortune 500 Türkiye 2025 company pages, ISO 500 2025, Exame Melhores e Maiores 2026 (via input), ACFIC 2025 Top 500 PDF
+(sxhhy.com), company sites, KAP BIST list, investidor10.

@@ -1,0 +1,39 @@
+r35_queue (queue mode), input in_q35.jsonl, 80 lines, worked 29 Nov 2026. WebSearch: 0 used (limit 0). WebFetch only.
+
+check.py run on all 80 names, plus names without legal suffix/prefix ("Grupo", "Groupe", "S.A.", "AG") and websites.
+Duplicates found through aliases: Groupe Clarins (Clarins), Groupe SNCF (SNCF), Urbaser SAU (Urbaser), Grupo Ervas Finas (Grupo Boticario),
+Grupo Cinemex (Cinemex), Grupo DEACERO (DeAcero), Kuwait Petroleum Espana (Kuwait Petroleum International/Q8 on master).
+
+RESEARCHED
+MAIN (28): Jungbunzlauer, Groupe Ponticelli Freres, Ruiz Foods, Seabourn, MIR Trade, Fracht AG, Canal de Isabel II, Gersh, Schwan's Company,
+TYR Sport, SBB Cargo, Silversea Cruises, Venum, Secret Recipe, Veja, FINSA (Financiera Maderera), Azienda Elettrica Ticinese, PHU Lechmar,
+Grupo Record, Grupo Abril, Grupo Albatroz, GRUPO GR, GRSA, Grupo Dass, Groupe Abbatiello, Firstmac (Route B), ASI Solutions (Route B), Six Senses.
+WATCH (25): Flanders Classics, Titoni, Freeletics, SeaDream Yacht Club, Tutima, Shilo Inns, TW Steel, GO fit, Golazo, Silverhawk Aviation,
+Universal Geneve, Shan Food Industries, Second Cup, Grupo Godo, Urban Jurgensen, Grupo Dragodara, SkyShare, 2Construct, Midway Metals,
+McGregor Gourlay, National Tiles Co, PJ Morris Wools, Tasman K B, Multimedia Technology, Modern Star.
+
+LEFT OUT (DUPS, 18)
+- In master: Groupe Clarins, Groupe SNCF, Urbaser, Grupo Ervas Finas - O Boticario, Grupo Cinemex, Grupo DEACERO.
+- Listed: Grupo CCR (Motiva, B3), Grupo Energisa (B3), Grupo Fleury (B3), Grupo Chedraui (BMV), Grupo Falabella (Santiago).
+- Not a separate company: Kuwait Petroleum Espana (Q8), Prosegur Espana (listed Prosegur), Unilever Schweiz, Grupo Antofagasta Minerals
+  (arm of LSE-listed Antofagasta plc, same name), Sandora (PepsiCo brand), Shark Energy (Osotspa brand, SET-listed),
+  World Duty Free Group SAU (Avolta).
+
+NOT RESEARCHED (no usable page opened; no line written)
+- Sunco Motors (sunco.com.au 503), Epoch Capital (.com.au 503, .com 403), Lloyd Group (DNS failure), Rolling Stock Holdings (Victoria)
+  (rollingstock.com.au is an unrelated Sydney wheel retailer; check.py also flagged a possible Victorian Government link),
+  EMC Computer Systems (emcag.ch 503, emc.ch parked domain; may be the Swiss arm of Dell/EMC: check before any use),
+  Grupo Empresarial En Linea (GELSA) (site 403, es.wikipedia "Gelsa" is a Spanish town), Sky Quest (skyquestaviation.com redirects to
+  Curtiss-Wright: wrong domain), Grupo Gestion (site returned only a title: HR services, Argentina), GROW10X (site returned only a name;
+  Clay shows 14 staff, so the USD 1B-10B bracket is implausible).
+
+CAVEATS
+- Clay brackets (USD 1B-10B) are models and several are clearly wrong (Dragodara 4 staff, GROW10X 14 staff, Abbatiello 120 staff).
+  Route C for Albatroz, GR, GRSA and Dass rests partly on Clay/LinkedIn employee counts; conf low.
+- IBISWorld 2022 figures (AUD ~158-162m, USD ~105m) are older than three years and sit in the Route B band; only Firstmac (Brisbane Broncos
+  sponsorship) and ASI Solutions (Fast 50 growth award) showed support. The others are WATCH.
+- MIR Trade: coal origin and owner not stated; screen for Russian links or sanctions before any use.
+- PHU Lechmar: arms trading since 2024; compliance check needed.
+- Several brand subsidiaries of listed groups (Seabourn/Carnival, Silversea/Royal Caribbean, Schwan's/CJ CheilJedang, Six Senses/IHG) kept
+  as eligible under batch 3 point 1; Six Senses' separate management not verified.
+- Wikipedia worked for most fetches; many company sites returned 403/503. Newsroom check done (signals_checked yes) for 12 MAIN records.

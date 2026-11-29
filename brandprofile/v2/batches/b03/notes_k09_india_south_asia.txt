@@ -1,0 +1,49 @@
+k09_india_south_asia - batch 3, 29 Nov 2026. MODE country. Independent web research. Scope: India (Hurun / Burgundy Private Hurun / Fortune India unlisted), Pakistan, Bangladesh, Sri Lanka (plus Nepal).
+
+COUNTS
+- MAIN 35 (Route A 21, Route B 5, Route C 9). WATCH 6. DUPS 68. DISC 233 lines.
+- By country (MAIN+WATCH): India 25, Pakistan 5, Bangladesh 5, Sri Lanka 3, Nepal 1. (WSO2 counted as Sri Lanka.)
+- Names run through check.py: about 330 (all MAIN/WATCH names re-checked at the end with website and aliases: all NEW; "River" POSSIBLE = River Island, different company).
+- Also cross-checked against every batch 3 MAIN/WATCH file and every queue input (in_*.jsonl) so that no name already researched or queued elsewhere was redone.
+  Left to others for that reason: Reliance Brands, GlobalBees, Mensa, Chandigarh University, Safexpress, TCS (Pakistan), Daraz, Nishat Group,
+  Outfitters, City Group, Viyellatex, Snowtex, Timex Garments, Kinetic Green, Shadowfax, Lohum, plus the f/r queue names (HMEL, TVS Credit, Cholamandalam MS,
+  Gameskraft, VerSe, IBS, AAI, Descon, Fatima Group, Epyllion, United Group, Anwar, Fakir, PRAN-RFL and others).
+- WebSearch used: 1 of 2 (2025 Burgundy Private Hurun list).
+
+SOURCES (names they gave)
+- WebSearch result list for the 2025 Hurun report: no PDF found; guessed Axis Bank URLs return 404. The 2024 edition was already fully extracted by k19.
+- Fortune India 500 (fortuneindia.com/rankings/fortune-500): only the top 10 is in the page HTML; the full table loads from an API that this session was not
+  permitted to call. Not used. The Fortune India 500 is mostly listed companies anyway.
+- k19 and k20 DISC files: their NEW, unresearched South Asia and India names (about 600) were the main seed list.
+- Entrackr tag and article pages (entrackr.com/tag/<name>): about 70 tag pages, 45 articles. This was the most productive source for Indian private companies
+  (revenue from RoC filings, funding rounds, valuations, dated news).
+- English Wikipedia raw text (rate limited, many 429s): about 30 articles opened, 18 usable (Incepta, LAUGFS, WSO2, Ufone, Gourmet Foods, Nayatel, ARY,
+  Pak-Arab Refinery, WorldLink, Square Toiletries, Nitol Niloy, Sajeeb, Banglalink, Damro, THDC, Telenor Pakistan, Hutch Sri Lanka, Ceylinco).
+- Company sites: dspim.com, kotakmf.com, captainfresh.com, getzpharma.com, laugfs.lk, dhan.co, others probed (about 70 homepages; most Pakistani and
+  Bangladeshi sites gave little text or returned 403).
+- Screener.in company search API: used to verify listing status (found Milky Mist, Lalithaa Jewellery and Embassy Developments listed).
+- Local news: Daily Star and TBS (Bangladesh) tag pages open; dawn.com, brecorder.com, business-standard.com, moneycontrol.com, zaubacorp return 403.
+
+QUALITY FLAGS
+- Old figures: Incepta revenue 2020, Bizongo FY22, DeHaat FY23, LeadSquared valuation 2022, Noise revenue FY23, Nitol Niloy 2017.
+- Approximate conversions not in the fixed table: PKR 0.0036 (Ufone, Pak-Arab Refinery), BDT 0.0082 (Banglalink). Stated in each record.
+- InsuranceDekho: Route B on a sourced-but-estimated USD 750-800M valuation plus its first cricket sponsorship.
+- Kuku FM FY26 revenue (INR 1,400 crore+) is from sources quoted by Entrackr, marked estimated; Route A rests on USD 150M+ funding.
+- Banglalink: parent VEON historically linked to LetterOne (Fridman). Check sanctions exposure before outreach.
+- Pak-Arab Refinery and THDC are state-owned; sponsorship would need state approvals. Fit is low for most South Asia records (no Grand Prix in their markets).
+- Stronger F1 cases: Captain Fresh (40+ export countries), Practo (UAE and US expansion), WSO2 (global enterprise software), LAUGFS (UAE), Pak-Arab Refinery
+  (Mubadala 40%), DSP and Kotak AMC (HNI hospitality), Dhan (profitable, young traders), LeadSquared (international enterprise SaaS).
+- signals_checked "no" on 8 MAIN records (no newsroom or dated news found). No marketing heads identified (marketing_head_identified "no" everywhere).
+- Real-money gaming (WinZO, Zupee) left out: legal status in India after 2025 not verified this session.
+
+NOT DONE / REMAINING
+- The 2025 Burgundy Private Hurun India 500 list and the Fortune India 500 unlisted subset were not opened (see above). These remain the main gap for India.
+- Pakistan: Getz Pharma (Route C indicators found, ownership page not confirmed), Hyundai Nishat, MG Motors Pakistan (JS), Master Motor, Lucky Motor (Kia),
+  Dalda Foods, K&N's, Super Asia, Stylo, Al-Fatah, Hilal Foods, PARCO Gunvor, SereneAir, Bykea, Jang Media. Local press (Dawn, Business Recorder) blocked.
+- Bangladesh: Eskayef, Opsonin, Bengal Group, Kallol, Chaldal, Bproperty, Mohammadi, Plummy Fashions, Pride Group; no Bengali-language sources used.
+- Sri Lanka: Akbar Brothers, Basilur, Star Garments, Prima Ceylon, Hirdaramani group (only its Vietnam entity is queued), Ocean Lanka, Fortude, Sunshine
+  Consumer Lanka (parent listed). Nepal: Golchha, Khetan, Shanker, IMS, Dish Home, Vianet.
+- India corporates not finished: Wagh Bakri, VKC, Sangeetha Mobiles, K Raheja Corp, RMZ, Hinduja Leyland Finance, Care Health, Reliance General,
+  Generali Central, Serentica, AM Green, Classic Legends, Axis AMC, Adani Defence, Mahindra Aerostructures, FanCode (division of Dream Sports; streams F1
+  in India: check whether it is a separate company).
+- No local-language (Urdu, Bengali, Sinhala, Hindi) rankings were used. This is not exhaustive.
