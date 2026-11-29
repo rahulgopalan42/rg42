@@ -1,0 +1,35 @@
+h42_queue (queue researcher, 29 Nov 2026). INPUT in_h42.jsonl: 80 lines, all worked through.
+Result: MAIN 44, WATCH 23, DUPS 13 (80 records, no name twice). WebSearch used: 5 of 6.
+check.py run on every name with and without website, without legal suffix, English/trading names and parents.
+
+RESEARCHED - MAIN (44): RelaDyne (found via the lead "DuraMAX (NASCAR race title sponsor)": DuraMAX is RelaDyne's brand), Beijing Shounong Food Group,
+China Nonferrous Metal Mining, Absolute, Astrotalk, Open Financial Technologies, Ambros Therapeutics, Aria Networks, HeroDevs, Kai, Mosa Meat,
+Options Technology, Controlant, Entrepreneur First, Sinclair Motor Holdings, Yeomans, Williams Motor Co (Holdings), Cambria Automobiles (Grange),
+Novus Property Solutions, Torsion Group, Clegg Group, Luddon Construction (= Dougall Holdings, formerly Luddon Holdings), HB Wealth (= Homrich Berg),
+Aspiriant, Modera Wealth Management, PFERD (August Rüggeberg), Blickle, Kloska Group, Natural Intelligence, Generation Phoenix, Low Carbon,
+Everyone TV, Penta Consulting, mc2i, Garcia Aranda, Fribin Foods, Fragadis, Spee-Dee Delivery Service, Atiker, HubX, Scribe, Mubadala Bio
+(parent Mubadala is a current F1 partner: kept and marked), Kings League, China Base Ningbo Group (= input "CMN Ningbo Group", 中基宁波集团).
+RESEARCHED - WATCH (23): Oxbury Bank (BBB round likely debt), Newport Capital Group (discretionary AUM USD 3.2bn; rest is non-discretionary
+advisement), Prospect Capital Management (Clay bracket only; AUM did not render), DEHN (blog estimate only), Cyberbit, Blue Ocean Robotics,
+EasyMile (confirmed equity EUR 55M + undisclosed Series A), V-Nova (Beauhurst figure gated), Polyhedra Network, Safe (formerly Gnosis Safe;
+Gnosis is on the master - decide), Bernard Matthews (only 2008 figure; registered at Boparan Support Centre, parent group on master),
+Avis Israel, Babcom Centers, Task Consumer Products, MOST (DEGIMO), LYNK Pharmaceuticals, Yinuo Pharmaceutical, Taiyi Guanjia,
+Starfield Food & Science Technology, Atheo Ingenierie, AUS Global, Auto Truck, Autobuses Baja California.
+LEFT OUT - DUPS (13): listed: Awfis (NSE/BSE). Not a separate company: Firestone (Bridgestone brand), Hebei Jinxi Iron and Steel (operating
+core of HKEX-listed China Oriental Group), Chaowei Group (brand of HKEX-listed Chaowei Power; group separation not confirmed),
+AWR Holdings UK (UK arm of A.W. Rostamani Group, on master; trades as Brayleys/West Way/Johnsons). Master / delivered: BDO Israel (BDO),
+Hidden Road (acquired by Ripple; Ripple and Ripple Prime on master), Everly Health (= Everlywell, delivered b03). Duplicate inside batch 3:
+KAFD Development Management (g13_queue as KAFD), Ibn Rushd (watch_h36_queue). Not a commercial prospect: El Camino Health and Emory Healthcare
+(nonprofit hospital systems that buy MLS shirt sponsorship - reverse if such nonprofits are wanted), Jada Fund of Funds (PIF fund of funds).
+
+no page (WATCH with the lead's figure marked unverified): Yinuo Pharmaceutical, Taiyi Guanjia, Starfield Food & Science Technology (Failory rows
+only), Atheo Ingenierie (site does not resolve), AUS Global (503), Auto Truck (does not resolve), Task Consumer Products (site does not resolve;
+Companies House entity only), Avis Israel (403).
+Hosts that did not resolve from this session: www.shounong.com, www.ibnrushd.com.sa, www.williamsautomobiles.co.uk (used williamsgroup.co.uk),
+www.taskconsumerproducts.com, www.atheo-ingenierie.com, www.autotruck.com.br. 503/403: chaowei.com.cn, jinxisteel.com, fribin.com, fragadis.com,
+ausglobal.com, cambriaautomobilesplc.com, cbinsights.com, am-online.com, accessnewswire.com.
+
+Caveats: the Car Dealer Top 100 table and the Statista FT1000 table did not render, so dealer figures and Task Consumer Products' figure rest on
+the lead's transcription (dealer entities confirmed at Companies House; Penta's revenue confirmed on its own site). Beijing Shounong's ownership
+(state, Beijing SASAC per lead) is not confirmed on a page. RelaDyne ownership (PE owner) not found. HubX valuation rests on search-result
+summaries (Invest in Türkiye, Pulse 2.0) plus HubX's own Point72 headline. Signals checked (news page read) for 21 of 44 MAIN records.

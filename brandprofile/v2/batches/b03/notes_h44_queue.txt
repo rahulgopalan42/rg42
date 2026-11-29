@@ -1,0 +1,32 @@
+h44_queue - queue researcher, 29 Nov 2026. INPUT in_h44.jsonl: 80 lines, all handled.
+Result: MAIN 49, WATCH 20, DUPS 11 (80). WebSearch used 6 of 6 (Altana, Ambience, Jaja, Assembly, Sanbo listing, BesteBit).
+
+check.py: run on every name with website, without suffix, English/trading forms (e.g. Allotera, Mon Motors, Car Supermarket, Aramis, Pacvue, Helium 10, HUMAIN, CLA, Andros).
+
+MAIN (49): Telegraph Media Group, CV Advisors, PK Valve & Engineering (Route B), Altana AI, HeliosX, Allotera Therapeutics (input "Wugen", renamed), Gresham Partners,
+Williams Jones Wealth Management, Freestone Capital Management, Coldstream Wealth Management, Jaja, Ambience, Indiana University Health (C), Hubei Communications Investment Group,
+Sichuan Energy Development Group, Shaanxi Yulin Energy Group, Henan Communications Investment Group, Jiangsu Xinchangjiang Industrial Group, FJ Sanchez Sucesores, Travelsens,
+Mercoguadiana, Neumaticos Andres, Elian Barcelona, D.M.Keith, Motor Depot (now Car Supermarket, Aramis Group), Norton Way Motors, Mon Motors (input "MM (SW) Holdings"),
+SoftIron, Evolito, Alchemab, Revving, Manhattan Loft Corporation, Capstan Medical, Persivia (C), Tortugas Neuroscience, Carson Group, Medallion (C), Assured, Assembly,
+IMMO, Polytech (C), Kenworth (C), Haifa Port Company, Getter Group (C), TechJet (C), J SPORTS (B), 3vjia.com, NextVPU, Digital Guangdong.
+
+WATCH (20): Bandel (FT1000 row not tied to Fritz Bandel), Zhejiang Satellite Holding (probably holding of listed Satellite Chemical), QSAS, Saudi Facilities Management Company,
+SITE (PIF list row only), Numbat (EUR 140M looks like asset finance), Yaba (equity split unclear), APK (acquired by LyondellBasell), Lafayette FCU, KLN Family Brands, JEGS,
+Volta Solar, IRUS Cooperative, BarberBoss, Batook Nova, BesteBit, Beriscan Pro, Be Green, BeeBu, Mancando.
+
+DUPS (11): Saudi Railway Company (IN MASTER as Saudi Arabia Railways), SIRC (DELIVERED b02 as Saudi Investment Recycling Company), Meshulam Levinstein (listed TASE: site says
+public corporation), SCAI (now part of HUMAIN, IN MASTER), CliftonLarsonAllen Wealth Advisors (CLA, IN MASTER), Renault Retail Group UK (Renault entity), McLean & Appleton
+(Holdings) (Lithia UK entity), Curevo (acquired by Lilly), RayThera (absorbed by Biogen), RCBC (listed PSE: RCB), Sanbo Brain Hospital (listed SZSE 301293).
+
+No page (written to WATCH with the lead's figure marked unverified, or MAIN where a ranking page I opened confirmed the figure but the company site would not open):
+QSAS, Saudi Facilities Management, SITE (site.sa 503, PIF page 403), JEGS (403/404), BeeBu (503), Mancando (503), Numbat (503), APK (503), Travelsens (503, MAIN on
+elEconomista), Neumaticos Andres (503 x2, MAIN on elEconomista), Norton Way Motors (503; Companies House only), Chinese provincial groups (company sites / Baidu 503 or empty;
+MAIN on the CEC Top 500 list), Indiana University Health (iuhealth.org 503; Wikipedia and indycar.com used).
+
+Caveats:
+- Beauhurst totals (SoftIron, Evolito, Manhattan Loft, Revving) and Failory totals (3vjia, NextVPU, Digital Guangdong) are database rows not confirmed elsewhere: marked unverified.
+- Car Dealer Top 100 tables did not render; dealer turnovers are the lead's figures from filed accounts.
+- Telegraph: Axel Springer purchase (Mar 2026) completion not confirmed; Jaja: going-concern doubt in 2024 accounts.
+- Altana AI is not ALTANA AG (b01); Capstan Medical is not Capstan Therapeutics; Haifa Port is not Haifa Group; IMMO is not IM Motors.
+- Kenworth is a wholly owned PACCAR subsidiary that has operated as a division since 1956: may be judged not separate.
+- Many sites returned 503 in this session (proxy or bot blocking): retry later for news pages (signals_checked "no" on those records).
