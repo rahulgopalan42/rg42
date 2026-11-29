@@ -14,7 +14,11 @@ for f in glob.glob(bd + '/h[1-9][0-9]*_queue.jsonl') + glob.glob(bd + '/watch_h[
     for d in B.read_jsonl(f):
         if isinstance(d, dict) and d.get('name'): main.add(norm(B.clean(d['name'])))
 req = []; drop = collections.Counter()
-for f in sorted(glob.glob(bd + '/dups_h[4-9][0-9]_queue.jsonl') + glob.glob(bd + '/dups_h1[0-9][0-9]_queue.jsonl')):
+again = set()                                             # names already put in a re-queue file
+for f in glob.glob(bd + '/in_h10[6-9].jsonl'):
+    for d in B.read_jsonl(f):
+        if isinstance(d, dict) and d.get('name'): again.add(norm(B.clean(d['name'])))
+for f in sorted(glob.glob(bd + '/dups_h[4-9][0-9]_queue.jsonl')):         # the files that ran during the incident; not the re-queue files
     L = [l for l in open(f, encoding='utf-8') if l.strip()]; out = []
     for l in L:
         try: d = json.loads(l)
@@ -22,7 +26,8 @@ for f in sorted(glob.glob(bd + '/dups_h[4-9][0-9]_queue.jsonl') + glob.glob(bd +
         why = ' '.join(str(v) for k, v in d.items() if k != 'name') if isinstance(d, dict) else ''
         if isinstance(d, dict) and d.get('name') and re.search(r'(?i)deliver', why) and re.search(r'(?i)\bolder\b', why):
             k = norm(B.clean(d['name'])); drop[os.path.basename(f)] += 1
-            if k not in main:
+            if k not in main and k not in again:
+                again.add(k)
                 src = inp.get(k) or inp.get(norm(B.clean(d.get('input_name') or '')))
                 req.append((d['name'], src))
             continue
