@@ -1,28 +1,53 @@
 # Continuation checkpoint: non-public prospecting
 
-## Batch 3 is IN PROGRESS (started 28 Nov 2026). Read this section first.
+## Batch 3 is IN PROGRESS (started 28 Nov 2026; stopped by the weekly usage limit 28 Nov about 09:55 UTC; resumed 29 Nov 06:25 UTC)
 
-The user's go-ahead and further instruction of 28 Nov are in `INSTRUCTION-COVERAGE-AND-PRIORITISATION.md`. Working brief:
-`brief_b03.md`. Every task is defined in `batches/b03/tasks.md`. What has been launched and finished: `batches/b03/launch_log.md`.
-What is still to launch, in order: `batches/b03/pending.txt` (take from the top; 20 background agents at once is the hard limit).
+Read first: `INSTRUCTION-COVERAGE-AND-PRIORITISATION.md` (the user's third instruction), `brief_b03.md` (working brief),
+`batches/b03/tasks.md` (every task), `batches/b03/launch_log.md` (what was launched and what each run returned, including every
+audit miss rate and every "F1 CHECK" / "FINAL CHECK" flag), `batches/b03/pending.txt` (what is still to launch, in priority order).
 
-How to launch the next task: `batches/b03/prompts/<key>.txt` holds the full prompt for every task still on `pending.txt`
-(general-purpose agent, model opus, background; the launch prompt is "Read <that file> and do exactly what it says"). Then delete
-the key's line from `pending.txt` and add a line to `launch_log.md`. The order of `pending.txt` is the priority order: the
-large-company follow-up files (`f`), sector runs (`t`), country runs (`k`), Clay country pulls, then the audits (`x01` to `x08`),
-then the deferred tail (Clay industries `clay_i13` to `i23`, queue files `r38` to `r67`).
+**Lead deliverable**: `reports/F1-New-Brands-All-Sectors.xlsx`, built by `consolidated.py <xlsx> [--hold] [--record]`. An interim
+version was sent to the user on 29 Nov (10,904 brands). It is rebuilt from every batch, so re-running it is always safe.
+`--hold` leaves out rows in a name-overlap pair the duplicate review has not decided. `--record` (final build only) writes
+`delivered/older.json`.
 
-While agents write, `snap.py` in the scratchpad commits and pushes the research files (`.jsonl`, `.txt`, `.md`, `.json` at the top
-of `batches/b03` and `discovery/clay`, `discovery/crunchbase`) every three minutes and hides them from `git status`
-(skip-worktree + `.git/info/exclude`); `touch <scratchpad>/snap.stop` ends it. Researchers' scratch folders (`scratch_<key>/`) are
-not committed: GitHub refused a push on 28 Nov because a saved web page carried that site's own map key.
+**How to launch a task**: general-purpose agent, model opus, background, prompt "KEY: <key>. Read
+/home/user/rg42/brandprofile/v2/batches/b03/prompts/<key>.txt and do exactly what it says." Then remove the key's line from
+`pending.txt` and add a line to `launch_log.md` (`<scratchpad>/nx.sh "<note>"` does both). 20 agents at once is the hard limit.
+While agents write, `<scratchpad>/snap.py` commits and pushes the research files every three minutes (top-level `.jsonl`, `.txt`,
+`.md`, `.json` in `batches/b03` and `discovery/clay`; scratch folders stay local); `touch <scratchpad>/snap.stop` ends it.
+If agents stop on a usage limit, their files are kept: resume each with a message to its agent, or relaunch from its prompt file.
 
-After the research: `queue.py b03 80 <n> <start>` for names discovered in batch 3 (write them as `in_qNN` from 68 upwards, key
-`rNN_queue`); `signals_queue.py 40 <research rows> <older rows> <start>` for a further signals wave; audits `x01` to `x08`; then
-`fuzzy.py b03`, `manual_dups.json`, `deliver.py b03 ../reports/F1-New-Non-Public-Prospects-Batch-3.xlsx`, `validate.py`, and
-`consolidated.py ../reports/F1-New-Brands-All-Sectors.xlsx --record` (the lead deliverable: every new brand, all batches plus the
-re-scored older-sheet brands). Crunchbase: a wake-up is scheduled for 1 Dec 2026 00:10 UTC; rows go to `discovery/crunchbase/*.jsonl`
-(reader already in `build.load` and `batch2.register`).
+**File types in `batches/b03`** (`<key>.jsonl` qualified, `watch_`, `dups_`, `disc_`, `notes_`):
+`rNN_queue` queue carried over from batch 2 (`in_qNN`); `fNN_queue` large companies found on rankings in batch 3 (`in_fNN`, all 25
+done); `gNN_queue` under-covered regions (`in_gNN`, `queue.py b03 80 <n> <start> g --tier0 --gap-regions`); `eNN_queue` large
+ranking names elsewhere (`in_eNN`, `queue.py b03 80 <n> <start> e --tier0`); `hNN_queue` names the audits found on no list
+(`in_hNN`, written by `<scratchpad>/auditq.py`; h01-h04 are the Hurun unicorn misses); `tNN`, `kNN`, `uNN` sector, country and
+subsidiary runs (all done); `xNN` audits; `sig_sNN` buying-signals files (s01-s28 done); `dNN` duplicate review; `z01` final checks.
+
+**Before the final build**:
+1. `fuzzy.py b03 | tail -n +2 > batches/b03/scratch_dedupe/pairs.txt` and `<scratchpad>/within.py` for new name-overlap pairs
+   (the 29 Nov review covered 1,726 pairs; only pairs added since need a decision: reviewer prompts `prompts/d0*_dedupe_*.txt`),
+   then `dedupe_apply.py b03` (writes `manual_dups.json`, `older_dups.json`, `related.json`, `dedupe_decisions.jsonl`).
+2. Apply `batches/b03/scratch_final/decisions.jsonl` (z01: REMOVE and FIX lines) and the flags in `launch_log.md`
+   (grep "F1 CHECK" and "FINAL CHECK") as entries in `manual_dups.json` (`[name, reason, "out"]`).
+3. `deliver.py b03 ../reports/F1-New-Non-Public-Prospects-Batch-3.xlsx` (only when no researcher is running: it records the
+   batch as delivered), `validate.py`, then `consolidated.py ../reports/F1-New-Brands-All-Sectors.xlsx --record`.
+4. Send the workbook with the file card (never to the user's Drive).
+
+**What the build now does on its own**: a company whose news read found its own listing is left out; a parent's or
+subsidiary's listing becomes a note; an F1 deal found in the news read removes the company (an F1 broadcast-rights holder is
+kept with a note); a row whose parent or shareholder holds a current F1 deal is kept and marked in Qualification Status.
+
+**Not done, in this order** (see `pending.txt`): the rest of the `h`, `e` and `r` queue files; `g17`-`g24`; Clay industry pulls
+`clay_i13`-`i23`. On the register with a qualifying figure and not queued at all: about 1,970 in the under-covered regions and
+about 4,200 elsewhere (most are Clay rows). Crunchbase: not run (allowance resets 1 Dec 00:00 UTC; a wake-up is scheduled for
+00:10 UTC). Known gaps: mainland China (company and reference sites refuse; 104 of 116 ACFIC groups unopened, named in
+`notes_k10_china_hk_tw.txt`), Vietnam, Egypt, Morocco, Ghana, Ethiopia, Portugal, Iceland, Ecuador-type national registries of
+smaller countries, Italian regional mid-size companies, France and UK (no unused ranking would open for an audit).
+
+Open questions put to the user, unanswered: K-OTC companies; whether an F1 Academy deal counts as an F1 partnership; whether to
+keep subsidiaries whose parent is on the master or holds an F1 deal.
 
 Scoring changed on 28 Nov (see `score.py`): unknowns score the midpoint; unresearched intent takes the average of researched companies.
 
