@@ -1,0 +1,32 @@
+h110_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h110.jsonl: 80 lines, all handled.
+Researched: MAIN 54, WATCH 9. Left out: DUPS 17.
+
+check.py run on every name with and without website, without legal suffix, and on English/Chinese/trading/parent names.
+Duplicates found only on the second pass: Companhia Zaffari (= Grupo Zaffari, IN MASTER); Wyndham Vacation Rentals (= Awaze, delivered b03);
+J Reddington (division of JRL Group, delivered b02); Başak Metal (export arm of Er-Bakır, IN MASTER); Ekom Eczacıbaşı (Eczacıbaşı, IN MASTER).
+
+DUPS by reason: already on master/delivered 4 (Zaffari, Uğuras, Atakarejo, KIMSHEALTH); not a separate company 6 (MAN Türkiye, Ekom, Başak Metal,
+ALTEN Spain, J Reddington, Vikenco = single-site SalMar plant); listed 1 (Jindal Steel = former Jindal Steel & Power); closed 3 (Jabong 2020,
+Anbang 2020, SFAM liquidated 2024); not a commercial prospect 2 (ASIPONA Manzanillo, ASIPONA Veracruz port authorities); Wyndham VR = Awaze 1.
+
+Lead figures corrected or flagged:
+- Gujarat: the Rs 86,578 crore on all five Crisil leads is the GUVNL GROUP consolidated figure. GUVNL in MAIN on revenue; GETCO, GSECL, MGVCL,
+  UGVCL in MAIN on documented state/parent backing only (no standalone figures; all Gujarat sites returned 503). Probably one prospect.
+- Nitramonia: filed 2024 turnover is RON 117.8m, not EUR 564m (2023 was RON 2.48bn) -> WATCH.
+- RSA (Norway) is a multi-brand importer (Suzuki, BYD, Maxus, Leapmotor...), not the Toyota importer as the lead said.
+- Forth Holdco = holding company of FES Group (Stirling building services), identified via Companies House and trade press.
+- SEC ADV PDFs confirm all five AUM figures (Douglass Winthrop 6,456.8m and Level Equity 6,457.2m are both correct).
+- Romanian RON figures converted at RON 0.2213 USD (EUR 1.10 / 4.97 RON per EUR): no RON rate in the brief.
+- Japan Renewable Energy: JPY 200bn converted at the brief's JPY 0.0067 = USD 1,340m; appears now to trade as ENEOS Renewable Energy (inferred from JRE-named plants).
+- Chinese ACFIC leads had wrong romanisation: list names are 上海瑶琨, 福建晟首, 新海实业 (not 鑫海), 东营市万通石化, 三水实业. Business lines and owners not found (conf low).
+
+Compliance: Fun And Sun Hotels (Fun&Sun Türkiye) has Russia as its main market by its own statement in TİM 2025 -> WATCH until ownership is confirmed non-Russian.
+
+No page / unverified (WATCH with lead marked unverified): OJO (movoto.com 403), Fast (fast.co 503, status unknown, may have closed), Peek (no funding figure),
+SQUIRE (funding not confirmed; USD 15m ARR 2024), Ageas HK life unit (AVCJ 429, FTLife host does not resolve), Bergdorf Goodman and Checkpoint Systems (Clay bracket only).
+Sites that would not open: guvnl/getco/gsecl/mgvcl/ugvcl (503), arnholdllc.com (503), getfuse.com (503), ampl.net.in (503), sinopec.com (503), wanbang.com (503),
+bjpenglong.com, jre.co.jp, ftlife.com.hk, hæhre.no (do not resolve in this session), alten.es, kimshealth.org, movoto.com (403); unquote.com and avcj.com rate-limited (429) late in the run.
+WebSearch used 6 of 6 (Forth Holdco, Umoja, Invoca, Annapurna, Finova, Awaze/Wyndham).
+
+Signals: news page read (signals_checked yes) for 19 MAIN/WATCH records; the rest no (site down or no news page).
+Not researched: none.

@@ -1,0 +1,21 @@
+h156_queue - queue researcher, 29 Nov 2026. INPUT in_h156.jsonl: 80 lines (France 16 dealer groups from Journal de l'Automobile 2025 ranking; Australia 16 ATO tax-transparency entities; Japan 16 coki prefectural rankings; US 14 + Canada 1 trade rankings; China 16 provincial private top-100 lists).
+
+RESULT: MAIN 34, WATCH 37, DUPS 9 (80 accounted for). WebSearch used 6 of 6.
+
+MAIN (34): Groupe Riester, Louyet Group (Belgium; sells McLaren/Aston Martin road cars), Groupe Deluc, Groupe Simonneau, Groupe Parascandola, Groupe Bruschet (site links to Groupe Cavallari - relationship unconfirmed), Ryuseki, ZAG ZAG, Torisen, Kanehide Group, Shin Kurushima Dockyard, Iwata Chizaki, Osakaya Shop, Prime Delica (loss-making, Seven-Eleven captive), Juhachi-Shinwa Bank (FFG subsidiary), Barrenjoey (merger into listed Magellan announced Mar 2026, implied value A$1.6bn; completion not confirmed), Flybuys (Loyalty Pacific; owner not confirmed on a page), Aqualand, Riordan Group, Spudshed (Vegie Bandits), SunPork, Campbell Property Group, Marcus Food, Clover Farms, Ahtna (2016 revenue only), Guardian Protection, Empirical Foods, Abbyland, Schuman Cheese, J.H. Routh (Daisyfield), Strauss Brands, Saskatoon Co-op, Renhe (Group) Development, Bangmang Service Outsourcing.
+Almost all are regional/domestic businesses with low F1 fit; the strongest fits are Barrenjoey, Louyet, Aqualand, Shin Kurushima, Renhe.
+
+DUPS (9): Abergeldie (Abergeldie Contractors already delivered b03); The Fourth Force = Drakes Supermarkets (IN MASTER); Sapporo Drugstore (core subsidiary of listed Satudora HD); Aeon Ryukyu (AEON group, AEON brand); Yume Mart Kumamoto (Izumi group, listed); Renesas Semiconductor Manufacturing (manufacturing subsidiary of listed Renesas); Marelli Kyushu (Marelli manufacturing plants); Inner Mongolia Tongwei High-Purity Silicon (project company of listed Tongwei); Guangdong Homa Refrigerator (subsidiary of listed Homa/TCL Smart Home 002668).
+
+WATCH (37) - no page / unverified:
+ no page: French dealers Deffeuille, Vulcain, Marty/Groupe Macard, Vincent (groupe-vincent.fr is an industrial bodybuilder, not confirmed as the ranked group), Scala, Guilmault, Hecquet, Péricaud Automobiles, Lagasse, Manuel - sites not found / 503 / DNS failure.
+ no page: Australian entities whose trading business was not identified (ABR shows no business names): Sungela Holdings, Evand, Zeuss Childcare I, Windy Studios, Get Real Foods, McNab Developments (QLD) (mcnab.com.au is a different family orchard business); Big Ben Holdings trades as The Bloomfield Group per ABR but bloomfield.com.au is parked.
+ no page: US Minuteman Security and Life Safety (minutemansecurity.com is a different Orange County firm), Foundation Food Group (domain redirects to a gambling site; not followed), Super Store Industries (DNS), Standard Electric Supply (403), Williams Sausage (503), Johanna Foods (503).
+ no page: Japan Evergreen Hirojin, Nagano Toyota (only the coki lead page opened).
+ no page: China Dianbai No.2 Construction, Xuzhou Dongfang Logistics, Haili Holding, Jiangxi Zili Environmental, Wuhuandezhilian, Guangxi Wuzhou Jinhai Stainless, Etuoke Jianyuan Coking, Shanghai Elkin (埃尔金) IT, Yangzhou Qinyou Special Metals, Shanghai Mengju (盟聚) IT, Henan Xinchang Copper (xcty.com is a betting page). Baidu Baike returned no text; Chinese sites not guessable.
+ Guangdong Yihao Pharmaceutical: possibly the operating entity of 111 Inc. (1药网); if so it belongs to a listed group and should go to DUPS.
+
+Refused / failed sites (not worked around): barrenjoey.com 403, ahtna.com 403, 18shinwabank.co.jp 403, standardelectricsupply.com 403; flybuys 502; several 503s (groupe-riester.fr, deffeuille.fr, skdy.co.jp, johannafoods.com, williams-sausage.com, saskatooncoop.ca, renhe.com, lagasse.fr, groupe-lagasse.com, groupe-guilmault.com, groupemacard.com, bigben.com.au).
+
+check.py: all 80 input names run without website; MAIN names re-run with website and English/short forms (all NEW except Drakes -> IN MASTER). check.py LISTED? confirmed for parents Fukuoka Financial Group, Magellan, Renhe Pharmacy, Tongwei, Satudora, Izumi. Federated Co-operatives is on the master; Saskatoon Co-op kept as a separate member-owned co-op (flag for review).
+Signals read (signals_checked yes) for 11 MAIN records; the rest had no news page that opened.

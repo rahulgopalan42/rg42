@@ -1,0 +1,39 @@
+h114_queue (queue mode), 29 Nov 2026. INPUT in_h114.jsonl: 80 lines. All 80 handled.
+RESULT: MAIN 46, WATCH 16, DUPS 18 (46+16+18 = 80). Every line parses as JSON; one record per input name.
+
+Sources re-read in this session (figures confirmed)
+- Brønnøysund Regnskapsregisteret / Enhetsregisteret open data (data.brreg.no): 2023-2025 accounts and staff for the 8 Norwegian leads. All lead figures match the 2025 accounts.
+- NCB Co-op 100 2024 PDF (7 US co-ops): ranks, CEO, city, revenue and assets match the leads. Kept as kind "estimated" (ranking of co-op-reported data).
+- SEC adviser roster ia110226 (8 AUM firms): discretionary and total RAUM, staff, city. Used discretionary RAUM as the fin entry.
+- TİM 2025 First 1000 Exporters PDF: confirmed the Turkish rows. The lead "134 204.385.940,99 %67,2" was a parse error. Rank 79 is PENİNSULA TOURS TURİZM, which is ALREADY DELIVERED (b03) as Peninsula Tours.
+- ACFIC 2026 private top 500 (sina) and the manufacturing top 500 (cnpp), CADA dealer top 100 and CCFA chain top 100 (cnpp): Chinese figures confirmed.
+- ABRAS 2026 ranking PDF: revenue, stores, sales area and staff for the 6 Brazilian chains. The trading name Confiança Supermercados (Jad Zogheib e Cia.) comes from the award caption.
+- topfirme.com (Romania): the leads labelled RON figures as EUR. Bricostore RON 1,551.5m, Automobile Bavaria RON 1,701.9m, Cambela RON 950.0m, Pambac RON 357.0m, Chimcomplex RON 1,495.5m. Converted at an assumed USD 0.22 per RON (the brief has no RON rate). Pambac falls to about USD 79M and moves to Route B (supported by profit).
+- ENR Top 400 2026 (Chubb PDF): Urban Atelier Group row confirmed.
+- Biznis.rs BiH 99: Belamionix KM 617.9m (2023) confirmed.
+- WebSearch: 4 of 6 used: MNG Airlines ownership and fleet; İstanbul Gıda Dış Ticaret ownership; Bamboo Hotel owner (not found); Xinlianxin listing. Facts from search summaries are marked as such.
+
+Left out (DUPS 18)
+- Already delivered or on the master: Peninsula Tours (the parse-error row), Birgi Birleşik Giyim, İGA Havalimanı, Aksa Doğal Gaz, Racafé, Bricostore Romania (Brico Dépôt Romania is an alias on the delivered Altex Romania record), Arkas Konteyner (Arkas Holding is on the master; same Arkas brand).
+- Listed: Chambal Fertilisers (check.py LISTED and SEBI LODR disclosures on its own site), Redington (BSE 532805 / NSE), Chimcomplex Borzesti (BVB, symbol CRC since 2022).
+- Not a separate company or prospect: Mobis India (Hyundai Mobis entity), Citicorp Services India (Citi entity), DLF Home Developers (DLF-branded subsidiary), Henan Xinlianxin (controlled by HKEX-listed China XLX Fertiliser 01866, which uses the same brand; from a search summary), Linglong Group (holding of SSE-listed Linglong Tyre 601966).
+- Not commercial prospects: STB Bucharest (municipal transit, in insolvency), Arte France, Australian Broadcasting Corporation (public broadcasters).
+
+Kept and marked (parent or sister already delivered or on the master; the standing rule keeps them)
+- Heidenreich (parent Cordes & Graefe / GC-Gruppe, delivered b02), MNG Airlines (sister Mapa İnşaat, delivered b03), Tosçelik (parent Tosyalı Holding; Tosyalı Demir Çelik POSSIBLE on the master), Aperture Investors (Generali; Generali Real Estate delivered b03), Aubert & Duval (Airbus and Safran, both listed; Airbus Helicopters delivered b03).
+
+Caveats for the scorer
+- Fit is low and honest for most of this queue: Nordic and US co-ops, small AUM boutiques, Chinese steel mills and dealers, Brazilian supermarkets. The credible F1 cases are Aubert & Duval (superalloys and titanium; technical-supplier story), MNG Airlines (freighter airline; DHL holds the F1 logistics deal), Voyage Hotels (premium resorts selling to European holidaymakers), Automobile Bavaria (BMW and Rolls-Royce dealer clientele), Comtrade (IT distribution and gaming software), Warren Equity and Carrhae (investor hospitality only).
+- Chinese MAIN records (3 steel mills, 3 dealers, 2 retailers) rest on official ranking pages only. No company page opened. Business is taken from the registered name, and listing status from the legal form (有限公司 cannot list). Weifang Department Store is a 股份有限公司 whose listing status was not checked. All are conf low.
+- Indian ICRA rationale PDFs need a login (refused), so ICRA figures were not re-read. Bamboo Hotel's lead (operating income Rs 7,349 crore) looks out of scale and may be misread.
+- Tosçelik and Comtrade lead figures (Fortune Türkiye 500; Biznis.rs Serbia) were not re-opened: kind estimated.
+
+No page (WATCH, lead figure kept as given)
+- İstanbul Gıda Dış Ticaret (istanbulgida.com.tr is a caterer; a search found only a Topkapı address), Yıldızdemir Çelik (DNS failure on both guessed domains), SSP Otomotiv (ssp.com.tr is a parked domain; sspotomotiv.com 503). For all three the TİM export figure is confirmed but owner and listing are not.
+- Ruiyuan Holding Group (ruiyuan.com is a different Jiangxi company), Liuqiao Group (503), Bowei Group (503; may be the holding company of a listed alloy maker).
+- Bamboo Hotel and Global Centre (Delhi), NLC Tamilnadu Power (ntpl.co.in is another business; nlcindia.in 503), NEEPCO (site shows a script only).
+- Belamionix (business not identified), Incolmotos Yamaha (site 403; ownership decides whether it is a Yamaha Motor entity).
+- State entities with no figure: ASMAR (site opened: 3 yards, Navy main client), TANDANOR (503), Ashuganj Power (503), ASABRI (banner only), August 26 Group (not tried).
+
+Sites that refused (403, final): grupocoutinho.com.br, incolmotos-yamaha.com.co. 503 or unavailable: bakehuset.no (502), bil-service.no, firsttechfed.com, bvflp.com, nicholasinvestments.com, sspotomotiv.com, bricodepot.ro, tandanor.com.ar, apscl.gov.bd, liuqiao.com, bowei.com, linglonggroup.cn, urbanateliergroup.com. snydercapital.com returned 421. Did not resolve: festval.com.br, confiancaonline.com.br, mobis.co.in, yildizdemir.com(.tr), xlx.com.cn.
+signals_checked: yes on records where a newsroom or a dated home-page news list was read (Nor Tekstil, Omega 365, LNS, NOVEC, CFE, Associated Grocers, WFEC, Voyage, MNG, Comtrade, Aubert & Duval); no elsewhere.

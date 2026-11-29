@@ -1,0 +1,30 @@
+h112_queue NOTES (queue mode, 29 Nov 2026). INPUT in_h112.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, without legal suffix and in English/trading form.
+
+RESEARCHED: MAIN 42, WATCH 21, DUPS 17 (80 total).
+MAIN by group: UK contractors 5 (Rydon, Benniman, Stepnell, A&H, Collins; Companies House PSC pages + Construction Index); US co-ops 5 + SugarCreek (NCB Co-op 100 PDF + company sites); SEC AUM managers 6 (Advisor Logistics, NPPG, Kimmeridge, CreativeOne Wealth, Pinnacle, Glenmede IM); venture 5 (Motorway, Flipdish, Gelato, Olist, RayzeBio); Norway 5 (Stendi, Nordfjord Kjott, Advania, ScaleAQ, Birger N. Haug; Bronnoysund accounts); Romania 4 (Mairon, Agricover Distribution, Expur, Smart Management Invest); Brazil 2 (Pague Menos supermarkets, Comercial Zaragoza; ABRAS 2026 PDF); Colombia 1 (C.I. Eslop; Supersociedades dataset); Morocco 1 (Credit Agricole du Maroc); state-owned 4 (ATNS, Alexkor, Albgaz, Alexandria Shipyard); China 3 (Pang Dong Lai, PetroChina Kunlun Haoke, Zhengzhou Dennis).
+
+LEFT OUT (DUPS): in master / delivered 4 (Opentrons, Tosyali Demir Celik, Tusas Motor = TEI, Kilic Deniz); not a separate company 11 (HPCL-Mittal Pipelines, IBM India, Toyota Adapazari branch, Premier Restaurants Romania = McDonald's licensee, SPAR Norge = NorgesGruppen, four DLF Cyber City asset entities, Aris Mining Segovia, Verano Energy branch = Parex); not operating 2 (Quoine/Liquid in FTX claims; True Health domain now an unrelated blog).
+
+WATCH reasons: funding not confirmed as equity (Rocket Lawyer: USD 223m 2021 was Vista Credit Partners credit; verified equity USD 43m); no figure beyond Clay bracket (Fountain, RefleXion, ProBio, FlexiLoans, Nordtech, High Rise); no page (below).
+
+NO PAGE (company site refused / unreachable; figure from a ranking or registry only, kept on WATCH):
+- Profectus Capital (site 403 twice)
+- Operaciones y Servicios de Combustibles (opescosas.com unreachable; Supersociedades row only)
+- Beril Otelcilik Turizm (no site found; TIM 2025 book confirms USD 521.5m service exports)
+- Mars Lojistik (marslogistics.com 403; TIM book confirms USD 487.1m service exports)
+- Airline Allied Services / Alliance Air (page empty), Algerie Poste (503)
+- China: Yipai Group (= 一拍集团有限公司, Fujian; lead name corrected from ACFIC rank 428), Jinpu, Anyang-linked Xinyang Steel, Chenggang Steel, Linyi Lingong, Jiangxi Zhongli (ACFIC 2026 list opened, figures confirmed), Xinyulou (CCFA), Zhejiang Guangcheng Auto (CADA). Chinese company sites refused/timed out and Baidu Baike rendered empty.
+
+FLAGS FOR REVIEW:
+- DLF Cyber City Developers (the operating company behind the four DLF entities) was not researched; ICRA report text would not open. Brand DLF.
+- Linyi Lingong Machinery Group vs LGMG (Lingong Heavy Machinery, on the master as Clay Lead): appear to be different companies; confirm.
+- IPC: check.py "IPC" matched a different delivered company (IPC E&C); Independent Pharmacy Cooperative is distinct.
+- CreativeOne Wealth: input website (pioneerwealthmgmt.com) is an unaffiliated adviser; corrected to creativeone.com.
+- Flipdish: a database lists it as acquired; not confirmed on any page.
+- Old figures: Rydon (FY to Sep-2020), Stepnell (FY to Mar-2019); venture rounds 2021-2022 (Motorway, Flipdish, Gelato, Olist).
+- Pague Menos supermarkets is NOT the listed pharmacy chain Empreendimentos Pague Menos.
+- Several MAIN records have ownership "requires verification" (Zaragoza, Eslop, Mairon, Smart Management Invest, Nordfjord Kjott, ScaleAQ, Birger N. Haug, Pinnacle, NPPG, Credit Agricole du Maroc).
+
+WebSearch used: 6 of 6 (Verano Energy, Rocket Lawyer, Gelato, RayzeBio, Flipdish, Olist). Large PDFs (ABRAS, NCB, TIM) were downloaded to scratch_h112 only to grep rows and deleted.
+Signals: news pages read where they opened (signals_checked "yes" on 24 MAIN records); most domestic B2B companies show no dated sponsorship or marketing signals.
