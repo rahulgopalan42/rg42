@@ -1,0 +1,26 @@
+"""qh.py <first h number> <number of files> [--tier1]      (venv python, -I; run from anywhere)
+Queues the next names for research after discovery runs: calls queue.py on the whole register (every stream: sweeps, Clay, earlier
+discoveries; names already in a queue file are skipped), writes in_hNN.jsonl (80 names each), a prompt for each, and puts the new
+keys at the head of batches/b03/pending.txt, alternating with the discovery tasks still waiting, ahead of the older r / g files.
+Default: names with a figure at or above a standard threshold (--tier0). --tier1: also the exceptional band and sourced names."""
+import os, re, subprocess, sys
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); bd = os.path.join(H, 'batches', 'b03')
+start, count = int(sys.argv[1]), int(sys.argv[2]); flag = '--tier1' if '--tier1' in sys.argv else '--tier0'
+r = subprocess.run([sys.executable, '-I', os.path.join(H, 'queue.py'), 'b03', '80', str(count), str(start), 'h', flag], capture_output=True, text=True)
+print('\n'.join(l[:230] for l in r.stdout.splitlines() if not l.startswith('in_h') or l.startswith(f'in_h{start:02d}'))); print(r.stderr[-600:])
+T = open(os.path.join(bd, 'prompts', 'h11_queue.txt'), encoding='utf-8').read()
+a = "companies the user asked about by name and that no research stream had found, each with the figure found on an investor or company page on the day the user asked; confirm the figure, check that each is unlisted and read its news page"
+assert a in T and 'WebSearch limit: 0 (WebFetch only)' in T
+T = T.replace(a, "companies found by the discovery sweeps, Clay searches and earlier discovery runs that nobody has researched, each with the figure and source its lead gave; confirm ownership, listing status and the figure on independent pages, and read the news page").replace('WebSearch limit: 0 (WebFetch only)', 'WebSearch limit: 6, for companies whose own pages will not open or whose figure needs a second source (WebFetch for the rest)')
+new = []
+for n in range(start, start + count):
+    if not os.path.exists(os.path.join(bd, f'in_h{n:02d}.jsonl')): break
+    k = f'h{n:02d}_queue'; open(os.path.join(bd, 'prompts', k + '.txt'), 'w', encoding='utf-8').write(T.replace('h11', f'h{n:02d}')); new.append(k)
+pp = os.path.join(bd, 'pending.txt'); pend = [l.strip() for l in open(pp) if l.strip()]
+isq = lambda x: re.match(r'^[rgeh]\d\d+_queue$', x) or x.startswith('clay_i')
+disc = [x for x in pend if not isq(x)]; rest = [x for x in pend if isq(x)]; head = []
+while new or disc:
+    if new: head.append(new.pop(0))
+    if disc: head.append(disc.pop(0))
+open(pp, 'w').write('\n'.join(head + rest) + '\n')
+print('pending now', len(head) + len(rest), '| head:', head[:8])

@@ -74,6 +74,10 @@ page. Then `<python> -I v2/disc_check.py <OUT>`. NOTES `v2/discovery/clay/notes_
 more remained, counts by funding range, counts by check status. Final report under 120 words.
 
 ## Queue researchers (keys h.., r.., g.., e..)
+A company is never dropped because its own site refuses automated requests (555 were lost that way in batch 3): use the investor's page,
+a registry, a press release or local press; if nothing opens, write it to WATCH with the lead's figure marked unverified and list it in
+NOTES under 'no page'. Your INPUT line may carry the lead's own fields (`figure`, `evidence`, `investors`, `parent`, `clay_funding_range`,
+`found_by`): they are leads to confirm, not facts.
 Work as `brief_queue.md` and `brief_b03.md` say (including point 10: read the news page), plus rules 1 to 8 above. In the record use
 the existing fields: a figure's `kind` is "reported" for verified and "estimated" for an estimate; operational indicators go in
 `alt_indicators`; say "unverified" in `exception_note` when a figure rests on a database row or one weak source. For a company that
