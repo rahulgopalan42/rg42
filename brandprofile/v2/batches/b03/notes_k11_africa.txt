@@ -1,0 +1,47 @@
+k11_africa - batch 3, MODE country, 29 Nov 2026
+Scope: South Africa, Nigeria, Egypt, Morocco, Kenya, Ghana, Ethiopia, Ivory Coast. Read k25, k26 and k05 notes first and worked on
+the names and countries they left unresearched (plus Clay discovery and Ivorian local-language rankings).
+
+COUNTS
+- MAIN 18 (Route A 5: Vumatel, Dark Fibre Africa, Groupe Carre d'Or, NIPCO, STANLIB; Route B 2: Heirs Insurance Group, Yoco;
+  Route C 11: Renaissance Africa Energy, KWV, Elizade Nigeria, Davis & Shirtliff, Teyliom Group, SIR, Chagoury Group, Airlink,
+  Union Bank of Nigeria, SIFAX Group, Ikeja Electric).
+- WATCH 15 (Spier, Habesha Breweries, Promasidor, MIDROC Ethiopia, Emzor, Lekki Port, Intelcia, Cooper Pharma, SuperSport,
+  Multimedia Group, Keroche, Mombasa Cement, Channels TV, Royal Mansour Collection, La Mamounia).
+- DISC 175 lines: NEW 157, IN MASTER 8, POSSIBLE 6, LISTED 4; researched 38, left out 34, not researched 103.
+- DUPS 34. About 230 names run through check.py (name with site, name alone, and without legal suffix for every MAIN record).
+- By country (MAIN): Nigeria 7, South Africa 6, Ivory Coast 2, Kenya 1, Senegal 1 (Teyliom, large Ivorian presence), plus
+  Airlink (SA). Egypt, Morocco, Ghana and Ethiopia: 0 MAIN; candidates there went to WATCH or DISC because their sites failed.
+
+SOURCES (names given)
+- Clay search-companies, privately held, HQ country, revenue brackets: Nigeria 200M+ (20 names, task mcp-task_0tp948noueDWSUfc2JX),
+  Egypt 500M+ (20, mcp-task_0tp948u6iGitH8pMRCU), Morocco 200M+ (20, mcp-task_0tp94srt5HisoNAAgYh). Page 1 only of each; Clay
+  revenue brackets are estimates and were never used as a qualifying figure (only Clay headcount as a secondary Route C indicator).
+- sikafinance.com "Les 10 plus grandes societes a capitaux prives ivoiriens" (5 legible names; rest is an image).
+- sikafinance.com 2025 Ivorian top 10 (paywalled; only SIR, Eni, Olam named in the headline).
+- afrik.com "les cinq plus grandes fortunes de Cote d'Ivoire et les groupes qui les portent" (SIFCA, Teyliom, NSIA, Carre d'Or,
+  Atlantic Group, Bridge Bank, Mangalis).
+- financialafrik.com on the Jeune Afrique Top 500 2026 (only the top 5 named; list itself paywalled). theafricareport.com/top500 403.
+- k25/k26 notes unresearched lists (about 70 names); own candidate list (about 90 names, no list page).
+- Company sites and en/fr Wikipedia articles for each researched name (in each record's sources).
+- WebSearch used 2 of 2 (Africa Report Top 500; Ivorian largest-company ranking in French).
+
+CURRENCY: ZAR 0.055 (brief); NGN 0.00065 and XOF 0.001677 assumed (not in the brief's table; stated in records).
+
+GAPS AND CAVEATS
+- Most targeted company sites failed (403/503/404/parked) - Mukuru, Cellulant, Quickmart, Intelcia, Cooper Pharma, Paymob, Kazyon,
+  Misr Insurance, NSIA, Karan Beef, Bavarian Auto, STANLIB site, Stanbic etc. pfo-africa.com does not resolve in this session
+  (network allowlist). Wikipedia opensearch API returned empty (rate-limited), so many titles 404'd.
+- Egypt private sector still largely unresearched (Bavarian Auto, MNT-Halan, Paymob, B.TECH, Hyde Park, Misr Insurance, Kazyon,
+  United Media Services, Rowad, AAIB, EBANK). Morocco: Intelcia and Cooper Pharma meet Route C on company text but ownership
+  unconfirmed (WATCH); RMA, Dislog, Auto Nejma, Saham Bank, Palmeraie not reached. Ghana and Ethiopia: no MAIN.
+- Ivory Coast: PFO Africa (XOF 258bn, 2020), Petro Ivoire (XOF 123bn), CIC, NSIA, Atlantic Group in DISC with figures but not
+  researched (sites failed).
+- No Ghana Club 100, Kenya Top 100, Business Day/Nairametrics or Egyptian registry ranking could be opened.
+- Verification flags: NIPCO is a 'Plc' paying per-share dividends (confirm its shares do not trade); Ikeja Electric 'Plc' likewise;
+  SIFAX's subsidiary SAHCO is listed (group itself appears private); Airlink's 25% owner Qatar Airways is an F1 partner
+  (category blocked, joint-activation angle only); Chagoury: owner background not checked; Renaissance consortium member Aradel is
+  NGX-listed; SuperSport carries F1 (likely a rights licensee, leave out).
+- signals_checked = "no" on Elizade, Davis & Shirtliff, Teyliom, SIR, Chagoury, Ikeja Electric (no dated news page found).
+- Several Route C cases rest on company self-statements (Elizade 10,000 workforce, Davis & Shirtliff 900 staff); conf set low.
+Nothing here is exhaustive.

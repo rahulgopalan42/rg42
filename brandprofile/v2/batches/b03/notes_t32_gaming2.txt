@@ -1,0 +1,56 @@
+Batch 3 - t32_gaming2 (betting and gaming second pass; video games and esports not yet covered) - independent web research, 29 Nov 2026
+
+STARTING POINT
+Read the batch 2 notes for s01_gambling and s02_videogames and listed every gambling/gaming record already written in b02 and b03
+(about 140 such records across k-, r-, t- and u- files). Candidates were filtered against those and against check.py.
+
+SOURCES USED (names given)
+- WebSearch (1 of 1 used): EGR Power 50 query returned unrelated energy lists - 0 names. egr.global Power 50 URL: 404.
+- https://en.wikipedia.org/wiki/List_of_lotteries : about 70 operators read (first 100k chars); 47 checked (Africa, Asia, CEE, LatAm, North America).
+- Researcher's own starting lists (no list page; marked in DISC): about 330 names in four check.py runs.
+- Company research pages (en/de/fr/it/es/pt/ro/sk/tr/ko/ja/zh Wikipedia and company sites): Wargaming, Florida Lottery (wiki + floridalottery.com/about),
+  Texas Lottery, Gameforge, Niantic, TSM, NRG, Sentinels, Atlantic Lottery (wiki + alc.ca), Cordish, Live! Maryland, Parx, Loteria Romana, Daito Giken,
+  Yamasa, Gaia, Japan Motorboat Racing Assn, KSPO, Dong Hang Lottery, TJK, Nesine, Bilyoner, LOTTO Niedersachsen, Sachsenlotto, Spielbanken Bayern, JOA,
+  Groupe Tranchant, Casino di Venezia, Casino de la Vallee, Casino di Sanremo, Tipos, Nike (sk), PlatinumGames, Kwalee, Evil Geniuses, Seasun, OG,
+  Caixa Loterias, Pronosticos, Loteria de Medellin, FlyQuest, Top Esports, Wazdan, Push Gaming, Lockwood, Plarium, Jacobs Entertainment, P2E,
+  Blacklist International, Hippodrome London, GKL, Saartoto, Lotto RLP, Land Brandenburg Lotto, PCSO, Spike Chunsoft, Excel Esports, Western Canada Lottery,
+  Polla Chilena, caliente.mx.
+- COULD NOT OPEN / no data: egr.global (404), betcris.com (403), playson.com (403), digitain.com (429), openbet.com (429), spribe.co (empty),
+  mozzartbet.com about (404), kspo.or.kr/eng (404), kingmakers.com (no facts), theuaelottery.ae (JS only), supabets (redirect), ctgaming.com (404),
+  nike.sk (empty). Wikipedia 404 for: Grupo Caliente (es), Betcris, Mozzart (en/sr), Plarium, China Sports/Welfare Lottery, Taiwan Lottery, Team BDS,
+  Gaimin Gladiators, BIG, KRU, Maverick Gaming, Kirolbet, STS (pl), SuperSport (hr), Chance (cs), LONASE and MDJS (fr), UAE Lottery, Marina del Sol,
+  Tap4fun and Leiting (zh), Lotto Hamburg. The Wikipedia API rate-limited this session (429) after one attempt; it was not used again.
+
+COVERAGE
+Subsectors: state lotteries (US, Canada, Germany x6, Romania, Slovakia, Brazil, Korea); casinos (France x2, Italy, Germany, US x4, UK);
+pachinko/pachislot (Japan x3); sports betting dealers (Turkey x2, Slovakia); iGaming suppliers (Wazdan, Push Gaming); racing (TJK, KSPO);
+video games (Wargaming, Gameforge, Seasun, Plarium, PlatinumGames, Kwalee, Lockwood); esports (TSM, NRG, Sentinels, OG, FlyQuest, Top Esports, Blacklist).
+Regions researched: North America, Western and Central/Eastern Europe, Turkey, Japan, Korea, China, Brazil, Philippines.
+Checked only (no usable page): Africa (BetKing, Supabets, Premier Bet, LONASE, MDJS, Kenya, Ghana, Uganda lotteries), Mexico/Central America
+(Betcris; Caliente is IN MASTER), Peru/Colombia operators, Gulf lotteries (UAE Lottery, Mahzooz, Big Ticket), India RMG (Dream11, Zupee, WinZO, A23),
+SEA lotteries (Vietlott, Sports Toto MY, Da Ma Cai, Taiwan Lottery), China lotteries, Balkan bookmakers (Mozzart, Maxbet, SuperSport, Germania).
+
+COUNTS
+- Names run through check.py: about 380 (plus aliases and websites of every written record).
+- DISC lines: 409. By check: NEW about 240, IN MASTER 63, ALREADY DELIVERED 55, POSSIBLE 19, LISTED 13, F1 PARTNER 4.
+- DUPS lines: 124 (includes Grupo Caliente, found IN MASTER as "Caliente" after research and removed; Nike.sk left out as possible master match).
+- Researched: 48. MAIN: 25 (Route A 17, Route B 3, Route C 5 - Wargaming, Spielbanken Bayern, Wazdan, Plarium, Push Gaming). WATCH: 18.
+- Left out after reading: Evil Geniuses (folded 2 Nov 2026), Pronosticos (merged into Lotenal, k06), Loteria de Medellin (below thresholds), Spike Chunsoft.
+
+DATA CAVEATS
+- Many qualifying figures are older than three years and flagged in period/outstanding: Florida Lottery FY2017-18, KSPO 2012, Yamasa FY2018,
+  JOA 2016, Tranchant late 2010s, Seasun 2016, Sachsenlotto 2014, Niedersachsen 2018, Lotto RLP 2018, Caixa Loterias 2021, P2E 2022 transaction.
+- Texas Lottery revenue is INFERRED (USD 1.9bn school transfer = 25% of revenue); governance crisis 2024-25.
+- Gaia (pachinko) is in civil rehabilitation since Oct 2023 (MAIN on revenue, distress noted).
+- Plarium's owner was not stated on the page opened; Push Gaming and Wazdan owners not stated (Route C rests on their own pages, low confidence).
+- Loteria Romana RON converted at about USD 0.22 (RON not in the fixed table).
+- check.py "LISTED?" hits for Gaia and TES are different companies.
+
+NOT RESEARCHED (strongest first)
+Betcris; Mozzart Bet; BetKing/KingMakers; Premier Bet; Supabets; LONASE; La Marocaine des Jeux; UAE Lottery (The Game LLC); Mahzooz/EWINGS; Big Ticket;
+Wynn Al Marjan; Esportes da Sorte; Pixbet; KTO; Galera.bet; China Sports Lottery; China Welfare Lottery; Taiwan Lottery; Vietlott; Sports Toto Malaysia;
+Da Ma Cai; PCSO (no figures found); Dream11; Zupee; WinZO; A23; STS (Betsson subsidiary); Chance; Doxxbet; SuperSport; Germania; Maxbet; Spor Toto;
+United Racing; Marina del Sol; Kirolbet; Coljuegos; Doradobet; Juegaenlinea; Inkabet; Te Apuesto; Bplay; Playson; Spribe; Digitain; OpenBet; JILI;
+CT Gaming; Aspers; Talarius; Luxury Leisure; Genting Casinos UK; Chickasaw Nation; Maverick Gaming; Tap4fun; Leiting; Weibo Gaming; LNG; FunPlus Phoenix;
+BIG; Team BDS; Gaimin Gladiators; KRU; Tier One Entertainment; Noblechairs; Vertagear; Wargaming peers (Gaijin - Russian-founded, compliance).
+Nothing here is exhaustive. Russian or high-compliance-risk names (Lesta, Pixonic, Melbet, Mostbet, Pin-Up, 1xBet, crypto casinos) left out.
