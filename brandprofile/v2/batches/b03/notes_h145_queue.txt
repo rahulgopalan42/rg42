@@ -1,0 +1,13 @@
+h145_queue NOTES (29 Nov 2026)
+INPUT: in_h145.jsonl, 40 lines (k25_registries_asia_a leads: Yunnan and Gansu 2026 Private Enterprise Top 100 and Zheshang 2026 Top 500, all via CNPP reproductions).
+check.py: all 40 NEW (English names, Chinese legal names, names without suffix, English short forms, Yuze with yzbdt.com).
+Figures: all three CNPP list pages opened; every revenue figure in the input matches the page. Yunnan/Gansu tables do not state the year (column "营业收入"); recorded as "latest year on 2026 list".
+
+RESULT: MAIN 34, WATCH 0, DUPS 6.
+Researched in depth (signals_checked yes): Yunnan Yuzexin Energy = Yunnan Yuze New Energy (N-type wafers, 50 GW, controlled by private Shanghai Xinronghe Industrial Group; Astronergy supplier award 2026-03); Hangzhou Youyun Technology (IDC/cloud, revenue RMB 2.13bn 2025, profit RMB 193m, founder Wang Jianping 66%, BSE IPO filed May 2026, not yet listed: re-check listing).
+DUPS (not a separate company / single project): Jingyuan Gaoneng (100% BGE 603588, confirmed in its Jan 2026 guarantee notice); Yunnan Tongwei High-Purity Silicon (Tongwei 600438); Yunnan Fuyuan Jinfei Wheel (Jinfei Kaida 002863); Gansu Suning.com Trading (regional entity, from name); Jin'anqiao Hydropower Station (single-project); Kunming Cable Group Kundiangong (unit of Kunming Electric Cable Group).
+NEW LEADS for discovery (not in input, check.py not run beyond Kunming Cable Group = NEW): Kunming Electric Cable Group 昆明电缆集团股份有限公司 (Yunnan rank 50, RMB 25.24 100m).
+
+no page (32 MAIN records rest on the ranking page only; signals_checked "no", conf low, ownership "requires verification"): every other input name. 3 of the 6 names whose ownership I could check on this list turned out to be plants of listed groups, so these 32 need a parent check before outreach; specific suspicions: Yunnan Honghe New Material (possible Hoshine Silicon unit, Hoshine site names a Yunnan base), Yunnan Kaisheng Special Metal and Yunnan Guishan Aluminium (possible plants of listed groups), Gansu Human Resources Service and Yunnan Shadian Lead (股份有限公司: confirm shares do not trade).
+Sites refused / unavailable: WebFetch returned 503 for most Chinese sites (cnstock, huaerda.com, jinfei.cn, yzbdt.com); curl with a research UA opened yzbdt.com; huaerda.com is "under construction"; ynjiahua.com showed a verification challenge (treated as refused, not retried); baike.baidu.com returns no content; provincial federation sites (Yunnan, Gansu) unreachable. Domain guessing for ~45 domains found no other company site.
+WebSearch used: 6 of 6 (Honghe/Hoshine, Jingyuan/BGE, Tongwei Yunnan, Jinfei Yunnan, Youyun, Yuze).

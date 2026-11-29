@@ -1,0 +1,24 @@
+h146_queue - queue researcher, 29 Nov 2026. INPUT in_h146.jsonl: 40 lines (Gansu and Yunnan 2026 private-enterprise top 100 rows, found by k25_registries_asia_a). All 40 handled.
+
+RESULT: MAIN 23, WATCH 5, DUPS 12 (40). Every line parses as JSON; no name twice.
+
+SOURCES RE-READ
+- https://www.cnpp.cn/focus/3575337.html : 2026 Gansu private enterprise top 100 (Gansu Federation of Industry and Commerce), revenue in 亿元. All Gansu lead figures and ranks match. Full Chinese names taken from this table.
+- https://www.cnpp.cn/focus/3572933.html : 2026 Yunnan private enterprise top 100 (Yunnan FIC), operating revenue in 万元; the page does not state the year (the lead's "2025" is not on the page). All Yunnan figures match.
+- CNPP brand pages: Binhe (cnpp.cn/pinpai/9925.html), Hongchuan (cnpp.cn/pinpai/9205.html). binhe.com opened (news list read).
+- goldwind.com/cn/about (listing in Shenzhen and Hong Kong).
+- WebSearch 6 of 6 used: Jinhui Mining listing (SSE 603132, confirmed by summary of cninfo/CSJ disclosures), Hongchuan owner, Binhe site, Kunming Sanchuan (nothing found), Xuanwei Phosphorus Electric owner (nothing found), Gansu Baohui (nothing found).
+
+MAIN (23), all Route A on revenue USD 180-270M from the official provincial ranking. Except Binhe (conf medium, news read, title sponsor of a boxing event 2024, Wuliangye trademark case), all rest on the ranking page only: business taken from the registered name, owners not named, listing judged from the legal form (有限公司 cannot list). Three are 股份有限公司 and listing/NEEQ was not checked: Yunnan Jinfenghui Oils, Yunnan Ruihe Jincheng Industrial, Dingxi High-Strength Fasteners. Gansu Xinyuan Group has no legal form in its name. All conf low, signals_checked no (except Binhe). Fit is honestly low: provincial B2B firms (aluminium, phosphorus, cable, fasteners, starch, staffing, construction, property) and two regional baijiu makers (spirits category).
+Note: an FIC private-enterprise list can include local subsidiaries of larger groups; any MAIN record whose owner turns out to be a listed group should move to DUPS.
+
+WATCH (5): Baiyin Zhongtian New Material (check.py POSSIBLE -> Zhongtian Holding Group on the master; owner unknown), Subei Huolezhadegai Beidong Mining (single mine, possible project vehicle), Lanzhou Dongjin Silicon (possible plant of a group), Xuanwei Yuanheng Metal Trading (trading pass-through), Gansu Feiyubin Metal (business not identified).
+
+DUPS (12)
+- Listed: Jinhui Mining (SSE 603132).
+- Already delivered: Kunming Xiandao New Material (Vital Materials / Vital Technologies Group, b03).
+- Plants or entities of listed groups (parent identified from the name; the parent's listing confirmed on a page only for Goldwind, and by check.py for LB Group and Yili): Jinchang Gaoneng (BGE/高能环境), two Jiayuguan Sunstone plants (索通), LB Lufeng Titanium (龙佰), Gansu Goldwind wind equipment, Tengchong and Qujing LONGi silicon (隆基), Wuwei Yili Dairy, Lanzhou JD Chaohe Trading (京东).
+- Plant of a private group: Yunnan Runyang Century PV (Runergy 润阳). LEAD: Runergy itself answers NOT FOUND ANYWHERE in found.py and is not researched; worth a queue line.
+
+NO PAGE / blocked: baike.baidu.com (script-only page, nothing readable); hongchuanjiuye.com (503); www.sunstone-cn.com and www.jinhuimining.com (did not resolve in this session); longi.com about page (404). No refusal was worked around; no browser user agent used.
+Not done: owners of the 22 ranking-only MAIN companies; news pages for them (no sites identified); listing check for the three 股份有限公司.
