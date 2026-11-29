@@ -5,7 +5,7 @@ import glob, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 import build as B, batch2 as X2
 from register import norm
-ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]      # flags (--tier0, --gap-regions) may sit anywhere
+_A = sys.argv[1:]; ARGS = [a for i, a in enumerate(_A) if not a.startswith('--') and not (i and _A[i - 1] == '--min-like')]      # flags (--tier0, --gap-regions) may sit anywhere
 batch = ARGS[0]; per = int(ARGS[1]); maxf = int(ARGS[2]); start = int(ARGS[3]) if len(ARGS) > 3 else None
 PFX = ARGS[4] if len(ARGS) > 4 else 'q'          # 'f' for follow-up files of names discovered during the batch (in_fNN.jsonl, key fNN_queue)
 TIER0 = '--tier0' in sys.argv                            # only names that already carry a figure at or above a threshold
@@ -24,8 +24,26 @@ R, raw = X2.register(D, Q, W, I, X, batch)
 bd = os.path.join(H, 'batches', batch); queued = set()
 for p in glob.glob(os.path.join(bd, 'in_[qfgeh]*.jsonl')):
     for d in B.read_jsonl(p): queued.add(norm(d['name']))
-disc = {}
-for d in D['disc']: disc.setdefault(norm(B.clean(d['name'])), d)
+disc = {}; seen_in = {}
+for d in D['disc']:
+    k0 = norm(B.clean(d['name'])); disc.setdefault(k0, d); seen_in.setdefault(k0, set()).add(d.get('_cluster'))
+SELECT = re.compile(r'^(y04|y09|y02|y08|y12|y13|x1[3-9]|y03|y05)')      # sweeps of selective lists: growth rankings, hidden champions, ARR lists, scale rankings, buyouts, test cases
+def likelihood(k, d, c):
+    """order for names that carry no qualifying figure yet (CHECKPOINT step 7): the more independent signs of scale, the earlier.
+    Found by several sweeps, named with two or more investors, buyout-owned, on a selective list, in an exceptional band,
+    state- or group-owned, large staff. It orders the queue only; it is never evidence."""
+    s = 0; n = len(seen_in.get(k, ()))
+    s += 4 if n >= 3 else 3 if n == 2 else 0
+    inv = [x for x in re.split(r'[;,/]| and ', B.clean(d.get('investors'))) if x.strip()]
+    s += 3 if len(inv) >= 2 else 0
+    own = B.clean(d.get('ownership_hint')).lower(); rh = B.clean(d.get('route_hint')).lower()
+    s += 3 if 'private equity' in own else 2 if 'state' in own else 1 if 'subsidiary' in own or 'family' in own else 0
+    s += 3 if rh.startswith('b ') else 2 if rh.startswith('c ') else 1 if rh.startswith('a ') else 0
+    s += 2 if SELECT.match(B.clean(d.get('_cluster'))) else 0
+    try: e = float(c.get('employee_count') or 0)
+    except Exception: e = 0
+    s += 3 if e >= 5000 else 2 if e >= 1000 else 0
+    return s
 THR = {'revenue': 150, 'equity_funding': 100, 'valuation': 1000, 'aum': 5000, 'ebitda': 20, 'arr': 50, 'transaction_value': 1000, 'acquisition_value': 1000}
 FUND = {'$50M - $100M': 50, '$100M - $250M': 100, '$250M+': 250}     # Clay's funding range on a result row (a lead: the researcher confirms it)
 rows = []
@@ -43,19 +61,23 @@ for k, r in R.items():
     if metric in ('sponsorship', 'parent_backing') and B.clean(d.get('figure')): size = max(size, 1)
     has_src = bool(B.clean(d.get('source'))) or bool(c)
     if usd is not None and metric in THR and usd < THR[metric] * 0.5 and not lo: continue # clearly below every band
-    rows.append((0 if size >= 1 else 1 if has_src else 2, -size, r['name'].lower(), re.sub(r'\d+', '', r['cluster'].split('_')[0]) + r['cluster'] if not r['cluster'].startswith('clay') else 'clay',
+    rows.append((0 if size >= 1 else 1 if has_src else 2, -size, -likelihood(k, d, c), r['name'].lower(), re.sub(r'\d+', '', r['cluster'].split('_')[0]) + r['cluster'] if not r['cluster'].startswith('clay') else 'clay',
                  {'name': r['name'], 'website': r['site'], 'hq_country': r['country'], 'sector': r['sector'], 'subsector': B.clean(d.get('subsector')) or B.clean(c.get('industry')),
                   'figure': B.clean(d.get('figure')) or r['figure'], 'metric': metric, 'usd_m': usd if usd else lo, 'source': B.clean(d.get('source')) or B.clean(c.get('linkedin')) or 'Clay company search',
                   'via': r['via'], 'employee_count': c.get('employee_count'), 'clay_revenue': B.clean(c.get('annual_revenue')), 'clay_funding_range': B.clean(c.get('funding_range')), 'desc': B.clean(c.get('desc'))[:300],
                   'figure_date': B.clean(d.get('figure_date')), 'evidence': B.clean(d.get('evidence')), 'ownership_hint': B.clean(d.get('ownership_hint')), 'parent': B.clean(d.get('parent')), 'investors': B.clean(d.get('investors')), 'found_by': r['cluster']}))
-rows.sort(key=lambda t: t[:3])
+rows.sort(key=lambda t: t[:4])
 if TIER0: rows = [t for t in rows if t[0] == 0]
 if TIER1: rows = [t for t in rows if t[0] <= 1]
+if '--min-like' in sys.argv:                                 # tier 1 and 2 names only above this likelihood (tier 0 always stays)
+    ML = int(sys.argv[sys.argv.index('--min-like') + 1]); rows = [t for t in rows if t[0] == 0 or -t[2] >= ML]
+from collections import Counter
+print('likelihood of the names without a qualifying figure:', sorted(Counter(-t[2] for t in rows if t[0] > 0).items()))
 print('queue size', len(rows), '| with a figure at or above a threshold', sum(1 for t in rows if t[0] == 0), '| already queued', len(queued))
 # round-robin across the discovery streams, so every sector and source moves forward together and the big country rankings do not crowd out the rest
 from collections import defaultdict, deque
 G = defaultdict(deque)
-for t in rows: G[t[3]].append(t)
+for t in rows: G[t[4]].append(t)
 print('by stream:', {k: len(v) for k, v in sorted(G.items())})
 W8 = {'clay': 3, 'cc01_europe': 2, 'cc02_world': 2}          # larger streams get more turns per round
 rows = []
@@ -66,7 +88,7 @@ while any(G.values()):
 if start is None: sys.exit(0)
 n = 0
 for i in range(maxf):
-    part = [t[4] for t in rows[i * per:(i + 1) * per]]
+    part = [t[5] for t in rows[i * per:(i + 1) * per]]
     if not part: break
     p = os.path.join(bd, f'in_{PFX}{start + i:02d}.jsonl')
     with open(p, 'w', encoding='utf-8') as f:
