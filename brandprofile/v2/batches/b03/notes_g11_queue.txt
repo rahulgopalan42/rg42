@@ -1,0 +1,50 @@
+g11_queue NOTES (batch 3, queue mode, 29 Nov 2026)
+INPUT: in_g11.jsonl, 80 lines. WebSearch used: 0 (limit 0). WebFetch plus plain curl text extraction (no pages saved). No git run.
+check.py run on every name with and without website, and on short / English / parent names (TusPark, Turk Traktor, Kipas, Atlas
+Schindler, Schindler, Smurfit, Galp Energia, Makro, Ebix, WinCommerce, Masan, Vingroup, Nutresa, Camargo Correa, Yahoo, Orbia,
+Kansai Paint, Grupo Gigante, Grupo Carso, transcosmos, Akkök, Koc Holding, ADIB, etc.).
+Regions covered: Turkey, Mexico, Brazil, Colombia, South Korea, Philippines, Malaysia, Vietnam, Taiwan, Hong Kong, Israel, Qatar,
+Saudi Arabia, Egypt, India, Japan.
+
+RESEARCHED - MAIN (24): Kipaş Kağıt (A), Süper Film (A, Sanko), UBASE (A, KRW 580bn), Finamex (A), Via.com (C, owner unclear),
+Teksan (A), Papel San Francisco (A), Hasçelik (A), Akkim (A, Akkök), Kansai Altan (A; Kansai Paint subsidiary - may be a national
+entity, verify), DoCotton (A), SierraCol Energy (A), Novaventa (A; owner possibly Grupo Nutresa - verify), Farmatodo (A),
+Coagril (A; confirm the Forbes Agro100 Coagril is the Chapada/RS coop), Mutlu Akü (A), Welsend (C; Chinese BPO group, input row
+was its Malaysian office), GIA (A), 1Aviation (C), A.Sh. Nursing (C; Natali group - check Natali is not TASE-listed), InterCement
+Brasil (A; judicial recovery, new shareholders Apr 2026), Collectron (A), ABIS / Al-Barrak (C), Omint (A).
+RESEARCHED - WATCH (9): Unique Victory Matrimonial, VirtualStaff.ph, W. Bridges Manpower, Şahinler Holding, Đại Lý Xe Tải Sài Gòn,
+ACEKNIGHT, Mueen Human Resources, AALCO (Al Ajjaj), Yieh Corp.
+signals_checked = yes for 7 MAIN records (Süper Film, Teksan, Papel San Francisco, Hasçelik, Akkim, Kansai Altan, InterCement);
+"no" for the rest (news pages missing, 404, bot-blocked, or JS-only).
+
+LEFT OUT - DUPS (21):
+ master / F1: Yahoo Hong Kong (Yahoo), Makro Supermayorista (Makro South America), Santander Corretora (F1 partner),
+   Comercial Nutre (= Comercial Nutresa, alias of master Nutresa; not confirmed on a page).
+ listed: TürkTraktör (BIST), Positivo Tecnologia (B3 POSI3), Plano & Plano (B3 Novo Mercado), Grupo Pochteca (S.A.B., BMV),
+   Grupo Minsa (BMV, 25 years listed in 2022).
+ not a separate company: Elevadores Atlas (Schindler), Galp Brazil (Galp Energia), Yara Colombia, Yara Egypt, Zoomlion Brasil,
+   ZTE Vietnam, transcosmos Korea, ADIB Egypt (ADIB brand; own EGX listing not confirmed), Welsend Global Services (same group as
+   Welsend), Batı Kipaş (same Kipaş paper business, recorded under Kipaş Kağıt).
+ not a commercial prospect: Grupo Bicentenario (Colombian state financial holding), Özel / nebuya.org (volunteer NGO; Clay error).
+
+NOT RESEARCHED (26; no usable page could be opened):
+ TusPark Hong Kong (tuspark.com.hk does not resolve; tusholdings.com 503); Cartón de Colombia (cartondecolombia.com /.com.co do not
+ resolve; smurfitkappa.com/co lists Colombia but not the name - probably Smurfit Westrock's Colombian unit, verify before use);
+ Vceram Shop (503); Vietnam Samho (vnsamho.com does not resolve); VinCommerce / WinCommerce (vincommerce.com 503, wincommerce.vn
+ does not resolve, winmart.vn no content, masangroup.com 403); Vinpearl (403 on all paths; may now be listed on HOSE - verify);
+ Hermes Infraestructura (grupohermes.com 503 / curl no answer; hermes.com.mx redirects to Hermès Paris); MGB (403; identity
+ unclear); World Cup Qatar (cupworldqatar.com does not resolve; probably not a company); Compusoluciones (503); ORF (503);
+ Energéticos Dos Águilas (redirects to sistemadosaguilas.com, 503); Distribuidora Nissan Colombia (nissan.com.co gives no
+ distributor detail); Mexichem Resinas Colombia (503; probably part of listed Orbia - verify); Grupo Restaurantero Gigante
+ (grupogigante pages do not mention it; likely the restaurant arm of BMV-listed Grupo Gigante - verify); Uludağ İçecek (503/403);
+ Taieasy International (website given is 104.com.tw job board, 403); Shyang Shin Bao (Cloudflare block); CAGECE (503; state water
+ company of Ceará - likely 'not a commercial prospect' or low fit); A to Z Services Group (503); Inmuebles Carso (host does not
+ resolve; very probably BMV-listed INCARSO - verify); OBA Hortifruti (JavaScript-only site, no text); Grupo Consupago (503);
+ Saytek Medikal (500; no other domain resolves); ABeam Consulting (403 on every abeam.com path); Abela Qatar International (403/525).
+ Several hosts that do not resolve may need allowing in the session's network settings: tuspark.com.hk, cartondecolombia.com,
+ vnsamho.com, wincommerce.vn, cupworldqatar.com, inmuebles-carso.com(.mx), hermesinfraestructura.com, oba.com.br.
+
+Caveats: most Clay revenue brackets for tiny companies (1-35 staff at USD 1-10B) are data errors and are kept only as "estimated"
+fin entries; no MAIN record relies on a Clay bracket alone. Expansión, İSO 500, Fortune 500 Türkiye, Supersociedades and Exame
+figures are kept as reported ranking figures from the input. Süper Film's 2024 BOPP line predates the Dec 2024 signal window and is
+not recorded as a signal.

@@ -1,0 +1,46 @@
+NOTES x01_audit_americas (batch 3, MODE audit), 29 Nov 2026
+Method: v2/brief_audit.md. Every name on each source run through v2/found.py (50 per call), plus alias re-checks for every NOT FOUND
+name (trading names, parents, corrected spellings). Listed companies, national entities of multinationals, single-project vehicles,
+holdings and companies below the thresholds are not counted as misses.
+
+SOURCE | Wikipedia "List of largest private non-governmental companies by revenue" https://en.wikipedia.org/wiki/List_of_largest_private_non-governmental_companies_by_revenue | listed on it: 152 | unlisted and qualifying: 148 | already known: 148 | not found anywhere: 0 | miss rate: 0%
+  Names not found: none. (Raw run gave 7 NOT FOUND; all resolved by alias: Zhejiang Geely Holding, MassMutual (listed twice on the page),
+  Farmers Insurance (delivered), Copersucar (misspelt "Copersugar"), McKinsey & Company are in the master/delivered; Tech Data (now TD Synnex)
+  and Groupe Casino are listed. Colruyt listed.) Caveat: this list had been used before in slices (b02 c02/s09/s10/s13/s19, b03 k01/k15/t46),
+  so it is not fully independent; the task named it, so it was run in full.
+SOURCE | Forbes America's Largest Private Companies, 2024 edition (275) + 2025 edition (12 extra names), https://www.forbes.com/forbesapi/org/largest-private-companies/2024/position/true.json?limit=300 and .../2025/... | listed on it: 286 | unlisted and qualifying: 285 | already known: 276 | not found anywhere: 9 | miss rate: 3%
+  Names not found: Belfor; Boler (Hendrickson); Zones; Fusion Worldwide; TMS International; Ingram Industries (Ingram Content Group); Bozzuto's; Red Chamber Group; Hearthside Food Solutions.
+  The 2026 edition had already been used in full by k12_us_canada, so the closest unused alternative was the two earlier editions.
+  Counted only on the 84 names that are in the 2024/2025 editions but not in 2026: 9 of 83 qualifying missed (11%).
+  Not counted: The InterTech Group (family holding vehicle). Resolved by alias: Transportation Insight (site: "a beon company"; Beon on
+  register), Micro Electronics (Micro Center, master), Cook Group (Cook Medical, delivered), Oxbow Carbon (master), J M Smith (Smith Drug on
+  register), Kokosing (delivered), Heico Cos (researched f24), Parts Town (on register).
+SOURCE | Globe and Mail Report on Business "Canada's 50 biggest private companies" (2015 edition, FY2014 figures; table data embedded in page) https://beta.theglobeandmail.com/report-on-business/rob-magazine/top-1000/rankings/canadas-50-biggest-private-companies/article25020836/ | listed on it: 50 | unlisted and qualifying: 19 | already known: 18 | not found anywhere: 1 | miss rate: 5%
+  Names not found: ArcelorMittal Dofasco.
+  Not counted (31: national entities, divisions or plants of multinationals, or no longer existing): Walmart, Costco, Honda, Rio Tinto Alcan,
+  McKesson, Ultramar, Ford, Chrysler, GM, IBM, Home Depot, Vale, Apple, Toyota plant, Dow, Fluor, Best Buy, Standard Life (gone), McDonald's, Hyundai,
+  Randstad, RSA, Devon, Siemens, John Deere, Lloyd's, Parmalat, 3M, ConocoPhillips, Aviva, Nestle. Qualifying 19 = Desjardins, FCL, Novelis,
+  Pattison, PCL, McCain, Home Hardware, La Coop federee/Sollio, Nova Chemicals, Agropur, Co-operators, Quebecor Media/Videotron, EllisDon, Ledcor,
+  Wawanesa, Gaz Metro/Energir, SSQ/Beneva, La Capitale/Beneva, ArcelorMittal Dofasco. The list is old (2015); a current edition did not open
+  (k12 also failed); FP500 URLs returned 404. One WebSearch used (Canada ranking): no current Canadian private ranking with a table found.
+SOURCE | Ecuador Superintendencia de Companias, Valores y Seguros, Ranking Empresarial 2025 (FY2025, registry-based), top 500 by ingreso por ventas, https://appscvsmovil.supercias.gob.ec/ranking/recursos/archivos/ranking_2025.xlsx | listed on it: 500 | unlisted and qualifying: 108 | already known: 16 | not found anywhere: 92 | miss rate: 85%
+  Names not found: TIENDAS TUTI TTDE S.A.; PETROLEOS Y SERVICIOS PYS C.A.; SOCIEDAD NACIONAL DE GALAPAGOS CA; TIENDAS INDUSTRIALES ASOCIADAS TIA S.A.; GISIS S.A.; FARMAENLACE CIA. LTDA.; ATIMASA S.A.; FARMACIAS Y COMISARIATOS DE MEDICINAS SA FARCOMED; GERARDO ORTIZ E HIJOS C LTDA; LETERAGO DEL ECUADOR S.A; PETROLEOS DE LOS RIOS PETROLRIOS C.A.; ECO-KAKAO S.A.; EMPRESA ELECTRICA QUITO S.A.; EXPALSA EXPORTADORA DE ALIMENTOS SA; INBALNOR S. A.; AGRIPAC SA; NATURISA S. A.; PRODUMAR SA; COMERCIAL KYWI SA; ECUADOR KAKAO PROCESSING PROECUAKAO S.A.; LIMBOMAR S.A.; REYBANPAC REY BANANO DEL PACIFICO C.L.; INT FOOD SERVICES CORP S.A.; EXPORTQUILSA & PRODUCTORES ASOCIADOS S.A.; QUIFATEX SA; ALIMENTSA S.A.; AEKIA S.A.; VEPAMIL S.A.; ALMACENES DE PRATI SA; DISTRIBUIDORA IMPORTADORA DIPOR S.A.; INDURAMA ECUADOR S.A.; THE TESALIA SPRINGS COMPANY S.A.; MASGAS S.A.; TECNICA Y COMERCIO DE LA PESCA C.A. TECOPESCA; DISTRIVEHIC DISTRIBUIDORA DE VEHÍCULOS S.A.S.; SALICA DEL ECUADOR S.A.; SALUDSA SISTEMA DE MEDICINA PRE-PAGADA DEL ECUADOR S.A.; AQUAGOLD S.A.; NOVOPAN DEL ECUADOR SA; ASIAUTO S.A; CORPETROLSA S.A.; AGROINDUSTRIAS ARRIBA DEL ECUADOR AGROARRIBA S.A.; HIDALGO E HIDALGO S.A.; EMPACRECI S.A.; AVICOLA SAN ISIDRO S.A. AVISID; CRESIO CIA.LTDA.; EUROFISH S.A.; CRESA-RETAIL S.A.S.; COMERCIALIZADORA DE BANANO DEL SUR COMERSUR CIA. LTDA.; CARTONES NACIONALES S.A. I CARTOPEL; CORPORACION SUPERIOR CORSUPERIOR S.A.; COPACIGULF S.A.; MEGA SANTAMARIA S.A.; IMPORTADORA TOMEBAMBA S.A.; ELECTRO GENERADORA DEL AUSTRO ELECAUSTRO S.A.; GRUPASA GRUPO PAPELERO CIA.LTDA.; NOBOA TRADING CO TCN S.A.; MARBELIZE S.A.; MODERNA ALIMENTOS S.A.; PRODUCTOS PERECIBLES Y MARISCOS PROPEMAR S.A.; MARCIMEX S.A.; MAQUINARIAS Y VEHICULOS S.A. MAVESA; IASA S.A.; PROCESADORA POSORJA PROPOSORJA S.A.; SEAFMAN SOCIEDAD ECUATORIANA DE ALIMENTOS Y FRIGORIFICOS MANTA C.A.; LACTEOS SAN ANTONIO CA; EXPOTUNA S.A.; NEGOCIOS AUTOMOTRICES NEOHYUNDAI S.A.; AUTOMOTORES Y ANEXOS S.A. (A.Y.A.S.A.); LA GANGA R.C.A. S.A.; INMOBILIARIA GUANGALA SA; VEHICENTRO S.A.; UNIÓN CEMENTERA NACIONAL, UCEM S.A.; COFIMAR S.A.; IPAC S.A; AGNAMAR S.A.; IN.CAR.PALM. INDUSTRIA CARTONERA PALMAR S.A.; COCOAEXPOR CIA.LTDA.; SOCIEDAD AGRICOLA E INDUSTRIAL SAN CARLOS S.A.; FRUTADELI S.A.; PROCESADORA Y EXPORTADORA DE CAMARON PROCAMARONEX C. LTDA.; CASABACA S.A.; SERTECPET S.A.; PAPELERA NACIONAL SA; ADMINISTRACION ESTRATEGICA DE GASOLINERAS DEL ECUADOR ADESGAE CIA.LTDA.; LIRIS S. A.; AVICOLA VITALOA S.A. AVITALSA; INDUSTRIAS ALES CA; COMPAÑIA PRODUCCION & COMERCIALIZACION EXPOCAMPO-FRUIT CIA.LTDA.; CIUDAD DEL AUTO CIAUTO CIA. LTDA.; AGZULASA CIA. LTDA.; GALAPESCA S.A.
+  How counted: 161 of the 500 have sales of USD 150m+ (Ecuador reports in USD). 53 of those were not counted: 1 apparently listed
+  (Corporacion Favorita: 19,700 shareholders on its site; Supermaxi already on register), 45 national entities of foreign multinationals
+  (27 evident from the registry name, e.g. Nestle, Cargill, Schlumberger, Toyota, GM; 18 from the known group and NOT verified this session:
+  Primax, Dinadec, Conecel, Shaya, Vitapro, UBESA, AC Bebidas, Otecel, Cerveceria Nacional, Arcador, Duragas, AJEcuador, Yanbal, Megalabs,
+  Familia Sancela, Conservas Isabel, Toni, Promarisco), 7 mines, concessions or holdings (Aurelian, EcuaCorriente, Shushufindi, Interagua,
+  Quiport, Contecon, Pupuma-Holding). Misses are counted per legal entity: several (shrimp farms, car dealers) may belong to the same
+  family group, so the number of distinct groups missed is lower than 92. Listing status of the 92 was not checked (the "MERCADO DE VALORES"
+  registry segment includes bond issuers). The other 339 of the top 500 (USD 51m-150m) are below Route A and were not counted.
+  No earlier batch used an Ecuador ranking (k06/k28 notes: Ekos, Vistazo, AmericaEconomia not opened).
+
+Research (MAIN x01_audit_americas.jsonl, 5): BELFOR, Hendrickson (Boler), Zones, Ingram Content Group, Indurama. News page read for each
+(Indurama has none: signals_checked "no"). Revenue for BELFOR (also own site), Boler, Zones and Ingram is the Forbes estimate.
+Not researched: Fusion Worldwide (bot challenge), ArcelorMittal Dofasco (403 on all ArcelorMittal sites), TMS International (ownership not
+stated; investor-relations site linked: verify no listed shares), Hearthside (site does not resolve), Bozzuto's and Red Chamber (low F1
+relevance), Sertecpet (503), De Prati (page empty), Tesalia (host does not resolve), and the other 88 Ecuador misses.
+Hosts that did not resolve in this session: www.hearthsidefoods.com, www.tesalia.com.ec.
+Not opened: AmericaEconomia 500 (HTTP 522), Revista Mercado 1000 (404), FP500 (404), Deloitte Best Managed (401/404), Canadian Business (403).
+Wikipedia search API refused (rate limit). WebSearch: 1 of 1 used.
+Files: MAIN 5, WATCH 0, DISC 523 (2 Wikipedia, 11 Forbes, 28 Canada, 482 Ecuador), DUPS 4.

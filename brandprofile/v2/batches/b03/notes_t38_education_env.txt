@@ -1,0 +1,70 @@
+Batch 3, KEY t38_education_env (MODE sector). Private education groups and environmental services outside the companies already researched.
+Worked 29 Nov 2026. Independent web research. WebSearch: 1 of 1 used (private education companies by revenue; gave no clean list, only led to the GSV 150 page).
+
+READ FIRST
+Earlier coverage checked before starting: b02 notes_s04_environment / notes_s06_education, the b03 copies of their DISC/DUPS files, and all
+b03 MAIN/WATCH/DISC files (138 names in these two sectors already written by queue and country runs, e.g. r01-r35 queues, k-runs, u-runs).
+Every candidate below was checked with check.py (name, name | website, and aliases/without legal suffix) and against all b03 files
+(scratch_t38/b3seen.py) so nothing already researched in batch 3 was repeated.
+
+SOURCES (names extracted)
+- en.wikipedia List of for-profit universities and colleges: 62 names put in DISC (non-US list plus the larger US operators).
+- ja.wikipedia Category:日本の廃棄物処理業者: 36 names in DISC (of 64 in the category; municipal and very small entities skipped).
+- ASU+GSV Summit "GSV 150" (2 pages): 170 names in DISC.
+- Analyst seed lists (names checked from sector knowledge, DISC source ""): about 150 environment and education names, regional gap lists
+  (Japan, Korea, India, Gulf, Turkey, Africa, Latin America, China). None reaches MAIN without a page opened.
+Research pages opened: company sites (brita.de/presse, royalterberggroup.com about + news, kirchhoff-group.com, kirchhoff-ecotec.de, faun.com,
+avista-oil.de, southpole.com about + news, dowa-eco.co.jp + global page, jfe-eng.co.jp/news/2026, sktes.com, kinetico.com, beah.om,
+sommet-education.com, peoplecert.org about + investor pages, cordonbleu.edu/news, newsroom.collegeboard.org, sae.edu, shsus.com,
+grupoaguasdobrasil.com.br, redambiental.com, estre.com.br, interwaste.co.za, starlinger.com) and Wikipedia articles (en: College Board,
+Full Sail, St George's, BPP, SAE, University of Law, Pearson VUE, Indah Water, Alam Flora, Multimedia University, AMA, Qatar Foundation,
+Vedantu, SK Ecoplant, Le Cordon Bleu, Glion, Guild Education, emlyon, Anthology, Platzi, Open English, Curriculum Associates, Age of Learning,
+Savvas, Crimson, Lovevery, Prodigy, Moodle; de: Brita, Faun, Avista Oil, Starlinger Gruppe, Grünbeck; nl: Terberg; ja: DOWAエコシステム,
+オリックス資源循環, 石坂産業, 河合塾, 日本教育財団, 駿台予備学校, JFEエンジニアリング; pt: Universidade Paulista, Descomplica;
+es: Red de Universidades Anáhuac, Ecovidrio, Essbio; ko: 에듀윌).
+Could not open (404/503/500/empty): Waste Today haulers list, Komptech, Lindner, Genan, Ascend Elements (503), Cirba Solutions (500),
+iwk.com.my (503), Wasteman, Innoventures, Sommet about page, PeopleCert Wikipedia, Sommet Wikipedia, Domestika, Studocu, Cuemath,
+EHL, YBM (ko), Grupo Tiradentes (pt), Estre (pt), Águas do Brasil (pt), Eyüboğlu (tr), Komptech (de), Lindner (de), DOWA/Ebara pages.
+
+COUNTS
+- DISC: 419 names. check.py: NEW 352, POSSIBLE 17, IN MASTER 17, ALREADY DELIVERED 15, LISTED? 15, F1 PARTNER 3.
+  Stage: researched 55, left out 51, not researched 313.
+- MAIN 31 (Route A 15, B 3, C 13; Education & Training 18, Environmental & Waste Services 12, Industrial Machinery 1). signals_checked yes 26.
+- WATCH 10 (Curriculum Associates, Red Ambiental, Grupo Águas do Brasil, SUS Environment, be'ah Oman, St George's, Full Sail,
+  University of Law, Sundai, Kawaijuku): scale shown but owner not confirmed or no route met.
+- DUPS 102.
+Target of 45 MAIN+WATCH not reached (41): stopped for time, with NEW candidates left (see below).
+
+MAIN: BRITA, College Board, South Pole, BPP University, SAE Institute, AVISTA OIL, FAUN Umwelttechnik, Royal Terberg Group,
+Indah Water Konsortium, Universidade Paulista (UNIP), DOWA Eco-System, Nihon Kyoiku Zaidan (Mode Gakuen/HAL), SK tes, Vedantu, Starlinger,
+Gruenbeck, Kinetico, Qatar Foundation, AMA Education System, Le Cordon Bleu, Sommet Education, PeopleCert, Ecovidrio, Guild Education,
+emlyon business school, Blackboard (Anthology), JFE Engineering, Open English, Age of Learning, Crimson Education, Lovevery.
+
+FLAGS FOR THE USER
+- Strongest Formula 1 fits: BRITA (record 2025 turnover EUR 759m, already buys Berlin Marathon rights, global ambassador campaign 2026;
+  BWT is an Alpine partner in the same category), Le Cordon Bleu and Sommet Education (hospitality), Qatar Foundation (Qatar GP; sister
+  brand Qatar Airways is an F1 partner), Open English and Crimson Education (calendar markets), SK tes and PeopleCert (B2B), JFE Engineering
+  (Petronas is a client), Ecovidrio (Spain, two races).
+- Old figures: FAUN (2020), Starlinger (FY2017/18), JFE Engineering (FY2020/21), College Board (2019), Blackboard (2018), Open English (2020),
+  Avista Oil (2022). Flagged in each record.
+- Distress/compliance: Blackboard (Chapter 11, Sept 2025), Guild (layoffs 2023-24), Vedantu (2022 losses and layoffs), South Pole (Kariba
+  REDD+ project response on its site), Age of Learning (USD 10m FTC settlement 2020), Qatar Foundation (lobbying criticism), Curriculum
+  Associates (lawsuits, WATCH).
+- check.py false matches: Guild Education vs Guild Group Holdings (Australian insurer, b02); BRITA vs Britax Römer; SK tes vs TES Co.;
+  Sundai vs Sunda International; DOWA Eco-System and JFE Engineering flagged LISTED via their listed parents (subsidiaries kept).
+- Ownership to verify: Sommet Education (Eurazeo stake), PeopleCert (owner not stated on pages), SK tes (whether SK ecoplant shares trade).
+
+COVERAGE
+Subsectors reached: water filtration/treatment (Brita, Grünbeck, Kinetico), refuse vehicles (FAUN, Terberg), recycling machinery
+(Starlinger), used-oil re-refining (Avista), climate consulting (South Pole), e-waste/ITAD (SK tes), WtE engineering (JFE, SUS), EPR schemes
+(Ecovidrio), Japanese industrial waste (DOWA), sewerage (IWK), assessment (College Board, PeopleCert), private HE (BPP, UNIP, AMA, emlyon,
+SAE), hospitality/culinary schools (Le Cordon Bleu, Sommet), Japanese vocational and cram schools, edtech (Vedantu, Guild, Open English,
+Age of Learning, Crimson, Lovevery, Blackboard).
+Regions: Europe, US, Japan, Malaysia, Philippines, Singapore/Korea (SK tes), India, Qatar, Brazil, Mexico (watch), China (watch), Oman (watch).
+NOT REACHED / GAPS: Turkey (school chains Eyüboğlu, TED, Bilfen etc. and waste firms ITC, Ortadoğu Enerji only checked), Africa (Wasteman,
+Interwaste left out, Kenyan/Nigerian recyclers only checked), Korea education (YBM, Eduwill, Etoos: no figures found), China education and
+waste privates (China Recycling Development not opened), Gulf schools (Fortes, Innoventures, Kingdom Schools only checked), Latin American
+waste (Estre, PASA, Promoambiental, Cliba: no figures). Machinery value chain partly done (Komptech, Lindner, Pellenc ST, Doppstadt pages failed).
+GSV 150: about 120 NEW names not researched (e.g. Amplify, Cambium, Carnegie Learning, Edmentum, IXL, Teaching Strategies, Study.com,
+UWorld, Superprof, Sofatutor, Utel, UOL Edtech, LingoAce, Lingokids, Novakid). 313 DISC names not researched. Nothing here is exhaustive.
+Delivered names not written to v2/delivered/ (left to the coordinator).

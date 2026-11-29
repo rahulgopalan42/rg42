@@ -1,0 +1,23 @@
+g10_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT: in_g10.jsonl, 80 lines (Mexico, Brazil, Colombia, Turkey from local rankings; Clay rows for SE Asia, Japan, HK, Egypt, Israel, Turkey, India).
+check.py run on every name with and without website, plus short / English / parent / brand forms (CPFL, Nutresa, Seibu, Vulcabras, SEW, Tchibo, Thaco, Belcorp, Mazda, Kia, Tata Motors, America Movil, Teleperformance, transcosmos, Tsebo, Alibaba, etc.).
+WebSearch: 0 used (limit 0). Many hosts returned 503 (proxy busy) or 403/ENOTFOUND repeatedly; retried sequentially where possible.
+
+RESULT: MAIN 24, WATCH 4, DUPS 33, not researched 19 (total 80).
+
+MAIN (24): Javer (delisted from BMV Apr 2025; subsidiary of Vinte), HITSS (América Movil division; parent F1 partner via Claro/Cadillac - category_conflict established), Interceramic (LISTING TO VERIFY: site reports to BMV/CNBV), Grupo Profuturo (Grupo BAL), Vibra Foods, Solví Essencis, SierraCol Energy, Compañía Nacional de Chocolates and Industria Colombiana de Café (both Grupo Nutresa subsidiaries; Nutresa is IN MASTER as Clay Leads Unconfirmed - user to confirm subsidiaries are wanted), Akkim Kimya, Nuh'un Ankara Makarnası, Koruma Klor Alkali, Resinex-BMY (37 staff, operating loss), Kula Yağ ve Emek Yem, Metal Market Dış Ticaret (44 staff trader), Dalsan Alçı, Koçak Farma, Kalde, Aspiliç (As Ofis; draft IPO prospectus published - check KAP whether now listed), TMJ (SECOM 100%, JPY 54.5bn), Tata.ev (TPEM; parent flagged F1 partner), Tessellation Group (Route C), SW International (Route C), Farmácias Nissei.
+Several Turkish records rest on the Fortune 500 Türkiye profile only (Nuhun, Resinex-BMY, Metal Market): signals_checked "no". FVÖK (operating profit) recorded in the ebitda field as the nearest metric - flagged in outstanding.
+
+WATCH (4): Seedcom, Smart Shirts, Transnational Diversified Group, Space Shuttle (Clay HQ Taiwan wrong; small Mexican transport firm).
+
+DUPS (33): in master/national entities (SEW Malaysia, SEW Vietnam, Tchibo Türkiye, THACO Industries, TSEBO Egypt, MercadoLibre Colombia [F1 partner]); listed (Fibra Prologis, Axtel, Grupo Posadas, TV Azteca, Vulcabras CE, Rotoplas, Adecoagro, CPFL Renováveis [Wikipedia shows CPRE3; delisting not confirmed], Seibu Group Japan); not separate (Unilever Andina, Apple Colombia, ICL América do Sul, ArcelorMittal Siderúrgico, Aris Mining Segovia, Grupo México Infraestructura, Mazda de Colombia, THY Destek, Tongyi Lab, TP Egypt, transcosmos Asia Philippines, Medical City South Luzon, Shapadu Trans-System); not a commercial prospect (Diconsa, SDARA, Smouha SC, Tech For Israel, Kingdom of Messiah).
+ICL, ArcelorMittal, Aris Mining and Grupo México were left out on check.py/parent identity without opening a page.
+
+NOT RESEARCHED (19; no page could be opened):
+- 503 repeatedly: Polifarma İlaç (TRY 9.5bn, ISO 500 #286 - worth a retry), TAB Gıda (believed listed on Borsa Istanbul - unverified), Cocatrel, Estrela Alimentos (estrela.com.br is the toy maker, not this), Eticos Serrano Gómez, Telkom Property.
+- 403: Incolmotos Yamaha, SPi CRM.
+- DNS not resolved: XP Energia (xpenergia.com.br), Metrokia, Bel Star (belstar.com.co; probably Belcorp's Colombian company - Belcorp IN MASTER), Tellerina, Shalom Production, Staff Connect.
+- Empty pages: Superl Holdings, Spiral (spiral.com.vn).
+- Redirect to yes.global then 403: Superlife World.
+- No website in input and only a LinkedIn source: Selection (Egypt), The Career Finder - Egypt.
+Shapadu Group (parent of Shapadu Trans-System) not researched as a group.
