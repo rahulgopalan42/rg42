@@ -147,3 +147,9 @@ Pharma & Biotech; Medical Devices & Diagnostics; Healthcare Services; Agricultur
 Environmental & Waste Services; Security Services; Staffing & HR; Marketing, Advertising & PR; Professional & Business Services;
 Education & Training; Diversified & Other.
 Put the finer label (for example "wealth management", "industrial automation", "data centres", "private aviation") in `subsector`.
+
+## Access rule (added 29 Nov 2026 20:42 UTC; it overrides anything else in this brief)
+Public pages only, with your normal declared user agent. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by
+this session's permission check is FINAL for that site: do not change the user agent to look like a browser, do not add cookies or
+headers to pass a check, do not use a private data feed or API the page calls, a cache, a mirror or a proxy to reach the same content.
+Record the site as refused in your NOTES and use a different public source. A result obtained by working around a refusal is thrown away.

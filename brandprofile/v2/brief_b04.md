@@ -82,3 +82,9 @@ Work as `brief_queue.md` and `brief_b03.md` say (including point 10: read the ne
 the existing fields: a figure's `kind` is "reported" for verified and "estimated" for an estimate; operational indicators go in
 `alt_indicators`; say "unverified" in `exception_note` when a figure rests on a database row or one weak source. For a company that
 qualifies on funding, list the rounds or name the page that states the total, and give the date of the last round.
+
+## Access rule (added 29 Nov 2026 20:42 UTC; it overrides anything else in this brief)
+Public pages only, with your normal declared user agent. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by
+this session's permission check is FINAL for that site: do not change the user agent to look like a browser, do not add cookies or
+headers to pass a check, do not use a private data feed or API the page calls, a cache, a mirror or a proxy to reach the same content.
+Record the site as refused in your NOTES and use a different public source. A result obtained by working around a refusal is thrown away.
