@@ -1,0 +1,31 @@
+h121_queue NOTES (queue mode, 29 Nov 2026). INPUT in_h121.jsonl: 69 lines, all handled.
+check.py run on every name with and without website, without legal suffix and in short/English/trading form (Borusan Cat, Leonisa, CONUAR, CAMMESA, Sport e Salute, Rede Zeferino, Grupo GTOP etc.).
+
+RESULT: MAIN 24, WATCH 27, DUPS 18 (69 total).
+
+MAIN (24):
+- US SEC-registered advisers, Route A AUM (SEC Form ADV roster of 2 Nov 2026 + firm site): 71 West Capital Partners, Crescent Grove Advisors, Sierra Investment Partners (site: USD 5.4bn at 30 Sep 2026), Stacey Braun Associates (site says "over USD 4.5bn": marginal), MJ Retirement (= ProCourse Fiduciary Advisors, subsidiary of The MJ Companies), Integrum Holdings, Disciplined Growth Investors, Lime Rock (site: USD 10.4bn commitments since 1998), Calamos Wealth Management (subsidiary of Calamos Investments; parent is the real prospect), Vestal Point Capital, Polaris Capital Management.
+- Romania, Route A revenue from filed accounts (topfirme.com): Sermedic (16 staff, no site), Bog'art, Vel Pitar (Grupo Bimbo, listed parent), Simba Invest, Fabrica de Lapte Brasov, Pehart Tec Grup; Complexul Energetic Oltenia (state, RON 3.47bn 2025, net loss RON 1.1bn; Capital.ro).
+- Serbia: Farmalogist (Biznis.rs table, RSD 22.0bn 2024).
+- Brazil, ABRAS 2026 PDF rows confirmed (revenue, stores, staff): Gtop (Rede TOP / Preceiro), Rede Zeferino, Super Luna, Hiperideal.
+- Turkey: Borusan Makina (Borusan Cat).
+
+LEFT OUT (DUPS 18): already delivered 3 (Troy Kiymetli, Borcelik, Leonisa); listed 4 (Baskent Dogalgaz on KAP BIST list; Baidaly HKEX 6909; Goodbaby brand = Goodbaby International HKEX 1086; Cocoa Processing Co. GSE); not a separate company 5 (Augsburg = Swiss Automotive Group, already delivered b02; Avicarvil = Carmistin Holding; Donalam = Gruppo Beltrame plant; Schlumberger Surenco = SLB; Lafrancol = Abbott); vehicles 2 (Autopista Magdalena Medio concession SPV; AV Investments Two Colombia holding); not a commercial prospect 4 (Coega, CAMMESA, Consap, Coni Servizi = Sport e Salute).
+
+WATCH reasons:
+- no qualifying figure: Gradinariu (2024 turnover RON 244m; the RON 825m year was 2023 only), CILAS (225 staff; MBDA/Safran), CTN Tunisia, CESL India.
+- NO PAGE (figure from ranking/registry only; company site refused or not found): Palestra Capital (palestracap.com 503), Trnava Promet (domains do not resolve), A. Laumayer coffee exporter (laumayer.com is a related-name electrical distributor), Agrogreenland (503/DNS; revenue jump 0.07tn -> 0.81tn COP unexplained), Ozbag Kuyumculuk (site shows only a loader), CONUAR (DNS failure twice), COMESA (DNS).
+- China 16 (figures confirmed on the CNPP reproductions of ACFIC 2026, CADA 2026, Zheshang 2026 and CCFA 2026; no company page opened): Jindi United, Jindao, Jiangsu Feixiang, Nanjing Jinbo (= 南京金箔, gold foil), Jiangsu Feida, Linzhou Fengbao, Baoding Xuanyu Junpeng, Shandong Shangneng, Qingdao Kangda (site 503), Shanxi Dachang, Hunan Kouweiwang (domain parked), Jinyangguang, Ruili (site 503), Xiya Hemei, Lanxin (page name 兰鑫钢铁), Hebei Sanhang.
+
+FLAGS FOR REVIEW:
+- Borusan Makina: check.py POSSIBLE "Borusan Holding [master: Left Out]". Kept and marked as a subsidiary whose parent is on the master (standing rule); the user may treat the Left Out tab as an exclusion. Its Fortune Turkiye row did not render (top 10 only): figure is the lead's (marked unverified).
+- Sierra Investment Partners (POSSIBLE "Sierra") and Vestal Point (POSSIBLE "Showroom (Vesta)") judged different companies.
+- New candidates for a later run (NEW on check.py): Carmistin Holding (Romania, 60+ companies), Gruppo Beltrame (Italy, steel), Calamos Investments (parent).
+- MBDA (CILAS owner) and Allworth Financial (Integrum portfolio) were already delivered in batch 3.
+- Brazil ABRAS column order (stores, check-outs, area, staff) read from the table layout; header line not extracted.
+- Ownership "requires verification" on most Romanian, Brazilian and US adviser records: no page named the owner.
+
+Refused / failed sites (not worked around): goodbaby.com 403; bogart.ro, palestracap.com, agrogreenland.com, ceoltenia.ro, swissautomotivegroup.com, baskentdogalgaz.com.tr, ruili.com, kangdagroup.com 503; fabricadelapte.ro 500; DNS failures sermedic.ro, trnavapromet.rs/.com, zeferino.com.br, comesa.com.mx, conuar.com.ar, laumayercafe.com; jinbo.com redirects to an unrelated port-30000 site (not followed); kouweiwang.com parked.
+WebSearch used: 3 of 6 (Lafrancol ownership; Baidaly listing; CE Oltenia turnover).
+Large files (ABRAS PDF, KAP list) were downloaded to scratch_h121 only to grep rows and deleted.
+Signals: news sections read where they opened (signals_checked "yes" on 7 MAIN records); dated signals found only for Rede Zeferino (2025 Pratko launch, 2026 Campinas store), Borusan group (Oct 2026), Integrum portfolio (Apr 2026).
