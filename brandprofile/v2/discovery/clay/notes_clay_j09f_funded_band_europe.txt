@@ -1,0 +1,89 @@
+Clay discovery stream, batch 3, KEY clay_j09f_funded_band_europe (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Read first: task lines of clay_j09a / clay_j09f, notes_clay_j09a, notes_clay_j09d, notes_clay_j07. clay_j07 read Germany,
+France, NL+Nordics, ES+IT+CH at 501-5,000 staff with NO revenue bracket (p0 each); this run uses 201-1,000 staff and the low
+revenue brackets, so it does not repeat j07's pages (only 3 domain overlaps with any earlier Clay OUT file, marked "also_in").
+Saver: v2/batches/b03/scratch_cla/j09f_save.py (dedupes inside this file). Non-European leaks returned by the HQ filter were
+NOT saved: GeoVictoria (Chile), LEVTY (Brazil), 10up (US), Hoxton Wealth (UAE), OPO (no country), Digital Workspace Business
+Channel (Indonesia/VMware), RETECH LATAM (Colombia), International Service Center (US), NFX Capital / NordFX (Vanuatu).
+OUT: v2/discovery/clay/clay_j09f_funded_band_europe.jsonl (184 rows). Pages read: 10 (the cap).
+
+Base filter (task line, as clay_j09a): company_type in ("Privately Held","Partnership","Self Owned"), company_size in
+("201-500","501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+industry in the 8 j09a industries (Software Development; Technology, Information and Internet; IT Services and IT Consulting;
+Computer and Network Security; Financial Services; Biotechnology Research; Medical Equipment Manufacturing; Semiconductor
+Manufacturing) all together (as the task asks), locations.any(country_name ... and is_headquarters = true).
+
+Query : pages read : rows saved : more remained?
+Q1 Germany : 2 (p0-p1) : 40 : YES - UNFINISHED
+Q2 France : 1 : 19 : YES - UNFINISHED
+Q3 Netherlands + Belgium : 1 : 20 : YES - UNFINISHED
+Q4 Sweden + Denmark + Norway + Finland : 1 : 20 : YES - UNFINISHED
+Q5 Switzerland + Austria : 1 : 17 : YES - UNFINISHED
+Q6 Spain + Italy + Portugal : 1 : 20 : YES - UNFINISHED
+Q7 Poland + Estonia : 1 : 20 : YES - UNFINISHED
+Q8 (extension, selective) all 15 countries, annual_revenue in ("5M-10M","10M-25M") ONLY (the Atera brackets; Q1-Q7 pages
+   held almost only "25M-75M" rows because Clay returns the largest bracket first) : 2 (p0-p1) : 28 (5 more were repeats) :
+   YES - but p1 was already near-empty pages (1-30 staff, chamber-of-commerce clubs, career pages). The 5M-25M part of this
+   band in Europe is SMALL and low-yield; p0 held the useful rows (CluedIn, Biorce, Paraty Tech, ACTICO, MyTower, Valeuriad).
+
+Left for a follow-up run (exact parts; every country group is unfinished at the 25M-75M bracket):
+- Q1 Germany pages 2+ (better: split Software Development / Tech-Internet vs IT Services vs Financial Services + Biotech +
+  Medical + Semiconductors; and 201-500 vs 501-1,000).
+- Q2 France, Q3 NL+BE, Q4 Nordics, Q5 CH+AT, Q6 ES+IT+PT, Q7 PL+EE: pages 1+ each. Split each by country first (Q4 into SE, DK,
+  NO, FI; Q6 into ES, IT, PT), then by industry. Medical Equipment, Biotechnology and Semiconductors barely appeared on p0
+  (iVascular, Biocartis, Spineart, Biorce only): run those three industries alone for all 15 countries - most likely to hold
+  funded rows on unread pages.
+- Q8 pages 2+ (low value; not recommended).
+- Extensions not attempted (as j09a Q7/Q8): year_founded IS NULL; annual_revenue IS NULL; company_size "51-200" and
+  "1,001-5,000" in the same brackets; revenue "75M-200M" at 201-1,000 staff.
+
+Counts by funding_range (all 184 rows): Funding unknown 128; $250M+ 5; $100M-$250M 8; $50M-$100M 11; $25M-$50M 11;
+$10M-$25M 9; $5M-$10M 4; $1M-$5M 6; Under $1M 2.
+By part: Q1 DE: unknown 25; $250M+ 4; $100M-$250M 1; $50M-$100M 1; $25M-$50M 6; $10M-$25M 3
+Q2 FR: unknown 13; $50M-$100M 1; $25M-$50M 1; $10M-$25M 3; $1M-$5M 1
+Q3 NL+BE: unknown 11; $100M-$250M 1; $50M-$100M 2; $25M-$50M 1; $10M-$25M 1; $5M-$10M 2; $1M-$5M 1; Under $1M 1
+Q4 Nordics: unknown 11; $250M+ 1; $100M-$250M 3; $50M-$100M 3; $10M-$25M 1; $1M-$5M 1
+Q5 CH+AT: unknown 10; $100M-$250M 1; $50M-$100M 3; $25M-$50M 1; $5M-$10M 1; $1M-$5M 1
+Q6 ES+IT+PT: unknown 16; $100M-$250M 2; $50M-$100M 1; $25M-$50M 1
+Q7 PL+EE: unknown 19; $25M-$50M 1
+Q8 low brackets: unknown 23; $10M-$25M 1; $5M-$10M 1; $1M-$5M 2; Under $1M 1
+NEW rows (159): unknown 114; $250M+ 1; $100M-$250M 4; $50M-$100M 10; $25M-$50M 10; $10M-$25M 8; $5M-$10M 4; $1M-$5M 6; Under $1M 2.
+
+Counts by check status (disc_check.py): NEW 159, ALREADY DELIVERED 9, IN MASTER 7, POSSIBLE 8, LISTED 1 (total 184).
+By part: Q1 NEW 32 / MASTER 4 / DELIVERED 2 / LISTED 1 / POSSIBLE 1; Q2 NEW 16 / MASTER 2 / DELIVERED 1; Q3 NEW 18 / DELIVERED 2;
+Q4 NEW 14 / DELIVERED 2 / POSSIBLE 3 / MASTER 1; Q5 NEW 16 / POSSIBLE 1; Q6 NEW 16 / POSSIBLE 2 / DELIVERED 2; Q7 NEW 20;
+Q8 NEW 27 / POSSIBLE 1.
+IN MASTER: Aleph Alpha, IONITY, Grover, Vay, Pasqal, Data4, Verda. ALREADY DELIVERED: OneFootball, KINEXON, Free2move, DataSnipper,
+nLighten, Mentimeter (b02), Green Mountain, Wallapop, Multivision Consulting.
+LISTED: The Delta (Berlin venture studio thedelta.io) - matched a listed name; my reading: a different company, review.
+POSSIBLE, my reading (decide in the duplicate review): moovel Group vs Moove - different (moovel = REACH NOW, Daimler/BMW
+mobility page, 13 staff); Forte (fortedigital.com, Oslo consultancy) vs Forter / Forte Labs / Fortenova - different; Simply.TV vs
+Simply (JoyTunes) - different; Miles AS (miles.no consultancy) vs Miles & More / Miles Mobility - different; Frontify vs Front -
+different; Affinity (affinity.pt, Lisbon IT consultancy) vs Affinity Education / Affinity Equity - different; KWAN vs Kymco -
+different; Santander Consumer Bank AS - a Banco Santander unit (Santander is a current F1 partner): NOT a prospect.
+
+NEW rows with a Clay funding range of $50M+ (leads only; confirm equity totals on an independent page):
+Hostaway ($250M+), Gelato ($100M-$250M), Ardoq ($100M-$250M), Spineart ($100M-$250M), Civitatis ($100M-$250M), Funnel, Attensi,
+Xeneta, Channable, Tiqets, PlayPlay, Prewave, PlanRadar, Jet HR (all $50M-$100M), Bonial Germany ($50M-$100M, but "part of Axel
+Springer SE" - subsidiary of a private group).
+Scale stated in the companies' own Clay text (NEW; leads): LittleBig Connection "EUR 500 million in business volume" in 2025
+(GMV, not revenue; part of Mantu, "EUR 1 billion in annual revenue", financially independent - check Mantu on the master);
+Paybis "over $2B in annual volume" (volume, not revenue); Confirma Software "+600 colleagues", 29 companies (Nordic
+buy-and-build); SPRIBE (Aviator game) "77 million active players"; pawaTech (betPawa platform, 16 African countries); Xelya
+"+30 millions d'euros" revenue 2025; Cloud Temple "2017 turnover EUR 38M"; BLP (Goldman Sachs Alternatives minority investor);
+Revizto (backed by Summit Partners); Tellent ("PE-backed"); nLighten (I Squared Capital; delivered); Tiime (100% management-owned).
+Not prospects as they stand (from their own descriptions): Tradebyte (subsidiary of Zalando SE - listed), Bonial (Axel Springer),
+Renault Digital (100% Renault Group - listed), Free2move (Stellantis - listed; delivered anyway), Safran.AI (Safran - listed),
+Visian (Neurones group, Euronext Paris), Fabrity (listed on WSE: FAB), Nebius Academy Latam (Nebius Group, Nasdaq), Experis
+Italia (ManpowerGroup), ALTEN Delivery Centre Spain and ALCYS (ALTEN group, listed), Fluido (Infosys), Mobiquity (Hexaware),
+ITMAGINATION (now Virtusa), Yuki (Visma Group), momondo (KAYAK / Booking Holdings), OWT (Swisscom), devicenow (CHG-MERIDIAN),
+apsolut (All for One Group), Searchmetrics (Conductor), Semine (now Rydoo, Eurazeo), felyx (Cooltra group), Facelift (Entirely /
+DuMont), GO Concept (fortil group), R&D Viessmann (Carrier), UCAMBIO (Unicambio), Hellowork recruteur (a recruiter page of
+Hellowork group), Plattform Industrie 4.0 (a government-backed network), Club Tech 4.0 Massa-Carrara (chamber-of-commerce club),
+CYCOM Hacking Conference (an event), Santander Consumer Bank AS (Banco Santander).
+Size bands are not reliable: many 201-1,000 rows show 1-60 staff in employee_count (Hexad 52, NAXCON 61, BaryTech 40,
+Microdrones 45, Vimcar 40, moovel 13, Source Bridge 3, Digit4u 3, ir2M 1, EUQuality 2, Infolet 39, speedapp 60, Efirst Asia 34,
+CluedIn 34, Clarex 17, Kern AI 10): treat as unverified.
+Revenue-bracket note: as in j09a, Clay's revenue bracket under-states venture-backed firms (Hostaway, Gelato, Ardoq, Civitatis
+and Spineart all sit at "25M-75M").

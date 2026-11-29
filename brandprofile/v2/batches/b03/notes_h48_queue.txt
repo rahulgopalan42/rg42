@@ -1,0 +1,56 @@
+h48_queue notes (29 Nov 2026). INPUT in_h48.jsonl: 80 lines, all handled.
+MAIN 48 / WATCH 13 / DUPS 19. WebSearch used 6 of 6.
+
+check.py: every name run with website (where given) and without, plus legal-suffix-free, English, trading and parent names.
+Hits that decided an outcome: Snow Software -> Flexera (ALREADY DELIVERED b03); Options = Options Technology (ALREADY DELIVERED b03);
+Megasider -> Megasa (b02); Prodalca -> DISA (b02); Eobuwie -> Modivo (delivered, older); SolarSpace (delivered, older, found only
+without website); TRIA -> HealthPartners (b03); The Bend -> Peregrine Corporation (b02).
+Kept and marked (parent on master or delivered): Tire Rack (Discount Tire, IN MASTER), Evelop Airlines / Iberojet (Barceló Group, IN MASTER),
+Badgley Phelps (Focus Financial Partners, IN MASTER).
+
+RESEARCHED - MAIN (48)
+- UK car dealers (Car Dealer Magazine Top 100 lead; turnover confirmed in per-dealer Car Dealer articles from filed accounts):
+  Cathedral Motor Company (= Arbury Motor Group holding), City West Country, Howard Garages Group, Waylands Automotive, Parkway Derby,
+  Vines, Marriott Motor Group, John Grose Group. Cars 2 and Thurlow Nunn: turnover only from the Top 100 lead (list table did not render;
+  marked unverified); ownership from Companies House PSC pages (Cars 2: employee ownership trust since Jan 2025; Thurlow Nunn: George
+  Thurlow And Sons (Holdings); John Grose: Grose Holdings since Dec 2025).
+- Spain (elEconomista ranking page 8 confirmed every sales figure): Domingo Alonso, Fabricacion De Medallas Chaves (bullion trader,
+  low fit), Embutidos Rodriguez, Evelop Airlines (Iberojet), Profand Zaragoza (likely one prospect with Grupo Profand; profand.com 403),
+  Sigla (Grupo Vips, subsidiary of BMV-listed Alsea), Mediterranea De Catering (Mediterránea Group, acquired by listed Sodexo Mar 2026).
+- US RIAs (Waverly 2025 survey lead): AUM confirmed on own site for Simon Quick (USD 11.9B AUA), Composition Wealth (USD 13B),
+  Zhang Financial (USD 9B+ RAUM), Bailard (USD 8.4B), Axxcess (USD 14.4B platform assets). Callan Family Office, Gradient Investments,
+  Procyon Partners, Badgley Phelps: AUM only from the survey (unverified on a second page).
+- China (CEC 2025 Top 500 / ACFIC 2025 Private Top 500 pages confirmed every revenue figure): Ningbo Development Investment, Gansu
+  Construction Investment, Fujian Energy and Petrochemical, Orient International (Shanghai SASAC, zh.wikipedia), Anhui Transportation
+  Holding, China United Property Insurance Group (controlled 51.7% by China Orient Asset Management, zh.wikipedia), Nantong Sijian,
+  Fujian Jinlun High Fiber (unlisted per cnpp.cn registry summary), Shanxi Jincheng Iron and Steel. Owners of five of them "requires
+  verification": Baidu Baike would not render and the official sites were not found. Listing reasoning: their legal form (limited
+  liability company) cannot have exchange-traded shares.
+- Funding (funding.tech.eu / Beauhurst leads): eSmart Systems (4 rounds listed, last Oct 2024), H2 Mobility (JV, EUR 110M 2022 from its
+  industrial shareholders), CityBee (parent Modus Group backing), Perenna, Abingdon Software Group, AALTO (Airbus link), Displaydata (now
+  owned by Ithina), Norge Mineraler, Kaluza, Enterprise Therapeutics (Beauhurst totals; rounds not opened).
+- Other: Tire Rack (sponsorship route: SCCA title since 1995, Penske IndyCar, Laguna Seca naming, IMSA race title), Sirva (Route C:
+  3,700+ staff, 190+ countries), Cité Marine (Nissui subsidiary; EUR 302m 2020 turnover from a Dec 2021 permit file; recent figure open).
+
+WATCH (13): RIFT (EUR 114M includes an EU Innovation Fund amount and a construction loan; equity share not stated), Sight Diagnostics
+(two Series C rows a month apart may be one round; pivot), KraftPal Technologies (EUR 109M from one database row), ClonBio Green Gas
+(ISIF loan = debt).
+No page (written to WATCH with the lead's sponsorship marked unverified): Super Grip, Velorex, CDT (cdt.pt is an unrelated window maker),
+Centro Médico La Salud, Centro Reciclagem da Amadora, Cichy Manutention (503/403), Construções Carlos Pinho, Consórcio Tradição (403),
+CopyBet (all pages 403; deal facts from a search summary only).
+
+LEFT OUT - DUPS (19)
+- listed: UK Oil & Gas PLC (LSE AIM: UKOG), UpGarage (TSE 7134).
+- not a separate company / merged: Friday (Allianz Direct), Snow Software (Flexera), Megasider Zaragoza (Megasa plant), Prodalca España
+  (DISA), TRIA Orthopaedics (HealthPartners), The Bend Motorsport Park (Peregrine), Eobuwie.pl (Modivo / CCC group).
+- duplicates of delivered names: Options (Options Technology), SolarSpace.
+- not a commercial prospect: University of Kansas Health System, UCLA Health, UT Southwestern Medical Center, Children's Health,
+  Clínica Universidad de Navarra, UKYO (racing team name), Beijing Financial Street Capital Operation Group (state capital operating
+  platform holding listed Financial Street Holding and Huayuan Holding).
+- closed (not confirmed): Kodit.io (domain now redirects to an unrelated betting site; dormant since 2020).
+
+Not researched: none.
+Signals: news pages read where they existed (signals_checked yes for 26 records); many Spanish, Chinese and Beauhurst companies have no
+reachable news page (signals_checked no).
+Hosts that did not resolve in this session: cathedral-motor.co.uk, megasa.com content empty, medallaschaves.com, citemarine.com/.fr,
+upgarage.co.jp.

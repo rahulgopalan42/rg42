@@ -1,0 +1,61 @@
+h47_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h47.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 60 (Route A 57, Route B 1, Route C 2), WATCH 13, DUPS 7. Every line parses as JSON; each input name appears once.
+signals_checked "yes" on 20 MAIN records (news page or dated homepage news read); "no" on the rest (no news page found or the site would not open).
+check.py run on every name with and without website, without legal suffix and under trading / former / parent names (e.g. Chorley Group, Brindley Group,
+Hedin Automotive, Dext, MarketFinance, Sequoia Consulting Group, NH Hotels / MHEA, Jiugang / JISCO, Focus Financial, H.I.G., Kraken Robotics, BJC Health).
+WebSearch used 3 of 6 (Minor Hotels delisting, DNA Payments / Alchemy, CURO / Speedy Cash), plus one Chinese-language search on Jiugang ownership (4 in total).
+No git run. Scratch files were kept in the session scratchpad (not in v2/) and the downloaded PDFs were deleted.
+
+LEFT OUT (DUPS 7)
+- Stephen James (Automotive): Hedin Automotive Ltd owns it via Stephen James Alliance (Companies House PSC); site redirects to hedinautomotive.co.uk;
+  Hedin Mobility Group delivered b02.
+- Fred Olsen (SA, Tenerife): the Fred. Olsen Express ferry company, delivered b03.
+- Medgaz: single-project vehicle (one Algeria-Spain gas pipeline JV).
+- Blue Prism: part of listed SS&C; SS&C Blue Prism is on the master.
+- EyeBiotech: acquired by listed Merck & Co. (eyebiotech.com redirects to merck.com).
+- Saint Luke's Health System: West Region of BJC Health since 1 Jan 2024; research BJC Health instead.
+- Cassino.Bet: cassino.bet.br redirects to Brazil's government block page for unauthorised betting sites (judgement: unlicensed).
+
+STRONG NEW EVIDENCE
+- 10 US RIAs: SEC Form ADV (reports.adviserinfo.sec.gov) gives regulatory AUM, staff and owners. All have USD 7-10bn DISCRETIONARY
+  AUM (FA magazine discretionary YE2024 figures are also 5.1-7.8bn), so the AUM route holds on discretionary assets alone.
+  Owners from Schedule A/B: Crestwood = Focus Financial (CD&R) partner firm (Focus on master, CD&R delivered b01: kept and marked);
+  HBKS = H.I.G. Capital entered 10/2026 (H.I.G. delivered b03: kept and marked); Perigon = CWC Prism Investor 25-50% since 04/2024;
+  Robertson Stephens = Long Arc Capital; Plancorp = Tria Asset Holdings 10-25%; F.L.Putnam = Putnam family trusts; Shuster = founder 75%+;
+  Ingalls & Snyder re-registered as Ingalls Investment Management (I&S Group parent, 2026).
+- 9 UK dealer groups: owners from Companies House PSC pages (all private: Barrett, Turner, Fish, Petch, Tailor, Brown; Hartwell PLC is
+  a private company owned 75%+ by Hartwell Holdings / Oakhill Group, not listed). Cotswold Motor Group got a new holding company
+  "Cotswold Motor Group 2026 Limited" (possible ownership change, recorded as an inferred signal).
+- Minor Hotels Europe & Americas (ex-NH Hotel Group) was delisted on 25 Sep 2025 (hosteltur); H1 2025 revenue EUR 1.2bn. Subsidiary of listed Minor International.
+- Industrias Cárnicas Tello acquired Moreno Plaza (Nov 2026), group turnover EUR 465M.
+
+CORRECTIONS TO LEADS
+- RYCO Filters: input website ryco.com.au is Ryco Hydraulics (Manuli Ryco), a different company; used rycofilters.com.au. Owner not stated.
+- Unavets: tech.eu's EUR 116M is from Ares Management Credit funds = debt; qualified on Route C (175+ practices, 1,500 staff).
+- MarketInvoice (MarketFinance): EUR 124M total is mostly credit lines; equity about EUR 32M -> WATCH; site says it is "being rebuilt".
+- DRUID: tech.eu shows two Series C rows (EUR 46M + EUR 26M) vs one announced USD 31M Series C; put on Route B on the conservative sum.
+- DNA Payments: GBP 100M Alchemy Partners "private equity deal" (2021); equity/debt split not published (marked in exception_note).
+- Sequoia (sequoia.com) is Sequoia Consulting Group (benefits/PEO), NOT Sequoia Capital.
+- seven x seven is a resort hotel brand of FHG hotels (not luxury goods): sector set to Travel, Hotels & Leisure.
+- Minor Hotels: the lead's EUR 174.8M is the individual company accounts; the group figure is used.
+- Sonardyne is part of Kraken Robotics (believed listed; not confirmed on a page). check.py's "Kraken" F1-partner hit is the crypto exchange, unrelated.
+- CPL Industries: the only figure is from 2008 -> WATCH.
+
+WEAK EVIDENCE (MAIN on one ranking or list source; conf low)
+- 9 Chinese CEC Top 500 groups (figures verified on the sina CEC list; no company page opened; ownership "requires verification").
+- Spanish ranking-only rows: Europamur, Integracion Agencias de Viajes, Intermodalidad de Levante, Dronas 2002, Sarton Canarias (trading brand
+  unknown for the last four; Sarton's sector peer is IKEA Ibérica, so it may be the IKEA Canaries franchisee: not confirmed).
+- Beauhurst totals only: Cambridge Mechatronics, RQ Biotechnology, Protium, Hayfield Homes, Oxford Nanoimaging, Nevis, deltaDOT, Callosum
+  (rounds not listed; deltaDOT has 5-9 staff and its site was down: may be near-dormant).
+- Sponsorship-only Route A: Sahlen's (IMSA race title, from the lead's Wikipedia source), Sloan (Sloan Park / Cubs), Summit Racing (NHRA Nationals
+  title), SelectHealth (RSL front of jersey; Intermountain delivered b03, kept and marked), seven x seven (Super GT partner + own team),
+  Cavallaro Napoli (KNVB official fashion partner), RYCO Filters (Supercars official partner).
+
+NO PAGE (lead kept in WATCH, figure unverified): Bravo Tienda, BRR Binasa, Cabir Yapı, Calhambeq (429), Canaã Alimentos, Caprinos Pizza (403),
+Caru Containers (503). Sites that would not open elsewhere: shusteradvisorygroup.com, robertsonstephens.com (503), hartwell.co.uk, barretts.co.uk,
+fishbrothers.co.uk, cotswoldmotorgroup.com, brindleygroup.co.uk (503), europamur.com, idlevante.com, cambridgemechatronics.com (403),
+deltadot.com, cplindustries.co.uk, Chinese company sites (DNS/blocked); Wikipedia not used (rate-limited); empresia.es 403; elEconomista company pages blocked after the first.
+
+OPEN QUESTIONS FOR THE USER: whether wealth managers' AUM counts when some assets are non-discretionary (here discretionary alone clears USD 5bn);
+whether non-profit health plans (SelectHealth) are prospects; whether minor shirt sponsorships alone should ever qualify (kept to WATCH here).
