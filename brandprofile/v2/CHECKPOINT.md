@@ -16,7 +16,18 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 21:37 UTC (newest; the paragraphs below are kept for the history).** Next cycle started: `newpairs.py` at
+**STATE AT 29 Nov 2026 21:42 UTC (newest; the paragraphs below are kept for the history).** SENT at 21:40 UTC, one .xls card:
+`reports/F1-New-Brands-Research-Only.xlsx` with 11,877 qualified (High 10, Medium 796, Watchlist 7,638, Low 3,433; Tier 1 185,
+Tier 2 675, Tier 3 2,564, Tier 4 4,650, Tier 5 1,553, no tier 2,250) and 2,711 on Verification Required; list page version 10.
+It carries z05 and the reviews d16 (`dec_master_9.jsonl`) and d17 (`dec_within_09.jsonl`). The coverage workbook was NOT rebuilt
+(the user has the 21:14 one, which says 11,189): rebuild it with the next file. Next reviewer names: d18 -> dec_master_10.jsonl,
+d19 -> within_10 / dec_within_10.jsonl (copy d16 / d17). Research files in this build that were not in the 21:08 one: h118,
+h120-h130, h132-h137, h158-h164, h166, ver_w33-w45, ver_z05. Flags for z06 added: PKP S.A. against PKP Intercity (delivered),
+Noksel (h130 left it out as listed; z04 found it not on the exchange list), CRRC Zhuzhou Electric (CRRC listed), Chryso (a
+Saint-Gobain brand now?), Rai and other state broadcasters (user decision), Ruha Enerji, Kinetic Group / Mpc Kinetic, Niigata
+Daihatsu Motors.
+
+**STATE AT 29 Nov 2026 21:37 UTC.** Next cycle started: `newpairs.py` at
 21:33 (163 master pairs -> d16_dedupe_master8 -> dec_master_9.jsonl; 138 within pairs, within_09 -> d17_dedupe_within_i ->
 dec_within_09.jsonl); both reviewers running. WHEN BOTH ARE BACK: `dedupe_apply.py b03`, build with --hold, tier_sort, vcons,
 to_xls, cmp_xls, send, list page, coverage, commit; tell the user what z05 changed (paragraph below). Verification: a `drop`
