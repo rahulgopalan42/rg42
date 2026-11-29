@@ -1,0 +1,49 @@
+NOTES clay_j08_subsidiaries (MODE clay2, fourth instruction, 29 Nov 2026)
+Task: subsidiaries of scale. hierarchy_status values (from the tool's validation error): "Ultimate parent", "Subsidiary".
+All queries: hierarchy_status = "Subsidiary" and company_type in ("Privately Held", "Partnership", "Self Owned"), no revenue bracket.
+Region filter = locations.any(region = ... and is_headquarters = true); Clay regions: APAC, EMEA, LATAM, NAM.
+OUT: v2/discovery/clay/clay_j08_subsidiaries.jsonl (200 rows, 197 unique names). Page cap 10 reached: 10 pages, one per query.
+
+QUERIES (each: pages read 1, rows saved 20, hasMore still TRUE = unfinished)
+Q1  emp>=1000 | LATAM HQ | all industries                                             -> NEW 7, IN MASTER 3, ALREADY DELIVERED 3, LISTED 4, F1 1, POSSIBLE 2
+Q2  emp>=1000 | APAC HQ | Motor Vehicle Manufacturing, Automotive, Motor Vehicle Parts   -> NEW 9, POSSIBLE 7, ALREADY DELIVERED 2, LISTED 1, IN MASTER 1
+Q3  emp>=1000 | EMEA HQ | F&B mfg, Food & Beverages, Beverage mfg, Consumer Goods, Retail, Cosmetics, Apparel and Fashion -> NEW 7, IN MASTER 8, ALREADY DELIVERED 2, F1 1, POSSIBLE 2
+Q4  emp>=1000 | HQ in Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain, Turkey, Egypt, Morocco, Nigeria, Kenya | all industries -> NEW 6, IN MASTER 7, ALREADY DELIVERED 1, F1 3, POSSIBLE 3
+Q5  emp 1000-4999 | APAC HQ | Financial Services, Banking, Insurance, Investment Management, Capital Markets -> NEW 13, POSSIBLE 2, ALREADY DELIVERED 3, IN MASTER 2
+Q6  emp 1000-4999 | NAM HQ | consumer industries (Q3 list + Sporting Goods mfg, Personal Care Product mfg) -> NEW 8, ALREADY DELIVERED 3, IN MASTER 6, POSSIBLE 3
+Q7  emp 1000-4999 | EMEA HQ | Software Development, IT Services and IT Consulting, Technology Information and Internet, Computer and Network Security, Telecommunications -> NEW 9, ALREADY DELIVERED 4, F1 1, IN MASTER 4, POSSIBLE 2
+Q8  emp 1000-4999 | APAC HQ | consumer industries + Consumer Electronics, Hospitality      -> NEW 12, ALREADY DELIVERED 3, IN MASTER 4, POSSIBLE 1
+Q9  emp 1000-4999 | LATAM HQ | all industries                                        -> NEW 10, LISTED 2, IN MASTER 1, POSSIBLE 3, ALREADY DELIVERED 4
+Q10 emp 1000-4999 | EMEA HQ | Motor Vehicle mfg, Automotive, Motor Vehicle Parts mfg, Industrial Machinery mfg, Machinery mfg, Industrial Automation, Electrical Equipment mfg -> NEW 6, POSSIBLE 7, IN MASTER 3, ALREADY DELIVERED 1, F1 2, LISTED 1
+Three rows repeat across queries (LC Waikiki Q3/Q4, UOL Q1/Q9, Kariyer.net Q4/Q7).
+
+COUNTS BY CHECK STATUS (disc_check.py, all 200 rows): NEW 87, POSSIBLE 32, IN MASTER 39, ALREADY DELIVERED 26, LISTED 8, F1 PARTNER 8.
+COUNTS BY FUNDING RANGE: Funding unknown 170; $250M+ 14; $100M - $250M 5; $50M - $100M 4; $25M - $50M 3; $10M - $25M 3; $5M - $10M 1.
+NEW rows with funding range $100M+: Gerdau, YPF, GOL Linhas Aereas, Itau Unibanco, Elm Company, Credit Saison India, Aditya Birla Housing Finance, Klarna, Banco PAN.
+
+WARNINGS FOR THE QUEUE
+- Clay's company_type "Privately Held" is unreliable for listed companies and for listed subsidiaries. Rows whose own Clay description names a
+  listing: Gerdau ("listed on the Sao Paulo (B3) and New York (NYSE)"), PicPay ("Nasdaq: PICS"), Hepsiburada ("NASDAQ: HEPS"), HABIBMETRO
+  ("incorporated as a Public Listed Company"). Several other NEW rows are national champions or group subsidiaries whose own shares may trade;
+  every NEW row needs the listing status checked on an exchange or company page before research (brief_b04 rule 7: immediate parent,
+  ultimate parent, whether the parent's shares trade).
+- Many NEW rows are country units of global groups (Toyota do Brasil, Lidl Espana/Italia/Portugal, Carrefour Espana/Argentina, Kia India,
+  Hyundai Motor Brasil, Bosch Romania etc.). Under brief_discovery section 1 a regional entity of a registered company is a duplicate; they
+  stay in OUT unfiltered (Clay mode saves every row) and must be judged against the parent's master status.
+- Kaspersky (Q7) is in the master's Left Out tab; check note says so. Odd rows: Saudi Projects (size 51-200, 2,349 staff), Delphi Automotive
+  (domain risingindia.in), RNTBCI (description "page does not exist"), WABCO (size "1"). Yanfeng's Clay domain is linktr.ee; desc names yanfeng.com.
+
+WHAT REMAINS (for a follow-up run; every query above had hasMore = true after page 0)
+- Continue each of Q1 to Q10 from page 1. Results are ordered roughly by size, so Q1-Q4 (emp>=1000) pages 1+ will keep returning large,
+  well-known units; Q5-Q10 (1000-4999) are better value per page.
+- Not reached at all: NAM with emp>=1000 any industry; NAM software/IT; NAM financial; NAM industrial/automotive; APAC software/IT;
+  APAC industrial/machinery; APAC with emp>=5000; EMEA financial services/banking/insurance; EMEA logistics, energy, construction,
+  real estate, hospitality, pharma; LATAM split by industry; Africa beyond Egypt/Morocco/Nigeria/Kenya (South Africa only seen via EMEA
+  queries); Japan, Korea, China as separate country splits.
+- Suggested split for the follow-up: country (US, UK, Germany, France, India, Japan, China, Brazil, Mexico, Saudi Arabia, UAE, Turkey)
+  x company_size ("1,001-5,000", "5,001-10,000", "10,001+") x industry group, so each part can be paged to the end.
+
+WHAT THIS STREAM FINDS THAT EARLIER STREAMS MISSED
+Commercially independent subsidiaries: national units of foreign groups, PIF/state-linked operating companies (Riyadh Air, Qiddiya, CEER,
+Saudi Railway), and group finance arms in South Asia (Indian housing finance and insurance units, Pakistani microfinance and digital banks).
+These carry no funding data in Clay (170 of 200 rows "Funding unknown"), so a revenue- or funding-led search would not surface them.
