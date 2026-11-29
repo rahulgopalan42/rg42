@@ -16,3 +16,19 @@ def recordati(r):
     return False
 edit('Orion Corporation (Wealth Tech)', orion_wealth)
 edit('Recordati', recordati)
+
+# Getty Images: on 3 Nov the user asked for a Getty template built on hold. Use the refreshed on-hold version (kept in the CHECK FIRST folder).
+import os
+def getty():
+    p = 'fb/fb037_work/getty_onhold_alt.json'; f = 'fb/rows/fb_037_rows.json'
+    if not os.path.exists(p): return
+    g = json.load(open(p)); g = g[0] if isinstance(g, list) else g
+    R = json.load(open(f))
+    for i, r in enumerate(R):
+        if r.get('user_name') == 'Getty Images' and any(str(x).startswith('DECLINED') for x in r.get('flags', [])):
+            g['user_name'] = 'Getty Images'
+            g['flags'] = [x for x in g.get('flags', []) if not str(x).startswith('DECLINED')]
+            if not any('Chapter 11' in str(x) for x in g['flags'][:3]):
+                g['flags'].insert(1, 'HOLD: Getty Images is in Chapter 11 (prepackaged case filed 21 Oct 2026, not yet emerged on 29 Nov 2026). Built on hold because you asked for a Getty template on 3 Nov; do not send until it emerges.')
+            R[i] = g; json.dump(R, open(f, 'w'), indent=1, ensure_ascii=False); print('fixed Getty Images: on-hold version restored'); return
+getty()

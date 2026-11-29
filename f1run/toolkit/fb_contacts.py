@@ -211,6 +211,8 @@ def keep_saved(b):
         em = (p.get('email') or '').lower()
         if '@' not in em: continue
         if any(em.endswith(f) for f in blk): continue   # manual audit: saved contact belongs to another company
+        tt = ' ' + plain(p.get('title') or '') + ' '
+        if re.search(r'specialist|coordinator|analyst|assistant manager|associate (brand |marketing )?manager|intern\b|trainee|consultant|public inbox|investor relations', tt) and not re.search(r'director|vice president|\bvp\b|head of|chief', tt): continue   # junior or generic saved contact
         s, kind, reg, fam = score(p.get('title'), b['brand'])
         l1, l2 = label(em.split('@')[1]), label(b['domain'])
         ok = (not b['domain']) or l1 == l2 or (len(l2) >= 4 and (l2 in l1 or l1 in l2)) or norm(b['brand'])[:6] in norm(em.split('@')[1])
