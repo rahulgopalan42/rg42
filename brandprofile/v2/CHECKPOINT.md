@@ -16,7 +16,30 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 19:45 UTC (newest; the 19:00 paragraph below is kept for the history).** SENT at 19:35 UTC, one .xls card:
+**STATE AT 29 Nov 2026 20:06 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:03 UTC, one .xls card:
+`reports/F1-New-Brands-Research-Only.xlsx` with 9,314 qualified (High 10, Medium 756, Watchlist 6,225, Low 2,323; Tier 1 174,
+Tier 2 599, Tier 3 2,056, Tier 4 3,479, Tier 5 925, no tier 2,081) and 2,560 on Verification Required; list page version 7.
+SENT at 20:05 UTC, second card: `reports/F1-Research-Coverage-and-Register.xlsx` (counted 3 minutes later, so it says 9,358
+qualified and 2,554 to verify; register 110,375; not yet researched 86,545; with a standard lead figure 15,422; sources 1,615;
+69,425 of 171,391 missed = 41%; 321 tasks logged). Before the build: `tools/newpairs.py` (118 master pairs, 122 within pairs),
+reviews d10 (`dec_master_6.jsonl`: Envases is the master's Grupo Envases Universales; One Nordic AB unsure, held) and d11
+(`dec_within_06.jsonl`), `dedupe_apply.py b03`. Taken out by hand in `manual_dups.json` (kind "out"): Match52, 7I-Gears Egy-Africa
+Expos, Grupo Melo (listed, Latinex), from the w11 verification look. Research files in this build that were not in the 19:35
+one: h68 to h82, h84 (h83, h86, h87 only as far as written at 20:01), ver_w10 to w14. Running: z04 fact check
+(`prompts/z04_final_checks.txt`, 43 flagged companies -> `scratch_final/decisions_z04.jsonl`; apply as z03 was: REMOVE into
+manual_dups.json kind "out", KEEP/FIX with a parent or figure into `ver_z04.jsonl`).
+NEW LEADS NOT YET QUEUED (run `tools/qh.py 148 <n>` when the h files in pending.txt run low): k27 Japan prefectural rankings 541
+with a figure (Korean listing status unchecked), y12d China provincial lists 1,036 with a figure, k21 small European markets 590
+(Romania 361, Belgium 148), clay_j05f2 India 105. x15 test cases: 60 venture-backed companies in three regions, none missing from
+every register, but 14 only on the register and not researched; the tech.eu Funding Explorer (paged cumulative-funding ranking)
+is a source no task has paged: create a task for it. Flags for the next fact check (z05): Kelvion (SLB agreed to buy it), Turkish
+Cargo (split from listed Turkish Airlines?), Polpaico (listed?), PRefChem (owned by F1 partners), Vetco Gray, Optimum Healthcare IT
+(Infosys?), Boyd Watterson (site AUM USD 0.9bn against USD 18.8bn filed), Arabi Company's parent, IQ-EQ's owner, Kampf / LAMILUX /
+Salcomp group-level revenue, Sungard / 11:11 Systems entered once?, Hildene entered once?, SanCor Salud against Grupo Sancor
+Seguros, Elektromreza Srbije (dropped on an "EMS" master match), INKA matched to Pindad by check.py (alias to fix), 21 k25 rows that
+match an A-share full name (notes_y12d).
+
+**STATE AT 29 Nov 2026 19:45 UTC.** SENT at 19:35 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 8,446 qualified (High 10, Medium 735, Watchlist 5,699, Low 2,002; Tier 1 169,
 Tier 2 580, Tier 3 1,933, Tier 4 3,086, Tier 5 775, no tier 1,903) and 2,350 on Verification Required; list page version 6. Built
 with `--hold` after `tools/newpairs.py` (349 held: pairs_new 281 and within_05 254, since decided by d08 and d09 and applied with
