@@ -1,0 +1,22 @@
+h90_queue NOTES (29 Nov 2026). INPUT in_h90.jsonl: 80 lines, all handled.
+MAIN 20 | WATCH 42 | DUPS 18. check.py run on every name with and without website, without legal suffix and in English/alternate forms; all MAIN names re-checked NEW after renaming.
+
+RESEARCHED - MAIN (20)
+Route A AUM (SEC Form ADV via IAPD API and ADV PDFs, Schedule A for owners, Item 5A for staff): National Investment Services of America (NIS; Resolute Investment Managers 50-75%, partner of American Beacon), Whitebox Advisors, One Equity Partners (OEP Capital Advisors; many dated deals), Concurrent Investment Advisors, Soroban Capital Partners, Weiss Asset Management (own site says AUM over USD 4bn; qualifies only on SEC gross RAUM, flagged), C WorldWide Asset Management (Altor entities as indirect shareholders), Cavanal Hill Investment Management (owned by BOKF / BOK Financial, listed).
+Route A other: Fonds de solidarité FTQ (net assets CAD 23.7bn, 31 May 2026; Montréal, Canadian GP market), Eusider Group (turnover over EUR 1bn, press 21 Aug 2026), Presis Vegdrift (NOK 2.52bn 2025 registered accounts on proff.no, agrees with list).
+Route C (two indicators from the company's own pages; revenue only as Clay bracket or list, marked unverified): European Energy Exchange (Deutsche Börse subsidiary), ERT Têxtil, ENPI Group, Ernest Packaging Solutions, Foundry Commercial, Girbau, GIG Logistics, Grobest Group, Sokotel (Sokos Hotels; parent S Group is IN MASTER, kept and marked).
+
+LEFT OUT - DUPS (18)
+Already known: Terma (IN MASTER), Grupo Acerero (delivered b03), Kaefer Energy AS (Kaefer delivered), Eram Talent (division of ERAM Group, delivered), Evidensia Sverige (IVC Evidensia, IN MASTER), Engineering Group Alghanim (Alghanim Industries IN MASTER), Suomen Nestlé (Nestlé F1 partner).
+Listed: Groupe Sonasid (Casablanca).
+Not a separate company: Hornbach Byggmarknad, MSREF (Morgan Stanley), Wilmington Funds Management (M&T), Great Lakes Advisors (Wintrust), Silverbay (Alkeon vehicle), Stanhope Capital (now Corient; site redirects), NTG Road (NTG unit), Guardian Malaysia (DFI Retail), Life Technologies AS (Thermo Fisher).
+Not a commercial prospect: Luleå Kommunföretag (municipal holding).
+
+WATCH (42): no route shown on a page. Mostly Clay rows whose only figure is the Clay revenue bracket, and the 11 football shirt sponsors from y07b (none with a size figure).
+No page (nothing opened; lead figure kept, unverified): FlexJobs (503), Forest Essentials (403), Foxx Energia, Fujian Baofeng, Grupo Fragnani (503), Gutor (503/404), Grensemat (domains did not resolve), Palets del Cantábrico (503), Pastes Kiko's (503), Pauli Beton (under construction), Pegazulejo, Petsa Express, Pinturas Ferroluz, Piscinas Soleo, Pix das Estrelas, Planes ESCO.
+Notable WATCH that may qualify with one more source: GC Rieber (group turnover NOK 2.57bn on list only), IBF A/S (DKK 1.65bn list only; CVR API over quota), Grupo Dexter (61 stores seen; 116 branches / 2,000 staff claimed), Grupo Grisi, Gulfmaid, Frigoken, Parksons Cartamundi (48m decks/yr, Mumbai Indians partner unconfirmed).
+Compliance flag: Fayrix testimonials from Mail.Ru Group and S7 Group (Russian); check before use.
+
+LEADS FOR A LATER RUN (not in my input, check.py NEW): Corient (absorbed Stanhope; US$550B+ client assets; parent not confirmed on a page - CI Financial is IN MASTER), Alkeon Capital Management (owner of Silverbay), Cartamundi (Belgian, owns USPCC/Bicycle per Parksons Cartamundi page), Resolute Investment Managers / American Beacon, Grupo Flesan (Chile, parent of DVC).
+
+WebSearch used: 4 of 6 (FTQ net assets, Eusider turnover, Life Technologies AS owner, Pipeline Energy Solutions). Scratch: scratch_h90/rec.py only (ADV PDFs and text deleted).
