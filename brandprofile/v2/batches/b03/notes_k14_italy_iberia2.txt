@@ -1,0 +1,79 @@
+k14_italy_iberia2 - batch 3, MODE country (Italy; Spain second pass; Portugal)
+Date: 29 Nov 2026. Independent web research stream. WebSearch used: 2 of 2. curl/WebFetch for everything else.
+No other country run in this batch covered Italy, Spain or Portugal (k01-k05, k15-k30 notes checked; none for these countries).
+Batch 2 c01_europe had taken elEconomista pages 1-8 for Spain and one Il Post article for Italy; Portugal was never reached.
+
+FILES (all lines parse as JSON; no company twice in MAIN/WATCH)
+- MAIN  k14_italy_iberia2.jsonl        41 (Spain 24, Italy 11, Portugal 6). Route A 25, Route B 2 (Cojali, Wallapop), Route C 14.
+- WATCH watch_k14_italy_iberia2.jsonl  4 (Vitale Barberis Canonico, Grupo Valouro, Cerealis, Agência Abreu)
+- DISC  disc_k14_italy_iberia2.jsonl   1,920 lines
+- DUPS  dups_k14_italy_iberia2.jsonl   13 lines
+Every MAIN/WATCH name was run through check.py with its website, without it, and with every alias / legal name. The alias pass
+removed two records already written: Simoldes (master as "Grupo Simoldes") and Pasquarelli Auto (listed, "Pasquarelli Auto S.p.A.").
+check.py also flagged S&P (= Singapore Power, a different company), Soler & Palau (POSSIBLE vs Solera, different), Montana (POSSIBLE vs Monta, different): kept.
+
+SOURCES (names extracted into DISC)
+1. elEconomista "Ranking de empresas" national ranking, pages 9-22 (ranks 801-2,200; revenue about EUR 283m down to EUR 107m;
+   EUR 136m = USD 150m sits near rank 1,720): 1,400 rows, all run through check.py. Results: NEW 1,292, POSSIBLE 97, IN MASTER 10,
+   LISTED 13, ALREADY DELIVERED 3, F1 PARTNER 1. Many rows hide revenue ("corporativa"); DISC then gives the rank only.
+   Most NEW rows are Spanish legal entities of foreign groups, plants, regional subsidiaries or co-operatives: NEW means "not on the
+   master", not "eligible". Figures are single legal entities, not groups.
+2. Il Sole 24 Ore / Statista "Leader della crescita 2027" (lab24.ilsole24ore.com/leader-crescita/, full 500-row JSON embedded in page):
+   500 rows (revenue FY2025, CAGR 2022-25, employees). check.py: NEW 487, POSSIBLE 10, LISTED 2, F1 PARTNER 1 (Technogym).
+   The ranking's own "quotata" flag is 0 for listed firms (Technogym, eVISO, Generalfinance), so it cannot be trusted for listing status.
+   Only 39 of the 500 have revenue above EUR 60m; most are small fast growers.
+3. Earlier batch 3 DISC files and Clay/Crunchbase discovery files: 1,319 Italian/Spanish/Portuguese names not yet researched in b02/b03
+   (pool built in scratch_k14/pool.py). 733 of them are already in queue inputs (in_q*), so I left those to the queue runs.
+   Italian and Portuguese candidates researched here came mostly from this pool (t03, t06, t11, t12, t18, t19, t29, t56, clay_i06, clay_i12).
+4. Portugal: no ranking could be opened. Exame/Informa D&B "500 Maiores & Melhores" is not public (einforma.pt login; visao.pt 404);
+   Iberinform 5,000 ranking only reported in aggregate (jornaleconomico, forbespt); Forbes Portugal 50 richest article is narrative.
+   Portuguese candidates were therefore named by me and verified on the company's own site; check.py run on 55 Portuguese names
+   (IN MASTER: Pestana, Grupo Nabeiro/Delta, Salvador Caetano, Hovione, Sogrape, Super Bock, Sugal; LISTED: Prio, Navigator,
+   Teixeira Duarte, Vista Alegre; several already in queue inputs: Bial, Frulact, Efacec, Brisa, Casais, Petrogal).
+5. Italy: Mediobanca "Le principali società italiane" could not be opened (areastudimediobanca.com 403; mediobanca.com 404); the press
+   coverage found (Teleborsa, Finanzaonline) names only top-20 groups, almost all listed or state-owned. reportaziende.it, top500.it,
+   forbes.it, money.it 403; it.wikipedia 429.
+6. WebSearch 1: Mediobanca unlisted ranking (press articles only). WebSearch 2: Portugal 500 Maiores (no full list public).
+
+COUNTS
+- Names extracted into DISC: 1,920 (Spain 1,403, Italy 509, Portugal 8). Stage: researched 49 rows (some companies have two legal-entity rows),
+  left out 143, not researched 1,728.
+- Shortlist alias checks: about 260 names. Excluded at shortlist: Megasa, Casa Tarradellas, Galletas Gullón, Aernnova, World2Meet,
+  Baleària, Air Europa, Disaronno, Pinko (already delivered); J. García Carrión, Palladium Hotel Group, Insud Pharma, Grupo Calvo,
+  Seedtag (in master); Perk/TravelPerk (F1 partner, Audi); Clínica Baviera (Grupo Baviera publishes CNMV share information; Aier).
+  Skipped as already researched in b03 or queued: Ormazabal, SALTO, Gonvarri, Sidenor, Boluda, Kirolbet, Orenes, Luckia, Garnica, Saica,
+  Zitro, Idealista, Bimba y Lola, Vidal, Naviera Armas, Europastry, Power Electronics, Flexicar, Cortizo, Ávoris, Eulen, Druni, Frinsa,
+  Jealsa, PcComponentes, Tradeinn, Windar, Petroprix, Andamur, Veronesi/AIA, Cremonini, Bial, Frulact, Efacec.
+- Researched: 47 companies; MAIN 41, WATCH 4, removed at alias check 2.
+
+MAIN HIGHLIGHTS
+- Technical / automotive value chain: Applus+ IDIADA (vehicle engineering and homologation, 3,400 staff, 24 countries), Cojali/Jaltest
+  (diagnostics, 135 countries), Danobatgroup (Mondragon machine tools; Safran, Blue Origin, ZF, Scania customers), ORI Martin
+  (automotive special steel, EUR 562m), Guala Closures (30+ plants, 100+ countries), Soler & Palau (fans, plants on four continents).
+- Larger groups: Inalca (Cremonini beef, EUR 3.75bn revenue, EBITDA EUR 323m; parent Cremonini S.p.A. is a POSSIBLE master match:
+  user to decide), Ascendum (EUR 1.3bn, 14 countries incl. USA, Mexico, Spain, Austria, Hungary), Serenissima Ristorazione (EUR 620m),
+  Pro-Gest (EUR 566m), Vila Galé (54 hotels, 15 in Brazil), Feralpi (2,173 staff, Italy/Germany).
+- Consumer: Idilia Foods (ColaCao, Nocilla), Wallapop (21m users), Unobravo, Pikolin, Centauro Rent a Car (Mutua Madrileña).
+
+QUALITY CAVEATS
+- 21 of 41 MAIN records have ownership_type "requires verification": the company pages opened did not name the owner. None is
+  listed per check.py and none showed share information, but the brief's ownership test is only partly met for these; they carry
+  conf "low"/"medium" and say so in "outstanding". Treat them as needing an ownership check before outreach.
+- Spanish revenue figures are single-entity accounts from elEconomista (often the group's main operating company, not the group).
+- signals_checked "yes" on 14 of 41: many sites expose no dated news page to a plain fetch.
+- Crédito Agrícola qualifies on 9M26 net profit (EUR 283.3m) used in place of EBITDA.
+
+NOT REACHED / UNRESEARCHED
+- Sources not opened: Mediobanca, Exame 500 Maiores (Portugal), Iberinform 5,000 list, Forbes Italia, reportaziende.it, any Italian
+  regional Top 500 (no URL found without search). Portugal coverage is thin (8 DISC rows; 6 MAIN, 3 WATCH).
+- Sites that refused or failed: Kave Home (429), HMY/Yudigar (503), Logoplaste, TMG Automotive, Barraqueiro, Grupo ETE, Valbruna,
+  AFV Beltrame, Tecnocap, Selle Royal, Optima Italia, Camst (connection reset), Giovanni Rana (403), General Óptica, Eurofren, Vidara,
+  Sacoor Brothers, MDS (403), Tavil, Danosa, Lacer and Ordesa (no data).
+- Strong NEW candidates in DISC not researched: Spain - Kave Home, HMY Yudigar, Ampo, Juan y Juan, Copisa, Frigicoll, Dynasol,
+  Naviera Armas (queued), Ushuaïa Entertainment (possible link to Palladium, which is on the master: check), Global Game Machine,
+  AMES Sintering, Julià Grup, Tavil, Elix Polymers, Layde, Velatia (group of Ormazabal), Pronutec, Circutor, Nunsys, Stratesys, Plexus,
+  Altamar Private Equity, Grupo Hermanos Martín; Italy - Optima Italia (EUR 431m), Metra, SIC Europe, Manhandwork, Westrafo, Snaidero,
+  Pelliconi, Bormioli Pharma, ICT Group, Peg Perego, Selle Royal, Baglietto, Candy, Bertazzoni, Clivet, CIFA, Merlo (Monza circuit
+  partner: check for a current race deal); Portugal - Logoplaste, Colep, TMG, Sacoor, Vicaima, MDS, Greenvolt (site still shows
+  stock and shareholder pages: check listing), Lusíadas Saúde, Barraqueiro, DST, Riberalves, SANA Hotels, Montepio.
+- Nothing here is exhaustive. Delivered names are not recorded in v2/delivered/ by this run.

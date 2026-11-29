@@ -1,0 +1,35 @@
+e03_queue (batch 3, queue mode), worked 29 Nov 2026. INPUT in_e03.jsonl: 80 lines, all checked with check.py (name, name | website,
+name without suffix / English or trading form, parent and brand names). WebSearch not used (limit 0); WebFetch only.
+
+RESULT: MAIN 40, WATCH 3, DUPS 29, not researched 8 (80 total).
+
+MAIN (route): Big Y Foods (A), Bennett Family of Companies (A; pays NASCAR Xfinity and Trans Am sponsorships), Sanmar Shipyards (A),
+Grupo Krona (A), Oleoflores (A), Pretium Packaging (C), Producers Livestock Marketing Association (A, co-op), Griesson - de Beukelaer (A),
+Vibram (C), LR Health & Beauty (A), Binter Canarias (C), eSky Group (A), Oregon Group (A), Piston Group (A), Romagnole (A), Roshen (A),
+Özka Tyres (A), Blue Diamond Resorts (C), Beijing Urban Construction Group (A), Belambra (A), FAW-Volkswagen (C; Audi shareholder =
+established conflict), Five Guys (A), Haven (C), Citycare (A), BC Liquor Distribution Branch (A; provincial government branch with
+commercial store brands, fit 0), Homann Holzwerkstoffe (A), GreenPoint Ag (A), ER Makina (A, identity match to the ranking name is
+low-confidence), Grupo Interaseo (A), Western Express (A), Gardner-White (A), H World International (A, 2019 revenue), Infinitus (C),
+MVM Group (A; Hungary GP market; Rosatom/Paks compliance note), Pacific Blue Cross (A), Prumo Logística (A), Arslantürk (A),
+Boluda Lines (A; parent Boluda Corporación Marítima is the better prospect, NEW in check.py), Avocado Green Brands (A, site gave title
+only), Plexus Worldwide (A, site gave title only).
+WATCH: InteleTravel, Sateri (only one sourced scale indicator beyond Clay data; parent RGE is on the master), HNA Tourism Group
+(parent bankrupt 2021, current owner unknown).
+Parent-on-master notes: Infinitus (Lee Kum Kee on master), Sateri (RGE), FAW-Volkswagen (FAW Group). Kept as separate brands, flagged.
+
+DUPS: F1 partner / master / delivered: Rauch, Envision ESS (Envision Group), Grupo Modelo, Alfred Ritter (Ritter Sport), Nestlé México,
+EF Adventures (EF delivered b02), Walter Group (LKW Walter delivered b01).
+Listed: Oneok, Targa, Kinder Morgan, Neste, Assa Abloy, Essity, Baidu, JD, PGE, China Energy Engineering, MetaX (SSE Dec 2025),
+Shein (SEHK Aug 2026), Armac (B3 ARML3).
+Not a separate company: Downer NZ, CJ Logistics America, Toyota NZ, ExxonMobil NZ, VW de México, VW Slovakia, Ence Terra,
+Cementos Tudela Veguín (Masaveu Industria; Grupo Masaveu NEW, worth a later run).
+Not a commercial prospect: Norges Råfisklag (statutory first-hand sales monopoly).
+
+NOT RESEARCHED (no usable page opened): Hmy Yudigar (hmy-group.com 503), Ulbrich (403 on every page), Feka Otomotiv (feka.com.tr is
+a different construction company; fekaotomotiv.com 503), Kenan Metal (guessed domain did not resolve), Relianz Mining Solutions (site
+returned title only), Princess House (site returned title only), Kura NZ (kura.co.nz is an unrelated closed gallery), Shanxi
+Construction Investment Group (Wikipedia pages missing; guessed domain did not resolve). Two guessed domains failed DNS
+(www.kenanmetal.com.tr, www.sxjtzjt.com): they may not exist or may be outside the allowed network.
+
+Gaps: owners unconfirmed for many (Krona, Oleoflores, Pretium, Vibram, LR, eSky, Romagnole, Blue Diamond, Citycare, Western Express,
+Gardner-White, Prumo, Arslantürk, Avocado, Plexus); marketing heads named for none; signals pages checked for 23 of 40 MAIN.

@@ -1,0 +1,24 @@
+e08_queue (batch 3, queue mode), run 29 Nov 2026. INPUT in_e08.jsonl: 80 lines, all checked with check.py (with and without website,
+legal suffix stripped, English/brand/parent forms). WebSearch not used (limit 0). Wikipedia not used (rate-limited). Many company
+sites refused (403/503) or did not resolve.
+
+RESEARCHED - MAIN (21): Özer Metal Sanayi; Associated Materials Innovations; Bridgeway Connects; Atlantic Packaging; Attindas Hygiene
+Partners; Ali Raif İlaç; AUMA Group; Mercer Transportation; Away Resorts; Awaze; ba&sh; AYTB; Fastfrate Group; Atabay Kimya; Mikropor;
+İSTON; Paraná Equipamentos (PESA); Consorcio Express; Madecentro Colombia; Ed. Züblin (subsidiary of listed STRABAG; verify whether its
+own minority shares trade); NCC Holding (UAE; the Clay half of the mis-merged "NCC AB" row).
+Signals_checked yes for 11; no for 10 (no news page reachable). Most MAIN records are low-fit regional B2B firms; best fits: AUMA,
+Awaze, ba&sh, AYTB, NCC Holding. Route C records rest partly on Clay brackets and LinkedIn headcounts (conf low).
+WATCH (1): Avril Supermarché Santé (only the Clay bracket; 424 staff).
+
+LEFT OUT - DUPS (44): listed 12 (Full Truck Alliance, Whitecap, Paramount, Talos, Technip Energies, Sampo, Saab, NCC AB, Lavvi, Żabka,
+Three-Circle, CSPC); national/plant entities of multinationals 19; IN MASTER / ALREADY DELIVERED 8 (Yates, Shagang, ARCO, IE,
+Astronergy, B. Braun, Lidl, plus Avion Express via parent Avia Solutions Group b01); merged/closed 2 (Magellan -> ONEOK, Avail
+businesses sold); Russian 1 (Sovcomflot); sanctions 1 (XPCC, page not opened - verify); not a commercial prospect 1 (CAGEPA).
+Autogrill Italia and Union Pacific de México put in DUPS on parent grounds that need verification.
+
+NOT RESEARCHED (16, no page could be opened): Associated Engineering (ae.ca 403); Moncobra (503; likely part of Grupo Cobra, delivered
+b02 - verify); TECNOSUR (503); Ernesto Ventós (domain did not resolve); Frucor Suntory (403; parent Suntory delivered b01); ATS Logistics
+(503); Aujas Cybersecurity (404); Huineng Coal and Electricity Group (no site found); JT Hiring ETT, NC Energia, Mercado Zapato, DB
+Breweries (guessed domains did not resolve); Mesilla Valley Transportation (domain guesses led to other companies); Noroto (503);
+AERO REPUBLI (Wingo/Copa site errors; probably part of listed Copa Holdings - verify).
+Scratch: scratch_e08/ (names list and writer script).
