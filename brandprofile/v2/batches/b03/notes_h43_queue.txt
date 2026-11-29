@@ -1,0 +1,50 @@
+h43_queue NOTES (queue researcher, 29 Nov 2026). INPUT in_h43.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 55 (Route A 48, Route C 7), WATCH 17, DUPS 8. Every line parses as JSON; no name appears twice.
+check.py run on every name with and without website, without legal suffix and under trading/former names (e.g. Berry Group for
+Marsh Wall, GlossGenius for Genius AI, M42 for Mubadala Health, Hafeet Rail / Etihad Rail for Oman Rail, Constellation/BCA for We Buy Any Car).
+WebSearch used 6 of 6 (Resilience funding, Redo, Genius AI, Twenty, Hero Bread, Causeway).
+
+LEFT OUT (DUPS 8)
+- Porsche Retail Group: part of Porsche (site redirects to dealer.porsche.com).
+- RE/MAX Israel: master franchise of listed RE/MAX Holdings.
+- Mubadala Health: merged into M42 (already delivered b01).
+- Merida Biosciences: wholly owned by listed Eli Lilly (pre-commercial R&D unit).
+- Ouro Medicines: Gilead (listed) announced its acquisition 2026-03-23.
+- TrueWork: sold to Checkr Q2 2025 (Checkr is on the master).
+- RedCloud: listed, Nasdaq RCT since 2025-03-21.
+- Honda Access (Modulo): Honda's genuine-accessory arm under the Honda name; Honda holds an F1 deal.
+  (Merida and Ouro are judgement calls under the subsidiary rule: own site and management, but no commercial identity of their own.)
+
+CORRECTIONS TO LEADS
+- Juan Jimenez Garcia: elEconomista lists it as pig farming (CNAE 0146), not road transport; sector set to Agriculture.
+- Genius AI = GlossGenius renamed July 2026. Twenty is a defence cyber firm (sector Aerospace, Defence & Space).
+- Oman Rail lead resolved to Hafeet Rail (Oman and Etihad Rail Company JV; Etihad Rail already delivered b01, kept and marked).
+- FMP resolved to Factory Motor Parts (Eagan, MN) by name and fit only: no page links it to the NHRA title deal (flagged in outstanding).
+- Marsh Wall Limited trades as Berry / Berry Group (BMW, Mini, Hyundai, BYD).
+- Freedom Fibre: tech.eu's EUR 145M includes Santander and UK Government money (probably debt/grant): qualified on Route C instead.
+- WE Family Offices, myCIO, Investment Research & Advisory Group: their USD 13-15bn is mostly or wholly NON-discretionary in the
+  FA magazine table (WE 0 discretionary). Put in WATCH; Mason (12.3bn discretionary) and Appleton (13.5bn discretionary; site 12.1bn) in MAIN.
+  Decide whether assets under advisement count for the AUM route.
+- Banca Popolare Pugliese shares trade on Vorvel (unlisted bank shares auction venue): treated as non-public; same open question as K-OTC.
+- Weber Food Technology: check.py POSSIBLE match "Weber" (master, no website) is probably the grill maker; treated as different.
+
+SUBSIDIARIES WITH A PARENT ON THE MASTER OR DELIVERED (kept and marked): Schiedel (BMI b03, Standard Industries master), Banca 360 FVG
+(Cassa Centrale b02), We Buy Any Car (BCA b02 / Constellation b02), Hafeet Rail (Etihad Rail b01).
+
+WEAK EVIDENCE (MAIN on one database or ranking source; marked in exception_note / conf low): GeoPura and Avenir Collective (Beauhurst
+totals only), AnyVan (tech.eu round type 'Other'), S. Schestowitz (ZoomInfo revenue + Hebrew Wikipedia headcount), Chinese SOEs
+(CEC Top 500 figures; Xinjiang Zhongtai and Henan Energy ownership and activity not confirmed on a page), Cuñado and Delisano (ranking only),
+System Freight (TT ranking only), Coral Homes (owner unknown, heavy losses: may be a run-off vehicle).
+
+NO PAGE (lead figure kept, marked unverified): Eldan Electronic Instruments (WATCH), Lehe Food (WATCH), Axia Interim (WATCH),
+National Security Services Company SAFE (WATCH), Hyper Water (WATCH, company unidentified), myCIO and IRA Group (WATCH),
+Mason Investment Advisory Service (MAIN, ranking row only), System Freight (own site did not resolve), Cuñado, Delisano, Coral Homes
+(own sites 503/unresolved; registry ranking opened).
+Failory totals not confirmed (WATCH): Pomelo Fashion, GOWIN Semiconductor, Vision Medicals, Qihan Biotech, Financely (last round debt).
+
+HOSTS THAT DID NOT RESOLVE (may need the session network setting): www.soho-group.com, ir.redcloudtechnology.com, www.coralhomes.es,
+www.qcs-staffing.com (qcsstaffing.com worked), www.systemfreight.com, www.iraadvisors.com, www.safe.com.sa. Baidu Baike returned empty pages.
+
+LEADS SEEN BUT NOT IN SCOPE (from the Maddyness 2025 French top-10 rounds page; not checked): Gojob (EUR 120M from Persol), Adcytherix,
+Alice & Bob, WAAT, Animaj, Pennylane, GravitHy, Nabla, Gradium, Genesis AI.
