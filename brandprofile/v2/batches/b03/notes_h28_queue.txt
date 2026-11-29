@@ -1,0 +1,39 @@
+h28_queue NOTES (29 Nov 2026). INPUT v2/batches/b03/in_h28.jsonl, 80 lines, all handled: MAIN 22, WATCH 18, DUPS 40.
+check.py run on every name with and without website, without legal suffix, and on parents / English or trading names.
+WebSearch used: 6 of 6 (JSW Cement listing, Brasil Olhos, Oscar Downstream, Roadis, Kazyon, Jardine Schindler).
+
+RESEARCHED - MAIN (22)
+Route A revenue/EBITDA: Vard (Fincantieri subsidiary), Grieg Group (from Grieg Maturitas AS; family split Aug 2026, figure may include Grieg Seafood - low conf),
+Goldcar (Europcar Mobility Group brand; parent delivered b02), Hiperber, General de Galerías Comerciales (EBITDA EUR 199m; owner unknown),
+Grupo Cuevas (Ignacio de las Cuevas SA), Servigas S XXI, Tourmundial, Record Go, Francisco Aragón, Argo Energia, Brasif, Soufer,
+Oscar Downstream, Roadis (PSP-owned; lead was the Mexican subsidiary).
+Route C: KPP Mining, KCC Engineering & Contracting, item Industrietechnik, Jardine Schindler Group, Kazyon (lead was Kazyon Maroc),
+J.J. Louro Pereira, Jaipur Living.
+Spanish figures re-confirmed on elEconomista company profile pages (2024 sales; EBITDA/result 2025 where shown).
+Brazil Exame rows could not be re-opened (exame.com/mm/maiores shows only the top 10): lead figures kept as given.
+
+WATCH (18)
+No route shown: Kababjees, John Hardy, Japungu Agroindustrial, Brasil Olhos (identity unconfirmed), Jindal Films, JLC (Moldova), Kamal Limited,
+Kama Jewelry, JSI (owner unconfirmed), JAMS HR Solutions.
+'no page' (nothing opened; lead figure kept, marked unverified): S RIKO, FREC, iWayAfrica Kenya Limited (503), JCY HDD Technology (503),
+JobsFactory, JSMNet, K2 Group India (domain serves unrelated site), KARE Design GmbH (403 on site and LinkedIn).
+
+LEFT OUT - DUPS (40)
+Master / already delivered (14): Jysk, O2 Czech Republic, Sokołów, České dráhy, José de Mello (CUF on master), Grupo Garnica (Garnica delivered),
+KAEFER Brasil, Q8 Danmark, Elgiganten (Elkjøp), Joe V's Smart Shop (H-E-B), Jack & Jones (Bestseller), BA Glass Bulgaria, Jamuna Power,
+Arteris Litoral Sul.
+Listed (2): Castellum (Nasdaq Stockholm), JSW Cement (NSE/BSE since Aug 2025).
+Not a separate company (national entity, plant, concession, holding vehicle, division) (21): Equinix Mexico, Stabilus México,
+Microsoft Mobile Sales International Oy, Microsoft Mobile Oy, ALSO Polska, Electrolux Poland, Grupo Adecco México, Credit Suisse Brazil,
+JCB do Brasil (JCB is an F1 partner), Porsche Hungaria, Viterra Polska, Bayer Oy, IKEA Industry Poland, Toyota Motor Manufacturing Poland,
+VF Apparel España, Jollibee Vietnam, Bradesco Consórcios, CCR Metro Bahia, Torsten Jansson Holding, PKC Group (Motherson division),
+Papelera Guipuzcoana de Zicuñaga (Iberpapel mill).
+Single-project vehicle (1): Belo Monte (Norte Energia). Russian (1): Kabosh. Not a commercial prospect (1): Kaohsiung Chang Gung Memorial Hospital.
+
+FOLLOW-UPS
+- Kimball International (JSI's likely parent, HNI subsidiary) and Motherson wiring harness division not researched.
+- Grieg Group: confirm post-split revenue of Grieg Maritime Group.
+- Brasif publishes a Formulário de Referência (scanned PDF, unreadable): confirm no security trades.
+- Hosts that would not resolve (domains guessed, may not exist): oscar.ro, oscardownstream.ro, oscar.com.ro, zicunaga.com,
+  ignaciodelascuevas.com, ggcsa.es, brasilolhos.com.br, srikoautomotive.com.br. Frequent 503s: roadis.com, recordgo.com, kazyon.com,
+  jcyinternational.com, iwayafrica.net.

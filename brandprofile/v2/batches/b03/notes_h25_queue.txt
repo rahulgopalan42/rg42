@@ -1,0 +1,41 @@
+KEY h25_queue (queue mode). INPUT in_h25.jsonl: 80 lines, all handled. Verified 2026-11-29.
+Result: MAIN 26 (Route A 19, B 1, C 6), WATCH 16, DUPS 38. WebSearch used: 6 of 6.
+
+check.py: every name run with website, without, without legal suffix, and under trading/English/parent names
+(scratch_h25/check1.txt). Trading-name checks caught: Industrial Farmacéutica Cantabria = Cantabria Labs (ALREADY DELIVERED b02;
+a MAIN record was written and then moved to DUPS), Grupo Alvic = ALVIC (b03), Adeslas Dental -> SegurCaixa Adeslas (b03), BUPA
+México -> Bupa (b01), Netto Poland -> Salling Group (master), Hilti Malaysia, Auchan Romania, B. Braun Brazil (master).
+
+Subsidiaries kept and marked (parent on master or F1 partner):
+- CEDC International (Żubrówka): parent Maspex IN MASTER. Owned by Russian Standard 2013 to Feb 2022; Maspex since Feb 2022
+  (pl.wikipedia Żubrówka (wódka)). No current Russian link found.
+- Norsk Medisinaldepot (Vitusapotek): parent NorgesGruppen IN MASTER (owner since spring 2026).
+- Ri Happy: controlled by Carlyle (F1 partner, Red Bull Racing). MetrôRio: Mubadala 51.5% (F1 partner, Abu Dhabi / São Paulo GPs).
+Regional entities recorded as the company: HarbisonWalker International -> Calderys (HWI is its Americas brand);
+Hitachi Vantara APAC -> Hitachi Vantara.
+
+Left out (DUPS): 6 already delivered/master via trading or parent name (above); 2 delivered by exact name (Bygma, Thon Gruppen);
+listed 4 (Per Aarsleff, Aker BP, Stockmann/Lindex Group, Desktop S.A.); national entities of multinationals 20 (Mexico x9 incl.
+Chirey, Atea Sverige, Also A/S, Microsoft Sweden, Hanson Australia, Holcim Egypt, Subsea 7 Norway, Gestamp Bizkaia, Saint-Gobain
+Polska, Hitachi Plant Technologies, PB-LOG, Cash and Carry Polska (probably Makro/METRO), Energie Romania (probably E.ON Energie
+România)); closed 1 (Heritage Home Group, Chapter 11 2018); not a commercial prospect 2 (Happy Block crypto token; Hungarian
+National Toll Payment Services, HU-GO now run by Magyar Közút).
+Identity not confirmed on a registry page: Cash and Carry Polska S.A., Energie Romania SA (DUPS on the most likely reading; a
+later run with registry access could confirm).
+
+No page (written to WATCH with the lead's figure marked unverified):
+- Harisun Tiles (harisuntiles.com does not resolve), Hassanesco (503), HICC (redirect loop), Henan Weiyili (does not resolve),
+  Hoang An Nhien (han.com empty), Hilalium & Sons / UR Home (no site), Hengxin Sports (thaijob.cc does not resolve),
+  Cotrisel (503 twice, no Wikipedia), FG Empreendimentos (site renders no text), Planiger (planiger.com does not resolve,
+  search found nothing), Logística y Transformación Láctea (search found nothing).
+Other WATCH (pages opened, no route shown): Gulf Contracting (Al Darwish United Group), Hanwha Power, DHAMAN (site pages 'not
+found'), Holool Aloula, Holding Carisma.
+Hosts that failed with ENOTFOUND (may be the session's network allowlist rather than dead domains): dzholding.lt, dzh.lt,
+harisuntiles.com, hnweiyili.com, greenbrier-maxion.com.br, calaf.es, planiger.com, thaijob.cc.
+
+Weak points in MAIN: Darius Zubas Holding (only the Coface figure; operating companies unknown, conf low); Hohenstein and Hipora
+(Route C rests partly on Clay staff counts, conf low); Tegra (B3 delisting on 26 Dec 2025 seen only in a search summary: confirm);
+Gulf International Bank ownership from a Zawya release (PIF primary shareholder), FY2025 results page refused; Higer revenue is
+from 2015; Güntner and Calderys indicators are group-level; GÜRİŞ qualifying revenue is its energy subsidiary MOGAN Enerji only.
+Signals: news pages read for Calderys/HWI, SPB, Hesburger, Ballesol, Harwal, GÜRİŞ, Tegra, Hitachi Vantara, Hohenstein, Hanwha
+Power; most other company sites refused (403/503) so signals_checked is "no" for them.

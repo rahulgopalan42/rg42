@@ -1,0 +1,27 @@
+h29_queue (queue mode), 29 Nov 2026. INPUT in_h29.jsonl: 80 lines, all handled.
+MAIN 16 | WATCH 30 | DUPS 34 (80 total, no name twice; every line parses as JSON).
+
+MAIN (Route A revenue unless stated): Grande Moinho Cearense, São Paulo FC, Supera Farma (JV of Eurofarma/Cristália, both delivered b02: same group, marked),
+Cervejaria Cidade Imperial, Bluevía Fibra (Telefónica/Vauban/Crédit Agricole JV), Draxton (GIS subsidiary; parent listed), Centro Carni Company, Frigicoll,
+Ushuaïa Entertainment (check Palladium Hotel Group ownership: Palladium is on the master), Derome, Arcturus, Ess-Food (possible Danish Crown subsidiary:
+on master), Scan (possible Lantmännen subsidiary: on master); Route C: Kipchimchim Group, Kuoni Tumlare (JTB subsidiary, JTB on master: marked), Lallemand.
+
+DUPS: listed 6 (Kelebek = brand of Doğanlar Mobilya Grubu, BIST DGNMO; Tokmanni; Mangels; Mitre Realty; Triunfo TPI; KIPCO);
+master / delivered 22 (Lidl x2, Kaufland BG, Penny HU, Phoenix HU, T-Mobile CZ (F1 partner), Kendall-Jackson = Jackson Family Wines, Tramontina Multi,
+KK Mart, PKP Intercity, Kross Russia (also Russian), KGS, Tvitec, Radiometer, KPMG x2, Norsk Butikkdrift (Coop Norge subsidiary), Coop Øst, Coop Väst,
+Lactalis x3); national entities 3 (Imperial Tobacco Polska, Orange Romania, EuroChem Agro Iberia); not a commercial prospect 1 (University Hospital
+of North Norway); holding vehicle 1 (Nemus Holding AB); closed (requires verification) 1 (Kidiliz Group: site redirects to an unrelated business).
+
+WATCH, 'no page' (site refused or did not resolve; lead figure kept, marked unverified): Vidara Life Ingredients, Kenindia, Kersia (search summary:
+IK Partners-owned, EUR 300m 2019 revenue; would meet Route A if confirmed), Keune, DLA Agro, KingNet, PKP Energetyka (EUR 1,311m Coface figure),
+Optima Facility Services, KJAC-Daikin, Knauf Industries, Usina São Manoel (BRL 1,062m Exame), AGIS (BRL 1,059m Exame), kuwait-market, L'ingénieur,
+Hidrocantábrico Distribución Eléctrica.
+WATCH, page opened but no route shown: KWFT (assets KES ~27bn, below thresholds), Kenzi Hotels, SLC Centro Oeste (maybe a unit of SLC Agrícola),
+Key Food, KKF, Kingsway Tyres, Kinisla, KKM (Clay bracket not credible), Knight Piésold, Kothari Agritech, KTEC Global, L.M. Group, La Caja (Caja de
+Seguros), La Halle (Groupe Beaumanoir brand, parent on master), Beijer Byggmaterial (possible STARK Group brand, STARK delivered b03).
+
+Highest-value follow-ups: Kersia, PKP Energetyka, Usina São Manoel, AGIS, Vidara, DLA Agro (ranking figures already meet Route A; only the page check is missing).
+WebSearch used: 6 of 6 (Kersia, Lallemand, Kuoni Tumlare, Cidade Imperial, Grande Moinho Cearense, Supera). Lallemand and Kuoni Tumlare indicators
+and Kuoni signals come from search-result summaries of the company's own pages (403 to direct fetch): conf low/medium, signals marked inferred.
+Clay revenue brackets were never treated as reported figures.
+Hosts that did not resolve in this session: ri.mangels.com.br, www.tokmanniryhma.fi, www.grandemoinhocearense.com.br, www.optima-fs.com, www.pge-ek.pl, www.edpredes.es.
