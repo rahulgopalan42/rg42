@@ -1,0 +1,19 @@
+h10_queue notes (29 Nov 2026). INPUT in_h10.jsonl: 47 lines (14 US P/C agencies from IJ Top 100 2026; 6 UK asset managers from ADV Ratings; 27 AMICE mutual insurers).
+WebSearch: 0 used (limit 0). All research by WebFetch. check.py run on each name, with website where one was found, without legal suffix and in English form; all NEW except "Northill" -> POSSIBLE North [F1 partner] (different brand, kept) and "AMMA" -> POSSIBLE Ammann Group (different company, kept).
+
+List pages used: https://www.insurancejournal.com/top-100-insurance-agencies/ ; https://www.advratings.com/top-uk-asset-managers ; https://amice-eu.org/about-amice/members/ (website links for mutuals).
+
+MAIN (8): King Risk Partners (B, self-stated fast growth), Signers National (B, ranking climb 64->43 and GWP growth), J O Hambro Capital Management (A, AUM GBP 16.5bn Sep 2026; Perpetual subsidiary), Colchester Global Investors (A, AUM USD 42bn 2021 - old), Veritas Asset Management (A, AUM USD 23.5bn 2020 - old; AMG affiliate), Northill Capital (A, AUM USD 95.1bn 2020 - old; northill.com now redirects to B-FLEXION, low confidence), L'Auxiliaire (A, CA EUR 281M 2025), Previsión Sanitaria Nacional (A, earned premiums EUR 296.4M 2025).
+WATCH (28): US agencies with revenue in the Route B band but no stated support on a page (AIS Insurance - Mercury Casualty subsidiary; Towne Insurance - TowneBank; Atlas Insurance Brokers; Bowen, Miclette & Britt; Christensen Group; The Mahoney Group; Crest Insurance Group) and 21 small mutuals with no figures or only one scale indicator (VLV, AMMA, Curalia, ELINI, EMANI, Betri Trygging, Fiskernes Forsikring, Ålands Ömsesidiga, Mutuelle de Poitiers, Gartenbau-Versicherung, P.A.S.I.A., Syndea, IPB, ITAS Mutua, Blue RE, Nira, Saltus TUW, TUW, Mutua dos Pescadores, MUSSAP, Mutual Médica).
+DUPS (1): Huntington Insurance (bank insurance arm of listed Huntington Bancshares, shares its brand and website).
+
+Not researched (no page about the company could be opened; no line written):
+- Starkweather & Shepley Insurance Brokerage (starkweather.com 503 on four attempts)
+- Superior Insurance Partners (Chicago) - domain not found (superiorip.com is an unrelated law firm; sipartners.com unrelated)
+- Turner Surety and Insurance Brokerage (Saddle Brook NJ) - domain not found (turnerinsurance.com is an unrelated PA agency)
+- Scott Insurance (Lynchburg VA) - scottins.com 403; scottinsurance.com is an unrelated CT agency
+- Genesis Asset Managers - giml.co.uk hosting suspended; genesisinvestment.com parked; Wikipedia 404
+- Majedie Asset Management - majedie.com 503; Wikipedia 404; ownership by Liontrust not verified
+- KÖBE (kobe.hu 403), Mutua de Propietarios (403), ECCU Assurance and Olivier (Lebanon) (no website on AMICE list; guessed domains did not resolve)
+Priority re-checks: ITAS Mutua (site returned only the title; may well meet Route A), Starkweather & Shepley, Scott Insurance (revenue USD 116M with other revenue), Majedie (probably merged into Liontrust).
+Signals: newsroom/news read for MAIN records where a page existed (signals_checked yes for 7 of 8; King Risk has no news page).

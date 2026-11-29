@@ -1,0 +1,26 @@
+e05_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: v2/batches/b03/in_e05.jsonl, 80 lines. All 80 checked with check.py (name with website where known, name alone, without legal suffix, English/brand forms, parents and brands). Output: MAIN 27, WATCH 0, DUPS 42, not researched 11.
+WebSearch: 0 used (limit 0). Sources: company sites and Wikipedia (raw/HTML via curl; Wikipedia returned 429 often), Fortune Türkiye page, elEconomista ranking page (detail pages blocked by captcha). No pages saved to disk.
+
+RESEARCHED - MAIN (27)
+Route A: Mederer Gruppe (Trolli), Actona Group, Gull New Zealand, Enviro NZ (formerly EnviroWaste), Hellers, Westland Milk Products, Bulgarian Energy Holding, ACMI, Pilyem (Doyum Piliç), Intertech (DenizBank IT arm; legal name İNTER-TECH BİLGİ İŞLEM), Grupo Bertolin, MND Group, Marmarabirlik, Saddle Creek Logistics Services, Matariki Forests, CONASA, 10 Roads Express, STF GROUP, ICAM, Natra, JDT (JD Technology), SOMOS Educação, adapa Group.
+Route C: Absolute Security, Agapes Restauration, Air Distribution Technologies, Adopt Parfums.
+Most promising: Mederer/Trolli, ICAM (EUR 56m capacity doubling, 2025), Absolute Security (CMO named, acquisitions Oct 2026), MND (consumer energy brand, HU/IT markets), adapa, ACMI.
+Flags for the user:
+- Actona Group: parent Lars Larsen Group is on the master (check.py POSSIBLE, Lars Larsen Group A/S). Kept as a subsidiary with its own brands; decide whether to send.
+- STF GROUP: listing on the Bolsa de Valores de Colombia not confirmed either way; verify before outreach.
+- Natra: Wikipedia infobox says privately held but still carries a "listed on Madrid" category; owner not named.
+- Many owners not stated on the pages opened (Enviro NZ, Hellers, Pilyem, Bertolin, MND, Agapes, ADT, Matariki, CONASA, adapa, Adopt, Natra): "requires verification".
+- Several Clay-only figures (Absolute, Agapes, ADT, Adopt) are modelled brackets; qualification uses Route C indicators instead.
+
+LEFT OUT - DUPS (42)
+Listed (22): AltaGas, ZC Rubber (SSE 603049 since Jun 2025), UPM-Kymmene, ENEA, Xpeng, Mills, Tauron, Geely Automobile, Coterra, Kervan Gıda, Webuild, ČEZ, Will Semiconductor (OmniVision), MasTec, Spotify AB, Eurocash, Mixue, Pembina, Sichuan Road and Bridge, SSAB, Josef Manner, Adolfo Domínguez.
+Already on master / delivered / F1: Pitt Ohio (delivered b01), Odd Reitan Private Holding (Reitan IN MASTER), RBS Ravago (Ravago IN MASTER), PepsiCo Alimentos México (F1 partner).
+Not a separate company: KIA México, Audi México, Costco de México, Coca-Cola NZ, Harvey Norman NZ, Hyundai Motor Manufacturing Czech, Magna International México, Electrix (now Omexom NZ, VINCI), SKN Caribecafé (NKG exporter; NKG also IN MASTER), Greenland Infrastructure Construction Group (Greenland Holdings, listed), China Nuclear Eng. & Constr. (group merged into CNNC 2018; operating company's listing not confirmed), Ad4Ventures (Mediaset VC arm).
+Not a commercial prospect / unidentifiable: Helse Sør-Øst RHF (public health authority), Österreichische Möbelindustrie (association), AIPM (domain is the Australian Institute of Project Management), 123g (garbage Clay row).
+
+NOT RESEARCHED (11) - no page about the company could be opened (domains did not resolve or were guesses; elEconomista detail pages blocked; WebSearch limit 0):
+Agroproducciones Oleaginosas (Madrid, CNAE 4633), GRA (Colombia, edible oils), Amla Explotaciones Turísticas (Madrid, hotels), PONTELAND (Brazil, retail/wholesale), R&R Family of Cos. (US 3PL), Taumata Plantations (NZ forestry), It Now SA (Barcelona IT; possibly the CaixaBank group IT company, CaixaBank Tech, not confirmed), COMPAÑÍA INDUSTRIAL DE PRODUCTOS AGROPECUARIOS (Colombia feed; NOT Contegral, whose legal name is Contegral S.A.S.), AIRVANCE Group (France, HVAC; airvancegroup.com and france-air.com unreachable), Al Kaid Soft Drinks (Yemen; site "coming soon"), Piensos del Segre (Lleida, feed).
+A later run with WebSearch allowance should take these 11.
+
+Validation: every line of e05_queue.jsonl and dups_e05_queue.jsonl parses as JSON; no name appears twice; WATCH file is empty (no candidate fell short of a route).

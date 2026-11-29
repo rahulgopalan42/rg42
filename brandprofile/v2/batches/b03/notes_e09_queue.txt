@@ -1,0 +1,34 @@
+e09_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_e09.jsonl, 80 lines. All names run through check.py with and without website, without legal suffix and in English form
+(e.g. Yangtze River Pharmaceutical, Pinko, Eurospin, Calidad Pascual, GKN Automotive, Applus, Suhail/Saud Bahwan, Falabella).
+WebSearch: 0 used (limit 0). WebFetch only; company sites first, Wikipedia (en/es/pt/de/pl/it) where the site failed.
+
+RESEARCHED - MAIN (30): Royal Boskalis, Toss (Viva Republica), Bahwan Engineering, Nesma Group, Unieuro, IDIADA, Zum, Drip Capital,
+Fourth Partner Energy, Bajaj Energy, SWM Environment, Domestika, Alte Leipziger, Metsäliitto (Metsä Group), Santa Farma, Indurama,
+Santa Bárbara Sistemas, Sabin, Banco Plata, Banco Falabella Chile, Banco Ripley Chile, Iguá Saneamento (input row IGUA RIO, recorded at
+group level), FirstFleet, Trimac, Roehl, TA Services, Brunei Energy Services and Trading, Humanis, Essel, Balta Group.
+WATCH: 0.
+Strongest: Banco Plata (USD 7.0bn valuation, USD 1bn annualised revenue, Mexico), IDIADA (EUR 358.7m revenue, automotive testing, OEM
+buyers), Boskalis (EUR 4.36bn revenue, EBITDA EUR 1.3bn), Toss (USD 7.4bn valuation 2021; MOU with Circle).
+Caveats for the user: Nesma Group's operating company Nesma & Partners is on the master; Bahwan Engineering may belong to Suhail Bahwan
+Group (IN MASTER) - owner not stated on its site; IDIADA's parent Applus was delivered in b02; Unieuro delisting not confirmed on a page
+(site says under direction and coordination of Fnac Darty); Banco Falabella Chile's own listing status not confirmed.
+Route C records resting mainly on Clay brackets + employee counts (weak): Bajaj Energy, SWM Environment, Domestika, Banco Ripley, Balta.
+
+LEFT OUT (DUPS, 46):
+- In master / already delivered: Yangtze River Pharmacy, Yanbal de Colombia, Banco Pichincha Perú, Coop Danmark, Emirates NZ, H&M Colombia,
+  Balluff Americas, Cris Conf (Pinko), Qualianza (Calidad Pascual), Spesa Intelligente (Eurospin), Dowlais (GKN Automotive; now Dauch).
+- Listed: Peab, SenseTime, Vopak, Luckin (OTC), Banco Hipotecario, Banco Patagonia, Banco Mercantil, BanBif, LPP, Fortum, Tutor Perini,
+  Granite, Northern Oil & Gas, Inter Cars, IMC, Gongniu, Banco Falabella Perú.
+- Not a separate company (national entity/division of a multinational): Equitrans (EQT), Foxconn CZ, Hyundai México, Assurant Brazil,
+  Dow Química Colombia, OMV NZ, Balfour Beatty US, Mota-Engil México, Tubacex Tubos Inoxidables, Circle K Sverige, Inditex México,
+  ArcelorMittal México, Imperial Tobacco NZ, GPC Asia Pacific, Banco Falabella Colombia.
+- Not a commercial prospect: Adamson University, Centrosur (public utility), OTE a.s. (Czech market operator).
+  Note: several national-entity DUPS rest on the name and the ranking's parent-country field, not on a page opened.
+
+NOT RESEARCHED (no page could be opened; no line written):
+- Banco BICE (bice.cl 403/503)
+- Şenur Elektrik Motorları (senur.com.tr 503)
+- Laboratorio Franco Colombiano Lafrancol (lafrancol.com is a parked domain; .com.co did not resolve; Wikipedia 404)
+- Iris Mobili (irismobili.it / .com do not resolve; it.wikipedia 404)
+Hosts that did not resolve: www.irismobili.it, www.irismobili.com, www.balta-group.com.
