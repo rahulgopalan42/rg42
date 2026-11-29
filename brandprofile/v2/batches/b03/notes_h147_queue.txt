@@ -1,0 +1,20 @@
+h147_queue NOTES (29 Nov 2026)
+Input: 14 lines (in_h147.jsonl), all from k25_registries_asia_a (Gansu and Yunnan 2026 private enterprise Top 100s, reproduced by cnpp.cn). All 14 accounted for: MAIN 13, WATCH 1, DUPS 0.
+check.py: every name run in the input pinyin form, in an English form, without suffix, and with website where one was found (ynjlgroup.com, yntb.com.cn); also Jianglin Group, Tongbian Electric, Huaideren Pharmacy, Hengrui Quartz, Senhui, Zhenghao. All NEW. found.py: Yunnan Jianglin on the discovery register only; others not found anywhere.
+
+Ranking pages opened and figures confirmed (Chinese names taken from them, put in aliases):
+- https://www.cnpp.cn/focus/3575337.html - Gansu Federation of Industry and Commerce, 2026 Gansu private Top 100, published 2026-10-17 (columns: rank, name, area, revenue in RMB 100m).
+- https://www.cnpp.cn/focus/3572933.html - Yunnan Federation of Industry and Commerce, 2026 Yunnan private Top 100, published 2026-10-01 (rank, name, revenue).
+All figures match the lead. Converted at CNY 0.14.
+
+MAIN (13), Route A revenue FY2025 (USD 152-179M):
+- Yunnan Jianglin Group (云南江磷集团股份有限公司): CNPP brand page confirms unlisted joint-stock company controlled by individuals, phosphorus chemicals, 1,000+ staff, exports to 20+ countries. conf medium.
+- Yunnan Tongbian Electric (云南通变电器有限公司): CNPP brand page confirms private (individual-held) transformer maker founded 1955. conf medium.
+- Yunnan Jiutai Pharmaceutical (云南省久泰药业有限公司): china.com feature of 27 Feb 2026 (promotional): private drug distributor, Huaideren pharmacy 1,000+ stores, Yunnan/Sichuan/Myanmar/Laos. signals_checked yes (no dated signal found beyond awards). conf medium.
+- The other 10 (Jiayuguan Chengyu Metal Materials, Yunnan Senhui Food, Zhenghao Holding (Yunnan) Group, Yuxi Hongshan Pellet, Yunnan Gangyou, Yunnan Muguang, Gansu Luoba Nonferrous Metals, Jiuquan Hengrui New Quartz Materials, Xibu Huanyu Construction, Gansu Hairong Communication): only the federation ranking confirms them. Ownership "requires verification" (the list is of private enterprises, but no page names owners), sector from the lead and the Chinese name, conf low, signals_checked no.
+WATCH (1): Gansu Yaoyu New Materials - RMB 1.071bn = USD 149.9M at the fixed rate, just below USD 150M; no Route B support found.
+
+no page (beyond the ranking): Jiayuguan Chengyu, Senhui Food, Zhenghao, Hongshan Pellet, Gangyou, Muguang, Luoba, Hengrui Quartz, Xibu Huanyu, Hairong, Yaoyu.
+Refused / unavailable: ynjlgroup.com and yntb.com.cn both 503 through the proxy (not retried in any other way). cnpp.cn site search returns only featured brands (no use).
+WebSearch used: 6 of 6 (Jianglin, Hengrui, Tongbian, Senhui, Jiutai, Hairong). Senhui and Hairong searches found no page naming the company; Hengrui search showed only a Gansu ecology department file title about its 650,000 t/yr high-purity silicon project (not opened).
+Open points: owners and listing status of the 10 ranking-only companies; whether Zhenghao Holding (Yunnan) is part of a wider Zhenghao group.
