@@ -1,0 +1,47 @@
+k23_registries_latam - batch 3, fourth instruction, MODE sweep (Latin America revenue route from registries and rankings). Run 29 Nov 2026.
+Checking: found.py logic (check.py + batch 3 registers + discovery + older sheet) run in one process (scratch helper), plus a suffix-stripping
+name key (S.A.S., S.A., Ltda, C.I., E.S.P., S.C.A., SpA, S.A. de C.V. ...) and a brand-level pass (legal name without suffix, country word,
+"Comercial/Distribuidora/Supermercados/Grupo"): 65 rows removed at brand level (list in scratch_k23/brand_removed.json, e.g. Avianca,
+Bavaria, Kenvue, Canpack, NTT Data, PayJoy, Koch Hipermercado, Savegnago, Jumbo (Cencosud), Nestlé, Komatsu, Sherwin-Williams, Mercado Libre,
+CMPC, CCU, Finning, Telepizza, Cermaq, Nutreco). 10 generic-word brand matches were judged different companies and kept with a note.
+5 non-profit / municipal bodies dropped (Club Hípico kept). Thresholds used: revenue USD 75M+ (Route B floor) for revenue lists.
+
+SOURCE | Supersociedades "10.000 Empresas más Grandes del País", FY2025 cut, Socrata dataset https://www.datos.gov.co/resource/6cat-2gcs.json (all 10,000 rows read; 958 with operating revenue >= COP 0.306 trillion, about USD 75M) | companies on it: 958 | already known: 771 | listed, F1 partner or on the master: 27 | not found anywhere: 160 | of those with a qualifying figure: 160
+SOURCE | Same dataset, FY2024 cut (875 rows >= USD 75M; to catch companies that fell below in 2025) | companies on it: 875 | already known: 852 (mostly the 2025 rows and k28's 2024 top-1000) | listed, F1 partner or on the master: 21 | not found anywhere: 0 (1 found, merged/removed at brand level) | of those with a qualifying figure: 0
+SOURCE | Ranking ABRAS 2026 (Brazilian supermarkets, FY2025 gross revenue, NielsenIQ), SuperHiper no 592 PDF https://superhiper.abras.com.br/pdf/325.pdf (national table; 184 distinct companies with revenue >= BRL 417M, about USD 75M) | companies on it: 184 | already known: 20 | listed, F1 partner or on the master: 5 | not found anywhere: 149 | of those with a qualifying figure: 149
+SOURCE | Portal Chile, SII-based rankings: "Líderes empresariales (score integral)" top 300 https://www.portalchile.org/rankings/lideres-integrales and "Trabajadores" top 100 https://www.portalchile.org/rankings/trabajadores (public bodies, universities, armed forces filtered before checking) | companies on it: 344 | already known: 56 | listed, F1 partner or on the master: 43 | not found anywhere: 218 | of those with a qualifying figure: 0 (employees 7,000+ or composite score only: Route C indicators)
+SOURCE | Portal Chile "Sucursales" and "Proveedores del Estado" rankings https://www.portalchile.org/rankings/sucursales, https://www.portalchile.org/rankings/proveedores-estado (partially parsed: 52 and 46 rows read of 100 and 88) | companies on it: 95 | already known: 29 | listed, F1 partner or on the master: 9 | not found anywhere: 54 | of those with a qualifying figure: 0 (indicators only)
+SOURCE | Panamá América article on the E&N 200 largest companies of Central America and the Dominican Republic (data from 2000), https://www.panamaamerica.com.pa/economia/tagaropulos-cerveceria-nacional-y-grupo-melo-las-empresas-mas-grandes-de-panama-51675 (only the 8 with USD 75M+ then) | companies on it: 8 | already known: 1 | listed, F1 partner or on the master: 1 | not found anywhere: 6 | of those with a qualifying figure: 0 (2000 figures, name leads only)
+
+TOTALS: about 1,560 distinct companies checked (2,464 rows across sources, the FY2024 Colombian cut overlapping FY2025). DISC: 587 lines
+(Colombia 160, Brazil 149, Chile 272, Panama 6); 309 with a revenue figure of USD 75M+ (143 at USD 150M+ = Route A revenue, 166 Route B band).
+COP converted at an ASSUMED 1 COP = USD 0.000245 (no COP rate in the brief; same as k28); BRL at 0.18. Colombian figures are registry
+(verified) revenue; ABRAS figures are self-reported to the association (marked estimate). Many DISC rows are national subsidiaries of
+foreign or listed groups (e.g. Samsung, Schlumberger, Louis Dreyfus, Carrefour Brasil, Walmart Chile entities): kept because found.py did not
+know them by those names; queue researchers must apply the subsidiary rules (rule 7) and drop national entities of multinationals.
+
+SOURCES THAT WOULD NOT OPEN, AND WHAT WAS TRIED
+- Expansión 500 (Mexico) 2026: the article https://expansion.mx/empresas/2026/06/01/las-500-empresas-mas-importantes-de-mexico-2026 opens but
+  the full list is in the magazine edition; tried expansion.mx/las-500-2024..2026 data pages (JS shell, no data), /ranking/ URLs (404),
+  Mundo Ejecutivo 1000 (WebSearch; the Ibero Puebla hemeroteca PDFs are 403/404). Mexico not covered by this run.
+- Peru Top 10,000: paywalled; WebSearch found no free 2025 list (peru-retail rankings page, Andina note only). datosabiertos.gob.pe API did not
+  return JSON. Not covered.
+- Argentina: Prensa Económica "1.000 empresas que más venden" is behind "Acceder para ver completo"; Revista Mercado 1000 only as 2015 and
+  older pages without the table. Not covered.
+- AméricaEconomía 500 (rankings.americaeconomia.com): HTTP 522 on all URLs.
+- Central America / Caribbean: E&N "100 empresas que más facturan" is subscription-only (revistaeyn.com); Revista Summa 403; Forbes
+  Centroamérica has no company revenue ranking; Deloitte MECA 2026 PDF is a call for entries with no winners list.
+- Valor 1000 (Brazil): paywalled (k27 also could not open it); Amanhã "500 Maiores do Sul" is a JS shell without the table.
+- Uruguay XXI exporters ranking: page opened without the ranking file.
+COMPARABLE SOURCES NOT REACHED: Supersociedades FY2023 and earlier cuts beyond the threshold (same dataset, 10,000 rows per year); Ecuador
+Supercias (done elsewhere); Peru SMV unlisted bond issuers; Chile CMF registered (unlisted) issuers; Argentina CNV debt issuers (ON);
+Brazil OCB / MundoCoop largest co-operatives, ABAD distributors ranking, Época 360, Valor Grandes Grupos; Mexico ANTAD members, CNBV unlisted
+issuers; Guatemala, Costa Rica (PROCOMER exporters), Dominican Republic (DGII large taxpayers), Paraguay, Bolivia (Nueva Economía 300),
+Uruguay (Uruguay XXI exporter ranking file). WebSearch limit (6) used up.
+
+WHAT THIS SWEEP KEPT FINDING: mid-sized, family-owned national champions with registry or association revenue of USD 75M to 600M that
+publish no English material and were absent from Clay-style revenue searches: Colombian coffee, banana, palm-oil and flower exporters,
+fuel distributors and regional retailers (S.A.S. family companies), and Brazilian regional supermarket and cash-and-carry chains
+(Muffato, BH, Zaffari, Giassi, Angeloni-type groups, many from the South and North-East). Chile's SII-based lists surfaced large
+private employers (staffing, retail operators, food processors, auto distributors) but only as indicators; revenue for them still has
+to be found (CMF filings or company pages).
