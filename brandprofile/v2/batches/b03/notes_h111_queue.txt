@@ -1,0 +1,40 @@
+h111_queue (queue mode), 29 Nov 2026. INPUT in_h111.jsonl: 80 lines, all handled.
+Researched: MAIN 45, WATCH 12. Left out: DUPS 23.
+
+check.py run on every name with website, without legal suffix, under trading/former/English names
+(e.g. Icdas, AJet, Italcol, Sonda Supermercados, Turkish Aerospace/TAI, SDC, Madagascar Airlines, Å Energi, Select Medical, Organon).
+
+DUPS by reason
+- already on master / delivered: Sonda Supermercados (b03), İçdaş (master), AJet (b01), Italcol (b03), TUSAŞ (= Turkish Aerospace Industries, master),
+  SDC Builders (= SDC, b02), Air Madagascar (successor Madagascar Airlines delivered b03), Glitre Energi (now Å Energi, delivered b03),
+  Physio (brand of Select Medical, master), Dermavant (redirects to Organon, delivered b03)
+- listed: Barrenjoey (Magellan merger completed 1 Jul 2026; Barrenjoey Group Limited, ASX: BJY, per search results)
+- not a separate company: Samsung Electronics Colombia, Quadrant-Amroq Beverages (PepsiCo bottler; PepsiCo is an F1 partner),
+  Lupin Life Sciences, DLF Assets, Ak-pa Tekstil (export arm of Akkök Group; Akkök itself is NEW on check.py and worth a look)
+- single-project vehicle: Fraport TAV Antalya (airport concession JV of two listed groups)
+- closed: Tolent (administration), Michael Lonsdale (dissolved / liquidation), Air Albania (licence suspended Dec 2025)
+- not a commercial prospect: Agencja Rozwoju Przemysłu (state development institution)
+- parse errors / repeats: "105 252.884.720,84 %131,5" (TİM list parse error, not a company); Liyangzhonglianjindianzishangwu (= Liyang Zhonglianjin E-commerce)
+
+WATCH (no route shown): Speller Metcalfe (only a 2019 figure), Liangang Steel and Hubei Xinmao (ACFIC list is an image; Chinese names unknown),
+Lupin Diagnostics, Lupin Manufacturing Solutions, LupinLife Consumer Healthcare (the lead's figure is listed Lupin's consolidated figure),
+Vistaar, Clix Capital, Boxed, Clone (Clay brackets only), Jumei (USD 1bn was a 2016 non-binding bid), ALE (possible run-off book).
+
+no page (written to WATCH with the lead's figure marked unverified): Vistaar Financial Services (403), Boxed (403, Wikipedia 404).
+Partly verified (company pages refused, figure from ranking or registry directory only): AD Auto Total (403), Network One Distribution
+(domain does not resolve), Liyang Zhonglianjin, Yunnan Hongtai, Huaxing, GAC Commerce, Beiguo Renbai, Guangwu (Baidu Baike empty),
+Líder Comércio e Indústria (no site found), Alfa Global, Centrosinergija, Case Farms (Top 100 chart did not render), AMS (403).
+
+Funding cases (rule 3): 4G Clinical USD 230M growth equity (Jun 2021, round); Ardoq USD 125M Series D (Mar 2022, round);
+Bringg USD 100M Series E (Jun 2021, round); Cornerstone Robotics USD 200M (Nov 2025) + USD 70M Series C (Jan 2025) added = USD 270M;
+Civitatis EUR 100M Vitruvian (2022; the 2024 USD 50M not counted, may be secondary); Enable Injections USD 215M "financing" (Jan 2022)
+type not stated, so Route C. Truhome: Warburg INR 1,200 crore (2024) + INR 417 crore (2025). Database totals were not used.
+
+Points to note
+- Truhome Finance had SEBI approval for an INR 3,000 crore IPO (July 2026 article says not yet listed): if it has listed since, remove it.
+- Cerdia (ex-Acetow) runs a plant in Serpukhov, Russia; HQ Basel; tobacco-filter exposure.
+- TXRE Advisers' link to Hillwood (Perot family) rests on the lead's website field; Hillwood itself may be the better prospect.
+- HGS healthcare business (Baring 2021, USD 1.2bn EV): current trading name not found.
+- RON, BAM and RSD conversions use EUR rates (RON 4.97/EUR) because the brief gives no rate for them.
+- Hosts that did not resolve: networkone.ro, network1.ro, aramis.ro, vassbakk-stol.no, hgshealthcare.com, akpatekstil.com.tr.
+- WebSearch used: 6 of 6 (Truhome, Lupin subsidiaries, Ardoq, Physio, Barrenjoey, Cornerstone Robotics).
