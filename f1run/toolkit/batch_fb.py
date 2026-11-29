@@ -57,7 +57,7 @@ def pack(rs, CBx, lim):           # strict order: never move a lower-ranked bran
     out = []; cur = []; n = 0; held = False
     for r in rs:
         kx = len(CBx[r['brand']]['people']); h = r['_tier']
-        if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 40)): out.append(cur); cur = []; n = 0   # held brands get their own folder
+        if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 60)): out.append(cur); cur = []; n = 0   # held brands get their own folder
         held = h; cur.append(r); n += kx
     if cur: out.append(cur)
     return out

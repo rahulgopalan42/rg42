@@ -29,9 +29,9 @@ rep = [
   "                   'Template + contacts' if kx else 'Template only (no contacts found)', kx, mmu, '', key_flags] + [(r.get('priority') or {}).get(k, '') for k in ('affordability', 'fit', 'appetite', 'open_door')])"),
  ("    ws.append(['-', '-', '-', r['_tab'], r['_user'], r['brand'], '', '', 'Not built: ' + reason[:300], 0, '-', '', ''])", "    ws.append(['-', '-', '-', r['_tab'], r['_user'], r['brand'], '', '', 'Not built: ' + reason[:300], 0, '-', '', '', '', '', '', ''])"),
  ("for wsx, widths in ((ws, [9, 10, 34, 22, 30, 26, 9, 70, 30, 9, 26, 11, 100]),", "for wsx, widths in ((ws, [9, 10, 34, 30, 30, 26, 9, 70, 30, 9, 26, 11, 100, 9, 9, 9, 9]),"),
- # no-contact brands get their own TEMPLATE ONLY folders (max 40 brands each), after the CHECK FIRST folders
+ # no-contact brands get their own TEMPLATE ONLY folders (max 60 brands each), after the CHECK FIRST folders
  ("kx = len(CBx[r['brand']]['people']); h = r['_tier'] >= 2", "kx = len(CBx[r['brand']]['people']); h = r['_tier']"),
- ("if cur and (n + kx > lim or h != held): out.append(cur); cur = []; n = 0", "if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 40)): out.append(cur); cur = []; n = 0"),
+ ("if cur and (n + kx > lim or h != held): out.append(cur); cur = []; n = 0", "if cur and (n + kx > lim or h != held or (h == 3 and len(cur) >= 60)): out.append(cur); cur = []; n = 0"),
  ("""    chk = all(r['_tier'] >= 2 for r in b)\n    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"CHECK FIRST - " if chk else ""}priority""",
   """    chk = all(r['_tier'] >= 2 for r in b); tonly = all(r['_tier'] == 3 for r in b)\n    label = f'{tag} - Batch {i:02d}'; folder = f'Batch {i:02d} - {"TEMPLATE ONLY, no contacts - " if tonly else "CHECK FIRST - " if chk else ""}priority"""),
  ("f'Batch {i:02d}' + (' (check first)' if chk else '')", "f'Batch {i:02d}' + (' (template only)' if tonly else ' (check first)' if chk else '')"),

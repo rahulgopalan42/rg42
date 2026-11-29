@@ -41,3 +41,13 @@ def idx(r):
     if b != a: r['f1_audience'] = b; return True
     return False
 edit('Mohawk Industries', idx); edit('Masco', idx)
+
+# Banned words must not appear anywhere in the pack, notes included.
+import re
+def nobanned(r):
+    ch = False
+    for i, x in enumerate(r.get('flags') or []):
+        y = re.sub(r'\bhonestly\b', 'fairly', str(x)); y = re.sub(r'\bgenuinely\b', 'truly', y); y = re.sub(r'\bactually \b', '', y)
+        if y != x: r['flags'][i] = y; ch = True
+    return ch
+edit('WuXi AppTec', nobanned); edit('W. P. Carey', nobanned)
