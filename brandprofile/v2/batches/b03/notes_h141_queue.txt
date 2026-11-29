@@ -1,0 +1,25 @@
+h141_queue NOTES (29 Nov 2026). INPUT in_h141.jsonl: 53 lines, all handled. MAIN 27 | WATCH 10 | DUPS 16.
+check.py was run on every input name, with and without its website, and on short, legal-suffix-free, English, trading and Chinese forms (the Chinese names were decoded from the four CNPP tables). It was also run on the parents (JA Solar, LONGi, TCL Zhonghuan, Shanshan, China Shengmu, SF Holding/SF Express, Baofeng Energy, Stalprodukt, YPF). Every final MAIN/WATCH name was re-checked: all NEW. The one exception is a POSSIBLE match of Jiachen against Inner Mongolia Mengtai Group, which is a different company. VEBEG vs Vebego (POSSIBLE): different companies.
+WebSearch used: 6 of 6 (Vietnamese tickers VSF/VIF; Xinhuan Silicon shareholders; WSA Co equity; Badeel; Windhoek Country Club; Bolesławiec ceramics).
+
+RESEARCHED - MAIN (27)
+State or other non-Chinese (8): WAPCOS (Route C: 75+ countries, ADB No.1 ranking, Mini-Ratna Cat I; 100% Government of India), VTT (Route A backing: 100% Finnish state, EUR 100M government grant; operating income EUR 309M, 2,349 staff), WARS (Route C, low: 1,400 staff; PKP Intercity 50.02%), Węglokoks (Route C, low: steelworks group, figures 2010/2013, site 503), ZGH Bolesław (the lead said "State Treasury company", which is out of date: privatised 2012, Stalprodukt S.A. (listed WSE) holds 94.93%. Route C: 1,800 staff, largest zinc producer in Poland, Montenegro subsidiary), Yugoimport SDPR (state arms trader: compliance flag, fit nil), Vinafood 1 (state corporation, backing only), Western Sydney International Airport / WSA Co (up to AUD 5.3bn Commonwealth equity, from search summaries of finance.gov.au/ANAO: those pages returned 503).
+China ranking-only (19, conf low). These rest on company-reported FY2025 revenue in the Gansu, Yunnan and Inner Mongolia ACFIC top-100 lists and the Zheshang 2026 Top 500 (cnpp.cn): Gansu Guotong, Gansu Dongfang Titanium, Gansu Laian Energy, Yunnan Tianguang Materials, Inner Mongolia Fuyuan, Yunnan Yingmao, Jiachen International Trading, Jiayuguan Hengjingyuan Aluminium, Inner Mongolia Shuangxin Energy Chemical, Jiangxi Jintaihe, Lanzhou Zhongbang Cable, Gansu Xinshuntai Aluminium, Zhejiang Panxing, Inner Mongolia Shengli Civil Explosives, Inner Mongolia Shuofeng, Qiaoluming, Mengzi Mining and Metallurgy, Zhejiang Huimiao, Yunnan Duobao Cable. No company site was found for any of them (guessed domains were unrelated or did not resolve). Joint-stock (股份) forms are flagged for a listing/NEEQ check.
+News pages read (signals_checked yes): VTT, Yugoimport, Vinafood 1, YCRT (WATCH). The rest are "no": the news pages of WAPCOS, WARS and ZGH returned 404 and Węglokoks returned 503.
+
+WATCH (10)
+'no page' (lead kept, unverified): Uranium Corporation of India (ucil.gov.in -> uraniumcorp.in renders empty), VEC (vec.vn 503; vov.vn 403), BIOMED Lublin (domain does not resolve here).
+Page opened, below scale or no figure: Uzdrowisko Krynica-Żegiestów (670 beds), Uzdrowisko Rabka, Windhoek Country Club (NAD 205.6M revenue 2023/24 = ~USD 11M), Zakłady Ceramiczne Bolesławiec (PLN 51M 2025, loss), YCRT (no figure; coal).
+Probable listed parent, not confirmed: Inner Mongolia Xinhuan Silicon (possibly TCL Zhonghuan) and Gansu Baofeng New Energy (possibly listed Baofeng Energy). Both qualify on ranking revenue if they are independent.
+
+LEFT OUT - DUPS (16)
+Listed: VIMC/Vinalines (MVN, traded since 08/10/2018), Vinafor (VIF, HNX since 03/02/2020), Vinafood 2 (VSF, UPCoM since 23/04/2018). All three are from finance.vietstock.vn. UPCoM is the over-the-counter tier (cf. the open K-OTC question).
+Not a commercial prospect: VTV, VRT, Yle, Verkehrsbetriebe Glattal, VEBEG (federal disposal agency).
+Holding vehicle: Badeel / Water and Electricity Holding Co (100% PIF, selling IWPP stakes).
+Not a separate company: Y-TEC (YPF technology arm), the JA Solar Qujing base, the LONGi Huaping base, Inner Mongolia Zhonghuan (80% Tianjin Zhonghuan, China Daily profile), Inner Mongolia Shanshan, the Shengmu operating unit, and SF Express Lanzhou (SF Group already delivered). The JA Solar, LONGi, Shanshan and Shengmu links are judged from the name only: for the reviewer.
+
+SOURCES THAT WOULD NOT OPEN
+Refused (final): vov.vn 403, pif.gov.sa 403, en.wikipedia.org 429 (rate limit). 503: vec.vn, weglokoks.com.pl, finance.gov.au, ministers.finance.gov.au. Did not resolve in this session's network: westernsydney.com.au, biomed.lublin.pl, ceramicboleslawiec.com (the company's site is zakladyboleslawiec.com), wsaco.com.au, wehc.com.sa. Empty render: uraniumcorp.in, wsiairport.com.au. Lead website wrong: badeel.sa (an unrelated digital company), panxing.com.cn (domain for sale), qiaoluming.com (unrelated).
+
+NOT DONE
+No annual-report PDFs (WAPCOS, VTT, Węglokoks, Yugoimport) and no Chinese company sites or shareholder registers. The Bolesławiec and Windhoek figures and the WSA equity come from search summaries plus one opened article (Windhoek).
