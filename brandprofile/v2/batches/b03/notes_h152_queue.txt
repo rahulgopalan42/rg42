@@ -1,0 +1,44 @@
+h152_queue - queue researcher, 29 Nov 2026. INPUT in_h152.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 39 (Route A 38, Route B 1), WATCH 25, DUPS 16 (39 + 25 + 16 = 80).
+check.py run on every name as given, and again with websites, without legal suffix and in English / trading forms (Groupe Dubreuil,
+Wilson Parking, Sonepar, Dalkia, Haier Smart Home, Longcheer, FinDreams/BYD, Alfresa, Valor Holdings, J.R. Simplot, BGIS, Bathla,
+COFCO International, Medgulf, V-drug, Union Life etc.). WebSearch used 4 of 6. Network: many French, Norwegian and Chinese company sites
+did not resolve, returned 503/403 or sat behind bot checks; proff.no blocked (403), so Norwegian shareholders are not confirmed.
+
+DUPS (16)
+- Already delivered / on master: Dubreuil (= Groupe Dubreuil, b03), Wilson Parking Australia 1992 (Wilson Parking, b03), Dalkia Eastern
+  Europe (Dalkia, master), Sonepar India (Sonepar, master), BIFM Aus Holdings (trades as BGIS APAC; BGIS on master).
+- Listed / part of listed group: Yatharth Hospital (NSE/BSE, QIP document on its investor page), Nanchang Longqi (Longcheer, SSE 603341),
+  Chongqing Haier appliance sales entity (Haier), Xi'an FinDreams Battery (BYD plant entity), Kioxia Iwate (Kioxia fab),
+  Bandhan Financial Services (became Bandhan Bank; IFC 'Bandhan Banking Transformation').
+- Vehicles / not commercial prospects: Zafiri Investments (investment vehicle), Rutas del Valle (single toll-road concession; IDB figure is
+  a loan), Scancem International DA (HeidelbergCement Africa holding), Klinchenberg B.V. (Scatec-Norfund-BII hydro JV holding),
+  Soma Kyodo Power (single coal plant JV of Tohoku Electric and JERA).
+
+MAIN highlights: COFCO International (lead row 'COFCO Agri Limited'; USD 34.5bn 2025 revenue, Forbes Brasil; state-owned COFCO parent),
+Union Life Insurance (RMB 18.8bn GWP 2016 per IFC; RMB 200bn+ assets on its site), Chateraise (JPY 187.8bn; 3 dated signals 2026),
+Cataler (JPY 196bn; sponsors a Shizuoka youth baseball tournament), Kanakan (JPY 183bn FY2026), Chubu Yakuhin / V-drug (JPY 183bn, 571
+stores, Valor subsidiary), Lawrence & Hanson (AUD 1.12bn; Sonepar subsidiary - parent on master, kept and marked), Agri Beef, Rastelli,
+Lopez Dorada, CS Beef Packers (half Simplot, on master), Kenosha Beef (Birchwood Foods), Crystal Creamery, Texas Electric Cooperatives,
+7 French dealer groups (Journal de l'Automobile 2025 ranking; Neubauer and Synethis family-owned on their sites), 8 Norwegian companies
+(Brønnøysund 2025 accounts, NOK 1.6-1.9bn, just over the line; First Seafood has 2026 ownership change and Australia expansion),
+3 Belgian (Trends Top turnover EUR 136-138m, at the USD 150M line), Radhamani Textiles (Route B; ICRA body did not render).
+Most MAIN records are regional B2B firms with low fit; signals_checked "yes" only for Chateraise, Kanakan and First Seafood.
+Records resting only on a ranking page (coki for TS Alfresa, Yoshida Sekiyuten, R&C Holdings, Hitachi-GE Vernova; registry only for
+European Cruise Service, Nardo Bil, Nils Sperre) are conf low.
+
+WATCH (25)
+- MedGulf (IFC USD 124M equity 2012; check.py flags the Saudi-listed sister Medgulf; current state unverified), Recovery do Brasil (IFC
+  equity went to an NPL SPV), Egyptian Refining Company (single refinery; equity not separable from subordinated loans).
+NO PAGE (written to WATCH with the lead figure; ranking or registry figure kept, identity / owner not confirmed on any other page):
+  Pautric, Priod, LG Automobiles (French dealers; sites did not resolve or 503; groupe-lg.fr is an unrelated concrete firm),
+  STX Beef, Valley Queen Cheese, Lone Star Beef Processors, Branding Iron Holdings (US; brandingiron.com is an unrelated agency),
+  Fletcher International Group, Lanai (AU) 1, Cairnton Holdings (ABR business names Sydney Newspapers / The Bulletin Newspaper Company),
+  Pacific Invest December 2004, Po Street Capital, Realwise Holdings, Australian Meat Group (ABR opened for each; business not identified),
+  Yingtan Hujiang Copper-based New Material, Jiangxi Jimin Kexin Group, Jiangxi Yuanqiao Metal, Shanghai Suolai Information Technology,
+  Guangdong Dongqin Technology, Taifeng Heyuan (Jiangyin) Energy Chemical, Hunan Agricultural Development Investment Group,
+  Sinohydro Bureau 8 (likely a PowerChina unit -> DUPS once confirmed). Chinese names decoded from the CNPP ranking tables.
+
+Not researched: none. Sites to retry with another network: groupe-neubauer.fr, groupe-priod.fr, pautric.fr, cofcointernational.com
+(403), jiminkexin.com (403), icra.in rationale 146066 (502), proff.no (403), stxbeef.com and nardobil.no (bot checks).
