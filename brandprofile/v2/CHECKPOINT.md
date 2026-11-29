@@ -16,7 +16,21 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 22:03 UTC (newest).** SENT at 21:58 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 29 Nov 2026 22:08 UTC (newest).** Nothing sent since 22:01. z06 APPLIED at 22:07 (not yet in a file the user has):
+`manual_dups.json` +5 out (Chryso, Quickmart, TV8, VDK Groep, Guangdong Jingbangda Supply Chain Technology), `ver_z06.jsonl` (14
+patches), `hold_extra.txt` (VDK Groep settled; the Yanwen line now names the record, "Yanwen Logistics": under the old wording it
+was NOT held, so it is in the 21:38 and 21:58 files; 17 of the 33 questions stay unconfirmed and their holds remain). In the user's
+21:58 file and leaving the next one: Chryso, TV8, Guangdong Jingbangda, Yanwen Logistics (held), plus whatever the verification
+and owner checks take off (Comar, Baotou Meike, Hainan Jinhai Pulp & Paper, Amal Group, Masisa ...). WEB SEARCH: researchers
+report a cap of 200 searches shared by every agent ("session-wide" / "turn-wide"), used up at about 22:00: z06 ran no search,
+the owner checks ran out part-way. Until it resets, researchers work by reading pages only; a second pass over the "owner not
+found" rows (o01-o04: 94 so far) needs searches. OWNER-CHECK SAMPLE (o01+o02, 80 rows drawn evenly from the 284): owner found for
+30: 21 independent, 6 subsidiaries of listed groups (kept and marked), 3 subsidiaries of private groups; none listed, closed or a
+mere plant; 50 not found. o03, o04, o08 are back too (2 + 1 not separate companies). RUNNING at 22:08 (twenty): h174, h176-h178,
+w56-w59, o05-o07, r46-r54. Pending: r55-r67, g17-g24, clay_i13-i23 (32 keys). Research files finished since the 21:55 build:
+h175, h179, ver_w52, w54, ver_o01-o04, o08, ver_z06.
+
+**STATE AT 29 Nov 2026 22:03 UTC.** SENT at 21:58 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 12,099 qualified (High 10, Medium 799, Watchlist 7,729, Low 3,561; Tier 1 185, Tier 2 676, Tier 3 2,580, Tier 4 4,788, Tier 5
 1,672, no tier 2,198) and 2,744 on Verification Required; list page version 11. SENT at 22:01: the coverage workbook rebuilt
 (`reports/F1-Research-Coverage-and-Register.xlsx`; it counts 12,179 qualified, 2,749 to verify, register 113,537, not yet
