@@ -16,3 +16,10 @@
 {"name": "Copec", "why": "listed: the Copec fuel-station brand belongs to Empresas Copec (Santiago Stock Exchange, ticker COPEC, per en.wikipedia)"}
 {"name": "ARAUCO DO BRASIL", "why": "not a separate company: Brazilian unit of Arauco (Celulosa Arauco y Constitucion, subsidiary of listed Empresas Copec)"}
 {"name": "CERVECERIA DEL VALLE", "why": "not a separate company: subsidiary of Bavaria (AB InBev, listed) listed under Bavaria's subsidiaries on bavaria.co; brews Bavaria's brands, no consumer brand of its own"}
+{"name": "EMPRESA DE NAVEGACAO ELCANO", "why": "not a separate company: 'Filial brasileira do Grupo Elcano' per elcano.com.br (the parent Grupo Elcano is NEW on check.py and could be researched itself)"}
+{"name": "LOG-IN", "why": "listed (B3, Log-In Logística Intermodal S.A.): IR site shows SAS Shipping Agencies Services (MSC) 73.51%, Alaska Investimentos 14.97%, others 10.38% and a 3Q26 earnings release; verify the listing is still active"}
+{"name": "ACERIAS PAZ DE RIO", "why": "listed (Bolsa de Valores de Colombia, ticker PAZRIO, per es.wikipedia; 2026 share issuance on pazdelrio.com.co)"}
+{"name": "CABLES DE ENERGIA Y DE TELECOMUNICACIONES", "why": "not a separate company: Centelsa is sold as 'Centelsa by Nexans' on Nexans' Colombian site nexans.co (Nexans is listed)"}
+{"name": "Al Jaber Engineering W.L.L", "why": "POSSIBLE treated as duplicate: check.py matches Al Jaber Group (master: All New Brands); jec.qa returned only its title, so its relationship to that group could not be ruled out: verify"}
+{"name": "Liconsa", "why": "not a commercial prospect: Mexican federal social-supply milk company within the gob.mx government portal (liconsa.gob.mx transparency section)"}
+{"name": "EQUATORIAL TRANSMISSAO", "why": "not a separate company: transmission unit of the Equatorial group (Equatorial Energia, listed on B3); equatorialenergia.com.br refused the fetch, so verify"}

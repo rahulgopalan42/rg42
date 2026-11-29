@@ -7,4 +7,55 @@ Page caps for a country line: P1=3, P2=2, P3=2. Rows appended after every page.
 Descriptions are shortened excerpts of the Clay text (owner/parent/listing sentences kept); nothing added from memory.
 Two rows carry the country Clay gave, not the HQ filter country: Delek Motors (Clay: Iran), Beit ELGomla (Clay: United States).
 
-(status table: see FINAL section below)
+FINAL: 19 pages read, 365 rows saved (Clay returned 20 rows a page except Israel 1B+ p2 = 7 and Israel 500M-1B p2 = 18).
+
+Query                                            pages  rows  hasMore at stop
+Turkey HQ | 1B-10B,10B-100B,100B-1T                3      60    true  (unfinished, P1 cap reached)
+Turkey HQ | 500M-1B                                2      40    true  (unfinished, P2 cap reached)
+Turkey HQ | 200M-500M                              2      40    true  (unfinished, P3 cap reached)
+Israel HQ | 1B-10B,10B-100B,100B-1T                2      27    false (complete)
+Israel HQ | 500M-1B                                2      38    false (complete)
+Israel HQ | 200M-500M                              2      40    true  (unfinished, P3 cap reached)
+Egypt HQ  | 1B-10B,10B-100B,100B-1T                3      60    true  (unfinished, P1 cap reached)
+Egypt HQ  | 500M-1B                                2      40    true  (unfinished, P2 cap reached)
+Egypt HQ  | 200M-500M                              1      20    true  (unfinished: 1 of 2 pages, stopped for context room)
+
+NOT READ (within the caps): Egypt, 200M-500M bracket, page 2 (resume with the same query; first page taskId was
+mcp-task_0tp94vkZUQgwpiXR7mK). Beyond the caps, more pages remain for Turkey (all three brackets), Israel 200M-500M
+and Egypt 1B+ / 500M-1B.
+
+disc_check.py result (365 rows): NEW 262, IN MASTER 41, ALREADY DELIVERED 13, POSSIBLE 37, LISTED 8, F1 PARTNER 4.
+By country: Turkey NEW 88 / IN MASTER 15 / DELIVERED 10 / POSSIBLE 22 / LISTED 4 / F1 PARTNER 1;
+            Israel NEW 80 / IN MASTER 10 / DELIVERED 2 / POSSIBLE 8 / LISTED 3 / F1 PARTNER 2;
+            Egypt  NEW 94 / IN MASTER 16 / DELIVERED 1 / POSSIBLE 7 / LISTED 1 / F1 PARTNER 1.
+F1 PARTNER flags: Borusan Lojistik, Cato Networks, PwC Israel, The Westin Cairo Golf Resort & Spa (check: likely matched to
+  parent/group names - CEVA, PwC, Marriott - rather than these entities).
+
+Observations for the research step (from Clay descriptions only, not verified):
+- Clay's company_type tag is unreliable. Rows that describe themselves as listed or units of listed groups include:
+  Hepsiburada (NASDAQ), Enerjisa (BIST 20% float), Yapı Kredi (30% BIST), Aygaz, ENKA (BIST), Anadolu Isuzu (BIST),
+  Turkish Technic / Turkish Cargo / THY Destek / TGS (Turkish Airlines group), Arçelik / Beko (Koç), Otokar, TürkTraktör,
+  Tofaş-type JVs (Oyak Renault, Brisa, Mercedes-Benz Türk), Domino's Turkey (DP Eurasia, LSE), Danya Cebus (TASE since 2021),
+  G1 Group (UMI), Opentext Israel (OTEX), Qalaa Holdings (EGX), Palm Hills (EGX/LSE), Orascom Development (SIX),
+  Edita (EGX?), Talaat Moustafa (check), ELSEWEDY ELECTRIC (check) - verify each.
+- State or state-linked: Türk Telekom, Turkish Aerospace, ROKETSAN, MKE, HAVELSAN, STM, TEI, Türkiye İş Bankası (pension fund),
+  iGA, Egged, Ashdod Port, Israel Post (now Milgam), EDC (EGPC), The United Bank (CBE), EBANK.
+- National units of foreign groups (apply the national-entity rule): Bosch Türkiye, BSH Türkiye, Tchibo Türkiye, ISS Türkiye,
+  Securitas Turkey, Trenkwalder Turkey, Yanmar Turkey, ING Türkiye, QNB Türkiye, DenizBank (Emirates NBD), TEB (BNP Paribas),
+  SOCAR Türkiye, KPMG/PwC Türkiye, Toyota Türkiye, Watsons Turkey, Alshaya Avrasya, Froneri Israel/Egypt, Zoho Israel,
+  ManageEngine Israel, GlobalLogic Israel, Dentsply Sirona RS, DS Automobiles IL, Satguru Israel, Merieux NutriSciences Israel,
+  Allianz Egypt, Orange Egypt, etisalat Egypt, Crédit Agricole Egypt, ALEXBANK (Intesa), ADIB/ABK/FABMISR/QNB Egypt,
+  Holcim Egypt, Yara Egypt, Geocycle Egypt, TP Egypt, TSEBO Egypt, Jazeera Paints Egypt, SEWS-EG, Hyundai Egypt (Ghabbour),
+  MILTEKS Egypt (ACEKA), Macmillan MENA, Baker McKenzie Cairo, Miniso (Egypt page), Sears Hometown (US, mis-tagged Israel).
+- Junk or mis-tagged rows to drop: The Art Institutes, İş İlanları, Automotive (automotive.quest), AI Mindset, Öğrenci Kariyeri,
+  Yeni Mezun Kariyer, Fusion Experience, Ethos Networks, Tech For Israel, COFC, B:hip Global, LucDre, O/Z World, QD-SOL (tiny),
+  IMTM, AlfiaPay, The Kingdom of Messiah, Order of Melchizedek, Profesionální překlady, peace & regards, Everywhere Beehive,
+  Israel Seminars, Roma World Empire, ofakim tours, privat, IDF group, AI & Data-Driven Marketing, Forum, Hola(?),
+  Confidential, Egypt (country page), Career Finder, فرص عمل, Hurghada, Freelance Egypt, ITS, Selection, شغل أون لاين,
+  WazaefAlyoum, وظائف في مصر, ghee-agent page, Pickalbatros Careers (dup of Pickalbatros), 7I-Gears expo.
+- Strong NEW-looking private candidates worth research first (not verified): Yıldız Holding, Rönesans, Limak, LC Waikiki,
+  DeFacto, Trendyol, Cengiz, Kalyon, Kazancı, Tosyalı, Doğuş, Fiba, Eren Holding, Netlog, FLO, Koton, Getir, Farmasi, Hayat,
+  Eti, Sütaş, Şölen, Abdi İbrahim, Acıbadem, Baykar, Karadeniz/Karpowership, ACUNMEDYA, Corendon; Super-Pharm, Taavura/Livnat,
+  Tnuva, Shlomo Group, Isrotel, Irani Corp/Factory54, Schestowitz, XT Group, Netafim (Orbia), Moon Active, Cato Networks;
+  Mansour Group/MMD, Daltex, Oriental Weavers, Wadi Degla, Hassan Allam, Arab Contractors, ELARABY, EVA Pharma, Pharco,
+  Ibnsina, B.TECH, Cottonil, Edita, Mountain View, Nawy, Breadfast, Bosta, MCV.

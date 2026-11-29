@@ -8,3 +8,25 @@
 {"name": "Qualcomm Innovation Center, Inc.", "why": "F1 PARTNER / not a separate company: subsidiary of listed Qualcomm (check.py POSSIBLE - Snapdragon (Qualcomm), current F1 partner (Mercedes)); open-source engineering unit with no own commercial brand"}
 {"name": "Q1 Labs (IBM Security)", "why": "not a separate company: part of IBM Security (listed IBM); the Clay record points to IBM's securityintelligence.com, 33 employees"}
 {"name": "Quanta Manufacturing Fremont", "why": "not a separate company: a single manufacturing site of listed Quanta Computer; no website"}
+{"name": "Parker Wellbore", "why": "merged away: its LinkedIn page (Clay input) states 'This page is no longer active. We are now part of Nabors Industries'; website given is nabors.com (Nabors is a listed company)"}
+{"name": "Pilkington United Kingdom Limited", "why": "not a separate company: UK entity of the NSG Group (Nippon Sheet Glass, listed in Tokyo); pilkington.com/en-gb/uk says Pilkington UK is part of the NSG Group"}
+{"name": "Pilkington Argentina", "why": "not a separate company: Argentine national entity of the NSG Group's Pilkington glass business (NSG listed in Tokyo)"}
+{"name": "PRESS GLASS UK", "why": "not a separate company: UK operation of PRESS GLASS Holding SA (Polish glass processor; pressglass.co.uk copyright 'PRESS GLASS Holding SA'); the parent Press Glass checks NEW and could be researched as a group"}
+{"name": "Pulse Electronics | YAGEO Group", "why": "not a separate company: part of YAGEO Group (listed, check.py LISTED? Yageo); pulseelectronics.com now redirects to yageogroup.com"}
+{"name": "Quebec Iron Ore Inc.", "why": "not a separate company: Minerai de fer Québec is the Lac Bloom mine operating subsidiary of Champion Iron ('Filiale de Champion Iron', mfq.ca); a single-site operator of a listed group"}
+{"name": "RAZEL-BEC | FAYAT Group", "why": "IN MASTER via parent: Razel-Bec is part of the Fayat Group (Fayat on master, Capacity To Confirm); razel-bec.com redirects to razel-bec.fayat.com"}
+{"name": "Raiffeisen Bank Romania", "why": "not a separate company: Romanian national bank of Raiffeisen Bank International (listed, Vienna); raiffeisen.ro refused the fetch (403); check.py POSSIBLE - Raiffeisen Switzerland (delivered b02) is a different entity"}
+{"name": "BANCO MERCANTIL DO BRASIL", "why": "listed (B3: BMEB4), per pt.wikipedia.org/wiki/Banco_Mercantil_do_Brasil ('Empresa de capital aberto')"}
+{"name": "DURATEX", "why": "listed (B3: DXCO3): Duratex was renamed Dexco in 2021, a publicly traded company (pt.wikipedia.org/wiki/Dexco)"}
+{"name": "GRUPO SBF", "why": "listed (B3: SBFG3), owner of Centauro and Fisia (pt.wikipedia.org/wiki/Grupo_SBF)"}
+{"name": "PORTO SEGURO - SEGURO SAUDE", "why": "not a separate company: Porto Seguro Saúde S.A. is part of Porto (listed, B3: PSSA3) (pt.wikipedia.org/wiki/Porto_(empresa)); check.py LISTED? Porto Seguro"}
+{"name": "MRS LOGISTICA", "why": "listed (B3: MRSA3B, MRSA5B, MRSA6B), per pt.wikipedia.org/wiki/MRS_Logística; controlled by Vale, CSN, Usiminas, Gerdau"}
+{"name": "ZURICH MINAS SEGUROS", "why": "not a separate company: Zurich Minas Brasil Seguros is the Brazilian insurer of Zurich Insurance Group (listed, SIX) trading under the Zurich brand; zurich.com.br returned no content, ownership taken from the entity name and should be confirmed"}
+{"name": "PRUDENTIAL DO BRASIL", "why": "not a separate company: Brazilian life insurer trading under the Prudential brand of Prudential Financial (listed, NYSE); prudential.com.br showed an outage page using prudential.com contact addresses; ownership to be confirmed"}
+{"name": "Ningbo Lygend Resources (宁波力勤资源科技股份有限公司)", "why": "listed (HKEX 2245 and Shenzhen 001246), per stock codes shown on lygend.com"}
+{"name": "Beijing Dabeinong (DBN) (北京大北农科技集团股份有限公司)", "why": "listed (Shenzhen A-share 002385 '大北农', feed sector), per quote.eastmoney.com/sz002385.html"}
+{"name": "Beijing iQiyi Technology (北京爱奇艺科技有限公司)", "why": "not a separate company: Beijing operating entity of iQIYI, which is listed on Nasdaq (IQ) and owned by Baidu (en.wikipedia.org/wiki/IQIYI)"}
+{"name": "Pupu Technology (Fujian) (朴朴科技(福建)有限公司)", "why": "already researched in batch 3 as Pupu Supermarket (k18_china_b MAIN, alias 朴朴科技(福建)有限公司); not repeated"}
+{"name": "Eti Soda Üretim Pazarlama Nakliyat ve Elektrik Üretim San. ve Tic. A.Ş.", "why": "not a separate company: etisoda.com says Eti Soda is one of WE Soda's production facilities in Türkiye (WE Soda checks NEW; its owner Ciner Group is IN MASTER)"}
+{"name": "AFŞİN ELBİSTAN ELEKTRİK ÜRETİM VE TİCARET A.Ş.", "why": "single-project vehicle: operating company of the Afşin-Elbistan A lignite power plant, owned by Çelikler Holding since 2018 (en.wikipedia.org/wiki/Afşin-Elbistan_power_stations; tr.wikipedia.org/wiki/Çelikler_Holding); the link between this legal name and plant A is inferred"}
+{"name": "METRO İSTANBUL SANAYİ VE TİCARET A.Ş.", "why": "not a commercial prospect: municipal metro, tram and cable-car operator owned by the Istanbul Metropolitan Municipality (tr.wikipedia.org/wiki/Metro_İstanbul)"}

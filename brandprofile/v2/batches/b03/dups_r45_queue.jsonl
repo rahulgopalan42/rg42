@@ -31,3 +31,14 @@
 {"name": "Elvan Gıda", "why": "already researched in batch 3 by another researcher (g09_queue.jsonl)"}
 {"name": "Dimes", "why": "listed (Borsa Istanbul), per another batch-3 researcher (dups_k24_turkey.jsonl)"}
 {"name": "NASCAR", "why": "already researched in batch 3 by another researcher (t39_motorsport_chain.jsonl)"}
+{"name": "Sportlogiq", "why": "not a separate company: acquired by Teamworks (banner \"Teamworks Acquires Sportlogiq\" on sportlogiq.com/about); Teamworks already researched in batch 3"}
+{"name": "Minor Hotels Europe and Americas", "why": "listed (Bolsa de Madrid: NHH, formerly NH Hotel Group, per es.wikipedia NH Hotel Group); parent Minor International is also listed"}
+{"name": "Lidl Reisen", "why": "not a separate company: travel-agency brand of Lidl (operated by Lidl Digital Trading GmbH & Co. KG, Neckarsulm, per lidl-reisen.de/impressum); check.py: Lidl and Schwarz Group IN MASTER"}
+{"name": "Coceda", "why": "not a separate company: single-shareholder brewing entity linked to Damm (elEconomista lists damm.es / damm.com as its websites); check.py: Damm IN MASTER"}
+{"name": "Nikole", "why": "not a separate company: single-shareholder Inditex entity in Arteixo operating Lefties (elEconomista lists lefties.com and inditex.com); Inditex is listed"}
+{"name": "Flughafen Zürich", "why": "listed (SIX Swiss Exchange; check.py: LISTED? Zurich Airport - Flughafen Zürich AG is that company)"}
+{"name": "Patentes Talgo", "why": "listed: Patentes Talgo SAU is the official name of Talgo, listed on the Bolsa de Madrid (BMAD: TLGO) per en.wikipedia Talgo"}
+{"name": "Movida Aluguel de Carros", "why": "listed (B3: MOVI3, per ri.movida.com.br); part of the Simpar group"}
+{"name": "Mytheresa", "why": "listed: traded as NYSE: LUXE (parent LuxExperience, formerly MYT Netherlands) per en.wikipedia Mytheresa"}
+{"name": "Federación Nacional de Cafeteros", "why": "not a commercial prospect: Colombian coffee growers' guild (\"organización gremial\", federaciondecafeteros.org); its commercial brand Juan Valdez (Procafecol) is on the master per check.py POSSIBLE"}
+{"name": "MRV", "why": "listed (B3: MRVE3 since July 2007, per pt.wikipedia MRV Engenharia)"}

@@ -1,1 +1,33 @@
 NOTES r38_queue (batch 3 queue, in_q38.jsonl, 80 lines)
+Date: 2026-11-29. Mode: queue. WebSearch used: 0 (limit 0). WebFetch only. No git run.
+All 80 input lines processed: MAIN 24, WATCH 16, DUPS 29, not researched 11.
+
+check.py run on all 80 input names plus aliases (names without legal suffix, websites, parent names).
+
+MAIN (24): The Coffee Club (C), Kelme (C), Hoffmann Group (A, SFS subsidiary), Kinexon (A, funding >USD 150M), Victoria Racing Club (B, profitability stated),
+PostAuto (A, input CHF 809m 2022; parent Swiss Post already delivered b02), Uganda Airlines (A, state backing USD 119m approved Dec 2025),
+Tunnock's (C), Flexicar (A, EUR 1.03bn 2024), Costa Brava Mediterranean Foods (A, EUR 832m 2024), Puleva/Lactalis Puleva (A, EUR 833m 2024),
+Uniworld (C), U.S. Sugar (C), Valrhona (C), Vincci Hoteles (C), ICA Gruppen (A, SEK 157bn 2024, delisted Jan 2022), HTC Global Services (C),
+Hussmann (C, weak: Clay data only for second indicator), Illovo Sugar Africa (C, weak: one sourced indicator plus Clay employees),
+EFT Group (A, input figure only), HG Commerciale (A, input figure only), Tomoro Coffee (C), Toms Group (A, DKK 1.6bn 2021, older than 3 years),
+IFS Facility Services Thailand (C; not the F1 partner IFS software).
+WATCH (16): Treebo, VOS Construction, Kitman Labs, Kästle, Vicenzi, L'Orange Bleue, Vietravel Airlines, Ventura Air Services, URH Hoteles,
+Wiley, Rokon, Whites Group, Ghanda, Holding.com, IBS Egypt, Hospitality Jobs Vacancies.
+
+Left out (DUPS 29):
+- duplicates / F1 partner (check.py): Nutreco Iberia, Honda Brasil, Honda Cars India, HMSI, Kobalt, Frutiger, Scott Corporation (Scott Sports b01), Oracle Schweiz, Eulen (Grupo Eulen in master), IDCQ (Quirónsalud entity, in master)
+- listed: Hochschild Perú, Tunisair (BVMT), Bystronic Laser, Kolon Sport (Kolon Industries)
+- not a separate company: Acciona Agua, Iberdrola Energia Sostenible España, Hidrola I (Iberdrola), Hoya Lens Iberia, Idemitsu Lube MEA, IDP Education Pakistan, Hotel Ibis Barcelona (Accor), Jennmar Australia, HS Brands MEAEEA, Huayou Indonesia
+- not a commercial prospect: IFC, Law Society of NSW, Hospital São Camilo (charitable society), Lagardère Sports (now SPORTFIVE, the user's company)
+- compliance: IM Academy (FTC/Nevada complaint 2025, bans and arrests in Europe)
+
+Not researched (11; no page could be opened or the domain did not identify the company):
+Wire Industries (domain did not resolve), Active Tree Services (domain did not resolve), BSR Australia (bsr.com.au redirects to an unrelated BBQ business),
+Hofmann Engineering (403), Hinterland Motors (domain did not resolve), Lanskey Constructions (503), Ravensdown Shipping Services (site empty),
+Tradetools (site gave no content), Hive Lives / omb100.com (500), Homee Hotels (domain did not resolve), Vandemoortele (site 403; Wikipedia pages 404).
+All Australian IBISWorld 2022 names carry FY2021-22 revenue of about USD 93-97m (Route B band, older than 3 years); without supporting strength they go to WATCH.
+
+Gaps: signals pages could not be opened for Tunnock's, Flexicar, Uniworld, U.S. Sugar, Vincci, Toms, Illovo, EFT, HGC, Tomoro, IFS Thailand (signals_checked "no").
+Owners not confirmed: The Coffee Club, Kelme, Flexicar, Vincci, EFT, HGC, Tomoro, IFS Thailand. Wikipedia worked in this session for most pages.
+Clay brackets (USD 1-10B) for Holding.com, IBS Egypt, Hospitality Jobs, HS Brands, Homee, Hive Lives are contradicted by the sites (tiny firms).
+Scratch files: v2/batches/b03/scratch_r38/ (names.txt, w.py helper).

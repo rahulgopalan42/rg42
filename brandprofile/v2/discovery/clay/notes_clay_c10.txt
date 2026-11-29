@@ -1,2 +1,42 @@
-clay_c10 NOTES (in progress)
-CHILE: 1B+ 3 pages (hasMore=TRUE after p3, UNFINISHED); 500M-1B 2 pages (hasMore=TRUE, UNFINISHED); 200M-500M 2 pages (hasMore=TRUE, UNFINISHED). 140 rows.
+clay_c10 NOTES (batch 3, MODE clay, deeper paging; countries Chile, Colombia, Peru)
+Run date: 29 Nov 2026. Search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+
+Query form (no industry filter):
+select from companies where locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+Caps: 1B+ (1B-10B,10B-100B,100B-1T) P1=3; 500M-1B P2=2; 200M-500M P3=2.
+
+Pages read (10 pages, 200 rows, all saved after each page):
+CHILE
+- 1B+ : 3 pages x 20 rows. hasMore=TRUE after p3 -> UNFINISHED at cap (p4+ not read).
+- 500M-1B : 2 pages x 20. hasMore=TRUE after p2 -> UNFINISHED at cap.
+- 200M-500M : 2 pages x 20. hasMore=TRUE after p2 -> UNFINISHED at cap.
+COLOMBIA
+- 1B+ : 3 pages x 20. hasMore=TRUE after p3 -> UNFINISHED at cap.
+
+NOT READ (ran short of context room; stopped deliberately):
+- COLOMBIA 500M-1B pages 1 and 2 (not started).
+- COLOMBIA 200M-500M pages 1 and 2 (not started).
+- PERU 1B+ pages 1, 2 and 3; PERU 500M-1B pages 1 and 2; PERU 200M-500M pages 1 and 2 (Peru not started at all).
+A follow-up run should run these 11 pages with exactly the filters above.
+
+disc_check.py result (200 rows): NEW 161, LISTED 12, POSSIBLE 10, IN MASTER 10, ALREADY DELIVERED 5, F1 PARTNER 2.
+All 200 lines parse as JSON.
+
+Data quality observations (rows saved as given; filtering left to the next step):
+- Rows whose Clay "country" field is not the HQ country were kept with Clay's value: INACAP and Consorcio show
+  "Dominican Republic" (both clearly Chilean); BYD PANAMA shows "Panama" (appeared in the Colombia HQ query).
+- desc fields were trimmed to the opening sentence(s) plus any ownership sentence (to save room); full text is in Clay.
+- Many rows are national entities of multinationals (Walmart Chile, Enel Chile, Movistar, Claro, Santander Chile,
+  Itau Chile, ISS, Equans, Sacyr, WSP, PwC, KPMG, RSM, Baker McKenzie, SGS, Saab, Honda, Bosch, Hitachi CM, Zoomlion)
+  which will mostly fall out under the national sales entity rule.
+- Several self-describe as listed: Antofagasta plc (FTSE 100), CCU (NYSE), Grupo SURA (BVC/ADR), Grupo CAP (S.A. abierta),
+  Echeverria Izquierdo (abierta en bolsa), Ipsos (Paris), ENGIE, WSP (TSX); many large Chilean groups (Falabella, Copec, SQM,
+  Entel, LATAM, Parque Arauco, Colbun, Concha y Toro, Banco de Chile, Bci) are also listed though Clay types them "Privately Held".
+- Subsidiaries with own identity, parent in desc: Tottus/Banco Falabella (Falabella), Softys (CMPC), Enaex (Sigdo Koppers),
+  Abastible/Arcoprime/Blue Express (Copec), Esmax (Aramco), IDEAL (Grupo Bimbo), Polpaico (Holcim), Derco (Inchcape),
+  SAAM Towage (SAAM), Clinica Santa Maria (Banmedica), Clinica Colsanitas (Keralty), Decameron (Terranum), GrupoExpro (BREXA).
+- Noise in Colombia 1B+ pages 2-3: staffing/HR firms and 1-50 person pages bracketed 1B+ (Insights "deactivated page",
+  Empleos en Accion, Kensamed, Agronegocios). Real large private groups found: Organizacion Carvajal, Fanalca, Grupo Trinity,
+  GELSA, Grupo Reditos, Olimpica, D1, Belcorp, Servientrega, Casalimpia, The Elite Flower, Sunshine Bouquet, Vestimundo.
+- Duplicates within the file: Avianca (two pages), Besalco (two pages), Sigdo Koppers / SKIC, Falabella / Grupo Falabella, GrupoExpro (Chile + Colombia).

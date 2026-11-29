@@ -167,6 +167,9 @@ Save rows after every page. Say in NOTES exactly where each query stopped and wh
 - clay_c08: countries: South Africa; Kenya; Pakistan.
 - clay_c09: countries: Brazil; Mexico; Argentina.
 - clay_c10: countries: Chile; Colombia; Peru.
+- clay_c11: the pages clay_c05 did not reach, with exactly the filters it used (read v2/discovery/clay/notes_clay_c05.txt first): Saudi Arabia 200M-500M page 2; United Arab Emirates 200M-500M pages 1 and 2; Qatar 1B+ pages 2 and 3; Qatar 500M-1B page 2; Qatar 200M-500M pages 1 and 2. Do not repeat a page clay_c05 already saved.
+- clay_c12: the pages clay_c09 did not reach, with exactly the filters it used (read v2/discovery/clay/notes_clay_c09.txt first): Mexico 200M-500M pages 1 and 2; Argentina 1B+ pages 1 to 3; Argentina 500M-1B pages 1 and 2; Argentina 200M-500M pages 1 and 2. Do not repeat a page clay_c09 already saved.
+- clay_c13: the pages clay_c10 did not reach, with exactly the filters it used (read v2/discovery/clay/notes_clay_c10.txt first): Colombia 500M-1B pages 1 and 2; Colombia 200M-500M pages 1 and 2; Peru 1B+ pages 1 to 3; Peru 500M-1B pages 1 and 2; Peru 200M-500M pages 1 and 2. Do not repeat a page clay_c10 already saved.
 
 ## MODE sector, added 28 Nov: companies that already pay for sport (WebSearch 1 each)
 - t51_sport_sponsors_a: unlisted companies that already hold large sponsorships outside Formula 1: front-of-shirt, sleeve and stadium-naming sponsors in the top football leagues of England, Spain, Germany, Italy, France, the Netherlands, Portugal, Turkey, Saudi Arabia, Brazil, Argentina, Mexico, the US, Japan and Korea; NBA, NFL, MLB, NHL and IPL team and jersey sponsors; title sponsors of cycling teams, golf and tennis tournaments, sailing (SailGP, America's Cup) and rugby. Existing paid sponsorship is itself a qualifying route: record it in `sponsorships` with the page. Sources: Wikipedia season articles and "list of ... sponsors" pages, league and club partner pages.

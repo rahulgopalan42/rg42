@@ -1,4 +1,55 @@
-clay_c09 NOTES (batch 3, MODE clay, deeper paging; countries Brazil, Mexico, Argentina) - IN PROGRESS
-Brazil: 1B+ 3 pages (hasMore=true after p3, UNFINISHED); 500M-1B 2 pages (hasMore=true, UNFINISHED); 200M-500M 2 pages (hasMore=true, UNFINISHED).
-Mexico: 1B+ p1 saved (hasMore=true).
-Mexico: 1B+ 3 pages saved (hasMore=true after p3, UNFINISHED).
+clay_c09 NOTES (batch 3, MODE clay, deeper paging; countries Brazil, Mexico, Argentina)
+Run date: 29 Nov 2026. Search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+
+Query form for every country (no industry filter):
+select from companies where locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+Caps: 1B+ group (1B-10B,10B-100B,100B-1T) P1=3 pages; 500M-1B P2=2; 200M-500M P3=2.
+
+Pages read: 12 of the 21 allowed, 240 rows saved (20 per page). I stopped early because each Clay page took
+about 13k tokens of context and I would not have had room to finish all 21 pages and still close the run cleanly.
+
+BRAZIL (all 7 allowed pages read)
+- 1B+ : 3 pages, 20+20+20 rows. hasMore=TRUE after p3 -> UNFINISHED at the cap (page 4 onward not read).
+- 500M-1B : 2 pages, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap (page 3 onward not read).
+- 200M-500M : 2 pages, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap (page 3 onward not read).
+MEXICO (5 of the 7 allowed pages read)
+- 1B+ : 3 pages, 20+20+20 rows. hasMore=TRUE after p3 -> UNFINISHED at the cap (page 4 onward not read).
+- 500M-1B : 2 pages, 20+20 rows. hasMore=TRUE after p2 -> UNFINISHED at the cap (page 3 onward not read).
+- 200M-500M : NOT RUN. Pages 1 and 2 not read (out of room).
+ARGENTINA: NOT RUN AT ALL. Not read: 1B+ pages 1-3; 500M-1B pages 1-2; 200M-500M pages 1-2.
+
+Pages a follow-up run should read, with exactly the filters above:
+  Mexico 200M-500M pages 1 and 2; Argentina 1B+ pages 1, 2 and 3; Argentina 500M-1B pages 1 and 2;
+  Argentina 200M-500M pages 1 and 2. (= 9 pages.) Optionally Brazil and Mexico beyond the caps listed above.
+
+disc_check.py result (240 rows): NEW 148, IN MASTER 44, LISTED 19, POSSIBLE 18, ALREADY DELIVERED 8, F1 PARTNER 3.
+  Brazil: NEW 83, IN MASTER 23, LISTED 15, POSSIBLE 11, ALREADY DELIVERED 5, F1 PARTNER 3.
+  Mexico: NEW 65, IN MASTER 21, LISTED 4, POSSIBLE 7, ALREADY DELIVERED 3 (country/query counts by the query tag;
+  two rows saved under Mexico queries carry Clay's own country: "Profesional Independiente" = Spain, "Grupo Ficohsa HN" = Honduras).
+
+Data quality observations (rows saved as given; filtering left to the next step):
+- Clay's company_type "Privately Held" is unreliable here. Many NEW rows describe themselves as listed or are
+  well-known listed companies, and the check did not flag all of them, e.g. Gerdau (desc: B3 and NYSE), Magalu
+  (desc: Novo Mercado B3), PicPay (desc: Nasdaq PICS), Grupo CCR (desc: Novo Mercado), Randoncorp (desc: B3 Level 1),
+  Blau (desc: B3 BLAU3), Petz (desc: IPO 2020), Grupo Bimbo (desc: BMV BIMBO), Grupo Chedraui (desc: BMV),
+  Auna (desc: NYSE AUNA), Volvo Trucks Mexico (desc: Volvo Group listed). Others are listed without saying so in
+  the description; the research step must confirm the listing status of each before anything is delivered.
+- Many rows are national entities of multinationals and will mostly fall out under the national-entity rule:
+  Santander Brasil, Santander Mexico, BBVA en Mexico, Honda Brasil, Volkswagen do Brasil, Volkswagen MX, Toyota do
+  Brasil, Mercedes-Benz Caminhoes e Onibus, Bosch Brasil, Bosch Mexico, ArcelorMittal Brasil, ENGIE Brasil, Claro
+  Brasil, Cummins Mexico, DHL Express Mexico, Novartis Mexico, MetLife Mexico, ALTEN Mexico, WSP en Mexico, Huawei
+  Digital Power LATAM, 7-Eleven Mexico, HEB Mexico.
+- Subsidiaries with their own identity are kept with the parent named in desc where the page says so: Atacadao
+  (Grupo Carrefour Brasil), Seara (JBS), Pilgrim's Mexico (JBS), Neoenergia (Iberdrola), CPFL Energia (State Grid),
+  Bradesco Seguros (Bradesco), Riachuelo (Grupo Guararapes), Solistica (Traxion), Metalsa (Proeza), Qualtia (Xignux),
+  Jadlog (Geopost / La Poste), Bram Offshore (Edison Chouest), White Martins (Praxair), OXXO (FEMSA), Telcel
+  (America Movil), Grupo Modelo (AB InBev), Sears Mexico (Grupo Carso), Office Depot Mexico (Grupo Gigante),
+  Banco Azteca (Grupo Salinas), Exame (BTG Pactual), Luizalabs (Magalu), Afirme (Consorcio Villacero).
+- Noise rows (job boards and LinkedIn pages, not companies): Gamma Recruitment, Vagas Empregos, VAGAS DE EMPREGOS,
+  EMPREGO, Empregos.com.br, Estagio Online, Profesional Independiente, Privada, Grupo Salinas Familia Socios.
+- Duplicates within the file: Stefanini Brasil / Stefanini Group / Stefanini LATAM; Odebrecht / Novonor /
+  Odebrecht Engenharia & Construcao; Unimed / Unimed Nacional / Unimed do Brasil; Ibope / Kantar IBOPE Media;
+  Iconn / 7-Eleven Mexico. Left in for the later dedup.
+- Clay's revenue brackets are loose: Itau Unibanco, Bradesco, Nubank and Bimbo are bracketed 500M-1B, so the bracket
+  should not be used as the revenue figure.

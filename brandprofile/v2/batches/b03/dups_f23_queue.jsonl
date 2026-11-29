@@ -12,3 +12,22 @@
 {"name": "SOPREMA France", "why": "already researched in batch 3 as Soprema (t51_sport_sponsors_a.jsonl MAIN); Soprema France is the group's home-country entity"}
 {"name": "SIJ Acroni", "why": "not a separate company: steel plant company of SIJ - Slovenian Steel Group (input description: part of SIJ); assessed under SIJ"}
 {"name": "Yongxing Special Materials (永兴特种材料科技股份有限公司)", "why": "listed (Shenzhen Stock Exchange, stock code 002756, per company site yongxingbxg.com)"}
+{"name": "PANAGRO TARIM HAYVANCILIK GIDA SAN. VE TİC. A.Ş.", "why": "not a separate company for this list: Konya producer of Torku dairy and meat (panagro.com.tr), within the Konya Şeker / Anadolu Birlik group; check.py: Konya Şeker IN MASTER - master: All New Brands (Torku is a Konya Şeker brand, as in dups_f17_queue)"}
+{"name": "NORTE ENERGIA", "why": "single-project vehicle: concessionaire of the Belo Monte hydroelectric plant (norteenergiasa.com.br); also net loss BRL -1.54bn in 2025 (Exame)"}
+{"name": "BANCOSEGURO", "why": "not a separate company: BancoSeguro S.A. is part of the PagBank / UOL financial conglomerate (bancoseguro.com.br 'Quem Somos'); check.py: PagSeguro LISTED?, UOL LISTED?"}
+{"name": "ITAU CONSIGNADO", "why": "not a separate company: payroll-loan unit of the Itaú Unibanco group, trading under the Itaú brand (name; Itaú page refused with 403, ownership not opened)"}
+{"name": "EDP SAO PAULO", "why": "not a separate company: EDP Brasil's São Paulo distribution business ('Distribuição São Paulo' on edp.com.br), trading as EDP"}
+{"name": "RAIZEN POWER", "why": "not a separate company: power unit of Raízen, trading under the Raízen brand (ri.raizen.com.br opened but showed no detail; Raízen listing not confirmed on a page this session; dups_f03_queue also left Raízen out)"}
+{"name": "RUMO MALHA PAULISTA", "why": "not a separate company: São Paulo rail concession of Rumo, whose investor site shows B3 index membership (IBOVESPA, IBRX50) (ri.rumolog.com); dups_f14_queue also left Rumo out"}
+{"name": "APERAM INOX AMERICA DO SUL", "why": "not a separate company: South American unit of Aperam, trading under the Aperam name; check.py: Aperam LISTED? - matches the listed company Aperam"}
+{"name": "Severn Trent", "why": "listed (London Stock Exchange, LSE: SVT, FTSE 100; https://en.wikipedia.org/wiki/Severn_Trent)"}
+{"name": "Sigdo Koppers", "why": "listed (Santiago Stock Exchange, BCS: SK; https://en.wikipedia.org/wiki/Sigdo_Koppers)"}
+{"name": "Sound United", "why": "not a separate company: soundunited.com now redirects to harman.com/sound-united (part of Harman); check.py: Harman POSSIBLE - Harman International [master: All New Brands]"}
+{"name": "Sizewell C", "why": "single-project vehicle: a single new nuclear power station under construction in Suffolk; UK Government largest shareholder with EDF, Centrica, La Caisse and Amber Infrastructure (sizewellc.com)"}
+{"name": "SEPC Power Private Limited", "why": "single-project vehicle: Tuticorin Thermal Power Project Stage IV, 1x525 MW, selling power to TANGEDCO (input LinkedIn description via Clay)"}
+{"name": "SMC TURKEY", "why": "not a separate company: national entity of SMC Corporation (Japan); smcturkey.com.tr redirects to smc.eu/tr-tr; input description: 100% Japanese-owned subsidiary SMC Turkey Otomasyon A.Ş.; check.py: SMC LISTED? (SMC corp)"}
+{"name": "Sonoco SL", "why": "not a separate company: sonocoeurope.com redirects to sonoco.com/emea (European unit of Sonoco); check.py: Sonoco NEW but on older sheet; a Spanish legal entity, not its own brand"}
+{"name": "SOMFY Projects", "why": "not a separate company: commercial-projects unit of the Somfy Group (input description; somfy.co.uk footer lists Somfy Projects under 'A Brand of Somfy Group')"}
+{"name": "Square Textiles Division.", "why": "not a separate company: textiles division of the Square Group, Bangladesh (input description 'SQUARE Textiles Division'); group site squaregroup.com could not be resolved"}
+{"name": "Stealth Startup", "why": "not a company: LinkedIn placeholder page 'a network for entrepreneurs building in stealth' (input); website given is harmonic.ai, a startup database"}
+{"name": "Sri Lanka Equity", "why": "not a company: srilankaequity.com is a parked domain page stating \"This domain may be for sale\"; LinkedIn page via Clay shows no employees"}
