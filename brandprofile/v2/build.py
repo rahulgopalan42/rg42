@@ -57,8 +57,9 @@ def apply_patch(d, p):
     for f in ('customer_overlap', 'expansion_markets'):
         if clean(p.get(f)): d[f] = clean(p[f])
     ds = clean(p.get('distress'))
-    if re.search(r'\bLISTED\b', ds):                       # the news read found a listing: the company's own shares, or its parent's
-        if re.match(r'LISTED:', ds) and not re.search(r'(?i)\bparent\b|subsidiary of', ds): d['_own_listing'] = ds
+    if re.search(r'\bLISTED\b', ds):                       # the news read found a listing: the company's own shares, its parent's, or a subsidiary's
+        first = ds.split(';')[0]                           # "LISTED: Warsaw (MBK); parent Commerzbank holds 69%" is the company's own listing
+        if re.match(r'LISTED:', ds) and not re.search(r'(?i)\bparent\b|subsidiary of', first) and not re.search(r'(?i)the listed entity may be', ds): d['_own_listing'] = ds
         else: d['_parent_listing'] = ds
     elif ds: d['distress'] = ds
     if clean(p.get('marketing_autonomy')).lower() in ('yes', 'no'): d['marketing_autonomy'] = clean(p['marketing_autonomy']).lower()
@@ -296,7 +297,9 @@ def row(d, watch=False):
     if clean(d.get('distress')): notes.append('Strain noted: ' + clean(d['distress']))
     if RELATED.get(norm(clean(d['name']))): notes.append(RELATED[norm(clean(d['name']))])
     if d.get('_f1_note'): notes.append('Existing link with Formula 1 that is not a sponsorship: ' + d['_f1_note'])
-    if d.get('_parent_listing'): notes.append('Subsidiary of a listed group: ' + re.sub(r'^LISTED\s*(\(parent\))?:?\s*', '', d['_parent_listing']))
+    if d.get('_parent_listing'):
+        pl = d['_parent_listing']; lab = 'Has a listed subsidiary; the group itself is not listed: ' if re.match(r'(?i)LISTED \((subsidiary|parent of listed subsidiary)\)', pl) else 'Listing to confirm: ' if re.match(r'LISTED:', pl) and re.search(r'(?i)may be', pl) else 'Subsidiary of a listed group: '
+        notes.append(lab + re.sub(r'^LISTED\s*(\([^)]*\))?:?\s*', '', pl))
     if d.get('_listed_name'): notes.append(f"Its name matches the listed company {d['_listed_name']}: confirm this is the unlisted business")
     if d.get('_possible'): notes.append('Close to a master name, judged a different company: ' + d['_possible'])
     if d.get('_sector_note'): notes.append('Sector as recorded by the research: ' + d['_sector_note'])
