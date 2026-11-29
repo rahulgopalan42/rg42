@@ -1,0 +1,46 @@
+NOTES h36_queue (queue researcher, 29 Nov 2026). INPUT v2/batches/b03/in_h36.jsonl: 80 lines, all worked.
+MAIN 46 (Route A 36, Route C 10); WATCH 14; DUPS 20.
+check.py run on every name with and without website, plus suffix-free / English / trading-name variants (e.g. Jasper AI, Bankers Healthcare Group, Tiendanube, Coop Sverige, Modal Labs, Medici Brands, H&CO, INNOX Advanced Materials, Phoenix Pharma).
+
+MAIN: American Fidelity (C: employees and customer base); Amherst (A: aum); BHG Financial (C: loan volume and staff); Arya.ag (A: equity_funding); Jasper Holdings, Inc. (C: employees and sites); Ajaib (A: equity_funding); Longroad Energy (C: asset base and customers); d-Matrix (A: equity_funding); Neon (A: equity_funding); Aalo Atomics (A: equity_funding); HealthKart (A: equity_funding); SB Energy (A: parent_backing); Alpha9 Theranostics (A: equity_funding); Nordic Leisure Travel Group (A: revenue); OptiGroup (A: revenue); INNOX Lithium (A: parent_backing); Sigmoid (C: enterprise customers and staff); Hand (C: staff, offices and ranking); Grupo CDM / Plena Alimentos (A: revenue); InstaDeep (A: equity_funding); Arab Bank Switzerland (A: aum); Nihon Chouzai (A: revenue); Servpro (C: systemwide sales and locations); MedGenome (A: equity_funding); Blip (C: customers and countries); CHAI AI (A: arr); Ekman Invest Holding AB (A: revenue); Arundo Re (A: revenue); Extended Stay America (A: revenue); EnergieAllianz Austria (A: revenue); CIBC Mellon (C: assets under custody and staff); Corient (A: aum); 360Learning (A: equity_funding); Virta Health (A: equity_funding); Zinnia Corporate Holdings, LLC (C: customers and acquisitions); Integral Ad Science (IAS) (A: transaction_value); Gees (A: revenue); Mottu (A: equity_funding); Cashify (A: equity_funding); Lao Gan Ma (A: revenue); ITM Radiopharma (A: equity_funding); TSL (UK contractor) (A: revenue); Mobility Technologies (A: equity_funding); Zinier (A: equity_funding); Sempsa Joyeria Plateria (A: revenue); HomeServe (A: transaction_value)
+
+WATCH: One Zero Bank; ArtIn Energy; Artizent; Shihang Intelligent; 2045 Empresa de Segurança; SageView Advisory Group; Shanghai Zaofu Intelligent Technology; Bloomerang; Mikud Israel; Arabian Industrial Fibers Company (Ibn Rushd); PowerField; 12B Sports; ADI Predictstreet; Maingau Energie
+
+LEFT OUT (DUPS):
+- The Hut Group: listed (London Stock Exchange, THG) - londonstockexchange.com/stock/THG/thg-plc/company-page
+- Oxford Nanopore Technologies: listed (London Stock Exchange, ONT) - londonstockexchange.com/stock/ONT
+- Kooperativa Förbundet: duplicate: KF owns the Coop grocery brand (en.wikipedia.org/wiki/Kooperativa_Förbundet); Coop Sverige ALREADY DELIVERED b02 - one prospect
+- Nuvemshop: duplicate: Nuvemshop is the Brazilian name of Tiendanube (alternateName on nuvemshop.com.br); Tiendanube ALREADY DELIVERED b03
+- AMI - Advanced Machine Intelligence: IN MASTER - master: NEW AI Models & Applications (as Advanced Machine Intelligence (AMI Labs))
+- Modal: IN MASTER - master: Funding Talks - Update (as Modal Labs; CB Insights unicorn Modal = Modal Labs)
+- 2026" [Stage: Venture]; location London, UK Open Cosmos: IN MASTER - master: NEW Space & Satellites (as Open Cosmos); input name is a parsing error for Open Cosmos
+- CEO: not a commercial prospect: Clay row for a generic 'official CEO page' (chasedimond.com), not an operating company
+- Everstream: merged away / no longer trading under its own name: everstream.net redirects to bluebirdfiber.com (Bluebird Fiber); four Everstream executives joined Bluebird in Feb 2026 (bluebirdfiber.com/about); transaction terms not confirmed
+- Alrov: listed (Tel Aviv Stock Exchange since 1983, Alrov Properties & Lodgings) - en.wikipedia.org/wiki/Alfred_Akirov
+- China Railway Engineering Group: listed / holding vehicle: its operating business is China Railway Group Limited (crec.cn carries a stock information page); the unlisted parent is a state holding company with the same brand
+- China North Industries Group: sanctions: Norinco Group is on US Treasury/DoD Chinese military company lists (EO 13959, EO 14032) and under US sanctions since 2003; also has a Shenzhen-listed entity (en.wikipedia.org/wiki/Norinco)
+- Doğtaş Kelebek: listed (Borsa Istanbul): group site doganlarmobilyagrubu.com carries 'Hisse Bilgisi' share information and KAP disclosure links (Doğtaş Kelebek Mobilya, ticker DGKLB per lead; ticker not shown on page)
+- Antofagasta Minerals: not a separate company: mining division of Antofagasta plc (London-listed, FTSE 100) under the same brand; also Official Copper Mining Partner of Formula E (fiaformulae.com/en/partners)
+- Merckle Gruppe: not a separate company / holding vehicle: the EUR 28.2bn 'group revenue' is the Merckle family holding, whose operating business is the PHOENIX pharma wholesaler (IN MASTER as PHOENIX Pharma SE); Merckle GmbH and ratiopharm belong to listed Teva since 2010 (de.wikipedia.org/wiki/Merckle). Family-to-PHOENIX link not confirmed on a page opened
+- Capillary Tech: listed: Inc42 labels Capillary Technologies India Ltd 'Public' (inc42.com/company/capillary-technologies); company IR page 403, exchange not shown
+- MessageMedia: not a separate company: messagemedia.com redirects to sinch.com/engage - merged into Sinch (Stockholm-listed)
+- Mey İçki: not a separate company: mey.com.tr redirects to Diageo Türkiye, the Turkish national business of listed Diageo plc (diageoturkiye.com)
+- David: IN MASTER as parent: David Protein is owned by Medici Brands (USD 250M Series B, 3 Sep 2026, agfundernews.com), and Medici Brands is IN MASTER (All New Brands) - one prospect
+- Group 1 Automotive UK: not a separate company: UK dealer operation of NYSE-listed Group 1 Automotive, trading under the parent's name (lead parent: Group 1 Automotive, listed)
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): One Zero Bank (site 403, Globes 404, Wikipedia rate-limited); Shihang Intelligent (no site found); Shanghai Zaofu Intelligent Technology (guessed domain does not resolve); Arabian Industrial Fibers Company / Ibn Rushd (ibnrushd.com.sa does not resolve; SABIC affiliates page loops); SageView Advisory Group (site 503 twice; FA ranking 404); 12B Sports (12b.com is a cosmetics brand; RTR page 404); ADI Predictstreet (FIFA and predictstreet.com 404). Maingau Energie: pages opened but none states revenue; FT 1000 figure not confirmed. Hosts that did not resolve in this session: www.nordicleisuretravelgroup.com, www.shanghaizaofu.com, www.ibnrushd.com.sa, www.sempsa.com, www.sempsa-jp.com, www.sempsa-jp.es.
+
+Points to note:
+- Jasper Holdings, Inc. is Jasper Engines & Transmissions (100% ESOP, Indiana), not Jasper AI: the Clay fields on the input line (jasper.ai, funding range) belonged to Jasper AI and were discarded.
+- 'Hand' (hco.com) is H&CO, a CPA / global expansion firm; the lead's Blackbird Ventures 'Hand' may be a different company.
+- Arab Bank Switzerland: check.py matched "Arab Bank (Switzerland)" to delivered "Securitas AG (Switzerland)" - a false match; the bank is kept.
+- Virta Health kept: the master entry "Virta" sits among EV-charging names (Monta, Sun Mobility), i.e. Virta Ltd, a different company.
+- Corient kept and marked: its historical parent CI Financial is IN MASTER.
+- SB Energy: parent SoftBank Group holds a current F1 deal (category_conflict noted, not excluded).
+- Nordic Leisure Travel Group: sale to Norwegian agreed June 2026; ITM: combination with listed Telix announced Sep 2026; both would become listed-group subsidiaries if completed.
+- Everstream treated as merged away (site redirects to Bluebird Fiber); terms not confirmed.
+- Funding sums: Arya.ag USD 155.5M equity after removing USD 44M debt from the Inc42 total; Cashify USD 222.5M after removing a duplicated USD 90M Series E and USD 1M debt; Mottu about USD 102M equity (Series C and 2022 round on Brazil Journal, earlier rounds from search results).
+- Not confirmed for several MAIN records: ownership (Amherst, BHG, Longroad, Arundo Re, EnergieAllianz, Corient, Gees, TSL, Sempsa, GO Inc.), and Gees/TSL websites.
+
+WebSearch used: 6 of 6 (Ajaib, Neon, INNOX Lithium, Virta Health, Mottu, David). signals_checked yes on 22 of 46 MAIN records; the rest had no reachable news page.
+Every line of the three JSONL files parses as JSON; no company appears twice.

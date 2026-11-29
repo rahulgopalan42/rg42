@@ -1,0 +1,64 @@
+Clay discovery stream, batch 3, KEY clay_j09a_funded_band_israel (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Base query (task line): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(country_name = "Israel" and is_headquarters = true), one industry at a time.
+OUT: v2/discovery/clay/clay_j09a_funded_band_israel.jsonl (101 rows, appended after every page). Pages read: 10 (the cap).
+Read first: notes_clay_j06 (its Q3 read Israel 201-1,000 p0-p1 without a revenue bracket) and notes_clay_j07 (no Israel part).
+
+Query : pages read : rows saved : more remained?
+Q1 Software Development : 2 (p0-p1) : 32 : NO - finished
+Q2 Computer and Network Security : 1 : 4 : NO - finished
+Q3 Technology, Information and Internet : 1 : 6 : NO - finished
+Q4 IT Services and IT Consulting : 1 : 8 : NO - finished
+Q5 Financial Services : 1 : 9 : NO - finished
+Q6 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing (run together, one page held all 8
+   rows; Biotechnology Research returned NO row in this band) : 1 : 8 : NO - finished
+Extensions with the remaining pages (not in the task line; they test filter gaps):
+Q7 all 8 industries, year_founded IS NULL (rows with no founding year in Clay drop out of ">= 2005"), same revenue brackets :
+   2 (p0-p1) : 30 : NO - finished. This found Bringg, Cye, Lightricks, TITAN, Moveo, Ewave, which the base query cannot return.
+Q8 all 8 industries, year_founded >= 2005, annual_revenue IS NULL : 1 : 4 : NO - finished (only career/branch pages).
+Every part of the task is finished. The band is small in Clay: 67 rows for the base query across 8 industries.
+
+Counts by funding_range per part (all rows):
+Q1 Software Development: unknown 18; $250M+ 3; $100M-$250M 3; $50M-$100M 4; $10M-$25M 2; $5M-$10M 1; $1M-$5M 1
+Q2 Security: unknown 2; $100M-$250M 1; $10M-$25M 1
+Q3 Tech/Internet: unknown 4; $25M-$50M 2
+Q4 IT Services: unknown 8
+Q5 Financial Services: unknown 8; $100M-$250M 1
+Q6 Biotech/Medical/Semis: unknown 6; $100M-$250M 1; $25M-$50M 1
+Q7 founding year null: unknown 27; $100M-$250M 2; $25M-$50M 1
+Q8 revenue null: unknown 4
+All rows: unknown 77; $250M+ 3; $100M-$250M 8; $50M-$100M 4; $25M-$50M 4; $10M-$25M 3; $5M-$10M 1; $1M-$5M 1.
+NEW rows: unknown 62; $100M-$250M 4; $50M-$100M 4; $25M-$50M 4; $10M-$25M 2; $5M-$10M 1; $1M-$5M 1.
+
+Counts by check status (disc_check.py): NEW 78, IN MASTER 8, POSSIBLE 9, ALREADY DELIVERED 5, LISTED 1 (total 101).
+By part: Q1 NEW 26 / MASTER 5 / POSSIBLE 1; Q2 NEW 1 / DELIVERED 2 / POSSIBLE 1; Q3 NEW 4 / MASTER 1 / LISTED 1; Q4 NEW 7 /
+DELIVERED 1; Q5 NEW 8 / POSSIBLE 1; Q6 NEW 5 / MASTER 2 / POSSIBLE 1; Q7 NEW 25 / DELIVERED 1 / POSSIBLE 4; Q8 NEW 2 / DELIVERED 1 /
+POSSIBLE 1.
+Overlap: 30 rows (all from Q1-Q5) are also in clay_j06_tech_midsize_gap_regions.jsonl (same domain); they carry
+"also_in": "clay_j06_tech_midsize_gap_regions". Research them once. Rows new to the Clay stream: 71.
+
+NEW rows with a Clay funding range of $50M+ (leads; confirm the equity total on an independent page):
+Atera ($50M-$100M; the brief_b04 case, about USD 102M cited), Riverside ($50M-$100M), Foretellix ($50M-$100M), Novidea ($50M-$100M),
+NSO Group ($100M-$250M; check sanctions / compliance status before any research), ONE ZERO BANK ($100M-$250M), Bringg ($100M-$250M),
+Cye ($100M-$250M; "funded by EQT and 83North").
+POSSIBLE matches to decide: Vayyar Imaging and Vayyar Care (one company; master has "Vayyar"), Aidoc Engineering (Aidoc on master),
+Aerospike Israel (Aerospike on master; Israeli page of a US company), Bright Insights (a Bright Data product page, matched to
+BrightInsight - a different company), Dream (matched Dreame Technology - different; but master has "Dream Security (Israel)",
+which is the same company), Israel Fintech Week (event, not a prospect), Shamir Israel (matched Shamir, Alpine partner - Shamir
+Optical; Clay row is a bare name, review), Quik (Israeli online grocer; matches are different companies).
+Not prospects as they stand (from their own descriptions): QPoint Technologies (part of HUB Security Group, HUB.TA), Toga Networks
+(Huawei R&D), GTH Software (SkillOnNet R&D), Omrix (Johnson & Johnson), Whitebox Security (SailPoint), OptimalPlus (now NI),
+Webtech Innovation (Arrow ECS Israel), Dun & Bradstreet Israel (D&B branch), Simplified Decisions (brand of Natural
+Intelligence), Bright Data Japan and Bright Insights (Bright Data pages), Cloudinary Life and Aidoc Engineering (career pages),
+Next Insurance Engineering (Next Insurance), Fiverr (secondary page; Fiverr's shares trade), COMMIT Offshore (same group as
+Commit), Yango Deli Israel (Yango group), ATRADE (AvaTrade group), Excellence Trade (Phoenix group), Octally Integration
+(Lamed Group), 2bcloud (merging into Sela). METTCO Iraq is an Iraqi company (Towell group) returned by the Israel filter.
+Many 201-1,000 rows show 1-30 staff in employee_count (size bands unreliable): agencies and one-page firms such as Fardos.dev,
+Blacksor, ISS, Smart Group, Startup-Plan, Leadman, Qubix, magal are probably not of scale.
+Revenue-bracket note: Clay puts Atera, Riverside, Transmit Security, AI21 Labs and ONE ZERO BANK at "10M-25M": the bracket is not a
+reliable guide for venture-backed Israeli firms.
+
+Left for a follow-up run: none in this task. Suggested: the same band with company_size "1,001-5,000" and "51-200" for Israel
+(funded firms with fewer than 200 staff on LinkedIn), and revenue "75M-200M" for Israel 201-1,000, which no Clay run has read.
