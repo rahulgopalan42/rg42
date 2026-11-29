@@ -1,0 +1,70 @@
+Clay discovery stream, batch 3, KEY clay_j05e_scale_europe (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue (its UK / Ireland / France / Iberia / Italy / Greece / Nordics part stopped after p0 with
+more remaining; Eastern Europe beyond Poland/Czechia/Hungary/Romania was never searched).
+Base query Q1 of j05, unchanged, one part per country group:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name <part> and is_headquarters = true)
+Tools: mcp__Clay__search-companies only (no load-more used). No enrichment, no render, no WebSearch, no WebFetch, no git.
+OUT: v2/discovery/clay/clay_j05e_scale_europe.jsonl, 62 rows (25 from Q1 + 37 from two control queries).
+Helper: v2/batches/b03/scratch_cla/save_j05e.py. Pages read: 10 (the cap) = 8 Q1 parts + 2 control pages.
+
+Part : pages : rows saved : more remained?
+1 United Kingdom                                         : 1 :  8 : NO - complete
+2 France                                                 : 1 :  9 : NO - complete
+3 Spain, Portugal                                        : 1 :  3 : NO - complete (all Spain; no Portuguese row)
+4 Italy                                                  : 1 :  1 : NO - complete
+5 Sweden, Norway, Denmark, Finland                       : 1 :  4 : NO - complete (no Finnish row)
+6 Ireland, Greece                                        : 1 :  0 : NO - complete (empty)
+7 Bulgaria, Serbia, Croatia, Slovenia, Slovakia, Estonia, Latvia, Lithuania, Ukraine, Cyprus, Malta : 1 : 0 : NO - complete (empty)
+7b CONTROL Eastern list (not Q1: same filters WITHOUT the estimated_employee_count >= 2000 floor) : 1 : 19 saved (20 returned; Fire Point
+   has two Clay pages, saved once) : YES - unfinished (p0 only)
+6b CONTROL Ireland, Greece (same, no employee-count floor) : 1 : 18 saved (19 returned; Dovida Midlands is a second page of Dovida
+   Ireland, saved once) : YES - unfinished (p0 only)
+So under Q1 the whole of this region is now paged to the end: 25 rows, of which 20 were already in j05's p0 (j05 read 20 of these 25).
+Only 5 Q1 rows are new to the Clay stream: La Maison Bleue, Soufflet, SMABTP, Stadium, SATS Norge.
+
+Why Q1 is so thin here (finding): Clay's estimated_employee_count is a LinkedIn staff count, far below real head-count in many
+European companies. The control rows show it: ROSHEN (about 5,000 staff stated) 654; T MARKET (2,500+ stated) 171; MAXIMA Eesti
+(nearly 3,000) 247; Ideal Standard Vidima (close to 3,200) 76; Telekom eValue (6,000) 131; Specialist Risk Group (1,600+) 54.
+Savencia (25,000 stated) shows 7,665 and Gi Group 18,076, so only companies with a large LinkedIn footprint pass the 2,000 floor.
+The empty Q1 results for Ireland, Greece and Eastern Europe come from the filter, not from missing coverage. Even the UK (8 rows)
+and Italy (1 row) are far below the true number of private 2,000+ staff companies. The control without the floor is noisier
+(size bucket alone lets in recruitment pages, award pages, single-office pages of foreign groups) but finds real operators.
+
+Left for a follow-up run (not done, page cap reached):
+- Control query (Q1 minus the employee-count floor) for: Eastern list p1+ (hasMore true); Ireland/Greece p1+ (hasMore true);
+  then UK, France, Spain, Portugal, Italy, Nordics each on their own (never run without the floor; expected to be large: split by
+  company_size "5,001-10,000"/"10,001+" first, then "1,001-5,000" by industry).
+- Portugal and Finland gave no Q1 row: test them alone under the control query.
+- Iceland, Croatia, Slovenia, Latvia, Serbia (only one Serbian row) individually under the control query.
+
+Counts by check status (disc_check.py, 62 rows): NEW 44, ALREADY DELIVERED 11, POSSIBLE 5, LISTED 1, F1 PARTNER 1.
+  Q1 rows (25): NEW 11, ALREADY DELIVERED 10, POSSIBLE 3, LISTED 1. Control rows (37): NEW 33, POSSIBLE 2, F1 PARTNER 1, DELIVERED 1.
+Counts by funding_range, all rows: Funding unknown 55; $100M-$250M 3 (Tide, Pertemps, Vitaldent); $250M+ 1 (Fitness Park);
+  $50M-$100M 1 (KK Group); $1M-$5M 1; Under $1M 1.
+Counts by funding_range, NEW rows: Funding unknown 43; $100M-$250M 1 (Vitaldent; lead only, confirm equity vs debt).
+
+Check-status notes for the queue researchers (a Clay row is a lead, not a fact):
+- McLaren Automotive: POSSIBLE against McLaren Group (current F1 partner/team) - same group, leave out.
+- The Guardian: POSSIBLE against Guardian Media Group on the master - same company, leave out.
+- Soufflet: POSSIBLE by name collision with Souffle Therapeutics - different company, treat as NEW (now part of Groupe InVivo, a
+  co-operative group; check InVivo against the master too).
+- Univerzitna nemocnica sv. Martina: POSSIBLE by collision with Univé; it is a public hospital project, not an operating company:
+  leave out.
+- Gallagher Reinsurance Brokers (Greece): office of Arthur J. Gallagher (listed) - leave out.
+- Ambipar Europe: F1 PARTNER (Ferrari); Ambipar is listed in Brazil anyway - leave out.
+- Accelya: check.py LISTED; row says Vista Equity Partners backing - same status note as in j05, verify.
+- NEW rows that are listed or out of scope on their own row's words: Bally's Intralot (row says listed on Euronext Athens - leave out);
+  Ryanair Pilot Recruitment (recruitment page of listed Ryanair); Hisense Kibris (local page of Hisense, listed parent);
+  Growth Awards GR (award initiative); MESSCON (1 employee, implausible size); Whoosh - WSH Mobility (verify listing status and
+  any Russian link before research); eir business talent (recruitment arm of eir); Ammeon is now intive (check intive instead).
+- SATS Norge: SATS ASA is believed to be listed on Oslo Bors - verify before research (not confirmed in this run).
+- Parents to record (rule 7): Orange Espana (now MasOrange JV; Orange SA listed), Boardriders Europe (Groupe Beaumanoir),
+  DOMITYS (AG2R LA MONDIALE), Ahlens (Axel Johnson), Stadium (Eklof family), Soufflet (InVivo), MAXIMA Eesti (Maxima Grupe),
+  T MARKET (LinkedIn page maxima-bulgaria-eood: likely Maxima Grupe), BAZAAR SA (Veroukas Group), Telekom eValue (OTE Group,
+  listed), UPMC Ireland (UPMC, US non-profit), AVRAMAR = Cooke Hellas (Cooke, Canada, private), Ideal Standard Vidima
+  (Ideal Standard International, private), Inverse (MTB Bank), Dovida Ireland (Dovida/Home Instead network), ENTERSOFTONE (2025
+  merger of Entersoft and SOFTONE).
+- Fire Point (Ukraine, missiles and UAVs): defence; check compliance and ownership reporting before any research.
