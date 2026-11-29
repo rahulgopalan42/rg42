@@ -1,0 +1,24 @@
+h175_queue NOTES (29 Nov 2026)
+Input: 80 lines (in_h175.jsonl). All accounted for: MAIN 43, WATCH 27, DUPS 10.
+check.py: every name run with and without website, without legal suffix, in English / short forms (e.g. Nors, Palladium Hotel Group, ManTech, Neways, Sovena, CBIZ, Condor Group, NTS-Group, Aster DM Healthcare FZC, Latvian State Forests, Coop Estonia, Life Care Services), plus parents (Les Mousquetaires, Altri, EDP, Humana, Highmark, ASRC, CD&R, PEP, monobank, EMS).
+
+DUPS (10): FIESTA HOTELS & RESORTS (= Palladium Hotel Group, IN MASTER); Mantech International (delivered b02); Neways Electronics (delivered b03 as Neways); CBIZ & CBIZ CPAs (listed NYSE: CBZ); Nutriveste (holding of Sovena, IN MASTER); ITMP Alimentar (Intermarché Portugal food supply, part of Les Mousquetaires, IN MASTER); Celbi (Altri's pulp mill company, Altri listed); Griffith University, Purdue Global, eCornell (not commercial prospects).
+
+Kept and marked (parent or related brand already known): Medley (being sold by Sanofi to EMS, which is on the master; deal signed 6 Mar 2026, pending Cade); Allegheny Health Network (parent Highmark Health on master); ASRC Federal (parent ASRC delivered b02); UDG Healthcare (owner CD&R delivered b01); Fintech-IT Group (develops monobank, delivered b03); Deutscher Lotto- und Totoblock and Sparkassen-Finanzgruppe (associations whose members Lotto Bayern/BW/Brandenburg and Sparkasse KölnBonn were delivered b03); CenterWell (reported Humana unit, Humana on master; WATCH).
+Different companies despite check.py hits: Condor GroupHasselt (carpets, not the airline Condor b02); NTS Group (Dutch mechatronics, not NTS Brazil b03); RTVE (not RTV Euro AGD).
+
+Figures corrected against the lead:
+- Latvijas autoceļu uzturētājs: lead gave EUR 604.8m (the LVM figure repeated); the cited Lursoft page gives EUR 78.5m (2022) -> WATCH.
+- Prem AI: the USD 100M Series A was reported on 18 Jun 2026 as being raised (close expected Q3 2026), not closed; confirmed equity about USD 20M -> WATCH.
+- DM Healthcare recorded as the GCC Aster business (Aster DM Healthcare FZC, 65% Fajr Capital consortium, 35% Moopen family); Route B on the USD 907.6M stake sale; the Hurun value may include the listed Indian Aster DM stake.
+- Federal contractors: Washington Technology "Contracts" figures used as a revenue proxy (kind estimated); GovCIO's own page states USD 1.3B revenue.
+- US skilled-nursing operators: Definitive Healthcare net patient revenue is a database figure: marked unverified in exception_note; Route C used where the company page gives site or staff counts (Saber 160+, Trilogy 140+, PruittHealth 180+, LCS 130+, Centers Health Care 37,000 staff).
+- Portuguese list (pt.wikipedia, Expresso 2022): single source, marked unverified for Reagro and E-Redes (E-Redes also has network indicators).
+
+no page (WATCH with lead figure marked unverified): SU Eletricidade (site shows only a title), MIDSID and Alcapetro (hosts do not resolve), Marquis Health Services (domain parked), My CompleteCare (completecare.com is an unrelated RCM firm), Legacy Healthcare (domain parked), Brius Healthcare (host does not resolve), Citadel Care Centers (site is a consulting page with no facts), CenterWell Home Health (page empty), Magnum Medical (magnum.ee empty, magnummedical.ee 503), DMT PLUSS (no site found), Huevos San Juan (host does not resolve), Cafés Dromedario (dromedario.com is a domain sale page; cafesdromedario.com 503).
+Other WATCH: Pioneer Sangin (likely single-project developer), Patties Food Group (site does not resolve; no figure), GASSAN, backaldrin, Eisbär, card complete, Ben Sherman (figure predates 2015 sale), TV Monaco, PTV Sports, Royal Australian Mint, FeedConstruct, Faribault Woolen Mill (no qualifying figure).
+
+Refused / not reachable (not worked around): battelle.org 403 (used Wikipedia); ptv.com.pk 403 (used Wikipedia); fiercepharma.com 403 (used InvestNews); rtve.es could not be fetched by this session (used es.wikipedia). Hosts that did not resolve in this session's network: www.alcapetro.pt, www.midsid.pt, www.pattiesfoodsgroup.com.au, www.briushealthcare.com, www.huevossanjuan.com.mx.
+signals_checked "yes" for 16 of 43 MAIN records where a news/history page was read; most US care operators and Portuguese/Baltic state firms have no dated news on the pages opened.
+WebSearch used: 2 of 6 (Medley sale; Prem AI Series A).
+Open points: owners of SMX, GovCIO, FCN, Verder, Citadel Enterprises, Condor, NTS, Broekhuis, Aquaservice; listing status of Metro AEBE and VHPL; HQ cities left blank where no page stated them.
