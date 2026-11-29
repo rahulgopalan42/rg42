@@ -34,6 +34,8 @@ for _i in range(1, 100):                                    # batch 3 keys (see 
 _B3 = {'t': 'batch 3 sector research: ', 'u': 'batch 3 subsidiaries and portfolio companies: ', 'k': 'batch 3 country research: ', 'x': 'batch 3 cross-check against an unused ranking: '}
 def cluster_label(k):
     if k in CLUSTER: return CLUSTER[k]
+    q = re.match(r'^([rfge])(\d\d)_queue$', k)
+    if q: return {'r': 'Research queue carried over from batch 2, file ', 'f': 'Large companies found on rankings in batch 3, file ', 'g': 'Under-covered regions queue, file ', 'e': 'Large companies found on rankings in batch 3 (second set), file '}[q.group(1)] + q.group(2)
     m = re.match(r'^([tukx])\d\d_(.+)$', k)
     return (_B3[m.group(1)] + m.group(2).replace('_', ' ')) if m else k
 class _Labels(dict):

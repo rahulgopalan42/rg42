@@ -21,7 +21,7 @@ def in_gap(country):                                    # mainland China is left
 D = B.load(batch); Q, W, I, tab = B.classify(D['recs']); X = B.classify.discovered
 R, raw = X2.register(D, Q, W, I, X, batch)
 bd = os.path.join(H, 'batches', batch); queued = set()
-for p in glob.glob(os.path.join(bd, 'in_[qfg]*.jsonl')):
+for p in glob.glob(os.path.join(bd, 'in_[qfge]*.jsonl')):
     for d in B.read_jsonl(p): queued.add(norm(d['name']))
 disc = {}
 for d in D['disc']: disc.setdefault(norm(B.clean(d['name'])), d)
