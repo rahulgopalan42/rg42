@@ -122,6 +122,12 @@ Standing points from it:
   Verification Required unless something else qualifies it. This moves 453 rows of the 6,797 the user has off the ranked tabs and
   leaves 611 ranked on indicators alone with no tier: SAY SO when the next file is sent. They are being re-checked (`tools/verq.py`,
   `brief_verify.md`, `ver_wNN.jsonl`); a page-stated figure puts a company back.
+- Interim delivery, 29 Nov 2026 18:50 UTC (after the user's "Try again" / "run from where you left off"): the lead workbook with
+  7,472 qualified and 2,217 on Verification Required, and a second workbook for deliverables 5 to 10 of the fourth instruction,
+  `reports/F1-Research-Coverage-and-Register.xlsx` (`tools/coverage.py`). Two cards because they are two workbooks; lead first.
+  An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
+  researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
+  that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.

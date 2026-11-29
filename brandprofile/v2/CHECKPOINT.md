@@ -16,6 +16,25 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
+**STATE AT 29 Nov 2026 19:00 UTC.** The session stalled from about 18:10 to 18:40 UTC (every researcher had finished and nothing
+relaunched them; the user wrote "Try again" and "run from where you left off"); 20 researchers are running again and
+`tools/snap.py` was restarted at 18:41 (background task, two-hour limit: restart it at 20:40).
+SENT TO THE USER at 18:50 UTC, as two .xls cards: (1) `reports/F1-New-Brands-Research-Only.xlsx`: 7,472 qualified (High 10, Medium
+708, Watchlist 5,085, Low 1,669; Tier 1 164, Tier 2 552, Tier 3 1,764, Tier 4 2,672, Tier 5 650, no tier 1,670), 2,217 on
+Verification Required, same format, tier-sorted, Summary tab; built with `consolidated.py <xlsx> --research-only --plain --hold`
+(343 names held back: name-overlap pairs not yet reviewed plus the 48 flagged names in `hold_extra.txt`); (2) the new supporting
+workbook `reports/F1-Research-Coverage-and-Register.xlsx` from `tools/coverage.py <xlsx>` (15 tabs: coverage matrix, routes,
+ownership, miss rates, tasks, test cases, Clay vs web, subsidiaries and parents, blind spots, limitations, register in two tabs).
+List page republished (version 5). `deliver.py b03` was run (delivered/b03.json is current).
+THE NUMBERS TO KEEP HONEST ABOUT: register 95,386 companies; 73,877 found and NOT yet researched, 14,971 of them with a lead
+figure at or above a standard threshold (it was 8,500 in the afternoon: discovery is adding names faster than research clears
+them); sources logged 1,278 with 124,737 companies read and 51,789 (42%) in no register. Only ARR lists show diminishing returns.
+NEXT: (a) keep 20 running from pending.txt (head: d06 and d07 duplicate reviews, z03 fact check of hold_extra.txt, then h59+, w06+,
+clay_j05f-h, clay_j09e-i, y12a-d, y13, v22, x15, k21-k28); (b) when d06, d07 and z03 finish: `dedupe_apply.py b03`, apply the z03
+decisions (REMOVE -> batches/b03/manual_dups.json kind "out"; FIX -> a ver_ line; then delete the lines from hold_extra.txt),
+rebuild WITHOUT --hold and send; (c) queue more: `tools/qh.py 106 <n>` (tier 0; then `--tier1 --min-like 3`), `tools/verq.py 15 17`;
+(d) Clay follow-ups still to write as tasks: Brazil from page 5 by industry (j05c), a lower staff floor for Europe (j05e), the
+unfinished industry parts of j09b, j09c, j09d (biotech, medical, semiconductors, internet, IT services, financial services).
 The user's "Mandatory Research Correction" (`INSTRUCTION-NO-CRUNCHBASE-DEPENDENCY.md`) governs everything from here; rules in
 `brief_b04.md`. State at the start: 20 agents running (x09-x12 funding audits, h11 Atera, a01 instruction audit, x13 and x14 test
 cases, v01 v02 v05 v06 v07 v08 v09 v10 v11 v12 investor portfolios, y01a funding totals, clay_j01); 82 keys left in
