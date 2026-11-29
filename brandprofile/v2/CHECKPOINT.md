@@ -16,7 +16,20 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 21:15 UTC (newest; the paragraphs below are kept for the history).** SENT at 21:10 UTC, one .xls card:
+**STATE AT 29 Nov 2026 21:22 UTC (newest; the paragraphs below are kept for the history).** z05 APPLIED (not yet in a file the user
+has; the 21:10 file predates it): `batches/b03/ver_z05.jsonl` (33 patches under the exact record names), 10 names into
+`manual_dups.json` kind out (Turkish Cargo, Polpaico Soluciones, Vetco Gray Scandinavia AS, Sungard, KRI KRI SA, Slutsk
+Cheese-Making Plant, Vista Alegre, Mobly, Tequila Patron, Stoli Group USA), `hold_extra.txt` rewritten to ten names (Emerging Travel
+Group, Sinai Cement Company, Dreamport, VDK Groep, OneLogix Group, Herbion, SPI Group (Stoli Group): USER DECISION on a
+Russian-born owner living abroad, Anex Tour, Smart Business Technologies, Fayrix). Released with a note: Cresyn, Flexiplan,
+NEOENERGIA S.A (taken private 2026, Iberdrola 100%). TELL THE USER with the next file. Next fact check is z06; flags so far:
+Sarten (Russian plant?), Feimaotui / SCUD ownership, Sintex (own listing?), Barrenjoey (ASX-listed after the Magellan merger?),
+JOMOO entered in h125 and h157, Aurora VI / Fairfield same AUM, CK Line. KNOWN LEAD ERROR: the k21 Romanian rows carry 2023 RON
+turnovers as EUR for 2024 in part; researchers recompute from the filed accounts, the disc rows are not corrected.
+INCONSISTENCY TO SETTLE IN THE FINAL PASS: Chinese companies read only on a ranking reproduction (cnpp.cn) are in MAIN at low
+confidence in some h files and in WATCH in others.
+
+**STATE AT 29 Nov 2026 21:15 UTC.** SENT at 21:10 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 11,043 qualified (High 10, Medium 787, Watchlist 7,180, Low 3,066; Tier 1 185,
 Tier 2 665, Tier 3 2,397, Tier 4 4,240, Tier 5 1,358, no tier 2,198) and 2,760 on Verification Required; list page version 9.
 SENT at 21:14 UTC, second card: `reports/F1-Research-Coverage-and-Register.xlsx` (counted 21:12: 11,189 qualified, 2,742 to
