@@ -1,0 +1,27 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z02_final_checks. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Read /home/user/rg42/brandprofile/v2/batches/b03/prompts/z01_final_checks.txt first: the method, the rules that decide the action and the output format are the same. Your OUTPUT file is v2/batches/b03/scratch_final/decisions2.jsonl. Two more rules: a company on a US, EU or UK sanctions list is not eligible (REMOVE); a unit that is not a separate company (a plant, a national branch, a division trading under its listed parent's brand) is not a separate prospect (REMOVE, saying whose unit it is).
+
+The companies and the question for each (the record for a name is in v2/batches/b03/*.jsonl; grep the name to see which country and file):
+1. İzocam (Turkey): do its shares trade on Borsa Istanbul?
+2. Slovnaft (Slovakia): do its shares still trade, or is it wholly owned by MOL?
+3. Greenway Global: which country is it from, and is it Russian-owned?
+4. Elekeiroz (Brazil): do its shares trade on B3?
+5. KME (Germany/Italy): do its shares, or its parent's, trade?
+6. Monex (Mexico; see g13_queue): do its shares trade?
+7. GMD (see g14_queue): do its shares trade?
+8. Ssangyong E&C (South Korea): do its shares trade?
+9. POSCO E&C and Lotte E&C (South Korea): do their shares trade on K-OTC? (Answer for each.)
+10. DL Construction (South Korea): do its shares trade on K-OTC or KRX?
+11. XPCC (Xinjiang Production and Construction Corps): is it on a US sanctions list?
+12. Autogrill (Italy): who owns it now, and does the Autogrill brand still operate as a company?
+13. Union Pacific de México: is it a separate company or a unit of listed Union Pacific?
+14. Züblin (Germany): is it a separate company or a unit of listed STRABAG?
+15. Paraná Banco (Brazil): do its shares trade on B3?
+16. Wanfeng Auto Holding Group (China): is the group itself listed, or only its subsidiaries?
+17. Novaventa (Colombia): is it a unit of Grupo Nutresa?
+18. MMK Metalürji (Turkey): who owns it?
+19. Kick (streaming): who owns it, and does it hold a current Formula 1 team deal?
+20. Soho House: has it been taken private (when, by whom)?
+
+Final report under 100 words: counts per action and the REMOVE names.
