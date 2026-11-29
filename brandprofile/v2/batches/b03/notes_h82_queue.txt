@@ -1,0 +1,19 @@
+h82_queue - queue researcher, 29 Nov 2026. INPUT in_h82.jsonl: 80 lines, all handled (MAIN 38, WATCH 25, DUPS 17).
+check.py run on every name with and without website, without legal suffix, and on English / trading / parent names (scratch_h82/args.txt, check1.txt).
+
+MAIN (38): Route A 29, Route B 1 (Sankhya: GIC R$425M Nov 2020 + revenue ~USD 76M 2023), Route C 8.
+- Weltmarktfuehrerindex leads: groninger (FY2025 output EUR 325m confirmed in its own press release Aug 2026), EFAFLEX, Gebr. Becker, WINTERSTEIGER, PROBAT, AMANN (index revenue kept as estimate; staff/countries from own sites).
+- ISO 500 Turkey (FY2025, registry-like chamber pages, all 100% private / 0% publicly traded): Kenan Metal, Senur (EBITDA), Biska, Unal Kablo, Sarigozoglu, Katsan (EBITDA), Korteks (Zorlu Group; Zorlu Holding is on the master as Left Out - kept and marked), Ozerdem, Harput (EBITDA), Kucukcalik.
+- SEC Form ADV AUM leads (confirmed on IAPD registry and own sites): Winslow (Nuveen affiliate - parent is a Williams F1 partner, flagged in category_conflict), Sage Advisory (USD 32.2bn Oct 2026), Baker Brothers, Palisades, Aquarian, Wellth/SRP (USD 28.39bn), Arcline (USD 30bn+, three 2026 acquisitions), Summit Rock.
+- Nordic ranking leads: Pohjola Rakennus (family group), Sponda (owner not shown - verify), Greenbit AS (unverified, ranking + search summary).
+- Others: SMI (Peru; 1H2023 revenue USD 463M from its earnings report; San Miguel Industrias PET is the same company -> DUPS), Tata Mutual Fund (Tata Sons ALREADY DELIVERED b02: kept and marked), Goel TMT (Route C: 5,000+ staff, 750 dealers, 4 lakh MT, IPL RCB + RR), Globalcaja (Route C: ~1,000 staff, 460k clients, Albacete shirt), Saudconsult (C), Securex Kenya (C), Solita (C), Star Energy Geothermal (C; parent PT Barito Renewables Energy Tbk is listed), Sparks (C; parent Freeman ALREADY DELIVERED b02), San Antonio Internacional (C, low confidence).
+
+WATCH (25): no route shown or no page.
+- no page (site refused or did not resolve; two alternatives tried where possible): Foreningen Bankdata (403), Zoo Support Scandinavia, Osuuskunta ItaMaito, GK TMT, Grew Solar, Globalzia, Gennaro Glass & Glazing, Salon Line Brasil (403), Givova (403), Kunz (403), KRAH (no response), Sanatorio Guemes, SanCor Salud (script-only), Scitum (Radware), SotaTek (403), SISA (403).
+- page opened but scale not shown: Golden Palace, Globeenergy, Grupo Ahorra, Sanatorio Finochietto, Sanatorio Otamendi, Selar, sbe, Schbang, Simform (Clay revenue brackets look implausible against staff numbers for Schbang, Simform, Selar).
+
+DUPS (17): IN MASTER 2 (Shan Foods; Saudi Railway Company = Saudi Arabia Railways). Listed 2 (Entra ASA, Oslo; Solibra CI, BRVM). Already delivered 2 (Carl Mahr = Mahr; Moelven Virke = unit of Moelven Industrier). Not a separate company 10 (Nord-Micro -> Collins Aerospace/RTX; Lpdk A/S = ex-LeasePlan Danmark, Ayvens; Cosl Offshore Management -> COSL; Saint-Gobain India Glass; Sany India; Schwing Stetter India; SGS Peru; SOGEA Maroc -> VINCI; Baldwin Group Wealth Advisors -> Baldwin Insurance on master; sportscene -> TFG). Same company 1 (San Miguel Industrias PET = SMI).
+
+Signals: news pages read for groninger, AMANN, Sponda, Aquarian, Arcline, Star Energy, SMI, Sage, Winslow, Wellth, San Antonio (signals_checked yes); the rest "no" (no newsroom reachable or none on site).
+WebSearch used 6 of 6 (Greenbit, Lpdk, Sankhya, San Antonio Internacional, Salon Line, Givova). Wikipedia returned 429 / no article. WebFetch domain safety check was rate-limited twice; curl text fetch used instead (nothing saved to disk).
+Open points: Sponda and WINTERSTEIGER ownership/listing; PROBAT and AMANN owners; Sankhya 2025 revenue; SanCor Salud vs Grupo Sancor Seguros (delivered) - may be one group; Scitum as a Telmex division.

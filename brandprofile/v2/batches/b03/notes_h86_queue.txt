@@ -1,0 +1,27 @@
+h86_queue (queue researcher, 29 Nov 2026). INPUT in_h86.jsonl: 80 lines, all worked.
+Output: MAIN 25, WATCH 39, DUPS 16. WebSearch used 6 of 6: Magellan parent; Gruppo Concorde revenue; Ashdod Port revenue/ownership; Arabi Company parent; Andreu World revenue; andBeyond ownership/lodges.
+check.py run on every name with and without website, without legal suffix, short/English forms, and on parents (Perpetual, Jefferies, Freeport, Hemas, Legrand, Netcompany, Vertu, Gruppo Concorde, Beymen, UOL).
+
+RESEARCHED, MAIN (25)
+- SEC Form ADV AUM managers (Route A, regulatory AUM USD 20-21bn): TSW (Perpetual subsidiary), ArrowMark Partners, Bahl & Gaynor, ARMOUR Capital Management, Centiva Capital, Offit Capital, Fiduciary Counselors (low conf: AUM is assets overseen as ERISA fiduciary), Hildene (Jefferies buying 50%, Dec 2025), IQ-EQ (group record for the Singapore ManCo; 6,500 staff, 25 jurisdictions).
+- India AUM: PPFAS Mutual Fund (AUM from AMFI via Wikipedia; AMC site shows placeholders).
+- Nordics (largestcompanies.com turnover): Oras Group (via Oras Invest, family industrial holding), Elenia, Sandahls.
+- Revenue confirmed: Atlantic Copper (EUR 2,807m 2025; Freeport subsidiary; Recreativo de Huelva main sponsor), Ashdod Port (NIS 1,232m FY2025, state-owned; ILS at 0.27, not in fixed list).
+- Parent backing: ASMO (DHL-Aramco JV; both parents F1 partners: kept and marked, category blocked).
+- Route C (low conf, two page indicators each; revenue only Clay): Automak, Armada Retail Concept, Artivinco, Archetype Group, Amtex Systems, AMS International, Audaces, andBeyond, Livfast (4,000 dealers, 10m customers, Delhi Capitals IPL partner).
+
+WATCH (39): Edelweiss MF, Appaloosa, Iai Holding, ASTRA Infra (one indicator), Magicrete, KT Tape, KPT Pipes, Lamett, La Vida Homes, MaxAmaze, KPP, KT Men, Max Fresh, Medulance, Kwiff, Maniqui Nightclub, WARAQ, ATC, Ascoma, Atlas Axillia (Hemas PLC subsidiary), Astor Sarj, ATNER, America TV, AOS Orwell, Apetit Servicos, APEX Resources, Anatolia, Ashut, Asia Plantation Capital (domain parked), Assent Steel, Avtron (Legrand), Averis, AI/R (ex-Avenue Code), Avenue Healthcare, AutoXpress, Atlantic Packaging (US; not the delivered Canadian firm), Arabi Company (parent Arabi Group Holding KWSE: AGHC, last trade Apr 2025: delisting to confirm; if listed, move to DUPS), Andreu World, ATAD. Clay-only figures marked unverified.
+
+LEFT OUT (DUPS 16)
+- Already known: 3Shape (b03), Avianca Cargo (Avianca b02), Arkas Lojistik (Arkas Holding on master), Atlas Concorde (Gruppo Concorde b03).
+- Listed / not separate: Magellan Investment Partners (ASX: MFG), Regions Investment Management (Regions Financial), SDC A/S (now Netcompany Banking Services), Vacon (Danfoss, master), Wartsila Gas Solutions Norway, DHL Global Forwarding Denmark (F1 partner), Ayvens Danmark, Ayvens Norge, Unity Technologies Finland, Macklin Motors (redirects to LSE-listed Vertu Motors), Arabian United Float Glass (Nomu-listed 2024).
+- Not a commercial prospect: Bankenes Sikringsfond (statutory bank guarantee fund).
+
+NO PAGE (lead figure kept, WATCH): Edelweiss MF (403 x2), Appaloosa (no site found), Iai Holding (ranking page 500), KT Men (host did not resolve), Max Fresh (not identified), Medulance (empty page), Kwiff (403), ATC (empty), APEX (307), AutoXpress (403), ATAD (404), Asia Plantation Capital (parked). Also failed: bankenessikringsfond.no 403, vacon.com did not resolve, ashdodport.co.il 503 x2 (used Jerusalem Post), atlasconcorde.com 429 x2, andbeyond.com title only, andreuworld.com no body text, magellan sites 403.
+Hosts that did not resolve: www.vacon.com, www.ktmen.in.
+
+GAPS
+- Clay USD 200-500M brackets again often not credible (furniture showroom, small steel fabricator, 205-bed hospital).
+- Owners not confirmed for many Clay leads; IQ-EQ PE owner not stated on page.
+- signals_checked "no" for most Route C records and several asset managers (no dated news pages).
+- Sports-kit sponsors of Scottish/Belgian/Australian clubs and IPL partners: mostly too small or unidentified.

@@ -1,0 +1,50 @@
+h84_queue - queue researcher, 29 Nov 2026. INPUT in_h84.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 31, WATCH 22, DUPS 27 (80). All lines parse as JSON; no company appears twice.
+check.py run on every name with and without website, plus suffix-free, English, trading and parent names.
+
+MAIN (31)
+- Route A, AUM (SEC Form ADV roster 2 Nov 2026, confirmed on SEC adviser search / own site): Elmwood Asset Management, Xponance,
+  Longfellow Investment Management, Adrian Lee & Partners, Integrated Wealth Concepts (Integrated Partners; ADV 2A: owned by its founder).
+- Route A, revenue (German/Austrian Weltmarktführerindex leads confirmed on de.wikipedia / annual accounts where possible): Becker Marine
+  Systems (Nakashima Propeller majority), SEEBURGER (EUR 171.3m 2025, unlisted AG), MK Illumination, Danzer (Karl Danzer Stiftung),
+  IKA (2019 figure; site 403), Hatz, WAFIOS (EUR 168.4m 2025), WAGNER Group (Josef-Wagner-Stiftungen), FAULHABER; index-only
+  (unverified): BDT Media Automation, WIESHEU.
+- Route A, other: 3stepIT (EUR 756m+ net sales, site), Koncentra (EUR 267m 2025, site), Ventec (MAD 1.5bn 2025; MAD converted at 0.10,
+  not in the fixed list), Huayuan Securities (state backing: CNY 1.676bn capital injection by Wuhan state shareholders, Apr 2024),
+  HuaHuaNiu Dairy (2020 sales estimate CNY 2.2bn - old; state-controlled), ØMF / Ø.M. Fjeld (list turnover only; holding entity).
+- Route C: Turkish Cargo (subsidiary of listed Turkish Airlines; separate legal status not confirmed), Hospitales Pascual, Wildcraft
+  (old data), Wipro PARI (parent Wipro Enterprises IN MASTER - kept and marked), Videplast, Transmed, Trombini, US Tech Solutions, UNICON.
+  Several Route C records rest partly on Clay/LinkedIn rows: marked unverified, conf low.
+
+WATCH (22): Tripatra (Indika Energy Tbk subsidiary, no figure), Trupal, Tuper (likely ArcelorMittal), Tutiplast, TutorABC, Ventura
+  Securities, Volka Food, VAGAS.com, Trabajo Sí Hay, UAE Jobs, Wazaef Alyoum, Truelancer, Trader (unidentified), Waseef (Barwa
+  subsidiary per LinkedIn), UCSI University; football-sponsor leads with no scale shown: Iner Energía, Horizon Reinforcing & Crane
+  Hire, Hélity, iFertility, Humanas, HYP Socks, IFK Sports. The job-board Clay brackets (USD 200-500M) look like modelling errors.
+
+DUPS (27)
+- Already delivered / in master via the company or its parent: PGIM Private Placement Investors (PGIM b01), TPF Engenharia (TPF b03),
+  DLF Seeds, W.O.M. (WOM b03), Precision Fiduciary Partners (Mesirow b03), Human Mobile Devices (HMD Global b03), OneAmerica Asset
+  Management (OneAmerica Financial), VR Sverige (VR Group), Rema Distribusjon Import (REMA 1000/Reitan), Watsons Malaysia and
+  Watsons Turkey (A.S. Watson), Toyota Automated Logistics (Toyota Industries; Vanderlande b01).
+- Listed: Rapala VMC (Nasdaq Helsinki), Wallenstam (Nasdaq Stockholm).
+- Not a separate company: Gabelli Funds (GAMCO, OTCQX), Templeton Asset Management (Franklin Templeton), FLIR Systems AB (Teledyne),
+  Volvo Trucks India (AB Volvo), WestRock Brasil (Smurfit Westrock), Toyota Türkiye Pazarlama ve Satış, Coor Service Management A/S
+  (Coor, Stockholm), Lindex AB (Lindex Group plc, Helsinki), GE Investment Management (GE Aerospace pension adviser, not commercial).
+- Merged away: Stonehage Fleming (site redirects to Corient; Corient's owner not confirmed - CI Financial is on the master and
+  Mubadala Capital is an F1 partner per check.py).
+- Not a commercial prospect: Universidad Autónoma de Guadalajara, Universidad del Norte, University of San Carlos.
+
+NO PAGE (lead figure kept, marked unverified, in WATCH or MAIN): Trombini (403), UNICON (403), Trupal (403), Tripatra (403),
+  UCSI (403), Truelancer (429), Trabajo Sí Hay, UAE Jobs, Wazaef Alyoum, Trader, HYP Socks (domain does not resolve), IFK Sports,
+  Huayuan Securities own site (503; covered by cs.com.cn), HuaHuaNiu own site (503; covered by lanjinger), IKA site (403; de.wikipedia used).
+  Hosts that refused or would not resolve: ika.com, trombini.com.br, unicon.com.pe, trupal.com.pe, tripatra.com, ucsiuniversity.edu.my,
+  lindex.com, hypsocks.com (ENOTFOUND), geinvestmentmanagement.com (ENOTFOUND).
+
+SIGNALS: news page read (signals_checked yes) for 9 MAIN records; for the rest the site showed no dated news or the news page was not
+  reached (signals_checked no). No High-grade signal found; the Becker Marine MSC Cruises order (Nov 2026) and the Huayuan capital
+  increase (Apr 2024) are the confirmed corporate events.
+
+OPEN: Turkish Cargo legal separation and revenue; owners of Elmwood, 3stepIT, Koncentra, Ventec, Transmed, US Tech Solutions,
+  WIESHEU, IKA, Hatz; Nakashima Propeller listing status; Corient/Stonehage ownership chain; whether Wipro PARI (parent on master)
+  stays. WebSearch used: 6 of 6.
