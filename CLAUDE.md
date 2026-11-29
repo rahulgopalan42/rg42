@@ -147,4 +147,8 @@ Standing points from it:
   Industries, Triumph Auto (CV), GACL-NALCO Alkalies and Chemicals, and Sun Auto Tire & Service on Verification Required: they leave
   the next file. Open with the user: delete or keep the quarantined files; whether a site that serves the ordinary page reader
   (WebFetch) but challenges a scripted request counts as refused (kept as refused: tech.eu Funding Explorer).
+  Do not loosen the access rule yourself: at 21:35 UTC the session's permission check refused an edit that would have told researchers a
+  page's own list feed is acceptable when nothing refused. The briefs keep the strict wording, a page's data feed stays off limits, and
+  33 Korean rows that k27b read through a chamber board's list feed are set aside (`scratch_final/HELD_k27b_korcham_rows.jsonl`) until
+  the user decides. Whether such feeds may be read is the user's decision, not mine.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

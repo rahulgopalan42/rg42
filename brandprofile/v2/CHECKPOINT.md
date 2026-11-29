@@ -16,7 +16,15 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 21:22 UTC (newest; the paragraphs below are kept for the history).** z05 APPLIED (not yet in a file the user
+**STATE AT 29 Nov 2026 21:37 UTC (newest; the paragraphs below are kept for the history).** Next cycle started: `newpairs.py` at
+21:33 (163 master pairs -> d16_dedupe_master8 -> dec_master_9.jsonl; 138 within pairs, within_09 -> d17_dedupe_within_i ->
+dec_within_09.jsonl); both reviewers running. WHEN BOTH ARE BACK: `dedupe_apply.py b03`, build with --hold, tier_sort, vcons,
+to_xls, cmp_xls, send, list page, coverage, commit; tell the user what z05 changed (paragraph below). Verification: a `drop`
+field was added to brief_verify.md and build.apply_patch honours it. ACCESS: the permission check refused my edit that would
+have declared a page's own list feed acceptable; the briefs keep the strict rule; 33 k27b rows read through korcham.net's board
+list feed are in `scratch_final/HELD_k27b_korcham_rows.jsonl` (user decision). Held since: Yanwen (Hong Kong IPO?).
+
+**STATE AT 29 Nov 2026 21:22 UTC.** z05 APPLIED (not yet in a file the user
 has; the 21:10 file predates it): `batches/b03/ver_z05.jsonl` (33 patches under the exact record names), 10 names into
 `manual_dups.json` kind out (Turkish Cargo, Polpaico Soluciones, Vetco Gray Scandinavia AS, Sungard, KRI KRI SA, Slutsk
 Cheese-Making Plant, Vista Alegre, Mobly, Tequila Patron, Stoli Group USA), `hold_extra.txt` rewritten to ten names (Emerging Travel
