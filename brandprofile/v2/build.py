@@ -40,6 +40,13 @@ class _Labels(dict):
     def get(self, k, default=None): return cluster_label(k) if isinstance(k, str) else default
 CLUSTER = _Labels(CLUSTER)
 FILE_OK = re.compile(r'^(watch_|dups_)?[a-z]\d\d_[a-z0-9_]+$')
+def _related():
+    """parent and subsidiary links found by the duplicate review (dedupe_apply.py): kept on the list, and the row says so"""
+    R = {}
+    for p in glob.glob(os.path.join(H, 'batches', '*', 'related.json')):
+        for k, v in json.load(open(p, encoding='utf-8')).items(): R[k] = v
+    return R
+RELATED = _related()
 def apply_patch(d, p):
     """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md"""
     for f in ('signals', 'sponsorships'):
@@ -140,7 +147,7 @@ def load(only=None):
     for d in recs:
         if norm(clean(d['name'])) in manual:
             why, kind = manual[norm(clean(d['name']))]
-            excluded.append((clean(d['name']), ('Same company entered twice in this batch: ' if kind == 'batch' else 'Already on the master: ') + why, d['_cluster'])); continue
+            excluded.append((clean(d['name']), ('Same company entered twice in this batch: ' if kind == 'batch' else 'Same company as another entry on the new list: ' if kind == 'list' else 'Already on the master: ') + why, d['_cluster'])); continue
         nm = clean(d['name']); st, disp, src, hits = C.lookup(nm + (' | ' + clean(d.get('website')) if clean(d.get('website')) else ''), batch=d['_batch'])
         if st in ('dup', 'f1'): excluded.append((nm, ('Already delivered: ' if src.startswith('delivered') else 'Already on the master: ' if st == 'dup' else 'Holds a current F1 deal: ') + src, d['_cluster'])); continue
         if RUSSIA.search(clean(d.get('hq_country'))): excluded.append((nm, 'Russian company (geographic exclusion)', d['_cluster'])); continue
@@ -287,6 +294,7 @@ def row(d, watch=False):
     notes = [a['conf_why'], 'Investment tier basis: ' + a['tier_why']] + a['flags']
     if clean(d.get('outstanding')): notes.append('Still to verify: ' + clean(d['outstanding']))
     if clean(d.get('distress')): notes.append('Strain noted: ' + clean(d['distress']))
+    if RELATED.get(norm(clean(d['name']))): notes.append(RELATED[norm(clean(d['name']))])
     if d.get('_f1_note'): notes.append('Existing link with Formula 1 that is not a sponsorship: ' + d['_f1_note'])
     if d.get('_parent_listing'): notes.append('Subsidiary of a listed group: ' + re.sub(r'^LISTED\s*(\(parent\))?:?\s*', '', d['_parent_listing']))
     if d.get('_listed_name'): notes.append(f"Its name matches the listed company {d['_listed_name']}: confirm this is the unlisted business")

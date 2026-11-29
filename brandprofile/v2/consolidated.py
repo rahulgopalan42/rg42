@@ -42,8 +42,10 @@ def main(path, record=False):
     for d in Q + W + I: keys |= {norm(B.clean(d['name'])), loose(B.clean(d['name']))}
     gone = {norm(n) for n, why, cl, b in D['dups'] if GONE.search(why or '')} | {norm(e[0]) for e in D['excluded'] if GONE.search(e[1] or '')}
     PT = B.patches(); old = []; skip = Counter()
+    odp = os.path.join(H, 'older_dups.json'); OD = {norm(x[0]) for x in json.load(open(odp, encoding='utf-8'))} if os.path.exists(odp) else set()
     for v in O.gap():
         d = O.record(v); k = norm(d['name'])
+        if k in OD or norm(d['_brand']) in OD: skip['left out: the same company as another entry on the list (duplicate review)'] += 1; continue
         if k in keys or loose(d['name']) in keys: skip['also in the new research (kept there)'] += 1; continue
         if k in gone: skip['left out: the new research found it listed, closed, absorbed or an F1 partner'] += 1; continue
         for x in PT.get(k, []): B.apply_patch(d, x)
