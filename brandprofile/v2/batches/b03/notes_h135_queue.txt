@@ -1,0 +1,25 @@
+h135_queue NOTES (29 Nov 2026). INPUT in_h135.jsonl: 60 lines, all handled.
+MAIN 29 | WATCH 6 | DUPS 25. check.py run on every name with and without website, without legal suffix, in English / brand / full legal / Chinese forms; final MAIN and WATCH names re-checked (only the two parent-on-master cases below are not NEW).
+WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (29)
+Turkey (Fortune 500 Türkiye 2025 company pages, which give net sales, EBIT, pre-tax margin, exports and staff): Borusan Otomotiv (import entity TRY 87.96bn, 300 staff, own GT4 team BOM, MINI tennis ambassador; parent Borusan Holding is on the master as Left Out: kept and marked), Cevher Jant (1,064 staff, nearly all exports), Yorglass (1,209 staff, 13.9% pre-tax), Yarış Kabin (staff 1,380 -> 860), Pamyağ / Belkıs (50+ export countries), Eksim Enerji (the qualifying figure is its 8-person trading company Eksim Elektrik; one prospect), Deka Elektronik (low conf, sales down), Fikret Petrol (low conf, fuel-station operator).
+State-owned: Pertamina Hulu Energi (Route C: 1.03M boepd, USD 2.175bn net profit; parent Pertamina on the master: kept and marked), Perum Perhutani (FY2020 revenue, 17,820 staff), Polla Chilena de Beneficencia (CLP 147.3bn sales 2024, CORFO 99%), Nucleoeléctrica Argentina (Route A state backing; 44% sale under way).
+China (provincial ACFIC private top-100 lists, Zheshang 500, CCFA supermarket top 100 on cnpp.cn): Mengfa Energy, Jitie Ferroalloy, Ulanqab Xufeng Xinchuang, Chengdu Xingda Copper, Sichuan Derun Hangda Steel, Sichuan Jiuda New Material, Sichuan Southwest Copper, Sichuan Youhua, Gansu Zhongrui Aluminium, Gansu Zhongheng, Kunming Mingchao Cable, Yingtan Shengfa Copper, Xibei (restaurant chain, severe distress since Sept 2025), Shengxian Chuanqi, Meiyiduo, Xinglong Guangyuan.
+Brazil: SuperLuna Supermercados (IRTT Top 300, BRL 1.1bn).
+The Chinese industrial rows rest on the ranking only (company-reported revenue to ACFIC). Listing was judged from the legal form (有限公司 cannot carry an A-share listing) and the private-enterprise list. No own site, owner or news page was found for them: signals_checked "no", conf low.
+
+WATCH (6): National Textile Corporation (no figure), ODAS (French State 34% + Thales/Airbus/Naval Group; no figure; odas.fr does not resolve), Omar Effendi (82 branches, no figure), Onderstepoort Biological Products (no figure), Perumnas (IDR 694bn 2020, loss-making), Guocheng Holding Group (probably the holding of listed GuoCheng Mining: not confirmed).
+
+LEFT OUT - DUPS (25)
+Already delivered (check.py, some only on the full legal name or with the website): Samet Kalıp (b02 Samet Corp.), Halil Pekdemir, Turkuaz Polyester, Elin Elektrik, TurkNet, Eltaş Transformatör, Oğuz İçecek.
+Possible duplicate: Ruha Enerji (4-person trading entity; Ruha Elektrik was delivered in b03). For the duplicate review.
+Parent on the master: Gansu Hailiang New Energy Materials (a Hailiang plant).
+Listed or part of a listed company: Yunnan Shennong (605296.SH), CXMT Beijing fab 长鑫集电 (CXMT listed 688825 on 27 Jul 2026), Kailu Muyuan (Muyuan 002714/2714; the link is from the name only), Gansu Defu (51% unit of Defu Technology 301511), Zhonghong Pulin Group (controlling holder of listed 300981).
+Not a commercial prospect: NAV Portugal, NUCA, Nigerian Ports Authority, Nigerian Railway Corporation, NTA, OSE Uruguay, Operadora Ferroviaria, Panama Canal Authority, PKP PLK, PAP (in liquidation since Dec 2023, not-for-profit).
+Closed: Otavi Mining and Railway Company (nationalised 1923).
+
+NO PAGE / REFUSED
+Sites that returned 503 or did not resolve: cevherwheels.com, deka.com.tr, fikretpetrol.com.tr, yariskabin.com (yariskabin.com.tr opened), ruha.com.tr, pamyag.com.tr (pamyag.com opened), mengfagroup.com, shennongjituan.com, nigerianports.gov.ng, odas.fr (not resolving: may need to be allowed in the session network).
+Refused (403, final): polla.cl, industri.kontan.co.id. phe.pertamina.com rejected the request. Baidu Baike renders empty. The fortuneturkey.com list is paged by script, so the company pages (index.php?p=334802&fcode=...) were used.
+Open: Chinese companies' own sites and owners, Turkish owners and Borsa Istanbul status (Fortune pages do not show listing; check.py has no listed match), PHE revenue on a page that opens, Nucleoeléctrica revenue.
