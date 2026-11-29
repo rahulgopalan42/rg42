@@ -1,0 +1,35 @@
+g15_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: v2/batches/b03/in_g15.jsonl, 80 lines (Turkey, Brazil, Colombia, Mexico, Taiwan, Japan, Peru, Chile, Morocco, Pakistan, Argentina, Kenya, South Africa, Panama, Kuwait). WebSearch: 0 used (limit 0). WebFetch only.
+check.py run on every name, with website where given, and on suffix-free / English / brand / parent variants.
+
+RESULT: MAIN 28, WATCH 3, DUPS 40, not researched 9 (80 in total).
+
+MAIN (28)
+Turkey: Kuzu Group; Çalık Enerji; Limak İnşaat; SAMET (Samet Kalıp ve Madeni Eşya); Emas Makina (E.C.A.); Turkuaz Polyester; Düzce Cam; Kalyon İnşaat; TAV Construction; Civil Mağazacılık; Halil Pekdemir Çiftliği; Bayraktar Satış ve Dağıtım.
+Brazil: CNP Seguradora; Fortbras; MAG Seguros; Cocapec; CMAA.
+Colombia: Industrias Haceb; Nexsys; C.I. Colombian Mint.
+Mexico: ANA Seguros; General de Seguros; EPAM NEORIS (HQ Miami; subsidiary of listed EPAM).
+Pakistan: Beacon Impex (Route C). South Africa: Bidvest Steiner (C, subsidiary of listed Bidvest); Bud Group (C); BLU by Adcorp / Capital SA (C, subsidiary of listed Adcorp). Kenya: Browns Plantations Kenya (C).
+Best F1 fits: TAV Construction (Gulf airport clients in GP host countries), EPAM NEORIS, Limak, Kalyon, Kuzu.
+WATCH (3): Balphin Medical's (AR), Brahma Footwear (CO), Cabstrut (ZA): no route met.
+
+LEFT OUT (DUPS 40)
+- Listed (13): Toyo Engineering (TSE 6330); Nanya, E.Sun FHC, Asustek, Yuanta FHC, Wistron, Hua Nan FHC, Lite-On, Jentech (all TWSE); Vesta (BMV/NYSE); Fibra Terrafina (BMV, inactive since Feb 2026); Lojas Quero-Quero (B3); Vitro (S.A.B.).
+- Paraná Banco: IPO 2007, CVM-registered with IR site and c.7.6% free float; current trading not confirmed, left out pending verification (would qualify on revenue if delisted).
+- Master / F1: Nurol (NUROL Holding in master), Cengiz (Cengiz Holding), Cadillac Alghanim (Alghanim Industries; Cadillac F1), Ipiranga Agro (Ipiranga), Bosch boilers (Bosch).
+- Not a separate company: Bodega Aurrera (Walmex format), Bridgestone Argentina, Bayer Türk, Ternium Colombia, Gran Tierra Colombia branch, Inversora Bursátil (Inbursa), BerryMex (Reiter Affiliated Companies), BYD Panama (BYD distributor; site redirects to an unrelated site).
+- Single-project vehicle: Autopista Río Magdalena.
+- Not a commercial prospect: 4 associations or chapters (ANIR, Asociación Latinoamericana de Firmas Legales, Capítulo VDC Perú, BNI Nairobi); 8 Clay micro-firms with implausible USD 1-10bn brackets (AS Consultys, CaptainTeknics, Atlas Team, B2BLinks, BleuPlayer Pro, Career Management Centre, Bobcorn, BusinessClaud).
+
+NOT RESEARCHED (9): no page about the company could be opened
+- Murat Ticaret Kablo (TR): guessed domains did not resolve or returned 503.
+- Surtidora de Gas del Caribe / Surtigas (CO): surtigas.co, surtigas.com.co and promigas.com returned 403.
+- GEES S/A (BR): gees.com.br is GEES Healthtech (Fortaleza), not the agribusiness on Exame. No match.
+- Esta İnşaat Sanayi Lojistik ve Dış Ticaret (TR): esta.com.tr is Esta İnşaat Sanayii ve Ticaret (a small Ankara subcontractor). This does not clearly match the ENR firm.
+- MPS Mayorista de Colombia: redirect loop or DNS failure.
+- Corpovael / Cadu (MX): cadu.com.mx returned 404 and corpovael.com.mx did not resolve. The company is probably an S.A.B. (listed), which needs checking.
+- Konfío (MX): konfio.mx returned 402 and Wikipedia returned 404. Strong candidate (venture-backed fintech, MXN 4.7bn revenue); research next run.
+- Constructora Capital Bogotá (CO): 403.
+- Casalimpia (CO, 3,472 staff per Clay): 503 on .com and .com.co.
+
+Gaps: signals_checked = "yes" for only 13 of the 28 MAIN records. Most Turkish and Latin American news pages were not opened or returned 503, and many sites blocked fetches. Several financial figures come only from the input rankings (İSO 500, Fortune Türkiye, Exame, Supersociedades, Expansión, ENR). Ownership of the Turkish groups is not on their sites. The WebFetch domain safety check was rate-limited partway through, so some pages were skipped. Scratch helper scripts are in v2/batches/b03/scratch_g15/.

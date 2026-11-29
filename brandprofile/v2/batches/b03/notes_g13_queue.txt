@@ -1,0 +1,59 @@
+NOTES g13_queue (batch 3, queue mode), 29 Nov 2026
+INPUT: in_g13.jsonl, 80 lines (under-covered regions: Latin America, Gulf, Turkey, Africa, Pakistan, Korea, Taiwan, Hong Kong). Every line handled:
+MAIN 28, WATCH 11, DUPS 27, not researched 14 (total 80).
+
+check.py: every input name run with and without its website; also stripped/English forms and parents (e.g. Galletas Noel, Nutresa,
+AVL List, Vivo Energy, Olam, Organización Corona, Grupo Financiero Monex, Monex SAPI, Fruitist, LSH, RSGT International, Inci Akü,
+Trakya Dokum, Kastamonu, Hayat Holding, Telefónica Chile, 7-Eleven México, Haier, Femsa, Sanlam, Qatar Airways).
+Results of note: AVL List IN MASTER (AVL Thailand row -> DUPS); Olam Agri ALREADY DELIVERED b02 (Olam Agro Colombia -> DUPS);
+Organización Corona IN MASTER (Compañía Colombiana de Cerámica is probably Corona's ceramics company: not confirmed on a page, so
+left unresearched: treat as a likely duplicate); Nutresa IN MASTER (Galletas Noel kept as an own-brand subsidiary, flagged in the
+record); Vivo Energy IN MASTER (Engen kept as own-brand subsidiary, flagged); Hayat Kimya delivered b02 (Kastamonu Entegre is its
+sister company, kept, flagged); Qatar Airways F1 PARTNER (QAS kept with established conflict, low fit). check.py said NEW for several
+listed companies (Hon Hai, MediaTek, Fubon, Quanta, Elm, Banco de Chile, etc.): listing was checked by page.
+
+RESEARCHED -> MAIN (28): Engen Petroleum; POSCO E&C (Posco Eco & Challenge); Lotte E&C; Coral Travel; Bacha Coffee; Ultramar;
+Redcon Construction; Serasa Experian; KAFD; Gas and Oil Pakistan; Qatar Aviation Services; Grupo Familia; Monex (Grupo Financiero
+Monex, input row Monex Casa de Bolsa); Banco Bancrea; Fruitist (formerly Agrovision; input row Agrovision Perú); İnci GS Yuasa;
+World Medicine; Trakya Döküm; Vitória Diesel; Colombo Agroindústria; Fazendão Agronegócio; Galletas Noel; Softys; Farmacias
+Ahumada; Lei Shing Hong (LSH); Kastamonu Entegre; Quickmart; Red Sea Gateway Terminal.
+Strongest F1 cases: Fruitist (US/UK consumer push, athlete ambassador, rebrand), Lei Shing Hong (car retail in China, Australia, UK,
+Singapore), Bacha Coffee (luxury, China/Qatar/Paris expansion), Monex (FX payments in Mexico, US, Europe), Coral Travel, RSGT
+(Jeddah), İnci GS Yuasa (battery brand).
+Records needing a check before delivery:
+- Kastamonu Entegre: Borsa Istanbul listing status NOT confirmed on any page (KAP list truncated, investor pages 404). Verify.
+- POSCO E&C and Lotte E&C: shares designated on K-OTC (over-the-counter, not an exchange) per Korean Wikipedia. Confirm eligibility.
+- Monex: confirm Monex S.A.P.I. de C.V. shares do not trade (investor page shows registered securities, possibly debt only).
+- Engen, Galletas Noel: parents (Vivo Energy, Nutresa) are on the master; subsidiaries kept as own brands.
+- Fazendão: own site under construction; only the Forbes Agro100 figure supports it; activity not confirmed.
+- Softys, Grupo Familia, QAS: thin evidence (conf low).
+
+RESEARCHED -> WATCH (11, no route shown on a page; Clay brackets alone not counted): Paquetexpress; Les Domaines Agricoles; Justrite;
+BOL Network; Sana Safinaz; Sapphire Retail; Excellerate Services; Agbara Estate; PathCare; AdapVector (6 staff, Clay bracket not
+credible); Sunrise Group (Qatar).
+
+LEFT OUT -> DUPS (27):
+- listed (16): Hon Hai, MediaTek, Fubon Financial, Quanta, HabibMetro, Elm, Daewoo E&C, AENZA, Banco de Chile, Banco Caja Social,
+  SanlamAllianz Maroc, Autlán, Grupo Cibest, MNC Corporation (MNC Asia Holding), UL Solutions, Dewan Mushtaq Group (operating
+  companies listed on PSX).
+- not a separate company: Movistar Chile (Telefónica; sale to Millicom/NJJ announced Feb 2026), +Vision Argentina
+  (EssilorLuxottica), Elite Professional (Softys line), Haier Pakistan (Haier JV, Haier brand), 7-Eleven Mexico (licensee of listed
+  7-Eleven brand; the operator, Iconn, could be researched on its own), Olam Agro Colombia, Agronegocios (La República / Ardila Lülle).
+- IN MASTER: AVL (Thailand entity of AVL List).
+- not a commercial prospect: AEPME, AGEERA (non-profit associations, per their own Clay/LinkedIn descriptions; sites rate-limited),
+  AfricaFactsZone.com (one-person blog).
+
+NOT RESEARCHED (14; no page could be opened or the page carried no content):
+Almabani (site renders no text; almabani.com.sa does not resolve); DealShare (403); Ferpa Çimento (no site found; ferpa.com.tr is an
+unrelated electrical wholesaler; İSO 500 table did not load); I.T (ithk.com no text, Wikipedia titles 404); RedSalud (header overflow);
+Accounting Lounge (domain does not resolve; 18 LinkedIn staff, Clay bracket not credible); Cowrywise (405; Clay bracket flagged
+implausible in input); FANAL (domain does not resolve); Mukuru (403; Wikipedia only a disambiguation page listing 'Mukuru Mighty
+Wanderers FC', which suggests a Malawi football naming deal: unverified); Mattos Filho (403); Grupo Pasa (503; listing on BMV
+unverified); Banco BOCOM BBM (403); Compañía Colombiana de Cerámica (likely Corona, IN MASTER; corona.co header overflow);
+Pharma 5 (503). Worth a retry with a browser: BOCOM BBM, Mukuru, Pharma 5, Grupo Pasa, DealShare, Mattos Filho.
+
+Sources used: company sites; English, Spanish, Turkish and Korean Wikipedia; input ranking figures (Expansión 500 2026, İSO 500 2025,
+Fortune 500 Türkiye, Exame Melhores e Maiores 2026, Supersociedades 1000, Forbes Agro100, ENR 2025) and Clay brackets as given.
+WebSearch: 0 used (limit 0). A domain safety-check rate limit hit once mid-run (cleared after a few minutes).
+Signals: newsroom/news content read for 15 MAIN records (signals_checked yes); many news items carry no dates and were recorded with
+empty dates. No figures were taken from memory; HQ cities left blank where no page stated them.

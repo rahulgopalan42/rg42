@@ -1,0 +1,35 @@
+g14_queue NOTES (batch 3, queue mode, 29 Nov 2026). Input: in_g14.jsonl, 80 lines (Gulf, Turkey, Africa, Latin America, Taiwan/HK, Japan).
+Duplicate check: check.py run on every name with and without website, without legal suffix and in English/local forms (e.g. Compañía Cervecerías Unidas, Pepkor, Rönesans, Lee Kum Kee, Eczacıbaşı, Konecta, Al Mulla Group, Power International Holding).
+
+RESEARCHED - MAIN (22): UCC Holding (Urbacon Trading & Contracting), JESA, Kapa Oil Refineries, TGI Group, Sersim, Stokis Gıda,
+TAV Tepe Akfen Yatırım İnşaat, Erkport, Cömertoğlu Otelcilik, Kolin İnşaat, Bayburt Grup, Petrojet, VitrA (Vitra Karo), TecBan,
+Banco Sofisa, Racafé & Cía, CHEC, American Industries Group, Alsuper, GMD, MAX (Metro Africa Xpress), Workforce Group.
+  Flags for the user / verification:
+  - UCC Holding: parent Power International Holding is ON THE MASTER; included as a separately branded subsidiary (32,000 staff, own site). User to confirm.
+  - VitrA (Vitra Karo): parent Eczacıbaşı Holding is ON THE MASTER; included as own brand with own CMO. User to confirm.
+  - GMD: listing status not verified (may trade on BMV). Banco Sofisa: ex-listed on B3 per pt.wikipedia; confirm.
+  - TAV Tepe Akfen and Cömertoğlu: only Fortune 500 Türkiye page found; owners and brands unverified (conf low). TAV Tepe Akfen is not the listed TAV Airports.
+  - Route C records (JESA, Kapa, TGI, American Industries, Alsuper, MAX, Workforce Group) rest partly on Clay modelled brackets or Clay employee profiles.
+  - Input errors corrected: Urbacon website urbacon.net is an unrelated Toronto firm; MAX HQ is Lagos, not India.
+RESEARCHED - WATCH (6): AINSI MAROC GROUP, Jobberman, Artmill, Aitech Abuja, Anza Now, Apollo Adverts (Clay USD 1-10bn brackets implausible; no route).
+
+LEFT OUT - DUPS (39):
+  Listed (17): CCU, TGCC, Sothema, Chunghwa Telecom, ASE Industrial, CTBC, Wiwynn, CK Asset, Far Eastern New Century, Elite Material,
+    ALLOS, Cruzeiro do Sul, CIE, Financiera Independencia, Grupo GICSA, Grupo Aval, Sumitomo Mitsui Construction.
+  Master / already delivered (7): Nesma & Partners (master), Shapoorji Pallonji (b02), Lee Kum Kee (master), Amway Argentina (master),
+    Renaissance Construction (= Rönesans, b02), Al Mulla Rental (Al Mulla Group on master), Allus Global BPO (Konecta on master).
+  Not a separate company (12): NEC Solution Innovators, PEP Africa (Pepkor division), Air Products Indura Peru, Tenda Negócios, Tenaris Tubocaribe,
+    COFCO International Colombia, Daimler Truck FS Brasil, ANDRITZ Chile, Amanco Wavin Argentina, Amdocs SA JE, Andes Maq Chile, Albayrak Pakistan.
+    (ANDRITZ Chile, Amanco Wavin, Amdocs SA JE, Andes Maq left out on their own Clay descriptions; no page opened.)
+  Not a commercial prospect (2): COMLURB (Rio municipal), Sistema de Transporte Colectivo (Mexico City Metro).
+  Duplicate input line (1): AINSI MAROC GROUP - Page Officielle.
+
+NOT RESEARCHED (13; no page could be opened: DNS failures, 503s, or no website):
+  HIR Compañía de Seguros (hirseguros.com 503, .com.mx no DNS), Aseguradora Patrimonial Vida (no site found), Mexicana de Industrias y Marcas
+  (mimsa.com.mx under construction, not confirmed as the same firm), Expansión 500 PDF too large to fetch (>10 MB);
+  Oleoducto de los Llanos Orientales (odl.com.co 503 x3), Carcafé (carcafe.com.co 503 x3), Özgüven Kablo (no site resolved);
+  Clay micro-entries with implausible brackets: AirWirk Airlines, AKAYNORD Transport (503), AL-NASSIM GOLDEN GROUP (empty page),
+  ALAHAD GROUP (503), AMRG LTD, Angel Lifestyle (empty page), Anstar travel (no DNS).
+Leads for a later run (NEW on check.py, not in this input): Artistic Milliners (Pakistan denim, parent of Artmill); Albayrak Group (Turkey); Koloğlu Holding.
+Hosts that did not resolve: ucc.com.qa, ucc.qa, hirseguros.com.mx, indura.com.pe, tavtepeakfen.com, comertoglu.com.tr, ozguvenkablo.com, gmd.com.mx, patrimonialvida.com.mx, anstartravel.com.
+Sources used beyond company sites: Fortune 500 Türkiye 2025 pages, en/pt/es/fr Wikipedia, dadosdemercado.com.br (B3 listings). WebSearch: 0 used.

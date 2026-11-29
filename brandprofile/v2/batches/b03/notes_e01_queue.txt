@@ -1,0 +1,45 @@
+NOTES e01_queue (batch 3, queue mode), 29 Nov 2026
+Input: v2/batches/b03/in_e01.jsonl, 80 lines, all handled (74 written, 6 not researched).
+WebSearch used: 0 (limit 0). WebFetch only. Many company sites returned 403/503 (Derivco, Florida Crystals, GA Telesis, Howard Hanna,
+Article, Metronet, Saltchuk, Brussels Airport, Camst.it, AFI KLM E&M, ACAE, TDK, Berlin Packaging details); Wikipedia (en/fr/de/it/ko/es/pt)
+worked for most fetches despite the warning.
+
+check.py: every name run with website, without website, without legal suffix and in English/alias form (e.g. AIA, Veronesi,
+Liberty Steel, Alfred Dunhill, gategroup, Skoda Auto, Woolworths New Zealand, Foodstuffs North Island, Phoenix Pharma, CLA, Knauf Group,
+StoneCo, Walmex, Seiko Epson, Brother Industries, Nokia, TDK, CBRE, IAG, SATS, Jingye, ITA Airways).
+
+RESEARCHED
+MAIN (40): NGE, Florida Crystals, GA Telesis, Fosroc, China Energy Investment Corporation, Toss Bank, NZ Steel, Consorzio Integra,
+Tayeks (TAYPA), Grupo Sancor Seguros, Berlin Packaging, Kenan Advantage Group, Agricola Tre Valli (AIA), LifeWave, Elevate Textiles, Viant,
+Tan Oto, Allica Bank, Vinci Airports, Goldin, Aer Lingus, Worldwide Flight Services, Sefar, ATL, Brussels Airport Company, Saltchuk,
+British Steel, Logoplaste, Ardex, Garrigues, Interstuhl, Candiani, Hy Cite, Optima Italia, Evans Network of Cos., Industrious, AK-PRES Metal,
+New Zealand Health Group, ACAE, Camst.
+WATCH (3): Niantic Spatial (no qualifying figure for the spin-off itself; the USD 3.5bn relates to the games sold to Scopely),
+Alcatel-Lucent Shanghai Bell (current owner/name not confirmed; if it is Nokia's China arm it should go to DUPS),
+Grupo Calleja (both Route C indicators came from one company profile).
+signals_checked = yes for 26 of 43, no where the newsroom/site would not open.
+
+LEFT OUT (DUPS, 31)
+Listed (12): Volvo, ORLEN, Walmex, Pinduoduo (PDD), Ericsson, Xiaomi, Mondelez, Hershey, Energy Transfer, Plains All American,
+ China Railway Construction, Everforth (NYSE: EFOR).
+In master / already delivered (8): Foodstuffs NI, Woolworths NZ, Skoda Auto, KiK, dunhill (Alfred Dunhill), Knauf (Knauf Gips KG),
+ CliftonLarsonAllen (as CLA), Gate Gourmet (gategroup, b02).
+Not a separate company (8): Lufthansa Group for Business, Stone Pagamentos (StoneCo), IBM de Colombia (also F1 partner), GM de Mexico
+ (also F1 partner), Brother, Epson, Merckle (holding of PHOENIX, in master), AFI KLM E&M (joint brand of two Air France-KLM units:
+ the user may wish to treat it like Lufthansa Technik).
+Other: Alitalia (closed 2021), GFG Alliance (holding; Liberty Steel in master; insolvencies and SFO investigation), Sao Simao Energia
+ (single-plant hydro concession of SPIC Brasil).
+
+NOT RESEARCHED (no page about the company could be opened)
+Derivco (derivco.com, derivco.co.za, careers site: 403/503; no Wikipedia article), Howard Hanna (site 403, no article found),
+Article (article.com 403, no article found), MetroNet Fiber (metronet.com 403, no article, KKR portfolio did not render),
+Incubadora Santander (domain does not resolve), NEW Cooperative (newcoop.com 403, no article).
+
+FLAGS FOR REVIEW
+- Tan Oto also appears in t27_auto2.jsonl (another batch 3 researcher): dedupe at merge.
+- Fosroc: acquisition price not stated (only 11.3x EBITDA); being folded into Saint-Gobain Construction Chemicals.
+- ATL: parent (TDK, listed) not confirmed on a page opened; ownership left "requires verification".
+- Brussels Airport: Wikipedia ownership (Flemish 39%, federal 25%) looks inconsistent; verify.
+- Interstuhl qualifies only on a 2020 revenue (EUR 145.7m = USD 160m).
+- Florida Crystals, GA Telesis, Kenan, Evans, LifeWave, Hy Cite, Tayeks, Tan Oto, AK-PRES: owners not shown on pages opened.
+- Clay brackets for VINCI Airports and WFS (USD 10-100bn) look overstated; not used as reported figures.

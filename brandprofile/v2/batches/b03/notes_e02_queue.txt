@@ -1,0 +1,52 @@
+NOTES e02_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: v2/batches/b03/in_e02.jsonl, 80 lines, all worked in file order. WebSearch: 0 used (limit 0). WebFetch only.
+check.py run on every name with website, without website, without legal suffix, and in English/brand forms (198 queries), plus
+parents and trading brands (Hoyer, Agapes, Taghleef Industries, KME Group, BTG Pactual, Grupo OCQ, Helix Sleep, Brooklyn Bedding,
+PAK'nSAVE, New World, American Foods Group, etc.). Final recheck of all MAIN/WATCH names: all NEW except Krüger (POSSIBLE Kruger Inc.,
+a Canadian paper group on the master: a different company; kept, flagged in outstanding).
+
+RESULT: MAIN 45, WATCH 2, DUPS 32, not researched 1.
+
+MAIN (45): Flunch, Bisazza, DAS Solar, City Furniture, Standard Textile, Esco Lifesciences Group (input "ESCO Corporation"),
+PointClickCare, ATG Travel Worldwide, CDC Pharmaceuticals, Zeki Mensucat, Sigma Plastics Group, Too Seguros, KME, hubergroup, Setec,
+Pochet, Krüger, Tenth Revolution Group, Banner Engineering, Central Transport, Anderson Trucking Service, Quince, Voyant Beauty,
+Big Mamma, Motorysa, Central Cervecera de Colombia, Rosen's Diversified, Uría Menéndez, Rollmech Automotive, Elekeiroz,
+Foodstuffs SI, Remmers, Pregis, Landus Cooperative, Central Valley Ag, Sacoor Brothers, Greenway Global, 3Z Brands,
+Regency Management Services, Cevher Jant, Yarış Kabin, Earls Kitchen + Bar, Jemena, Molteni&C, ICA Gruppen.
+  Route A 29, Route C 16. Strongest fits: Quince (valuation USD 4.5bn+, revenue ~USD 1.1bn), ATG Travel Worldwide, Sacoor Brothers
+  (already sponsors Portuguese Football Federation and Estoril Open), Molteni&C, Big Mamma (venues in Monaco, UAE, Mexico), 3Z Brands.
+  Many others are domestic B2B or co-operatives with honest low fit ratings.
+WATCH (2): Beit ELGomla (Egypt, 25 stores, only Clay bracket), Ori Martin (only Clay bracket; Clay headcount 236).
+
+LEFT OUT (DUPS 32):
+  Listed (10): Vinci, Bouygues, HF Sinclair, Cheniere Energy, Midea Group, Trip.com Group, MOL, Norsk Hydro, Grupo ACS/Hochtief,
+    Corinthia Hotels (brand company of listed International Hotel Investments plc).
+  In master / delivered / F1 partner (8): Scania, Jerónimo Martins Polska (Biedronka), BP NZ (F1 partner BP), Burger King Iberia,
+    Burger King France, Bestseller Fashion Group China, Totalizator Sportowy, Valeo Confectionery (Valeo Foods).
+  Duplicate in substance (2): Globalia (core business Air Europa, delivered b02; Halcón Viajes, Be Live Hotels, Groundforce check.py NEW
+    and could be researched separately), Viska (Hoyer family holding; Wilhelm Hoyer on master).
+  Not a separate company / national entity / single site (6): BBVA México, Banco Santander México, Nissan Mexicana,
+    Boston Scientific Iberica, New Zealand Aluminium Smelters (Rio Tinto), Taghleef Latin America.
+  Holding vehicle (1): Maxingvest (Tchibo in master, Beiersdorf listed).
+  Closed (2): FTI Group (insolvent June 2024), Hülsta (dissolved June 2024).
+  Excluded (2): Pegas Touristik (Russian), BGI Group (US Entity List / DoD list / UFLPA import ban).
+  Not identifiable (1): Chinese Telecom (Clay junk profile; China Telecom is listed 0728.HK).
+
+NOT RESEARCHED (1): China Minsheng Investment Group (cm-inv.com returned 503 twice; en/zh Wikipedia pages 404). No line written.
+
+LEADS for a later run: Taghleef Industries (UAE film maker, parent of Taghleef Latin America, check.py NEW); Halcón Viajes,
+Be Live Hotels, Groundforce (Globalia units); Helix Sleep / Brooklyn Bedding as separate brands of 3Z Brands.
+
+FLAGS / GAPS:
+  - Greenway Global: country of origin not confirmed (DSN lists Czech Republic; site shows only a loading page). Confirm it is not
+    Russian before delivery.
+  - Elekeiroz: confirm its shares no longer trade on B3. KME: confirm parent KME Group SpA listing status. Too Seguros: 51% BTG Pactual.
+  - Cevher Jant: ISO 500 shows 100% foreign capital; owner not identified (site 503).
+  - Sites blocked or rate-limited: tooseguros.com.br, tenthrevolution.com, cityfurniture.com (403); landus.ag (429); cvacoop.com (403);
+    sigmaplastics.com, cevherwheels.com, yariskabin.com, cm-inv.com (503). Data for these came from the ranking pages.
+  - signals_checked "no" on 20 MAIN records where no news page could be opened or none exists.
+  - Many Route C records rest on Clay employee counts and brackets plus one page-sourced indicator; conf set low/medium.
+Pages used beyond company sites: Wikipedia (en/de/fr/it/pt), companiesmarketcap.com and stockanalysis.com (listing checks),
+HomeNewsNow 125, TT Top 100, Candy Industry Global Top 100, Forbes company profile, DSN Global 100, SIA IT staffing, World Cooperative
+Monitor 2025 PDF, ISO 500 2025 PDF and the Supersociedades 1000 xlsx (read from temporary text extracts, since deleted).
+Regions covered: US, Canada, Western Europe, Turkey, Brazil, Colombia, Egypt, China, Singapore, NZ, Australia, Sweden.

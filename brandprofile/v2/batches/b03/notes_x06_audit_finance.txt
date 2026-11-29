@@ -1,0 +1,80 @@
+x06_audit_finance - batch 3, MODE audit (finance: private equity, asset managers, law firms, insurance brokers, mutual insurers), 29 Nov 2026
+
+FILES
+- MAIN  x06_audit_finance.jsonl        17 records (Route A 16, Route C 1)
+- WATCH watch_x06_audit_finance.jsonl   1 record (Seguros Lagun Aro: stale 2021 figure, owner unverified)
+- DISC  disc_x06_audit_finance.jsonl  121 lines (every NOT FOUND ANYWHERE name, with the source figure)
+- DUPS  dups_x06_audit_finance.jsonl   19 lines (NOT FOUND strings that are variants of known names, listed parents, divisions)
+Every line parses as JSON; no company twice in MAIN/WATCH. WebSearch used: 1 of 1 (to find the Insurance Journal Top 100 URL).
+
+STEP 1 - WAS EACH NAMED SOURCE ALREADY USED? (grep of v2/batches/*/notes_*.txt)
+- PEI 300: USED (t04_investment took the 2026 top 30 from Wikipedia "List of private equity firms"; b01 d02 also). The full PEI 300 on
+  privateequityinternational.com needs sign-in; the analysis articles are paywalled. Closest unused alternatives: the publicly visible
+  2026 top 10 tables of PEI Group's own rankings (PEI 300, Infrastructure Investor 100, PEI Private Credit 200) and the ADV Ratings top
+  hedge funds table (t04 used the P&I top 20 hedge funds, not this one).
+- IPE Top 500 / Pensions & Investments: IPE was tried by t04 (paywalled, HTTP 405); P&I largest money managers returns 403 here.
+  Closest unused alternative: ADV Ratings asset-manager rankings (world top 60, US top 62, UK top 34) - not used by any researcher.
+- Am Law / Global 200: USED (t08 and b01 d13 used Wikipedia "List of largest law firms by revenue", AmLaw Global 200 based).
+  Closest unused alternatives: Wikipedia "List of largest United States-based law firms" (top 50 by head count + top 20 by profits per
+  partner) and "List of largest United Kingdom-based law firms" (2024 and 2022 tables). "List of largest Canadian law firms" could not be
+  read (Wikipedia HTTP 429). "List of largest Europe-based law firms by revenue" was read but is 2005 data and was not scored.
+- Insurance brokers: Business Insurance broker rankings USED by t09. Closest unused alternative: Insurance Journal Top 100 Independent
+  Property/Casualty Agencies 2026 (t09 notes list it as "still to use").
+- Mutual insurers: ICMIF refused (403) for t09 and again here. Closest unused alternative: AMICE (Association of Mutual Insurers and
+  Insurance Cooperatives in Europe) member list, which t09 could not open but opened in this session. It gives no figures, so each NOT FOUND
+  member needed its own figure; 12 were found, 27 remain undetermined.
+
+SOURCE LINES (unlisted and qualifying = own shares do not trade, not a division without its own identity, and meets a route on the
+source's figure or, for AMICE, on a figure opened this session; miss rate = not found anywhere / unlisted and qualifying)
+SOURCE | PEI 300 2026 public top 10 https://www.privateequityinternational.com/pei-300/ | listed on it: 10 | unlisted and qualifying: 5 | already known: 5 | not found anywhere: 0 | miss rate: 0%
+SOURCE | Infrastructure Investor 100 2026 public top 10 https://www.infrastructureinvestor.com/infrastructure-investor-100/ | listed on it: 10 | unlisted and qualifying: 3 | already known: 3 | not found anywhere: 0 | miss rate: 0%
+SOURCE | PEI Private Credit 200 2026 public top 10 https://www.pei-privatecredit.com/largest-private-credit-firms/ | listed on it: 10 | unlisted and qualifying: 3 | already known: 3 | not found anywhere: 0 | miss rate: 0%
+SOURCE | ADV Ratings top hedge funds https://www.advratings.com/top-hedge-funds | listed on it: 15 | unlisted and qualifying: 15 | already known: 14 | not found anywhere: 1 | miss rate: 7%
+SOURCE | ADV Ratings asset managers (world top 60 https://www.advratings.com/top-asset-management-firms + US top 62 https://www.advratings.com/top-us-asset-managers + UK top 34 https://www.advratings.com/top-uk-asset-managers) | listed on it: 120 | unlisted and qualifying: 52 | already known: 43 | not found anywhere: 9 | miss rate: 17%
+SOURCE | Wikipedia List of largest United States-based law firms https://en.wikipedia.org/wiki/List_of_largest_United_States%E2%80%93based_law_firms | listed on it: 56 | unlisted and qualifying: 56 | already known: 55 | not found anywhere: 1 | miss rate: 2%
+SOURCE | Wikipedia List of largest United Kingdom-based law firms https://en.wikipedia.org/wiki/List_of_largest_United_Kingdom%E2%80%93based_law_firms | listed on it: 28 | unlisted and qualifying: 28 | already known: 28 | not found anywhere: 0 | miss rate: 0%
+SOURCE | Insurance Journal Top 100 Independent P/C Agencies 2026 https://www.insurancejournal.com/top-100-insurance-agencies/ | listed on it: 100 | unlisted and qualifying: 32 | already known: 32 | not found anywhere: 0 | miss rate: 0%
+SOURCE | AMICE member list (European mutual and co-operative insurers) https://amice-eu.org/about-amice/members/ | listed on it: 61 | unlisted and qualifying: 32 | already known: 20 | not found anywhere: 12 | miss rate: 38%
+
+NAMES NOT FOUND ANYWHERE (qualifying)
+- ADV top hedge funds: Anchorage Capital Group (USD 26.4bn AUM, 2023) - MAIN.
+- ADV asset managers: Mesirow (MAIN), Walter Scott & Partners (MAIN, BNY subsidiary), Mondrian Investment Partners (MAIN), Artemis
+  Investment Management (MAIN, listed as Artemis Fund Managers), Northill Capital, JO Hambro Capital Management, Colchester Global
+  Investors, Veritas Asset Management, Genesis Asset Managers (last five DISC only; ADV UK figures are 2020-21 and their ownership was
+  not verified, so the 17% is an upper bound).
+- US law firms: Wilson Elser (MAIN, Route C: 1,470 attorneys, AmLaw 100 rank 94).
+- AMICE: P&V Group, Relyens, Ofi Invest, Concordia Versicherungen, Itzehoer Versicherungen, Mecklenburgische Versicherungsgruppe,
+  Tiroler Versicherung, FIATC Seguros, Sygeforsikringen danmark, GF Forsikring, Groupe IMA (all MAIN), and Seguros Lagun Aro (WATCH,
+  2021 figure EUR 180m; counted as one of the 12 qualifying because that figure is USD 198m, but owner unverified).
+
+HOW THE COUNTS WERE MADE
+- "Listed on it" counts distinct firms (ADV's three lists hold 155 rows / 133 name strings / about 120 firms; the US law article lists
+  50 + 6 extra profit-per-partner firms; the UK law article 17 + 11 extra from its 2022 table; AMICE shows 70 entries = 61 companies
+  after removing 6 associations and merging the three Signal Iduna and two Univé entities).
+- found.py matches exact name forms, so every NOT FOUND string was re-run under its trading name. Re-runs turned 20+ apparent misses into
+  known names (e.g. Alliant/Confie, Trucordia, Insurica, Oakbridge, TrueNorth, IMA Financial; Lord Abbett, Pantheon Ventures, Rothesay,
+  Davidson Kempner, Intermediate Capital Group, Ogletree Deakins, Faegre Drinker). Those are logged in DUPS or counted as known.
+- Excluded as not eligible (listed, a division under the listed parent's name, a national entity): e.g. BlackRock, KKR, EQT, Blackstone,
+  TPG, Apollo, Ares, ICG, Carlyle (F1), GSAM, Macquarie AM, Morgan Stanley, JPMorgan, State Street GA, MetLife IM, Schwab AM, U.S. Bank AM,
+  HSBC GAM, LGIM, Aegon UK, Savills IM, Jackson Financial, PNC, QBE Europe, Unipol. Several listing statuses come from check.py (LISTED?) and
+  some from researcher knowledge (flagged in DISC). DigitalBridge (IN MASTER) was left out of the qualifying count as its status changed.
+- Insurance Journal: qualifying = total revenue (P/C + other) USD 150M+: ranks 1-31 and Lawley (#34). All 32 are known (most already
+  delivered). 64 smaller agencies are NOT FOUND; 16 of them have USD 75-150M revenue (Route B band, no stated support checked) and 48 are
+  below USD 75M. None is counted as a miss; all are in DISC with their figure.
+- AMICE undetermined (no figure opened, not counted either way, in DISC): Vorarlberger Landes-Versicherung, AMMA Assurances, Curalia,
+  ELINI, EMANI, Betri Trygging, Fiskernes Forsikring, Ålands Ömsesidiga, L'Auxiliaire, Mutuelle de Poitiers Assurances,
+  Gartenbau-Versicherung, P.A.S.I.A., Syndea, KÖBE, ECCU Assurance, IPB Insurance, ITAS Mutua (site is script-only; Wikipedia page not found),
+  Olivier, Blue RE, Nira, Saltus TUW, TUW, Mutua dos Pescadores, MUSSAP, Mutua de Propietarios, Mutual Médica, PSN.
+- check.py on the 18 MAIN/WATCH names: all NEW except Concordia Versicherungen = POSSIBLE "Concor" (a different company; kept).
+
+READING THE RESULT
+- Finance rankings in English (PE, hedge funds, US/UK law, US brokers) show few misses (0-7%): batch 3 and earlier waves cover them well.
+- Gaps: UK second-tier asset managers on the ADV UK list (17%) and continental European mutual insurers (38% of the determined AMICE
+  members, mostly German, Austrian, Danish, French and Spanish mutuals). A full pass over national mutual-insurer associations (GDV
+  VVaG members, Spain's mutual federation, France's ROAM members, Denmark's F&P) would likely add more.
+
+NOT DONE
+- Canadian law firm list (Wikipedia 429). Full PEI 300 / II 100 / Private Credit 200 (sign-in). P&I and IPE tables (403/405).
+- MAIN records for FIATC, Mecklenburgische, Itzehoer, Tiroler, Sygeforsikringen danmark and GF Forsikring rest on Wikipedia only;
+  their news pages were not opened (signals_checked "no"). Mesirow's press releases had no dates, so they are not recorded as signals.
+- Five UK asset managers and 27 AMICE members are in DISC, not researched.

@@ -1,0 +1,37 @@
+e04_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: v2/batches/b03/in_e04.jsonl, 80 lines. check.py run on every name with and without website, without legal suffix and in English/trading form.
+
+RESULT: MAIN 20, WATCH 3, DUPS 41, not researched 16. All lines parse as JSON; no name appears twice.
+
+MAIN (20): Ryan Transportation Service, Dayton Freight Lines, KLLM Transport Services, PLS Logistics Services (US logistics, TT rankings);
+Kaingaroa Timberlands, Pan Pac Forest Products, Lotto NZ (Deloitte NZ Top 200 2025, read with pdftotext); BC Ferries;
+Vatia, Foscal, Internacional de Distribuciones de Vestuario de Moda, Partners Telecom Colombia (WOM) (Supersociedades 1000 xlsx);
+Üntel Kabloları; R Cable y Telecable; Central States (Route C, ESOP); mtu solutions (Route C, Rolls-Royce brand); Baronie;
+Yingli Solar (Route C); Levin Furniture & Mattress; Beijing Construction Engineering Group.
+WATCH (3): Hoteles Silken (Clay bracket only, 33 hotels), LOVOL (Clay bracket only), West Midlands Bus (Clay bracket implausible).
+
+DUPS (41): check.py hits - Bunnings NZ, Fazer Confectionery (already delivered), Lee Kum Kee China, Bahlsen, Harman, Lidl Poland,
+Microsoft NZ (F1 partner), National Car Rental and ATESA (Enterprise Mobility brands), Broad River Retail (Ashley licensee; Ashley in master).
+Listed: Electrolux, Sandvik, KGHM, Stora Enso, Brookfield Infrastructure Partners, Chesapeake (now Expand Energy), Muyuan, Kuaishou,
+Mindray, Yili, Jersey Mike's (NYSE IPO Jul 2026), CNCEC group and Shaanxi Construction (operating brands listed in Shanghai).
+National entities / plants / divisions: Jabil MX, Flex MX, Orkla Snacks, Audi Hungaria, Kia Slovakia, Toyota Mexico, Toyota Vietnam,
+HSBC Mexico, Sopra Steria España, SANY MENA, Apple NZ, Haier NZ, Oceania Dairy (Yili plant).
+Russian: Transneft. Not a commercial prospect: Metro de Medellín (public body), Belneftekhim (state regulator/concern),
+Profesional Independiente (LinkedIn self-employed placeholder; judged from the input slug), Vietnam Photography (photo.vn is a seminar page).
+
+NOT RESEARCHED (16; no company page could be opened - DNS failures, 403/503, or domain safety-check rate limit):
+New Image International (NZ direct seller, DSN 2025: USD 261M), APL-GO (Cyprus, DSN 2026: USD 203M), ASEA (US, DSN 2025: USD 150M) -
+  DSN figures confirmed on directsellingnews.com but company sites failed;
+Feka Otomotiv (feka.com.tr is an unrelated construction firm), YSE Yapı, Çamsan Ordu Ağaç (sites failed; iso500 rate-limited);
+ALLPARK (probably Estapar's legal entity; estapar.com.br shows share/IR info, so likely listed - verify), PBIO (Petrobras Biocombustível;
+  Petrobras subsidiary, not confirmed), NS2.COM Internet (probably Netshoes, a Magazine Luiza subsidiary since 2019 - link not confirmed),
+  TEX (identity unknown); Hunan Construction Investment Group (no site found); Horizon Energy NZ (site 503; Deloitte shows NZD 448m revenue,
+  NZD 18m profit after tax); Paxon (site 503; TT: USD 973M gross, 3,650 staff); Levitec Sistemas (site 403; elEconomista: EUR 275.8m,
+  Madrid, CNAE 4321); Melina's Evolutionary Travel (domain does not resolve); Vetico AB (allabolag shows only small Sollentuna
+  entities; the SEK 121.7bn ranking figure could not be tied to an operating company).
+Lead: Fisher & Paykel Appliances (Haier-owned NZ brand) is NEW on check.py and may be the Deloitte "Haier" row - worth a dedicated check.
+
+Sources used: TT Top 100 Logistics and For-Hire 2025, Deloitte NZ Top 200 2025 PDF, Valora Analitik Supersociedades 1000 xlsx, ENR 2025 Top 250
+(Ghella PDF), elEconomista ranking page 9, HomeNewsNow 125, DSN Global 100, companiesmarketcap.com (listing checks), company sites,
+Wikipedia REST summaries (main pages rate-limited). Signals pages opened for most MAIN records; signals_checked "no" where none could be read.
+Gaps: ownership unconfirmed for most US and NZ firms; few marketing heads identified; Turkish and Brazilian lines largely unresolved.
