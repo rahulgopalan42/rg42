@@ -6,7 +6,7 @@ sector (ranked), Verification Required (no financial route shown yet). Four colu
 (so unresolved finances or ownership stand apart from fully qualified prospects), Where It Came From, Your Marking on the Older
 Sheet and Template Already Built. A row whose brand already has a template on the user's trackers is filled green.
 --record writes v2/delivered/older.json (the older-sheet brands delivered here count as delivered from then on)."""
-import json, os, re, sys
+import glob, json, os, re, sys
 from collections import Counter
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from openpyxl import Workbook
@@ -36,7 +36,25 @@ def older_cells(d):
     c[20] = note.strip() + ((' | ' + B.clean(c[20])) if B.clean(c[20]) else '')
     names = [d['_brand'], d['name']]; mk = 'x: template wanted' if d['_x'] else O.marking(names, d['_tab'])
     return c + ['Qualified: figure indicative', 'Your older sheet (tab: ' + O.sheet_tabs(names, d['_tab']) + '), re-scored', mk, TP.note(d['name']) or TP.note(d['_brand'])]
-def main(path, record=False):
+def held():
+    """names in a name-overlap pair that the duplicate review (dedupe_apply.py) has not decided yet: an interim build leaves them
+    out, so nothing that might repeat a master name or another row is sent before it is checked"""
+    sd = os.path.join(H, 'batches', 'b03', 'scratch_dedupe'); out = set(); dec = set()
+    if not os.path.isdir(sd): return out
+    for fp in glob.glob(os.path.join(sd, 'dec_*.jsonl')):
+        for x in B.read_jsonl(fp):
+            if isinstance(x, dict): dec.add((norm(B.clean(x.get('a'))), norm(B.clean(x.get('b')))))
+    pp = os.path.join(sd, 'pairs.txt')
+    for l in (open(pp, encoding='utf-8') if os.path.exists(pp) else []):
+        p = [x.strip() for x in l.split(' | ')]
+        if len(p) >= 6 and (norm(p[0]), norm(p[1])) not in dec: out.add(norm(p[0]))
+    order = lambda w: 9 if w == 'older sheet' else int(w[1:3])
+    for fp in glob.glob(os.path.join(sd, 'within_*')):
+        for l in open(fp, encoding='utf-8'):
+            p = [x.strip() for x in l.split(' | ')]
+            if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
+    return out
+def main(path, record=False, hold=False):
     D = B.load(None); Q, W, I, tab = B.classify(D['recs'])
     keys = set()
     for d in Q + W + I: keys |= {norm(B.clean(d['name'])), loose(B.clean(d['name']))}
@@ -56,6 +74,11 @@ def main(path, record=False):
     for d in Q + W + I: d['A'] = S.assess(d)
     for d in old: d['A'] = S.assess(d)
     Q, W, I, tab = B.classify(D['recs'])                     # ranks again with the final scores
+    if hold:
+        HOLD = held(); n0 = len(Q) + len(W) + len(old)
+        Q = [d for d in Q if norm(B.clean(d['name'])) not in HOLD]; W = [d for d in W if norm(B.clean(d['name'])) not in HOLD]
+        old = [d for d in old if norm(d['name']) not in HOLD and norm(d['_brand']) not in HOLD]
+        print('held back until the duplicate review decides:', n0 - len(Q) - len(W) - len(old))
     rows = [(d['A']['total'], d['sector'], research_cells(d), d) for d in Q] + [(d['A']['total'], d['sector'], older_cells(d), d) for d in old]
     rows.sort(key=lambda t: (-t[0], -t[3]['A']['fin'], -t[3]['A']['fit'], str(t[2][0]).lower()))
     wl = [research_cells(d, watch=True) for d in W]             # before the extra columns are added to the writer's header
@@ -85,5 +108,5 @@ def main(path, record=False):
     print('templates built (green):', sum(1 for t in rows if str(t[2][n22 + 3]).startswith('Yes')), '| insufficient', len(I))
     return rows, W, made
 if __name__ == '__main__':
-    rows, W, made = main(sys.argv[1], '--record' in sys.argv)
+    rows, W, made = main(sys.argv[1], '--record' in sys.argv, '--hold' in sys.argv)
     for t, k in made: print(f'  {t}: {k}')
