@@ -1,0 +1,40 @@
+h94_queue NOTES (29 Nov 2026). INPUT in_h94.jsonl: 80 lines, all handled.
+Result: MAIN 29 (Route A 16, B 1, C 12), WATCH 33, DUPS 18. Every line parses; no name in two files.
+WebSearch used: 6 of 6 (Siroko, Groupe SIM, Smartlog, Modula, Minted, MSALABS).
+
+Sources by lead type
+- SEC Form ADV advisers (13): each filing downloaded from reports.adviserinfo.sec.gov, text extracted with pdftotext, PDFs deleted.
+  AUM, staff and Schedule A/B owners come from the filings. MAIN: G10 Capital, Rockpoint, Impresa Management (F-Prime / Fine Structure,
+  Johnson family trusts), Post Advisory, Devenir, Ascensus Investment Advisors (the prospect is really Ascensus, owned by Stone Point),
+  Sarofim Trust (the prospect is really Fayez Sarofim & Co., USD 38.9bn), Montrusco Bolton, MKP, Pugh, Lingotto (Exor: Ferrari conflict).
+  DUPS: Cbiz IAS (CBIZ, listed), Nephila Advisors (Markel, listed; Nephila Capital already delivered).
+  Several of these are small (11-49 staff) and qualify on AUM only; their fit ratings are low.
+- largestcompanies.com Nordic rows (13): DUPS for national entities (Radisson Norway, Ramboll Sweden, DHL Sweden, DS Smith Sweden,
+  Smurfit Westrock Sverige, Huawei Finland) plus Arken Zoo (Musti, delivered) and Clever A/S (merges into Andel Energi on 30 Nov 2026;
+  Andel on master; NOT the US edtech Clever of b02). MAIN: Stenvalls Trä (allabolag 2025 SEK 1.83bn), Tyréns (2025 SEK 2.57bn,
+  3,000 staff), Ib Andresen Industri (Route B: 2025 DKK 909m, profitable). WATCH: Sigurd Hesselberg, Carelink, SOS International
+  (figures only on the list row).
+- Clay rows (41): Route C used where the company's own page gives two indicators (Morrison Express, MM Mega Market Vietnam, Ménara,
+  MPH, Nakheel Landscapes, Neemba, mobica, Northern Gas and Power, Newtimes, NIGELEC, Numera, ORTE Photonics). Route A: Minted
+  (USD 300m raised, page-stated total, last round Dec 2018), Modula (EUR 158.8m 2025 revenue from Atoka, a registry-based database:
+  confirm on filed accounts), Orchard (Series C+D USD 169m; ~USD 1bn valuation 2021). DUPS: MSIG USA, NGE Maroc, Nikkei Asia,
+  Niobium Tech, MSI AIoT, Nutron Brasil, Once Upon a Farm (listed, OFRM), Optimissa (ALTEN unit).
+- Football sponsor rows (13): Siroko (EUR 42m 2024 sales, EUR 27m round: below thresholds), Smartlog (250 staff, 18 countries),
+  SipEnergy, Skillano, Serio (identity unsure) went to WATCH with what pages showed.
+
+Held back for a decision (WATCH, may qualify)
+- NEOENERGIA: huge Brazilian utility (1Q26 profit R$1.2bn), but no page said whether its B3 listing ended after Iberdrola's tender offer.
+- OneLogix: formerly JSE-listed; no page confirmed delisting or owner.
+- Open Systems (Swiss Post), Nortek Data Center Cooling (Nortek Air Solutions unit, owner not stated), Nasser Bin Khaled Holding
+  (Qatar car distributor; brands only in the lead text), Mohamed Hilal Group (store count only in the lead).
+
+no page (WATCH with the lead's figure or sponsorship, marked unverified)
+SOS International A/S (sos.dk 503 twice, Wikipedia 404, proff.dk 404); Nezda Global (500); Open Systems (403 x2);
+Shahad, Shemagh Al Bassam, SHG, SIM Agences d'emploi (groupesim.fr 521), Simply UK (503), Skita (domain does not resolve),
+Soka, SMS Grup Angim (smsgrup.com.tr does not resolve). Ascensus.com and minted.com returned 403 (records rest on SEC filing /
+TechCrunch instead). mobica.net hit the fetch safety-check rate limit once, then opened.
+
+Caveats
+- Signals: news pages read where a company had one (signals_checked yes on 24 records); many small firms show no dated news.
+- check.py near matches reviewed and rejected as different companies: IAI Corporation, Modulaire Group, North, Numerator, Ortec, New Times
+  Corporation, Nakheel (Dubai developer), Neoen.

@@ -1,0 +1,32 @@
+h92_queue - queue researcher, 29 Nov 2026. INPUT in_h92.jsonl: 80 lines, all handled (MAIN 31, WATCH 30, DUPS 19).
+check.py run on every input name with and without website, plus name variants without legal suffix / English / trading names / parents.
+WebSearch used: 4 of 6 (KOMPAN financials, Kocaer listing, KoRo funding, Filorga ownership). Sources opened listed per record.
+
+MAIN (31; Route A 20, Route C 11)
+- Route A AUM (SEC Form ADV regulatory AUM, regulator figure from the lead; firm site opened for each): Aptus Capital Advisors, RTW Investments, Prime Buchholz,
+  Circle Wealth Management (not Circle Internet / Aston Martin), Simplify Asset Management, The Vistria Group, Linden Capital Partners, Ullico (Ullico Investment
+  Advisors' AUM; parent recorded as the prospect), Coolabah Capital Investments (site: >USD 14bn; Crusaders front-of-jersey sponsor; Pinnacle 38% minority),
+  SRS Investment Management, Concentric (site: USD 15bn+ at 30 Sep 2026), CapAcuity.
+- Route A revenue, page-stated: Baneservice (NOK 2.4bn 2025, EBITDA NOK 255M, state-owned), Conscia (DKK 5,701M FY24/25, Nordic Capital; entered for Conscia Danmark A/S),
+  KOMPAN (DKK 3,822M 2025; owner not confirmed on a page), Alva (formerly Jyväskylän Energia, EUR 187M; owner not confirmed), Gyllensvaans Möbler (site SEK 1.4bn + Ecolor SEK 685M).
+- Route A revenue on one ranking list only: K.G. Hansen & Sønner (kgh.dk, Grindsted contractor; kghansen.dk is a different painter firm), Solidum Group (YLAB parent) - conf low.
+- Route A transaction: Filorga (Colgate-Palmolive acquisition 2019, ~USD 1.7bn per SEC filings in search results; SEC page rate-limited, not reopened).
+- Route C on indicators (Clay bracket counts for nothing): Intrepid Asia, iTechArt Group / Vention (ventionteams.com; NOT the Montreal robotics Vention on the master -
+  duplicate review must keep apart; Belarus origin: compliance check), Jorakay, Keitt Exporters, Kenya Nut Company, Kuwait Dairy Company, KSRM, Kravet, KoRo (funding
+  totals EUR 115-125M and revenue EUR 117M/252M seen only in search snippets: if confirmed, Route A funding), Nautilus Mobile (Real Cricket), Robey.
+
+DUPS (19): listed - Solstad Offshore ASA, IRB(Re), Kocaer Steel; national entities / parts of others - Siemens Osakeyhtiö, Schneider Electric Buildings AB,
+Swedish Match Sales Sweden AB, Iscar USA, Related Fund Management, KOHLER Power Systems EMEA, KoMiCo USA, Lactalis Australia, Wallenius Wilhelmsen Ocean AS,
+Benteler Automotive Raufoss AS, JSW Steel USA, JFE Shoji Power Canada; master/delivered - KPMG Chile, Kale Grubu; F1 tie - RedBird Capital (lists Alpine F1 Team
+among investments; needs a decision); not a commercial prospect - JOBS & OFFRES D'EMPLOI (job-listing page).
+
+WATCH (30): no route shown or no page.
+no page: IronFX (ironfx.com no DNS, .co 403), Ivaco Rolling Mills (403/503; parent Heico already delivered), Jibal (503), JST transformateurs (503), Julie's Biscuits
+(no DNS / placeholder), Khalifa A. Algosaibi Investment (307), Kharafi Global (title only), Janus Continental (title only), KRI KRI (403; believed listed on Athens,
+not confirmed), Rapicuotas (403), Red FM (title only), Redrock Automation (empty), Repcar Still (no DNS), Resilium AI (title only), Retro Bridge (title only),
+Reviva Coffee (no DNS; not the Reviva delivered in b02), Rodacal Beyem (503).
+below thresholds / one indicator only: INTUS Windows, Jaguar Plásticos, JFAlmeida (830 staff), Johnvents (10 factories), Kelltron Identity, Kenafric Industries,
+Khaleej Times (parent Galadari on master: POSSIBLE), Kushals (100+ stores), Laboratorios Raffo (now Adium; Adium on discovery register k28), Raz Amwal (SAR 50M capital),
+Rede Sol Supermercados, Retiel, Rey Organic.
+Leads for others: Rehlko (Kohler Energy), Groupe Lactalis is IN MASTER, Adium (regional group).
+Hosts that did not resolve here: www.solidum.se, www.kghansen.com, www.jkl-energia.fi, www.ironfx.com, www.julies.com.my, www.repcarstill.com, revivacoffee.com.
