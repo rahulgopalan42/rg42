@@ -1,0 +1,44 @@
+Clay discovery stream, batch 3, KEY clay_j01b_backed_us_large (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01_backed_americas (that run read the US single-token query for 5,001+ only, page 0).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01b_backed_us_large.jsonl (179 rows, appended after every page). Pages read: 9 of the 10-page cap
+(stopped one page early to keep room in the session context for the check and these notes).
+
+Query form: select from companies where company_type in ("Privately Held","Partnership","Self Owned") and company_size = <band>
+and description contains ("backed","investors","funded","raised") and locations.any(country_name = "United States" and is_headquarters = true)
+
+Query : pages read : rows saved : more remained?
+1. US, single-token form, company_size 1,001-5,000 : 7 (p0-p6, results 1-140) : 140 : YES - UNFINISHED
+2. US, single-token form, company_size 501-1,000   : 2 (p0-p1, results 1-40)  : 39 (Preply on p0 already saved by clay_j01, not re-saved) : YES - UNFINISHED
+
+Left for a follow-up run (exact): query 1 from page 7 (result 141 onward); query 2 from page 2 (result 41 onward). Both bands are far
+larger than 10 pages; Clay gives no total count. Split each band further before paging, e.g. by locations state_or_province
+(California, New York, Texas, Florida, Massachusetts, Illinois, then the rest) or by industry group (financial services / investment
+management; software; IT services; healthcare; real estate; other). The first pages are dominated by large, famous firms (hedge funds,
+PE houses, law firms), so later pages and state splits should yield more mid-sized unknowns. 5,001+ pages 2+ (from clay_j01) also remain.
+
+Counts by check status (disc_check.py): NEW 76, ALREADY DELIVERED 44, IN MASTER 41, POSSIBLE 11, F1 PARTNER 6, LISTED 1 (total 179).
+By band: 1,001-5,000 NEW 57 / DELIVERED 35 / MASTER 31 / POSSIBLE 11 / F1 5 / LISTED 1; 501-1,000 NEW 19 / DELIVERED 9 / MASTER 10 / F1 1.
+Counts by funding_range, all rows: Funding unknown 121; $250M+ 27; $100M-$250M 9; $50M-$100M 4; $25M-$50M 7; $10M-$25M 8; $1M-$5M 2; Under $1M 1.
+Counts by funding_range, NEW rows: Funding unknown 56; $250M+ 8; $100M-$250M 1; $50M-$100M 2; $25M-$50M 4; $10M-$25M 4; Under $1M 1.
+F1 PARTNER flags (check.py): Kraken, Aleph, Perk, Nuveen, Cruise, Glassdoor. LISTED: Lincoln International (description itself says NYSE: LCLN).
+
+Data notes for the queue researchers (from the Clay descriptions; leads, not verified):
+- Listed or units of listed groups that check.py marked NEW (filter them out or confirm): TPG (description says Nasdaq: TPG),
+  Gemini (description says NASDAQ: GEMI), SS&C Advent (business unit of SS&C Technologies), Fincantieri Marine Group (US division of
+  FINCANTIERI), Optimum Healthcare IT (an Infosys company). Subsidiaries of private groups: Zinnia (Eldridge Industries; KKR-backed),
+  Structure Tone (STO Building Group), Johns Hopkins Health Plans (Johns Hopkins Medicine), Service Express (Park Place Technologies),
+  Nolan Transportation Group (parent Beon), Sparks (The Freeman Company), PayCruit (Talvera). Mozilla is owned by the non-profit
+  Mozilla Foundation. Russell Investments (not NEW) agreed on 2 Jul 2026 to be acquired by a B Capital-led consortium.
+- Funding/scale stated in the company's own description (to confirm independently): Rippling $1.2B raised; Cyera >$1.7B funding at
+  $9B valuation; Cruise $10B raised; Upgrade valued $7.3B; Feedzai $2B valuation; Headway >$325M raised; Guesty $410M; Yassir ~$200M;
+  Yellow.ai $102M+; Luxury Presence $89M; Mindlance ~$400M revenue; Smith >$3.4B revenue 2025; CSC Generation $1B+ revenue across 13
+  brands; Interstate Batteries "over a billion dollar" company; VytlOne $1.3B returned to partners (not its revenue); Stream Realty
+  $8.5B transactions a year (not revenue); AUM figures for Hines $90.9B, Neuberger $613B, Two Sigma $75B, Dimensional $1.08T, Bain
+  Capital $225B, Balyasny $37B, Amherst $17B, Cerberus ~$70B, Warburg Pincus $110B+, H.I.G. $76B, General Atlantic ~$130B.
+- PE / sponsor backing named: Xplor (Advent, Battery, Silver Lake), Navitas Life Sciences (H.I.G.), Acentra Health (Carlyle),
+  Carestream (Apollo, Brigade, CION, Vector), Rocket Software (Bain Capital), Artizent (TA Associates), IntegriChain (Nordic Capital),
+  Robosoft (Blackstone, TechnoPro), Pipedrive (Vista majority), Brainlabs (PE-backed), CB&I (Mason Capital-led consortium).
+- Not operating brands / not eligible types left in for the filter: CEO (a generic LinkedIn page, chasedimond.com), LvlUp Ventures and
+  Plug and Play (investors/accelerators), Houghton Mifflin Harcourt (old page of HMH, duplicate profile).
+- Duplicate profiles: HMH / Houghton Mifflin Harcourt (same domain hmhco.com).

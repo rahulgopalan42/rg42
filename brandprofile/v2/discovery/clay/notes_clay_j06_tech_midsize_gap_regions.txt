@@ -1,0 +1,56 @@
+Clay discovery stream, batch 3, KEY clay_j06_tech_midsize_gap_regions (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch.
+Every query: company_type in ("Privately Held","Partnership","Self Owned"), year_founded >= 1995, HQ filter
+locations.any(country_name in (...) and is_headquarters = true). No revenue bracket used. Clay shows no total result count.
+OUT: v2/discovery/clay/clay_j06_tech_midsize_gap_regions.jsonl (200 rows, appended after every page). Pages read: 10 (the cap).
+15 gap countries = Israel, India, Singapore, Indonesia, Vietnam, United Arab Emirates, Saudi Arabia, Turkey, Brazil, Mexico,
+Colombia, Nigeria, South Africa, Egypt, Kenya.
+
+Query : pages read : rows saved : more remained?
+Q1. company_size 1,001-5,000; industry Software Development / Technology, Information and Internet / Computer and Network
+    Security; 15 countries : 5 (p0-p4) : 100 : YES - UNFINISHED
+Q2. company_size 1,001-5,000; industry Financial Services / IT Services and IT Consulting / Telecommunications / Biotechnology
+    Research; 15 countries : 3 (p0-p2) : 60 : YES - UNFINISHED
+Q3. Israel only; company_size 201-500 / 501-1,000; industry Software Development / Computer and Network Security / Technology,
+    Information and Internet / IT Services and IT Consulting / Financial Services : 2 (p0-p1) : 40 : YES - UNFINISHED
+Results come back roughly in descending order of Clay's revenue bracket / size, so the pages read hold the larger companies.
+
+Left for a follow-up run (none of the parts below has been started unless noted):
+- Q1 pages 5+ (split by country: India, Brazil, Singapore first; then the rest).
+- Q2 pages 3+ (split by country; India and Brazil are the largest parts).
+- Q3 pages 2+ (Israel 201-1,000; split 201-500 and 501-1,000, and Software Development vs the others). Israel Biotechnology
+  Research and Telecommunications at 201-1,000 not run.
+- company_size 501-1,000 for all 14 non-Israel countries, every industry: NOT RUN.
+- company_size 201-500 for all 14 non-Israel countries, every industry: NOT RUN.
+- Kenya and South Africa returned almost nothing in the pages read (1 South African row): run them separately so they are not
+  buried under India/Brazil.
+
+Counts by check status (disc_check.py): NEW 131, ALREADY DELIVERED 31, IN MASTER 17, POSSIBLE 16, LISTED 3, F1 PARTNER 2 (total 200).
+By query: Q1 NEW 64 / DELIVERED 21 / POSSIBLE 8 / MASTER 6 / F1 1; Q2 NEW 42 / POSSIBLE 7 / DELIVERED 5 / MASTER 4 / LISTED 1 / F1 1;
+Q3 NEW 25 / MASTER 7 / DELIVERED 5 / LISTED 2 / POSSIBLE 1.
+Counts by funding_range, all rows: Funding unknown 120; $250M+ 18; $100M-$250M 25; $50M-$100M 13; $25M-$50M 5; $10M-$25M 5;
+$5M-$10M 4; $1M-$5M 10.
+Counts by funding_range, NEW rows: Funding unknown 86; $250M+ 5; $100M-$250M 12; $50M-$100M 10; $25M-$50M 3; $10M-$25M 4;
+$5M-$10M 3; $1M-$5M 8.
+Countries (all rows): India 64, Israel 41, Brazil 29, Singapore 20, Turkey 9, Saudi Arabia 7, Indonesia 5, Mexico 5, Vietnam 5,
+Egypt 5, UAE 3, Nigeria 3, Colombia 2, South Africa 1, "Bosnia and Herzegovina" 1 (Zup Innovation, really Brazil: zup.com.br).
+
+Data notes for the queue researchers (descriptions are the companies' own words; confirm on an independent page):
+- Atera (Israel) is in this file as NEW: check.py does not find it, although it is the case that prompted brief_b04. Clay funding
+  range $50M-$100M (the brief cites about USD 102M raised).
+- Funding stated in descriptions: Perfios (total raised $435.1M; $80M Mar 2024, $229M Series D FY23-24, $70M Series C Feb 2022),
+  Acko (raised over $450M), Dealshare (~USD 400M since inception), AI21 Labs ($336M), DriveNets (nearly a billion dollars over four
+  rounds; check.py: IN MASTER), Carro (over US$1B in debt and equity - equity part unknown), Porter (Series F, Kedaara/Wellington),
+  Purplle (unicorn 2022), HealthKart (over US$75M), Directi (group enterprise value over $1.4B, bootstrapped).
+  Natural Intelligence: "$700M+ in affiliate revenue" (gross, not the company's own revenue necessarily), bootstrapped.
+- Listed or part of a listed / large group despite "Privately Held" in Clay (from their own descriptions): Hepsiburada (NASDAQ: HEPS),
+  PicPay (Nasdaq: PICS), Beltone (EGX: BTFH.CA), tiket.com (subsidiary of IDX-listed Blibli), Edenred Brasil (Euronext Paris),
+  Careem (Uber / e&), 99 (DiDi), Yemeksepeti (Delivery Hero), Souq.com (Amazon), Blinkit and grofers (Eternal; grofers is an old page
+  of Blinkit), Getnet (Santander), Nextel Brasil (Claro), Airtel Nigeria (Airtel Africa), Linio (Falabella), Scitum (Telmex/Grupo
+  Carso), Innova (Türk Telekom), PureSoftware (Happiest Minds), Fynd (Reliance Retail), Aditya Birla Housing Finance (Aditya Birla
+  Capital), HDFC securities (HDFC group), EQI (BTG Pactual partner), Clicktale (Contentsquare). Captive centres and subsidiaries of
+  foreign groups: NAB Innovation Centre Vietnam, Bosch GST Vietnam, LG Soft India, Deutsche Telekom Digital Labs, T-Systems ICT India,
+  METRO GSC India, D. E. Shaw India, Yardi India, ModMed India, MSI Services, HashedIn (Deloitte), Toga Networks (Huawei), GTH Software
+  (SkillOnNet), Kaspersky Latinoamerica, Yango Deli Israel. Meesho and Urban Company should be checked for a recent stock listing.
+- Clay's "Nextage" revenue bracket 1B-10B looks wrong for a 240-staff CFO-services firm; Scup (28 staff) and Kaspersky Latinoamerica
+  (37 staff) appear in the 1,001-5,000 band: Clay size bands are not reliable on their own.
