@@ -1,0 +1,47 @@
+g03_queue (batch 3, queue mode), run 29 Nov 2026. Input: v2/batches/b03/in_g03.jsonl, 80 lines, all worked through.
+Every name was run through check.py with and without website, without legal suffix and in English/short form (and parent names where relevant).
+
+COUNTS: MAIN 35, WATCH 6, DUPS 31, not researched 8 (= 80).
+
+MAIN (35): Midmac; Ali Bin Ali; King's College Hospital London Dubai; Assuta; Israel Post; Sunway Medical Centre; Sucofindo;
+Makati Development Corporation; Dori Alimentos; Almosafer; TMA Solutions; BearCere'Ju; Tenlead Biotech; Naturally Plus; Amal Group;
+Mertsan Petrolleri; Tankar; Birgi Birlesik Giyim Ihracatcilari; Sampa Otomotiv; Polibak; Kopps Commercial; Cenit; Bavaria;
+Colombiana de Comercio; Cocari; Karazhyra; Evrika; Alianca Agricola do Cerrado; Property Finder; Tiki; Embasa; Greenfields Indonesia;
+Grupo CRM; Bogart Lingerie; Asiapro Cooperative.
+  Route A (reported revenue) for the ranking-sourced names; Route C for most Clay-sourced names, where Clay employee counts and
+  brackets are used only as estimates alongside page evidence.
+  Strongest Formula 1 cases: Sampa Otomotiv (profitable export-led truck parts, 4,361 staff), Almosafer (Gulf travel brand),
+  Property Finder, Ali Bin Ali, Midmac (built Qatar's motorcycle circuit), TMA Solutions. Most of the rest are domestic utilities,
+  traders or co-operatives with low fit.
+WATCH (6): Anflocor, Outsourcy (input "ARABIAN"), BOTEC, bHIP Global, Axial, Avatack - no route shown. The Clay brackets of
+  USD 1B-10B for tiny entities (0-8 employees) are not credible and were not used.
+
+LEFT OUT (DUPS 31):
+  Master / already delivered: Almana Used Cars (Almana Group), Apache Footwear Vietnam, Primax Colombia, Nobel Ilac, Olimpica (b02),
+  Baker Tilly MH (Baker Tilly b01), Frisian Flag Indonesia (FrieslandCampina on master), Next Insurance (now ERGO NEXT; ERGO on master).
+  Listed: Liverpool, Sigma Foods, Soriana, Orbia, Alpek, Gruma (all BMV), Mayora Indah (IDX), Banco Pine (B3), Terpel (BVC),
+  Beko Corporate and Beko Global (= Arcelik, Borsa Istanbul).
+  Part of a listed group, no separate brand: Copel GeT (Copel), CSN Cimentos (CSN), Colombina del Cauca (Colombina S.A.),
+  Colombia Telecomunicaciones (Telefonica / Movistar).
+  Sanctions: Nayara Energy (EU, 18 Jul 2025).
+  Not a commercial prospect / not a company: Aspetar (Aspire Zone Foundation), Banobras (federal development bank), BNI Quantum chapter,
+  Bloconomic 2018 (event). Single site: Alwadi Hotel Doha, Baikai Vietnam factory. Input duplicate: second Sampa Otomotiv line.
+
+NOT RESEARCHED (8; no page could be opened, no record written):
+  Almaha Group Holding (almaha.com.qa does not resolve); almajal Group / Almajal G4S (g4s.com.sa 503 twice, almajal.com does not resolve);
+  First Balfour (site 403, fphc.com does not name it, no Wikipedia article); Anisha Airlines (ansairlines.com does not resolve; Clay says
+  0 employees and "sister concern of Qatar Airways", an F1 partner - probably not a real airline); APEX QATAR (site does not resolve,
+  3 employees); BE SELECTED (tradelink.co.kr 403, 0 employees); BridgeCulture (culture-english.com does not resolve);
+  BB MAPFRE (bbmapfre.com.br does not resolve; bbseguros.com.br is BB Seguridade's site (listed on B3) and does not name the JV -
+  probably trades under the BB Seguros brand of listed BB Seguridade; check before use).
+
+SOURCES USED: company sites; Fortune 500 Turkiye company pages; Supersociedades 1000 (Valora Analitik xlsx, read locally from the
+  fetch cache, not saved); Forbes Kazakhstan 75 largest private companies 2025; Forbes Agro100 2025; DSN Global 100; Candy Industry
+  Global Top 100 2026; stockanalysis.com for listings; Wikipedia (en, pt, id) where reachable.
+GAPS / LIMITS: Crunchbase data allowance exhausted (resets 1 Dec 2026), so no funding or valuation data for Property Finder or Tiki.
+  WebSearch limit 0. Many Gulf and Asian sites returned 403/503 or do not resolve from this session. Newsroom checks were possible for
+  about half the MAIN records (signals_checked yes/no is recorded on each). The Exame page was not opened; Exame figures for Cocari and
+  Embasa come from the input (Embasa profit cross-checked on pt.wikipedia). KZT and ILS have no fixed rate in the brief: Karazhyra and
+  Evrika (about USD 153-154M) are only just over Route A; check the rate. Amal Group: Amal Holdings publishes quarterly periodic reports,
+  so check whether its shares trade on the Tel Aviv exchange. Kopps Commercial: owner and brands unknown - may be a multinational's
+  distribution entity, and it trades tobacco.

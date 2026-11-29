@@ -1,0 +1,54 @@
+NOTES k10_china_hk_tw (batch 3, country mode: mainland China, Hong Kong, Macau, Taiwan), 29 Nov 2026
+
+PRIORITY GIVEN BY THE CALLER: the ACFIC private top-500 groups left unresearched by queue runs f05-f14 (and k17) because Chinese sites
+and Baidu Baike would not open. 116 such names were collected (scratch_k10/targets.json; 2025/2026 ACFIC rows from in_f05..in_f14 and k17 DISC).
+
+ROUTES TRIED FOR THOSE GROUPS (and result)
+- Exchange listing check (to rule out a listing): cninfo stock lists (all 6,189 A-shares SH/SZ/BJ and ~2,700 HK stocks, http://www.cninfo.com.cn/new/data/szse_stock.json,
+  hke_stock.json, bj_stock.json) plus HKEX prefix search (www1.hkexnews.hk/search/prefix.do). WORKED. Found these unlisted parents of listed brands (left out, DUPS):
+  Highsun (恒申新材 000782), Dekon (德康农牧 HK 02419), Xinhuajin (ST新华锦 600735), Dare (大亚圣象 000910); probable, not verified: Juxing (巨星科技 002444),
+  Lishi (利时集团控股 HK 00526), Ningbo Hesheng (合盛硅业 603260), Yuanda Wuchan (subsidiary of 远大控股 000626). No other target matched a listing by name.
+- zh.wikipedia: the API search returned 429 (rate limit) after a few calls; a WebFetch search showed no articles for the groups tested (e.g. 永荣控股集团).
+- en.wikipedia full-text search (WebFetch): no articles for Dongming, Hongrun, Yonggang, Delong, Qicheng.
+- Baidu Baike: 403 to curl, empty shell to WebFetch. Sogou Baike, qcc.com, tianyancha: anti-bot challenge. Wayback Machine: blocked (403 / "unable to fetch").
+- ACFIC site search (acfic.org.cn/was5): returns a TRS connection error.
+- Clay company search on Chinese names (5 calls): websites found for 东明石化 dmsh.com.cn, 恒信汽车 hxqcjt.com, 金雅福 jinyafu.com, 通州建总 builder.net.cn,
+  大华集团 dahuahome.com, 程力 wltrucks.com / chenglitrucks.com, 德胜 deshenggrp.com (unclear which 德胜), Jianhua jianhuacorp.com (no response).
+  Of these, ONLY builder.net.cn, dahuahome.com, wltrucks.com and haiwaihai.com (domain guess) opened; dmsh.com.cn and hxqcjt.com returned 503 to curl and WebFetch,
+  jinyafu.com failed DNS. ~60 further domain guesses: mostly parked, for sale, 503 or wrong company.
+- Trade associations: cpcif.org.cn and cbmf.org open but give member names only (no company pages); chinaisa.org.cn returned an empty shell.
+- Revenue figures: I re-opened the ACFIC 2025 list PDF (http://www.sxhhy.com/uploadfile/file/20250828/e34a68d94.pdf, text-extracted) and cite only FY2024 figures from it.
+  The 2026 ACFIC figures quoted by earlier runs come from an image I did not re-read.
+
+COULD NOT OPEN (no page about the company; still NOT researched, 104 names, all in DISC with stage "not researched"):
+Yongzhuo Holding; Xinhua Lianhe Metallurgy Holding Group; Hongrun Petrochemical; Dongming Petrochemical Group; Guilin Liyuan Grain & Oil Food Group; CNTIC Ningbo Group; Hebei Anfeng Iron & Steel; Qiya Group; Hebei Chengxin Group; Hebei Xinda Iron and Steel Group; Jiangsu Xinlinfei Investment; Hebei Puyang Iron and Steel; Henan Yulian Energy Group; Shouguang Luqing Petrochemical; Shenzhen Xinlikang Supply Chain; Qicheng Petrochemical Group; Jiangsu New Changjiang Industrial Group; Shashidi; Hebei Xinhai Holding Group; Taidi Holding Group; Yongrong Holding Group; Jiangsu Jiangrun Copper; Zhongjing Petrochemical Group; Changshu Longteng Special Steel; Shenzhen Tianxingyun Supply Chain; Hebei Taihang Iron and Steel Group; Shanxi Pengfei Group; Shandong Hengxin Group; Ningbo Zhongjin Petrochemical; Shandong Energy Chain Holding; Shenzhen Liye Group; Jiangsu Jinfeng Cement Group; Fangtongzhou Holding; Hebei Xinwuan Steel Group Hongrong Steel; Chuanwei Group; Wudi Xinyue Chemical Group; Dongfang Run'an Group; Tianjie Group; Shaanxi Taifeng Shenghe Holding Group; Zhongyifeng Holding Group; Xinlicheng Holding Group; Anhui Tianda Group; Guangxi Nandan Nanfang Metal; Changzhi Nanye Industrial Group; Hangzhou Dongheng Petroleum; Nantong Chemical & Light Industry; Lanrun Group; Tangshan Ganglu Iron and Steel; Aote; Shandong Innovation Metal Technology; Hengxin Automobile Group; Zhongxin Steel Group; Henan Jinli Gold and Lead Group; Qingdao Century Rifeng Group; Tianjin Huabei Group; Zhejiang Jianhua Group; Jincheng Iron and Steel Holding Group; Dehua Group Holding; Xinghua Wealth Group; Zhejiang Zhengkai Group; Shengxing Group; Fujian Jinlun Fiber; Shandong Dongfang Hualong Industry and Trade Group; Dongying Yatong Petrochemical; Huaqin Rubber Industry Group; Jiangyin Jinqiao Chemical; Shandong Jinling Group; Sichuan Quxin Technology Group; Yongdao Holding Group; Jiangsu Xugang Steel Group; Shanxi Jinnan Iron and Steel Group; Yidian Holding Group; Shanxi Jianbang Group; Shandong Shenchi Holding; Nantong No.4 Construction Group; Jiangsu Sanmu Group; Shandong Bohai Industrial Group; Zhongzhe Holding Group; Shandong Jincheng Petrochemical Group; China Construction Xin Holding Group; Jinao Technology; Longxin Construction Group; Hebei Xinwuan Steel Group Xinhui Metallurgy; Jiyuan Wanyang Smelting Group; Shenzhen Kingvav Holding Group; Wantong Haixin Holding Group; Zhiyuan Holding Group; Chongqing New Opal; Chengdu Jiaolong Port; Shiheng Special Steel Holding Group; Hunan Bochang Holding Group; Silian Venture Group; Jinan Iron and Steel Group; Delong Steel Industry Group; Shandong Jiuyang Group; Zibo Xintai Petrochemical; Wanyang Group; Henan Fengli Petrochemical; Hunan Wujiang Holding Group; Sichuan Yekong Group; Zhengzhou Zhongrui Industrial Group; Shiheng Special Steel Group; Shandong Keda Group; Sichuan Desheng Group Vanadium and Titanium
+
+NEW DISCOVERY (after the routes above)
+- Hurun China 500 2025 (published Feb 2026), full 504 rows via the page's own JSON list (https://www.hurun.net/zh-CN/Rank/HsRankDetails?pagetype=ctop500): all 504 in DISC.
+  318 match an A/HK/BJ listing by name; 186 unmatched, of which many are Taiwan-listed or US-listed (Taiwan listings not checked: DISC says so).
+  check.py on all 504: 17 IN MASTER, 3 ALREADY DELIVERED, 2 F1 PARTNER, 5 POSSIBLE.
+  Researched from it: Dewu/POIZON, Reignwood, JD Technology, Meione (MAIN). Not researched (NEW, unlisted by name): Kayou (site shows only a title), Century Golden Resources,
+  Susun, WeDoctor, Fuwah International, Jiannanchun (site JS-only), Galaxy Holdings, Wind (in t49), Hengdian (in r14), Excellence (in r27/f20).
+- Hong Kong / Macau / Taiwan names left open by k30 and my own list (~60 run through check.py). Researched 13; see DISC.
+- WebSearch used: 1 of 2 (CRIF Taiwan unlisted ranking; it gave only aggregate figures). CommonWealth Top 2000 still 403 to WebFetch.
+
+COUNTS
+- Names in DISC: 649 (Hurun 504, ACFIC queue/k17 116, HK/TW/Macau 29). check results in DISC.
+- MAIN 13: Haiwaihai Group, Tongzhou Construction General Contracting, Dahua Group, Chengli Automobile Group (Route A, ACFIC FY2024 revenue);
+  Dewu (POIZON), Reignwood, JD Technology, Meione (Route A, Hurun valuation estimate); Ocean Park Corporation (Route A, state backing);
+  Wah Kwong, Shun Hing, Kai Tak Sports Park, Wheelock and Company (Route C).
+- WATCH 6: CEM Macau, Octopus Cards, I-Mei Foods, Chun Shui Tang, ZA Bank, Taiwan International Ports Corporation (no figure opened).
+- DUPS 46 (master/delivered/F1, listed-brand parents, and two removed because another batch-3 file already has them: Taiwan Railway Corporation (t35), TAL Apparel (watch_g01)).
+- signals_checked yes 8 / no 5 in MAIN. No marketing head identified for any record. Sponsorships recorded: Shun Hing (Panasonic Cup, HKJC), Reignwood (owner/host of BMW PGA at Wentworth; Miyun marathon).
+
+FIT NOTES
+- Best cases: Reignwood (Wentworth/BMW PGA owner, energy drinks - category conflict with Red Bull recorded), Dewu/POIZON (youth sneaker platform going global),
+  Kai Tak Sports Park (new 50,000-seat venue; parent New World Development is listed), Wheelock (luxury retail and property; Lane Crawford Joyce is on the master - confirm),
+  Wah Kwong (family shipowner, international). Weak: Tongzhou (domestic contractor), Ocean Park, Haiwaihai, Dahua, JD Technology (crowded cloud category).
+
+GAPS
+- 104 ACFIC groups still unreachable from this environment (above). A run from a network that can open mainland .cn sites or Baidu Baike is needed for them.
+- Fewer than 45 MAIN+WATCH records (19): most of the time went on the access routes the caller asked for.
+- Not checked: Taiwan TWSE/TPEx listing for Hurun Taiwan names; Hong Kong private groups Hopewell, Shui On, Pacific Century, Emperor; Taiwan QCT, Giga Computing, Taipei Financial Center, Pacific SOGO, Taoyuan Airport Corp.
+- Currency: HKD/TWD not in the fixed table; only USD figures from Hurun (Wealth_USD) or CNY at 0.14 were converted.
+Scratch: v2/batches/b03/scratch_k10/ (targets, stock lists, Hurun JSON, ACFIC 2025 text, scripts).

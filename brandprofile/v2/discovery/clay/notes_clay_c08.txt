@@ -1,0 +1,31 @@
+clay_c08 (batch 3, MODE clay, deeper paging, country line) - 29 Nov 2026
+Countries: South Africa; Kenya; Pakistan.
+Filter on every query: locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held","Partnership","Self Owned"); no industry filter.
+Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch.
+Page caps for a country line: P1=3, P2=2, P3=2. 21 pages read (all planned pages), 420 rows saved, appended after every page.
+Descriptions are shortened excerpts of the Clay text (owner/parent/listing sentences kept); nothing added from memory.
+Country field is Clay's: 4 rows returned under South Africa HQ carry country Saudi Arabia (Acwa Operations, Fakeeh Care Group,
+  Red Sea Gateway Terminal, a Saudi job-listing page) and were saved with that country.
+
+Query                                            pages  rows  hasMore at stop
+South Africa HQ | 1B-10B,10B-100B,100B-1T          3      60    true  (unfinished, P1 cap reached; page 4+ not read)
+South Africa HQ | 500M-1B                          2      40    true  (unfinished, P2 cap reached; page 3+ not read)
+South Africa HQ | 200M-500M                        2      40    true  (unfinished, P3 cap reached; page 3+ not read)
+Kenya HQ | 1B-10B,10B-100B,100B-1T                 3      60    false (complete)
+Kenya HQ | 500M-1B                                 2      40    true  (unfinished, P2 cap reached; page 3+ not read)
+Kenya HQ | 200M-500M                               2      40    true  (unfinished, P3 cap reached; page 3+ not read)
+Pakistan HQ | 1B-10B,10B-100B,100B-1T              3      60    true  (unfinished, P1 cap reached; page 4+ not read)
+Pakistan HQ | 500M-1B                              2      40    true  (unfinished, P2 cap reached; page 3+ not read)
+Pakistan HQ | 200M-500M                            2      40    true  (unfinished, P3 cap reached; page 3+ not read)
+
+Quality notes: Kenya 1B+ pages 2-3 are almost all junk (one-person pages, job boards, MLM distributors with Clay's
+default 10,001+ size and 1B-10B revenue); kept as instructed. Many rows are local units of multinationals (PepsiCo SA,
+Huawei, Daikin, KFC/McDonald's/Domino's Pakistan, Zong, Ufone) or JSE/PSX/NSE-listed groups typed "Privately Held"
+by Clay (Sanlam, MTN, Exxaro, Premier FMCG, HBL, Faysal, Equity, KPLC); the descriptions keep the listing sentences.
+Real unlisted candidates of note: Hollywoodbets (Brentford FC, Kings Park/Kingsmead naming), Food Lover's Market,
+Takealot, Derivco, Airlink, FlySafair, Astron Energy, Engen, Telesure, King Price, Hollard, Studio 88, Nando's,
+Naivas, Quickmart, Brookside, Sun King, BURN; Pakistan textile/denim exporters (Artistic Milliners,
+Soorty, US Group, Style Textile, Alkaram, Utopia), Shan Foods, K&N's, Master Group, Interwood, Daraz, Bahria Town.
+
+disc_check.py counts (420 rows): NEW 349, POSSIBLE 32, IN MASTER 18, LISTED 10, ALREADY DELIVERED 7, F1 PARTNER 4.
