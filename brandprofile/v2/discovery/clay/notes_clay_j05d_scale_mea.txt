@@ -1,0 +1,76 @@
+Clay discovery stream, batch 3, KEY clay_j05d_scale_mea (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue (its Middle East / Turkey / Africa / Pakistan part stopped after p0 with more remaining).
+Base query Q1 of j05, unchanged, one part per country group:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name <part> and is_headquarters = true)
+Tools: mcp__Clay__search-companies only (no part needed load-more). No enrichment, no render, no WebSearch, no WebFetch, no git.
+OUT: v2/discovery/clay/clay_j05d_scale_mea.jsonl, 87 rows (67 from Q1 + 20 from one Israel control query), 87 distinct names.
+Helper: v2/batches/b03/scratch_cla/save_j05d.py. Pages read: 10 (the cap) = 9 Q1 parts + 1 control page.
+
+Part : pages : rows saved : more remained?
+1 United Arab Emirates                                   : 1 : 15 : NO - complete
+2 Saudi Arabia                                           : 1 :  7 : NO - complete
+3 Qatar, Kuwait, Oman, Bahrain, Jordan, Lebanon, Iraq    : 1 :  4 : NO - complete (3 Iraq, 1 Kuwait; none from Qatar, Oman, Bahrain, Jordan, Lebanon)
+4 Turkey                                                 : 1 : 13 : NO - complete
+5 Israel                                                 : 1 :  0 : NO - complete (empty)
+5b Israel CONTROL (not Q1: private + size 1,001+, no employee-count or revenue filter) : 1 : 20 : YES - unfinished (p0 only)
+6 Egypt, Morocco, Algeria, Tunisia                       : 1 :  7 : NO - complete
+7 Nigeria, Ghana, Kenya, Ethiopia, Tanzania, Uganda, South Africa : 1 : 13 : NO - complete (no Ghana, Ethiopia or Tanzania row)
+8 Pakistan                                                : 1 :  8 : NO - complete
+9 Kazakhstan, Uzbekistan, Azerbaijan, Georgia            : 1 :  0 : NO - complete (empty)
+So under Q1 this whole region is now paged to the end: 67 rows, against the 20 that j05 read from its single combined page.
+
+Why Israel is empty under Q1 (control result): the spelling "Israel" works. Israeli private companies in Clay mostly carry an
+estimated_employee_count below 2,000 (control rows 80 to 2,486) and/or a revenue bracket of 200M+ (12 of 20 control rows are
+"200M-500M", "500M-1B" or "1B-10B"). The only control row with 2,000+ staff (ADAMA) has "500M-1B". So the empty result comes from
+the filter, not from missing coverage. Israel needs its own query without the employee-count floor (e.g. company_size
+"1,001-5,000"+ with any revenue bracket, paged to the end; the control p0 had hasMore = true), or a funded-band query
+(clay_j09a_funded_band_israel already exists for venture-backed companies).
+Central Asia / Caucasus empty: not tested further (no page left). A follow-up should test the same four countries without the
+employee-count floor, and Georgia on its own in case of a clash with the US state.
+
+Counts by check status (disc_check.py, 87 rows): NEW 54, ALREADY DELIVERED 11, IN MASTER 11, POSSIBLE 8, F1 PARTNER 3.
+  Q1 rows only (67): NEW 44 (of which 11 were already in j05's OUT: KEO, Sunset Hospitality, Trojan, Al Ansari Exchange, EMSTEEL,
+  Independent Food Company, FIVE Hotels, HungerStation, Juhayna, Contour Software, Haidri Beverages), so 33 NEW names new to the
+  Clay stream from Q1; Israel control rows: NEW 10.
+  Overlap with j05 OUT: 20 rows in all (any status).
+Counts by funding_range, all rows: Funding unknown 74; $250M+ 5; $100M-$250M 2; $50M-$100M 2; $10M-$25M 1; $5M-$10M 1; Under $1M 2.
+Counts by funding_range, NEW rows: Funding unknown 47; $250M+ 1 (Vox Telecom); $100M-$250M 1 (MTN Uganda); $50M-$100M 2 (Juhayna,
+  CASHPLUS); $10M-$25M 1 (Bayport); $5M-$10M 1 (Watu Credit); Under $1M 1 (BDO Israel).
+  Clay funding ranges are leads only: MTN Uganda is a subsidiary of MTN Group and Vox's range may reflect debt or acquisition money.
+
+Check-status cautions for the queue (my reading of the rows; confirm on a page):
+- POSSIBLE matches that look like different companies: EJADA (vs "Ejadah"), Salam / Etihad Salam Telecom (vs "SalamAir"),
+  Shamir Optical (vs "Shamir" F1 partner of Alpine - check whether that partner is this lens maker before treating as NEW).
+- POSSIBLE matches that are likely the same brand or a regional unit of a master brand: CEER (Ceer Motors), BMC Otomotiv,
+  Bosch Türkiye (Bosch), Ooredoo Tunisie (Ooredoo), Emirates Leisure Retail (subsidiary of Emirates Group; "Emirates" on master).
+- F1 PARTNER flags: Cato Networks (Alpine), PwC Israel (PwC network, F1 partner), Protea Hotels by Marriott (Marriott name match;
+  Mercedes) - leave out.
+- Listing status stated in the row: EMSTEEL Group "public joint stock company (ADX: EMSTEEL)" and HPS "listed on the Casablanca
+  Stock Exchange since 2006" - both listed, leave out. Juhayna Food Industries: listing status to verify (not stated in row).
+- Parents named in rows (rule 7): Trojan Construction (Alpha Dhabi Holding PJSC), EMSTEEL (ADQ), Emirates Leisure Retail (Emirates
+  Group), Al-Futtaim Automotive (Al-Futtaim), JW Marriott Marquis Dubai and Protea (Marriott International), MDS SI Group (Midis
+  Group), HungerStation and Yemeksepeti (Delivery Hero), CEER (PIF), Togg (Anadolu, BMC, Turkcell, TOBB, Zorlu), Toyota Turkey
+  (90% Toyota Motor Europe, 10% Mitsui), MAN Türkiye (MAN Truck & Bus), Innova (Türk Telekom group), Garanti BBVA Teknoloji
+  (Garanti BBVA), Turkish Technology (Turkish Airlines), Aras Kargo (80% Austrian Post), Bosch Türkiye (Bosch), Ooredoo Tunisie
+  (Ooredoo Group), Wafacash (Attijariwafa bank), JAZ Hotel Group (Travco Group), MTN Uganda (MTN Group), Contour Software
+  (Constellation Software), Dawlance (Arçelik), Haidri Beverages (PepsiCo franchisee), Warid Telecom (Abu Dhabi Group),
+  Sybrid (Lakson Group), Mertens (Malam Team), Shamir (50% Essilor), max (Warburg Pincus), Netafim (Orbia), Yanolja Go Global (Yanolja).
+- Possibly not operating under that name any more (verify): Warid Telecom (its row describes 2005-era services; the brand may have
+  been merged into another operator), AVIS Southern Africa (licensee of the Avis brand; ownership not stated in row).
+- Not operating companies: Tech For Israel (protest/advocacy group; Clay shows 10,001+ and 1B-10B, clearly wrong) - discard.
+- Professional-services partnerships: KPMG Israel, BDO Israel (member firms of global networks) - leads only if the scope covers them.
+- Clay revenue brackets look too low for several rows (the point of this route): Trojan (36,000 staff, Clay "1M-5M"), KEO
+  ("0-500K" with 3,495 staff), Aras Kargo (14,000 staff, 800+ branches, bracket empty), Toyota Turkey (EUR 2.5bn investment,
+  5,000+ staff), Globacom, Djezzy (17M subscribers), Korek, EarthLink, QiCard (10M cardholders), Eminevim (~200 branches).
+
+Left for a follow-up run:
+- Israel without the employee-count floor (control query p1+; or company_size 1,001+ split by industry).
+- Central Asia / Caucasus (Kazakhstan, Uzbekistan, Azerbaijan, Georgia) without the employee-count floor; Georgia on its own.
+- Gulf states that gave no Q1 row (Qatar, Oman, Bahrain, Jordan, Lebanon), and Ghana, Ethiopia, Tanzania: try company_size
+  "1,001-5,000" without the employee-count floor, since Clay's head-count estimates for these markets look low.
+- Not in the task line and never searched by any j05 run: Libya, Sudan, Senegal, Côte d'Ivoire, Cameroon, Angola, Mozambique,
+  Zambia, Zimbabwe, Rwanda, Botswana, Namibia, Mauritius, Yemen, Syria, Palestine, Iran (sanctions: likely out), Armenia,
+  Kyrgyzstan, Tajikistan, Turkmenistan, Mongolia.

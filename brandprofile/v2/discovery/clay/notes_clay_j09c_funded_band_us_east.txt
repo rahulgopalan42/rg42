@@ -1,0 +1,72 @@
+Clay discovery stream, batch 3, KEY clay_j09c_funded_band_us_east (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Base query (as clay_j09a): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(state_or_province in ("New York","Massachusetts","New Jersey","Pennsylvania","Virginia","Maryland",
+"District of Columbia","Connecticut") and is_headquarters = true), one industry at a time.
+OUT: v2/discovery/clay/clay_j09c_funded_band_us_east.jsonl (124 rows, appended after every page; saver
+v2/batches/b03/scratch_cla/add_j09c.py). Rows whose domain is already in clay_j01c_backed_us_mid, clay_j01f_backed_us_mid_nynj or
+clay_j07_tech_midsize_us_europe (531 domains, list in scratch_cla/j09c_exclude.json) were NOT saved: 16 rows dropped that way.
+Page calls used: 10 (the cap). Two of them were spent on Computer and Network Security: the first form of the filter
+(country_name = "United States" inside locations.any) and a test with state abbreviations; the abbreviation test returned
+non-US rows (India, Israel) and was discarded. The final form (state names only, is_headquarters = true) returned the same 3 rows.
+
+Query : pages read : rows returned : rows saved : more remained?
+Q1 Software Development : 2 (p0-p1) : 37 : 33 (4 excluded) : NO - finished
+Q2 Computer and Network Security : 1 : 3 : 3 : NO - finished (band is tiny in Clay: 2 one-person support pages + 1 Kenyan row)
+Q3 Technology, Information and Internet : 2 (p0-p1) : 40 : 35 (5 excluded) : YES - UNFINISHED (p2 onward not read)
+Q4 Financial Services : 1 : 20 : 13 (7 excluded) : YES - UNFINISHED (p1 onward not read)
+Q5 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing (run together) : 1 : 20 : 20 :
+   YES - UNFINISHED (p1 onward not read; p0 held 19 Biotechnology Research rows and 1 Medical Equipment row, no Semiconductor row)
+Q6 IT Services and IT Consulting : 1 : 20 : 20 : YES - UNFINISHED (p1 onward not read)
+
+Left for a follow-up run (same base query; cannot be resumed by taskId in a new session):
+- Q3 Technology, Information and Internet: pages 2+.
+- Q4 Financial Services: pages 1+ (first page was mostly asset managers and wealth firms).
+- Q5: run Biotechnology Research alone (pages 1+), then Medical Equipment Manufacturing alone and Semiconductor Manufacturing alone,
+  so that the two smaller industries are not hidden behind Biotech rows.
+- Q6 IT Services and IT Consulting: pages 1+ (low yield: p0 was all staffing / IT consulting firms with "Funding unknown").
+- Not in the task line but suggested by clay_j09a: same industries with year_founded IS NULL, and with annual_revenue IS NULL.
+- If a state split is needed: New York + New Jersey; Massachusetts + Connecticut; Pennsylvania; Virginia + Maryland + DC.
+
+Counts by check status (disc_check.py): NEW 110, IN MASTER 7, POSSIBLE 5, LISTED 1, ALREADY DELIVERED 1 (total 124).
+By part: Q1 NEW 29 / MASTER 2 / POSSIBLE 1 / LISTED 1; Q2 NEW 3; Q3 NEW 31 / MASTER 3 / POSSIBLE 1; Q4 NEW 10 / MASTER 1 /
+POSSIBLE 1 / DELIVERED 1; Q5 NEW 18 / MASTER 1 / POSSIBLE 1; Q6 NEW 19 / POSSIBLE 1.
+- IN MASTER: Optibus, Auterion, ASAPP, Fluidstack, Xpansiv, Digital Asset, nference. disc_check's text for all seven says
+  "(on your 48-tab sheet)"; under the 27 Nov clarification only the master excludes, so the queue should re-check them with check.py
+  before dropping them (as clay_j01f noted for its matches).
+- ALREADY DELIVERED: Eldridge (b03).  LISTED: Zone & Co (check: probably a name match to a listed company; Zone & Co itself is
+  described as privately held - review).
+- POSSIBLE to decide: OMNI (omnifederal.com; matches Omni Hotels / Omnissa - different companies), Windward (windward.ai, maritime AI;
+  matched Windward Bio - different), sunday (sundayapp.com; matched Sunday Natural etc. - different), Opentrons Labworks (master's
+  48-tab note has "Opentrons" - same company), NorthBay Solutions (matched North, F1 partner - different company).
+
+Counts by funding_range, all rows: Funding unknown 79; $250M+ 1; $100M-$250M 11; $50M-$100M 6; $25M-$50M 6; $10M-$25M 8;
+$5M-$10M 3; $1M-$5M 7; Under $1M 3.
+By part: Q1 unknown 19, $100M-$250M 3, $50M-$100M 2, $25M-$50M 2, $10M-$25M 3, $5M-$10M 1, $1M-$5M 2, Under $1M 1;
+Q2 unknown 3; Q3 unknown 17, $100M-$250M 3, $50M-$100M 2, $25M-$50M 4, $10M-$25M 4, $5M-$10M 2, $1M-$5M 3;
+Q4 unknown 7, $100M-$250M 2, $50M-$100M 1, $1M-$5M 1, Under $1M 2; Q5 unknown 13, $250M+ 1, $100M-$250M 3, $50M-$100M 1,
+$10M-$25M 1, $1M-$5M 1; Q6 unknown 20.
+NEW rows: Funding unknown 71; $250M+ 1; $100M-$250M 7; $50M-$100M 5; $25M-$50M 6; $10M-$25M 7; $5M-$10M 3; $1M-$5M 7; Under $1M 3.
+
+NEW rows with a Clay funding range of $50M+ (leads; confirm the equity total on an independent page):
+EQUASHIELD ($250M+), Boxed ($100M-$250M; check current status - its own page reads as an older e-commerce page), 4G Clinical
+($100M-$250M), Ceros ($100M-$250M), Insurify ($100M-$250M), Sendwave ($100M-$250M; check ownership - may be part of a larger
+remittance group), ProBio ($100M-$250M; check parent), BlueRock Therapeutics ($100M-$250M; "wholly owned, independently operated
+subsidiary of Bayer AG" - listed parent), Higher Logic ($50M-$100M), IronCircle ($50M-$100M), justt ($50M-$100M),
+BentoBox ($50M-$100M; "BentoBox is now Clover" - part of Fiserv, not a prospect as it stands), IsoPlexis ($50M-$100M; "now part
+of Bruker Cellular Analysis" - not a prospect as it stands).
+Funding or scale stated in descriptions of SAVED rows: Petra Funds Group "funds that have in excess of +$500 billion in assets"
+(assets administered, not AUM); Biz2X "$32 billion in loan originations processed" (not revenue; Biz2Credit-related - check owner).
+Rows dropped as already saved by clay_j01c / j01f / j07 (16; not in OUT, research them from those files): UVeye ("Backed by $380M in
+funding"), 73 Strings ("raised $55 million in Series B" 2025), Spyne, MINT, Arcana, Stonepeak (~$98bn AUM), Walleye Capital ($17bn+),
+Clarity AI, Capstone, Academy Securities, Fundrise, and five Software Development / Tech rows.
+Not prospects as they stand (from their own descriptions): BentoBox (Clover), IsoPlexis (Bruker), Payfactors (now Payscale page),
+x.ai ("Acquired by Bizzabo"; domain evcrp.com), Sumitovant (Sumitomo Pharma subsidiary, page inactive), Invicro (now Perceptive),
+Lykan Bioscience (now RoslinCT), OneMarketData ("now part of KX"), Feedback Loop (by DISQO), Tactic ("A TaxBit company"),
+Perillon (a Lisam company), Gwynnie Bee (CaaStle tenant - one prospect with CaaStle), DepositPhotos ("by VistaPrint"),
+Crystal Pharmatech (part of Crystal Group).
+Non-US rows returned by the state filter: ONLINE SOLUTIONS AFRICA (Kenya), Homzmart (Egypt), Sanyou Biopharmaceuticals (UK page,
+HQ Shanghai). Saved with their own country.
+Size bands are not reliable: many 201-500 rows show 1-11 staff in employee_count (dlinkroutersupport, Techugs, Indiez,
+The Vision Brands, OutboundVoice.AI, Techeo, VortexWorks, VidScale, Tactic, Feedback Loop, eSigns, Perillon) - probably not of scale.

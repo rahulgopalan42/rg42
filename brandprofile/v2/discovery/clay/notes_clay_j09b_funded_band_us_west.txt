@@ -1,0 +1,72 @@
+Clay discovery stream, batch 3, KEY clay_j09b_funded_band_us_west (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Base query (as clay_j09a): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(country_name = "United States" and is_headquarters = true and state_or_province in ("California","Washington",
+"Oregon","Colorado","Utah")), one industry at a time (Biotech + Medical Equipment + Semiconductors run together as in j09a Q6).
+Read first: notes_clay_j09a, notes_clay_j07 (its US parts had no revenue bracket and no state filter), notes_clay_j06.
+Exclusion: 553 domains saved by clay_j01c, clay_j01e and clay_j07 (list in v2/batches/b03/scratch_cla/j09b_exclude.json);
+rows with those domains were not saved (13 rows: TrueFan AI, Kcloud Technologies, Nitro Software, Tessell, Sonatus, Gigs,
+SMART FASHION COUNCIL, Veza, ideaHelix, Agile Fund Solutions, Freenome, Noah Medical, Calyxo). Rows repeated between pages/queries
+of this run were saved once (Q1b repeated 5 Q1 rows; Q1 p2 repeated the 6 Q1b rows; Intalight EMEA shares intalight.com).
+OUT: v2/discovery/clay/clay_j09b_funded_band_us_west.jsonl (148 rows, appended after every page). Pages read: 10 (the cap). 173 rows read.
+
+Query : pages read : rows saved : more remained?
+Q1 Software Development : 3 (p0-p2) : 48 : NO - finished (59 rows in Clay)
+Q1b Software Development, revenue 5M-10M + 10M-25M only (to reach the low brackets, which Clay lists after 25M-75M) : 1 : 6 : NO - finished (11 rows)
+Q2 Technology, Information and Internet : 1 : 17 : YES - UNFINISHED (p1+ unread)
+Q3 Computer and Network Security : 1 : 4 : NO - finished
+Q4 IT Services and IT Consulting : 1 : 19 : YES - UNFINISHED (p1+ unread; p0 was all "Funding unknown" consultancies/staffing firms)
+Q5 Financial Services : 1 : 18 : NO - finished (19 rows; 3 were non-US rows the state filter let through: Kenya x2, Mongolia)
+Q6 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing : 2 (p0-p1) : 36 : YES - UNFINISHED (p2+ unread;
+   no Semiconductor Manufacturing row appeared on p0-p1)
+Order note: Clay returns 25M-75M rows first and 5M-10M/10M-25M after; in Software Development only 11 rows sit in the two low brackets.
+
+Left for a follow-up run (clay_j09b continuation):
+- Q6 Biotech/Medical/Semis p2+: run Biotechnology Research alone, Medical Equipment Manufacturing alone, Semiconductor Manufacturing
+  alone (this was the richest part: 12 of 36 rows carry $100M+ in Clay).
+- Q2 Technology, Information and Internet p1+ (split California vs WA/OR/CO/UT if long).
+- Q4 IT Services p1+ (low yield: 0 of 20 rows had a funding range).
+- Suggested extensions not run (as j09a Q7/Q8): the same band with year_founded IS NULL; company_size "51-200" and "1,001-5,000";
+  revenue "75M-200M" for US West 201-1,000.
+
+Counts by funding_range per part (rows saved):
+Q1 Software: unknown 23; $250M+ 1; $100M-$250M 6; $50M-$100M 5; $25M-$50M 5; $10M-$25M 6; $5M-$10M 1; $1M-$5M 1
+Q1b Software low brackets: unknown 3; $50M-$100M 1; $25M-$50M 1; $1M-$5M 1
+Q2 Tech/Internet: unknown 9; $100M-$250M 2; $50M-$100M 1; $10M-$25M 3; $1M-$5M 1; Under $1M 1
+Q3 Security: unknown 4
+Q4 IT Services: unknown 19
+Q5 Financial Services: unknown 16; $100M-$250M 1; $25M-$50M 1
+Q6 Biotech/Medical: unknown 17; $250M+ 5; $100M-$250M 6; $50M-$100M 1; $25M-$50M 6; $10M-$25M 1
+All rows: unknown 91; $250M+ 6; $100M-$250M 15; $50M-$100M 8; $25M-$50M 13; $10M-$25M 10; $5M-$10M 1; $1M-$5M 3; Under $1M 1.
+NEW rows: unknown 85; $250M+ 5; $100M-$250M 9; $50M-$100M 6; $25M-$50M 11; $10M-$25M 9; $5M-$10M 1; $1M-$5M 3; Under $1M 1.
+
+Counts by check status (disc_check.py): NEW 130, POSSIBLE 9, IN MASTER 6, ALREADY DELIVERED 3 (total 148).
+By part: Q1 NEW 37 / MASTER 5 / POSSIBLE 5 / DELIVERED 1; Q1b NEW 6; Q2 NEW 16 / MASTER 1; Q3 NEW 4; Q4 NEW 19;
+Q5 NEW 16 / POSSIBLE 1 / DELIVERED 1; Q6 NEW 32 / POSSIBLE 3 / DELIVERED 1.
+IN MASTER: Windsurf, HappyRobot, Aikido Security, Aera Technology, SnapLogic, AllTrails. ALREADY DELIVERED: CircleCI, Teacher's Pension
+Services, Calico Life Sciences.
+POSSIBLE matches, all look like different companies on the names shown (review): Beyond (beyondpricing.com; matches Beyond Gravity,
+Beyond Identity, BeyondTrust), Omni (omni.co; Omni Hotels, Omnissa), Duda (duda.co; Duda Farm Fresh Foods), Fountain (fountain.com;
+Fountain Life, Fountain Tire), OneTrust Home Loans (matched OneTrust, the privacy software firm), Vividion Therapeutics (matched Vivid),
+CLEAR MOVES ALIGNERS (matched Clear, Red Bull Racing partner), AuST Group (Austin Industries), Truv (Truveta).
+
+NEW rows with a Clay funding range of $50M+ (leads; confirm the equity total on an independent page):
+$250M+: Element Biosciences, Cleerly, Ultima Genomics, Umoja Biopharma (no domain in Clay; website umoja-biopharma.com), Tidal Vision.
+$100M-$250M: Rocket Lawyer, Envoy, Eudia, High Rise Financial (legal funding; Clay range may be credit capital, check equity vs debt),
+DNAnexus, Unchained Labs, RefleXion Medical, RayzeBio (description: "a Bristol Myers Squibb Company" - listed parent),
+Dermavant Sciences ("an Organon company" - listed parent).
+$50M-$100M: AiDASH, B-Stock, Bluestaq, AutoFi, KlearNow.AI, Crystal Bio Solutions ("part of Crystal Group").
+Other NEW rows with figures in their own words: Lendio "facilitated more than 520,000 small business loans ... totaling over $17 billion"
+(loan volume, not revenue); White Oak Global Advisors "deployed over $11 billion", nearly 500 professionals (credit manager; deployment
+is not AUM); Tessell "$60M Series B" (excluded domain, in j01c/j01e/j07); TrueFan "$10M Series A" (excluded domain).
+Not prospects as they stand (from their own descriptions): PAR Punchh (PAR Technology, NYSE: PAR), Fieldwire by Hilti (Hilti Group),
+Jobvite (Employ), UserZoom (merged into UserTesting), MetaMap (now part of Incode), Truv (now part of Checkr), VOLANSYS (ACL Digital),
+MAANA (acquired by SparkCognition 2021), Mihi (Safeguard Global), Nearform_Commerce (Nearform), Scientia Vascular (acquired by
+Medtronic June 2026), Urovant Sciences (now Sumitomo Pharma America), WestPac Wealth Partners (agency of Guardian Life),
+Agile Fund Solutions (excluded; acquired by E78), BlueStacks ("by now.gg, Inc."), CellBri (brand of Saiqiao Biotech, Shenzhen HQ),
+Click2Cloud (HQ in India), Intalight EMEA (second page of Intalight). Non-US rows returned by the state filter: Jirani Smart (Kenya),
+New Milimani Sacco (Kenya, co-operative), Netcapital Financial Group (Mongolia), Gnabry Intercontinental (Germany).
+Size bands unreliable: many 201-500 rows show 0-30 staff (Poppulo Digital Signage 1, Wolfcrest 1, USA Techno Solution 1, BENEV 1,
+Bio Data Technology 2, Postbellum 4, AAA Capital 5, Medicare Agent 3, Team blockchain (domain wa.me), Toulon Technologies 0):
+probably not of scale. Jefferson & David LLC has no domain in Clay.
