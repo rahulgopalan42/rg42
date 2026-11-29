@@ -1,0 +1,22 @@
+h126_queue (queue mode), 29 Nov 2026. INPUT in_h126.jsonl: 67 lines, all handled.
+Counts: MAIN 38, WATCH 17, DUPS 12. WebSearch used: 2 of 6.
+
+check.py: run on every name with and without website, on Chinese names, suffix-less and English forms (scratch_h126/names.txt).
+Already delivered (b03): Koluman, ATU Duty Free, Mengerler, Gumusdoga.
+
+RESEARCHED (MAIN)
+- Chinese dealer groups (CADA 2026 TOP100, cnpp.cn/focus/3555339): Youdao, Haipeng, Mingdu, Huayang (cnpp profile pages). The Huayang profile describes only its hotel, so conf is low.
+- Chinese provincial ACFIC / Zheshang lists (cnpp): Fujian Youyi Tape, Inner Mongolia Huanghe Energy, Gansu Shengda, Luzhou Xinyang (Lugang), Sichuan Tianze Precious Metals, Jiangxi Pacific Cable; also Jiangsu Ruixiang (CCFA chain top 100).
+- US/UK advisers on the SEC Form ADV roster (AUM figure carried from the lead; I did not reopen the roster file): Percheron (site states about USD 9bn AUM; Fund III closed at USD 3.1bn in Apr 2026), TCGX (fund closes of USD 824M, 1bn and 1.3bn), Wellspring Family Office (site: USD 7bn), TruePlan, Prosperity (EisnerAmper), Luxor, Wellspring Capital Advisors, Kennedy, Kirkoswald, Finepoint.
+- Romania (topfirme.com, which reproduces filed accounts; unverified, not cross-checked on mfinante): Casa Noastra/QFORT, Drim Daniel, Romastru, Agricultorul, Nimet, Astra Vagoane Calatori, Christian'76 Tour, Sport Time Trade, Elis Pavaje, Central Moreni.
+  LEAD ERROR: the k21 EUR figures were the 2023 RON turnover converted at about 4.4 RON/EUR and labelled 2024. I corrected them to FY2024 RON at 4.97 RON/EUR (an assumed rate) and EUR 1.10. As a result most moved to Route B (profit support) and Drim Daniel sits at the Route A line. Other k21 Romanian rows may carry the same error.
+- State-owned: ENAER, ENAMI, ENDE Bolivia, BoA, YLB (es.wikipedia / ylb.gob.bo), EPIL (PSU Watch: INR 1,445 cr FY25), MADI Tesanj (Biznis.rs/CompanyWall KM 278M 2023).
+
+WATCH
+- no page (lead figure kept): Dongfeng Zhuolian, Anhui Donghe, Guangzhou Meilun, Shanxi Baodiya, Wuxi Commercial Mansion Dongfang Auto, Chaoyu, Times Geely (Sichuan) Power Battery (probably a CATL-Geely production JV; if so it belongs in DUPS), Quanzhou Fuhai, Gansu Rubai, Jiangxi Jinpin Copper, Yunnan Innovation Alloy, MSR Capital Partners, EBA, ECEBOL, Epangelo.
+- no route: Agrotex (loss in 2024), Cerealcom (2024 turnover RON 36M).
+
+DUPS: 361 Degrees (HKEX 1361); Hulunbuir Northeast Fufeng (production subsidiary of Fufeng Group, HKEX 546); 3 Chilean port authorities, ENAIRE and Metro d'Alger (not commercial prospects); Elektrane Stanari (single-project vehicle); the 4 already delivered.
+
+Refused or did not open: boa.bo (bot challenge, final), sportisimo.ro and christiantour.ro (403), baike.baidu.com (empty), mingdu/hpauto (503), enami.cl and engineeringprojects.com (503), ende.bo and enaire.es (empty). These did not resolve: youdaoauto.com, dhqc.com.cn, astravagoane.ro, epangelo.com.na, msrcapitalpartners.com.
+Signals: news read for 9 MAIN records (signals_checked yes); for the other 29 no dated news page opened.
