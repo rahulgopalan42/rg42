@@ -1,7 +1,7 @@
 h137_queue - queue researcher notes (29 Nov 2026)
 INPUT: v2/batches/b03/in_h137.jsonl, 60 lines (17 Turkey Fortune Türkiye 500 2025; 22 China CNPP-reproduced provincial/CCFA/Zheshang rankings; 21 state-owned from v21_state_holdings). All 60 handled: MAIN 31, WATCH 13, DUPS 16.
 check.py: every input name (all NEW), plus websites, names without legal suffix, English/trading names, Chinese names in characters, and parents (Borsan Kablo, GO, İpragaz, Colin's, Havaş, TAV, Güriş, Mogan, KMC, Torkam Holding, Uzun Grubu, RFCL, NFL, EIL, Snowy Hydro, Lumo, CDP, SACE, Necsa, NTP, SAFCOL, Komatiland, SESB, TNB, LONGi, SF Express, Sunstone, Yunnan Aluminium, Hongyuan Green Energy, DOOV, Xinhuadu ...).
-WebSearch used: 6 of 6 (Borsan IPO, KCETAŞ ownership, Özön Petrol, Anadolu Doğalgaz/Dilek Gıda, Chengdu Beite IPO; one more counted in the KCETAŞ follow-up). Listing checks for Turkey: KAP BIST company list (kap.org.tr/tr/bist-sirketler) opened and searched.
+WebSearch used: 5 of 6 (Borsan IPO, KCETAŞ ownership, Özön Petrol, Anadolu Doğalgaz / Dilek Gıda, Chengdu Beite IPO). Listing checks for Turkey: KAP BIST company list (kap.org.tr/tr/bist-sirketler) opened and searched.
 Ranking pages opened: CNPP 3571367, 3575304, 3572933, 3571793, 3559884 (Chinese names and figures read from the tables; nothing kept on disk). Fortune Türkiye 500 page renders only the top 10 to an automated client: Turkish figures are the lead's and marked unverified (kind estimated) except Borsan, whose own site states 2025 net sales TRY 7.25bn.
 
 RESEARCHED - MAIN (31)
