@@ -57,7 +57,7 @@ for _fp in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'b
     _b = os.path.basename(os.path.dirname(_fp)); _rows = json.load(open(_fp, encoding='utf-8'))
     ACCESS_HOLD[_b] = {norm(clean(r['name'])): r for r in _rows} if 'clean' in globals() else {norm(str(r['name'])): r for r in _rows}
     ACCESS_URLS[_b] = {u for r in _rows for u in r.get('urls', [])}
-VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov|removal candidate|should not be on (a|the) (prospect )?list|not a valid (sponsor )?prospect')
+VER_REC = re.compile(r'(?i)recommend(ed|s)? (its )?remov|recommend(ed|s)? dropping|removal candidate|should not be on (a|the) (prospect )?list|not a valid (sponsor )?prospect')
 VER_BAD = re.compile(r'(?i)\b(implausible|clearly wrong|not credible|fake profile|fictional|has no basis|no basis)\b')
 def apply_patch(d, p):
     """a later look at a company (buying signals, profitability, who runs marketing) merged into its record; see brief_signals.md.
@@ -75,7 +75,7 @@ def apply_patch(d, p):
     if clean(p.get('verified')).lower() in ('closed', 'not a separate company') or (clean(p.get('verified')).lower() == 'listed' and not re.search(r'(?i)own shares do not trade', clean(p.get('verify_note')))): d['_ver_out'] =clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
     # the verification look found a business far below the size the database row gave (a tiny firm, a content site, an invented profile)
     _v = clean(p.get('verified')).lower(); _n = clean(p.get('verify_note'))
-    if not d.get('_ver_out') and ((_v in ('nothing', 'indicators') and VER_REC.search(_n)) or (_v == 'nothing' and VER_BAD.search(_n))):
+    if not d.get('_ver_out') and (clean(p.get('drop')).lower() in ('yes', 'true') or (_v in ('nothing', 'indicators') and VER_REC.search(_n)) or (_v == 'nothing' and VER_BAD.search(_n))):
         d['_ver_out'] = 'The database figure has no support and the pages show a far smaller business: ' + _n[:300]
     if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
     for f in ('signals', 'sponsorships'):

@@ -66,3 +66,8 @@ headers to pass a check, do not use a private data feed or API the page calls, a
 Record the site as refused in your NOTES and use a different public source. A result obtained by working around a refusal is thrown away.
 Never send a browser user-agent string (Chrome, Safari, Firefox, Edge) with curl, wget or a script, not even as a default in a helper:
 use WebFetch, or curl with its default agent or with a string that says it is an automated research client.
+
+## Drop field (added 29 Nov 2026 21:30 UTC)
+When the pages you opened show that the company is not a real prospect at anything like the size the lead gave (a one-person or small local
+firm, a content or training website, a single event, a dormant or parked site, an invented profile), add `"drop": "yes"` to its line and say
+why in `verify_note`. Do not set it merely because no figure was found: a real company with no published figure stays (`nothing` or `indicators`).
