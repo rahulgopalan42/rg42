@@ -1,0 +1,38 @@
+e15_queue notes (batch 3, queue mode), 29 Nov 2026. INPUT v2/batches/b03/in_e15.jsonl, 80 lines, all handled.
+check.py run on every name, name | website, name without legal suffix, English forms and parents (scratch_e15/check1.txt).
+No WebSearch used (limit 0). Wikipedia worked for a few lookups; company sites tried first.
+
+RESEARCHED
+MAIN (19): Gulf Winds International, Acme Truck Line, CrossCountry Freight Solutions, Paper Transport, May Trucking Company,
+National Carriers, SADE (ex Sade-CGTH, NGE group), China Jiangxi Corporation for International Economic and Technical Cooperation, City Savings Bank,
+Cleanor, Clinica Alemana, Central Moloney, Colony Brands, Nalka, Saltoki (input entity Saltoki Barbera), Constructora Colpatria,
+Lojas MM (Mercadomoveis Ltda), Ritchies Transport, Airways New Zealand.
+WATCH (7): Citizen Active Gear, Civil Engineers World, CLA Qatar, Clinica Davila, Clyde Blowers Capital, Cola Next, Comar.
+Most MAIN records are B2B or domestic firms with low fit. Better leads: SADE's parent NGE (EUR 5bn+, independent, check.py NEW),
+Empresas Banmedica (parent of Clinica Davila, NEW), and Cytiva globally (only the Swedish entity was in the input).
+
+LEFT OUT (DUPS, 43)
+- IN MASTER / ALREADY DELIVERED / F1 PARTNER (15): Kaufland CZ, Mars Mexico, Mars NZ, PJ Dick-Trumbull-Lindy, ESS Cos., Claro Argentina/Chile/Peru,
+  Clifford Chance APAC, Tiba Spain, Almaviva Telemarketing, Mercedes-Benz NZ, Szerencsejatek, Clarios Andina, Albert CZ.
+  GDC Alimentos (Gomes da Costa): owner Nauterra is the Calvo group, and Grupo Calvo is on the master.
+- Listed (6): Metso, Amer Sports, Loomis, Finnair, Tele2, Rompetrol Rafinare.
+- Not a separate company (19): Mondelez NZ, Toyota CZ plant, Mitsubishi Motors Mexico, Plastic Omnium Mexico, Linde Mexico, Ingredion Mexico,
+  Maersk Mexico, Veolia Energia Polska, TD Synnex Colombia, Saint-Gobain Idaplac, V-Valley Spain, Logista Pharma, Cytiva Sweden,
+  Graincorp Commodity, Fleet NZ, CMOC Brasil, CMPC Brasil, Cloud4C Korea (now Capgemini), Manaus Ambiental (Aegea concession).
+- Not a commercial prospect (1): PKP Polskie Linie Kolejowe.
+- Duplicate input line (1): China 15th Metallurgical Construction Group (second line).
+
+NOT RESEARCHED (11; no page about the company could be opened)
+China Electric Power Equipment and Tech. (State Grid subsidiary; sgcc hosts do not resolve or return 503; State Grid is on the master),
+China 15th Metallurgical Constr. Group (mcc15 hosts do not resolve; parent MCC is LISTED?), Highlight Motor Group (site 522 / no DNS),
+CJ Gemadept (DNS failure), Cloud Counselage (503, then an empty page), Superia Trading (403 / no DNS), Meals Mercadeo de Alimentos de Colombia
+(Nutresa sites 403 / no DNS; Wikipedia lists Crem Helado as a Nutresa brand but does not name Meals), Precisagro (placeholder site),
+Centrales Electricas de Narino (503), Nardini Agroindustrial (503 / no DNS), Biocarburantes de Castilla y Leon (no DNS; Vertex Bioenergy site does not mention it).
+Hosts to allow if a rerun is wanted: www.mcc15.com, www.cepet.sgcc.com.cn, www.highlightmotorgroup.com, www.superiatrading.com.br,
+www.mealsdecolombia.com, www.nutresa.com, www.usinanardini.com.br, www.bioetanoldecastillayleon.com.
+
+CAVEATS
+Central Moloney's own site contradicts itself on ownership (ESOP since 1998, but a Wind Point Partners portfolio company in Sept 2024).
+Ritchies: the Deloitte row is assumed to be the NZ bus group. It is not the Ritchies Supa IGA delivered in b02. Needs verifying.
+Clay brackets are recorded as estimated. For Citizen, Civil Engineers World and CLA Qatar they look wrong.
+Nalka signal dates come from image paths on its news page, and Nalka's owner is not stated on the pages opened.

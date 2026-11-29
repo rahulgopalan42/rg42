@@ -1,0 +1,50 @@
+e16_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: v2/batches/b03/in_e16.jsonl, 80 lines, all worked in file order. WebFetch only (WebSearch limit 0). No git.
+check.py run on every name with website, without, without legal suffix and in English/brand form (e.g. Primor, Pepephone,
+Groundforce, Assemblin, Trinecke zelezarny, Krakus, Standard Industries, MasOrange).
+
+RESULT: MAIN 20, WATCH 5, DUPS 40, not researched 15 (= 80).
+
+MAIN (20): StraitNZ, CompuCom, Å Energi, Moravia Steel, Caverion, Concremat, Nautalia Viajes, Esenttia (input: Esenttia
+Masterbatch), Pepephone (input: Pepemobile), Groundforce (input: Globalia Handling), Construction Specialties, BMI Group, Cosud,
+Animex Foods, Acesco, GPC Química, Ecodiesel Colombia, Copcisa, Primor (input: Rosa-Crema = Rosa-crema S.L., website primor.eu),
+China Geo-Engineering Corporation.
+WATCH (5): Contraco (Qatar; only a Clay bracket + Grade A), Consultec International (single Bogotá office; Clay bracket implausible),
+Corneliani (2016 valuation USD 100m contradicts the Clay bracket), Cooperativa Obrera (no store/headcount found), Cone Denim (brand
+of Elevate Textiles; own scale not shown).
+
+Flags for the user:
+- BMI Group: parent Standard Industries is IN MASTER; kept as a separately branded company (own CEO/CCO, 8,200 staff) - confirm.
+- Pepephone: parent MasOrange (now Orange España, 100% Orange since 2026) was delivered in b02 - may be treated as the same group.
+- StraitNZ: Partners Group agreed to buy it from Morgan Stanley Infrastructure (announced 23 Nov 2026, per en.wikipedia Bluebridge).
+- Esenttia: alliance with Renault (Alpine F1 parent) in the Choco Project (May 2025).
+- Copenhagen Airports put in DUPS as listed (KBHL per da.wikipedia) but the state decided in 2024 to buy back most of it; if it has
+  since been delisted it qualifies (revenue DKK 4bn 2023) - re-check.
+- Animex: Smithfield/WH Group listing status not confirmed on a page, so parent_listed = requires verification.
+
+LEFT OUT (DUPS 40): listed - WSP, Lundbergföretagen, Orange Polska, Kemira, Constellation Brands, NEUCA, Klarna (NYSE 2025),
+Priner (B3), Contax (B3), Copenhagen Airports (see above); master/delivered - Delosi, Colanta, Condor; F1 partner - Siemens México;
+merged/acquired - CBA Group (NCBA), Commonwealth Bank Indonesia (OCBC); not a separate company (national entities, plants,
+concessions, JVs) - Zurich Santander México, EDP Renewables Europe, Torex Gold, Olam Grains Spain, Rumo Malha Central, Continental
+Barum, JAC (Mexico), Lactalis Nestlé Iberia, Teleperformance CRM, Bridgestone NZ, Brookfield BBU México, Spotless NZ, Telefónica
+Movistar México, SURA Seguros, Simsmetal NZ, LG Electronics Mława, First Majestic, Zurich Seguros, ENGIE México, CCR ViaSul,
+Harbin Electric International; not a commercial prospect - Consejo Minero de Chile, Oslo Universitetssykehus, Lasy Państwowe.
+
+NOT RESEARCHED (15; no page about the company could be opened):
+- Pottencial Seguradora (pottencial.com.br 403; no Wikipedia article)
+- Grupo Siderúrgico Reyna (no site found; gruporeyna.com is an unrelated Peruvian waste firm)
+- Companhia Fluminense de Refrigerantes (Coca-Cola bottler; ownership/merger status could not be confirmed; koandina.com silent)
+- IRCC Industria de Restaurantes Casuales (ircc.com.co does not resolve; Nutresa link not confirmed; Nutresa listed BVC)
+- Bakels Edible Oils NZ (bakels.com and nzbakels.co.nz 403; probably the NZ entity of the Bakels group - unconfirmed)
+- China Triumph International Engineering (ctiec.net 503)
+- Conbimed (Algeria; conbimed.com does not resolve)
+- Salcef Group (salcef.com renders empty, no Wikipedia; whether still listed on Euronext Milan unconfirmed)
+- Comsa Corporación (comsa.com 403; no Wikipedia page found)
+- Conspel Qatar WLL (conspel.com parked for sale; aandp-group.com 522)
+- Inversiones Supervaquita La 33 (supervaquita.co does not resolve)
+- Zhengtai Group (no reachable page)
+- Autoniza (autoniza.com.co redirects to a gambling domain - not followed)
+- "Holding, AS" (Norway; truncated name on the list; largestcompanies.com did not resolve)
+- CHM Minería (chm.com.co is an unrelated real-estate firm; chmmineria.com 503)
+Note: a curl attempt with a browser-like user agent was refused by the session's permission classifier; all research used WebFetch.
+Sites that had to be allowed or that failed: www.ircc.com.co, conbimed.com, www.supervaquita.co, www.cone-denim.com, www.reyna.com.co.

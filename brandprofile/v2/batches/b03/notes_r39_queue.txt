@@ -1,0 +1,37 @@
+r39_queue - queue mode, input in_q39.jsonl (80 lines). Verified 2026-11-29. WebSearch: 0 used (limit 0). WebFetch only.
+
+RESEARCHED
+MAIN (28): Vida e Caffè (C; acquired by Shoprite Sep 2026), Inalfa Roof Systems Group (A, EUR 1.4B turnover), Walkers Shortbread (A),
+Warwick Hotels and Resorts (C), Le Coq Sportif (B; receivership 2024, Mamane takeover Jul 2025), Sportian (= LaLiga Tech; C; JV with
+Globant - established category conflict; F1 logo among clients), Tenarai (= Infogain, renamed 2026; C), Infinite Computer Solutions (C;
+cricket shirt sponsor), Inter-Con Security (C; GM contract), INVISTA (C; Koch sub), Dream11 (A; valuation $8B 2021; real-money ban 2025),
+Westgate Resorts (C), Welcome Break (A; parent Applegreen delivered b02), Adani Realty (= Adani Properties; C, low conf),
+Exolum (A; input EUR 809m), Wernsing Food Family (C), LSports (C, low), Westland Milk Products (A on 2016 revenue, low),
+Lotte Cultureworks (C), Christus Muguerza (C, low), Coconal (C, low), International Maritime Industries (A, Aramco JV backing),
+IWB Industrielle Werke Basel (A, state utility, fit nil), Condis Supermercats (A), Grupo IAMSA (= Autobuses IAMSA; C; COFECE sanction 2024),
+Canel's (C; past regional Renault F1 sponsor), Aleatica (C), Innovations Global (C, low).
+WATCH (14): Voortman Cookies, Windstar Cruises, Liseberg, Wingo, LMNT, LOOK Cycle, LEKI, William Jackson Food Group, Wise Foods,
+Zambia Airways, Wharf Hotels, Worldwide Jet Charter, VSR Ventures, INVAMED.
+
+LEFT OUT (DUPS, 28)
+- Master alias / F1 partner: Boehringer Ingelheim España, Cosentino Global, Scania Hispania, Pamesa Grupo Empresarial, Betway Spain (F1).
+- Already delivered: IRI (now Circana, b02).
+- Listed: Swiss Prime Site (SIX), Cobram Estate Olives (ASX), Corporativo Fragua (BMV), Bio Pappel (BMV; current status not re-confirmed).
+- Not a separate company: Visa España, Kyndryl España, GSK (Spain), Stellantis & You España, ArcelorMittal Olaberria-Bergara, ISS Indonesia,
+  Inovance Technology Korea, InsightExpress (Kantar), Ipsos iSay, International Search Summit (TransPerfect), Enagas Transporte,
+  Refrescos Envasados del Sur (CCEP Iberia), AlNowais Investments and Al Othaim Holding (family holdings; brands on master / listed).
+- Not a commercial prospect: Incredible India (ministry), IESO, Istanbul Metropolitan Municipality, Al Nahdi Family Office.
+
+NOT RESEARCHED (10; no usable page opened)
+Infinx (site renders by JS; pages empty), Imvula Quality Protection (JS site), Initial Facilities Management (initialsaudi.com title only),
+CompuSoluciones (503), Inter-Continental Oils and Fats / ICOF (icofgroup.com does not resolve in this session's network),
+Insights / nospace.com (503), Innovation Agency (no website in input; 49 employees per Clay), international business partnership IBP
+(no website; Clay text reads like a recruitment post), Bait Al Batterjee Group and Al Nasser Holdings (sites unreachable / no Wikipedia article;
+both appear to be family holdings - check whether operating brands such as Saudi German Hospital are eligible).
+
+Hosts that did not resolve (network): www.vsr.aero, cobramestateolives.com, www.icofgroup.com, www.alnasserholdings.com, www.flyworldwidejet.com.
+
+GAPS
+Few revenue figures for Route C records; news pages could not be opened for Walkers, INVISTA (403), Grupo IAMSA, Canel's, Lotte Cultureworks,
+Wise Foods, Wingo, Adani Realty (signals_checked "no"). Clay revenue brackets kept as "estimated" fin entries only.
+Name changes found: LaLiga Tech -> Sportian (Oct 2023); Infogain -> Tenarai (2026). Both names checked NEW with check.py.

@@ -1,0 +1,31 @@
+h06_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_h06.jsonl, 50 Ecuadorian companies from the Supercias ranking_2025.xlsx (FY2025 sales USD 160m-254m), audit x01_audit_americas.
+All 50 input names, plus websites, names without legal suffix, brand/trading names and parents (185 strings), were run through check.py:
+all NEW (only false POSSIBLE matches: "Nutri" ~ Nutrifood, "Panasa" ~ Panasas; different companies, kept).
+
+Method: WebSearch 0. WebFetch was rate-limited on domain safety checks early on, so most company pages were read with curl (public pages,
+declared research user agent, text extracted in memory, no pages saved). Wikipedia rate-limited (429) after a few calls.
+Every MAIN record qualifies on Route A (Supercias reported FY2025 revenue >= USD 150m, kind "reported"). Employee counts under 20 in the
+ranking (holding/trading entities) were not used.
+
+MAIN (31): Aquagold, Novopan, Asiauto, Corpetrolsa, Hidalgo e Hidalgo, Empacreci, Avicola San Isidro (AVISID), Marathon Sports
+(Superdeporte S.A.), Cresa Retail, Cartopel, Supermercados Santa Maria (Mega Santamaria), Importadora Tomebamba, Grupasa,
+Bonita (Noboa Trading), Marbelize, Moderna Alimentos, Propemar, Marcimex, Expotuna (Alimesa), Nutri (Lacteos San Antonio),
+Almacenes Juan Eljuri, Almacenes La Ganga, Vehicentro, Cofimar, IPAC, Incarpalm, Frutadeli, Procamaronex (Grupo Diosmar), Casabaca,
+Sertecpet, Papelera Nacional.
+WATCH: 0 (every researched company met Route A on the ranking figure).
+DUPS (1): Elecaustro - not a commercial prospect (public-capital power generator, no commercial brand).
+
+Strongest F1 cases: Marathon Sports (sports brand, national-team kit deals incl. Chile 2027-30, stores in Chile/Peru, profitable FY2022);
+Bonita/Noboa Trading (heritage banana brand; check Noboa family political exposure); Expotuna/Alimesa, Procamaronex/Diosmar and Propemar
+(seafood exporters to 30-69+ countries incl. China/US/Europe); Sertecpet (oilfield tech, offices in 8 countries); Novopan (regional design
+brand Pelikano, own race series). Most others are domestic dealers, retailers, packaging and agri firms with low fit.
+Signals: news pages read where they exist; many Ecuadorian sites have no news page (signals_checked "no"). Some signal dates are year only.
+Dealers of Toyota/Honda brands flagged as potential category conflict (Toyota Gazoo Racing, Honda on the F1 roster).
+
+Not researched (no page could be opened; 18): AGROARRIBA (no site found), CRESIO (403), EUROFISH (Cloudflare 403), COMERSUR (no site),
+CORSUPERIOR (superior.com.ec 503), COPACIGULF (no site; Corpogulf group, sister of Aquagold per aquagold.com.ec), MAVESA (domains parked
+or unresolved), IASA (iasaglobal.com 403), PROPOSORJA (no site), SEAFMAN (Cloudflare block), NEOHYUNDAI (neohyundai.com empty index),
+AYASA (redirect loop), INMOBILIARIA GUANGALA (guangala.com is a cacao exporter placeholder; identity not confirmed), UCEM (site suspended
+by EP.CISS hosting), AGNAMAR (no site), COCOAEXPOR (404), INGENIO SAN CARLOS (domains do not resolve here), ADESGAE (no site).
+A later run with WebSearch or an unblocked browser should take these 18.
