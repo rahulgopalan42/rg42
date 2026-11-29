@@ -1,0 +1,41 @@
+h161_queue NOTES (29 Nov 2026)
+Input: in_h161.jsonl, 80 lines (27 Australia ATO transparency rows, 27 Japan coki prefectural rankings, 26 China provincial private-enterprise rankings via CNPP plus one Hurun row).
+All 80 accounted for: MAIN 47, WATCH 20, DUPS 13.
+
+check.py: all 80 input names answered NEW. Re-checks with trading names found the duplicates below.
+
+DUPLICATES / LEFT OUT (13)
+- Doneilyn = Sarah Group (ABR business names), ALREADY DELIVERED b02.
+- Colin Joss & Co = Joss Construction / Joss Facility Management (ABR), ALREADY DELIVERED as Joss Group b02.
+- Freedman Electronics = parent of RODE (rode.com about page), IN MASTER as RODE Microphones.
+- Dramet = Drakes Supermarkets (ABR store names), IN MASTER.
+- Qends = Qenos Holdings (ABR); Qenos in voluntary administration since Apr 2024, plants closing.
+- Nippon Zenyaku Kogyo = same company as Zenoaq Holdings (one MAIN record).
+- Yintaihuangjin = Yintai Gold, listed SZSE 000975.
+- Beijing Pride New Energy Battery: lead misidentified; the Hurun row 普莱德 is in the fintech category = Plaid, IN MASTER.
+- Guangdong Gelanshidianqizhizao = Galanz manufacturing company, ALREADY DELIVERED b01.
+- Zhaoqingjingdongshengjia Trading = JD.com trading entity (listed parent).
+- Wuhan Huaxing Optoelectronics Semiconductor Display = TCL CSOT plant company (listed TCL Technology).
+- Vale Japan = Vale's Matsusaka nickel smelter (listed Vale).
+- Okinawa Idemitsu = 100% Idemitsu Kosan regional fuel distributor under the parent brand.
+
+MAIN (47)
+- Japan (14): Sunday (AEON subsidiary since Apr 2026, delisted 1 Apr 2026), Zenoaq, Tsuruya Department Store, Sunny Mart, Ohayo Dairy, Kyosan Denki (DENSO group), Ube Materials (100% UBE Mitsubishi Cement), Tateyama Kagaku, ALL CONNECT (coki figure only, low), Iwasaki Group (search summary only, low), TTK (MIRAIT ONE group; Sendai Half Marathon sponsor), Kowa Emori (parent Kowa delivered b02, kept and marked), Kumamoto Toyota Group, Trantex (100% Hino).
+- Australia (12): Linkforce, CT Freight, FTA Food Solutions, Wakeling Automotive, Endeavour Wool Exports, Jackson Motor Company (JMC), Stewart Automotive (Janart), Pet Circle (Millell; AUD 125m Series C Dec 2021 + AUD 75m Jul 2023, unicorn wording), Fox & Lillie Group, WA Fuel, ETG (written as the group; input row was its Australian trading entity), Sell & Parker.
+- China (21): 20 provincial-ranking companies written as sibling queue runs did (CNPP reproduction of the provincial federation lists, conf low, signals_checked no, 有限公司 form noted), plus AECC South Industry (state-owned, AECC; lead's "private" tag wrong; defence compliance note).
+Australian figures are ATO 2024-25 total income (government data, kind reported) at AUD 0.66.
+
+WATCH (20), all 'no page'
+- Japan (10): Senken Kogyo, Daikoku (Wakayama), Fugen Shoji, Kitanihon Shipbuilding, Sendai Meiban, Subaru Tohoku (if Subaru-owned it is a regional sales company and should go to DUPS), Yamaguchi Godo Gas, Ujie Super, Bottle World OK (figure 2022), Kumamoto Bank (site 403 refused; FFG subsidiary per coki). Only the coki ranking describes them; own sites not found or did not resolve.
+- Australia (10): Seaway Holdings, VJE Global, CIP Consolidated, JBX, D & M Lyone Holdings, Hatchcos Holdings (possible Hatch entity: if so, IN MASTER), KJTC, Vanwarren, TradeZone (SolarCart), Woodham Petroleum. ABR shows no usable trading name, or the site did not open; only the ATO figure exists.
+
+NO PAGE / REFUSED / FAILED HOSTS
+- 403 (refused, not retried): kumamotobank.co.jp, fugen.co.jp, tradezone.com.au.
+- 503: daikoku-gr.co.jp, jacksonmotorcompany.com.au, stewartautomotive.com.au, woodhampetroleum.com.au, qenos.com, fukuoka-fg.com, job.mynavi.jp. 429: petcircle.com.au. DNS failure: sellandparker.com.au (EAI_AGAIN twice), and guessed domains for Senken Kogyo, Okinawa Idemitsu, Kitanihon, Trantex, Ujie, Sendai Meiban, Bottle World OK, Trueland (not confirmed to exist).
+- Chinese company sites were not reached; Baidu Baike returned an empty page.
+- WebSearch used 5 of 6: Yintai Gold listing, Iwasaki Group, Trantex, Pet Circle funding, Qenos status.
+
+OPEN POINTS
+- Chinese MAIN rows need ownership, a website and a news page; three are joint-stock (股份有限公司) and need a listing check (Shanghai Yiyao Technology, Hunan Wangxin Construction, Zhendao Information Technology).
+- Endeavour Wool alias "EWE" matches EWE on the master (a different company, the German utility name); kept.
+- Fox & Lillie brand "Genesys" matches F1 partner Genesys (Ferrari) by name only; different company.
