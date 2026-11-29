@@ -63,7 +63,8 @@ def apply_patch(d, p):
     if clean(p.get('checked_note')): d['_checked'] = (d.get('_checked', '') + ' | ' if d.get('_checked') else '') + clean(p['checked_note'])
     for f in ('ownership_type', 'parent_immediate', 'parent_ultimate', 'parent_listed', 'pe_swf_owner', 'parent_backing', 'employees', 'countries', 'stores_or_sites', 'hq_city', 'hq_country', 'desc', 'subsector'):
         if clean(p.get(f)) and clean(p.get(f)).lower() not in ('unknown', 'requires verification', 'not found'): d[f] = p[f]
-    if clean(p.get('verified')).lower() in ('closed', 'not a separate company'): d['_ver_out'] = clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
+    # 'listed' = its own shares trade; a researcher who wrote it for a listed parent says "own shares do not trade" in the note
+    if clean(p.get('verified')).lower() in ('closed', 'not a separate company') or (clean(p.get('verified')).lower() == 'listed' and not re.search(r'(?i)own shares do not trade', clean(p.get('verify_note')))): d['_ver_out'] =clean(p['verified']).capitalize() + (': ' + clean(p.get('verify_note'))[:300] if clean(p.get('verify_note')) else '')
     if clean(p.get('verify_note')): d['outstanding'] = (clean(d.get('outstanding')) + ' | ' if clean(d.get('outstanding')) else '') + clean(p['verify_note'])
     for f in ('signals', 'sponsorships'):
         have = {json.dumps(x, sort_keys=True) for x in (d.get(f) or []) if isinstance(x, dict)}
