@@ -1,0 +1,41 @@
+g04_queue (batch 3, queue mode), 29 Nov 2026. INPUT in_g04.jsonl: 80 lines. WebFetch only (WebSearch limit 0). No git.
+
+Duplicate check: check.py run on every input name with and without website, and on short / suffix-free / English forms and parents
+(scratch_g04/names1.txt, check1.txt). Flags: Sodimac IN MASTER; Louis Dreyfus Company ALREADY DELIVERED (b02); Delphi F1 PARTNER;
+Grupo Salinas IN MASTER (parent of Elektra); Aramco F1 PARTNER (parent of SATORP, kept with category conflict); Cielo ALREADY
+DELIVERED (shareholder of Cateno, kept); iShop & Mixup IN MASTER (a brand of Grupo Sanborns, kept but flagged in outstanding);
+Gübretaş, DL E&C, Banorte, Grupo Carso, FEMSA LISTED?.  ISAGEN vs Isagenix and INNOVA vs Innova Solutions are different companies.
+
+RESEARCHED
+MAIN (26): SATORP; Grupo Bachoco (delisted NYSE 2023, BMV Jan 2024); Zalora; Arbel; Cateno; Altek Metal; Karafiber; Belagrícola;
+Grupo Sanborns (private per Wikipedia, Grupo Carso subsidiary); Aeropuertos y Servicios Auxiliares (state); Innova; SERPRO (state);
+AIR-E (under SSPD takeover); Cerrejón; Ocensa; Alvoar Lácteos; Iharabras; Busana Apparel (Route C); Derby Group (Route C, IHC-Sirius);
+Dodsal (Route C, low conf); Detay Gıda; Tadım; Acarlar; ISAGEN; DL Construction; DBP Service Corporation (Route C, low).
+WATCH (5): COSMO (HK), 365 SHR, Nhân Kiệt, Dakota Garment, DETERMINANT (small firms; Clay brackets not supported by any page).
+DUPS (34): listed (Nemak, Alsea, Quálitas, Alpargatas, Dukhan Bank, Dah Chong Hong, GMXT, Grupo Desc tentative); parts / national
+entities of others (CITIC Pacific, Tiendas Elektra, Seguros Banorte, FEMSA Salud, FEMSA Combustibles, Crowne Plaza Riyadh, Crown Cans
+Malaysia, Cello Square, Central Retail Vietnam, Dahua MENA, Dentsply Sirona Regenerative, Dentsu Creative Malaysia, Chevron Colombia,
+Verano Energy branch, EDP Trading, Energisa MT, Equatorial Piauí, Celsia Colombia, Gübretaş Maden, BuyerConnect+ (Informa));
+master / delivered / F1 (Sodimac Colombia, LDC Sucos, Delphi Automotive); not commercial (BUKUDBP gambling page, DD XSKG lottery site,
+TCDD İşletmesi public body).
+
+Points to verify before delivery
+- ISAGEN: site issues tax certificates to shareholders who sold shares in 2025, so it may still have traded shares; listing not confirmed.
+- DL Construction: left the KOSPI 4 Mar 2024, but is quoted on K-OTC; revenue figure is from 2020.
+- Grupo Sanborns: Wikipedia says private; delisting date not found; its iShop & Mixup brand is on the master.
+- Grupo Desc and GMXT were left out as listed based on the S.A.B. legal form and KUO's site; not confirmed on an exchange page.
+- Verano Energy, EDP Trading, Energisa MT, Equatorial Piauí, Celsia Colombia: excluded from the name / brand (concession or branch
+  entities); parent pages returned 403 or no listing data.
+- Clay brackets (USD 1B-10B) on small Clay rows are not credible; Route C for Zalora and Dodsal leans on Clay figures (conf low).
+- signals_checked "no" where the newsroom was unreachable (Bachoco 403, Sanborns 503, Zalora 403, Dodsal 503, others with no news page).
+
+NOT RESEARCHED (15; no usable page opened)
+- CARIBEMAR DE LA COSTA (Afinia): afinia.com.co 403; EPM Wikipedia does not mention it.
+- DROGUERIAS Y FARMACIAS CRUZ VERDE: cruzverde.com.co returned empty pages; Wikipedia 404.
+- ERBAK - ULUDAĞ PAZARLAMA: erbak.com.tr returned only a title; uludag.com.tr 503.
+- INDUSTRIA NACIONAL DE GASEOSAS: owner (probably a Coca-Cola bottler) not confirmed on any page opened; Wikipedia 404.
+- Domino's Pizza Brasil: dominos.com.br 403.
+- MEMİŞOĞLU TARIM ÜRÜNLERİ and NET HADDECİLİK: guessed domains (memisoglu.com.tr, netcelik.com.tr) belong to different companies.
+- Chi Lin Technology (empty page), CW Education Media & Publishing (403), Ccmany (privacy-policy page only), DTmediaz (500).
+- COFC Technologies (cryptofcash.com), Bảo Hân Phát (baohanphat.com), Dr.HereOnline (dochereonline.com): host did not resolve
+  (ENOTFOUND; probably defunct, or the session's network may need to allow them). Dogschewy: DNS failure (EAI_AGAIN).

@@ -1,0 +1,55 @@
+NOTES k12_us_canada (batch 3, country mode: United States and Canada), 29 Nov 2026
+No earlier k-run notes covered the US or Canada, so this run started from scratch.
+
+SOURCES USED (names extracted)
+- Forbes America's Top Private Companies 2026, read through the forbesapi JSON
+  (https://www.forbes.com/forbesapi/org/largest-private-companies/2026/position/true.json?limit=300): 214 names, ranks 1-214, plus 3 names found only
+  on the 2025 list (Republic National Distributing, Life Care Centers of America, Guttman Holdings). The 2025 list was also read.
+  Its JSON records include CEO, employees, city and description. These were used as third-party support for revenue (marked "estimated").
+- BCBusiness Top 100 2026 (https://bcbusiness.ca/?p=57861): 34 non-public BC companies (private, Crown, co-op, subsidiary).
+- NCEO Employee Ownership 150, 2026 (https://www.nceo.org/research/employee-ownership-100): 106 names taken (the ones not already on the Forbes list).
+- Researcher candidate lists, checked with check.py only (no list page): about 85 Canadian names and 110 US names (dealer groups, casinos and
+  hotels, consumer brands, convenience chains). They are in DISC with source "researcher candidate list".
+- Could not open: Les Affaires 500 (403), Globe and Mail ROB private-company ranking (the 2015 page has no table), Deloitte Best Managed
+  (no names on the page), Atlantic Business Top 101 (not found), TIME Top 500 Private Companies (404), Automotive News Top 150 dealer groups
+  (paywall/403). Both WebSearches were used (Canada private ranking; AN Top 150).
+
+COUNTS
+- DISC 552 lines. check.py results: NEW 229, IN MASTER 193, ALREADY DELIVERED 61, POSSIBLE 56, LISTED 7, F1 PARTNER 6.
+  Stage: researched 43 lines (35 companies; some names appear on two lists), left out 376, not researched 133.
+- Alias checks put many Forbes "NEW" names on the master or the delivered lists: H-E-B, Bass Pro (Great American Outdoors), SAS Institute,
+  Maverik (FJ Management), Total Quality Logistics, Graybar, McCarthy Building, CED, Schnucks, Price Chopper (Northeast Grocery), J.D. Heiskell
+  (JDH), Pilot, Tenaska, Arctic Slope, Pratt, Capital Group, BCLC, Vancouver Airport Authority, Rich Products, Kal Tire, Pattison, PCL,
+  EllisDon, Kruger, GardaWorld, WestJet, Porter and Multimatic. The Forbes top 200 and the BC list are largely covered by the master already.
+- Overlap with other batch-3 runs (left out): Nordstrom, Scoular, Hilcorp, Koch Foods, Colonial Group, Apex Oil, Mountaire, David Weekley,
+  O'Neal, Plastipak, Crowley, Dart, Wilbur-Ellis, Guttman, Big Y, S&C Electric, EVAPCO, McNaughton-McKay, Columbia Forest, Mead Lumber,
+  Locke Supply, Pomerleau, Cirque du Soleil, MLSE, Sollio, Oxford Properties, Giant Tiger, Home Hardware, Bison, Bauer, CCM, Olymel,
+  Princess Auto, Save-On-Foods, Mattamy, Ken Garff, Vuori, Skims, Jacobs Entertainment, Raymour & Flanigan, Harry Winston, Klipsch.
+- MAIN 28: Friedkin Group, Sammons Enterprises, Winsupply, Coca-Cola UNITED, Southern Tire Mart, Orgill, McWane, EBSCO Industries,
+  Bristol Bay Native Corp, SEL (Schweitzer), Davey Tree, Border States, Oppy, BC Ferries, Recology, Moment Factory, Medavie, Challenge
+  Manufacturing, Morton Buildings, Smith & Associates, Brookshire Brothers, Westat, Sofina Foods, SRM Concrete, Life Care Centers, Abt Global,
+  Canucks Sports & Entertainment, TDIndustries. Route A 16, Route C 12.
+- WATCH 7: Moose Knuckles, Irving Shipbuilding (owner not confirmed on a page), Sewell Automotive, Acadian Companies, Fountain Tire, Stuller
+  (owner not confirmed), Resorts World Las Vegas (owner not confirmed).
+- DUPS 376.
+
+BEST F1 PROSPECTS
+Winsupply (already buys NFL hospitality and a NASCAR programme), Friedkin Group (owns football clubs, Auberge hotels and Toyota distribution;
+note that Gulf States Toyota and Auberge Resorts Collection are IN MASTER), Smith & Associates (USD 6bn+ in H1 2026, hubs in the US, Netherlands
+and Hong Kong), Moment Factory (offices in Abu Dhabi and Riyadh, FIFA work), SEL, Sofina Foods.
+
+QUALITY CAVEATS
+- Many company sites returned 403, 404 or 503 (Saltchuk, Florida Crystals/ASR Group, Sigma Plastics, Rosen's, Piston Group, KI, Ardene, Simons,
+  Mackage, Minto, Cooke, Richardson, Seaspan, Groupe Robert (blocked by DNS), Videotron). These stay in DISC as not researched.
+- 14 MAIN records have signals_checked "no" because no news page opened. Revenue for 13 MAIN records is the Forbes estimate only.
+- Several NCEO-derived records are government contractors or local service firms with fit near zero. They are included because a route is
+  met, not because they suit F1.
+
+NOT REACHED
+NEW Forbes names not researched: Saltchuk, Florida Crystals (and ASR Group/Domino, Tate & Lyle Sugars, Redpath), Sigma Plastics, Rosen's
+Diversified, Piston Group, Republic National Distributing and Koch Foods (done by another run). About 70 NCEO NEW names (KCI, Litehouse,
+Hargrove, Sullivan Tire, Mathematica, Chemonics, KI, Garland and others). Canadian names: Cooke, James Richardson & Sons, Richardson
+International, Parrish & Heimbecker, Seaspan, Maple Lodge Farms, Moose Knuckles' peers Mackage and Simons, Ardene, Minto, Tridel, Bentall, Groupe
+Lune Rouge, OLG, SAQ, OPG, Familiprix, Sunwing. US: luxury dealer groups (Park Place, Herb Chambers, Fletcher Jones, Prestige, Larry H. Miller,
+Morgan Auto, Earnhardt), Virgin Hotels, sbe, Rhone, Brooklinen, Enmarket. Quebec (Les Affaires) and state and city business-journal lists
+were not opened. Coverage is not exhaustive.

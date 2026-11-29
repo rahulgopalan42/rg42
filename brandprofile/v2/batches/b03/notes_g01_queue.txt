@@ -1,0 +1,42 @@
+g01_queue NOTES (batch 3, queue mode, 29 Nov 2026)
+INPUT: in_g01.jsonl, 80 lines (79 distinct companies). WebSearch used: 0. WebFetch only. No git run.
+check.py run on every name with website, without website, and on short / English / alternate names (e.g. Pemex, Zamp, Reficar,
+Hon Hai, Bapco Energies, IndusInd General Insurance, Gulf Agency Company, Al Mana, Postobon, Shapoorji Pallonji).
+
+RESEARCHED - MAIN (26): CBC Co (JPY 242.5bn sales, Route A); Sony Bank (C); Cottonil (C); Mai Linh (C; listing on UPCoM not
+verified); PetroSA (A, 2020 revenue; loss-making, Gazprombank deal = compliance flag); China CITIC Bank International (A);
+Cobra International (C; composites OEM, technical fit); Reliance General Insurance -> now IndusInd General Insurance (A, GWP);
+Instituto Costarricense de Electricidad (A); New Murabba (A, PIF); Muong Thanh Hotel (C); Molicel / E-One Moli (C; McMurtry,
+MotoE partners - strongest technical fit); Carousell (A, USD 1.1bn valuation); EPM (A); BenQ (C; esports sponsor);
+Meinhardt (C); Falcon Pack (C); Ipekyol (C); OMNILIFE (A on input DSN figure; MLM compliance flags); Hospital Israelita
+Albert Einstein (C; non-profit - user to judge); Masisa (C; check it is no longer listed in Santiago); Pupuk Indonesia (A,
+2021 revenue; Iran stake flag); PLUS Malaysia (C); Wadi Degla (C); Huzur Plastik (A, Fortune 500 Türkiye); Technodom Operator
+(A, Forbes Kazakhstan).
+RESEARCHED - WATCH (10): Romat, TAL Apparel, Grupo Frisa, Yes (Israel; input said Malaysia), Jindal Shadeed, Bank Muamalat,
+Abu Alnaga, Acabar Marketing, 7I-Gears (tiny expo organiser), Ta-Ta (Uruguay; input website tata.com wrong).
+
+LEFT OUT - DUPS (29):
+ duplicates/delivered: Pemex (b01), GAC (= Gulf Agency Company in master), Shapoorji Pallonji Real Estate (group delivered b02),
+   Gama (gama.com.tr = GAMA Holding ~ master 'Gama Construction'), Saleh Al Hamad Al Mana (~ master 'Almana Group'; verify),
+   duplicate input line for Durak Fındık.
+ F1 partner: nogaholding (= Bapco Energies).
+ listed: ABS-CBN, 99 Speedmart, BK Brasil (Zamp, B3), Team Group (TPEx 4967), Foxconn, ONGC, Ezaki Glico, Betterware/BeFra,
+   Banorte, Cemex, Pandora, Aboitiz (AEV), IRB Re, Fore Coffee (IDX 2025), EBank Egypt.
+ not a separate company / single site / merged: Sinopec Engineering Group Saudi, Refinería de Cartagena (Ecopetrol), Cerrejón
+   (Glencore mine), Delek Motors (listed Delek Automotive Systems), GIG Gulf (Gulf Insurance Group), NEC Solution Innovators
+   (absorbed into NEC 1 Oct 2026).
+ not a commercial prospect: SEA Games 31 (2022 event).
+
+NOT RESEARCHED (15 companies; no page about the company could be opened):
+ SDTM-CI / Carré d'Or (sites 503/404); Hirdaramani (403); Mechta Market (403); Consol Glass (host does not resolve - needs
+ allowing in network settings); iSON Xperiences (503); Integrada Cooperativa (403); Agrobank Malaysia (503); Anex Tour (site
+ empty/500); PFO Africa (host does not resolve); Durak Fındık (no site found; durak.com is Durak Tekstil, a different company);
+ Polyplastics (site redirects to Daicel HPPS page, which failed to load - may have been integrated into Daicel: check before
+ using); Apical (403); Industria Nacional de Gaseosas (no page; may be the Colombian Coca-Cola FEMSA bottler, which would make
+ it a part of a listed group - verify); abcdx (no website, no identifiable company); @CBS@ Business Solutions (the website is a
+ US HPE reseller in Plainview NY, not the Malaysian company in the input).
+ Also unreachable: sonybank.net / moneykit.net (Sony Bank used ja.wikipedia and sonybank.jp instead).
+
+Caveats: many Clay revenue brackets are implausible (e.g. Sony Bank 10B-100B, Romat 1B-10B, 7I-Gears 1B-10B) and are kept only as
+"estimated" fin entries. Non-table currencies converted at HKD 0.128, IDR 0.000064 (stated in records). Signals checked (newsroom
+or recent-events page opened) for 15 of 26 MAIN records; others are marked signals_checked "no".
