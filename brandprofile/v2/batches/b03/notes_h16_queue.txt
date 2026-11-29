@@ -1,0 +1,34 @@
+h16_queue NOTES (29 Nov 2026). INPUT in_h16.jsonl: 80 lines, all handled.
+Researched: MAIN 34, WATCH 15. Left out (DUPS): 31.
+
+check.py: every name run with website and without; variants run without legal suffix, in English form, and under trading/parent names
+(Mistral AI, Paytm, Home Credit, Lavoro, KE Holdings/Beike, BDO, Telenor, Lidl, Bonnier, DP World, SPP, Haven, Cedrob, Fidelity, Engie, E.ON, Unimed).
+
+DUPS by reason
+- Already on master / delivered (alias or regional entity): Home Credit India, Home Credit Philippines (Home Credit, b03), Mistral (Mistral AI), BDO UK (BDO),
+  Hongshi Holding (b03), Haven Holidays (b03 Haven), Cedrob (b02), Lidl Magyarország (Lidl), SPP (b03), Fidelity Canada (Fidelity Investments),
+  Albert Bonnier AB (Bonnier Group holding), Unimed Florianópolis (Unimed regional co-op), Embraport (DP World Santos; DP World is an F1 partner).
+- Listed (page opened): One97/Paytm (NSE), Luz del Sur (BVL), Dometic (Nasdaq Stockholm), Corporación Moctezuma (BMV), Thermo Fisher (NYSE),
+  NFC / China Nonferrous Foreign Engineering (SZSE 000758), Lianjia (brand of NYSE-listed KE Holdings).
+- National entity / division of a multinational: Essity México, L'Oréal México, Bank of America México, Nexteer México, TC Energía, Telenor Norge,
+  Scotia Wealth Management.
+- Not a commercial prospect: PSP Investments, SESI, Kommuninvest, Crime Victim Services Pakistan.
+
+Notable finds
+- Janus Henderson: taken private 30 Jun 2026 (8-K; NYSE delisting 1 Jul 2026), AUM USD 479.6bn. Now eligible.
+- Lavoro: voluntarily delisted from Nasdaq Feb 2026 and deregistered (Form 15, Mar 2026); FY2025 revenue BRL 6.5bn; in extrajudicial restructuring;
+  shares may trade OTC (open question on OTC with the user).
+- Zeron (Lingyi Auto): about USD 437m raised in three rounds to May 2026; reported HKEX IPO filing 28 May 2026: CHECK whether now listed.
+- Lydian Energy is US (Washington DC), not China; financing is debt -> WATCH.
+- Input data errors: Lydian country; Clay revenue brackets for DAI, Novakid, Cotton Web look overstated.
+- Open structural questions: Octopus Group shares the Octopus brand with Octopus Energy (on the master); BNP Paribas AM trades under its listed parent's
+  name; innogy Energie (Czechia) may be the national entity of E.ON (parent not confirmed); Hospital Moinhos de Vento is non-profit.
+
+No page (written to WATCH with the lead's figure, marked unverified)
+- Contratas y Ventas (Spain; covsa.es is a different firm), Invercomer del Caribe, Mercantil Colpatria, Mincivil (Colombia), Profi Rom Food (Romania; site
+  refused, owner unconfirmed), Zhongmei Engineering, China Henan International Cooperation Group, ICM SpA, Coteminas and Cresyn (both: CHECK LISTING).
+- Newsrooms that would not open (signals_checked "no"): Janus Henderson (script-rendered; SEC filings used), Lavoro, Weigao, Apoteket (product news only),
+  Octopus Group, Aviso, Loggi, AlphaSights (site 403; Wikipedia used), Pershing Square, Liljedahl and most LatAm/Spanish mid-caps.
+
+Searches used: 3 of 6 WebSearch (Zeron, Weigao Interventional, OPSWAT). Pages fetched with WebFetch and curl text extraction (no pages saved).
+Fixed FX per brief_discovery.md section 3.

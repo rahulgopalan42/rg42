@@ -1,0 +1,56 @@
+Clay discovery stream, batch 3, KEY clay_j01f_backed_us_mid_nynj (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01c_backed_us_mid (state split (b) New York + New Jersey, extended with Massachusetts and Connecticut as the task line says).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01f_backed_us_mid_nynj.jsonl (136 rows, appended after every page; saver
+v2/batches/b03/scratch_cla/j01f_save.py, which drops any row whose domain (or name) is already in clay_j01c_backed_us_mid.jsonl).
+
+Query (one):
+select from companies where company_type in ("Privately Held","Partnership","Self Owned") and description contains
+("backed","investors","funded","raised") and company_size = "201-500" and year_founded >= 2000 and
+locations.any(state_or_province in ("New York","New Jersey","Massachusetts","Connecticut") and is_headquarters = true)
+Pages read: 10 (p0-p9, the page cap). Rows returned: 200. Rows already in clay_j01c and not saved: 64 (p0 20, p1 20, p2 20, p3 4).
+Rows saved: 136 (p3 16, p4-p9 20 each). hasMore was still TRUE after p9: UNFINISHED.
+
+Left for a follow-up run (same query, cannot be resumed by taskId in a new session):
+- Split by state so each part can be paged to the end: (a) New York alone; (b) New Jersey; (c) Massachusetts; (d) Connecticut.
+  New York alone may still exceed 10 pages; split it further by industry group (software / financial services / health / other).
+- Quality note for the follow-up: from p7 onward rows were mostly small service firms, brokerages, report publishers and
+  single-person LinkedIn pages tagged 201-500 (employee_count 1-60); "contains" matches "backed by experience" etc. The
+  remaining pages are likely to be lower yield still.
+- Still not attempted (from j01c notes): sizes 501-1,000 and 51-200 with the same tokens; other state groups (California,
+  Texas + Florida, IL/GA/CO/WA, all other states).
+
+Counts by check status (disc_check.py): NEW 120, POSSIBLE 10, IN MASTER 3, ALREADY DELIVERED 3 (total 136).
+- IN MASTER: LogicSource, Imprint, UPSTACK. Note: disc_check's text for LogicSource and UPSTACK says "on your 48-tab sheet";
+  under the 27 Nov clarification only the master excludes, so the queue should re-check those two with check.py before dropping them.
+- ALREADY DELIVERED: GoldenTree Asset Management, Inmar Media, WeWork Food Labs.
+- POSSIBLE (name-overlap only, look like different companies except where noted): Vanguard Renewables, Vanguard Medical Group,
+  Arch (arch.com), Aetion (master/48-tab "Aetion": likely the same company, check), Landis, Hamilton Point Investments,
+  The NORTH by Female Founder Collective, Northview Hotels & Resorts, Vantage Aviation, Live Wire Electric.
+Counts by funding_range, all rows: Funding unknown 107; $250M+ 2; $100M-$250M 7; $50M-$100M 6; $25M-$50M 4; $10M-$25M 3;
+$5M-$10M 3; $1M-$5M 4.
+Counts by funding_range, NEW rows: Funding unknown 97; $250M+ 1; $100M-$250M 5; $50M-$100M 5; $25M-$50M 3; $10M-$25M 3;
+$5M-$10M 3; $1M-$5M 3.
+
+Leads worth the queue's time (Clay description or range only; to confirm on an independent page):
+- Funding stated in the description: Perch (raised over $900M; acquired by Razor Group, so check ownership/listing of Razor),
+  Adaptive Security (over $100M raised, investors incl. OpenAI and NVIDIA), Sound Point Capital (credit manager, $43B+ AUM;
+  strategic stakes Blue Owl GP Stakes, Assured Guaranty), Level99 ($100M-$250M range; backed by Act III Holdings).
+- Funding range $50M+ with VC names: Wrapbook, Resilience (cyber insurance), Valon, Ubie, YOOBIC, Form Health, Spruce.
+- AUM / scale stated: Silver Point Capital ($47B assets), Sound Point ($43B+), SLR Capital Partners ($13B investable capital;
+  manages Nasdaq-listed SLRC, the manager itself private), Aksia ($25B AUM, $301B AUA, Nov 2023), Hamilton Point (150+ properties
+  for over $3.8B), Northview Hotels ($2B invested), Longmark ($1.6B AUM), Saunders & Associates ($20B sold and rented),
+  Longroad Energy (owns 5.8 GW; owned by NZ Super Fund, Infratil, MEAG; "$20B of equity, debt and tax equity" is mixed capital,
+  not equity funding), Seaport Global (Clay revenue bracket 1B-10B, unverified).
+- Subsidiaries / parent named in the description: Taiho Oncology (Taiho Pharmaceutical / Otsuka Holdings), Cosette
+  Pharmaceuticals (Avista Healthcare Partners, Hamilton Lane funds), Vanguard Renewables (BlackRock-managed funds), Arc Home
+  (TPG Angelo Gordon), Solco Healthcare (Prinston Pharmaceutical), Corvus (Travelers, listed), Tessian (Proofpoint), Care/of
+  (Bayer majority), Aetion (Datavant), Deerwalk (Cedar Gate), Pollfish (Prodege), Managed by Q (Eden Workplace), Transparent
+  Value (Guggenheim), ZYNLO Bank (division of PeoplesBank), ConvergeHEALTH (Deloitte), Vencore Labs (now Perspecta Labs),
+  DCI + Madsen (DCI Engineers), Healio (Wyanoke Group), oneZero (Golden Gate Capital, Lovell Minnick), Green Rabbit
+  (Guidepost Growth Equity minority), Aware Recovery Care (Health Enterprise Partners), Vantage Aviation (private equity backed).
+- Not operating brands / not eligible types, left in for the filter: Healthcare Homies (networking group, domain lu.ma),
+  WeWork Food Labs (programme), AVB Invest and ST Ventures Group (investment vehicles), The NORTH (platform/community),
+  "." (Clay row with no name, domain pchase.com), World Market Research Report (no domain). Digital DirAction is Dubai-based
+  although Clay puts its HQ in Cambridge MA. Several rows (Zorro Networks, FXUNIONHUB MARKETS, Chend Healthcare, Sky Estimating)
+  have 1-2 staff and implausible Clay revenue brackets.

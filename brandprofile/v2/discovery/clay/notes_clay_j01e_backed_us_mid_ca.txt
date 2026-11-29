@@ -1,0 +1,68 @@
+Clay discovery stream, batch 3, KEY clay_j01e_backed_us_mid_ca (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01c_backed_us_mid (read its NOTES first). California part of its unfinished query.
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no revenue bracket.
+OUT: v2/discovery/clay/clay_j01e_backed_us_mid_ca.jsonl (158 rows, appended after every page; saver script
+v2/batches/b03/scratch_cla/j01e_save.py, which skips any row whose domain or name is in clay_j01c_backed_us_mid.jsonl).
+
+Query A (as the task line gives it):
+select from companies where company_type in ("Privately Held","Partnership","Self Owned") and description contains
+("backed","investors","funded","raised") and company_size = "201-500" and year_founded >= 2000 and
+locations.any(country_name = "United States" and state_or_province = "California" and is_headquarters = true)
+Pages read: 2 (p0-p1). Rows saved: 0. All 40 rows were already in clay_j01c (same ordering by prominence), so the
+query was re-run excluding them.
+
+Query B = Query A plus: and domain not_in (61 California domains already in clay_j01c_backed_us_mid.jsonl)
+Pages read: 8 (p0-p7 of query B; pages 2-9 of this run). Rows saved: 158 (1 more j01c repeat, Veza, skipped by the saver;
+1 row dropped: Technocare / pedigritechnologies.com, Dubai UAE, which Clay returned despite the California HQ filter).
+Total pages this run: 10 (the cap). hasMore was still TRUE: UNFINISHED.
+
+Left for a follow-up run:
+- Query B from page 9 onward. A task id cannot be resumed in a new session: re-run Query B with domain not_in extended by
+  every domain in clay_j01e_backed_us_mid_ca.jsonl (or split by industry: software / financial services / health / other).
+- Quality falls sharply after about page 5 of Query B: most later rows are small California service firms, lenders,
+  restaurants and real estate managers matched only by "backed by ..." phrasing, many with Clay staff counts far below 201
+  (e.g. 2-30). A follow-up would get more from Query B restricted to industry in (Software Development, Financial Services,
+  Technology Information and Internet, Biotechnology Research, Semiconductor Manufacturing, Hospitals and Health Care,
+  Defense and Space Manufacturing) than from paging further unfiltered.
+
+Data notes:
+- Funding or scale stated in the Clay descriptions (company's own words: leads, to confirm on an independent page):
+  Pacific Fusion ($1B raised; ALREADY DELIVERED), d-Matrix (nearly $500M raised, last financing valued at about $2B),
+  Amca ($376M raised), At-Bay ($292M raised), Assort Health (over $222M raised), Deploy (more than $200M raised),
+  Invoca ($184M raised, $100M revenue; POSSIBLE only against InvoCare, a different company), Soft Machines (close to $175M;
+  description also names operations in Russia - check; probably acquired by Intel in 2016 - check),
+  Peek (over $150M raised; POSSIBLE only against Peek & Cloppenburg, a different company), Fieldguide ($125M),
+  Workstream ($120M), Encord ($110M), Tessell ($60M Series B; POSSIBLE only against Tessellation Group, different),
+  Pallet (over $50M), Womply ($50M), Skillmatics (USD 24M, FT 1000 2022-2025), Extend (valuation exceeding $1.5B).
+- AUM / assets stated: Cliffwater ($44.1B interval-fund net assets at 30 Jun 2026), The BoaVida Group ($2.3B AUM),
+  Avanath (about $4B assets), Cirrus Asset Management (portfolio over $2.5B), Book & Ladder (close to $2B portfolio).
+  theLender "funded over $11 billion in loans" is loan volume, not equity.
+- Investor-backed with no amount in the description: Notable (ICONIQ, Greylock ...), Semgrep (IN MASTER), Apollo GraphQL,
+  Homebase (Clay 1,975 staff), Trusted Health (Clay 895 staff, revenue bracket 200M-500M), Arkose Labs, Lumilens, Sonatus,
+  Kyligence, Forward Networks, WorkBoard, D2iQ (Clay 16 staff: may have wound down), Kateeva, SVTC, Calyxo, 9amHealth,
+  Senra Systems, Findem, CITCON, LeadGenius, Acquire.io, MTailor, Dolls Kill.
+- Clay marks these Privately Held but the description names a parent or acquirer (check listing status of the parent):
+  SK hynix memory solutions America (SK hynix, listed), American Industrial Systems (Ennoconn, 6414.TW), EP Cube (Canadian
+  Solar, listed), GAF Energy (GAF; Clay domain is gaf.com), Owler (Meltwater), Eyefinity (VSP Vision), Intense Lighting
+  (Leviton, 2015), GalleherDuffy (Artivo Surfaces, Transom Capital), Xpansiv Managed Solutions (Xpansiv), BioMed Realty
+  (Blackstone), Host Analytics / Planful (Vector Capital), JustCall (SaaS Labs), Paso Robles Tank (Associated Construction
+  and Engineering), TAG Motorsports (Evans Tire & Service Centers), Agile Fund Solutions (E78 Partners), Airweave (Japanese
+  parent; ALREADY DELIVERED), Pongalo (TelevisaUnivision, 2021), Veza (ServiceNow, skipped as j01c repeat).
+  Forge (Forge Global, POSSIBLE; was NYSE-listed - check), Nitro Software (formerly ASX-listed, taken private - check),
+  DeepMap (probably acquired by NVIDIA - check), Tegile (probably acquired by Western Digital - check), PeerStreet
+  (reported bankruptcy 2023 - check), AnchorFree (Hotspot Shield; WndrCo-backed; Clay 46 staff).
+- Not operating brands / not eligible types, left in for the filter: Pioneer Fund, Diverse Angels, Hanhai Investment,
+  SoLa Impact (funds / angel groups / incubators); Plug and Play Friday Pitch Session (event page); Specialized Recruiting
+  Group - Irvine (franchise office); Stripe Conferences (unrelated to Stripe; check.py POSSIBLE against the F1 partner Stripe
+  only by name); Robbins Geller (law partnership); several cannabis companies (Urbn Leaf, NorCal Cannabis, Sunderstorm/KANHA,
+  Amuse - Amuse also flagged LISTED by name, probably a different listed company).
+- Clay domain fields that are wrong: SmartBug Media (hubs.ly link shortener), Trice Healthcare (now PayCruit), HPC
+  Semiconductor (no domain; LinkedIn slug "nagarjun-finance").
+- One saved row was split wrongly by the saver (a "|" in the name: Lending Bee); repaired in place before the final check.
+
+Counts by check status (disc_check.py): NEW 142, POSSIBLE 10, ALREADY DELIVERED 4, IN MASTER 1, LISTED 1 (total 158).
+POSSIBLE matches are all name collisions with different companies except Forge (Forge Global) and Xpansiv (parent), to review.
+Counts by funding_range, all rows: Funding unknown 110; $250M+ 2; $100M-$250M 8; $50M-$100M 17; $25M-$50M 11;
+$10M-$25M 3; $5M-$10M 2; $1M-$5M 4; Under $1M 0.
+Counts by funding_range, NEW rows: Funding unknown 103; $250M+ 1; $100M-$250M 7; $50M-$100M 11; $25M-$50M 11;
+$10M-$25M 2; $5M-$10M 2; $1M-$5M 4.
