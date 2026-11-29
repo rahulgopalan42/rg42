@@ -1,0 +1,21 @@
+h07_queue - batch 3 queue researcher (completeness-audit misses), 29 Nov 2026
+INPUT: v2/batches/b03/in_h07.jsonl, 50 lines (7 Ecuador Supercias ranking 2025; 3 Family Capital 750 2019; 36 Fortune Italia F100/2023 regional top-5; 1 Forbes ME Arab family businesses 2024; 3 Forbes Africa 2024).
+check.py run on every input name, on names without legal suffix / short forms, and on every MAIN/WATCH name with its website. All NEW except: Fattal (LISTED? = Israeli Fattal Holdings hotels, a different company; Lebanese Fattal Group kept); "Arena" and "Zeta" short forms hit unrelated master entries (AI firm, neobank); Gruppo VéGé (buying group Gruppo Arena belongs to) and Mansour Group are IN MASTER.
+WebSearch: 0 used. Sources: company sites (WebFetch, or curl text extraction where WebFetch returned empty/503), Companies House, Forbes ME/Africa list pages, sesa.it.
+
+RESEARCHED - MAIN (25): Liris S.A., Industrias Ales, Ciudad del Auto (CIAUTO), Avitalsa, Agzulasa (Ecuasabor), Gruppo Unicomm, Sogegross, Friul Intagli, Acciaierie Valbruna, Megamark, Computer Gross (100% Sesa S.p.A., listed parent; own brand), Casillo Group (from Casillo Commodities Italia; Molino Casillo folded in), AGN Energia, Europam (in negotiated crisis procedure, Tribunale di Genova - see distress), Maxi Di, DR Automobiles (input "DR Italia"; entity link to verify, conf low), Dimar, Comarco, Apulia Distribuzione, Interglobo, RemaTarlazzi (Gruppo Comet), Gruppo Gabrielli (Magazzini Gabrielli), IVI Petrolifera, Gruppo Arena (Fratelli Arena; EUR 1.5bn 2025 revenue on own site), Fattal Group (Route C: 3,000+ staff, 15 countries, Forbes ME).
+Routes: all Route A on the input revenue except Fattal (C). Italian figures are 2022 "value of production" from Fortune F100 (an image-only page; figures as given by the audit) - older than ideal, flagged. Ecuador figures are 2025 Supercias revenue.
+Almost all fit low: domestic grocers, regional fuel and B2B distributors. Best-fit: Interglobo (offices in 15 countries incl. many GP markets), Acciaierie Valbruna, Fattal Group, Casillo Group.
+signals_checked "no" where no news page could be opened: Agzulasa, Megamark, Avitalsa, Maxi Di, Dimar, Comarco, Computer Gross (403), IVI Petrolifera, Fattal Group.
+
+WATCH (2): Conoil Producing (Adenuga, six Niger Delta blocks; only Forbes Africa page; own site unreachable), Fireblade Aviation (Oppenheimer charter operator; only Forbes Africa).
+
+DUPS (6): Galapesca (private-label tuna plant of StarKist/Dongwon); Grandi Magazzini Fioroni (appears to be GMF Srl, a Unicomm company - acronym to confirm); Nortia Business Corporation (Lao/Hernandez holding; Cirsa is listed - identification inferred from 16,000 staff and family name, verify); Windward Prospects Ltd (holding, In Administration per Companies House); Molino Casillo (part of Casillo Group); Man Capital (Mansour family PE arm; Mansour Group IN MASTER).
+
+NOT RESEARCHED (17) - no page about the right company could be opened:
+- Expocampo-Fruit (Ecuador): no site found (expocampofruit.com / expocampo.com.ec do not resolve; expocampo.com parked).
+- Multicedi, Farvima Medicinali, Energas, Mucci Carburanti: sites returned 503/blocked or "under maintenance" (multicedi.com, farvima.it, energas.it, muccicarburanti.it).
+- Di Properzio Commerciale, Fratelli Ibba, Gestioni Innovative Italia, Alessandro Patanè (EUR 11.48bn - largest on the list, worth a follow-up), Servizi in Rete 2001, T.C.A.: no domain found (guessed domains do not resolve, ibba.it under construction, tca.it redirects to an unrelated firm).
+- V.I.M., MA, GDA, Zeta System, A.Z., I.S.A.: guessed domains belong to companies that do not match the ranking region (vimspa.it = pharma wholesaler in Umbria, not Basilicata; maspa.it = Cagliari real estate; zetasystem.it = Milan IT firm; azspa.it = Thiene grinding machines; gdaspa.it empty; isaspa.it = "Gruppo Isa" with no description, could not confirm Sardinia). Not written, to avoid attaching the ranking figure to the wrong company.
+Fortune Italia F100 tables are images; the page text confirms only the scope (Italian-controlled private firms with 2022 revenue >= EUR 50m, excluding foreign-controlled, co-operatives, consortia and state-owned).
+Other: Wikipedia not used (rate limit); fattal.com, conoilproducing.com, mancapital.com reset by the proxy / 503.

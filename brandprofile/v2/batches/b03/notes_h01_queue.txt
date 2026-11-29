@@ -1,0 +1,36 @@
+h01_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_h01.jsonl, 70 companies from the Hurun Global Unicorn Index 2026 / Wikipedia unicorn list.
+Method: check.py run on every name with and without Chinese form, then on names with websites, English forms, aliases and parents.
+Pages: company websites only (Wikipedia API rate-limited; WebSearch limit 0; WebFetch domain safety check rate-limited,
+so most pages were read with curl text extraction, nothing saved to disk). Hurun ranking page returned no table.
+
+RESULT: MAIN 39, WATCH 4, DUPS 5, not researched 22.
+
+MAIN (39): Modernizing Medicine, Temporal, Pennylane, Retool, Chint Anneng, Story Protocol, Movement Labs, PingCAP,
+New Ruipeng Pet, Yuanxin Technology, DNE Group, Banma, Duoyi Network, ZTO Freight, Irootech, Shuhai Supply Chain, Vastai,
+Geehy/Apexmic, Meike Solar, ISN Software, Valo Health, Xaira, Cloudinary, CompanyCam, Parallel Web Systems, 21.co (21shares),
+Workrise (RigUp), Genesis MedTech, Goertek Microelectronics, Luxshare Tech, Chang Guang Satellite, Soul, Univista, Huice,
+Boke City, Abogen, Sinoma Lithium Battery Separator, Beneunder, Zhongguancun Kejin.
+Most qualify on the Hurun valuation (input figure); stronger own-page evidence for Temporal (USD 12.55bn Series E Sep 2026,
+Crystal Palace front-of-shirt sponsor), ModMed (Clearlake, USD 5.3bn), Pennylane (EUR 359M equity), ZTO Freight (USD 400M+ equity),
+21.co (USD 5bn+ AUM), Goertek Micro (CNY 4.5bn revenue). Workrise valuation is from 2021 (old). Chint Anneng: sister brand
+Chint New Energy is on the master - user may treat as same group.
+Best F1 fits: Temporal, Cloudinary, ISN Software, Banma, Goertek Microelectronics, Beneunder, Retool.
+
+WATCH (4): Labs Companies (USD 12.5bn valuation is company-stated only, USD 66.5M raised), Exohood Labs (no funding, valuation or
+revenue on its site), Divvy Homes (site now a resident portal (c) BSFR Management; probably acquired), Beijing Electronics IC
+manufacturing / 北电集成 (no own site found; part of state-owned Beijing Electronics Holding, which itself - CNY 245bn revenue - is a lead).
+
+DUPS (5): Dremio (now part of SAP); Worldcoin (Tools for Humanity in master); Category Labs (Monad in master); Butterfly Effect /
+Manus (Manus AI in master); Peregrine.io (Peregrine Technologies in master).
+
+NOT RESEARCHED (22) - no usable page opened:
+Project Prometheus (no website found); Infinite Reality (infinitereality.com has no content; no page links it to Napster);
+Astromech (astromech.ai empty); Mozido (mozido.com empty; 2014 valuation); HyalRoute (hyalroute.com is a hosting default page:
+possibly defunct); Junlebao (www.junlebao.com does not resolve / not allowed in session network - needs allow-listing);
+Beneunder Chinese site and FTWafer (ftwafer.com) behind bot checks (Beneunder researched from intl store only);
+AST 超硅, Yongxiang 永祥 (Tongwei subsidiary; tongwei.com no mention), Helixon 华深智药, CRRC Times Semiconductor, Zhijing 致景科技,
+Ping An Smart City, Shougang Zhixin, Rongtong High Tech, Toodudu, Deer 德尔科技, RSMC 荣芯, Xinxin Hangtu, CFEC 聚变能源,
+Qianxun SI (qxwz.com renders only a title), Gold Stone 金石能源 - domains not found or empty.
+Gaps: listing status of Chinese joint-stock companies (Yuanxin, Soul, Chang Guang, Goertek Micro, Beneunder) not confirmed against
+exchange pages; most Chinese records lack revenue and shareholders; signals_checked "no" on 17 MAIN records.
