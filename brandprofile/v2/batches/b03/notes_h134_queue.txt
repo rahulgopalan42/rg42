@@ -1,0 +1,42 @@
+h134_queue - queue researcher, 29 Nov 2026. INPUT in_h134.jsonl: 60 lines, all handled.
+
+RESULT: MAIN 14, WATCH 10, DUPS 36. All lines parse as JSON; no name twice.
+check.py run on every name with website, without, short/legal-suffix-free and English/trading names (Weibo, Bitauto, Yiche,
+Du Xiaoman, AutoNavi, Amap, TAL, Youdao, Jangho, Hollysys, Genki Forest, Ziroom, Tongcheng Travel, Sunshine Insurance, Zeplin,
+Teksan, Transay, Çelikler, Akkim, Nurol, NAHCO, Namport, Namcor, etc.).
+
+MAIN 14
+- Route A funding: Du Xiaoman Financial (USD 840M primary equity, 2018 spin-off round led by TPG/Carlyle; secondary not counted).
+- Route A transaction: AutoNavi/Amap (Alibaba acquisition 2014, reported USD 1.5bn); Yiche/Bitauto (USD 1.1bn take-private by a
+  Tencent-led consortium, Nov 2020; delisted from NYSE).
+- Route A revenue: Yanwen Logistics (RMB 6.687bn 2025 from its HKEX application as reported; IPO pending - if listed by now move to
+  DUPS); Hongkang Life (Beijing Top 100 rank 61; shareholder pledges/frozen equity and tight liquidity noted in distress);
+  Nurol Makina, Zeros Energy, vdf filo (Fortune Türkiye 500 lead figures, not re-opened: ranking page shows ranks 1-10 only);
+  Hubei Gongxiao Yuncang, Guangdong Yijiayi, Jiangsu Hongxin (CCFA 2026 Supermarket Top 100, page opened); Unissul Supermercados
+  (BRL 1.4bn, Diário do Comércio page opened).
+- Route A state backing: Namport (also sponsors Namibia Football Association NAD 10.5M), NAMCOR.
+
+WATCH 10 (no page / unverified)
+- Beijing Top 100 names with no company page that opened: Hanlinhui (site 503), Kaiyu Shuke, Shunfeng Media, Tianyin Information
+  Services (telling.com.cn 503; likely entity of a listed parent), Xinfangsheng (xfs.com 403). Ranking and threshold (RMB 5.547bn)
+  confirmed on cnpp.cn and news.bjd.com.cn; ownership and listing not.
+- İstanbul Halk Ekmek (host did not resolve; ibb.istanbul 404), Saytek Medikal (site 500 twice), SAFE Saudi (safe.sa looks like a
+  template site), National Seeds Corporation (503), National Bank of Belize (host did not resolve).
+
+DUPS 36
+- Duplicates: CMS Jant (IN MASTER); Hollysys/和利时 (IN MASTER); Zeplin, Demirer Kablo, Evolog, BTA, Kula Yağ, Teksan, DoCotton,
+  Akkim Yapı (alias on delivered Akkim), Transay, Ziroom, Genki Forest/元气森林 (b01) (ALREADY DELIVERED); Çelikler Orhaneli
+  Tunçbilek (power entity of delivered Çelikler Holding).
+- Listed: TAL Education (NYSE: TAL), NetEase Youdao (NYSE: DAO), Jangho Group (SSE 601886), NAHCO PLC (Nigeria).
+- Not a separate company: Weibo operating company 微梦创科; Tencent Beijing HQ; Sunshine P&C (Sunshine Insurance brand);
+  Tongcheng Huading travel agency (Tongcheng/LY.com brand; identified from the name only).
+- Not a commercial prospect: NBC Namibia, NAMP Egypt, NSPO Egypt, NCRTC, NCSIST, CNEL EP, NFDC, NHIDCL, NICSI, NIDCO, ENAMI EP,
+  National Nile Co, NRIC Bulgaria, National Roads Company of Israel (state agencies, regulated utilities or public-service bodies).
+
+NO PAGE / REFUSED: hanlinhui.com 503, telling.com.cn 503, xfs.com 403, maigoo.com 403, hongkang-life.com 401/empty, sinosig.com 405,
+ir.weibo.com 503, weibo.com visitor gate, baike.baidu.com empty, duxiaoman.com logo only, halkekmek.istanbul no DNS,
+gd1jia1.com and nbbltd.com did not resolve (may need network allow-listing), saytek.com.tr 500, unissul.com.br 503,
+indiaseeds.com 503. Several en.wikipedia titles 404 (Du Xiaoman, Bitauto).
+WebSearch used 5 of 6 (Weibo operator, Bitauto take-private, Du Xiaoman round, Yanwen IPO/revenue, Hongkang Life).
+signals_checked yes on 6 MAIN records (AutoNavi, Yanwen, Nurol Makina, Zeros, Namport, NAMCOR); no on the rest (news pages would
+not open).
