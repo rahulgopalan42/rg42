@@ -293,3 +293,15 @@ finished: r41_queue (25 main, 11 watch, 31 dups; 13 no page)
 finished: d05_dedupe_within_c (410 pairs: 59 same, 15 parent, 6 subsidiary, 328 different, 2 unsure)
 finished: r42_queue (19 main, 5 watch, 44 dups; 12 no page). All research launched before the cut-off is finished; z02_final_checks still running
 finished: z02_final_checks (21 facts: keep 11, remove 8, unconfirmed 2). Applied: KME, GMD, Posco Eco & Challenge (K-OTC), DL Construction removed; notes added for Kick, Novaventa, Ssangyong E&C; decisions kept as final_checks_z02.jsonl
+
+## 29 Nov 2026, 15:58 UTC: funding-based discovery from public lists (the user found Atera missing)
+Cause recorded: the sector tasks (t01, t38 and others) were told to leave venture start-ups to the Crunchbase stream; the Crunchbase
+allowance is exhausted (500,000 of 500,000 data tokens, resets 1 Dec 00:00 UTC), so companies that qualify only on funding raised
+and are valued under USD 1B (on no unicorn list) were never looked for. Clay's search has no funding filter.
+launched: x09_audit_funding_us, x10_audit_funding_europe_israel, x11_audit_funding_asia, x12_audit_funding_row (4 background agents)
+When they finish: note each source's miss rate here; queue the names in their disc_ files (tools/auditq.py reads disc_x0*: widen the
+glob to disc_x*), research them in h files (h11 holds Atera and goes first), then duplicate review of new pairs, rebuild the lead
+file (research-only, plain, tier-sorted, Summary tab), send the .xls and refresh the list page. Tell the user how many were added.
+Backlog on this date: 2,358 names in queued r and g files and about 6,180 more on the register with a qualifying figure, none
+researched yet; about 30% of researched names have qualified (last ten r, g and e files: 29%, 30%, 31%).
+
