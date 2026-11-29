@@ -1,0 +1,80 @@
+Clay discovery stream, batch 3, KEY clay_j05c_scale_canada_latam (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue (its NOTES read first). Base query Q1 of j05 unchanged:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name in (<part>) and is_headquarters = true)
+Tools: mcp__Clay__search-companies and load-more-search-results only. No enrichment, no render, no WebSearch, no git.
+OUT: v2/discovery/clay/clay_j05c_scale_canada_latam.jsonl, 154 rows, 153 distinct names (Volcan Compania Minera is two Clay
+entities, one prospect). Helper: v2/batches/b03/scratch_cla/save_j05c.py. Pages read: 10 (the cap).
+
+Part : pages read : rows saved : more remained?
+Mexico                                                    : 1 (p0)          : 6  : NO - complete
+Canada                                                    : 1 (p0)          : 4  : NO - complete
+Brazil (all industries, one query paged)                  : 4 (p0-p3)       : 80 : YES - UNFINISHED (hasMore true after p3)
+Colombia, Chile, Peru, Argentina, Ecuador                 : 3 (p0-p2)       : 52 : NO - complete
+Central America (Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama, Belize) + Caribbean (Dominican Republic,
+  Puerto Rico, Jamaica, Trinidad and Tobago, Cuba, Haiti, Bahamas, Barbados) + Uruguay, Paraguay, Bolivia, Venezuela,
+  Guyana, Suriname                                        : 1 (p0)          : 12 : NO - complete
+Mexico check: Clay accepts "Mexico" as country_name and returns 6 rows. Mexico gave no row in j05 because the LATAM region
+query was stopped after 2 pages, not because of the spelling. Canada likewise is small under Q1 (4 rows, 2 of them already in j05).
+Brazil was paged as one query, not split by industry: paging one query gives the same rows without overlap, and each part
+had to fit the 10-page cap. Clay returns rows roughly by bracket and employee size, so the unread Brazil pages hold more
+1,001-5,000 companies of the same kind (food, IT services, industrial services, credit, telecom ISPs).
+
+Left for a follow-up run:
+- Brazil p4 onward under Q1 (hasMore true). To finish it, either keep paging the same query (taskId chain lost at session
+  end, so re-run Q1 for Brazil and skip the first 80 rows) or split Brazil by industry: Food and Beverage Services /
+  Manufacturing; IT Services and IT Consulting / Information Technology and Services / Technology, Information and Internet;
+  Financial Services / Banking / Insurance; Telecommunications; Industrial Machinery Mfg / Mining / Construction / Civil
+  Engineering; Hospitals and Health Care / Pharmaceutical Mfg; Retail / Hospitality / everything else.
+- Not run: the same countries with estimated_employee_count 1,000-1,999; the size bands 5,001-10,000 and 10,001+ alone
+  without the revenue condition (the j05g/j05h test) for Latin America.
+
+Counts by check status (disc_check.py, 154 rows): NEW 103, ALREADY DELIVERED 27, POSSIBLE 20, IN MASTER 3, F1 PARTNER 1.
+By part: Mexico NEW 2 / MASTER 2 / DELIVERED 2; Canada NEW 4; Brazil p0 NEW 11 / POSSIBLE 5 / DELIVERED 3 / F1 1;
+Brazil p1 NEW 13 / DELIVERED 4 / POSSIBLE 3; Brazil p2 NEW 17 / POSSIBLE 2 / DELIVERED 1; Brazil p3 NEW 17 / DELIVERED 2 /
+POSSIBLE 1; Andean+Southern Cone p0 NEW 12 / DELIVERED 4 / POSSIBLE 3 / MASTER 1; p1 NEW 14 / DELIVERED 6; p2 NEW 8 /
+DELIVERED 4; Central America-Caribbean NEW 5 / POSSIBLE 6 / DELIVERED 1.
+New to the Clay stream (not in j05 or j05b OUT): 112 names, 77 of them NEW.
+Counts by funding_range, all rows: Funding unknown 140; $100M-$250M 8; $250M+ 1; $50M-$100M 1; $25M-$50M 1; $10M-$25M 1;
+  $5M-$10M 1; $1M-$5M 1.
+Counts by funding_range, NEW rows: Funding unknown 95; $100M-$250M 4 (MBRF, Contabilizei, Grupo Yamaha Brasil, PRODUBANCO -
+  all already in j05); $25M-$50M 1 (Dominion Lending Centres); $10M-$25M 1 (La Serenisima); $5M-$10M 1 (Banco Solidario);
+  $1M-$5M 1 (Zup Innovation).
+Clay $100M+ rows already delivered in b03: Kapital Grupo Financiero, Loft, V.tal, PalmPay; Telconet ($50M-$100M) also delivered.
+
+Check-status cautions (a Clay row is a lead, not a fact):
+- Meta (now Insi, insi.com) is F1 PARTNER by name collision with Meta Platforms: different company, treat as NEW (as in j05).
+- Claro Ecuador / Guatemala / RD / Nicaragua / Puerto Rico are POSSIBLE against Claro (F1 partner, Alpine); all are America
+  Movil subsidiaries (row text: Claro Guatemala "subsidiaria de ... America Movil ... NYSE: AMX") - leave out as one
+  F1-linked brand unless the user rules otherwise. Nextel Brasil is now Claro nxt (row text): same group.
+- Monster (Puerto Rico row, monster.com jobs) is POSSIBLE against Monster Energy: different company. Clay places the job board
+  in Puerto Rico; its HQ is not confirmed by the row.
+- Vero (verointernet.com.br) = "Vero Internet" delivered in b03: duplicate. Caramuru Alimentos S.A., Faber-Castell Brasil,
+  Scania Latin America, Grant Thornton Brasil: same companies as master entries (or regional units of them) - duplicates.
+  Gloria (Peru) vs Gloria Jean's, Alfa (J.Safra) vs Alfahim, Nadir vs Nadir Metal Rafineri, Personal vs Persona, Alex
+  (Paraguay) vs Alexander McQueen, CAST vs CAST AI, Rede vs Reden Solar, Bridgestone do Brasil vs Bridge, Flora (Brazil) vs
+  Flora Food Group: name collisions, different companies; but Bridgestone do Brasil is a unit of listed Bridgestone.
+- Rows that say the parent is listed or the row is a unit of a listed group (rule 7; likely out): Edenred Brasil (row: "listada
+  na Euronext Paris"), Lundin Mining Chile (row: TSX LUN, Nasdaq Stockholm), Credicorp Capital (Credicorp Ltd, BAP), Elevadores
+  Otis (Otis), ScotiaGBS Colombia (Scotiabank - shared-services centre), ArcelorMittal Acos Planos (ArcelorMittal), VTR
+  (Liberty Latin America), Tigo Guatemala / Paraguay / Bolivia (Millicom), Telecom Personal Argentina and Personal (Telecom
+  Argentina S.A.), Midea Carrier Brasil (JV of Midea and Carrier), Minera Panama (First Quantum Minerals), Minera Centinela
+  (Antofagasta Minerals), Usiminas Mecanica (Usiminas), Salcomp (row names no owner; HQ Salo, Finland; confirm owner), LWSA (row does not state listing; confirm on a page), Positivo S+ (row names no parent; confirm owner), Banco Popular and
+  Banco AV Villas (rows name no parent; confirm group and listing), Wickbold (Grupo Bimbo), Ajinomoto do Brasil, Hyundai Motor Brasil, Toyota
+  Argentina, Grupo Yamaha Brasil, STIHL Brasil, Atento Argentina / Colombia (Atento).
+- Private parents named in rows: AFP Cuprum (Principal - row says "Miembros de Principal"), Financiera Confianza (Fundacion
+  Microfinanzas BBVA), MAG Seguros (Grupo Mongeral Aegon), Alfa (grupo J.Safra), Coca-Cola Refrescos Bandeirantes (Grupo Jose
+  Alves), Esmaltec (Grupo Edson Queiroz), Rodobens (Empresas Rodobens), Intervalor (grupo Clash), DM (private equity Vinci
+  Partners), Grupo Petersen (Eskenazi family), Bitel (Viettel Group, Vietnam state), STRACON (STRACON Group), Procisa do Brasil
+  ("multinacional mexicana"), V.tal (BTG Pactual funds, GIC, CPP Investments).
+- Odd rows: Zup Innovation has Clay country "Bosnia and Herzegovina" but zup.com.br and came back under the Brazil HQ filter;
+  PalmPay (Nigeria) came back under the Central America/Caribbean filter - Clay location data differ from the country field.
+  Contabilizei domain is a careers site (inhire.com.br); PROTECCION S.A. domain is linktr.ee; WOM Colombia now "Partners
+  Telecom Colombia" (movilpt.co). Sigdo Koppers SKIC: row names no parent; confirm its owner and whether that owner's shares trade. Caja Los Andes is a non-profit "caja de compensacion" (row: created 1953 with Camara Chilena de la
+  Construccion) - check eligibility. Viacredi is a credit co-operative (eligible type).
+- Clay revenue brackets are low against figures in the rows (the point of this route): Grupo Aco Cearense states revenue of
+  more than BRL 6bn in 2023 against Clay "25M-75M"; MAG Seguros states insured capital over BRL 979bn; Salcomp states FY2019
+  revenue of 601 million (currency not given) with ~12,000 staff; DESKTOP states 1 million customers and 4,500 staff;
+  U&M states ~800 machines and ~300 Mt moved in 2024.
