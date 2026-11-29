@@ -1,0 +1,59 @@
+Clay discovery stream, batch 3, KEY clay_j01d_backed_canada_latam (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j01 (Canada and Latin America parts it left unfinished).
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch.
+Every query: company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 150,
+HQ filter locations.any(country_name ... and is_headquarters = true). No revenue bracket used.
+OUT: v2/discovery/clay/clay_j01d_backed_canada_latam.jsonl (186 rows, appended after every page). Pages read: 10 (the cap).
+Rows are deduplicated inside this file by LinkedIn URL only (one Sylvamo Brasil duplicate profile dropped); 27 rows repeat rows
+already in clay_j01_backed_americas.jsonl and are left for the downstream filter.
+
+Query : pages read : rows saved : more remained?
+1. Brazil HQ, desc contains ("investidores","rodada","aporte","backed","investors","funded","raised") : 4 (p0-p3) : 79 : YES - UNFINISHED
+2. Mexico+Colombia+Chile+Argentina+Peru HQ, desc contains ("inversores","inversionistas","financiación","ronda","backed",
+   "investors","funded","raised") : 3 (p0-p2) : 60 : YES - UNFINISHED
+3. Canada HQ, company_size in (1,001-5,000; 5,001-10,000; 10,001+), desc contains ("backed","investors","funded","raised") : 3 : 47 :
+   no, complete (hasMore false after 47 results)
+
+Left for a follow-up run (exactly):
+- Query 1 (Brazil) pages 4+. Split by company_size: run 1,001+ first, then 501-1,000, then 201-500 / 51-200 (emp>=150).
+- Query 2 (MX/CO/CL/AR/PE) pages 3+. Split by country (Mexico, Colombia, Chile, Argentina, Peru separately), then by size.
+- Canada, single tokens, company_size 501-1,000 and 201-500 (and 51-200 rows with emp>=150): not started.
+- "contains" is whole-token matching: "financiación" matched in Spanish, but the plural/verb forms ("financiamiento", "levantamos",
+  "levantado", "respaldado", "respaldo", "captó", "Série", "Serie") were NOT in the token lists and are worth a separate pass. Many
+  hits came from "investidores"/"inversionistas" used in generic phrases ("clientes e investidores"), so the Latin American queries
+  return mostly large banks, brokers, insurers and conglomerates rather than venture companies.
+
+Counts by funding_range, all rows: Funding unknown 160; $250M+ 3; $100M-$250M 10; $50M-$100M 4; $25M-$50M 3; $10M-$25M 4;
+$1M-$5M 1; Under $1M 1.
+Counts by funding_range, NEW rows: Funding unknown 126; $250M+ 1; $100M-$250M 3; $50M-$100M 1; $25M-$50M 2; $10M-$25M 3;
+$1M-$5M 1; Under $1M 1.
+Countries: Brazil 79, Canada 47, Peru 18, Colombia 16, Chile 10, Argentina 9, Mexico 7.
+Counts by check status (disc_check.py): NEW 138, ALREADY DELIVERED 19, IN MASTER 16, POSSIBLE 12, LISTED 1 (total 186).
+POSSIBLE rows that look like different companies (my reading, for the reviewers): Trench Rossi Watanabe (vs Trench Group), Ultra
+(Ultrapar group, vs Ultra Electronics; but Ultragaz is on the master), Avenue (vs Avenue One), Open Co (vs OpenAI / Open Cosmos),
+Habi (vs HABIB), Multiva (vs Multivac), Noble Corporation Canada (vs Noble Foods), Matrix Energia (vs Matrix, Alpine partner).
+POSSIBLE rows that look like the same group: Votorantim Cimentos North America (Votorantim Cimentos on master), SAMSIC Assistance
+Canada (Samsic on master), Desjardins Financial Security Investments (Desjardins Group on master), Alianza Fiduciaria (check).
+
+Data notes for the queue researchers (description text = company's own words, to be confirmed on an independent page):
+- Funding stated in descriptions: CloudWalk (raised > $365M; $562M annualised revenue 2024; IN MASTER), Ualá (Series E USD 366M,
+  valuation USD 2.816bn; IN MASTER), Xepelin (+USD 445M incl. debt, equity round USD 111M; IN MASTER), Banco Plata ($5bn valuation;
+  delivered), RecargaPay (> US$120M), EmCasa (R$ 158M raised), Cortex (Lightrock, Riverwood, SoftBank), Clara (Coatue, DST, ICONIQ,
+  General Catalyst; IN MASTER), Loft (a16z, Thrive; delivered), Open Co (Clay $100M-$250M), Nelogica (Clay $100M-$250M),
+  Movile (Prosus-backed; now part of iFood), iugu (Goldman Sachs investor).
+- Scale stated: Vinci Compass (US$69.8bn AUM; Vinci Partners is NASDAQ-listed: check), MCAP (> $155bn AUM), Cocos (> US$2bn AUM),
+  Olymel ($4.5bn revenue; delivered), Grupo Multilaser (R$ 6.4bn revenue 2021), Atlantica Hotels (186 hotels), Talma (11,700 staff),
+  GHL Hoteles (57 hotels), Macdonald Realty (sales volume > $8B, not revenue), Mineração Morro do Ipê (Mubadala + Trafigura).
+- Listed companies or units of listed/state groups that Clay marks Privately Held (from the descriptions; to confirm): Itaú Unibanco /
+  Itaú BBA, XP Inc. / XP Asset / Rico, Banco Bmg, Banco Mercantil (check), IRB(Re), Lavoro Agro, Genomma Lab (BMV, says so), SNDL
+  (Nasdaq, says so), bvc and Bolsa de Valores de Lima (exchanges), Central Puerto, Ultra (Ultrapar), Credicorp Capital (Credicorp),
+  Derco (Inchcape), Toro (Santander), Banco Santander Colombia, BTG Pactual Chile / Enforce (BTG Pactual), Banchile (Banco de Chile),
+  Fiduciaria de Occidente (Grupo Aval), Davivienda Corredores, Scotia Wealth Management, National Bank Capital Markets, CIBC Mellon,
+  TELUS Agriculture, Kinross Tasiast, Sylvamo Brasil, WestRock Brasil, Grupo Volvo Brasil, Grupo Big (Carrefour Brasil), Nutron (Cargill,
+  private), Enel Peru (Actis), Equión (Ecopetrol/Repsol JV), China Gezhouba Peru (state-owned CEEC), Atrium Innovations (Nestlé),
+  CPFL Soluções (CPFL), Kinea (Itaú), SII Group Chile, KPMG Chile, Sancho BBDO (Omnicom).
+- Not operating brands / not eligible types: FIEMG, Fiesp, SESI, ANDI, Cámara Chilena de la Construcción (industry bodies), Hospitais
+  Proadi-SUS (programme), PSP Investments, Ontario Teachers' (pension funds), Hospital Clínico U. de Chile, Ambulance NB (public),
+  Mis Propias Finanzas (Clay row looks wrong: 11-50 staff vs 1,245 / 200M-500M), media titles (Diario Gestión, SE Semana Económica,
+  Diario Financiero, Perú-Retail).
+- Duplicate profiles: Avison Young / Avison Young | Canada; Sylvamo Brasil (two Clay entities, one saved).

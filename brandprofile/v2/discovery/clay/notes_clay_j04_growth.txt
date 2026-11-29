@@ -1,0 +1,71 @@
+Clay discovery stream, batch 3, KEY clay_j04_growth (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Task: fast-growing private companies of real size, all regions. Tools: mcp__Clay__search-companies only (load-more not needed:
+each part was read to p0 and the 10-page cap was spent across parts). No enrichment, no render, no WebSearch, no git.
+Every query: company_type in ("Privately Held","Partnership","Self Owned"); NO revenue bracket; HQ filter
+locations.any(<region or countries> and is_headquarters = true). Clay gives no total result count.
+OUT: v2/discovery/clay/clay_j04_growth.jsonl - 180 rows (175 distinct names; 5 names came back in two parts and are kept twice:
+Jobstreet Indonesia, Google DeepMind, Qiddiya, QuintoAndar, BYD Brasil). Pages read: 10 (the cap). Scratch helper:
+v2/batches/b03/scratch_cla/save_j04.py.
+
+Refinement made after page 1: the first query (Q2, APAC) returned LinkedIn job-board pages whose company_size is "1"/"2-10"/"11-50"
+while estimated_employee_count is 2,000-5,500 (Clay counts followers/listed members). From page 2 on, company_size was added
+(Q2b: 501-1,000 and up; Q1b: 201-500 / 501-1,000, plus 1,001-5,000 for the gap-region and LATAM parts) to keep real companies.
+
+Query : pages read : rows saved : more remained?
+Q2  emp>=1000 & employee_growth_24mo>=1.4 | HQ region APAC                        : 1 (p0) : 20 : YES - UNFINISHED
+Q2b same + company_size>=501 | HQ region EMEA                                       : 1 (p0) : 20 : YES - UNFINISHED
+Q2b same | HQ region NAM                                                            : 1 (p0) : 20 : YES - UNFINISHED
+Q2b same | HQ region LATAM                                                          : 1 (p0) : 20 : YES - UNFINISHED
+Q1b emp>=300 & employee_growth_12mo>=1.25 & size 201-1,000 | HQ region APAC         : 1 (p0) : 20 : YES - UNFINISHED
+Q1b same | HQ Japan, South Korea, China, Taiwan, Hong Kong                          : 1 (p0) : 20 : YES - UNFINISHED
+Q1b same, size 201-5,000 | HQ UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Turkey, Egypt, Nigeria, Kenya, South Africa,
+    Morocco, Israel                                                                 : 1 (p0) : 20 : YES - UNFINISHED
+Q1b same, size 201-1,000 | HQ EMEA minus the countries above (= Europe in practice) : 1 (p0) : 20 : YES - UNFINISHED
+Q1b same, size 201-5,000 | HQ region LATAM                                          : 1 (p0) : 20 : YES - UNFINISHED
+Results come back roughly by Clay revenue bracket / size, so p0 holds the largest companies of each part; the large-company
+parts (Q2b, NAM especially) are dominated by names already on the master (NAM Q2b: 14 of 20 IN MASTER).
+
+Left for a follow-up run (nothing below started unless noted):
+- Q1b (emp>=300, growth12>=1.25) for NAM: NOT RUN. Split United States by company_size 201-500 / 501-1,000 / 1,001-5,000 and
+  by state or industry; Canada separately.
+- Every part above: pages p1+. APAC split by country (India first - it fills APAC p0 - then Indonesia, Vietnam, Philippines,
+  Thailand, Malaysia, Singapore, Australia); Japan / Korea / China separately each; Europe by country (UK, Germany, France,
+  Spain, Italy, Nordics, Benelux, Poland, Switzerland).
+- Q1b size 1,001-5,000 for APAC, East Asia and Europe: NOT RUN (only size 201-1,000 run there).
+- Q2b (emp>=1000, growth24>=1.4) for East Asia, Middle East / Africa and South-East Asia as separate country lists: NOT RUN
+  (APAC Q2 p0 was all India/Indonesia/Singapore/Australia/Philippines; EMEA Q2b p0 was mostly Gulf and Western Europe).
+- Africa returned almost nothing (Egypt 2 rows; no Nigeria, Kenya, South Africa or Morocco row in p0): run Africa on its own.
+
+Counts by check status (disc_check.py, 180 rows): NEW 89, IN MASTER 36, ALREADY DELIVERED 22, POSSIBLE 21, F1 PARTNER 10, LISTED 2.
+By part: Q2 APAC NEW 10 / DELIVERED 3 / MASTER 3 / POSSIBLE 3 / F1 1; Q2b EMEA NEW 3 / POSSIBLE 5 / MASTER 5 / DELIVERED 4 / F1 3;
+Q2b NAM NEW 4 / MASTER 14 / POSSIBLE 1 / F1 1; Q2b LATAM NEW 10 / MASTER 5 / DELIVERED 2 / POSSIBLE 2 / F1 1;
+Q1b APAC NEW 14 / DELIVERED 3 / POSSIBLE 2 / LISTED 1; Q1b East Asia NEW 13 / DELIVERED 5 / MASTER 1 / LISTED 1;
+Q1b Gulf-Turkey-Israel-Africa NEW 8 / DELIVERED 4 / MASTER 3 / POSSIBLE 3 / F1 2; Q1b Europe NEW 12 / MASTER 3 / POSSIBLE 3 /
+DELIVERED 1 / F1 1; Q1b LATAM NEW 15 / MASTER 2 / POSSIBLE 2 / F1 1.
+Counts by funding_range, all rows: Funding unknown 128; $250M+ 30; $100M-$250M 9; $50M-$100M 2; $25M-$50M 6; $10M-$25M 4; $1M-$5M 1.
+Counts by funding_range, NEW rows: Funding unknown 73; $250M+ 5; $100M-$250M 6; $50M-$100M 1; $25M-$50M 1; $10M-$25M 2; $1M-$5M 1.
+NEW rows with $100M+ in Clay: Figma, Bending Spoons, PW (PhysicsWallah), Sociolla, Ajaib, Truemeds, LayerX, 99, SHEIN, Meesho,
+Mercado Livre Brasil (lead only; confirm).
+
+Data notes for the queue researchers (descriptions are the companies' own words; a Clay row is a lead, not a fact):
+- Not real companies of this size (job-board or channel pages with inflated estimated_employee_count; drop unless a page shows
+  otherwise): Lowongan Kerja (openkerja.id), DISNAKERJA, Freshers Jobs (domain whatsapp.com), Teachers Recruiter, Work from Home
+  Jobs (freshersindia.in), Global Freelance Recruiter, İş İlanları, Öğrenci Kariyeri, Cognifyz Technologies (size 11-50).
+- Descriptions name a parent (check whether the parent's shares trade, rule 7): Flipkart and Myntra (Walmart-owned Flipkart
+  Group), Shopee (Sea Limited, NYSE: SE), Jobstreet Indonesia (SEEK), Blinkit (Eternal), Mercado Livre Brasil / Mercado Libre,
+  Carrefour Argentina, Randstad India, Adecco Permanent Recruitment (Portugal), ACL Digital (ALTEN Group), NTT DATA Europe &
+  Latam, Nu México (Nu), 99 (DiDi Chuxing), GWM Brasil (Great Wall Motor), BYD Brasil, Geely Auto International, Amova Asset
+  Management (Sumitomo Mitsui Trust Group), Abu Dhabi Islamic Bank - Egypt, Dollarcity (works with Dollarama), Minera Las
+  Bambas (MMG / Guoxin / CITIC Metal), AXION energy (Pan American Energy), OIL (now Vistra), agap2 Italia (MoOngy Group),
+  Alfanar Engineering Services and Alfanar Projects (Alfanar Group), ALEC FITOUT and ALEC Holdings (Investment Corporation of
+  Dubai), CMC (Genertec, central SOE), CGGC Intl. (Energy China), SEVEN / Qiddiya / New Murabba / CEER / Jasara (PIF), Masdar
+  (TAQA, ADNOC, Mubadala), Google DeepMind (Google), Stefanini LATAM (Stefanini), Meritco Services (Meritco Group).
+- Clay type "Privately Held" is unreliable for listing status: Bandhan Bank and Mercado Libre are labelled Privately Held; check
+  every NEW row with listed.py / an exchange page before research.
+- POSSIBLE rows are mostly false name matches (Navi vs Navistar, link vs LinkedIn, UNICRED vs UniCredit, Salt vs Salt Security,
+  Flash vs Flashbots, Traya vs Trayal, Swiss Beauty vs SWISS, The Premier League vs Premier Inc., Elite Group Holding vs Elite
+  Robots, Tiger Analytics vs Tiger Corporation, ALEC Holdings vs Alectra); real repeats: Mistral (Mistral AI on master), CEER
+  (Ceer Motors), Alfanar Projects / Alfanar Engineering Services (Alfanar), NTT DATA, Stefanini, slice (delivered as slice small
+  finance bank), Google DeepMind and Randstad India (F1 partner parents).
+- Clay funding ranges are often wrong or missing (SpaceX "$10M-$25M", Monzo and Deel "Funding unknown"; Fuse Energy's own page
+  says USD 210m raised while Clay shows "Funding unknown").

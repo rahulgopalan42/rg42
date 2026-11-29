@@ -1,0 +1,35 @@
+h18_queue NOTES (29 Nov 2026). Input: in_h18.jsonl, 80 lines, all handled.
+Result: MAIN 20, WATCH 17, DUPS 43 (20 + 17 + 43 = 80). WebSearch used 6 of 6.
+check.py run on every name with and without website, plus suffix-free / English / parent / alias forms.
+
+MAIN (route): delfort (A revenue EUR 1.2bn), Xella (A revenue EUR 983m 2025; now Holcim, listed), deSter (C; parent gategroup delivered b02),
+OK a.m.b.a. (A revenue DKK 12.8bn, co-operative), Nadir Figueiredo (A; H.I.G.-owned; Exame figure from lead), DIHAG Holding (A, FY2021
+revenue EUR 220m, old figure), IKO Industries (C: ~35 plants in 8 countries, USD 240m Florida campus), Denave (C; UDS group),
+ARclad, MEICO, Puerto Antioquia (Puerto Bahia Colombia de Uraba), Agroavicola San Marino, Calypso del Caribe (all A on Supersociedades
+2024 data, rows checked in the Valora Analitik file), Bamesa (= Transformados Siderurgicos, A), Osona Valles Carns (A), Veinsur (A; Volvo
+Trucks dealer), Patrimar (C; not listed, IPO cancelled), CATIC Engineering and Jiangxi Water and Hydropower (A on ENR 2025 rows,
+checked in the PDF), Danubius Eromu (A on Coface CEE Top 500 row, checked in the PDF; 33 staff, owner unknown).
+
+WATCH: DOMO Chemicals (EM business sold to Lone Star / RadiciGroup; RadiciGroup is NEW and may be the better prospect), DH Pace,
+Diamonds International, Dorothy Lane Market, Detwiler's, Dua Kelinci, DSC (Daechang Seat), DemoPower Thailand, Aterpa, Cimento Itambe,
+Canvives (likely property vehicle), Vega Mayor (probably Florette Spain = Agrial, IN MASTER: confirm and drop), Sistemas Automotrices de
+Mexico (probably national entity of a US group), Doshi Group, Domino Dairy (Iran, sanctions), DongCheng Tools, Boyen Haddin.
+
+DUPS (43): already delivered / in master / F1 partner 15 (Binladin, BorsodChem, Descente, Descon, Dogus Insaat, P4/Play, Termotasajero Dos,
+Canpack Colombia, DPR Asia, Protege, Ajecolombia, GM Financial Mexico, Louis Vuitton plant, Mercedes-Benz Polska, Terminal Catalunya);
+listed 9 (HKScan/HKFoods, Elisa, Magyar Telekom, SCA, Lojas Marisa, Taurus x2, Fakeeh hospital, plus Shenyang Yuanda as the Yuanda
+China operating company); national entities / not separate 15 (Carrefour Romania, Laureate Mexico, Coeur Mexicana, Wartsila Finland,
+CEZ ESCO, Cooper-Standard Mexico, Ferrovial Energia, ABB Mexico, Nokia Colombia, Mobis Czech, Absormex CMPC, DS Automobiles IL,
+Domino's Pakistan, First Cash Mexico, DIHAG Gienanth); not a commercial prospect 2 (SL, Stockholms Stadshus); Russian 1 (Teboil, Lukoil);
+compliance 1 (China Harbour: World Bank debarment).
+Terminal Catalunya was matched to Hutchison Ports by name; hutchisonports.es does not resolve here.
+
+No page (lead figure kept, marked unverified, in WATCH unless a ranking row was confirmed): Aterpa (403), Cimento Itambe (403),
+Doshi Group (503), Domino Dairy (503), DongCheng (403), DemoPower (empty page), Sistemas Automotrices (Expansion PDF over size limit).
+Sites that failed but a ranking/registry row confirmed the figure (in MAIN, conf low): Agroavicola San Marino (503), Calypso del Caribe
+(503), CATIC (503), Jiangxi Water (host does not resolve), Danubius Eromu (host does not resolve), Osona Valles Carns (no site).
+Hosts that do not resolve in this session: www.hutchisonports.es, www.jxsdgc.com, www.danubiuseromu.hu, www.osonavallescarns.com.
+
+Open points: Brazilian Exame figures (Nadir, Patrimar, Aterpa, Itambe) not re-read on Exame (page shows top 10 only); COP conversions
+are the lead's (COP not in the brief's rate table); parents Holcim (listed), gategroup (delivered b02), H.I.G. (delivered b03) to be
+marked; Denave's parent UDS listing to confirm. News pages read for delfort, Xella, deSter, DIHAG, DOMO, IKO, ARclad, Patrimar, Dua Kelinci.

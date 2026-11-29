@@ -1,0 +1,18 @@
+h15_queue (queue mode), 29 Nov 2026. INPUT in_h15.jsonl: 80 lines, all worked.
+Result: MAIN 22, WATCH 46, DUPS 12 (every input line accounted for; names in MAIN/WATCH re-checked with check.py with website: only POSSIBLE hits are different companies - Diana Health vs Diana Holding, Betr vs Betri Trygging, HAYDON vs Haydon Cos.).
+
+MAIN (22): Nomi Health (C), ShareCRM, Percent Technology, Hyperchain, DXY, Hosjoy, Hujiang, Finture (A funding, press total >USD 100M), QuickNode (B), Con Cưng (C), G2 (A funding USD 257M, company page), Huike Group, LumApps (A funding ~USD 102M; Bridgepoint deal USD 650M), Swixx BioPharma (A revenue ~EUR 1bn, high conf), Humanity Protocol, Ankon Technologies, Makeblock/xTool, SAIC Mobility, Zihaiguo, Qiyuan Xindongli (A revenue RMB 9.5bn, profitable, CATL now largest shareholder), 1KMXC, Diana Health (A funding USD 100M from rounds).
+Most Chinese MAIN records rest on a CB Insights or Hurun valuation (ranking estimate, conf low). Hurun 2026 figures were confirmed in Hurun's own list data (HsRankDetailsList API, saved in scratch_h15/hurun.json), which also gave HQ cities; that is the lead's source, not an independent page.
+
+DUPS (12): IN MASTER - Mech-Mind, Quicktron, Shengshu (same as master names with 'Robotics'/'Technology'), LMArena (now Arena, arena.ai; master 'Arena', probable), Shenji Technology (master 'GeniTech (Shenji)', probable: NIO chip unit). ALREADY DELIVERED - Quwan (Quwan Technology), ChipON, For-U Truck (FOR-U Smart Freight), Grupo Cimed (Cimed). Not separate companies - MX Player (Amazon, India not Korea), Protect AI (Palo Alto Networks), Yokoy (Perk, an F1 partner via Audi).
+
+WATCH, reasons:
+- Failory funding lead not confirmed and no other route: Bit2Me (confirmed only EUR 30M round, revenue EUR 22M), Nayya, Brinqa, Rossum (now owned by Coupa, which is on the master), PlayVS, Augustine, ARTHEx, Venice Swap, H55, ActiveFence (now Alice; check.py says 'Alice' IN MASTER - reviewer to check if same), United Fiber, Boston Legacy FC (rights holder), Cority, Banca AideXa, Gravitee (only USD 60M Series C confirmed), Justt, Cailabs, Hilo, Congruence, TOKHIT, Betr, SNIPR Biome.
+- Windrose Technology: the USD 110M Series B was about half HSBC debt; equity found < USD 100M (possible Route B).
+- Parse Biosciences: acquired by QIAGEN 2 Dec 2025 for USD 242.5M (QIAGEN 20-F); no operating figures for Route B.
+- dMed: dmedglobal.com shows Caidya; Clinipace (on master) may be part of the same company - reviewer to decide.
+- Jimu: site frozen ~Feb 2020; Juanpi: domain does not resolve.
+no page (lead figure kept, unverified or Hurun-only): Juanpi, SkyX Solar, Infinigence AI (site 503), Shulan Healthcare (empty), Ruipai Pet Hospital, Hefu Noodles (503), Lantron Seed, Nali Technology, Keyuan, Agilink, AiEdu, INS Land, Juma Logistics, Moody, Idriverplus/Velobotics, 56PINGTAI (502), SITECH DEV, B&C Chemical, HAYDON, Lamabang (empty).
+
+Lead corrections: MX Player is Indian; Ruipai is a vet chain, not software; Lantron is agriculture; Finture's real site is not finture.com (a Polish IT firm); several Failory totals include debt or token sales.
+WebSearch used: 6 of 6 (Windrose, Finture, Cimed, Parse/QIAGEN, Qiyuan, Diana Health). Signals pages read where a news page opened; signals_checked recorded per record.
