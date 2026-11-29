@@ -1,0 +1,60 @@
+h123_queue - queue researcher, 29 Nov 2026. INPUT in_h123.jsonl: 68 lines, all worked.
+
+RESULT: MAIN 49 (all Route A), WATCH 1, DUPS 18. 49 + 1 + 18 = 68. Every line parses as JSON; no name repeats across the three files.
+
+MAIN (49):
+- SEC advisers (12): Polus Capital Management; Family Management; Mainstay Capital Management; BIP Wealth; Rehmann Wealth; MHR Fund Management;
+  ZAIS Group; Dextra Partners; Spruce House Investment Management; Hirtle, Callaghan & Co. (input name HC Capital Partners); Linscomb Wealth;
+  Lovell Minnick Partners.
+- China (20): CADA dealers Jiangsu Huahai, Beijing Huanyao, Hetong, Guangdong Qingfeng, Wuzhou, Yuanze, Sailufeng; CCFA retailers Hubei Huangshang,
+  Zhejiang Wanfeng Commercial; ACFIC manufacturers Zhejiang Yuanli, Shandong Sanxing, Sichuan Dazhou Steel, Ningxia Ninglu, Shaoxing Keqiao Hengming,
+  Yangzhou Hengrun, Meide Group, Zhejiang Hangmin, Tangshan Donghai, Dongying Aoxing; Fujian ACFIC Xiamen Xinheda.
+- Romania (4): Con-A Operations; Farmaceutica Argesfarm; Votrom; Bebe Tei (Bebetei Investments Group).
+- Serbia / BiH (5): Peštan; Forma Ideale; Fructa-Trade; Komerc-Mali; TT Kabeli.
+- Brazil (8): Grupo ABC (Super ABC); G.C.A. Distribuidora; Comercial Reis; Mix Vali; Supermercados Archer; Iquegami; Comercial Oswaldo Cruz;
+  Dália Alimentos (co-operative).
+
+WATCH (1): Cardoil Avantaj (2024 turnover RON 265m, about USD 59M, a loss, 7 staff; the lead's EUR 174.9m is its 2023 turnover).
+
+LEFT OUT (DUPS 18):
+- already delivered / on the master (3): Magnetron (b03); Türkiye Şeker Fabrikaları (= Türkşeker, b03); Adelanta Soluciones Financieras
+  (= Addi, IN MASTER: Addi's legal entity is Adelante Soluciones Financieras S.A.S. per co.addi.com; the Supersociedades row spells it ADELANTA).
+- listed (1): Lion Capital (BVB share LION, ex SIF Banat-Crișana).
+- not a separate company (8): Puma Energy Colombia (Puma Energy POSSIBLE on master); Scotia Global Business Services Colombia (Scotiabank);
+  six Deutsche Bahn subsidiaries (DB Fernverkehr, DB Regio, DB InfraGO, DB Systel, DB Engineering & Consulting, Deutsche Bahn Connect): all trade
+  under the DB brand and Deutsche Bahn is ALREADY DELIVERED (b01). A reviewer may prefer to keep DB E&C as a subsidiary marked under the open
+  question on subsidiaries of delivered parents.
+- not a commercial prospect (6): Deutsche Energy Terminal (federal LNG terminal company); DFS Deutsche Flugsicherung (air navigation service;
+  check.py's IN MASTER 'DFS Group' is the duty-free retailer, a different company); Dedicated Freight Corridor Corporation of India; Development
+  Bank of Namibia; Defence Housing Australia; İSPER (İstanbul municipality personnel company).
+
+FIGURES AND KINDS
+- SEC advisers: each Form ADV PDF (reports.adviserinfo.sec.gov) read for Item 5.F(2)(c), Item 5.A staff, client types and Schedules A/B. All twelve
+  regulatory AUM figures match the leads (USD 5.21bn to 5.32bn), just above the USD 5bn line. HC Capital Partners LLC has 0 employees and is owned by
+  Hirtle, Callaghan & Co. (CRD 105403, USD 25.4bn), recorded instead. Ownership notes: Polus is held via Mediobanca (IN MASTER) and Monte dei Paschi;
+  Linscomb Wealth became a Huntington National Bank subsidiary in Feb 2026; BIP Wealth has Constellation Wealth Capital in its chain.
+- China: CADA, CCFA, ACFIC manufacturing Top 500 and Fujian Top 100 tables re-read on cnpp.cn; every lead figure matched (units 10k CNY / yi). Kind
+  "reported" (rankings of company-submitted revenue), conf low, as earlier h1xx runs did. CCFA figures are retail sales incl. tax and franchise outlets.
+- Romania: lead EUR figures did not match the filed RON turnover on topfirme.com; recomputed at RON 4.97/EUR then EUR 1.10 (as h109). Con-A comes to
+  USD 154.7M (just over the line), Votrom 159.9M, Argesfarm 197.9M, Bebe Tei 207.5M.
+- Serbia RSD 117/EUR and BiH BAM peg 1.95583/EUR, then EUR 1.10. BiH figures are FY2023.
+- Brazil: ABRAS 2026 PDF re-read (revenue, stores, staff). Dália's ABRAS figure is its 2-store retail business only; the co-operative is larger.
+
+NEEDS A FACT CHECK
+- Polus Capital: intermediate parent Mediobanca is IN MASTER (48-tab tab). Kept and marked.
+- Zhejiang Hangmin Industrial Group: may be the parent of a listed Hangmin company; not checked. Huanyao and Huangshang are 股份有限公司 (listing not checked).
+- Supermercados Archer S.A. and Farmaceutica Argesfarm SA: share companies; listing not checked (a web-search summary of termene.ro says Argesfarm has one
+  shareholder, unconfirmed).
+- Bebe Tei: possible link to the Farmacia Tei group, not confirmed.
+
+NO PAGE (only the lead's ranking page opened): 19 Chinese names (all but Meide); TT Kabeli; G.C.A., Comercial Reis, Mix Vali, Comercial Oswaldo Cruz;
+Con-A, Votrom, Argesfarm (registry page only); Isper and DHA (judged from lead source / search summary).
+
+SITES THAT REFUSED OR FAILED: zaisgroup.com 403 (refused, not retried); termene.ro 403 (refused); fortuneturkey.com gave no usable content;
+dha.gov.au, isper.istanbul, argesfarm.ro, con-a.ro, cardoil.ro, ttkabeli.ba, mixvali.com.br and many Chinese domains did not connect;
+huanyao.com, hengrun.com, mdgroup.cn are parked domains (not the companies).
+
+NEWS PAGES: signals_checked "yes" for Polus, BIP Wealth, Rehmann, Linscomb, Lovell Minnick, Meide, Dália; "no" for the rest (news page missing,
+404 or not reached).
+
+WebSearch used: 3 of 6 (Adelanta Soluciones Financieras; Farmaceutica Argesfarm owners; İSPER ownership). No figure taken from a search summary.
