@@ -1,0 +1,29 @@
+h77_queue (queue researcher, 29 Nov 2026). INPUT in_h77.jsonl: 80 lines, all worked.
+Output: MAIN 39, WATCH 17, DUPS 24. WebSearch used: 6 of 6: 1 Durum Gida ownership; 2 Kering Eyewear 2025 revenue; 3 Grupo CRM / Nestle; 4 Nedgia Madrid; 5 Orthem parent; 6 City Center Online. Limit reached.
+check.py run on every name with and without website, without legal suffix and in plain-ASCII / English form; parents checked too.
+
+RESEARCHED, MAIN (39)
+- Turkey (ISO 500 FY2025, company-reported net sales; TRY at 0.025): Pamyag Gida (Belkis), Cekok Gida, Konveyor, Opsan, Sirikcioglu Mensucat, Kivanc Tekstil, Akcelik Demir Celik, Durum Gida (Arbella; ISO shows 100% foreign owned; parent from search snippets only), Sunel (Route A on EBITDA TRY 1,034m = USD 25.9m).
+- SEC Form ADV AUM managers: Silchester, Investure, Polar Asset Management, Hilltop Securities Asset Management (brand HilltopSecurities; parent Hilltop Holdings NYSE: HTH), ASB Capital Management, Reams Asset Management / Scout Investments (affiliate of Raymond James Investment Management), BBR Partners.
+- Germany (Weltmarktfuehrerindex profiles): Maschinenfabrik Niehoff, Leistritz (Rothenberger group major shareholder), Poly-clip, Anton Haering, Harro Hoefliger (revenue from listing row only, profile 404), Steuler, EMKA.
+- Nordics: Snellman, Pomona-gruppen, Otava (EUR 320.1m 2025; buying control of listed Alma Media), Sinebrychoff (Carlsberg).
+- Spain (elEconomista 2024 ranking): Orthem, AD Grupo Regueira (Route B, USD 149.9m), COPE / Radio Popular, Pasa Fabricacion, Arnoia, Plastiverd.
+- Clay leads: Kering Eyewear (about EUR 1.6bn incl. Corporate, FY2025), Kirby Group Engineering (Route C), KRH Kuwait (Route C), Kopenhagen / Grupo CRM (Route C; parent Nestle is an F1 partner via KitKat: category blocked, kept and marked), Lotte Kolson (Route C).
+- Sponsorship leads: CheckCars24 (Hertha BSC front-of-shirt 2025-26).
+
+WATCH (17): Ramuk AB (holding; group figure unconfirmed), Kuwait Hospital, Kuwait Drilling, Latina TV, Leao, Lorenzetti, Live Connections, Luandre, Lima Airport Partners, Chupps, City Center Online, Cloudchain, Cikers, Cerlesa, Cerveza Pio Pio, Cerveza Ambar, Cordial Hotels. All Clay-only figures marked unverified.
+
+LEFT OUT (DUPS 24)
+- Already known: Norlys (delivered b03), Kistler (master), Kudu (delivered), Lotus Herbals (delivered), Coller Investment Management (= Coller Capital, master), KPMG Argentina / Pakistan / Philippines / Turkiye (KPMG on master), KK Security (GardaWorld, delivered b01), Hudson Advisors (Lone Star Funds, delivered), The Bymovil Spain (MasMovil / MasOrange, delivered).
+- Not a separate company: Bruker Daltonics (Bruker), BRP Finland (BRP), GE Healthcare Finland, Freeport Cobalt Oy (now Jervois Finland, ASX-listed parent; link by location), Komatsu Brasil and Komatsu-Mitsui Peru (Komatsu, F1 partner of Williams), KFC France (Yum!), Nedgia Madrid (Naturgy), LG Soft India (LG Electronics captive R&D).
+- Not a commercial prospect: Kuwait Jobs Here, Ayoloker, Lowongan Kerja/OpenKerja (job-advert boards).
+
+NO PAGE (company site would not open; lead or ranking figure kept)
+- Opsan (503 x2), Durum Gida (503 x2), Niehoff (503 x2), Leistritz (503 x2), Pasa Fabricacion (empresite 429), Arnoia (403), Plastiverd (503 x2), Luandre (503), Cerveza Ambar (503 x2), Cordial Hotels (503 x2), Kopenhagen (403; grupocrm.com.br does not resolve), ramuk.se and cikers.com.au do not resolve, CheckCars24 imprint 404.
+- Hosts that did not resolve in this session: www.ramuk.se, www.cikers.com.au, www.grupocrm.com.br.
+
+GAPS
+- Many Clay revenue brackets (USD 200M-500M) were not credible (job boards, a 350-staff hospital); Clay rows should not be queued on the bracket alone.
+- News pages read for most MAIN records; signals_checked "no" for Opsan, Durum, Niehoff, Leistritz, Orthem, Regueira, Pasa, Arnoia, Plastiverd, Kopenhagen, Lotte Kolson.
+- Owners not confirmed for many Turkish and Spanish firms.
+- BRP itself (on the older sheet only) could be researched as its own prospect.

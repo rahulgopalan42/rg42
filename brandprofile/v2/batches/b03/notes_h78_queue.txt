@@ -1,0 +1,27 @@
+h78_queue NOTES (29 Nov 2026). Input: in_h78.jsonl, 80 lines, all handled (MAIN 40, WATCH 24, DUPS 16).
+check.py run on every name with website, without legal suffix, in English/trading forms, and on parents and brand owners.
+
+RESEARCHED: MAIN 40, WATCH 24.
+MAIN by route: A 32 (revenue 22, AUM 9, EBITDA 1 [Atik Metal]), B 2 (Rural Servicios Informáticos: revenue USD 149.8m with recurring platform support; Marc Jacobs: ~USD 850m acquisition, press figure), C 6 (Batik Air Malaysia, Mindgate Solutions, MILPLAN, MFI Document Solutions, Medcare, MAGRABi; partly on Clay brackets, flagged unverified).
+Signals: news pages read for MAIN records marked signals_checked yes; others no usable news page.
+
+LEFT OUT (DUPS 16):
+- already delivered: MED-EL (b03), LM Wind Power (b03).
+- in master: Makro Argentina, Makro Colombia (Makro South America), Camper, Beumer Group A/S, Eltel Networks Oy (Eltel; parent Eltel AB listed), StanCorp Investment Advisers (StanCorp/The Standard), Correo OCA (IN MASTER as OCA when checked with oca.com.ar).
+- not a separate company: Vithas Málaga (Vithas, delivered b02), maje (SMCP brand), M&S Reliance India (M&S JV; M&S is a Williams partner), Luizalabs (Magalu lab), Mama Shelter (Ennismore brand, delivered b03), Corem Kelly (Corem Property Group property subsidiary).
+- compliance: Dafabet (unlicensed sponsorships, 'Dafanews' workaround in India, June 2026 Telangana arrests). Reviewer may reinstate.
+NOTE: maje/SMCP, Luizalabs/Magalu and M&S India listing facts come from check.py LISTED/F1 PARTNER hits, not from a page opened here.
+
+NO PAGE (WATCH, lead figure marked unverified): Magicbricks (site and Wikipedia blocked), Marketing Mind, Mars Logistics, Marwa, Master Tiles (all 403), Meratus (empty page), Crown Engineering Services (parked domain), Danne Holding (host does not resolve), Cyasa Nissan, Dewon Electric, Disha Eye Hospital, Dr KNS Memorial Hospital (no page tried beyond the lead). Elif Plastik (elifplastik.com.tr does not resolve, elif.com 503) and Oğuz Gıda (503) went to MAIN on the ISO 500 page alone (conf low). keim.com 401 (Wikipedia used). MAGRABi: magrabi.com and AGBI 403 (Gulf News used).
+Other WATCH: Visán (USD 149.6m, no Route B support found), Mekari (equity ~USD 70m, below 75m), Medicus, Medifé (asociación civil), M.Y. Naghi, Madina, Makro Engenharia, Metacube, METRO Pakistan (Thal 60% / METRO AG 40%; revenue not found), Mindlance, Cricket Icons (merch licensee), Crunchy Carrots (agency of ~12 staff).
+
+Flags for the reviewer:
+- Subsidiaries of master/delivered parents kept and marked: Schwan Cosmetics (Schwan-STABILO, IN MASTER), Octagon Credit (Conning, delivered), Magasin du Nord (Peek & Cloppenburg, delivered), Batik Air Malaysia (Lion Air Group, IN MASTER), SPF-Danmark (possibly Danish Crown, IN MASTER; owner unconfirmed), Magicbricks (Times Group, WATCH).
+- Beşler Makarna: IPO draft prospectus at SPK (not approved); not the listed Beşler Gıda ve Kimya (BESLR).
+- Bucher Emhart Glass is a division of SIX-listed Bucher Industries with its own brand and site; sales fell 19% in 2025.
+- Marc Jacobs: operating business now G-III (listed), IP in WHP Global/G-III 50/50 JV; deal completed 2026 (exact date not shown).
+- AUM figures: SEC regulatory AUM (2 Nov 2026 roster) plus company figures where shown; Select Equity site says "over USD 20bn" vs SEC 36.4bn.
+- Weltmarktführerindex revenues have no year; replaced by dated Wikipedia/company figures where found. Turkish figures ISO 500 FY2025 at TRY 0.025.
+- Keimfarben sells through a dealer in Russia (German company).
+- Site safety checks were rate-limited once (RSI, Visán); one retry each succeeded.
+WebSearch used: 5 of 6.

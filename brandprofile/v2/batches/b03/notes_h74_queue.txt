@@ -1,0 +1,26 @@
+h74_queue - queue researcher notes (29 Nov 2026)
+INPUT in_h74.jsonl: 80 lines, all worked through. check.py run on every name with and without website, plus stripped/English/trading/parent names.
+
+RESULT: MAIN 43, WATCH 21, DUPS 17 (81 records: the input row "Coop Agricola Ganadera De Orense" produced a WATCH row for itself and a MAIN row for Coren, which was found while checking it; the Coren link is NOT confirmed).
+
+MAIN by route: A 34 (revenue, EBITDA, AUM, equity funding, parent backing), B 1 (Perfumes Club), C 8 (Ayuda T Pymes, Gamuda Land, Innovasport, Malwee, Ghobash, Global Napi, GECOLSA, Grupo Monto).
+Renamed records: Portfolio Advisors -> "Future Standard (Portfolio Advisors)"; Solemo Oy -> "SOL (Solemo Oy)"; Harrison Sport Nutrition -> "HSN (Harrison Sport Nutrition)"; Beauty Luxe Distributions -> "Perfumes Club (Beauty Luxe Distributions)". Old names kept in aliases.
+
+LEFT OUT (DUPS 17):
+- listed: Vitrolife AB (Nasdaq Stockholm), UTI Mutual Fund (UTI AMC, BSE/NSE).
+- not a separate company: Ilunion Lavanderias (ILUNION delivered b03), Vattenfall A/S (Vattenfall on master), GRK Sverige AB (GRK listed Nasdaq Helsinki 2 Apr 2025), Bessemer Investment Management (Bessemer Trust delivered b01; ADV names The Bessemer Group), MTR Nordic AB (MTR Corp HK-listed; contracts ended), Stena Recycling A/S (Stena Metall on master), Lactalis Villarrobledo (Lactalis plant), ADM Besin ve Tarim (100% foreign, ADM), GP Construccion (Grupo GP delivered b03).
+- already delivered: Groupe Prosuma (as Prosuma), Grupo OMINT (as Omint).
+- F1 partner: Shanghai Jiushi Group (owns Shanghai International Circuit, Chinese GP organiser).
+- closed / in administration: GO FIRST (ceased 2023), Gorillas (Getir, defunct 2024), Bathla (administrators appointed 25 Aug 2026).
+
+KEPT AND MARKED: FreshDirect (parent Getir delivered b03; Getir has left most markets - current owner to re-check); Grandiose (parent Ghassan Aboud Group IN MASTER; WATCH).
+
+NO PAGE (lead figure kept, marked unverified, written to WATCH): fäm Properties Dubai (503 + rate limit), Global Empregos (503), Flytour (domain does not resolve; search snippets only), Promotora Mediterranea 2 (elEconomista profile 410, promsa.com 503; possibly PROMSA of Molins - unconfirmed), Coop Agricola Ganadera De Orense (profile 410), Baashyam (site 503), Baller Athletik (no site found), Bevvy.com (503; only the Hibernian shirt deal confirmed), GPS Investimentos (domain does not resolve; may be Julius Baer's Brazilian family office - if so, move to DUPS).
+
+WEAKLY SOURCED MAIN (low conf): DMB Dr. Dieter Murmann (revenue only from Weltmarktfuehrerindex; holdings from search snippets), Heitkamp & Thumann and Pulsen (revenue from one index/list row, year not stated), Concord Advisory Group, Canso, Pine River, Sali (AUM rests on SEC Form ADV regulatory AUM from the lead; Sali's parent JTC listing status unresolved), Torun Metal and Polifarma (company sites 503; ISO 500 only), Clay Route C rows (Clay staff count used as one indicator).
+
+SIGNALS: news page read (signals_checked yes) for 19 MAIN records; many company news pages returned 403/404/503 (GEMU, Geze, Dieffenbacher, Von Ardenne, Polifarma, Torun).
+
+OPEN QUESTIONS: As Ofis (As Pilic) site has an IPO section - confirm whether its shares now trade; Shanghai United Media Group put in WATCH (party media, commercial mandate unclear); Geze and Global Napi have Russia/CIS sales to check.
+
+WebSearch used: 6 of 6 (DMB, Solemo, Future Standard, Big FM, Baashyam, Flytour). Hosts not resolving: heitkamp-thumann.com, wmfi.eu, solemo.fi, shvc.com.cn, bsde.com.ar, flytour.com.br, juliusbaerfamilyoffice.com. WebFetch domain safety check was rate-limited for a few minutes mid-run.
