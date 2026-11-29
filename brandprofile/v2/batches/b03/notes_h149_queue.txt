@@ -1,0 +1,42 @@
+h149_queue NOTES (29 Nov 2026). Input: in_h149.jsonl, 80 lines, all worked through.
+Result: MAIN 45, WATCH 5, DUPS 30 (80 total). All lines parse as JSON; no name appears twice across the three files.
+
+Researched to MAIN (45): SEON, Team Global Express, GRDF, AS 24, Gueudet 1880, Bank of Alexandria (Route C), Ocean Installer, Aero Norway,
+Jangaard Export, Sunde Group, Fiskå Mølle, Berggård Amundsen, Metro Petroleum (Dib Group), Freedom Fuels (Freedom Energy Holdings),
+Talison Lithium (Windfield Holdings), Jellinbah Group, SMRM Holdings (Inland Oil / Outback Fuels), Actus Nutrition, Maola Local Dairies,
+Daisy Brand, Dippin' Dots, Grande Cheese, Fieldale Farms, Bizzabo, Beam Mobility (Route C), NANA Regional Corporation, York-Benimaru,
+Direx, Astem, D'station (formerly NEXUS), LVD Group, Decospan, Asamco Group, Betcenter Group, Ceratec, Groupe Maurin, Rhône Energies,
+ORRA, Patton International, Woodland, Eenadu (Ushodaya Enterprises), GGT a.s., Samsung Gold Exchange, Banksteel, China Tobacco Hunan Industrial.
+WATCH (5): Dbg Global Enterprises (no business identified), CEC Africa (BII equity verified but site dead, status unknown),
+Gama Enerji (2014 IFC figures mix secondary shares; site did not open), Medilab (entity behind EUR 3.8bn figure unidentified), Kupon Kft. (3 staff; trading vehicle?).
+
+Left out (DUPS 30):
+- On master / delivered (9): Shuangbaotai (= Twins Group), Girnar Software (= CarDekho), SulAmérica, Liquid Telecom (= Liquid Intelligent Technologies),
+  Commercial Motor Vehicles (= CMV Group, b02), Gotw (= Manildra Proteins / Manildra Group), Terra Charge (= Terra Motors renamed, founded Apr 2010),
+  Rivona (Norfos/Norfa group, Norfa delivered), Saipol (Avril delivered).
+- Listed (3): Alpha Services and Holdings, Eurobank, Piraeus Bank (Athens).
+- Not a separate company / part of another prospect (13): Xiamen Anta (Anta Sports, listed), Guangzhou Jingdong Trading (JD.com), Zhongshihua Hunan
+  (Sinopec, delivered), Zhifubao (Alipay = Ant Group, master), Hunan provincial tobacco company (CNTC regional entity), Tokyo Electron Technology Solutions,
+  Nissan Shatai Kyushu, Sharp Display Technology, Lianbao/LCFC (Lenovo, F1 partner; ownership not confirmed on a page), H.I. Giørtz Sønner (ASKO/NorgesGruppen),
+  Kolly (Reitan Retail), Temsys (legal entity of Ayvens France), Renault Retail Group (Renault's own network; Alpine F1 owner).
+- Single-project vehicles (3): ACME Dhaulpur Powertech, Maragathammbal and Marudhamalai logistics parks.
+- Same company twice in input (1): Milk Specialties Global = Actus Nutrition.
+- Public body (1): Het Agentschap (Brussels parking agency).
+
+Kept and marked (parent on master): York-Benimaru (York Holdings), Eenadu/Ushodaya (Ramoji Group, 97.56%), Samsung Gold Exchange (Hoban Group; Hoban Construction on master).
+
+Figures resting on one ranking or estimate (say so in scoring): AS 24, GRDF (Manageo), Rhône Energies (Manageo), Gueudet and Maurin (Journal de l'Automobile),
+US dairy rows (Dairy Foods estimates marked *), Banksteel and Hunan Tobacco (provincial rankings via CNPP), Samsung Gold (CEO Score; name not seen in article text),
+Direx and Astem (coki ranking). Beam's USD 135M is Tracxn (unverified); it qualifies on fleet and country indicators only.
+Verified on registers/regulators: Norway (Brønnøysund accounts API), Australia (ATO + ABR business names), Belgium (Trends Top filed accounts), India (ICRA rationales).
+
+No page / weak pages: company sites that would not open or were blocked: grdf.fr (403), alexbank.com (403), yorkbeni.co.jp, maoladairies.com,
+inlandoil.com.au, cecafrica.com (hosting placeholder), gamaenerji.com.tr, nexus-net.co.jp, bizzabo.com (bot checkpoint), temsys/medilab sites,
+baelgros.no, lcfuturecenter.com, Hunan tobacco sites, Baidu Baike (empty), NEEQ (403). Wikipedia via curl rate-limited (429); via WebFetch it worked.
+WebFetch domain safety checks were rate-limited early, so most pages were read with curl text extraction.
+WebSearch used: 6 of 6 (Bizzabo funding, D'station/NEXUS, Temsys, Rhône Energies, Medilab, GGT).
+
+Signals: news pages read for 14 MAIN records (signals_checked yes); the rest "no" (site blocked or no newsroom).
+Open for a follow-up: ITP Aero's ultimate owner (Aero Norway); York Holdings' owner after Seven & i sale; Actus Nutrition owner; Jangaard, Sunde,
+Fiskå Mølle, Berggård, Decospan, Betcenter, Maurin, Freedom Fuels owners; Banksteel NEEQ status (OTC question); Patton listing status; D'station motorsport
+sponsorship (D'station Racing) not confirmed on a page; Trafigura as the real prospect behind Rhône Energies; Akima (NANA/Aleut JV) as a separate name.

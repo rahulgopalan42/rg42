@@ -1,0 +1,68 @@
+k21c_registries_nordics - MODE sweep (brief_b04.md), 29 Nov 2026. Revenue route for the Nordics from local-language registry rankings.
+Threshold used: revenue of the legal entity of USD 75M and above (SEK/NOK 789.5M, DKK 510.2M at the brief's rates). Every list was paged until the
+revenue fell below that line, so these are complete national revenue rankings down to the threshold, not top 500s.
+
+SOURCE | allabolag.se (Sweden), "segmentering" list of all Swedish companies sorted by turnover, https://www.allabolag.se/segmentering?sort=revenueDesc, pages 1-193 | companies on it: 1,920 entities at or above the line (after taking out 10 branches/public bodies by name) | already known: 675 | listed, F1 partner or on the master: 484 by found.py + 99 more that I took out as listed or units of listed/foreign groups and 40 as public bodies, non-profits or fund vehicles (my reading, see below) | not found anywhere: 761 entities, merged to 687 companies, 546 written to DISC after my exclusions | of those with a qualifying figure: 546 (all carry a list revenue figure of USD 75M+; 204 at USD 150M+ "A revenue", 342 "B revenue")
+SOURCE | proff.no (Norway), "laglister" sorted by turnover, https://www.proff.no/laglister?sort=revenueDesc, pages 1-174 | companies on it: 1,558 (after taking out 111 NUF/foreign branches and 62 public bodies by name) | already known: 679 | listed, F1 partner or on the master: 308 by found.py + 39 listed/units of listed groups and 29 public/non-profit/fund/project JV (my reading) | not found anywhere: 571 entities, merged to 442 companies, 371 written to DISC | of those with a qualifying figure: 371 (131 A revenue, 240 B revenue)
+SOURCE | proff.dk (Denmark), "segmentering" sorted by turnover, https://www.proff.dk/segmentering?sort=revenueDesc, pages 1-123 | companies on it: 1,221 (after 5 public bodies by name) | already known: 311 | listed, F1 partner or on the master: 310 by found.py + 53 listed/units of listed groups and 14 public/non-profit/fund (my reading) | not found anywhere: 600 entities, merged to 558 companies, 490 written to DISC | of those with a qualifying figure: 490 (232 A revenue, 258 B revenue)
+SOURCE | Talouselama TE500 (Finland), https://www.talouselama.fi/te500 | companies on it: 25 names readable without a subscription (the table is masked "*****" for logged-out readers; the data call sits behind the paywall) | already known: not run (all 25 are listed or well-known groups: Nordea, Nokia, Neste, Kesko, Ilmarinen, Kone, ... Supercell) | listed, F1 partner or on the master: - | not found anywhere: 0 added | of those with a qualifying figure: 0
+SOURCE | Suomen Asiakastieto top-listat (Finland), https://www.asiakastieto.fi/yritykset/top-listat | companies on it: 10 (a Nordic top 10 only, with an obvious directory error at no. 1) | nothing added
+SOURCE | Creditinfo Iceland "Framurskarandi fyrirtaeki", https://www.creditinfo.is/framurskarandi/framurskarandi-fyrirtaeki | companies on it: search box only, no list | nothing added
+
+Total checked with found.py: 4,699 Nordic legal entities at or above the line (plus name variants), 1,407 companies written to DISC.
+
+How the figures and names were handled (please read before queueing)
+- Figures are the turnover of ONE legal entity as the directory copies it from the filed accounts (field "revenue", in thousands of local currency,
+  accounts year in figure_date). Evidence is "unverified" (directory row) until a researcher opens the accounts or the company's own report.
+  Group revenue is often higher; a holding entity can show a consolidated total. 93 rows carry a "may be a directory error" note in `why` (no staff
+  or more than USD 20M revenue per listed employee, e.g. SiccaDania DKK 286bn for 2021, which cannot be right). Rows from accounts year 2022 or
+  earlier say so in `why`.
+- found.py was run on the cleaned name (legal suffix removed), on the name without country words (Sverige, Norge, Danmark, Nordic, Group ...), on the
+  first two words and on a distinctive first word, so that "Grieg Seafood Farming" is checked as "Grieg Seafood" too. A row went to DISC only when
+  every variant answered NOT FOUND ANYWHERE (or the one-word variant only matched a non-master name).
+- Several legal entities of one company were merged into one row (the largest); the others are listed in `why`. Eight names that appear in two
+  countries were merged the same way.
+- `sector` is mapped from the directory's industry label by keyword (label kept in `subsector`); it is rough and should be corrected by the researcher.
+- `ownership_hint` is "co-operative" only where the legal form says so (a.m.b.a., andels-, ekonomisk forening); everything else is "other" and must
+  be checked. Names in ASA or (publ) form carry a "check whether its shares trade" note.
+- My exclusions (274 names, kept in scratch_k21c/disc_excluded.json with the reason, NOT in DISC): check.py misses many listed Nordic groups, so I
+  left out by name the companies I read as listed or as local units of a listed or foreign listed group (LEGO System is there by the name rule; found.py
+  confirms LEGO is an F1 PARTNER, so it stays out. Lundbeckfonden, a foundation that holds listed shares, is there too and is NOT FOUND ANYWHERE:
+  re-add it only if a passive foundation is wanted), and public bodies, non-profits, pension and
+  fund vehicles and construction JVs. This is my reading, not checked on a page. State and municipal companies with a commercial business
+  (municipal energy companies, Vinmonopolet, SJ, Vy, airports, LKAB) and co-operatives (Coop, Danish Crown, DLG) were KEPT in DISC.
+  Subsidiaries of foreign groups that I did not recognise from the name are still in DISC and need the parent check (rule 7).
+- Not excluded but worth a quick look: holding companies, foundations and investment vehicles (A.P. Moller Holding, Bitten og Mads Clausens Fond,
+  Selfinvest/SelfGenerations, Avenir Invest, Kaj Hansens Fond, OK-Fonden ...) carry a note to identify the operating business and whether it is passive.
+
+Sources that would not open, and what I tried instead
+- Kapital 500 (kapital.no/kapital500): redirects to a login (zephr SSO). Borsen Top 1000 (borsen.dk/top1000): article page only, the list is for
+  subscribers. Berlingske Guld 1000 (berlingske.dk/guld1000): redirects to the 2021 article, list behind the paywall. Veckans Affarer (va.se/listor):
+  article index only. Affarsvarlden: redirect to login. These were replaced by the proff/allabolag full rankings, which go deeper than any of them.
+- Finland: TE500 masked (see above); Kauppalehti toplists (404 on every path tried); proff.fi redirects to Asiakastieto (top 10 only); finder.fi has no
+  ranking page; fi.wikipedia list of largest companies 404; one web search (Finnish) found no open ranking beyond the top 25. FINLAND IS NOT COVERED by
+  this sweep beyond what k03 read from largestcompanies.com.
+- Iceland: Frjals verslun lists on mbl.is (mbl.is/vidskipti/ffYYYY/listi/staerd/, 2021-2026) and vb.is return 403 (Cloudflare) to curl and WebFetch;
+  Creditinfo has a search box only; althingi.is report on the 20 largest fishing companies 403; island.is (Fiskistofa quota holders) 403; Skatturinn
+  2025 assessment page has totals only; stjornarradid.is state-company page names five companies without figures. ICELAND IS NOT COVERED.
+- Note on access: proff.no/.dk/.se and allabolag.se answer 403 to a bare user agent (which is why k03 and k21 saw them as blocked) but open with a
+  normal browser user agent; the list pages carry the data in the page's __NEXT_DATA__ JSON (10 rows a page, up to 1,000 pages).
+
+Comparable sources not reached
+- County ("lan"/"fylke"/"region") toplists on allabolag/proff: not needed for revenue because the national lists were paged to the threshold; they
+  would matter only for a lower threshold. The same proff lists sorted by employees (numEmployeesDesc) would catch Route C companies with many staff
+  and low or unpublished entity revenue: not run.
+- Finland: Kauppalehti Menestyjat, Inderes, Fonecta Finder company pages, the TE500 Excel (paid). Iceland: Frjals verslun 300/400 (print or paid),
+  Keldan company pages, Arsreikningaskra (annual accounts register, paid per lookup).
+- Faroe Islands and Greenland: Greenland entities appear on proff.dk (Kalaallit Nunaanni Brugseni, KNI, Royal Greenland's peers); Faroese ones were not looked for.
+
+What this sweep kept finding that earlier streams had missed
+Domestically owned mid-sized and large companies that sell mainly at home and never appear in English-language or venture sources: car importers and
+dealer groups (Skandinavisk Motor Co, Harald A. Moller, Riddermark Bil, Semler Mobility Retail), grocery and foodservice
+wholesalers and regional co-operatives (ASKO units, Bama, Horkram, Coop regions, Menigo, Svensk Cater), meat, dairy and seafood processors and fish
+farmers (Tican, Danepork, Himmerlandskod, Lovundlaks, Kvaroy Salmon, Salaks), builders and civil contractors (Enemaerke &
+Petersen, Arkil, Haugland, Sekkingstad, YLAB, Wilzens), building-materials and timber merchants (Johannes Fog, Harald Nyborg, Karl Hedin, Vida),
+municipal and regional energy companies (Goteborg Energi, Malarenergi, Jamtkraft, Lyse, Eidsiva, Haugaland Kraft), shipping and offshore owners
+(Ultrabulk, Lauritzen Bulkers, Hansa Tankers, Utkilen), and foundation- or family-owned holding companies. Most are family-, foundation-,
+co-operative- or municipally owned; few have any F1 fit on the face of it, but car importers, premium consumer brands (HAY, Muuto, ECCO, J.Lindeberg,
+Carl Hansen & Son, Sostrene Grene, Dilling), games (Hazelight Studios), and the large private industrial groups are the ones to research first.

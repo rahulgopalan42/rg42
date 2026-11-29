@@ -1,0 +1,20 @@
+NOTES h103_queue (MODE queue, brief_b04 / brief_b03 / brief_queue), 29 Nov 2026
+INPUT in_h103.jsonl: 80 lines (40 SEC Form ADV AUM leads from y06_aum_managers; 40 Nordic toplist revenue leads from k03_nordics). All 80 handled.
+
+Researched: MAIN 52 (33 + 1 investment managers on Route A AUM / funding; 18 Nordic companies), WATCH 5, DUPS 23.
+check.py run on every name, with website, without legal suffix, under English / trading / parent names (scratch_h103/check1.txt).
+
+MAIN highlights: Human Interest (venture-backed 401(k) fintech; equity about USD 579M = USD 336.7M stated to Aug 2021 + USD 242M equity Jul 2024; valuation USD 1.33bn; ARR USD 100M+), Stibo Systems (DKK 1.31bn FY25/26, foundation-owned, Fortune 500 customers), Orion Resource Partners, AE Industrial Partners, Balbec, Flexpoint Ford, Odyssey, Hunter Point, Sølvtrans Rederi (NOK 2.04bn 2025, PBT NOK 532M), ROL Group (Livan Holding AB, EUR 159M 2024), Mantena (state-owned), NRGi (co-op).
+Holding companies traced to the operating group: Livan Holding AB -> ROL Group (Creditsafe link, one source); Halvorsen Investering AS -> Teqva Gruppen (80%); Seielstad Holding AS -> Gausdal Landhandleri / Gaus stores; NRGI Elhandel -> NRGi a.m.b.a.
+
+Weak figures (say so when scoring): Lotus Maskin & Transport and Velde Industri qualify only on the toplist figure (year not stated); their company-only 2025 revenue is SEK 556M / NOK 42M. Mantena toplist NOK 1.76bn vs parent 2025 NOK 1.30bn. TS-Yhtymä is Route B (EUR 93M 2024, EUR 14M profit). Toplist figures with no year: Simonssongruppen, Reconor, Vindstød, C.C. Contractor, Jysk Energi, VAASAN, Walki (Finnish entity only).
+Subsidiaries kept and marked: VAASAN (parent Lantmännen, IN MASTER); MGG (parent Conning, ALREADY DELIVERED; ultimate Generali); ElmTree (BlackRock, listed); Walki (Oji Holdings, listed).
+
+Left out (DUPS): listed or part of a listed group 10 (City of London IM, Huntington FA, Pfizer, Thermo Fisher, Rockwool DK, Skanska Infra, Norconsult SE, DFDS SE, Hydro Precision Tubing, TPG Peppertree); not a separate company 6 (Kuusakoski Sverige, Dressmann AB, Tibnor AS, Framo Flatøy, Q-Med, Maintpartner Group Oy -> Caverion); master / delivered 3 (Hasselblad, TriOptima -> OSTTRA, Guggenheim Funds Distributors); not a commercial prospect 1 (Spider Management = University of Richmond); same group as another input 3 (Torbjørn Seielstad Holding, Mde Invest, Ts Shipping Invest). Tibnor, Framo and Q-Med parents were not re-opened on a page.
+
+WATCH: Mde Group AS, Mime Invest AS, Seglem Holding AS, Berner & Co AB (holdings: operating companies not identified); Fiduciary Trust International.
+no page: Fiduciary Trust International (fiduciarytrust.com returned only a title; lead figure unverified).
+Sites that would not open: overlookinvestments.com (DNS; used SEC IAPD), lotusmaskin.se (DNS), velde.no, nrgi.dk, maintpartner.com/.fi (503), humaninterest.com/press (404), largestcompanies toplist (500). Alternatives used: proff.no, allabolag.se, 21st.ai, Wikipedia (fi/da/no), SEC IAPD API.
+News page: read where the homepage or newsroom showed dated items (signals_checked yes on 20 records); "no" where no dated news was shown.
+WebSearch used: 6 of 6 (WGI DM, Human Interest funding, Livan Holding, Seielstad, Mime Invest, Halvorsen Investering).
+Open: HQ / ownership of most SEC advisers is only partly on their sites; Sølvtrans ultimate owner (a 'Sølvtrans Holding ASA' is named on LinkedIn link: check whether its shares trade); Swedish DLA Agro ultimate parent.
