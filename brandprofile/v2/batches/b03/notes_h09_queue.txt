@@ -1,0 +1,32 @@
+h09_queue - notes (29 Nov 2026)
+
+INPUT: v2/batches/b03/in_h09.jsonl, 27 lines, all from World Cooperative Monitor 2025 Top 300 (ranks 222-299), audit x08_audit_state_global.
+check.py: every name run with and without website, without legal suffix and in English/local form. All NEW except
+"Grupo AN" = POSSIBLE (matches AMAGGI / Grupo Antolin on master): clearly different companies, but Grupo AN itself could not be researched (see below).
+No WebSearch used (limit 0). Wikipedia mostly 404/429; company sites used throughout.
+
+RESEARCHED - MAIN (21, all Route A on the WCM reported 2023 turnover, newer figures added where a page gave one):
+ AP Pension (DK; H1 2026 premiums DKK 11.8bn, profit DKK 276m), Basin Electric Power Cooperative (US), Capricorn Society (AU),
+ EMC Insurance Companies (US; title sponsor DAM to DSM half marathon; selling EMC Life to Avocet), West Bend Insurance Company (US; formerly West Bend Mutual),
+ Mutual of America (US), American Agricultural Insurance Company / AmericanAg (US; new VP International Brand Awareness Sep 2026),
+ Farm Credit Mid-America (US), Mosadex (NL), Volkswohl Bund (DE; 2025 GWP ~EUR 1.7bn), AgFirst Farm Credit Bank (US),
+ National Credit Union Federation of Korea (KR), Cobb EMC (US; owns Gas South, Atlanta Braves official natural gas provider, new VP Marketing Nov 2025),
+ Molkerei Ammerland (DE; 2025 Umsatz EUR 1,897.4m), Zorg en Zekerheid (NL), URM Stores (US; owns Rosauers), Utica National Insurance Group
+ (US; Buffalo Bills partnership Jul 2026, largest sponsorship in its history), UFA Co-operative (CA), CO-OP Kyosairen / JCIF (JP; home page text garbled, conf low),
+ MFA Oil Company (US; BluSphere closure, lower distributions), Central Electric Power Cooperative (SC, US).
+ Strongest F1 angles (still modest): Utica National, AmericanAg, EMC, Capricorn, Cobb EMC/Gas South. Most others are domestic utilities, farm lenders
+ and member-only federations with fit near zero; rated honestly.
+WATCH (1): Norges Råfisklag - fishermen-owned statutory first-hand sales organisation; WCM turnover may be the catch value it settles, not own revenue.
+DUPS (1): New York State Insurance Fund - not a commercial prospect (state body).
+
+NOT RESEARCHED (no page could be opened; no line written):
+ - Affiliated Foods, Inc. (Amarillo): afiama.com serves only a VPN login page; no Wikipedia article.
+ - Grupo AN (A. N. S. C.), Spain: grupoan.com and variants do not resolve in this session (network); no Wikipedia article found.
+ - Cooperativa Esercenti Farmacia (CEF), Italy: domain unknown (cef.it is an unrelated cable-machinery firm, cef.coop an unrelated US energy co-op).
+ - Miyazaki-ken Keizai Nogyo KR (JA Miyazaki Keizairen), Japan: ja-miyazaki.jp domains do not resolve in this session; miyazakigyu.jp is the Miyazaki Wagyu Council, not the federation.
+ These need the hosts allowed or another source.
+
+Gaps: signals_checked "no" for Molkerei Ammerland (no news page found). HQ city missing for Capricorn, Mosadex, Cobb EMC, MFA Oil, CO-OP Kyosairen.
+Ownership of AmericanAg (Farm Bureau companies?) not stated on pages opened. Gas South (Cobb EMC subsidiary, own brand and marketing team)
+could be treated as a separate prospect; it is NEW in check.py and recorded inside the Cobb EMC record.
+Scratch: v2/batches/b03/scratch_h09/ (t.sh fetch helper, w.py writer). No whole pages saved.

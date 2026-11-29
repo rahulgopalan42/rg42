@@ -1,0 +1,39 @@
+NOTES e14_queue (batch 3, queue mode), 29 Nov 2026
+Input: v2/batches/b03/in_e14.jsonl, 80 lines: 77 written (MAIN 27, WATCH 5, DUPS 45), 3 not researched.
+WebSearch used: 0 (limit 0). WebFetch only. Many sites returned 503/403 or script-only pages (dupre.com, westernflyerexpress.com,
+lesa.es, landcompany.es, cepro.cz, cencosudscotiabank.cl, fairfax.com.br, aktmotos.com, jnc.cn, hengyi.com sub-pages, baike.baidu.com).
+Wikipedia (en/es/cs/it/zh) answered most requests despite the warning; several articles were 404.
+check.py: every name run with website, without, without legal suffix and in English/brand form (e.g. DNV, MOYA, ALE-HOP, Totto,
+Comex, Chelsea, EuroOil, Procafecol, Nutresa, Koch, Sylvamo, Kaufland, Ingka/IKEA, Nabholz, Rudolph Libbe).
+
+RESEARCHED
+MAIN (27): DNV (Stiftelsen Det Norske Veritas), Jiannanchun, Anwim (MOYA), ČEPRO, Aristeo Construction, Dupré Logistics,
+ Western Flyer Express (Route C), United Vision Logistics, Artur Express, Cassens Transport, Ward Transport & Logistics (Route C),
+ DEPCOM Power (Koch subsidiary; Koch Industries is in master), CEMOSA (C), CIMAF (C), Totto (Nalsani), ISMOCOL, Panamericana,
+ Asperbras, AVB, Maqnelson, ALE-HOP (Clave Dénia), Serra Diesel, LESA, Iberdigest, NZ Sugar (Chelsea), OfficeMax NZ, Comex (PPG).
+ Strongest: DNV (global B2B assurance, foundation-owned), ALE-HOP (350+ stores in Spain/Italy/Portugal), Totto (Olympic kit
+ supplier), Comex (Mexico), Anwim/MOYA (new Stonepeak/EEP owners Nov 2026), Aristeo (builds for Ford and Toyota).
+WATCH (5): Groupe Cheval (revenue only from LinkedIn text via Clay), Light COM (may be part of listed Light S.A.),
+ Landcompany 2020 (probable single-shareholder property vehicle), Choices Markets (11 stores), CBC tiles (67 staff).
+signals_checked = yes for 10 MAIN records; no where the news page would not open or showed nothing dated.
+
+LEFT OUT (DUPS, 45)
+In master / already delivered / F1 partner (14): Arcos Dorados Colombia (F1), Banco Honda (F1), channels by stc (F1),
+ Rudolph Libbe (b02), Nabholz (b02), Central FamilyMart, Jotun, Kaufland Polska, Promotora de Café Colombia (Procafecol),
+ Gorenje, Impresa Pizzarotti, MAN Trucks PL, Ingka (IKEA), Grupo Nutre (probably Grupo Nutresa; name truncated in source).
+Listed (9): Rocket Lab, Methanex, Chinabank, Celsia, CGE (96% State Grid; confirm), Guanghui Energy, Wanchen (万辰集团),
+ Hengyi (operating business Hengyi Petrochemical), Indutrade (exchange not shown on pages opened).
+Not a separate company (18): BorgWarner MX, Allianz MX, Chubb MX, LyondellBasell MX, Danone MX, Holcim MX, JLR España,
+ VW Group Sverige, E.ON Energie CZ, Bankinter Global Services, Ørsted Wind Power, Kia NZ, Wesfarmers Industrial NZ,
+ China Energy Argentina, Circet Morocco, Fairfax Brasil, Champion Papel e Celulose (now Sylvamo do Brasil),
+ Sinopec Zhongyuan Petroleum Engineering.
+Not a commercial prospect (3): CISC (Bangladesh government skills council), Christ Embassy (church), Colsubsidio employment agency.
+Closed (1): Chase Bank Kenya (receivership 2016, transferred to SBM 2018).
+
+NOT RESEARCHED (3)
+GRUPO UMAZF (Colombia, motorcycles; umazf.com does not resolve; es.wikipedia AKT Motos page does not mention it),
+Juan Y Juan Industrial (Valencia, CNAE 1089; juanyjuan.com parked, eleconomista detail page 410),
+Cencosud Scotiabank (site 503; only the Clay description; eligibility doubtful as a Cencosud-branded card unit).
+
+FOLLOW-UPS: Xinjiang Guanghui Industry Investment (Group), the unlisted parent of Guanghui Energy (owns Xinjiang Flying Tigers
+basketball club); Circet (parent group) and Koch Engineered Solutions were not checked here. Jiannanchun ownership/listing needs a page.

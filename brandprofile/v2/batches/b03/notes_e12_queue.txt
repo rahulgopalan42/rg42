@@ -1,0 +1,40 @@
+e12_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT: v2/batches/b03/in_e12.jsonl, 80 rows. WebFetch only (WebSearch limit 0). Wikipedia partly worked (several 404s).
+check.py run on every name, with and without website, plus stripped/English forms and parent names (Natura, AWS, Bosch, REMA 1000,
+Exyte, Octapharma, Ford Otosan, Ingeteam, Bupa, Massmart, Paccar, Costco, Baxter, Suzuki, Chalieco, CellMark, Anjuke etc.).
+
+RESEARCHED - MAIN (29): Beemac Trucking (C), Boggi Milano (A), Boldyn Networks (C), Bridor (C), Boom General Contractors (C),
+Bulgarian Energy Holding (A), Vitaly (A), Transpanorama (A), Arquitectura y Concreto (A), Foresea (A), Neo Group (A), Evans
+Transportation Services (A, low conf: website/HQ not identified), Roadrunner Freight (A), Bay and Bay Transportation (A), Daylight
+Transport (C), RPM Freight Systems (A), Matariki Forests (A), InCred Finance (A), Jumbotail (A), Buffalo Grill (C), Slovenske
+elektrarne (A), CellMark (A, holding turnover), 58.com (A, Hurun value), ASTRA Group Saudi (C), Ampo (A), CITIC Construction (A),
+British Gypsum (C), Brasilseg (C), Sunar Misir (A).
+Strongest: Boggi Milano (EUR 364m revenue 2025, FIFA and AC Milan formalwear deals, US expansion), Boldyn Networks (8 F1-market
+countries, venue connectivity), ASTRA Group (11 MENA countries, 6,000 staff).
+RESEARCHED - WATCH (2): Bolashak (one indicator only), BTR New Material Group (own listing status unconfirmed - likely listed; verify).
+
+LEFT OUT (DUPS, 38): F1 partner/master/delivered: AWS NZ, Sharpa, Bosch ASEAN, Bosch China, REMA Distribution Danmark, MSC Mexico,
+Exyte Americas, Octapharma Nordic, Ford Otosan Romania, Ingeteam Indar, Bupa Chile, Honda de Mexico, Builders (Massmart).
+Listed: TAL Education, Chalieco, Brisanet (BRST3), Boustead Plantations (inferred from IR pages), Cargotec, INA, Junzheng (601216),
+Ingenic (300223). Merged: BR Malls (into ALLOS). Not a separate company: Natura Colombia, Outokumpu Stainless Oy, Eagers NZ, Suzuki
+Mexico, PACCAR Mexico, MAPFRE Mexico, Costco NZ, Compass Group Colombia, Laboratorios Baxter, FCA Poland, BYD Thailand, DLL Brasil,
+Gestamp Navarra, Pact Group NZ, CSP Iberian Valencia Terminal. Single-project vehicle: Concesionaria Vial Union del Sur.
+
+NOT RESEARCHED (11, no page could be opened; left for a later run):
+- Shandong Electric Power Eng'g Consulting (sdepci.com HTTP 412)
+- Fuwah International (fuwah.com 503)
+- Allied Foods NZ (alliedfoods.co.nz does not resolve)
+- Helio Borenstein (helioborenstein.com.br does not resolve)
+- Compania Energetica de Occidente (ceo.com.co not resolving; ceoesp.com.co 403; celsia.com does not mention it)
+- Shandong Zijian Construction Group (zijian.com.cn DNS failure)
+- Jiangsu Tongzhou No.4 Construction Group (guessed domain does not resolve)
+- Bukhatir Group (bukhatirgroup.com 401; Wikipedia 404)
+- Naver Z (naverz.com 503; zepeto.me shows title only; Wikipedia 404) - note: likely a Naver subsidiary
+- Buyk (buyk.com 503; Wikipedia 404)
+- Laco AS (laco.no 503; Wikipedia 404) - holding company; check whether it is a holding vehicle
+
+Data caveats: Clay brackets recorded as kind "estimated" and used only as one Route C indicator. TT revenue for Beemac and Daylight
+is marked "est." on the TT list (recorded as estimated, both moved to Route C). Evans Transportation input website unknown:
+evanstransportation.com is an unrelated Napa shuttle firm. ASTRA input website astra-sa.com is an unrelated Brazilian sanitaryware
+maker; the Saudi group site astra.com.sa was used. Many sites returned 403/503 this session, so signals_checked is "no" on 11 MAIN
+records.

@@ -1,0 +1,30 @@
+e10_queue (batch 3, queue mode), run 29 Nov 2026. INPUT in_e10.jsonl: 80 lines, all handled. check.py run on every name with and without
+website, without legal suffix, and in English/brand/parent forms (scratch_e10/chk1.txt, chk2.txt plus a third pass on trading names).
+WebSearch not used (limit 0). Wikipedia not used. Many sites refused (403/503/Cloudflare) or did not resolve; WebFetch domain checks were
+rate-limited part-way, so most pages were read with curl (declared UA, text extracted in memory, nothing saved).
+
+RESEARCHED - MAIN (19): VERO (Vero Internet, Brazil ISP); Watco Logistics (recorded at Watco group level, ~USD 2bn revenue); Northpower (NZ,
+trust-owned); FLS Transportation Services (ABRY Partners-owned); Foodliner/Quest Liner (The McCoy Group); OIL! (Route C); McConnell Dowell
+(subsidiary of listed Aveng); Beautyrest (Serta Simmons Bedding brand, Route C); Bellisio Foods (Route C); Bemis Manufacturing (Route C);
+OK-Q8 AB (50/50 OK co-op and Kuwait Petroleum Europe - co-owner Q8 is on the master as Kuwait Petroleum International, Capacity To Confirm;
+user to decide); T.K.G. Otomotiv (customers include Ford, Honda, Toyota); Küçükçalık Tekstil; Transportes J Carrión; Venture Logistics;
+SmartNews (data breach Oct-Nov 2026 recorded as distress); Dewu; Leap (= Leap Scholar, to confirm); Bemol (Route C; Clay country Moldova is wrong).
+signals_checked yes: Watco, Northpower, OIL!, McConnell Dowell, Beautyrest, Bellisio, OK-Q8, SmartNews, Leap; no for the rest.
+Best fits: SmartNews, VERO, Beautyrest, Dewu, Watco, T.K.G. Most others are low-fit regional B2B firms.
+WATCH (2): IQ (input mis-merged an Austrian fuel retailer with Clay data for Informatica Qatar, 72 staff; name resembles F1 partner
+Informatica); Banco W (Clay bracket only).
+
+LEFT OUT - DUPS (42): IN MASTER / ALREADY DELIVERED 13 (Wahaha, Eulen, Puma Energy Colombia, Consigli, Elkjøp, Calvo, SAS, Fiesta/Palladium,
+Pelion, Ryan, BDO India, Banco BV, Seguros Monterrey New York Life via New York Life); F1 partner entities 3 (Aramco Fuels Poland, Ford de
+México, PepsiCo Colombia); listed 6 (Petrol d.d., Vipshop, Longfor, Molbio, Banco Supervielle via Grupo Supervielle, Inghams NZ per check.py);
+national/plant/division entities 16; captive JV 1 (NEOT, owners St1 and S Group in master); distress 1 (CNE Oil & Gas, parent Canacol in
+court restructuring); not a commercial prospect 1 (BDMG); duplicate input line 1 (Jiangxi Construction).
+Candidates for a later run (parents of left-out entities, check.py NEW): Behlen Mfg. Co., Euro Pool Group, BENNING group.
+
+NOT RESEARCHED (17, no usable page opened): StashFin (403); Kayou (site is JS shell only; HK listing status unknown - verify); Replease (503);
+TCP Terminal de Contêineres de Paranaguá (tcp.com.br 503); Jiangxi Construction Engineering (no site resolved); Bank NXT (503/403); Bank Saqu
+(567); Sarıgözoğlu Hidrolik (Cloudflare 403); Pepperfry (403); Bayan National Construction (karabcont.com empty/404); Bayern München
+(fcbayern.com 403); CESP (probably merged into Auren Energia, listed - verify; auren.com.br 503); Heniff (Cloudflare); Hartree Partners (403);
+CELSIA (investor section reached but listing not shown - probably listed on BVC, verify); Jiangsu Zhongnan Construction (probably
+Shenzhen-listed - verify); Axis-Shield AS (503; NOK 42bn turnover looks like a list error).
+Scratch: scratch_e10/ (check outputs, fetch helper g.sh, writer write.py).

@@ -1,0 +1,23 @@
+e11_queue (batch 3, queue mode), 29 Nov 2026. INPUT in_e11.jsonl: 80 lines, all checked with check.py (with website, without, legal suffix removed, English/brand forms, parent names).
+
+RESULT: MAIN 31, WATCH 1, DUPS 39, not researched 9.  (31+1+39+9 = 80)
+
+MAIN (31): Tatua Co-operative Dairy; Lider Pet Food; Termo Teknik (Stelrad, listed parent); MEM Tekstil; Clarel; Soler & Palau Ventilation Group (input was the Spanish entity S&P Sistemas de Ventilación; group recorded); Grupo Interóleo; Murgiverde; São Braz; Banco Digimais; BioD (Route C); PGT Trucking; ContainerPort Group; Maverick Transportation; Beemac; BGRE (ex-Brookfield Properties, Route C); Aragen Life Sciences; Bharti AXA Life (Route C); Biocon Biologics (wholly owned by listed Biocon since Mar 2026; USD 5.5bn transaction value); BIM Land (Route C); Big Caring Group (Route C); Binladin Contracting Group (Route C, low conf); Bergerat Monnoyeur; Rizhao Steel Holding Group; Excellence Group; China General Technology (Genertec; revenue on page is 2018); Century Golden Resources (revenue on page is 2013); Pan Pac Forest Products; Özka Tires; Korea Credit Data; China Railway Design Corporation.
+WATCH (1): Best Profil (Morocco; Clay bracket unconfirmed, no second indicator).
+Most MAIN records are low-fit B2B or domestic firms; the stronger F1 cases are BGRE, Soler & Palau, Aragen, Özka (Pirelli tyre conflict noted).
+
+DUPS (39): listed 9 (Blau, Bemobi, Danieli, Veidekke, Asseco Poland, Dahua, Dauch, Chint Electrics, Ventia) + Jiangsu Zhongnan (SZ 000961); master/delivered 9 (Crepes & Waffles, OHouse=Bucketplace, Froneri Iberia, Kokosing, St1 Sverige, Danish Crown, DirecTV Colombia, Kaufland Romania, Siemens Gamesa); national entities, plants, branches, divisions or listed-parent subsidiaries 19 (Continental MX, Home Depot MX, ConocoPhillips Skandinavia, PM Polska, Pilgrim's MX, Adecco CO, Unilever MX, BASF CO, Mazda MX, Stryker Iberia, Asahi NZ, Bimbo Canada, BNP Paribas Real Estate, Bertelsmann Investments, Mercedes-Benz Hungary, BP Polska branch, PLN Indonesia Power (PLN in master), Viterra NZ, Bikurey Hasade Darom (listed parent)); single-project vehicle 1 (EIXO SP).
+
+NOT RESEARCHED (9; no page could be opened, no line written):
+- Logistic Dynamics (logisticdynamics.com 503 twice)
+- Erak Giyim (domain not found: erak.com.tr 503, erakgiyim.com / erakclothing.com do not resolve)
+- Enka Süt ve Gıda (enkasut.com.tr 503 three times; tr.wikipedia 404)
+- Yubi (go-yubi.com 403; Wikipedia 404)
+- Vivriti Capital (vivriticapital.com 403; vivriti.com parked; Wikipedia 404)
+- Susun (Shanghai, Hurun China 500 rank 275): could not identify the company or its site
+- Grupo Penha (penha.com.br 403; pt.wikipedia 404)
+- Mecánicos Asociados (Colombia): sites found belong to other firms (masa.com.co agency, mecanicosasociados.com is a Spanish firm)
+- BICE Vida (bicevida.cl and banco.bice.cl 403)
+
+Sources used: company sites; stockanalysis.com and quote.eastmoney.com for listing checks; Wikipedia (en/ko/zh) where it answered; Hurun methodology page (Hurun China 500 = non-state companies, ~90% listed, so Rizhao Steel and Excellence Group listing status still needs verifying). WebSearch: 0 used.
+Gaps: many sites returned 503/403; ownership is "requires verification" on most Turkish, Brazilian and US records; signals_checked = "no" on 16 MAIN records where no news page could be opened.
