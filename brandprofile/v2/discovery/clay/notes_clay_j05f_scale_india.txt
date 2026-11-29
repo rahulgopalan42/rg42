@@ -1,0 +1,73 @@
+Clay discovery stream, batch 3, KEY clay_j05f_scale_india (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05_scale_no_revenue (its India / Bangladesh / Sri Lanka / Nepal part stopped after p0, 20 rows, with more remaining).
+Base query Q1 of j05, unchanged, split by industry group:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 2000
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and industry in (<group>) and locations.any(country_name = "India" and is_headquarters = true)
+Tools: mcp__Clay__search-companies and load-more-search-results only. No enrichment, no render, no WebSearch/WebFetch, no git.
+OUT: v2/discovery/clay/clay_j05f_scale_india.jsonl, 108 rows. Pages read: 10 (the cap). Helper: v2/batches/b03/scratch_cla/save_j05f.py.
+(The full industry list of each group is in each row's "query" field.)
+
+Part : pages : rows saved : more remained?
+1 India, IT group (IT Services and IT Consulting, Information Technology and Services, IT System Custom Software Development,
+  Software Development, Technology Information and Internet)            : 2 (p0,p1) : 36 : NO - complete
+2 India, Financial group (Financial Services, Banking, Capital Markets, Insurance, Investment Management, Credit Intermediation,
+  Insurance Agencies and Brokerages, Investment Banking)                : 2 (p0,p1) : 35 : NO - complete
+3 India, Manufacturing group (23 manufacturing, automotive, mining, oil and gas, metals, building materials industries) : 1 : 20 : NO - complete (exactly 20)
+4 India, Retail and Food group (retail, food and beverage, restaurants, consumer goods, hospitality, apparel, cosmetics...) : 1 : 8 : NO - complete
+5 India, Hospitals and Health Care + Education group (one query)         : 1 : 4 : NO - complete (no education row at all)
+6 India, Construction / Real Estate / Engineering + Transportation and Logistics / Utilities (one query) : 1 : 2 : NO - complete
+7 Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives (all industries)         : 1 : 1 : NO - complete (Mobitel, Sri Lanka; no Bangladeshi row)
+8 India residual: industry is_null or not in any group above              : 1 : 2 : NO - complete
+So Q1 for India and the rest of South Asia is now paged to the end: 107 Indian rows + 1 Sri Lankan. j05 had read 20 of them (all 20 of
+its p0 rows reappear here), so 88 rows are new to the Clay stream. No part is left unfinished under Q1.
+
+Why so few rows outside IT and finance (finding, same as j05e): the estimated_employee_count >= 2000 floor is a LinkedIn staff count.
+Indian manufacturers, retailers, hospital chains, schools/universities, builders and logistics firms have small LinkedIn footprints,
+so they rarely pass 2,000 even when their real head-count is far larger; 37 of 107 rows are IT, 35 are finance. Education gave zero rows,
+construction/logistics two. The thin result is the filter, not Indian coverage. Also, every Indian row but four carries Clay revenue
+"75M-200M" (i.e. Clay assigns that bracket by default to this size band); the bracket says nothing about real revenue.
+
+Left for a follow-up run (not done; not part of Q1):
+- Q1 minus the employee-count floor (company_size "5,001-10,000"/"10,001+" alone, then "1,001-5,000" by industry) for India:
+  Manufacturing, Retail/Food, Hospitals, Education, Construction/Real Estate, Transportation/Logistics; Bangladesh and Sri Lanka alone.
+  Expected to be large and noisier (j05e control showed recruitment and single-office pages slip in) but to find real operators.
+
+Counts by check status (disc_check.py, 108 rows): NEW 74, POSSIBLE 14, ALREADY DELIVERED 12, IN MASTER 5, LISTED 2, F1 PARTNER 1.
+Not NEW: ALREADY DELIVERED Ninjacart, grofers (Blinkit), HomeLane, InCred, Morris Garages India, Shyam Steel, Forbes Marshall, HL Mando
+Anand India, Licious, Wow! Momo, CARE Hospitals, Lava International. IN MASTER Godrej Capital, First American (India), Usha International,
+Quest Global, Veritas Finance. LISTED Hyundai Motor India, NJ Group (check the NJ Group hit: likely a name collision, row is a private
+Surat group). F1 PARTNER SAP Labs India (SAP). POSSIBLE T-Systems ICT India, PrimEra Medical, Navi, Saraswat Bank, Bridgestone India,
+India Yamaha Motor, Delphi-TVS, Decathlon Sports India, Bisleri, Bikanervala, KIMSHEALTH, Manipal Hospitals, Wipro (row), Nirmal Bang:
+reviewer to decide.
+Counts by funding_range, all rows: Funding unknown 88; $100M-$250M 10; $250M+ 2; $50M-$100M 4; $25M-$50M 2; $10M-$25M 1; $5M-$10M 1.
+Counts by funding_range, NEW rows: Funding unknown 63; $100M-$250M 5; $250M+ 1; $50M-$100M 3; $25M-$50M 1; $10M-$25M 1.
+NEW rows with $100M+ in Clay (lead only; confirm equity vs debt and listing): IIFL Home Loans ($250M+), Aditya Birla Housing Finance,
+Vistaar Financial Services, Truhome Finance, Annapurna Finance, Finova Capital. NEW $50M-$100M: mPokket, FSS, Cafe Coffee Day.
+
+Data notes for the queue researchers (descriptions are the companies' own words; a Clay row is a lead, not a fact):
+- Figures stated in rows (company's own words, to confirm): Eastman Auto & Power "USD 475 million plus Turnover", 8 plants, 50+
+  countries; Krishna Maruti Group "a 365 million dollar conglomerate"; Ruloans "disbursements exceeding Rs 1,00,000 crore"; Wissen
+  Infotech "$350 million worth of projects" (not revenue); Mobitel "overall investment of over US$ 500mn" (capex, not equity).
+- Listing status to verify on a page: Muthoot Capital Services (its own row says "listed on the Bombay Stock Exchange" - leave out);
+  Wipro Limited row (mislabelled Clay page, LinkedIn slug luminous-engineering-and-technology-services; Wipro is listed - leave out);
+  Teleperformance Global Services (domain tp.com, Kolkata; may be unrelated to Teleperformance SE - check).
+- Descriptions name a parent (rule 7; parent listing to confirm): T-Systems ICT India (T-Systems / Deutsche Telekom), Hitachi Systems
+  India and Hitachi Payment Services (Hitachi Ltd.), Sony India Software Centre (Sony India), HashedIn (Deloitte), Accolite / Bounteous
+  (New Mountain Capital), First American (India) (First American Financial, NYSE), Voya India (Voya Financial), Principal Global
+  Services (Principal Financial Group), Lloyds Technology Centre India (Lloyds Banking Group), Aditya Birla Housing Finance (Aditya Birla
+  Capital), IDBI Intech (IDBI Bank), Bajaj Auto Credit (Bajaj Auto Limited), Hinduja Housing Finance (Hinduja Group), Truhome Finance
+  (formerly Shriram Housing Finance), Kotak Neo (Kotak Securities Limited), HDFC securities, Cafe Coffee Day (Coffee Day Global, a
+  subsidiary of Coffee Day Enterprises), CARE Hospitals and KIMSHEALTH (Aster DM Quality Care), Pacific Global / Pacific BPO (Access
+  Healthcare), Hyundai Motor India (Hyundai Motor Company), Morris Garages India (SAIC), Daimler India CV and DTICI (Daimler Truck AG),
+  Bridgestone India, Canon India, India Yamaha Motor (Yamaha Motor / Mitsui), Delta Electronics India (Delta Group), Yokohama-ATG
+  (name says Yokohama), Delphi-TVS (JV Phinia / TVS), HL Mando Anand (JV HL Mando / ANAND Group), Fleetguard Filters (Cummins / Atmus
+  collaboration; owner not stated), NEI / NBC Bearings (CKA Birla Group), SLMG Beverages (Ladhani Group; Coca-Cola bottler), Decathlon
+  Sports India (Decathlon), SAP Labs India (SAP), Ebix India (name says Ebix), Mobitel (Sri Lanka Telecom).
+- Same company twice: Kotak Neo (two Clay pages, as in j05); Sony India Software Centre (two Clay entities, one LinkedIn page). One
+  prospect each. Old or renamed pages: grofers (now Blinkit), SLK (now Altimetrik), Thryve Digital Health (now enGen Global), Manipal
+  Hospitals (outdated page), Accolite (now Bounteous India).
+- Not operating brands in the usual sense or likely out of scope: captive centres (GCCs) of foreign groups - First American (India),
+  Voya India, Principal Global Services, Lloyds Technology Centre, Sony India Software Centre, DTICI, SAP Labs India, T-Systems ICT
+  India; Saraswat Bank is a co-operative bank; Baker Tilly ASA India is an LLP member firm of an accounting network.

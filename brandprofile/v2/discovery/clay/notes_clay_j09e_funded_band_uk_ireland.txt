@@ -1,0 +1,74 @@
+Clay discovery stream, batch 3, KEY clay_j09e_funded_band_uk_ireland (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Tools: mcp__Clay__search-companies + load-more-search-results only. No enrichment, no render, no WebSearch, no WebFetch.
+Base query (as clay_j09a): company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(country_name in ("United Kingdom","Ireland") and is_headquarters = true), one industry at a time.
+Read first: notes_clay_j09a, notes_clay_j09b, notes_clay_j07 (its UK part, Q2, read UK 501-5,000 p0 without a revenue bracket;
+no row of this run repeats a j07 domain), notes_clay_j06 (no UK part).
+OUT: v2/discovery/clay/clay_j09e_funded_band_uk_ireland.jsonl (146 rows, appended after every page; rows repeated between queries
+saved once: Genesis Global and FlyToday appeared in Q1 and Q1b). Pages read: 10 (the cap), plus 2 queries that returned no rows.
+Helper: v2/batches/b03/scratch_cla/add_j09e.py.
+
+Query : pages read : rows saved : more remained?
+Q1 Software Development : 4 (p0-p3) : 79 : YES - UNFINISHED (p4+ unread). Quality fell steeply on p3: mostly 2-25 staff agencies,
+   product pages of other groups (Allego, SmartRecruiters, Hexagon, SumUp) and a Wikipedia row.
+Q1b Software Development, revenue 5M-10M + 10M-25M only : 1 : 2 : NO - finished (only 4 rows in Clay; 2 already in Q1).
+   So in the UK almost every Software Development row in this band sits in 25M-75M; Q1's unread pages are all 25M-75M rows.
+Q2 Computer and Network Security : 1 : 4 : NO - finished
+Q3 Financial Services : 1 : 19 : NO - finished. Only FintechOS and Opus Fund Services look like real firms; the rest are 1-25-staff
+   pages (bank-instrument brokers, crypto, forex, merchant-services resellers), several of a kind often linked to scams. Not prospects.
+Q4 Technology, Information and Internet : 1 : 20 : YES - UNFINISHED (p1+ unread)
+Q5 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing : 0 rows (also Biotechnology Research
+   alone for the UK: 0 rows). NO - finished, empty.
+Q5b Biotechnology + Pharmaceutical Manufacturing + Medical Equipment Manufacturing + Semiconductor Manufacturing + Semiconductors
+   (extension, other enum names) : 1 : 2 : NO - finished. UK life-science and chip firms are not in this band in Clay.
+Q6 IT Services and IT Consulting : 1 : 20 : YES - UNFINISHED (p1+ unread; 16 of 20 rows "Funding unknown" consultancies/staffing)
+
+Counts by funding_range per part (all rows):
+Q1 Software: unknown 53; $100M-$250M 3; $50M-$100M 10; $25M-$50M 7; $10M-$25M 3; $5M-$10M 2; $1M-$5M 1
+Q1b: unknown 2
+Q2 Security: unknown 4
+Q3 Financial Services: unknown 18; $50M-$100M 1
+Q4 Tech/Internet: unknown 10; $100M-$250M 2; $50M-$100M 1; $25M-$50M 1; $10M-$25M 3; $5M-$10M 1; $1M-$5M 1; Under $1M 1
+Q5b Pharma: unknown 2
+Q6 IT Services: unknown 16; $25M-$50M 1; $10M-$25M 1; $1M-$5M 1; Under $1M 1
+All rows: unknown 105; $100M-$250M 5; $50M-$100M 12; $25M-$50M 9; $10M-$25M 7; $5M-$10M 3; $1M-$5M 3; Under $1M 2.
+NEW rows: unknown 96; $100M-$250M 3; $50M-$100M 9; $25M-$50M 9; $10M-$25M 6; $5M-$10M 3; $1M-$5M 3; Under $1M 2.
+
+Counts by check status (disc_check.py): NEW 131, IN MASTER 7, POSSIBLE 6, ALREADY DELIVERED 1, F1 PARTNER 1 (total 146).
+By part: Q1 NEW 68 / MASTER 6 / POSSIBLE 3 / DELIVERED 1 / F1 1; Q1b NEW 2; Q2 NEW 4; Q3 NEW 19; Q4 NEW 17 / POSSIBLE 3;
+Q5b NEW 2; Q6 NEW 19 / MASTER 1.
+IN MASTER: TrueLayer, Oxa, 10x Banking, Beamery, Tractable, Behavox, VIRTUS Data Centres. ALREADY DELIVERED: QUANTIQ (b02).
+F1 PARTNER: ESPRIT CAM UK (Hexagon product page; Hexagon is a Red Bull Racing partner).
+POSSIBLE, to decide: Thrive (thrivelearning.com, matched Thrivent / Thrive Aviation - different companies), SmartRecruiters Attrax
+(SmartRecruiters product page - same group as the F1 partner, leave out), ClearCloud (matched Clear - different; 3-staff row anyway),
+CUBE (cube.global, regulatory intelligence; matched CUBE Bikes / Cube Controls - different companies), Beam (beam.org, matched
+Beamery / Beams - different), Signal (The Signal Group, tanker pool manager; matched Signal AI / SignalFx / Signal Iduna - different).
+
+NEW rows with a Clay funding range of $50M+ (leads; confirm the equity total on an independent page):
+Flipdish ($100M-$250M; "tech unicorn"), Oritain ($100M-$250M), Motorway ($100M-$250M), Robin AI, INSTANDA, Napier AI, Omnea
+("raised over $75M" in its own description), hyperexponential, Gearset, Deciphex, FintechOS, Threecolts (all $50M-$100M).
+$25M-$50M NEW (below the Route B floor unless more rounds are found): Swap, Yoti, XYZ Reality, Accurx, Wheely, Eque2, Nuitee.
+Tractable (IN MASTER) states "raised $115m"; Avecto is an old page of BeyondTrust; Contino is part of Cognizant (listed).
+Scale stated in descriptions (NEW): LADbible Group ("reach 1 billion people every month", 469 staff); CUBE (850 staff, operations on
+five continents); Bark.com ("profitable", "PE backed", 11 countries); Signal Group (tanker pools); Spektrix (Tech Track 100);
+CitNOW Group (82 countries, 19,500 installations; CitNOW and Auto Imaging rows are parts of it - research once); Featurespace
+(bank customers; check whether Visa completed its acquisition before research); Person Centred Software (8,400 care homes);
+Nervecentre (largest single EPR platform in the UK). Thrive's own text names Aston Martin F1 as a customer (customer_overlap).
+Not prospects as they stand (from their own descriptions): Workvivo (acquired by Zoom), Cyberhawk (part of Ondas Inc., ONDS),
+SimoTech (Project Farma, PerkinElmer), VIRTUS (STT GDC), Veeqo (Amazon), Contino (Cognizant), Digitally Inspired (Intellias),
+Loopio for Salesforce / Avnio (Loopio), Refract (Allego), contract.fit (Netcall; Clay country United States), Ebsta (Fullcast),
+Taxfix UK (Taxfix), Goodtill by SumUp, Smokeball UK (Smokeball), SmartRecruiters Attrax, ESPRIT CAM UK (Hexagon), GovernorHub
+(The Key Support Services), Auto Imaging and CitNOW (CitNOW Group), Time Champ (Snovasys product), Wise.blue (Aleph Holding),
+o2h technology (o2h group), Welcome to the Jungle UK (French company's UK page), QUANTIQ (now Avanade).
+FlyToday (Persian-language name, slug flytodayir) looks like an Iranian travel platform with a London address: check sanctions before
+any research. Opus Fund Services and Axiom Software Solutions carry Clay country "Canada" although the filter asked for UK/Ireland HQ.
+Size bands are unreliable: many 201-500 rows show 1-25 staff (most of Q3, Q1 p3, Perspective Risk, PentestPilot, Robin AI 47).
+
+Left for a follow-up run (clay_j09e continuation), in suggested order:
+- Q4 Technology, Information and Internet p1+ (3 of 20 rows on p0 carried $100M+; split UK vs Ireland if long).
+- Q1 Software Development p4+ (low yield by p3; split London vs rest of UK or 201-500 vs 501-1,000 to reach the end).
+- Q6 IT Services p1+ (low yield).
+- Extensions not run (as j09a Q7/Q8): the same band with year_founded IS NULL; company_size "51-200" and "1,001-5,000";
+  revenue "75M-200M" for UK/Ireland 201-1,000; Financial Services under "Banking", "Insurance", "Capital Markets" and
+  "Investment Management" enum names (Q3's Financial Services set held almost no real firms).
