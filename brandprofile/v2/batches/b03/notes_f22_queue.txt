@@ -1,0 +1,28 @@
+f22_queue (batch 3, queue mode), 29 Nov 2026. INPUT in_f22.jsonl: 80 lines, all processed. WebSearch: 0 used (WebFetch only).
+check.py: every name run with and without website, without legal suffix, Chinese names split from English, plus trading/parent names (scratch_f22/names.txt, check_out.txt).
+In-batch duplicates checked against all other batch 3 output files (Domtar, Riva Group, Saica Group, Keenfinity, Scentsy, RPSG Group, Kipaş Holding, Kadooğlu were already researched).
+
+RESEARCHED
+MAIN (15): Regent (Michael Reinstein's holding: Avon International, Petit Bateau, 38,000 staff); SAFTI (EUR 225m 2025, profitable, TV advertiser); Matlı Holding (covers input rows Proyem and Keskinoğlu); Gülsan Holding (Gülsan Sentetik); Medcem (Eren Holding); KİPTAŞ; MMK Metalürji; Ruha Elektrik; Robertshaw; RESRG Automotive; Refratechnik; Schollglas; Reem Emirates Aluminium; Russell Cellular; Royal Group (Cambodia).
+  Most relevant for F1: Regent (consumer brands under one owner; Bally, already delivered, is a Regent company), SAFTI, Matlı Holding.
+  Weak fits kept because a route is met: KİPTAŞ, MMK Metalürji, Ruha Elektrik (12 staff), Russell Cellular, Schollglas.
+  Route C on Clay bracket plus one sourced indicator (low confidence): Robertshaw, RESRG, Refratechnik, Russell Cellular, Royal Group.
+WATCH (3): Repossi (68% LVMH; no credible figure), Saks OFF 5TH (website closing; owner unconfirmed), Ruskin (owner unresolved, possibly Johnson Controls).
+
+LEFT OUT (DUPS, 43)
+  In master: REHAU Window Solutions (REHAU Group), Rosewood Hotels & Resorts (Rosewood Hotel Group), Unimed Seguros (Unimed), Saint-Gobain Weber France (Weber), Segway Navimow (Segway-Ninebot).
+  Already delivered / F1: Schüco Italia (Schüco b02), Corsan (Aegea b02), Santander Portugal (F1 partner), Federal Mogul Powertrain (Tenneco, F1 partner).
+  Listed: Sacyr, Smart Fit, São Martinho, Cogna, Usiminas, Oriental Yuhong, Yongtai (Wintime Energy).
+  Not a separate company: Bradesco Capitalização, CEMIG GT, Redecard (Rede/Itaú), Itaú Seguros, Bayer Brazil, Samsung Brasil, 5 Saint-Gobain entities (incl. Weber above), Tianshan Aluminium op. co., Suzhou Innolight, Baoye Hubei (provisional), Seaway7 (Subsea7, provisional).
+  Already researched in batch 3: Resolute (Domtar), Riva Acier and Riva Stahl (Riva Group), Saica Flex (Saica Group), RTS Intercom (Keenfinity), Scentsy, RPSG Capital Ventures (RPSG Group), KÇS (Kipaş Holding), Kadooğlu Yağ (Kadooğlu, f13).
+  Same group merged: Proyem and Keskinoğlu -> Matlı Holding.
+  Excluded: Rusimport (Russian). Not a commercial prospect: Romanian Brands at Salone del Mobile.
+
+NOT RESEARCHED (20). No page about the company could be opened:
+  China (sites returned 503, zh.wikipedia had no article): Yunnan Yuxi Yukun Steel, Liqun Group (FLAG: the listed Liqun Commercial Group, SHA:601366, carries the same brand; probably its controlling holding), Jiangsu Yingtai Supply Chain, Zhongda Holding (Jiangxi), Hongxiang Holding, Anhui Tiankang, Henan Zensun (check its HK-listed arm), Zhejiang Xinhu Group (former parent of Xinhu Zhongbao, now Quzhou Xin'an, SHA:600208).
+  Turkey: Mitaş Endüstri (site 503), Reka Bitkisel Yağlar and Renta Elektrikli Ev Aletleri (domains did not resolve). Their ISO 500 2025 figures in the input meet Route A.
+  Brazil: Moema Bioenergia (domain did not resolve), Cidade Maravilhosa (could not identify the company; Exame page shows only the top 10).
+  Clay rows: Rede Conecta and Rockethall (domains did not resolve), refill.beauty (HTTP 445), Sakeus (empty page), SCIVIC (redirects to AE Industry GmbH, Mannheim, link unclear), Romanto Energy and RSM Projects Engineers (no website given).
+
+FLAGS: MMK Metalürji may be owned by Russia's MMK (Magnitogorsk), which no page I opened confirmed; Russian companies are excluded, so verify before use. Medcem's sister company Eren Enerji is on the master, and r30 left Eren Holding out as the same group, so the user should decide. KİPTAŞ may be a municipal company. Royal Group has environmental and land controversies (Wikipedia). Several Clay brackets look implausible (Repossi, Reem Emirates, Schollglas, Regent).
+Sources used: Fortune 500 Türkiye profiles, ISO 500 2025 (input), company sites, en/fr Wikipedia, stockanalysis.com for listings.

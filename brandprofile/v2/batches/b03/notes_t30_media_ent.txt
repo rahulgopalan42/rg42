@@ -1,0 +1,67 @@
+t30_media_ent - batch 3, MODE sector, 29 Nov 2026
+Scope: media groups, broadcasters, streaming, music, publishing, film studios, talent and sports agencies, sports leagues and clubs,
+event promoters, ticketing, fitness chains, sports-data and sports-tech companies.
+Stream: Independent web research only (WebFetch). WebSearch used: 0 of 1.
+
+STARTING POINT
+- Read b02 notes_s14_media_sports.txt (gaps: Gulf, Turkey, Korea, China, India, Africa, agencies, leagues, sports data) and
+  b03 notes_t43 (streaming/ticketing/creator). Before researching, every candidate was checked against all batch 3 MAIN/WATCH/input
+  files (scratch_t30/taken.py); 40 NEW names already handled by other runs (e.g. Messe Frankfurt/München/Düsseldorf/Koelnmesse in t45,
+  Fenway Sports Group in in_s14, TelevisaUnivision in in_s27/in_q54, Authentic Brands in in_s13, Wasserman, Teamworks, Kinexon, Believe,
+  Tixr, MACFit, Demirören, Turkuvaz, JoongAng, Lotte Cultureworks, Erke, Evolution Wellness, F45, PGA Tour Enterprises, Bundesliga
+  International, LaLiga, OneFootball, STATSports, Kitman Labs, Grupo Imagen, Two Circles, Recognition Music, Studio Ghibli, Mediapro,
+  AC Milan) were left to them and marked "left out" in DISC.
+
+COUNTS
+- MAIN 27 (Route A 19, B 4, C 4). WATCH 18. DUPS 23. DISC 285 (researched 45, left out 120, not researched 120).
+- check.py: about 420 name/alias/website strings in 8 calls. DISC check results: NEW 201, IN MASTER 59, POSSIBLE 12, F1 PARTNER 7,
+  ALREADY DELIVERED 4, LISTED 2.
+- All MAIN/WATCH records: signals_checked "yes" except Bertelsmann and Golden State Warriors ("no": newsroom loads dynamically /
+  no recent section read). Final re-check of every MAIN/WATCH name, website and alias: all NEW except harmless false matches
+  (SME = S&ME, OM = OM Holdings, Empire = Empire Company, Insomniac ~ Insomnia Cookies) and "Bertelsmann SE & Co. KGaA" LISTED? (see record).
+- Removed during the run: Mainichi Shimbun (alias "The Mainichi Newspapers" IN MASTER); Clarion Events (already in watch_t45; my
+  Route C evidence and the Oct 2026 "Clarion Events to Join Informa" signal are saved in scratch_t30/clarion_evidence.json for the merge).
+
+DISC SOURCES
+- No ranking page yielded a list this run: DISC names come from an analyst seed list (source "") checked with check.py, plus names
+  read on the pages opened. Every MAIN/WATCH fact comes from a page opened today (mostly English/Spanish Wikipedia, plus company pages:
+  bertelsmann.com/company/company-profile, pixellot.tv/news, eventbrite.com/blog/press, overtime.tv/about, clarionevents.com/about-us and /news,
+  messefrankfurt.com press releases, firabarcelona.com press room).
+- Could not open: teamwasserman/wasserman.com (503), seven.sa (403), flash-ent.com (host not allowed), sofascore.com/news (403),
+  wsc-sports.com (404), veo.com/press (404), primedia.co.za (403), platinumlist.net/about (404), clever-fit.com (404), comexposium.com (404),
+  messe-muenchen.de and messe-duesseldorf/koelnmesse press pages (dynamic/404); Wikipedia 404 for OSN, Saudi Entertainment Ventures,
+  Ximalaya, Migu, BookMyShow, WSC Sports, Clarion Events, Comexposium, Playfly, Range Media, Royal Media Services, Primedia, Gametime, VASA.
+
+COVERAGE (MAIN/WATCH)
+- Media groups/publishing: Bertelsmann, Holtzbrinck, A+E Networks, YES Network, NESN(W), Grupo América(W). Music: Sony Music Entertainment,
+  UnitedMasters, Empire(W), Roc Nation(W). Streaming: Youku, Abema, TVING(W), Wavve(W), StarTimes (Africa pay-TV).
+- Sports groups/clubs: City Football Group, Kroenke Sports & Entertainment, Harris Blitzer S&E, Maple Leaf S&E, FC Bayern, FC Barcelona,
+  Tottenham, Olympique de Marseille, Flamengo, Dallas Cowboys, Los Angeles Lakers, Gujarat Titans, Lucknow Super Giants, Delhi Capitals;
+  WATCH: Al Hilal, Ittihad, Rangers, Boca Juniors, Haslam Sports Group, Golden State Warriors.
+- Sports media/tech/ticketing/events: Overtime, Barstool Sports, Pixellot, Eventbrite; WATCH: Sofascore, TickPick, Insomniac, Primavera Sound,
+  Top Rank, Klutch Sports.
+- Regions: US, Canada, UK, Germany, Spain, France, Brazil, Argentina, India, Japan, Korea, China, Saudi Arabia, sub-Saharan Africa.
+
+FLAGS FOR THE USER
+- Parents on the master (own brand kept, user to decide): A+E Networks (Hearst), YES Network (Yankee Global Enterprises), NESN (minority
+  Delaware North), Klutch (UTA investor). Youku's sister Alibaba Cloud is on the master.
+- F1 adjacency: Overtime (Liberty Media investor); Lakers sponsors American Express and MGM Resorts are F1 partners; FC Bayern shareholder
+  Audi runs an F1 team; YES Network shareholders Amazon and Mubadala are F1 partners; Dallas Cowboys stadium partner AT&T (Red Bull);
+  Harris Blitzer owns part of Joe Gibbs Racing (NASCAR); CFG owner linked to Abu Dhabi (Etihad = McLaren partner).
+- Older figures: City Football Group revenue FY2020, Dallas Cowboys revenue 2014 (valuation 2025 used), YES transaction 2019, Barstool
+  revenue 2019, Youku revenue 2014 (Route C used), Pixellot and UnitedMasters funding 2018-2022.
+- Compliance/distress: Barstool (controversies), TVING (2026 data breach), Youku (USD 1.2bn write-off 2023), Top Rank (ESPN deal ended).
+- Left out: The Friedkin Group (its Gulf States Toyota, Auberge and Everton are on the master), Leonine (Mediawan sub, delivered),
+  Main Street Sports Group (FanDuel Sports Network shut down Sept 2026), MBC Korea (listed per page), Living Media (TV Today listed),
+  RCN (listed category), Fira Barcelona (manages Circuit de Barcelona-Catalunya; check GP link), Kyoto Animation (about 180 staff).
+
+NOT DONE / GAPS
+- Gulf events and media (Seven, Flash Entertainment, OSN, Thmanyah, Image Nation, Riyadh Season/GEA vehicles) - pages refused or missing.
+- Turkey, Korea newspapers (Dong-A, Maeil), Japan (Hulu Japan, TVer, Starto, Konami Sports), China (Migu, SMG, Damai, LeFit, Super Monkey,
+  Ximalaya - note Tencent Music is an F1 partner), India (BookMyShow, The Hindu, Lokmat, Patrika, Amar Ujala), SE Asia (SPH Media, VieON,
+  Vidio, Jetts), Africa (Royal Media, Channels TV, Primedia, United Media Services), Latin America (Torneos, Albavisión, Cisneros, Win Sports,
+  Megatlon, Selfit, Bluefit, Sport Life, River Plate, Club América) - in DISC, not researched.
+- Fitness chains (Chuze, VASA, UFC Gym, Clever Fit, Fitness First units), agencies (Excel, Range, Playfly, Gersh), leagues (DFL, Serie A,
+  Saudi Pro League, ATP Media, WTA Ventures), sports data (WSC Sports, Veo, FotMob, 365Scores), ticketing (Sympla, Platinumlist, Ticketswap,
+  Weezevent, Gametime), music (Armada, Anjunabeats, Round Hill), festivals (Untold, Sziget), Inter Milan (revenue section not reached).
+- No IHRSA/HCM, Variety or Billboard power list was opened. Nothing here is exhaustive.

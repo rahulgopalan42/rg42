@@ -1,0 +1,26 @@
+f21_queue (batch 3, queue mode) - notes, 29 Nov 2026
+INPUT: in_f21.jsonl, 80 lines (Exame Melhores e Maiores 2026 Brazil, Fortune 500 Türkiye / ISO 500 2025, ACFIC 2025 Top 500 Private Enterprises China ranks 455-471, Clay 1B-10B brackets). WebSearch: none used (limit 0). WebFetch only.
+check.py run on every name with and without website, on names without legal suffix, English forms and parent/alias names (Altice, MEO, Gazin, WE Soda, Ciner, Fayat, Linde, Champion Iron, Yageo, Atomy, etc.).
+
+RESEARCHED - MAIN (18): Pearce Services (A, USD 1.2bn CBRE acquisition), Plastipak (C), Groupe PEC (C, low), Pretium (A, AUM USD 70bn), Prinzhorn Group (A, EUR 2.4bn revenue), Prime Communications (C, low), Premium Distillers (C, low), Papier-Mettler (C; record written for the German group, input was its UK subsidiary), Plug and Play (C), RDM Group / Reno De Medici (C; recapitalisation = distress; listing status/owners not confirmed on a page), Realty ONE Group (C), Polygroup (C, low), MEO / Altice Portugal (input "Portugal Telecom"; A on paid sponsorship), Tenda Atacado (A), NTS (A), White Martins (A, Linde subsidiary), Gazin / Lojas Gazin (A), Rajby Industries (C).
+  Totals: 18 MAIN + 2 WATCH + 32 DUPS + 28 not researched = 80 input lines.
+RESEARCHED - WATCH (2): Prowiz Group (only a Clay bracket), PTS America (tiny homewares supplier).
+
+LEFT OUT - DUPS:
+  in master / delivered: Phoenix Contact Brasil, Phoenix Contact Middle East, CMS Jant, Mutlu Makarnacılık, Unimed BH (Unimed), Partex Star Group (= Partex Group delivered b02), Razel-Bec (Fayat in master), Eti Soda (WE Soda plant; Ciner in master).
+  F1 partner: Qualcomm Innovation Center.
+  listed: Banco Mercantil do Brasil (BMEB4), Duratex/Dexco (DXCO3), Grupo SBF (SBFG3), MRS Logística (MRSA3B), Ningbo Lygend (HK 2245 / SZ 001246), Beijing Dabeinong (SZ 002385).
+  not a separate company: Paradies Lagardère, Parker Wellbore (merged into Nabors), Pilkington UK and Pilkington Argentina (NSG), Press Glass UK (parent Press Glass Holding checks NEW - worth researching as a group), Pulse Electronics (Yageo), Quebec Iron Ore (Champion Iron mine), Raiffeisen Bank Romania (RBI), Porto Seguro Saúde (Porto, PSSA3), Zurich Minas Seguros (Zurich), Prudential do Brasil (Prudential Financial), Beijing iQiyi (iQIYI, Nasdaq), Q1 Labs (IBM), Quanta Manufacturing Fremont (Quanta plant).
+  single-project vehicle: Afşin Elbistan Elektrik (Afşin-Elbistan A plant, Çelikler Holding - Çelikler itself not checked/researched).
+  not a commercial prospect: Metro İstanbul (municipal transit operator).
+  already researched this batch: Pupu Technology (k18_china_b MAIN as Pupu Supermarket).
+  Zurich Minas and Prudential do Brasil ownership rests on the entity names; their sites returned no usable content - confirm.
+
+NOT RESEARCHED (no page could be opened; no record written):
+  China (ACFIC ranks, no website in input; guessed domains failed, Baidu Baike empty, zh.wikipedia 404, ACFIC PDF 503): Dadao Industrial Technology (Guangdong), Ningbo Junan Holding, Jiangsu Huadi International Holding Group, Xinyang Technology Group, Nantong No.5 Construction Holding Group, Yixing Zijin Copper, Aoyang Group (parent of SZ-listed Aoyang Health 002172; group itself appears private), Fujian Shengyu Investment Group, Guizhou Tongyuan Group. All have ACFIC 2024 revenue USD 4.0-4.2bn, so all would meet Route A if eligible - priority for a later run with a Chinese registry (qcc/aiqicha) or search.
+  Turkey (.com.tr sites reset the connection / 503 through the proxy; tr.wikipedia had no articles): Aras Elektrik Dağıtım, Seval Kablo, Noksel Çelik Boru, S.S. Trakya Birlik (site loads but is JavaScript-only), Mitaş Endüstri, ASF Otomotiv, Mescier Demir Çelik, İzmir Çimento / Çimentaş (a KAP page exists for it, suggesting it is a Borsa Istanbul issuer; Cementir site does not name it - likely listed, unconfirmed).
+  Brazil: Integrada (integrada.coop.br 403), SANCO (cannot identify the company from the Exame entry; exame.com list shows only the top 10).
+  Clay rows: PennEngineering (pemnet.com renders empty), Pharos Trading - Floors and More (DNS failure; 7 LinkedIn staff), Phyto Atomy (DNS failure; may be linked to Atomy, which is IN MASTER), pertambangan fillandhi (DNS failure; 1 employee), Passing Honor LLC (503; 0 employees), Privado NZ (DNS failure), Private Equity Insider (522), Queen Consolidated Energy (no website; name matches a fictional company - likely a bad Clay row), Real Estate One (403).
+Hosts that failed DNS in this session: telecom.pt, altice.pt, lojasgazin.com.br, floorsandmore.net, joinphytoatomy.com, pertambangan-fillandhi.com, privado.co.nz, ri.dexco.com.br.
+
+Signals: newsroom pages opened for Pearce, Plastipak, Prinzhorn, RDM, Realty ONE, Press Glass, Groupe PEC; others marked signals_checked "no" where no news page could be read.

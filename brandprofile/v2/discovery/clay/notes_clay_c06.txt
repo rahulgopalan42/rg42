@@ -1,0 +1,10 @@
+clay_c06 (batch 3, MODE clay, deeper paging, country line) - 29 Nov 2026
+Countries: Turkey; Israel; Egypt.
+Filter on every query: locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held","Partnership","Self Owned"); no industry filter.
+Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch.
+Page caps for a country line: P1=3, P2=2, P3=2. Rows appended after every page.
+Descriptions are shortened excerpts of the Clay text (owner/parent/listing sentences kept); nothing added from memory.
+Two rows carry the country Clay gave, not the HQ filter country: Delek Motors (Clay: Iran), Beit ELGomla (Clay: United States).
+
+(status table: see FINAL section below)
