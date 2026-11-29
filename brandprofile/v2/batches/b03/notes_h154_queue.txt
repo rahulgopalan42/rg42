@@ -1,0 +1,48 @@
+h154_queue NOTES (queue researcher, 29 Nov 2026). Input: in_h154.jsonl, 80 lines. All 80 accounted for.
+
+RESULT: MAIN 43, WATCH 25, DUPS 12 (43 + 25 + 12 = 80).
+
+check.py: every name run with and without website, without legal suffix, under English and local forms and parent names.
+All MAIN names NEW. "Universe" POSSIBLE match "Univers" is an unrelated AI company: kept.
+
+RESEARCHED (MAIN, 43)
+- France, car dealer groups (14): Vauban, Peyrot, Groupe Clim, PLD Automobile, Groupe Michel, Warsemann, Jallu-Berthier,
+  JMJ Automobiles, Groupe Maurel, Groupe Verbaere, Grands Garages du Sud, Groupe Nomblot, Jeannin Automobiles, Groupe Rousseau.
+  Figures confirmed from the JA PDF itself (pdftotext): 2025 and 2024 consolidated revenue. Ownership and news from the French
+  registry (recherche-entreprises.api.gouv.fr) and the Journal de l'Automobile article index for each group. Dealer sites did not
+  resolve. Maurel: JA reports a 'leasing social' court conviction (Jan 2026), put in compliance, article not read.
+- Australia (6): Sci-Fleet Motors, Carlisle Homes, Buildcorp Group (QRU sponsorship to 2029), The Brown & Hurley Group,
+  Delta Agribusiness (100% owned by ASX-listed Elders since Nov 2025, AUD 475m; keeps own brand), Australian Country Choice.
+  Comensura (UK HQ, part of Vertage/Impellam; ATO income mostly pass-through contractor spend, conf low).
+- US / Canada / UK (17): Jensen Meat, High Desert Milk, Dakota Provisions, Fair Oaks Foods, Tip Top Poultry, FPL Food,
+  Clover Sonoma, CEEUS (co-op owned), Security 101 (acquired LVSI Nov 2026), Villa Lighting (site showed titles only, conf low),
+  Bering Straits Native Corp and Doyon (2016 revenue, old), Gay Lea, Red River Co-op, Exceldor, Central 1 (2011 revenue, old),
+  Rix Petroleum (2008 revenue, old). Most US trade-ranking revenues are estimates (EST / * / e), marked as such.
+- Japan (4): Universe (Arcs subsidiary; JPY 151.3bn revenue, profit stated on company page), Sekisho, Higo Bank (Kyushu FG),
+  Otsuka Pharmaceutical Factory (Otsuka Holdings).
+- Korea (1): SeAH M&S (revenue only inferred from CEO Score top-500 entry; conf low).
+
+LEFT OUT (DUPS, 12)
+- listed: Niraku (HKEX Niraku GC Holdings), Lvchengwuye = Greentown Service Group (HKEX), Nanjing High Speed Gear (operating
+  sub of HKEX China High Speed Transmission), Shangrao Jietai (wholly owned main sub of SZSE-listed Hainan Drinda).
+- not a separate company: Okayama Murata (Murata plant), Denso Iwate (Denso site), QVC Japan (national entity), Watahan Home
+  Aid (retail arm of Watahan Holdings, same name), Lianhelihua = Unilever Services (Hefei), Hefei Midea Refrigerator.
+- already delivered: Wukuang 23rd Metallurgical Construction (China Minmetals).
+- input duplicate: Guangxi Chiyi Iron and Steel = Guangxi Chiji (same entity and figure).
+
+WATCH (25)
+- no page (lead figure unverified or only the lead's ranking opened): Greenlit Brands (503), Shadforth's Civil (503 x3),
+  Sato / Boki Sato, Taihei, Shikoku Yakugyo (sites did not resolve; only coki ranking), Poongjeon Nonferrous, GA Korea,
+  S&Y Global (only CEO Score article, which gives no figure), Guangxi Chiji Steel, Jiangsu Dajing, Henan Jinshan, Jiayue Wuchan,
+  Zhong'an Huali, Henan Zhonggangwang (503), Shaanxi Huanghe Mining, Thai Happy Logistics (Thairath 403), MS Groupe (no
+  identity found).
+- holding entities with no identified operating brand (ATO figure is a government record; ABR checked): JK International,
+  Teleric, Roberts Jones Funds Management (likely a fund vehicle), Farleigh Holdings (business name One Tomorrow), Yolarno,
+  Altomonte Holdings.
+- likely part of listed groups, to confirm: Guangdong Jingbangda (JD Logistics name), Guangzhou Sanqi Wenyu (37 Interactive).
+
+NOT RESEARCHED: none. WebSearch used 5 of 6 (Delta/Elders, Niraku listing, Korean revenue, Jietai parent, NGC parent).
+
+GAPS: Chinese provincial-ranking companies have no reachable sites from this session; Korean CEO Score entrants need DART.
+Many dealer and food-processor news pages had nothing dated after Dec 2024 (signals_checked "no" where no news page found).
+Old figures (2008, 2011, 2016) for Rix, the Canadian co-ops and Alaska Native corporations need a current figure.
