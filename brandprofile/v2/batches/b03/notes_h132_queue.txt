@@ -1,0 +1,27 @@
+h132_queue - queue researcher notes (29 Nov 2026)
+INPUT: v2/batches/b03/in_h132.jsonl, 60 lines (20 state holdings v21, 22 China provincial/Zheshang/CCFA rankings k25 + y08c, 17 Turkey Fortune 500 y08c, 1 Brazil). All 60 handled: MAIN 28, WATCH 12, DUPS 20.
+check.py run on every input name (with website where given), on short and English forms, on Chinese names decoded from the CNPP tables, on parents (PGZ, UMC, Hunan Yuneng, Genki Forest, TAV) and trading names (Havaş, Uludağ, Krosno Glass, MuniFin, BC Liquor, LTG, LVM).
+WebSearch used: 6 of 6 (Sichuan Yuneng parent; Hangzhou Minsheng ownership; Krosno owner; United Semiconductor Xiamen / UMC; Sichuan Yuneng again; BC LDB figures).
+
+RESEARCHED - MAIN (28)
+State / public-sector (8): Kremnica Mint (state enterprise, backing only), Kuntarahoitus/MuniFin (100% public sector; EUR 55.6bn balance sheet, not revenue), Latvian Railways (VAS, backing only), Latvian State Forests (route C: 1,443 staff, 1.61m ha), Latvijas Pasts (state-owned, backing only), Lietuvos paštas (route C: 1,500+ Baltic lockers, Omniva auction win; owner from lead only), Liquor Distribution Branch BC (revenue CAD 3.90bn FY24/25 from search-result summary of public accounts PDF; provincial, not federal as the lead said), MESKO (PGZ subsidiary - PGZ IN MASTER: kept and marked; weapons maker, compliance flag).
+Other (3): Krosno (lead's "State Treasury company" is wrong: Krosno Glass S.A. sold by a CVI fund in 2025 to unnamed owners; route C 1,400 staff, 70 countries; WSE return planned 2029), Mercadinhos São Luiz (BRL 1.847bn 2025, 34 stores, Ceará), Hangzhou Minsheng Pharmaceutical Holding (RMB 5.76bn Zheshang; unlisted parent of 301507.SZ Minsheng Health; 21金维他; Indonesia plant Oct 2026).
+China ranking-only (17, conf low): Yunnan Kailong (云南凯隆新材料), Fujian Longcheng (福建省泷澄建设), Xiamen Baofeng (厦门保沣 - xmbaofeng.com is a can-ends maker, not confirmed as the same), Chaojin (内蒙古超今新材料), Guang'an Chengxin Chemical, Xinyuanjing (内蒙古新远景), Quanfa Construction (股份有限公司: listing to check), Dongfang Yongan, Sichuan Hejia, Sichuan Guitong, Fujian Youdao precious metals, Ya'an Anshan Steel, Sichuan Yanchang (炎昶) Metal, Sichuan Shengquan Steel, Jiangxi Naile Copper, Changdachang supermarkets (37 stores), Xiamen Yuanchu Food (209 stores; 股份有限公司: check NEEQ). Chinese names decoded from the CNPP pages; no company site found for any.
+News pages read (signals_checked yes): Kremnica, Krosno, Kuntarahoitus, LDz, Latvijas Pasts, Lietuvos paštas, MESKO, Hangzhou Minsheng (and WATCH: LTG, LB Bulgaricum, Liège). Others "no".
+Fit: all weak except Krosno (heritage glass brand, licensing) and Hangzhou Minsheng (consumer vitamin brand with IP licensing).
+
+WATCH (12)
+'no page' (lead figure kept, marked unverified): Dilek Gıda (dilek.com.tr is Fatih Dilek Gıda - different legal name), Birgi Birleşik Giyim, Erbak-Uludağ (uludagicecek.com.tr bot challenge), Memişoğlu Tarım (memisoglu.com.tr is a concrete firm - not matched), La Poste Tunisienne (poste.tn timed out), MECON (503).
+Page opened, no figure: Land Bank SA, Lithuanian Railways / LTG (2025 annual report linked, not read - likely qualifies), LB Bulgaricum, Lernia, Liège Airport (1.325m t cargo 2025; shareholders not found), Lake Asphalt of Trinidad and Tobago (~200 staff, 90% export).
+
+LEFT OUT - DUPS (20)
+Already delivered b03 (13): Evkur, Yörükoğlu, Karafiber, Hasmer, Yeşim (Yeşim Grup), Tekkeli, Havaalanları Yer Hizmetleri (= Havaş), ABY Plastik, Huzur Plastik, Teknik Alüminyum, Akdeniz Chemson, Tankar, Acarlar. Yuanqisenlin = Genki Forest Xiamen entity (delivered b01).
+Listed: Luyuan Electric Vehicle (Luyuan Group Holding HK.02451, own investor page).
+Not a separate company: Sichuan Yuneng (production base of listed Hunan Yuneng 301358.SZ), United Semiconductor Xiamen (UMC fab; UMC buy-out to 100% announced 2022).
+Not a commercial prospect: Malaysia Rail Link, MRT Corp (sites JS shell / bot challenge - reviewer may verify), Mauritius Broadcasting Corporation (public service broadcaster).
+
+SOURCES THAT WOULD NOT OPEN (final)
+Bot challenge: krosnoglass.com, mymrt.com.my, uludagicecek.com.tr, hzms.com.cn, umc.com. Wikipedia REST: rate-limited (refused). Timeout/empty: poste.tn, meconlimited.co.in (503), mrl.com.my (JS), lakeasphalt.com, mercadinhossaoluiz.com.br (JS), fortuneturkey.com table (JS). 404s on bcldb.com subpages and lvm.lv/en.
+
+NOT DONE
+Annual-report PDFs not opened (LDz, LVM, LTG, Latvijas Pasts, Lietuvos paštas, Lernia, Kremnica, Land Bank) - revenue would turn most state records from backing-only into revenue qualification. No Chinese company site or second source. BC LDB figures should be confirmed on the public-accounts PDF itself.
