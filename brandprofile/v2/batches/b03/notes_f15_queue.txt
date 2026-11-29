@@ -1,0 +1,23 @@
+f15_queue (batch 3, queue mode) - 29 Nov 2026. INPUT in_f15.jsonl: 80 lines, all processed.
+check.py run on every name with and without website, on short names without legal suffix, English forms, brands and parents.
+
+RESEARCHED - MAIN (26):
+ Brazil: Banco Daycoval (family-controlled; shares stopped trading after 2016 OPA; recurring net income ~BRL 450m/quarter 2026), Sertrading (BTG Pactual subsidiary; pays Olympic sailing sponsorships).
+ Turkey: Aydınlı Grup (U.S. Polo Assn./Pierre Cardin/Cacharel licensee, 686 stores, 6,000+ staff), Atakaş Çelik, Toros Tarım (Tekfen Holding, listed parent), Diler Demir Çelik (Diler Holding; site 503, Wikipedia only, conf low), Abalıoğlu Yağ (İzmir Abalıoğlu/Lezita group, not the Denizli Abalıoğlu Holding), Erser Grup.
+ Europe: Florim (Route C), FM World (Route C, MLM), Foncia (Route A via 2016 EUR 1.8bn transaction only - old; revenue on Wikipedia unclear; conf low), Freyssinet (Soletanche Freyssinet/VINCI; Route C), Frigoglass (Route C; parent Frigo DebtCo Plc; Athens listing status unconfirmed - verify before delivery), FRÄNKISCHE Group (Route C).
+ France co-operatives (Top 100 entreprises coopératives 2024, CA 2022 - figures older than three years): Val de Gascogne, Urcoopa, Lact'Union, Espace Coopérative (Espace Revêtements), CAC 68, France Prune (Maître Prunille), Altitude, CAPROGA La Meunière, Terre Comtoise (own site says EUR 97.3m vs ranking EUR 249m - scope to verify), Groupe CAPL.
+ Bangladesh: Fakir Fashion (Route C). China: Vital Technologies Group (13,000+ staff, 20 countries).
+WATCH (4): Ezurio (180+ staff; Clay bracket not credible), FLIK Hospitality Group (Compass Group brand; no own figures), Garnica (7 plants in 2 countries; no figures), Garden City Equity (USD 255m fund).
+
+LEFT OUT - DUPS (23):
+ Master / delivered: Farmasi (delivered b02), Solar Bebidas (= Solar Coca-Cola, master), Doğuş Çay (master), Fronius Österreich (Fronius International in master), Freudenberg Performance Materials (Freudenberg & Co. KG in master), Free (Iliad delivered b02), Furukawa Electric LatAm (now Lightera, which includes OFS - in master; part of listed Furukawa Electric).
+ Listed: STONE (StoneCo, STNE), Farmácias Pague Menos (PGMN3), Ganesha Ecosphere (NSE), VTRM (now Auren Energia, AURE3).
+ Not a separate company: Light Serviços (Light S.A.), Petrogal Brasil (Galp), WEG Equipamentos (WEG), Equatorial Goiás (Equatorial Energia), Whirlpool Brasil, Exor Ventures (Exor), FM Group Benelux (FM World), Flex Precision Plastics (Flex Ltd), Fujikura Automotive America (Fujikura), Garmin Nordic (Garmin), Fasdat Gıda (TAB Gıda supply arm; Burger King in master).
+ Not a prospect: "Fortinet | AI | Partner" Clay row (ineapple.com is a small IT consultancy).
+
+NOT RESEARCHED (27) - no page about the company could be opened:
+ Chinese ACFIC groups (19): Shandong Jiuyang Group, Yasha Holding (likely holding of listed Yasha Decoration 002375 - check), Tongzhou Construction General Group, Fangyuan Holding Group, Sichuan Yekong Group, Jiangsu Wuzhong Group (may be parent of listed Jiangsu Wuzhong 600200 - check), Zhengzhou Zhongrui Industrial Group, Xinghui Chemical Fibre Group, Zibo Xintai Petrochemical, Wanyang Group, Yibai Group (yibaigroup.com 403), Henan Fengli Petrochemical, Hefei Weitianyuntong (Lugo freight platform; check whether listed in Hong Kong), Ningbo Hesheng Group, Shandong Zhonghai Chemical Group, Shandong Keda Group, Jiangsu Lianxin Holding Group, Sichuan Desheng Group Vanadium and Titanium, Jiangsu Binxin Steel Group. Reason: no website in input, guessed domains did not resolve, Baidu Baike shows a security check, zh.wikipedia returned errors/404, WebSearch limit 0.
+ Turkey: Mars Lojistik (marslogistics.com bot-check/403; Fortune Türkiye page empty), Altunkaya İnşaat Nakliyat Gıda (altunkaya.com.tr 503).
+ Others: Faruk Investment Group (farukholding.com 503 repeatedly), Express Stores LLC (expstores.com is a parked domain; express.com gave nothing), Flizcosmetics (vukaniperfumes.co.za does not resolve), Frank Connect Group (domain does not resolve), FX Global Team (domain does not resolve), Foshan Shunde Excellence Furniture (made-in-china page 404).
+
+Sources used: company sites, ri.daycoval.com.br, pt/fr/tr Wikipedia (Auren Energia, Foncia, Diler Holding, Tekfen Holding), Top 100 entreprises coopératives 2024 PDF, Exame ranking (index only). No WebSearch used. All figures carried from the input are marked with their source; Clay brackets are kind "estimated".

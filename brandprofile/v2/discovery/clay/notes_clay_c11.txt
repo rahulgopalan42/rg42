@@ -1,0 +1,55 @@
+clay_c11 (batch 3, MODE clay, deeper paging: the pages clay_c05 did not reach) - 29 Nov 2026
+Filters identical to clay_c05: locations.any(country_name = "<country>" and is_headquarters = true)
+  and company_type in ("Privately Held","Partnership","Self Owned"); no industry filter.
+Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch, no git.
+Paging resumes a query by re-running it (page 1 comes back again) and calling load-more. Page 1s that clay_c05 had
+already saved (Qatar 1B+ p1, Qatar 500M-1B p1, Saudi 200M-500M p1) were read but NOT saved again; I checked that the
+Qatar 500M-1B page 1 returned the same 20 names clay_c05 holds. No name in this file appears in clay_c05.jsonl.
+Descriptions are shortened excerpts of the Clay text (owner/parent sentences kept); nothing added from memory.
+
+Query                                            pages saved   rows  hasMore at stop
+United Arab Emirates HQ | 200M-500M              p1, p2         40    true  (unfinished: more pages exist beyond p2)
+Qatar HQ | 200M-500M                             p1, p2         40    true  (unfinished: more pages exist beyond p2)
+Qatar HQ | 500M-1B                               p2             20    true  (unfinished: p3+ exist)
+Qatar HQ | 1B-10B,10B-100B,100B-1T               p2              5    FALSE (query exhausted: only 25 results; there is no p3)
+Saudi Arabia HQ | 200M-500M                      p2             20    true  (unfinished: p3+ exist)
+Total: 7 new pages, 125 rows. Every page in my task line was read; "Qatar 1B+ page 3" does not exist.
+
+disc_check.py result (125 rows): NEW 94, IN MASTER 16, ALREADY DELIVERED 4, POSSIBLE 9, F1 PARTNER 2.
+NEW by country: Qatar 52 / UAE 27 / Saudi Arabia 14 / Indonesia 1 (Qornex, junk row mis-tagged under Qatar).
+ALREADY DELIVERED: Nakheel, Huda Beauty, Sobha Realty, Meraas.
+F1 PARTNER: Miral Experiences (Yas Island, Abu Dhabi GP), Qatar Duty Free (Qatar GP).
+POSSIBLE (name-match only, need a human look): Transmed (matched TRANS TV - likely false), Sharaf DG (Sharaf Group),
+  North Oil Company (matched "North" - likely false), Darwish Interserve (Darwish Holding), Matrix Incorporated
+  (matched Matrix/Alpine - likely false), Al Jaber & Partners (Al Jaber Group in master), Sunrise Group (Sunrise Farms -
+  likely false), Almana Used Cars (Almana Group), Saudia Cargo (Saudia).
+
+Still unread (a later run can resume with the same queries): UAE 200M-500M p3+; Qatar 200M-500M p3+;
+Qatar 500M-1B p3+; Saudi 200M-500M p3+. Saudi 500M-1B and 1B+ and UAE 500M-1B and 1B+ also had more pages
+when clay_c05 stopped (outside my line).
+
+Observations for the research step (from Clay descriptions only, not verified):
+- Junk / mis-tagged rows to drop: UAE Jobs (2-10 staff), Business Umbrella, Muqawlat (online marketplace), Makler Group
+  (1 employee), Anisha Airlines ("sister concern of qatar airways", no staff), Qornex (Indonesia, 1 employee), Al Jassra
+  (75 staff tagged 500M-1B), CLA Qatar (34 staff), GROUP IMAR (37 staff; IMAR Trading is the operating row),
+  indogardenfoods (no staff count), Almana Used Cars (division of Almana Group).
+- Units of listed groups / JVs (apply the subsidiary and national-entity rules): Aster DM Healthcare (listed in India per
+  its locality "bengaluru"; Medcare is its venture), Masdar (TAQA/ADNOC/Mubadala), Nakheel and Meraas (Dubai Holding),
+  Miral Experiences (Miral), Khidmah (Aldar link? check), ALEC Fitout (ALEC Group), Cleveland Clinic Abu Dhabi,
+  King's College Hospital Dubai, QAPCO (Industries Qatar 80% / Total 20%), North Oil Company (QatarEnergy/TotalEnergies),
+  Waseef (Barwa Real Estate per Arabic text), Apex Health (Estithmar Holding), RKH Qitarat (RATP Dev/Keolis/Hamad),
+  QDVC (Vinci), Gulf Contracting and Darwish Interserve (Interserve), SATORP-type JVs were on p1 only, ARO Drilling
+  (Aramco/Valaris), Johnson Controls Arabia, IKEA Alsulaiman (franchise), Alsalam Aerospace (SAMI), Saudia Cargo (Saudia),
+  Dr Sulaiman AlHabib (listed group), Burjeel (Burjeel Holdings listed?), Mekdam Holding (QPSC - check listing),
+  Conspel Qatar (A&P Group), TXM Solutions (TXM Group), Sharaf DG (Sharaf Group), My Clinic (Nazer Group).
+- State-linked: Masdar, Nakheel, Meraas, Riyadh Air / New Murabba / KAFD / SEVEN / Saudi Railway / Jasara were on Saudi p1.
+- Promising unlisted / own-brand names for research (Clay text only):
+  UAE: Al Masaood, Ali & Sons (Porsche/Audi/VW dealer), Saeed & Mohammed Al Naboodah, AW Rostamani, Seddiqi Holding
+  (watch retail), Sobha (delivered), BFL Group, Transmed, NFPC (Oasis, Blu, Lacnor), Property Finder, CAFU, OSN (KIPCO /
+  Mawarid), Arada, Mazrui International, ALBADDAD, Khaleej Times, Zulekha, Fakeeh, fäm Properties.
+  Qatar: beIN MEDIA GROUP, Al Jazeera, Ali Bin Ali, Al Mana, Saleh Al Hamad Al Mana (Nissan/Renault/Infiniti),
+  Al Abdulghani Motors (Toyota/Lexus), Nasser Bin Khaled Holdings (Mercedes-Benz, MG, Harley-Davidson, Michelin),
+  Teyseer (Suzuki), Alfardan Corporation, Snoonu, Al Emadi, Abuissa, Al Baladi, Sharaka, Al Sraiya Hospitality,
+  Doha Petroleum Construction, Petroserv, Black Cat, Madina, Qatar Shipyard, Boom, IMAR, Al Jaber & Partners, Tanzifco.
+  Saudi: Tamer Group (Mumzworld), ARASCO (ENTAJ), Barns coffee, Laverne perfumes, Jamjoom Pharma, Magrabi, Alkhorayef
+  Petroleum, Zamil Offshore, Dar Al Riyadh, Saudconsult, Mrsool, flyadeal (Saudia group - check).

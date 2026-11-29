@@ -1,0 +1,49 @@
+NOTES k07_sea_anz (batch 3, country mode: Indonesia, Thailand, Malaysia, Vietnam, Philippines, Singapore, New Zealand, Australia second pass). 28-29 Nov 2026.
+Stream: Independent web research. WebSearch used: 1 of 2. The run was cut off by a usage limit on 28 Nov and resumed on 29 Nov from the files on disk.
+
+COUNTS
+- DISC: 908 names. check.py: NEW 611 | ALREADY DELIVERED 133 | IN MASTER 119 | POSSIBLE 34 | LISTED 7 | F1 PARTNER 4.
+  Stage: researched 42 | left out 459 | not researched 407.
+- MAIN: 31 (Route A 27, Route C 4). By country: New Zealand 9, Indonesia 7, Philippines 4, Australia 3, Malaysia 3, Thailand 3, Singapore 2, Vietnam 0.
+- WATCH: 6 (GoTyme Bank, Kalla Group, Sunhouse, UP Education, Cherry Mobile, Crystal Jade). DUPS: 310.
+- MAIN+WATCH = 37, below the 45 target. Reasons are below.
+- signals_checked "yes" on 9 MAIN records; the rest are "no" (no newsroom reachable or not reached).
+- Removed after the final alias recheck: Foodstuffs South Island (regional sister of Foodstuffs North Island, which is on the master) and Sinar Sosro (on the master as "PT. Sinar Sosro (Teh Botol Sosro)").
+  Also moved to DUPS: Batik Air Malaysia (Lion Air Group on master), Melbourne Airport (APAC on master), Bupa Australia (Bupa delivered b01), Asia Pulp & Paper (Sinar Mas delivered b02),
+  MIND ID (Inalum on master), Badak NGL (Pertamina on master), AxiCorp (Axi on master), Healthscope (in receivership since May 2025).
+- Final check.py run on every MAIN/WATCH name, with website, without website and with aliases: no IN MASTER or DELIVERED hits except false matches
+  (EPF vs Malaysia Airlines; HEB Construction vs US grocer H-E-B; ambiguous aliases "TH" and "HEB" removed).
+- Singlife kept in MAIN, but its parent Sumitomo Life Insurance is on the master. Flagged in the record for the user to decide.
+
+SOURCES (names extracted)
+- Deloitte Top 200 New Zealand 2025 index PDF (read with pdftotext this session): figures for the 46 NZ names in DISC. Most other NZ rows were already in disc_k30.
+- IBISWorld Top 500 Private Companies of Australia 2022 PDF (content.ibisworld.com/media/hdfk1o2j/top-500-list-2022.pdf): 494 names with AUD revenue. Figures are older than three years and flagged.
+- IBISWorld Top 500 Private 2026 article (www.ibisworld.com/blog/top-500-private-companies-2026/61/5644/): 17 names (e.g. Pallion AUD 38.1bn, Opal HealthCare AUD 2.5bn). The full 2026 list is behind a download form and was NOT obtained.
+  Result: Australia is close to saturated. Of 511 IBISWorld names, 331 are NEW by name, but almost all large ones are on the master under another spelling (Pallion Group, VGW, Thomas Foods, Hutchinson Builders, Hungry Jack's) or were taken by other runs.
+  check.py misses spelling variants ("Thomas Food International" NEW vs "Thomas Foods International" IN MASTER; "Virtual Gaming Worlds" vs VGW; AxiCorp vs Axi). The remaining Australian NEW names are mostly under AUD 250m or national entities of multinationals.
+- vnr500.vn (VNR500 2026 private ranking): only the top 10 can be read. The ranking's data endpoint was refused by the permission classifier, as in k21. Full VNR500 private list NOT extracted.
+- About 230 SEA candidate names came from the NEW / not-researched rows of disc_k21 and disc_k22 and from the researcher's own candidate list. All were run through check.py.
+  The SEA master coverage is heavy: THACO, TH True Milk, Viettel, VNPT, MobiFone, EVN, Petrovietnam, Sun Group, Mercury Drug, Rebisco, Rustan's, Mydin, Djarum, Wings, Kapal Api, ParagonCorp, Indomaret, Telkomsel, Lion Air Group, King Power, Siam Piwat, The Mall, Mitr Phol, Thai Summit and others are all on the master.
+- Company and Wikipedia pages: English, Indonesian (id.wikipedia, the most productive source for Indonesian SOEs), Vietnamese and Thai Wikipedia. vi and th Wikipedia have almost no articles on private groups.
+
+RATES not in the brief table (approximate): NZD 0.60, IDR 0.000062, PHP 0.0172, MYR 0.22, THB 0.030, VND 0.000039. Original figures are kept.
+
+JUDGEMENT CALLS
+- Sydney Airport qualifies on its 2021-22 AUD 23.6bn takeover value (older than three years) and 42.5m passengers in 2025. Revenue after 2013 was not found.
+- Danantara and EPF/Tabung Haji are sovereign or statutory funds; the user may treat them as holding vehicles.
+- Many Indonesian SOE figures are 2020-2021 (id.wikipedia infobox) and are flagged. The Danantara/BKI holding structure is shown inconsistently on those pages.
+- LandBank and DBP: "aum" fields hold total assets or loan book, labelled as such. They qualify through state backing and income.
+- PAGCOR: the PHP 410bn "earnings" figure is probably industry-wide. It is used only as an indicator, and conf is low.
+- John Holland: ultimate parent is a Chinese state-owned contractor. Sanctions or entity-list exposure was not checked on a page.
+- Fit is honestly low for most NZ co-operatives, state banks and SOEs. They qualify on money only. Best fits: Coda (Visa partner, gaming payments), Sydney Airport, Danantara, Aesop, Tourism Authority of Thailand, Singlife, 2degrees (NZ Rugby sponsor).
+
+NOT DONE / GAPS
+- Vietnam: no MAIN record. VNR500 is blocked beyond the top 10, Vietnamese private groups have few public pages with figures, and vnpay.vn, masterisehomes.com and the vi.wikipedia searches failed. Not researched: Sovico, Geleximco, Masterise, VNPAY, Phenikaa, MISA, Ecopark, Him Lam, Hung Thinh, Van Phuc, Mai Linh, Vissan, Tiki, Be Group, GHN.
+- Thailand private: Viriyah, Saha Group, Siam Motors, Tri Petch Isuzu and MQDC pages had no figures or returned 404. Not reached: Thai Roong Ruang, Grand Sport, FBT, Lebua, GDH 559, Roojai, Mu Space.
+- Malaysia: Yinson and Malaysia Airports have unclear listing status (Wikipedia still shows MAHB listed). Not researched: TNG Digital, Aerodyne, ZUS Coffee, Boh (no figures), Bufori (98 staff, too small), KTMB, FELDA (no figures).
+- Singapore: Patsnap, Pavilion Energy (sold to Shell, per a Temasek snippet), Bacha Coffee, Tee Yih Jia, JTC, MyRepublic, 2C2P, BlueSG and Love Bonito were not qualified on pages opened.
+- Philippines: Motolite/Ramcar and Boysen sites and Wikipedia pages returned 404. Not researched: Potato Corner (15 countries, no figures), Republic Cement, Udenna (holding), Del Monte Philippines (subsidiary of listed Del Monte Pacific), Prime Infra, DMCI Homes, Chooks-to-Go, St Luke's, TV5.
+- Indonesia: Agung Sedayu (listing unclear; the 2025 Tangerang sea-fence controversy is on the page), Jawa Pos (small revenue), Kredivo, Halodoc, Tomoro, Cimory, Combiphar, Dexa Medica, Frisian Flag, Len Industri, Sucofindo, Taspen, IFG, PTPN, ID Food, Airnav.
+- New Zealand Top 200 NEW names not researched: Kaingaroa Timberlands (host not reachable from this session), Tatua, Oregon Group, Kura, City Care, Unison (403), EastPack, MG Marketing, First Gas (owner Clarus not further identified), Electrix, NZ Health Group, CDC Pharmaceuticals, Pamu (404), NZ Steel (owner not confirmed on page), NZAS, Oceania Dairy, Pan Pac, Hellers, Tasman Liquor, Bakels, LIC.
+- Australia: only Sydney Airport, John Holland and Aesop were added. IBISWorld 2026 full list not obtained.
+- None of this is exhaustive.

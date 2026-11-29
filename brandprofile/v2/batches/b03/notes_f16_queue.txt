@@ -1,0 +1,42 @@
+f16_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT: in_f16.jsonl, 80 lines, worked in file order. WebSearch: 0 used (limit 0). WebFetch only. No git.
+check.py run on every name with website, without website, without legal suffix, and Chinese/English forms
+(scratch_f16/args.txt, 194 variants), plus parent and brand names (Koch, Horse, Türksat, Corendon, OPPO, DPSP, Vivo, Allianz, etc.).
+
+RESEARCHED
+MAIN (23): Terres de l'Ouest; Sancak Ecza Deposu; Transpetro; Nantong Construction Group; Edra-Axial (AXIAL network); Glas Trösch Group;
+ Savéol; Gonvarri Industries; Royal FIC; Setur; Kılıç Deniz; Abalıoğlu Lezita; Team Agro; Öznur Kablo; Copa Energia; Granite
+ Telecommunications; Groupe Etam; Groupe GICA; Grupo Casais; Grupo Vall Companys; Gruppo Megamark; Guardian Industries; GP Mobile (Luna Wireless).
+WATCH (9): Gohar Textile Mills; Golden State Lumber; Gransolar Group; Grupa Tubądzin; Gruppo Concorde; Grupo Elcatex; Grestel; Goodday
+ (M M Plastoware India); Grow Way Global. Most WATCH rows rest only on a Clay USD 1B-10B bracket that is implausible for the company's size.
+Notable: AXIAL already sponsors motorsport (Tour Auto 2026); Öznur Kablo names Fenerbahçe women's basketball; Vall Companys EUR 4.6bn revenue,
+ profitable; Guardian is a Koch subsidiary (Koch IN MASTER) - flagged in category_conflict for the user to decide.
+Compliance flags: Transpetro (Lava Jato losses 2015); Groupe Etam (kept Russian operations after 2022); Gruppo Concorde (one company in Russia);
+ Grow Way Global (multi-level sales model).
+
+LEFT OUT (DUPS, 31)
+- In master / already delivered: GRT Jewellers; Grupo DPSP; Drogaria São Paulo (part of DPSP); Şölen Çikolata; Türksat (b01);
+  OPPO (Chongqing) (OPPO in master); Turistik Hava Taşımacılık = Corendon Airlines (in master); Gordon Food Service Canada; Greiner Assistec.
+- Listed: Gotion High-Tech (SZSE 002074); Serge Ferrari (Euronext Growth ALFER); Grupo Lamosa (BMV); Centauro (Grupo SBF, SBFG3);
+  Arezzo (Azzas 2154, AZZA3); Fujian Sunner (operating company Shengnong Development listed SZSE).
+- Not a separate company: General Mills China; Gerflor USA; GETEC Polska; RGE Sul (CPFL); Celesc Distribuição; Equatorial PA; Allianz Seguros;
+  Grupo Phoenix Latam (TekniPlex); GPI Bardon (Graphic Packaging); Good Technology (BlackBerry).
+- Merged away: GVT (into Vivo, 2016).
+- Not a commercial prospect: Gemopolis Industrial Estate; GoldenCity Istanbul / Kuyumcukent; IUPAR (holding vehicle); Hacker (no real company).
+- Duplicate inside the input: second Kılıç Deniz line.
+
+NOT RESEARCHED (17, no record written: no page about the company could be opened)
+- Chinese ACFIC top-500 names (11): Hunan Wujiang Holding Group; Shengda Group; Dahua Group (Shanghai); Daziran (Nature) Steel Group;
+  Lianyungang Yaxin Steel; Jiangsu Guoqiang Galvanizing; Huanan Materials Group; Zhejiang Xiehe Group; Hunan Boshen Industrial Group;
+  Zhenxiong Copper Group; Jiangsu Jiangdu Construction Group. No websites in the input; Baidu Baike returned an empty page; zh.wikipedia has no
+  articles; guessed domains were parked, returned 503, or did not resolve (several .cn/.com hosts gave ENOTFOUND, which may mean they are outside
+  the session's allowed network). All have qualifying ACFIC revenue (USD 4.8-7.1bn) and should go to a run with WebSearch or Chinese
+  registry access. Daziran: check.py "Nature" matched a listed company with a different name (The Nature Holdings) - not the same firm.
+- Modern Karton (site 403/503); Oyak Horse Makine (no page found; likely OYAK-Horse Powertrain JV - Horse Powertrain already delivered in b01,
+  so check before use); CM Hospitalar (site 503; may be the Viveo legal entity, Viveo listed - unconfirmed); Groupe Duval (site 503, no wiki
+  page; Clay description claims EUR 1bn revenue, 6,000 staff); Grupo Procópio (site has no content); GolfMechanix (site 503; 2 employees, Clay
+  bracket meaningless).
+
+Gaps: signals_checked = "no" for 12 of 23 MAIN rows (company sites blocked: Setur, Copa Energia, Transpetro, Lezita, Sancak etc.).
+Turkish company data mostly from Fortune 500 Türkiye pages (EBIT used as profitability basis where shown).
+Sources used: company sites, pt/es/fr/tr/zh/en Wikipedia, fortuneturkey.com, sergeferraribourse.com, grupolamosa.com.

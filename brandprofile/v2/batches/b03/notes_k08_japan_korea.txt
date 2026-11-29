@@ -1,0 +1,61 @@
+k08_japan_korea - batch 3, MODE country (Japan and South Korea), run 29 Nov 2026
+Read first: brief_b03.md (incl. 28 Nov section), tasks.md k08 line, brief_b02.md, brief_discovery.md, notes_k15_japan.txt,
+notes_k16_korea.txt, and the u01/u05/u08 notes. Work concentrated on names k15/k16 left "not researched" plus new candidates;
+every candidate was also checked against all batch-3 MAIN/WATCH files (scratch_k08/b03_researched.txt) so peers' work is not repeated.
+
+COUNTS
+- MAIN 43 (Route A 38, Route B 1 [Otafuku Sauce], Route C 4 [Emart24, OK Financial Group, UCC Ueshima Coffee, Seijo Ishii]).
+  Japan 26, Korea 17.
+- WATCH 5: Bungeishunju (Route B band, no support), SM Group Korea and Bando Holdings (assets only, no revenue found),
+  Lotte Global Logistics and SK nexilis (K-OTC designated: shares trade OTC - same eligibility flag k16 used; user to rule).
+- DISC 180 lines (48 researched and written, 9 researched but not written, 86 left out, rest not researched).
+- DUPS 86 lines (IN MASTER, ALREADY DELIVERED, POSSIBLE same company, LISTED, group aliases, and names already researched by
+  other batch-3 runs).
+- check.py: about 200 names in 5 calls, incl. a final call on every MAIN/WATCH name with website, without suffix and with
+  local-script alias. Final call: all NEW except Lotte Co. (Japan) = POSSIBLE vs Lotte Hotel/Lotte Card (kept: different company,
+  noted in outstanding) and Korean aliases matching "SK Group" (SK Energy and SK nexilis are unlisted subsidiaries).
+- signals_checked = "yes" on all 48 (Wikipedia history / recent-events section read). Many had no dated 2024-26 event on the page.
+- marketing_head_identified = "no" throughout (no page opened named one).
+
+WEBSEARCH: 1 of 2 used: Korean query for the FTC 2025 large business group list -> infogoodman.com ranking (92 groups, KRW tn assets,
+  Oct 2025 basis) which gave Daebang, Jungheung, OK Financial, SM, Bando, MDM, Shinyoung, Daekwang, Sampyo, Sajo, EUKOR (and dups).
+
+SOURCES (names given)
+- https://www.infogoodman.com/2026/04/korea-large-corporate-ranking-by-assets.html : 92 group names; ~15 unlisted-group candidates.
+- disc_k15_japan.jsonl / disc_k16_korea.jsonl "not researched" lists (about 145 names) - main candidate pool.
+- Japanese Wikipedia company articles (ja.wikipedia.org): Yamasa, DBJ, Toyota Battery (ex-Primearth), Panasonic Homes, Mitsui Home,
+  Nikka, Karimoku, Studio Ghibli, Bandai, Ichiran, Otafuku, Mitsuoka, Hitachi Building Systems, Kyocera Document Solutions,
+  FUJIFILM Business Innovation, UCC, GU, Plenus, Konoike, Sato Kogyo, Co-op Mirai, Co-op Sapporo, Co-op Kobe, Hankyu Hanshin
+  Department Stores, Seijo Ishii, NMC/NISMO, Tokyu Store, Lotte, Bungeishunju, Shinchosha, Daimaru Matsuzakaya, Orion (listed).
+- Korean Wikipedia (ko.wikipedia.org): KOSPO, KOWEPO, EWP, KOMIPO, K-water, Korea Airports Corp, EXIM, SK Energy, Hyundai Chemical,
+  SK nexilis, EUKOR, Emart24, Woori Card, OK Financial Group, OK Savings Bank, Daebang, Jungheung, Bando, Hanwha Hotels & Resorts,
+  Toss Bank, HD Hyundai Global Service (listed), SM Group, MDM, Shinyoung, Seoul Milk, Lotte Global Logistics, K2, Genesis.
+- lotte.co.jp (no figures on the pages that loaded). Many ko.wikipedia titles returned 404 (Hyundai Duty Free, K-beauty firms,
+  bhc, Simmons, Naver Financial, HL Klemove, Genesis BBQ) - not researched.
+
+JUDGEMENT CALLS / FLAGS
+- Many figures are older than three years and flagged in fin.period: Korean gencos (FY2016), K-water (2016), Korea Airports (2014),
+  Woori Card (2020), SK Energy (2021), Panasonic Homes (FY2017), Mitsui Home (FY2018), Karimoku (FY2017), Mitsuoka (FY2017),
+  GU (FY2020), Hankyu Hanshin DS (FY2020), Tokyu Store (FY2020), K2 (2019), Seoul Milk (2013), Jungheung (2019), Lotte Japan (FY2010!).
+  Karimoku and Mitsuoka sit at the USD 150M threshold on old data: conf low.
+- Inferred EBITDA: Woori Card (operating profit) and Studio Ghibli (net profit only) - marked kind "inferred".
+- Emart24 revenue unit on Wikipedia is wrong (만원); qualified on Route C (6,700 stores, Malaysia).
+- Parent/sister in F1: Toyota Battery and Panasonic Homes (Toyota Gazoo Racing / Haas); Nikka (sister Peroni with Ferrari);
+  NISMO is Nissan's motorsport arm (strategic, not a sponsor sale). Noted in category_conflict.
+- FUJIFILM Business Innovation uses the listed parent's brand: user may treat it as part of FUJIFILM Holdings.
+- Left out: Toyota Motor East Japan and Toyota Motor Kyushu (production subsidiaries, no own brand; JPY 1.09tn and 1.40tn revenue
+  logged in DISC); Orion Breweries (TSE listing Sep 2025); HD Hyundai Global Service (KOSPI May 2024, check.py did not flag);
+  Seiko Watch (listed parent brand); Jangkum Shipping, Sono Hotels, Global Sae-A, Upbit, OIC Group (aliases/parents of dups).
+- State bodies (Korean gencos, K-water, KAC, DBJ) qualify on revenue/backing but have low F1 fit.
+- Strongest F1 cases (my reading): Kyocera Document Solutions (paid football sponsor in Europe/Brazil), FUJIFILM Business
+  Innovation (Europe entry, football title sponsor), Plenus (league title + stadium naming), Nikka (premium export whisky),
+  UCC (coffee, Singapore holding), Bandai (licensing), GU (youth fashion abroad), Hanwha Hotels & Resorts, Hitachi Building Systems.
+
+NOT REACHED / REMAINING
+- Korean: K-beauty unlisted brands (Mediheal/L&P, Torriden, SKIN1004/Craver, Round Lab), Hyundai/Shinsegae Duty Free, SSG.com,
+  Naver Financial, 42dot, Yogiyo, Nepa, Simmons Korea, bhc, GS Energy, SK Specialty, Lotte GS Chemical, Daekwang, Sampyo, Sajo.
+  Group-level revenue for MDM, Shinyoung, SM, Bando not found. No CEO Score / KED / World Class 300 list opened.
+- Japanese: PlatinumGames, Daito Giken, Ships, Comme des Garcons, Tasaki, Yuraku Seika, Hakkaisan, OGK Kabuto, Yoshimura, Pal System,
+  Albion, Thermos, Hotel New Otani. No Teikoku Databank / TSR / Toyo Keizai unlisted ranking opened (paywalled per k15);
+  no prefecture-level rankings. Not exhaustive.
+- No Apollo. No figures from memory; listing status for Kawai, Lotte Chilsung and Innospace (left out) is researcher knowledge, not verified.
