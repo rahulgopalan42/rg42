@@ -21,7 +21,7 @@ ctx = {}
 for l in open(os.path.join(sd, 'pairs.txt'), encoding='utf-8'):
     p = [x.strip() for x in l.rstrip('\n').split(' | ')]
     if len(p) >= 6: ctx[(norm(p[0]), norm(p[1]))] = p
-dm = {(norm(B.clean(x.get('a'))), norm(B.clean(x.get('b')))): x for x in jl(os.path.join(sd, 'dec_master.jsonl'))}
+dm = {(norm(B.clean(x.get('a'))), norm(B.clean(x.get('b')))): x for fp in sorted(glob.glob(os.path.join(sd, 'dec_master*.jsonl'))) for x in jl(fp)}
 for k, p in ctx.items():
     x = dm.get(k)
     if not x: missing += 1; continue
