@@ -1,0 +1,51 @@
+h32_queue NOTES (29 Nov 2026)
+
+INPUT: v2/batches/b03/in_h32.jsonl, 80 lines, all worked through.
+Result: MAIN 27, WATCH 18, DUPS 35 (27 + 18 + 35 = 80). All lines parse as JSON; no name appears twice.
+check.py run on every name with website, without website, short form / without legal suffix, and on parents and aliases.
+WebSearch used: 6 of 6 (Privalia owner, NG Investeeringud, Bandeirantes Maquinas/Bamaq, Astra Bioplant/Daphna, Minera Bateas, Molokiya).
+
+MAIN (27)
+Route A (revenue or ranking figure): Mestergruppen (NOK 19bn 2025, company page), Akademiska Hus (SEK 7.9bn rental revenue 2025),
+ČEPS (state TSO), Cicar, Privalia Brasil, Srbijagas, Toledo do Brasil, Brasilata, Supermercados Guanabara, Bamaq (Bandeirantes
+Máquinas), Trivium Agronomía y Maquinaria, Frumesa, Nexpoint Materials España, Viesgo Distribución, Astra Bioplant, NG Investeeringud
+(EUR 1.11bn 2025).
+Route B: Molokiya (UAH 5.4bn 2025; UAH not in fixed-rate table, usd_m left null; support in exception_note).
+Route C (Clay lead plus two page indicators; revenue unverified): Metrie, MGS, Mobileum, MOBCO Group, Mobilink Bank, MCAM, Mission
+Critical Group, Milgam, Midis Group, Merlo.
+Signals checked (news page read) for 8: Akademiska Hus, Privalia Brasil, MGS, Mobileum, Mission Critical Group, Srbijagas, Molokiya,
+Merlo. The others: newsroom did not open or showed no dated items ("signals_checked": "no").
+Flags: Merlo appears on a Monza circuit partner page (check.py) - confirm whether it is a current Grand Prix deal before use.
+Mission Critical Group: check.py POSSIBLE 'MISSION' (Alpine) is a different brand. Mestergruppen's largest owner Ferd is on the master
+(Capacity To Confirm); kept as a separate operating company. Privalia Brasil's seller Veepee is on the master; sale to management and
+Order VC agreed Jan 2026, pending Cade. Milgam owns Israel Post (already delivered b03). Mobilink Bank is a sister of Jazz (delivered b03).
+
+LEFT OUT (DUPS 35)
+Already on master / delivered (7): Merieux NutriSciences Israel, Ikea of Sweden, Raben Polska, Molkerei Alois Müller (Theo Müller),
+MOBH, MicroSourcing (brand of Probe Group, delivered b02), Gms Management Solutions (Management Solutions).
+National entity, plant, unit or finance vehicle of a multinational (21): MetLife Chile, MetLife Investment Management, Essity Treasury,
+Ferrovial Corporacion, Banco Société Générale Brasil, Midea RAC North America, Mercedes-Benz Danmark (also F1), NCC Suomi, Michelin
+Romania, Adecco Outsourcing, Mitsubishi Electric Thailand, Carlsberg Danmark, Jabil Hungary, Haier Iberia, Beko Poland Manufacturing,
+Vodafone Romania, Medlog Spain, Atea A/S, SPAR Slovenija, Rimi Latvia, Timac Agro España, Minera Bateas (single-mine subsidiary of
+listed Fortuna).
+Listed (4): Humble Group (Nasdaq Stockholm), MetroGAS (BYMA float), Mix Mateus (Grupo Mateus), Vulcabras.
+Closed (1): Monarch Airlines (ceased 2017). Not a commercial prospect (1): Östersunds Rådhus AB (holding/finance company, 1 employee).
+
+WATCH (18)
+No route shown: Metropolitan Market (10 stores), Mollie Stone's Markets (8 stores), Millet, MIESCOR (Meralco subsidiary, no figures),
+MODENA (has a Russia storefront), Grupo Kallas (identity ambiguous: kallas.com.br is Kallas Mídia OOH), CapeOmega (possibly a holding
+vehicle; NOK 0 operating revenue for the AS in 2025 on proff.no), Axcent of Scandinavia (allabolag entity does not match lead).
+
+NO PAGE (written to WATCH with the lead figure marked unverified)
+Koerich (403/503; Exame figure would meet Route A), Corredor (identity not found), Triple Play (triplay.com.br is a different small firm),
+Daphna Group (domain does not resolve; Coface EUR 1,128m would meet Route A), Metro Línea 1 (503; probably a single-project concession),
+Mibanco (owner/listing not confirmed; credicorp.com does not resolve), Mini Group of Companies (403), Mogitech Global (503),
+Modern Hawally Lab (does not resolve), Mindbridge (503). For the last four the Clay bracket USD 500M-1B is implausible against
+2 to 33 LinkedIn staff (Mindbridge excepted: 6,888).
+
+Hosts that did not resolve in this session (may need allowing): ri.vulcabras.com, www.bandeirantesmaquinas.com.br, www.modernhawallylab.com,
+www.corredorlogistica.com.br, www.kallasincorporadora.com.br, www.daphna.bg, www.minerabateas.com, www.credicorp.com.
+
+Leads for later runs: Groupe Roullier (Timac Agro parent, check.py NEW); Bamaq group revenue for 2024/25; owners of Cicar, Toledo do
+Brasil, Brasilata, Guanabara, MOBCO, MGS, Midis; whether Nexpoint Materials España is a plant of a larger group; Liviko and Balbiino
+(NG Investeeringud brands, check.py NEW).
