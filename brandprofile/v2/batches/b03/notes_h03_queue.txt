@@ -1,0 +1,32 @@
+h03_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT: in_h03.jsonl, 70 companies (Hurun Global Unicorn Index 2026 ranks 1037-1279 and Wikipedia unicorn list). WebSearch: 0 used (limit 0). WebFetch only.
+check.py run on every input name, its Chinese and English forms, renamed/trading names, and with websites where found.
+
+RESEARCHED
+MAIN (36): Sidewalk Infrastructure Partners; Siengine; Valgen; Vivix; Capitalbio; Foxess; Basis; Gem; Jade Bird Display; Kallyope (site now TriGemX Bio);
+Nature's Fynd (now The Fynder Group); Offchain Labs; Pilot.com; Unit; Performance Drone (PDW); Tala Health; Branch Financial; Keyrock; Orderfox (now Gieni AG);
+People.ai (now Backstory); Nimble Rx; Clean Planet; PsiBot; RayNeo; Xinchao; NXin; BeZero Carbon; Axelar; Avenue One; ChipON; Laoxiangji; Top Toy (MINISO subsidiary);
+CalmCar; Cider; Cirkul; Meero (now Diffusely; input name "|Meero" cleaned to "Meero").
+Most MAIN records qualify on the input valuation only (Hurun 2026 valuation, recorded as kind "estimated"); a company page confirmed a funding
+figure for Gem (USD 148M), PDW (Series B >USD 110M, Mar 2026), Tala Health (USD 100M seed, Nov 2025), PsiBot (>USD 100M, Aug 2026), Meero (EUR 205M, 2019),
+Xinchao (company says valued >USD 2bn); Laoxiangji also has revenue (RMB 4.39bn FY2021, older than three years). Strongest prospects on fit: RayNeo (AR glasses, sells in race markets, already an
+Olympic-branded partner per its page title; possible TCL parent to verify), Foxess (5,000+ staff, 90+ countries, European storage projects), Laoxiangji (1,658 restaurants, expanding to Malaysia/Singapore).
+WATCH (6): Triple-1 (no news since 2023); OCSiAl (qualifies on valuation but held back: founded in Novosibirsk by Russian physicists; Russian court action Feb 2025; check before any approach);
+Luoji Siwei (2017 valuation); Mia.com (2016 valuation, status unknown); 3DOM Alliance (stalled, terminated RTO); Loft Brazil Technology (2020 valuation, no figures found).
+
+LEFT OUT (DUPS, 4): Character.ai (Chapter 11, Oct 2026; assets to Disney); Stytch (joined Twilio, NYSE-listed); Nova Labs (= Helium, IN MASTER);
+MindMaze (check.py LISTED? MindMaze Therapeutics; exchange not confirmed on a page).
+check.py near-matches judged to be different companies: Basis vs Basis Technologies (b02); Pilot.com vs Pilot Company (b02); Branch (branchapp) vs Branch Group (b02, contractor);
+Gem vs GEM Co. Ltd (listed); Unit vs United*; Loft vs Loft Orbital; Revolution Precrafted vs Revolut (not researched).
+
+NOT RESEARCHED (24): no page could be opened (most Chinese sites returned 503, domains did not resolve, Wikipedia pages 404, Baidu Baike rendered empty, one WebFetch safety check rate-limited):
+WeView (纬景储能), Deutsche Health (also flagged Germany/Russia: check the Russian exclusion), EXU (exu.com no DNS; exu.io parked), Lantron (联创种业, 503), Nanopore (纳力科技),
+Shulan (树兰医疗, empty page), Simple Love Yogurt (简爱; simplelove.com.cn showed only the brand title "简爱酸奶 - 朴诚乳业（集团）有限公司"), Smart Logic (思朗科技, 503),
+Sunup Fusion (东昇聚变), Zhongyan Alkali (中盐碱业), China Southern Air Logistics (南方航空物流; parent China Southern Airlines is SSE-listed 600029; own listing status not confirmed),
+Keyuan (科元精化, 503), Maxphotonics (创鑫激光, 503), XTool (创客工场; only page title captured), Asia First Media (no DNS), Jollychic (503), Mofang Apartment (503),
+Revolution Precrafted (no DNS, wiki 404), Advanced Dig. Gaming (adg.com is a different company, AirBoss Defense Group), AiEdu (aiedu.com parked), Andalusia Labs (503),
+Ankon (安翰科技; only page title captured), Ascen Power (芯粤能), CCS Electric (中加特电气, no DNS).
+A later run with Chinese-site access (or Crunchbase) should take these 24.
+
+GAPS: few company pages state funding or valuation; Hurun valuations are not confirmed by company pages; many news pages show undated items (recorded as "inferred");
+HQ not stated on several sites. Sources: company sites; en/zh/fr Wikipedia where reachable; Hurun page (opened, confirms index date 25 Jun 2026, valuations as of 1 Jan 2026).

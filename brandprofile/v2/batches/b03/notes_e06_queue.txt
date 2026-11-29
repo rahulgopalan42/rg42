@@ -1,0 +1,31 @@
+NOTES e06_queue (queue mode, batch 3) - 29 Nov 2026
+INPUT: in_e06.jsonl, 80 lines, all processed. WebSearch: 0 used (limit 0). Wikipedia via WebFetch worked; curl to Wikipedia got 429.
+check.py run on every name with and without website, without legal suffix and in English form; final MAIN/WATCH names and aliases re-checked.
+
+RESEARCHED - MAIN (33): McDermott; Alcatel-Lucent Enterprise (Route C); Ampacet (C); Hotel Chocolat; Anjac Health & Beauty; American Vintage (Route B: EUR 123m revenue 2024 + profitable);
+Allied Mineral Products (C); Ambatovy (C); Zertus; Toms Gruppen; Elah Dufour; Quantix; IMC Logistics; Quality Carriers; Canada Cartage; Stevens Transport;
+Unison Networks; Transpower New Zealand; Pāmu; NZPM Group; EastPack; Tegel Foods; Vaden Otomotiv; Volta Motor; Çağ Çelik; Atom Kablo; Leadtech; Entrevias;
+Termotasajero; Sinomach; Nanshan Group; Shanghai Urban Construction Group; Polskie Sieci Elektroenergetyczne.
+Route A records rest on the input ranking figure (kind "reported") unless a newer page figure is added.
+RESEARCHED - WATCH (2): Alger (no AUM found; Clay bracket only), Allermuir (brand of The Senator Group; no brand-level figures).
+
+LEFT OUT (DUPS, 37):
+- In master / already delivered: Alibaba Cloud Global, Cepsa (= Moeve), Hedin Group (= Hedin Mobility Group, b02), Maxima Grupe (b02), Weiqiao Pioneering, Gilbane Building,
+  Özerdem Mensucat (its brand Merinos is in master), Halba (division of Coop; Coop Group in master), Kmart NZ (Kmart Australia), C.I. Cargill de Colombia (Cargill).
+- Listed (12): Gibson Energy, Fluor, Equinor, Dino Polska, Boliden, Telia, Tourmaline Oil, Harbour Energy, Indian Oil, Nio, Wens Foodstuff, Alumil.
+- Not a separate company / national entity: Stellantis México, BBVA Seguros México, MetLife México, Scotiabank Inverlat, Ford NZ, Sime Darby Motor NZ,
+  Groupe SEB Andean, AmpolEV, Orlen Unipetrol RPA, Localiza Veículos Especiais, Banco Bradescard, Saica Natur (unit of Saica Group).
+- Holding vehicle: Carl Bennet AB. Not identifiable companies (Clay junk rows): Angel Investor (angel.co), Anonymous (anon-anon.co).
+
+NOT RESEARCHED (8, no page could be opened; no line written): UISA (uisa.com.br is a JS-only site, no Wikipedia page), GECELCA 3 (gecelca domains unreachable),
+Evolutio Cloud Enabler (site behind Incapsula), Ldeel Proll (no site identified; three elEconomista rows 833-835 show the identical EUR 272.7m - possible list artefact),
+FIBRA / Banco Fibra (403), Agroindustrial Molino Sonora (domains unreachable), American Textile Company (403), Ammeraal Beltech (403).
+
+NAME-MATCH NOTES: "Toms" matches TOMS (US shoes) on the master - different company (Danish confectionery). "McDermott" matches the law firm McDermott Will & Schulte - different.
+Vaden's former name Yıldız Pul is unrelated to Yıldız Holding. "Atom" matches listed ATOM Corporation (Japan) - different from Atom Kablo.
+CANDIDATES FOR A LATER RUN (check.py NEW): Saica Group (S.A. Industrias Celulosa Aragonesa, Zaragoza; 12,000+ employees, 11 countries); The Senator Group (parent of Allermuir;
+check.py POSSIBLE vs Senator Hotels & Resorts - different company); Erdemoğlu Holding (Özerdem's parent side - but Merinos brand is in master).
+WEAK POINTS: signals_checked "no" on 12 MAIN records (news pages blocked or not opened); several ownerships "requires verification" (McDermott, Ampacet, Quantix,
+Canada Cartage, Zertus, Entrevias, Vaden). Hurun "value" figures (Nanshan) are not revenue; Nanshan's own site states revenue 100bn+ (currency not stated).
+NZD has no fixed rate in the brief: usd_m left null for NZD page figures.
+Most of this queue is domestic utilities, trucking and commodity firms with low fit; strongest prospects: McDermott, Alcatel-Lucent Enterprise, Hotel Chocolat, Zertus (Dextro Energy), Vaden Otomotiv, Nanshan Group.

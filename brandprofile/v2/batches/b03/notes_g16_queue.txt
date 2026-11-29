@@ -1,0 +1,33 @@
+g16_queue (batch 3, queue mode) - researcher notes, 29 Nov 2026
+INPUT: in_g16.jsonl, 80 lines (Taiwan, Turkey, Brazil, Colombia, Mexico, Peru, Chile, Kuwait, Lebanon, Egypt, Israel, India, Korea, Morocco, Nigeria, South Africa, Pakistan).
+check.py run on every name with and without website, without legal suffix, and on English/brand forms and parents (Foxconn, Roche, Perenco, Unimed, Derco, Alghanim, Alqueria, Elo, Porto Seguro, etc.).
+WebSearch: 0 used. WebFetch / curl only; Supersociedades 1000 xlsx and the KAP BIST company list read in memory (not saved).
+
+RESEARCHED
+MAIN (23): Ant Yapı, C.A.T., Al-Kharafi & Sons, Ssangyong E&C, YDA İnşaat, Alelo, Kapital México, Aserta, Carvid, Coliman, Norte 19, Química Anastacio,
+  Zeuss, Embotelladora de la Sabana, Gradezco, Corporativo Overall (Route C), Sanko Enerji, Eltaş Transformatör, Oğuz İçecek, Antepsan, ELİN, COPAG (Route C), Alp Havacılık.
+  Low confidence: Norte 19 (site shows no text), Embotelladora de la Sabana and Gradezco (only the Supersociedades row; owner/brands unknown, could be units of multinationals), Aserta.
+WATCH (4): Changan Colombia (COM Automotriz / Vardí), Cross-Cover Insurance, CxO Global Forum, ChenOne (Clay brackets only).
+
+LEFT OUT (DUPS, 39)
+- listed: Hon Precision (TWSE 7769), King Slide, Far EasTone, Hotai, Largan, Alchip, Gold Circuit, Winbond, Unimicron (all on TWSE listed list), Cemindia/ITD Cementation (NSE),
+  Fibra Educa (BMV), Multiplan (B3), Besalco (Santiago), Grupo BMV (S.A.B.).
+- not a separate company: Karoon (ASX), Shikun & Binui Infrastructure, Productos Roche, Ingredion Colombia, CI ADM Colombia, Energisa Sul-Sudeste, Citroën SA, Cummins México,
+  Daikin SA, Azul Seguros (Porto Seguro brand).
+- in master / delivered: Perenco Colombia, Unimed Goiânia, Derco Colombia (b02), Chevrolet Alghanim (Alghanim Sons Group), Productos Naturales de la Sabana (= Alquería, pending confirmation).
+- merged away: Consolidated Breweries (into Nigerian Breweries, 2014).
+- not a commercial prospect: Christ Apostolic Church, CM-TPME, Club Internacional de Arequipa, Club Deportivo Magallanes, Colegio de Contadores de La Libertad, CJ Corredor de Seguros,
+  Metrô São Paulo (state transit), Prodesp (state IT), Centro Comercial Chipichape (single mall).
+
+NOT RESEARCHED (14; no page could be opened)
+- Er Yem Gıda, DEKA Elektronik, RUHA Enerji: company sites unreachable/503 through the proxy.
+- Concord for Eng. & Contracting (Egypt): concord-eg.com is a parked lander; concordeg.com 403.
+- Birmex: birmex.gob.mx 503, gob.mx pages 404.
+- CFMOTO Perú: cfmoto.com.pe renders only a title.
+- CF freight (website given as avito.ma, 403), CIRGAS (cirgas.pe), Citygas.app, COIN OFFRE, Champion South Africa: hosts do not resolve.
+- CSG Talent: csggroup.co.za does not resolve; csgtalent.com is a UK recruiter, identity with the Clay row unconfirmed.
+- Consejo de Recursos Humanos, Crude and Conflict: no website; names suggest an association and a publication (not verified).
+Hosts that may need allowing: www.chenone.com.pk, championsouthafrica.org, cirgas.pe, citygas.app, www.coinoffre.com, www.csggroup.co.za, www.gradezco.com, www.alp-havacilik.com.tr.
+
+GAPS: Clay USD 1B-10B brackets are not credible for most Clay rows here (malls, churches, clubs, brokers). Ownership unconfirmed for C.A.T., Al-Kharafi, Ant Yapı, Zeuss, Aserta.
+Ssangyong E&C's own listing status not confirmed on a page (Global SAE-A group ownership per ko.wikipedia). ELİN published an IPO draft prospectus (2024-09) but is not on the KAP BIST list.
