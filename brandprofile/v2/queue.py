@@ -46,6 +46,17 @@ def likelihood(k, d, c):
     return s
 THR = {'revenue': 150, 'equity_funding': 100, 'valuation': 1000, 'aum': 5000, 'ebitda': 20, 'arr': 50, 'transaction_value': 1000, 'acquisition_value': 1000}
 FUND = {'$50M - $100M': 50, '$100M - $250M': 100, '$250M+': 250}     # Clay's funding range on a result row (a lead: the researcher confirms it)
+RAISED = re.compile(r'(?i)(?:raised|raising|funding|funded|backed by|investment of|secured)[^.;]{0,60}?(?:USD|US\$|\$|EUR|€|£)\s?(\d{1,4}(?:[.,]\d+)?)\s?(million|billion|bn|m|b)\b')
+RAISED2 = re.compile(r'(?i)(?:USD|US\$|\$|EUR|€|£)\s?(\d{1,4}(?:[.,]\d+)?)\s?(million|billion|bn|m|b)\b\s+(?:raised|in (?:total |venture |equity )?funding|of (?:venture |equity )?funding|in venture capital)')
+def raised(desc):
+    """USD millions a Clay description says the company raised (the largest figure next to a funding word), or None; 50 and up only"""
+    best = None
+    for m in list(RAISED.finditer(desc or '')) + list(RAISED2.finditer(desc or '')):
+        try: v = float(m.group(1).replace(',', '.'))
+        except Exception: continue
+        v = v * 1000 if m.group(2).lower() in ('billion', 'bn', 'b') else v
+        if 50 <= v <= 20000 and (best is None or v > best): best = v
+    return best
 rows = []
 for k, r in R.items():
     if r['stage'] != 'New: not yet researched' or norm(r['name']) in queued: continue
@@ -57,6 +68,8 @@ for k, r in R.items():
     lo = X2.REV.get(B.clean(c.get('annual_revenue')))
     size = (usd / THR.get(metric, 150) if usd else 0) or ((lo or 0) / 150 * 0.8)        # how far above the threshold; a Clay bracket counts a little less than a stated figure
     fl = FUND.get(B.clean(c.get('funding_range')))
+    said = raised(B.clean(c.get('desc')))                                                   # the company's own description states what it raised ("backed by $380M in funding"): a lead, like the range
+    if said and (not fl or said > fl): fl = said
     if fl: size = max(size, fl / 100 if fl >= 100 else 0.99)                              # USD 100M+ of funding in Clay counts as a standard figure; 50-100M as the exceptional band
     if metric in ('sponsorship', 'parent_backing') and B.clean(d.get('figure')): size = max(size, 1)
     has_src = bool(B.clean(d.get('source'))) or bool(c)
