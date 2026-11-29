@@ -16,7 +16,16 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 20:26 UTC (newest; the paragraphs below are kept for the history).** Nothing sent since 20:05. A test
+**STATE AT 29 Nov 2026 20:35 UTC (newest; the paragraphs below are kept for the history).** SENT at 20:33 UTC, one .xls card:
+`reports/F1-New-Brands-Research-Only.xlsx` with 9,971 qualified (High 10, Medium 777, Watchlist 6,587, Low 2,597; Tier 1 177,
+Tier 2 619, Tier 3 2,127, Tier 4 3,792, Tier 5 1,045, no tier 2,211) and 2,736 on Verification Required; list page version 8.
+The coverage workbook was NOT rebuilt for this file (the user has the 20:04 one): rebuild it with the next file. Reviews d12
+(`dec_master_7.jsonl`) and d13 (`dec_within_07.jsonl`) applied; 8 names held by the build plus `hold_extra.txt` (Cresyn, Mobly,
+Flexiplan, Emerging Travel Group, Sinai Cement Company, Dreamport, SPI Group (Stoli Group), Tequila Patron, VDK Groep,
+NEOENERGIA S.A, OneLogix Group). Research files in this build that were not in the 20:01 one: h83, h85 to h102, h148, ver_w15
+to w24, ver_z04. Next reviewer names: d14 -> dec_master_8.jsonl, d15 -> within_08 / dec_within_08.jsonl.
+
+**STATE AT 29 Nov 2026 20:26 UTC.** Nothing sent since 20:05. A test
 build stands at about 9,770 qualified and 2,680 to verify. Done since 20:06: (a) z04 applied: `batches/b03/ver_z04.jsonl` (28
 patches), 8 names into `manual_dups.json`, Emerging Travel Group / Sinai Cement Company / Dreamport into `hold_extra.txt`, and
 SPI Group (Stoli Group) and Tequila Patron held too (w22, h98). (b) Two build rules in `build.apply_patch`: a ver record marked
