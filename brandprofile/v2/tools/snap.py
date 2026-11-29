@@ -18,6 +18,11 @@ def scan():
 stop = os.path.join(SP, 'snap.stop')
 if os.path.exists(stop): os.remove(stop)
 seen = {}                                                  # first cycle treats everything as changed, which also picks up anything missed
+ONCE = '--once' in sys.argv                                # one pass and exit (the background loop is limited to two hours): state kept in snap.state
+STATE = os.path.join(SP, 'snap.state')
+if ONCE and os.path.exists(STATE):
+    import json
+    seen = {k: tuple(v) for k, v in json.load(open(STATE)).items()}
 while not os.path.exists(stop):
     now = scan(); changed = [p for p, v in now.items() if seen.get(p) != v]
     if changed and not os.path.exists(os.path.join(REPO, '.git', 'index.lock')):
@@ -32,6 +37,9 @@ while not os.path.exists(stop):
             time.sleep(d)
         seen = now
     open(os.path.join(SP, 'snap.last'), 'w').write(time.strftime('%H:%M:%S', time.gmtime()) + f' changed {len(changed)}\n')
+    if ONCE:
+        import json
+        json.dump(seen if changed else {k: list(v) for k, v in seen.items()}, open(STATE, 'w')); print('snapshot pass: changed', len(changed)); sys.exit(0)
     for _ in range(36):
         if os.path.exists(stop): break
         time.sleep(5)
