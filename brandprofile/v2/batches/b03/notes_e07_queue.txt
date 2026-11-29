@@ -1,0 +1,44 @@
+e07_queue (batch 3, queue mode) - 29 Nov 2026
+INPUT: in_e07.jsonl, 80 lines, all worked through. WebSearch: 0 used (limit 0). WebFetch only.
+check.py run on every input name with and without website, without legal suffix, in English form and on parent/brand names
+(Bosch, Orlen, Volkswagen, H-E-B, OSI, S Group, Arla, Toyota Industries, BNP Paribas Cardif, Zhongtian Holding, Lego, Carlyle, etc.),
+and again on every final MAIN/WATCH name with website and aliases. Only remaining flags: ARMOR GROUP / Armor (POSSIBLE Armor All -
+different company, French inks/films) and Spot Inc. (POSSIBLE Spotlight Group / SpotOn - different companies).
+
+RESEARCHED
+MAIN (25): İzocam; Compañía Cafetera La Meseta; Hirschbach Motor Lines; Arcade Beauty (Route C); First Gas (Clarus group);
+Öz Rize Gıda; Origem Energia; Manitoulin Group of Companies; Arctic Glacier (Route C); Tasman Liquor Company; Bluesun Consumer Brands;
+Leonisa (input entity Sociedad de Comercialización Internacional Girdle & Lingerie - link inferred, verify); WM New Zealand
+(Waste Management NZ); United Road Services; Chocolates Valor; ARMOR GROUP; Slovnaft (MOL subsidiary with own brand); Kargaz;
+Aliança Energia; Spot Inc.; Simpet Akaryakıt; Apsen Farmacêutica; Mizooco; RoadOne IntermodaLogistics; Aspen One (Route C).
+WATCH (2): Armando Alvarez Group (scale only from Clay/LinkedIn text); ASC Engineered Solutions (Clay bracket only).
+Low-fit records kept because a route is met (Kargaz, Simpet, Öz Rize: local businesses with no brand of their own; fit rated 0-1).
+Caution flags: İzocam may still be listed on Borsa Istanbul (IR pages with KAP links, reports to 2019) - verify before delivery;
+Slovnaft infobox says "Public" - verify no Slovnaft shares trade.
+
+LEFT OUT (DUPS, 44)
+Listed: Rongsheng (SZSE 002493), Keyera, Ningbo Tuopu, Oceana Gold NZ, INA, Kraš, Huazhu/H World, Arteche, Outokumpu, Haid,
+Michael Hill, Maire, AsiaInfo, MiniMax (HKEX Jan 2026), Civitas.
+Not a separate company / national entity / plant: Orlen Lietuva, Samsung NZ, AO Globe Life, VW Poznań, VW Group Polska, Mineros
+Aluvial, Lear México, Porto Seguro Capitalização, AXA Seguros, Mondelez Colombia, ASICS EMEA, Newmont Peñasquito, Logirest (STEF),
+ICT Ibérica (ICT Group), FCC Industrial, NZ Aluminium Smelters (Rio Tinto, single site).
+In master / delivered (incl. parent brand): Robert Bosch México, Bosch Elektronika HU, Cardif do Brasil (BNP Paribas Cardif delivered b02),
+H-E-B México, OSI Spain, Arla Foods Ingredients, SOK (S Group), Toyota Industries Europe, Zhongtian Construction (Zhongtian Holding).
+F1 partner: Lego System. Closed/merged: Armstrong Flooring (liquidated), PDC Energy (Chevron 2023), Neptune Energy (Eni/Vår Energi -
+no page opened, requires verification).
+
+NOT RESEARCHED (no page could be opened; 9)
+Market Gardeners (mgmarketing.co.nz 503 repeatedly; Wikipedia 404); Arcadia Group Ltd (arcadiagroup.org.uk 503 - note the old
+Arcadia retail group went into administration 2020, this appears to be a different UK real-estate firm per Clay); Bakels NZ
+(nzbakels.co.nz 403; likely the NZ entity of the Bakels group - check before research); Duty Free Stores Wellington (no site found;
+check relation to DFS Group, which is IN MASTER); Millennium Chocolate Factory (millennium.ua does not resolve, millennium.com.ua 503);
+Ünal Kablo (unalkablo.com 403); Jiangsu Provincial Construction Group, Zhongyifeng Construction Group, Zhejiang Communications
+Construction Group (Baidu Baike returns nothing; company sites 503/unknown; Zhejiang Communications Technology, its likely parent,
+is LISTED per check.py).
+Hosts that did not resolve in this session: millennium.ua, www.bluesun.es, www.bluesunconsumerbrands.com, www.ictgroup.it,
+www.asiainfo.com.cn, www.neptuneenergy.com. Some domain safety checks were rate-limited (tasmanliquor, wastemanagement - retried once).
+
+Leads for later runs (check.py NEW): ICT Group (Italy, Foxy tissue), Ahlatcı Holding (Kargaz's apparent group), AHF Products
+(Armstrong Flooring brand owner), Clarus (NZ energy group; the LISTED? match is a different company), Bakels Group.
+Sources used: company sites, en/es/fr/zh.wikipedia, elEconomista ranking pages, Fortune Türkiye, Hurun methodology page.
+All lines in e07_queue.jsonl, watch_e07_queue.jsonl and dups_e07_queue.jsonl parse as JSON; no name repeats within or across files.
