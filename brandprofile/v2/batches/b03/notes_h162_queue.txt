@@ -1,0 +1,27 @@
+h162_queue - queue researcher notes (29 Nov 2026)
+INPUT: v2/batches/b03/in_h162.jsonl, 80 lines (27 China CNPP provincial rankings, 27 Japan coki prefectural rankings, 26 Australia ATO tax-transparency 2024-25). All 80 handled: MAIN 52, WATCH 14, DUPS 14.
+check.py run on every input name, on record names with website, on English/trading names found (Brian Hilton, Agripak, LoneStar Commodities, Refuel Australia, Pickerings, TFE Hotels, Toga, Competitive Foods, Hungry Jack's, Xpansiv, Mitchell's Quality Foods, Fresh Plaza Union, Paradiso, Kohka) and on parents (Xtep, Ausnutria, Midea, Welling, Xinfa, O-Film, Kamei, Ryobi, Komatsu, Daio Paper, Sanken, JAE, Seiko Epson, Fujikura, Sekisui House, Autosports Group, Moly-Cop).
+WebSearch used: 6 of 6 (Grinding Media, RA (Holdings) 2014, OGOG (Otway), Geiranger Holdings, Pickering Corporation, Consolidated Food Company).
+Ranking pages opened: 13 CNPP tables (Chinese names decoded from them), 16 coki pages, 27 ABR records (abr.business.gov.au) for the Australian entities. Raw pages were parsed in memory/deleted; no pages kept.
+
+RESEARCHED - MAIN (52)
+Australia (9): Brian Hilton Motor Group (= Houma Holdings, via ABR business names), Coogee Chemicals (plants WA/VIC/QLD/Malaysia; customers incl. BP, Chevron, ExxonMobil, BHP), Coral Homes (27,000+ homes), Stoddart, Lite n' Easy (site gave only its title - conf low), Global Retail Brands (House, Robins Kitchen; 300+ stores; Steven Lew), Mortgage House, Ausreo (21 sites), Formbay (Wests Tigers NRL Platinum Partner 2026-27; agreed to be acquired by Xpansiv, which is IN MASTER - decide whether that makes it a master company).
+Japan (19): Maruki Ika Kikai, Ebisu Shoji, Kohka Hirosaki Chuo Seika (figure probably market transaction value), P-Time (pachinko), Komatsu NTC (FLAG: Komatsu is a current F1 partner via Williams; check.py POSSIBLE; kept as a separately named subsidiary with category_conflict "established" - reviewer may drop it), Sendai Toyopet (Kamei group; Kamei listed), Kyoei, Toyota Mobility Toyama, Harmonic, Notake Shokai (Fresh Plaza Union), Takagi, Maeda, Ougiya Shoji (Paradiso pachinko), Hokkaido Shimbun Press, Koyama, Ryobi Systems (Ryobi Group of Okayama, not Ryobi Limited; data leaks Oct/Nov 2026 recorded in distress), Iwachiku, Marubishi Holdings, Takeuchi Press Industries.
+China (24): all rest on the provincial ranking table only (conf low, website not found, baike.baidu.com and baike.com refused 403 - final). Ownership "privately held group" where the list is a private-enterprise list; "requires verification" for Hunan Tea Group and Hainan Shuwu (all-ownership lists; Hunan Tea may be state-controlled). Flags: Jingxi Tiangui Aluminium (possible Xinfa Group link, Xinfa IN MASTER), Jiangxi Jinghao Optical (possible tie to a listed optics group), Henan Hengtong New Material (sister Henan Hengtong Chemical Group on the same list: one prospect), Shaanxi Haiyan (input said Shanxi; list is Shaanxi), Fengrun (FY2023 figure).
+News pages read (signals_checked yes): Coogee, Stoddart, Formbay, Kyoei, Hokkaido Shimbun, Ryobi Systems, Iwachiku, Takeuchi Press (8 of 52). All others "no".
+Fit: almost all are domestic or regional B2B/B2C firms with weak F1 cases (rated honestly low). Best of the file: Coogee Chemicals (oil-major and miner customers), Formbay (pays sports sponsorship), Global Retail Brands (300+ stores).
+
+WATCH (14) - 'no page' (ATO figure verified, business/owner/listing not confirmed on a page):
+Beauty Bay Produce, Discount Tyre And Wheel, Bild Group (bild.com.au 403), Wright Prospecting (probably a royalty/holding company), Grinding Media (possible Molycop link - Molycop already delivered b03), RA (Holdings) 2014, CL Commodities (Agripak; site did not resolve), Pickering Corporation (probably Pickerings Auto Group, Townsville - unconfirmed), Abra Mining (probably a single-project mine company - would then be excluded), Morgan Pastoral, Condesa (Condesa Co.Lab; site 503), Mandala Trading (LoneStar Commodities), Geiranger Holdings, Refuel Australia (Geraldton Fuel Co; site 503).
+
+LEFT OUT - DUPS (14)
+Listed / part of listed group: Autosports Castle Hill (ASX Autosports Group), Xiamen Tebu Investment (Xtep holding), Aoyou Dairy (Ausnutria China entity - listing to verify), Wuhu Weiling Motor Sales (Welling/Midea sales entity - verify).
+Not a separate company (production base / regional entity / single site, per coki descriptions): Fujikura Denso, Tohoku Epson, Sakata Kyodo Power, Ishikawa Sanken, Hirosaki Koku Denshi (JAE), Sekisui House Shamaison PM Tohoku, Iwaki Daio Paper.
+Already known: Medina Property Services (TFE Hotels entity; Toga Hotel Management Holdings delivered b03 - verify), Consolidated Food Company (Competitive Foods / Hungry Jack's, IN MASTER).
+Single-asset vehicle: OGOG (Otway) Holdings (Otway Basin interest, inferred from search).
+
+SOURCES THAT WOULD NOT OPEN / WRONG DOMAINS
+Refused (final): baike.baidu.com, baike.com, bild.com.au, takagi.co.jp. 503: komatsu-ntc.co.jp, condesacolab.com, refuelaustralia.com.au. Did not resolve: p-time.jp and most guessed Japanese and Chinese domains. Wrong company at guessed domain: harmonic.co.jp, ougiya.co.jp, koyama.co.jp, marubishi.co.jp, maeda-store.com, pickering.com.au. Wikipedia not used (rate limit).
+
+NOT DONE
+No Chinese company site or second source opened; ownership of most Japanese and Chinese records rests on the ranking; Australian ownership (families) not named on any page opened.
