@@ -1,0 +1,30 @@
+h108_queue (queue researcher, 29 Nov 2026). INPUT in_h108.jsonl: 80 lines, all handled.
+Researched: MAIN 32 (Route A 23, Route C 9), WATCH 22, DUPS 26. WebSearch used: 4 of 6 (Equis/Vena, Cleerly rounds, Care Health GWP, Carro rounds).
+
+MAIN: Version 1 (C), Patsnap (C), Complexul Energetic Oltenia (C), Cleerly (A funding 372M from rounds), Workstream (A 118M rounds), Insurify (A 129.6M rounds),
+Fieldguide (A 125M stated), Buser (A BRL 700M round), SULO Group (C), Artos Bakery Group (A, Argos card), Aderans (A revenue JPY 79.4bn), SNVI (C), RecargaPay (A 120M+),
+ESR Group (A AUM; input line was ARA Asset Management, merged into ESR Jan 2022), ASKO (A, NorgesGruppen sub, kept and marked), Grassland Dairy (A estimate, low conf),
+SAIC-GM-Wuling (C; GM 44% owner runs Cadillac F1 team - category_conflict established), Care Health Insurance (A GWP, third-party), Carro (A funding), At-Bay (A 295.7M;
+Munich Re agreed to acquire ~Aug 2026), Unity SFB (C), Adaptive Security (A 136M rounds), Amca (C), Farm Credit Bank of Texas (A), Omnicap Group (A AUM, SEC ADV),
+KIWI (A, one regional entity; NorgesGruppen), EWOS (A, Cargill sub), Essci (A, GBP 561.9m Dec-21, old), Irmãos Muffato (A), Hunan Xiangjiang (A, business unknown),
+Agon Electronics (A EUR 210M), Bracchi (A EUR 224M; DHL conflict).
+Lead usd_m corrected: ASKO (10281 -> 1719), KIWI (2650.7 -> 489): NOK figures had been converted wrongly in the lead.
+
+WATCH (no route shown): Bizfi, JVP (AUM 2.18bn < 5bn), theLender (loan volume not revenue), Unchained Labs, Scopevisio, Ceros, Deploy, Spineart, Moneyfellows,
+Big Machine Label Group (split Feb 2026: HYBE part renamed Blue Highway Records; acquisition value belonged to Ithaca Holdings), Enerji Piyasaları İşletme (EPİAŞ: exchange
+operator, 'net sales' is cleared market volume), Snap! Mobile, Encord, Octopus Deploy, K2 Partnering Solutions, ROLLER, Naboo, wadiz (revenue KRW 43.2bn, loss-making),
+A-Kruunu (state rental housing), Einar Kornerup, Regas Comservimpex, Energy Distribution Services.
+
+DUPS: listed - Tüpraş, MTN Uganda, Vedanta Aluminium (listed Jun 2026), Busy Ming (Mingming Henmang, HKEX 1768), Vanke Service (Onewo), NTPC.
+Already delivered / master / alias - GoTyme (GoTyme Bank b03), Supermercados BH (b01), Güneş Ekspres (SunExpress b02), Opet (b02), Duff & Phelps (Kroll b03), Raise (Dhan b03),
+Baykar Makina (master), Sendwave (Zepz, master), Equis portfolio (Vena Energy, master), Qingtuo (Tsingshan, master), Tata Motors PV (F1 partner).
+Not a separate company - Bosch Romania, Carrefour Comércio (Atacadão/Carrefour SA), Hydro Extrusion Denmark, Sichuan Shidaixin (CATL Yibin base), NCC Industry Oy,
+BAM Nuttall and BAM Construct UK (Royal BAM, listed), K2/d&s Management (now Franklin Templeton). Not a commercial prospect - Aarhus Vand (municipal utility).
+
+No page (written to WATCH with lead figure marked unverified): Einar Kornerup A/S (kornerup.dk placeholder, einar-kornerup.dk not resolving, proff.dk 404, list page 500),
+Regas Comservimpex (regas.ro not resolving), Encord (pages 404/truncated). Hosts not resolving in this session: venaenergy.com, tsingshan.com, artos-bakery.com, regas.ro,
+essci.co.uk, einar-kornerup.dk, data.brreg.no (brreg figures taken from the lead, marked).
+
+signals_checked "no" on many MAIN records: news pages 404/403 or not reached (Aderans news 404, careinsurance.com 403, cargill.com 403, farmcreditbank newsroom 404).
+Open questions: Version 1 owner and revenue; Patsnap funding total; Care Health audited GWP; Grassland verified sales; Hunan Xiangjiang business lines; At-Bay completion of
+Munich Re deal; whether NorgesGruppen shares trade (master lists NorgesGruppen ASA).

@@ -1,0 +1,29 @@
+h105_queue (queue mode), 29 Nov 2026. INPUT in_h105.jsonl: 80 lines (40 Nordic turnover-ranking leads from k03_nordics, 40 SEC Form ADV AUM leads from y06_aum_managers). All 80 handled.
+
+RESULT: MAIN 55, WATCH 5, DUPS 20 (55+5+20 = 80).
+
+Sources used
+- SEC Form ADV adviser roster, November 2026 file (ia110226-registered.zip from sec.gov, downloaded and read for the 40 AUM firms; not kept beyond scratch_h105/): legal name, CRD, discretionary (5F(2)(a)) and total (5F(2)(c)) RAUM, employees, offices, fund types, count of control persons that are public reporting companies. Each AUM record uses the discretionary RAUM as its fin entry (kind reported) and lists the roster facts in exception_note.
+- Company sites (one fetch each, newsroom where it existed), allabolag.se (Swedish registry data: company revenue, employees, parent, subsidiaries), PE Professional, Alternatives Watch, galvanizeclimate.com.
+- WebSearch used 6 of 6: Galvanize Climate Solutions (found its real site galvanizeclimate.com), Turn/River fund, Cortec fund, Algebris ownership, Level Four ownership, Ladenburg Thalmann Asset Management parent. Search-summary facts that were not opened on a page are marked "per search summary, not opened".
+
+Researched
+- MAIN Nordic (18): LK Group (Lagerstedt & Krantz; lk.nu = LK Systems/LK Armatur/LK Pex, family-owned, ~480 staff), Vikingbus, Axima, Stureplansgruppen (Baldakinen Holding AB is its parent), Secto Automotive (EUR 235M 2025 on own page), Arctic Securities, Polykemi, EPV Energia (EUR 391M 2025 on own page), Orkla Home & Personal Care (NOK 2.8bn, 100% Orkla ASA, listed parent), Contineo (RTK-Palvelu, owns Rauman Lukko ice hockey), Hedin Construction (parent Hedin Group AB; sister Hedin Mobility Group was delivered in b02), Loiste, SL Yhtiöt, Virala, Erlandsson Bygg, Skeppsviken, Nordr Sverige, LL Trä (Nordström & Co Trävaru).
+- MAIN AUM (37): Galvanize Climate Solutions, Frazier Life Sciences, Hosking Partners, OceanSound Partners, Northside Capital Management, Conestoga Capital Advisors, Stellex Capital Management, GMT Capital, Naya Capital Management, Prowell Financial Management, Provident Trust Company, Prysm Capital, Smartleaf, Glazer Capital, Signature Estate & Investment Advisors (SEIA), Wedbush, Bivium Capital Partners, The Rohatyn Group, North of South Capital, Cortec Group, G Squared, Turn/River Capital, Bernhard Capital Partners, Avista Healthcare Partners, Level Four Advisory Services, Trust Advisors Inc., Dakota Wealth Management, Smith Shellnut Wilson, Merewether, Tilden Park, Silver Rock, Atom Investors, Quantbot, Aspen Grove, Southpoint, The Bollard Group, Algebris Investments (US).
+- WATCH (5): Trutino Capital Management (own page AUM USD 841M; the USD 6.7bn RAUM is gross of leverage), Dan Persson Förvaltning (operating business not identified), Katternö, King Food AS, Turun Seudun Energiantuotanto.
+
+Caveats the scorer and reviewers should know
+- Nordic turnover figures: the largestcompanies.com ranking pages returned HTTP 500 this session, so every Nordic lead figure is marked unverified in exception_note. Verified figures on a page exist only for Secto (EUR 235M), EPV Energia (EUR 391M), Orkla HPC (NOK 2.8bn), and company-level (not group) allabolag figures for Axima AB (SEK 1.27bn), Polykemi AB (SEK 1.27bn), Nordr Sverige AB (SEK 578M). Several leads are group (koncern) figures of a holding company whose own entity is small (Lagerstedt & Krantz, Baldakinen, Erlandsson, Skeppsviken, Hedin Construction Holding, Nordström & Co, Dan Persson).
+- AUM: own-page AUM below the Form ADV figure for Conestoga (USD 3.8bn vs 6.4bn discretionary), Provident Trust ("more than USD 1bn", undated) and Trutino (WATCH). Prowell (USD 1.3bn) and Smith Shellnut Wilson (USD 1.4bn) have mostly non-discretionary RAUM. Algebris (US) is the US arm (4 staff) of the Algebris group; the group should be the prospect. Smith Shellnut Wilson, Northside and Trust Advisors show one control person that is a public reporting company on the roster: ownership to check.
+- Level Four: reported ultimate parent Carr, Riggs & Ingram is IN MASTER (search summary only); kept and marked as the standing rule says.
+- Most AUM firms are small institutional or wealth managers: fit ratings are low and honest; Wedbush, Arctic Securities, The Rohatyn Group, Galvanize, Secto and G Squared are the few with a credible F1 case.
+
+Left out (DUPS 20)
+- On the master / delivered: Geodis Denmark (Geodis), Nammo Sweden (Nammo), Hero Sweden (Hero Group), IKEA Retail Services (IKEA), SAP Finland (SAP is an F1 partner), Mrc Global Norway (MRC Global delivered b03), Ladenburg Thalmann Asset Management (wholly owned by Osaic, delivered b03).
+- National entities or sites of listed groups: SATS Sports Club Sweden, UPS Danmark, Barry Callebaut Sweden, GKN Aerospace Norway, Trustpilot A/S, Jeld-Wen Sverige (Swedoor), Boliden Odda, DSV Contract Logistics, Finnfeeds (IFF), Agilent Technologies Denmark.
+- Merged away: Toma Facility Norge (merged into ISS Facility Services from 1 Nov 2026 per toma.no).
+- Not a commercial prospect: Medley Partners Management (single-family office for the Simons family and foundations), SOS Alarm Sverige (Sweden's 112 emergency service; own site 403).
+
+No page (written to WATCH with the lead figure marked unverified): Katternö (katterno.fi 503 x2, finder.fi empty), King Food AS (kingfood.no 503 x2), Turun Seudun Energiantuotanto (tse.fi does not resolve; www.lagerstedtkrantz.se also did not resolve but LK was reached via lagerstedt-krantz.se -> lk.nu).
+Sites that refused but the company was still written from the SEC roster or press: Algebris (403), Smith Shellnut Wilson (403), Cortec (403), Turn/River (403), Quantbot (503), Aspen Grove (503), Galvanize gcsllc.com (503; galvanizeclimate.com opened), Dakota (empty pages), Atom Investors (404).
+signals_checked: yes on 27 MAIN records, no on 28 (mostly AUM firms whose sites have no news page).
