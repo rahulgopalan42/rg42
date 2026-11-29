@@ -1,0 +1,90 @@
+Clay discovery stream, batch 3, KEY clay_j05h_scale_largest (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05 (whose notes listed "the size bands 5,001-10,000 and 10,001+ on their own" as not run). Tools: mcp__Clay__search-companies
+and load-more-search-results only. No enrichment, no render, no WebSearch/WebFetch, no git.
+Helper: v2/batches/b03/scratch_cla/save_j05h.py (skips any row whose LinkedIn URL is already in any clay_j05*.jsonl file, so earlier j05 rows
+are not saved twice). OUT: v2/discovery/clay/clay_j05h_scale_largest.jsonl, 138 rows. Pages read: 10 (the cap).
+
+Query (one per region/band; NO employee-count floor, unlike j05):
+  company_type in ("Privately Held","Partnership","Self Owned") and company_size = <band>
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(<region or country list> and is_headquarters = true)
+  ("below 200M-1B" read as every bracket up to and including "75M-200M", the same cut j05 used.)
+Clay regions are NAM, LATAM, EMEA, APAC only. Europe and Middle East/Africa were split by country list for 10,001+:
+  Europe = UK, IE, FR, DE, ES, PT, IT, NL, BE, LU, CH, AT, SE, NO, DK, FI, IS, PL, CZ, SK, HU, RO, BG, GR, HR, RS, SI, EE, LV, LT, UA, CY, MT
+  MEA = UAE, Saudi, Qatar, Kuwait, Oman, Bahrain, Turkey, Israel, Egypt, Jordan, Lebanon, Iraq, Morocco, Algeria, Tunisia, Nigeria, Kenya,
+        South Africa, Ghana, Ethiopia, Tanzania, Uganda, Senegal, Angola, Pakistan, Libya, Zambia, Rwanda, Cameroon
+  (Clay rejected "Côte d'Ivoire"; not included.) Clay's APAC region also returns Pakistan.
+
+Part : pages read : rows returned : rows saved (new to the j05 files) : more remained?
+10,001+  NAM                : 2 (p0,p1) : 40 : 31 (9 already in j05/j05b) : YES - UNFINISHED
+10,001+  Europe (33 c.)     : 1 (p0)    : 20 : 14 : YES - UNFINISHED
+10,001+  MEA (29 c.)        : 1 (p0)    : 20 : 17 : YES - UNFINISHED
+10,001+  APAC               : 1 (p0)    : 20 : 12 : YES - UNFINISHED
+10,001+  LATAM              : 1 (p0)    : 20 : 16 : YES - UNFINISHED
+5,001-10,000 NAM            : 1 (p0)    : 20 :  8 : YES - UNFINISHED
+5,001-10,000 EMEA (region)  : 1 (p0)    : 20 : 11 : YES - UNFINISHED
+5,001-10,000 APAC           : 1 (p0)    : 20 : 14 : YES - UNFINISHED
+5,001-10,000 LATAM          : 1 (p0)    : 20 : 15 : YES - UNFINISHED
+Every part still had hasMore = true. Not one part is complete.
+
+Counts by check status (disc_check.py, 138 rows): NEW 100, POSSIBLE 15, ALREADY DELIVERED 14, IN MASTER 6, F1 PARTNER 2, LISTED 1.
+By part: 10,001+ NAM p0 NEW 8 / MASTER 2 / DELIVERED 1; NAM p1 NEW 11 / POSSIBLE 4 / MASTER 3 / DELIVERED 1 / F1 1;
+Europe NEW 9 / DELIVERED 3 / POSSIBLE 2; MEA NEW 14 / POSSIBLE 1 / MASTER 1 / DELIVERED 1; APAC NEW 10 / POSSIBLE 2;
+LATAM NEW 11 / DELIVERED 2 / POSSIBLE 2 / F1 1; 5,001-10,000 NAM NEW 7 / POSSIBLE 1; EMEA NEW 7 / POSSIBLE 3 / DELIVERED 1;
+APAC NEW 12 / DELIVERED 1 / LISTED 1; LATAM NEW 11 / DELIVERED 4.
+Counts by funding_range, all rows: Funding unknown 133; $50M-$100M 1 (Lantmännen Unibake, POSSIBLE); $5M-$10M 1;
+  $1M-$5M 1; Under $1M 2. NEW rows: Funding unknown 98; $5M-$10M 1 (PostEx); Under $1M 1 (Esync Technologies).
+  (KK Group, Regal, WIS, Quest Global, MBRF, Zayo, Oak View Group, TPI,
+  CARE Hospitals carried $50M+ ranges but were already saved in earlier j05 files and were skipped here.)
+So funding ranges add almost nothing in these bands: Clay rarely carries funding for large, old private companies.
+
+Quality warning (main finding of this run): without the employee-count floor j05 used, the 10,001+ band is dominated by LinkedIn sub-pages
+that inherit the parent's size band: country units, product pages, careers pages and job boards. Of the 100 NEW rows a large share are
+units of groups that are listed, on the master or already researched, and should be treated as one prospect with the parent (rule 8)
+or dropped:
+- Units of listed groups (leave out unless the unit itself trades independently): Dell EMC (Dell), SAP Labs India (SAP), Majorel North America /
+  Spain / Saudi / Egypt / Philippines (Teleperformance), Atento Colombia / Argentina (Atento; row says ATTO NYSE - verify current status),
+  ALTEN Switzerland / Portugal (ALTEN), Symbiance (ALTEN), Astek Canada / Iberia (Astek), Saint-Gobain China x2, Bosch Hungary / Türkiye,
+  BSH China (Bosch), Yusen Logistics Japan / SAO (NYK), Specific Diagnostics (bioMérieux), GalaFLEX (BD), Byzzer (NielsenIQ), Corporate
+  Sustainability Assessment (S&P Global), Optimal Design (Deloitte), Abzooba / UST Xpresso (UST), HCLTech Financial Services (HCLTech),
+  Plug Inn (Renault), Majorel, GDF SUEZ Libya (row says listed), DHL eCommerce Türkiye (DHL Group), Aras Kargo (80% Austrian Post),
+  Lafarge Emirates Cement (Holcim), Zoomlion Gulf (Zoomlion), Personal / Telecom Personal Argentina (Telecom Argentina), Grupo Elektra
+  (row does not state listing; verify), Walmart Centroamérica (Walmex), HDI Seguros Argentina (Talanx), Sylvamo Brasil (Sylvamo), Diversey
+  LATAM (Solenis / Platinum Equity - private), americanas advertising (americanas s.a.), United Imaging Healthcare LatAm, T-Systems Asia
+  (POSSIBLE), Telekom eValue (OTE), Nuuday/TDC Brands, GE Power & Water (inactive page), Hyundai Motor India (listed per earlier j05 note),
+  Toyota Tsusho India, Compuware (BMC), DRiV (Tenneco), Purina Mills (Land O'Lakes), Yamaha Corporation of America, Viessmann U.S. (POSSIBLE),
+  ERM Energetics (ERM), SLK (now Altimetrik), Orion Innovation (formerly Ducen) and Orion Innovation México, Avenga LATAM, Trescal units.
+- Not operating companies / junk rows: IEEE Smart Grid (non-profit), Google Artificial Intelligence, Paramount Insights, Reuters Events:
+  Automotive, Siemens Opcenter, Sharkin Pvt Ltd, khabresh.in, India Oil & Gas Careers, بوابة التوظيف السعودي (job board), King Faisal
+  Specialist Hospital (portal page; state hospital), LEAD ESC LTD (3 staff), FCI Group Careers (careers page), ACTHO (non-profit association),
+  CEJAM (civic organisation), Evolution Consulting (recruitment page), VMware Partner, Confidence Group CNG (3 staff), Benvi México (no
+  description), Ameridial (17 staff), Nextgen Technologies (214 staff), Esync Technologies (10 staff), Wayvida (82 staff), Roborax,
+  Jindal Steel & Power Limited (LISTED; page domain lpgcl.com, page is "Power sector professional").
+- Former names / merged: The Brickman Group and ValleyCrest Companies are now BrightView (listed, NYSE BV - verify); TMI Hospitality is
+  Aimbridge (IN MASTER); Servest UK x2 merged with OCS (OCS Group Arabia is OCS's Saudi JV with Zahid Group); Ciber Global is HTC Global
+  Services; IPC Healthcare is TeamHealth (ALREADY DELIVERED); McKesson Health Solutions is Change Healthcare (UnitedHealth); RCD Hotels is now
+  PAM Hotels; Manipal Hospitals row is an outdated page; Soufflet is now part of Groupe InVivo (co-operative); Al-Futtaim Health is
+  IN MASTER (Al-Futtaim Automotive is the same group: one prospect).
+- Rows NEW to the Clay stream in this file that look like real, sizeable private prospects (leads only; figures are the rows' own words,
+  unverified): Apex Service Partners, Flagship Facility Services (6,500+ staff stated), Axiom (born from Flex's Cloud and Power
+  Infrastructure segment - check whether Flex retains it), Inspiring Vet Care (UK vet group), Nathan & Nathan and Connect Resources (UAE
+  HR/labour supply), Nabatat (SAR 2.1bn turnover and 16,000+ staff stated), Cenomi Group (check listing: Cenomi Retail / Cenomi Centers
+  trade on Tadawul), AS Holding (Ahmed Al-Saif), SSEM (Saudi E&M contractor), Flow Shipping and Marine, PostEx, SKH Group (Krishna Group),
+  Padams Group, RSB Global, Aachi Masala Foods, Avaada Electro (Avaada Group), Diksha Technologies, Invensis, Fintech Cloud, Ebix India
+  (parent Ebix Inc. - verify status), PhillipCapital (USD 85bn AUM stated), Central Food Retail (Central Group), PT Astra Daihatsu Motor
+  (Astra/Daihatsu; Astra International is listed), J&F S.A. (family conglomerate; BRL 500bn net revenue stated), RIOgaleão (Aena Brasil;
+  Aena is listed), Grupo Elektra (verify listing), Global Hitss (verify parent), NM Engenharia, Mega Promo,
+  Expresso Princesa dos Campos, Fábrica de Jabón La Corona, Vistra Americas (Vistra, private), Zenith Global (IQ-EQ; POSSIBLE), KK Group
+  was skipped as already in j05. Many of the strongest rows on these pages (Koch, Discount Tire, Chick-fil-A, EF, Expleo, Hager, Savencia,
+  John Cockerill, Cadent, Rödl, SATS, Springer Nature, MBRF, Regal, Quest Global, Hyundai Motor India, PSA Singapore, Trojan, inspiro, ...)
+  were already saved by clay_j05 / j05b-g and are not repeated here.
+  Several listing statements above are flags for the queue researcher to check, not facts established in this run.
+
+Left for a follow-up run (all parts are unfinished; page cap reached):
+- 10,001+: NAM p2+ (split by country: United States by industry, then Canada, Mexico is in LATAM); Europe p1+ (split UK / FR / DE / ES-PT /
+  IT / Nordics / CEE); MEA p1+ (Gulf alone, Turkey alone, Africa alone, Israel/Egypt/Pakistan); APAC p1+ (India alone, China/HK/TW,
+  Japan/Korea, SE Asia, Oceania); LATAM p1+ (Brazil alone, Mexico alone, rest of LATAM).
+- 5,001-10,000: every region p1+ with the same splits; EMEA was run as one Clay region here, so Europe and MEA should be run separately next.
+- Recommended for the follow-up: add estimated_employee_count >= 1000 (or >= 500) to cut the sub-page noise above, or add
+  hierarchy_status filtering if Clay supports a "parent/independent" value, and exclude descriptions containing "now part of", "careers",
+  "job" via `not description contains (...)`.

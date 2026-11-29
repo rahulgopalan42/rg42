@@ -1,0 +1,5 @@
+y12c_owner_managed_nordic_alpine - batch 3, MODE sweep (brief_b04.md). 29 Nov 2026.
+Audit of earlier reading: Handelszeitung/D&B Top 500 Switzerland was read in full in b02 c01_europe (de.wikipedia, 497 rows); trend TOP 500 Austria only its top 28 (k13, v06); largestcompanies.com SE/NO/DK/FI read by k03 (7,465 entities, 97 industry pages timed out); Børsen Gazelle tried by y04 (paywalled). Nobody read Kapital 500, Berlingske Guld 1000, Børsen Top 1000, Talouselämä 500, Veckans Affärer / Di lists, Frjáls verslun 300 or Bilanz family lists.
+
+SOURCES
+SOURCE | Leitbetriebe Austria, all certified member profiles (https://leitbetriebe.at/wp-json/wp/v2/profiles, 184 profiles with staff numbers) | companies on it: 184 | already known: 50 | listed, F1 partner or on the master: 14 | not found anywhere: 131 (116 written; 15 left out as country branches of listed or known groups, or non-commercial bodies, list in scratch_y12c/lb_skipped.json) | of those with a qualifying figure: 0 (staff numbers only; 13 have 1,000+ staff, marked route_hint C indicators)

@@ -1,0 +1,70 @@
+Clay discovery stream, batch 3, KEY clay_j09c2_funded_band_us_east (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09c_funded_band_us_east. Tools: mcp__Clay__search-companies + load-more-search-results only (no enrichment,
+no render, no WebSearch, no WebFetch).
+Base query unchanged from clay_j09c: company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500",
+"501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M"), locations.any(state_or_province in
+("New York","Massachusetts","New Jersey","Pennsylvania","Virginia","Maryland","District of Columbia","Connecticut") and
+is_headquarters = true), one industry at a time.
+ONE CHANGE, so that no page clay_j09c read was read again (a Clay taskId cannot be resumed in a new session): each query adds
+`domain not_in (...)` listing the domains clay_j09c saved for that query. Page 0 of the new query therefore starts where clay_j09c
+stopped, plus the few rows clay_j09c had dropped as already in clay_j01c/j01f/j07 (those reappeared and were dropped again).
+Rows whose domain is in clay_j01c, clay_j01f, clay_j07 or any clay_j09* OUT file (1,716 domains, scratch_cla/j09c2_exclude.json)
+were NOT saved. Saver: v2/batches/b03/scratch_cla/add_j09c2.py. OUT: v2/discovery/clay/clay_j09c2_funded_band_us_east.jsonl,
+149 rows, appended after every page.
+Page calls used: 10 (the cap).
+
+Query : pages read : rows returned : rows saved : more remained?
+Q3 Technology, Information and Internet (from j09c page 2) : 3 : 60 : 54 (6 already saved by j01c/j01f/j07: UVeye, Spyne, Arcana, Jeavio, Applecart, Managed by Q/Eden Workplace)
+   : NO - FINISHED (hasMore false on the third page)
+Q4 Financial Services (from j09c page 1) : 1 : 17 : 10 (7 already saved: Clarity AI, Stonepeak, 73 Strings, Capstone, Fundrise,
+   Walleye Capital, Academy Securities) : NO - FINISHED
+Q5a Biotechnology Research alone (from j09c page 1) : 1 : 18 : 18 : NO - FINISHED
+Q5b Medical Equipment Manufacturing alone : 1 : 10 : 10 : NO - FINISHED
+Q5c Semiconductor Manufacturing alone : 1 : 1 : 1 (Nemotek, Morocco) : NO - FINISHED (the band is empty for US East in Clay)
+Q6 IT Services and IT Consulting (from j09c page 1) : 3 : 60 : 56 (4 already saved, incl. TechTammina saved by j09c with an empty
+   Clay domain) : YES - UNFINISHED (hasMore true after the third page; i.e. j09c p0 + these 3 pages = 80 rows read)
+
+Still unfinished (for a follow-up run):
+- Q6 IT Services and IT Consulting: page 3 onward of the query with domain not_in the j09c Q6 domains (the yield is low: 0 of 56
+  rows had a Clay funding range of $50M+; almost all are IT consulting / staffing firms with "Funding unknown").
+  Add the 56 domains saved here to the not_in list, or split by state (NY+NJ; MA+CT; PA; VA+MD+DC) to page it to the end.
+- Not in this task line, suggested by clay_j09a/j09c: the same industries with year_founded IS NULL and with annual_revenue IS NULL.
+Every other part named in the task line is finished.
+
+Counts by funding_range (all 149 rows): Funding unknown 141; $100M-$250M 1; $50M-$100M 1; $25M-$50M 1; $10M-$25M 2; $1M-$5M 2;
+Under $1M 1.
+By part: Q3 unknown 51, $50M-$100M 1, $10M-$25M 1, $1M-$5M 1; Q4 unknown 8, $10M-$25M 1, $1M-$5M 1; Q5a unknown 18;
+Q5b unknown 9, $100M-$250M 1; Q5c unknown 1; Q6 unknown 54, $25M-$50M 1, Under $1M 1.
+NEW rows only (140): unknown 134, $50M-$100M 1, $10M-$25M 2, $1M-$5M 2, Under $1M 1.
+
+Counts by check status (disc_check.py): NEW 140, POSSIBLE 5, IN MASTER 2, ALREADY DELIVERED 1, F1 PARTNER 1.
+By part: Q3 NEW 54; Q4 NEW 10; Q5a NEW 17 / POSSIBLE 1; Q5b NEW 8 / MASTER 1 / POSSIBLE 1; Q5c NEW 1;
+Q6 NEW 50 / POSSIBLE 3 / DELIVERED 1 / MASTER 1 / F1 PARTNER 1.
+- IN MASTER: Infervision ($100M-$250M; disc_check text "(on your 48-tab sheet)" - only the master excludes, so the queue should
+  re-check with check.py), The Swift Group (master: All New Brands).
+- ALREADY DELIVERED: CBC (cbcinc.ai, b03).
+- F1 PARTNER: Actifio - most likely a name/parent match (Actifio was acquired by Google; its page is old). Not a prospect either way.
+- POSSIBLE, to decide: Tigermed USA (matched Tiger Corporation - different; but it is the US arm of Hangzhou Tigermed, which is
+  listed, so not a prospect), Whale Imaging (matched "Whale" - probably different), Sierra Solutions (matched "Sierra" -
+  probably different), Acrisure Cyber Services (Acrisure is on the 48-tab sheet; one prospect with Acrisure), ClearBridge
+  Technology Group (matched "Clear", Red Bull Racing partner - different company).
+
+Leads worth the queue (Clay funding range or scale stated in the description; confirm on an independent page):
+- DEFY Media ($50M-$100M; 36 staff shown, check whether it still trades).
+- Rows whose description states scale: SoftSages ("over 550 employees"), PROCAL ("over 500 SMEs"), Entrans (500+ technologists;
+  HQ Chennai), Cinntra (400+ experts, 1,500+ clients), TRooTech (350+), Shorthills AI (300+ engineers), Space Inventive (300+),
+  Infinum (400+; Croatian origin), RotoBaller (15 million users a year), Meadowbrook Financial (licensed in 27+ states), Atlantic
+  Coast Mortgage (440 staff).
+- Rows dropped as already saved elsewhere carry the strong funding leads (UVeye "Backed by $380M", 73 Strings "$55 million in
+  Series B" 2025, Stonepeak ~$98bn AUM, Walleye $17bn+): research them from clay_j01c / j01f / j07.
+Not prospects as they stand (from their own descriptions): Convergex (now Cowen), LiftDNA (OpenX, 2012), Makara (Betterment),
+Fiverr Premium (Fiverr, listed), Managed by Q (Eden Workplace), PerfAgents (Testing Mavens), iSimulate (3B Scientific),
+Myridius x Aethereus (Myridius), Shaip (by Ubiquity), Atlantic Home Lending (Mortgage Equity Partners), NinjaSites / NinjaSEM /
+HRSprout / Applet.io (all 500apps: one prospect), Areterna and NEST Scientific USA (US arms of Chinese parents), Tigermed USA
+(listed parent), WODA (an alliance), Powering Precision Health (an event), ML@UVA (student club), Crypto Coin Club (Russian-
+language scam-style page pointing to bitfury.com: NOT Bitfury).
+Non-US rows returned by the state filter (saved with their own country): VPhoto (China), PinjamDuit (Indonesia), Tradelandmark FX
+(Nigeria), PACT Capital (Zimbabwe), Nemotek Technologies (Morocco), Mobiblanc (Morocco).
+Size bands are unreliable as in clay_j09c: most Q3 and Q5a rows labelled 201-500 show 1-25 staff in employee_count.
+Overall: this band (201-1,000 staff, revenue bracket under USD 75M, US East) is now essentially exhausted in Clay for these
+industries apart from IT Services; it yielded almost no venture-funded rows - Clay shows "Funding unknown" for 95% of them.
