@@ -1,0 +1,21 @@
+h98_queue NOTES (29 Nov 2026). Input: in_h98.jsonl, 80 lines; every line handled.
+check.py run on every name, with website, without legal suffix and under alternative/parent names (Maj Invest, TGAC, Patron, Bacardi, AssetMark, Toyota Industries, Toppan, Obayashi, Linde, Alfa Laval, Vattenfall, NoHo, O'Neal, Regent, Kusto, GRP etc.).
+
+RESEARCHED
+MAIN (34 records): Fermat Capital Management, Maj Invest, Apella Wealth, Asset Preservation Advisors, Adhesion Wealth Advisor Solutions, Morant Wright Management, Castle Hook Partners, Redwood Capital Management, NGP, Realterm, Caz Investments, Loop Capital (all AUM via SEC Form ADV, confirmed on adviserinfo API and ADV PDFs); Taxi Stockholm, Jakon, Sport 24, Space Norway (largestcompanies turnover lists, year not stated); Technical Glass & Aluminium (C), Tawa Peru (C), The Boring Company (A funding: USD 3bn Series D on its site), The Functionary (C), Termotecnica (C), Thuan Hai (C), Transmara Sugar (C), The5ers (C), Trusted Health (A: USD 175M total, company release Nov 2021), The Straits Times (A backing: SPH Media Trust, government funding up to SGD 900M), Tequila Patron (A: USD 5.1bn Bacardi deal, 2018), TSL Nigeria (C), Thonburi Group (C), Tashas Group (C), Tul (A: USD 181M Series B, Jan 2022), Toolcraft (A sponsorship: 1. FC Nurnberg shirt), Trofi Pack (A sponsorship: Sparta kit), Turner Freeman Lawyers (C).
+WATCH (28): Rpa Financial (AUM verified but domain for sale; entity of Global Retirement Partners), TechCrunch (owned by Regent since Mar 2025, Regent already delivered), Tambour (Kusto Group; only Clay and a single-database deal value), Tenchi Security, Tekgence, Thermo Systems, TITANS of CNC, The Entrepreneurship Network, U.S. News & World Report, Tamilpreneur, TekWissen, Techo-Bloc, Topper Argentina, Tramarsa, Trolley, TXM Solutions, Too Yumm, Trade-Mart, Total Tickets, Turzem Group, Tree Digital Insurance Agency, Toni Luigi, Tonic Weight Loss Surgery, U-Sport, Tetes Brulees, Trends International, Transceara, Triple M Metal.
+
+FLAGS FOR REVIEW
+- Adhesion Wealth: parent AssetMark is IN MASTER (kept and marked, per standing rule on subsidiaries).
+- Tequila Patron: parent Bacardi IN MASTER; check.py notes 'Patron' on the COTA (US Grand Prix) 365 partner page: confirm whether there is a current Grand Prix deal before use.
+- Thonburi Group: Thai partner of Mercedes-Benz (F1 constructor); category conflict marked.
+- Maj Invest: Danish FSA inspection reports (Apr and Oct 2025, one on AML) noted, not read.
+- The Straits Times: SPH Media circulation inflation (2022) noted under compliance.
+- Toolcraft and Trofi Pack qualify only on a main shirt / kit sponsorship of a professional club (value unpublished): low confidence.
+- Records whose only revenue figure is a Clay bracket are Route C on two page-stated indicators; the bracket is marked unverified in exception_note.
+
+LEFT OUT (DUPS, 18): Ballyrock (Fidelity affiliate, Fidelity on master); Vattenfall Vindkraft (Vattenfall IN MASTER); Wallac Oy, Compass Group Norge, Hewlett-Packard ApS, Restamax Oy, Alfa Laval Aalborg, Linde Gas AS, Toyota Daihatsu Engineering & Manufacturing, Toyota Material Handling Manufacturing Italy, Toshiba T&D India, Thai Obayashi, TOPPAN Edge, Tricentis Test Management for Jira, TW Metals (national entities, plants, products or affiliates of listed / master / delivered groups); Savon Energiaholding (holding vehicle over Savon Voima Oyj, which could be researched as its own prospect); Ostgotatrafiken (public transport authority of Region Ostergotland: not a commercial prospect); TWK Agri (TWK Investments listed on the Cape Town Stock Exchange).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): TekWissen (403), Techo-Bloc (403), Tramarsa (503), Trolley (host not resolvable in this session's network: trolley.com.kw would have to be allowed), Transceara (transceara.com.br not resolvable), Tonic Weight Loss Surgery (403), Trends International (403), Toni Luigi Scavi e Demolizioni and U-Sport (no site found). Wikipedia used sparingly (Space Norway, Sport 24, US News, Straits Times, Patron).
+signals_checked = no for firms whose site showed no news (several AUM managers, Taxi Stockholm, Sport 24).
+WebSearch used: 6 of 6 (Trusted Health, TechCrunch, Tambour, SPH Media, Thonburi, Tul).

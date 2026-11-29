@@ -1,0 +1,21 @@
+h95_queue - queue researcher, 29 Nov 2026. INPUT in_h95.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 21 | WATCH 37 | DUPS 22. check.py run on every name with and without website, plus stripped names, English forms and parents (Otto Group, IKEA, Shaw Industries, Milliken, Gusto, BoConcept, Coller Capital, Sparda-Bank, OXXO, METLEN, Athora, Westwood Holdings).
+
+MAIN by route:
+- A AUM (SEC Form ADV regulatory AUM from the lead; firm registration confirmed on IAPD API for MFN, PointState, Pacific Private Fund Advisors, Slate Path): MFN Partners Management, Northcape Capital, Aquiline Capital Partners, Pacific Private Fund Advisors, Altrinsic Global Advisors, Hollyport Capital, Mairs & Power, The Energy & Minerals Group, Slate Path Capital, PointState Capital; quant Mutual Fund (AMFI-based AUM on Wikipedia, INR 1.04 lakh crore).
+- A revenue: Halton Group (EUR ~340M 2025, company page), Jorton A/S (DKK 1,162M FY2025, annual report; loss-making), Orvis (USD 316M 2021, Wikipedia; old figure, cutbacks 2024-26).
+- A ARR: Plaud (USD 100M ARR, company statement via IT Brief, 18 Jun 2026).
+- A transaction value: Pension Insurance Corporation (Athora acquisition ~GBP 5.7bn, CVC release; completed 27 Mar 2026, Athora release).
+- A sponsorship: Star Casino / STAR SPORT TV (four Belgian Pro League clubs 2025-26, two shirt fronts; Wikipedia season page).
+- C indicators: Packsize, Persico Group, PENTA Electrical Safety Products, Protergia (revenue only Clay brackets: marked unverified; ranked on indicators only).
+
+DUPS (22): already delivered / in master via self or parent: Gusto Investment Services, OXXO Chile, Ingka Services AB, BoConcept Holding A/S, Layout Holdco A/S, Coller Eqt, Sparda-Bank Berlin, Otto International, Patcraft (Shaw Industries). Listed: Parque Arauco, Afarak Group Oyj, Westwood Management (Westwood Holdings, NYSE). Not a separate company: Wacker Chemicals Norway, Unilever Finland, Publicis Groupe México, Stoneridge Electronics AB, PENTA ESP UK, XXL Sport & Vildmark AB, McNeil AB, Petco México, Prince Court Medical Centre (single IHH hospital). Not a commercial prospect: Profamilia Colombia (non-profit).
+
+WATCH (37): Clay-bracket-only companies whose pages gave no confirmed figure or only one indicator (Parallex Bank, Polartec [parent Milliken delivered b03, kept and marked], Polopiqué, Primary Venture Partners, Piveteaubois, Pidherney's, Pro Global, Procon, PROMINOX, Property Management Inc., Propal, PRÜNE, PT HSI, Mowilex, Pigeon Engineering); single-club sponsors (SOL'S, Somar Special Care, SP Combustíveis, Speed Unlimited, Spitze, Sporelli, Sports.bet.ar, SportyTV Africa, SPPE, SpudBros, Stanno, Stars Smile); and no-page companies below.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Oxford International Group (oxfordgroupafrica.com did not resolve), Pharmazone (empty page), Pickering Interfaces (403 / empty), Petroserv (503), Baytoti / Premium Food Company, Prodeco, Pullmen, Etra Oy (403), Axio AS (could not identify the NOK 2.3bn Axio AS; proff.no shows only a small Molde consultancy of that name), Outsource Global (title-only page), and the sponsor leads SOL'S (403), SP Combustíveis (503), SpudBros (503), Stanno (404), Spitze, Sporelli, Sports.bet.ar, SPPE, Somar Special Care, Speed Unlimited, SportyTV Africa, Stars Smile (no site found / empty).
+Wikipedia was rate-limited (429) part of the time; quant Mutual Fund has no article; quantmutual.com about pages returned 403, so its ownership and SEBI history are open.
+
+WebSearch used: 5 of 6 (PIC/Athora, McNeil AB owner, Plaud figures, Starcasino operator, Outsource Global).
+Open points: Packsize equity funding and controlling investor; Plaud funding/valuation (Tencent round at ~USD 1bn reported only second-hand); Star Casino licence holder; Persico and PENTA owners; Halton marketing head.
