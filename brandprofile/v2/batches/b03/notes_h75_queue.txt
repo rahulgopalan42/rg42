@@ -1,0 +1,44 @@
+h75_queue - queue researcher, 29 Nov 2026. INPUT in_h75.jsonl: 80 lines, all handled (MAIN 34, WATCH 19, DUPS 27).
+WebSearch used: 6 of 6 (Vergo/Nextracker; Oda funding; Viuda de Sainz; Club Deba Rent; Xinxing Cathay revenue; Housing.com / REA India).
+
+RESEARCHED - MAIN (34)
+Turkey (ISO 500 / Second 500 FY2025, all 100% private, 0% publicly traded): Çayırova Boru (Yücel group), Vergo Energy
+(Nextracker/Nextpower is a supply and reseller partner, not owner), Bambi Yatak (EBITDA), Kavukçu Group (Ulaş Gıda), Biofarma İlaç
+(EBITDA; not Indonesia's Bio Farma), Nevsac Metal, Tören Çikolata (EBITDA; net loss), İlknak Aquaculture (EBITDA), Abdioğulları Plastik.
+Germany: Goldschmidt (ownership unverified), Baerlocher, Winterhalter, HAWE Hydraulik, Focke & Co.
+Asset managers: Canterbury Consulting, Apogem Capital (parent New York Life is on the master - kept and marked), Jasper Ridge,
+Vinva, Callan, Ascension Investment Management (parent not confirmed; very weak fit).
+Nordics: Gjelsten Holding, Goodvalley, Oda (revenue EUR 508m per Summa Equity; funding from rounds), Framo (Alfa Laval subsidiary;
+input entity Framo Fusa AS).
+Spain: Grupo Transonuba, Madrileña Red de Gas (owners not found), Viuda de Sainz.
+State-owned: TEDA Holding (only FY2015 revenue), Xinxing Cathay (Route C; listed subsidiary under CSRC investigation).
+Other: Gupy (Route B funding), Icafal (managed billing, CLP converted at ~0.00105), Ignition Group (Route C), IMCO (Route C),
+Housing.com (Route B, figures from search summaries; ownership moving to Aurum PropTech).
+
+RESEARCHED - WATCH (19)
+billiger.de (ad pepper Group since 2025; GMV only), BOXT (HomeServe Group; Rangers sleeve sponsor; no revenue), Bodegas Izadi,
+Haleeb Foods, Hilton Pharma, Hola VPN, HD, HR Services, HTB, HV Salfacorp.
+No page (lead figure kept, marked unverified): Club Deba Rent (CNAE 6820, identity unknown), Blackwood Plant Hire (site host did not
+resolve), Bodega Sommos (503), Bodegas Santiso González (domain did not resolve), Bonbloc AI (no figures), British Empire (identity
+unknown), Hospitales Star Médica (site loading error), Indus Pharma (domain did not resolve), Tianjin Real Estate Group (name only).
+
+LEFT OUT - DUPS (27)
+Already delivered / master: Hafele India (Häfele on master), Michael Weinig, Vithas, Onet Iberia, Frode Laursen, Van Mossel Denmark,
+Newedge Advisors (NewEdge Capital Group), Harinera del Valle, IHARA (IHARABRAS).
+F1 partner: Hijos de Rivera (Estrella Galicia 0,0, Williams).
+Listed: Novem (Frankfurt), Hermle (Stuttgart/Frankfurt), Atrium Ljungberg (Nasdaq Stockholm), Hindustan Construction (BSE/NSE),
+Médica Sur (BMV).
+Not a separate company: Johnson Controls Denmark, Hydro Aluminium Iberia, Carrefour Property España, GWM Brasil, Holcim Ecuador,
+SunAmerica Asset Management (Venerable Holdings adviser since Jan 2026).
+Not a commercial prospect / not a company: Sogama (Xunta de Galicia public company), Specialfastigheter (Swedish state landlord to
+prisons and police), Trensurb (public metro operator), Hospital Clínico Universidad de Chile, IDF, Hotel jobs globally.
+
+LEADS FOR A LATER RUN (NEW on check.py, not researched here)
+Venerable Holdings (US; owner of SunAmerica Asset Management; investor group led by Apollo, Crestview, Reverence, Athene affiliates).
+Bright Data (Israel; possible relation to Hola).  Yücel Boru / Kroman Çelik (Çayırova Boru's group).  HomeServe (BOXT's parent).
+Artevino (Izadi's apparent group).  SalfaCorp (HV's parent; listing status unknown).
+
+Hosts that did not resolve in this session: www.wmfi.eu, www.blackwoodplanthire.com, www.bodegassantiso.com, www.indus-pharma.com.
+Sites returning 503/403/406: xxcig.com, teda.com.cn, trensurb.gov.br, hccindia.com, sommos.com, salfacorp.com, housing.com,
+billiger.de, venerable.onlineprospectus.net.
+TRY converted at the brief's fixed 0.025; Turkish figures are FY2025 ISO data in a high-inflation currency.

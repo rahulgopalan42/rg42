@@ -1,0 +1,72 @@
+Clay discovery stream, batch 3, KEY clay_j05e2_scale_europe_lower_floor (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j05e_scale_europe. Query = j05e's Q1 unchanged except the staff floor lowered from 2,000 to 500:
+  company_type in ("Privately Held","Partnership","Self Owned") and estimated_employee_count >= 500
+  and company_size in ("1,001-5,000","5,001-10,000","10,001+")
+  and (annual_revenue is_null or annual_revenue in ("0-500K","500K-1M","1M-5M","5M-10M","10M-25M","25M-75M","75M-200M"))
+  and locations.any(country_name <part> and is_headquarters = true)
+Tools: mcp__Clay__search-companies and load-more-search-results only. No enrichment, render, WebSearch, WebFetch or git.
+OUT: v2/discovery/clay/clay_j05e2_scale_europe_lower_floor.jsonl, 109 rows. Helper: v2/batches/b03/scratch_cla/save_j05e2.py,
+which leaves out any row whose domain or LinkedIn URL is already in v2/discovery/clay/clay_j05*.jsonl (and repeats inside this run).
+Pages read: 10 (the cap).
+
+Part : pages : rows returned : saved (rest already in the j05 series) : more remained?
+1 Bulgaria, Serbia, Croatia, Slovenia, Slovakia, Estonia, Latvia, Lithuania, Ukraine, Cyprus, Malta : 1 : 2 : 0 : NO - complete
+2 Ireland, Greece                     : 1 :  5 :  0 : NO - complete
+3 Germany                             : 1 : 13 :  9 : NO - complete
+4 France                              : 2 : 40 : 30 : YES - unfinished after p1
+5 Italy                               : 1 : 15 : 14 : NO - complete
+6 Spain                               : 1 : 20 : 14 : YES - unfinished after p0
+7 Sweden, Norway, Denmark, Finland, Iceland : 1 : 16 : 11 : NO - complete
+8 United Kingdom                      : 2 : 40 : 31 : YES - unfinished after p1
+Note on parts 1 and 2: "from the page the control query stopped at" cannot be applied literally, because the floor-500 query is a
+different (narrower) result set from the no-floor control; it was run from p0 and returned only 2 and 5 rows, all already saved by
+j05e's control p0. So for Eastern Europe, Ireland and Greece even a 500 floor is nearly empty: most companies there show < 500 LinkedIn
+staff. Only the no-floor control query (p1+, hasMore true in j05e) can reach them.
+
+Counts by funding_range (saved rows):
+ Germany 9: Funding unknown 9
+ France 30: Funding unknown 29; $250M+ 1 (Insider One - IN MASTER; Clay shows it under France but HQ UAE/Turkey)
+ Italy 14: Funding unknown 14
+ Spain 14: Funding unknown 14
+ Nordics 11: Funding unknown 11
+ UK 31: Funding unknown 25; $100M-$250M 1 (Kurt Geiger); $50M-$100M 1 (GO Outdoors); $25M-$50M 2 (Wasabi, LEON); $5M-$10M 1
+   (Furniture Village); $1M-$5M 1 (Freightliner)
+ All 109: Funding unknown 102, $250M+ 1, $100M-$250M 1, $50M-$100M 1, $25M-$50M 2, $5M-$10M 1, $1M-$5M 1.
+ NEW rows (82): Funding unknown 76; $100M-$250M 1 (Kurt Geiger: lead only, confirm equity vs debt/acquisition and current owner);
+   $50M-$100M 1 (GO Outdoors: likely parent JD Sports, listed - verify); $25M-$50M 2; $5M-$10M 1; $1M-$5M 1.
+
+Counts by check status (disc_check.py, 109 rows): NEW 82, POSSIBLE 11, ALREADY DELIVERED 10, IN MASTER 6.
+ By part: Germany NEW 5/POSS 2/DELIV 1/MASTER 1; France NEW 27/POSS 2/MASTER 1; Italy NEW 11/POSS 2/DELIV 1; Spain NEW 12/POSS 1/DELIV 1;
+ Nordics NEW 7/POSS 2/DELIV 1/MASTER 1; UK NEW 20/POSS 2/DELIV 6/MASTER 3.
+
+POSSIBLE rows (for the queue; a Clay row is a lead, not a fact):
+- Mobilize Financial Services - France: matches Mobilize FS, current F1 partner (Alpine); Renault group captive - leave out.
+- Decathlon Deutschland, Decathlon UK: country units of Decathlon (on master) - leave out.
+- DEHN SE (vs Dehner), SPAL (vs Spalding), Migross (vs Migros), Maxbo (vs Max Bögl), Senior Compagnie (vs Senior plc), Veritas organic
+  supermarkets (vs Veritas Finance/Capital), The White Company (vs White & Case): name collisions, different companies - treat as NEW.
+- Stena Adactum AB: investment arm of the Stena Sphere; Stena AB is on the master - probably same group, leave out unless shown independent.
+
+NEW rows that are out of scope or need care on their own row's words:
+- Subsidiaries of listed groups (rule 7: record parents): CIAT (Carrier Global), Sofrecom (Orange), BBVA IT España (BBVA), Schindler S.A.
+  (Schindler), Citec Group (Cyient), Gfi España (Inetum), Howden Insurance Local UK (Howden Group - verify listing), Comdata France
+  (Konecta), Visma Finland (Visma), AXEO Services (La Poste Groupe, state-owned), Eurocar (Porsche Holding, private), CARTERCASH (Mobivia),
+  GEPSA (Newrest), Liveli (Les Petits Chaperons Rouges), Fitness World (now PureGym), ECOM (Morson Group), Worldpanel/Fifty5Blue skipped or master.
+- Not operating companies: Deutschland (junk page), Confederazione italiana agricoltori (association), Asispa and Intress (non-profit
+  associations), ALDI Danmark (closed 30 Nov 2023).
+- Data errors: IPERAL domain is lnk.bio; Gold Care Homes country US (row says Uxbridge, UK); inwi is Moroccan (Clay says France).
+- Ownership notes worth carrying: FIS (Bain Capital), Hager (family, EUR 3bn turnover per row), Jean Lain Mobilités (EUR 1.2bn revenue per
+  row), Expleo (EUR 1.4bn revenue per row - skipped, already in series), BTL Industries (privately owned, 4,500 staff), Piñero (family),
+  Biltema (IN MASTER), Springer Nature (skipped; already in series), INOVYN (row gives 4,300 staff; INEOS unit - verify), EM&E Group
+  (defence: Escribano, compliance check), Cadent (skipped).
+
+Finding: lowering the floor from 2,000 to 500 roughly quadruples the Western European yield (Q1 gave 25 rows for this region; this run 109
+new to the series) and finds many 1,000-5,000 staff family and PE-owned operators (care, childcare, retail chains, restaurant groups,
+dealer groups) with revenue brackets of 75M-200M. Clay's funding field is "Funding unknown" for 94% of rows, so this stream finds the
+revenue and indicator routes, not the funding route.
+
+Still unfinished (for a follow-up run, not done because of the page cap):
+- Floor-500 query: France p2+ (hasMore true), Spain p1+ (hasMore true), United Kingdom p2+ (hasMore true). Expected to be long: split
+  UK and France by company_size ("5,001-10,000"/"10,001+" first, then "1,001-5,000" by industry).
+- Floor-500 query never run for: Portugal on its own, Netherlands, Belgium, Luxembourg, Austria, Switzerland, Poland, Czechia, Hungary,
+  Romania (j05 ran these only with the 2,000 floor).
+- No-floor control (from j05e): Eastern list p1+ and Ireland/Greece p1+ still unfinished; these are the only way to reach that region.

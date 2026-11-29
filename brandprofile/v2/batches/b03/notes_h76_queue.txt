@@ -1,0 +1,19 @@
+h76_queue NOTES (29 Nov 2026)
+Input: 80 lines (in_h76.jsonl). All 80 handled: MAIN 36 / WATCH 19 / DUPS 25.
+check.py run on every name with and without website, without legal suffix, and on trading/parent/English names (Erbe Elektromedizin, Schoeller-Bleckmann, Karadeniz, Tat Bakliyat, Exlabesa, Renfe, Northwestern Mutual, Kantar, etc.). Older-sheet notes ignored as instructed. "Tide AS" is POSSIBLE vs Tide Construction (b02): different company (Norwegian bus operator vs construction), kept.
+
+MAIN by route: A 32 (revenue: Turkish ISO 500 x7, Spanish elEconomista 2024 x7, Weltmarktführerindex x5, Nordic largestcompanies x3; EBITDA: Atlasdenim; AUM via SEC Form ADV x8; sponsorship: Callant Insurance), C 4 (Karpowership, Jamef Transportes, Jakson Green, Caja Rural de Zamora).
+- Strongest F1 fit: Karpowership (45 Powerships, 8,500 MW, 20+ countries; Seatrium deals Oct 2026; sells to governments in Gulf/Asia/Brazil). Then Kannegiesser, Grenzebach, HÜBNER, NEUMAN & ESSER, SW (global German Mittelstand, B2B), Öztiryakiler (kitchen equipment, 130 countries).
+- AUM managers: regulatory AUM from SEC adviser roster (2 Nov 2026). Alyeska and Linden are hedge funds: regulatory AUM is gross (leverage) - flagged in exception_note. Parnassus is majority-owned by listed AMG (2021, ~USD 530m). ALPS Advisors is in the SS&C ALPS group (ultimate parent inferred from branding). Wealthspire and Pacer owners not confirmed on a page.
+- Weltmarktführerindex revenue has no year: kind "estimated".
+- Exceptions to watch: Logirail (state "SME SA"; parent believed Renfe, ALREADY DELIVERED b01, not confirmed; may lack a separate commercial identity), Extrusionados Galicia (link to Exlabesa not confirmed), IQV (site 503; ranking figure only), Callant (qualifies only on top-flight back-of-shirt deal; scale unknown).
+- Öztiryakiler: ISO page shows 51% foreign ownership; foreign shareholder not identified (could be a listed group).
+
+WATCH 19: Bualá, Buxtrade, Cantabria Telecom (small; second-tier shorts/sleeve/side deals not substantial), Capital Credit Union (Hibernian deal not seen in the part of the kits table read), Caravan Fragancias (Real Zaragoza main shirt sponsor; company pages 503), Casino Buenos Aires Online, Cedars-Sinai (LA28 Official Supporter; lead says non-profit - DUPS if confirmed), and 12 Clay rows with only a modelled bracket and at most one sourced indicator: Infinit-O, Intelliswift (LTTS subsidiary), INTELS Nigeria, Interwood, Iris Software, J. (Junaid Jamshed), Jasara PMC, Jolly Tur (3,500 staff; needs second indicator), Jubaili Bros, KAD Construction, Kanmo Group, Karina Plásticos.
+
+DUPS 25: master/delivered: Sennheiser, Starlinger, C. Erbe (=Erbe Elektromedizin), Mason Street Advisors (Northwestern Mutual), Kantar IBOPE Media (Kantar). Listed: SBO, Consti, Lindex Sverige (Lindex Group plc), Karsan. Not a separate company: ING España&Portugal, ING Italia, Sweco Danmark, Sweco Norge, Smurfit Westrock Nervion, CBRE Real Estate, Venator P&A Finland, Johnson Controls Arabia. Same prospect: Karadeniz Holding (under Karpowership). Not a commercial prospect: Vegfinans (toll company), Johns Hopkins Health Plans, JHAH (captive Aramco health provider). Not a company (Clay junk rows): Jobs et offres d'emploi, Jobs Finder, JakartaKerja, JoRecycle.
+
+No page (written to WATCH with the lead's figure unverified): Iris Software (403), Jasara PMC (host does not resolve), Kanmo Group (maintenance page), Caravan Fragancias (503), Casino Buenos Aires Online (403), Capital Credit Union (503), Cedars-Sinai (403).
+Hosts that did not resolve in this session (need allowing in network settings if wanted): www.cajaruralzamora.es, www.cajaruralzamora.com, www.jasarapmc.com.
+signals_checked "no" where no dated news page could be read (mostly Turkish and Spanish ranking-only companies).
+WebSearch used: 5 of 6 (Pacer ownership, Parnassus/AMG, Caja Rural Zamora, Jamef, Junaid Jamshed).
