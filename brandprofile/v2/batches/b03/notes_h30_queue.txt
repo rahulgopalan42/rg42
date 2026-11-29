@@ -1,0 +1,39 @@
+NOTES h30_queue (queue researcher, 29 Nov 2026). INPUT v2/batches/b03/in_h30.jsonl: 80 lines, all handled.
+Every input name was run through check.py with and without its website, and parents, brands, legal-suffix-free and English forms were also checked.
+
+RESEARCHED
+MAIN (25): Coren (input Novafrigsa, Coren's beef plant), Kave Home (input Julia Grup Furniture Solutions), Salvesen Logística,
+ Restauravia Food, La Llave de Oro (input Inmobiliaria Mar), Daniel Aguiló Panisello, API Movilidad, Seguros RGA (input RGA Mediación),
+ Banco BS2, Let's Rent a Car (parent Grupo Águia Branca already delivered b03: kept and marked), Vilma Alimentos,
+ Lwart Soluções Ambientais (Copa Truck motorsport partner), CS Brasil (100% Simpar, listed parent), Granado (Freeman 65%, Puig 35%),
+ Lojas Torra (Route C), ZPR (Hit Casino + ZPR Media), Viada (input "LT UAB" = VIADA LT UAB in the Coface PDF), Hent, LATICRETE (C),
+ LEITNER (C, HTI Group), Leviat (C), LK Group (C, owns the NBL), LAPO Microfinance Bank (C, low), Life Pharmacy (C), Lifetime Products (C).
+WATCH (12): Petro & Biofuel Trading (3 staff, no brand), Laminazione Sottile, Latium Enterprises, LUMA Energy, Lili Pink (Route C met
+ but held: search snippet reports a May 2026 intervention over alleged money laundering, unverified), Leopards Courier, M-Gas,
+ Groupe Lymouna-Matysha, LimeLife by Alcone, Lanzhou Lanshi Hengchang, Leopard Sports Inc., Lundsholt Dohme AS Poland.
+
+LEFT OUT (DUPS 43)
+ Master / delivered / F1 partner (via parent or brand): Norlys Energi, Andel Energi, Leoni Egypt, Leighton Asia (CIMIC), Iveco CZ, DHL Freight
+ Sweden, Ragn-Sellsföretagen, Kaefer RIP, EDP Nordeste, Banco Bradesco BERJ, Mabe, ALDI Magyarország, KLS Ugglarps (Danish Crown),
+ Lindenmeyr Munroe (CNG), LifeProof (OtterBox), Lotus's Malaysia (CP Group), Coop Midt-Norge (Coop Norge), OK Detaljhandel (OK-Q8),
+ Levolor (Hunter Douglas).
+ Listed: Cloetta, Industrivärden, Orizon VR, Track & Field (B3: TFCO4).
+ National entity / unit / not separate: Michelin Polska, Thermo Fisher Brno, Celltrion Healthcare Hungary, BYD Smart Device Hungary,
+ Autoliv Romania, Coca-Cola HBC Polska, Sungrow Iberica, Alten Spain, LG Monitors & PCs, Lecico for trading, Ignitis UAB, CS Wind Offshore,
+ Hospital São Rafael (Rede D'Or), Le Figaro Immobilier.
+ Other: Louis Berger (merged into WSP), LNG Canada and Autopista Vasco Aragonesa (single-project vehicles), Lindéngruppen (holding of
+ delivered Beckers / Höganäs), Bidegi (public agency), Law Society of African AI Professionals (association).
+
+NO PAGE (WATCH with the lead figure marked unverified): Lanzhou Lanshi Hengchang (503), Leopard Sports Inc. (domain did not resolve),
+ Lundsholt Dohme AS Poland (no website). Own sites refused but other pages used: Salvesen (503), Restauravia (404/503), La Llave de Oro (503),
+ Banco BS2 (403), Let's (503), Granado (403), Hent (403), Leviat (403), HTI Group (503), Kave Home (429), CS Brasil (did not resolve),
+ cswindoffshore.com and ri.tf.com.br did not resolve.
+
+FIGURES
+ Spain: elEconomista ranking FY2024 sales (opened, plus each company page). CEE: Coface CEE Top 500 2025 PDF (downloaded to scratch, text
+ checked; '*' entries for ZPR and Viada not explained). Brazil: Exame Melhores e Maiores 2026 figures are taken from the lead; the Exame page
+ showed only its top 10 when opened, so they are not re-confirmed. Clay brackets are kept as estimates only.
+
+LEADS FOR LATER: Colart (artists' materials, owned via AB Wilh. Becker by Lindéngruppen; check.py NEW); Grupo Imesapi (parent of API Movilidad,
+ owner unknown); Hypnos Group / Brand Collective (LK Group's Queens Lane Capital); HTI Group sister brands POMA, PRINOTH, DEMACLENKO (all NEW).
+WebSearch used: 6 of 6 (Track & Field listing, Kave Home, Let's Rent a Car, Laminazione Sottile, Lili Pink, Levolor). The Coface PDF was downloaded to scratch to read two rows and then deleted.
