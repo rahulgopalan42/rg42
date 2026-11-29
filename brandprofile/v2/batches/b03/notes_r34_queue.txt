@@ -1,0 +1,27 @@
+r34_queue (batch 3, queue mode) - input in_q34.jsonl, 80 lines, all worked in file order. Verified 2026-11-29. WebSearch used: 0.
+check.py run on all 80 names plus about 110 aliases, parents and short names (legal suffix removed, websites added).
+
+RESEARCHED
+MAIN (27): Gateway Casinos (C), GBfoods (A), Royal Brunei Airlines (C), F45 (C), Druni (A), Gonvarri (A, recorded under the input name "Gonvarri I Centro De Servicios" with Gonvarri Industries as alias), Power Electronics (A, input name "Power Electronics España"), Global Village Dubai (C), SalamAir (C), Fitness24Seven (C), Global Wind Service (C), Gocil (C), Rivella (A, sponsorship), Fjällräven (C, subsidiary of Fenix Outdoor), Scenic (C), Services industriels de Genève (A, input 2022 revenue), Feldschlösschen (A, input 2022 revenue; beer category blocked by Heineken), Thomas Sabo (C), Graham Packaging (C), Rothkötter (A), Reser's Fine Foods (A, 2017 revenue; NASCAR sponsor), Roshen (A, 2023 revenue; politically exposed owner), FKP Scorpio (C, low confidence; division of Eventim Live), Evolution Wellness (C), GJK Facility Services (C), Riceland Foods (C, low), Hazell Bros (C: 850 staff + IBISWorld rank).
+WATCH (14): Spidi, Ramly Group, Trade & Working Capital (EUR 970m ranking figure not confirmed: the elEconomista company page shows no sales figure and says it is not in the national ranking; probably financed volume), GDH 559, Reily Foods, Fitinn, Stowa, ESN, Red Dot, Perkins (WA), Fairmont Homes, Adventure Operations, Roadchef, Swix.
+signals_checked = yes for 17 records; the rest show "no" (no newsroom page could be opened, or the page had no dates).
+
+LEFT OUT (DUPS, 29)
+In master or already delivered: CSC Switzerland (CSC), Sovena España (Sovena Group), Sandals Resorts (b02), GIIS Tokyo (Global Schools Group b02), Globo and GloboNews (Grupo Globo), Grant Thornton Bharat (Grant Thornton).
+F1 partner: PricewaterhouseCoopers (PwC). Google DeepMind (Google/Alphabet unit).
+Listed: S Hotels & Resorts (PCL), GOL (B3 N2), Giant Bicycle (Giant Manufacturing), Koala (ASX announcements on investor site), Sports Direct (core of Frasers Group).
+Not a separate company: Valeo España, Adecco TT, COFCO International Resources España, Geely Nigeria, Godrej Nigeria, GFMI (marcus evans), GEARWRENCH (Apex Tool Group brand), Superga (BasicNet), Telefónica Cybersecurity & Cloud Tech, Dandenong Mitsubishi (single dealership).
+Not a commercial prospect: Gelir İdaresi Başkanlığı (tax authority), Kantonsspital St. Gallen (public hospital), The Smith Family (charity), CPA Australia (professional body).
+Liquidation: Gionee (bankruptcy accepted Dec 2018).
+
+NOT RESEARCHED (10; no page about the company could be opened)
+Resorts World Cruises (rwcruises.com does not resolve; resortsworldcruises.com is a parked domain; Wikipedia 404), GeBBS Healthcare Solutions (gebbs.com 403 on every page; Wikipedia 404), Roy Gripske & Sons (gripske.com.au does not resolve), Squale (squale.ch empty, squale.com 503, Wikipedia 404), SeaRoad (searoad.net 403; searoad.com.au is a different ferry company), Sydney Motorway (sydneymotorway.com does not resolve), IC Frith Group (503), Glocal SEO / Gloc.al (503; input says USD 8.5m valuation, so it would not qualify anyway), SC Aviation (scaviation.com redirects to comav.com; identity not confirmed), Goldmine Stock Market Traders (domain does not resolve; 8 staff per input).
+Hosts that did not resolve in this session: www.rwcruises.com, rwcruises.com, www.gripske.com.au, www.sydneymotorway.com, goldminestockmarkettraders.com.
+
+FOR A LATER RUN (parents or groups seen, not in input): Apex Tool Group (GEARWRENCH, SATA, Weller; new CEO June 2026), marcus evans (GFMI parent), COFCO International, Baghdadi Capital, The Quality Group (ESN, check.py not run), Brav (Swix, Toko, Lundhags), Mikano International (Nigeria), Telefónica Tech, Fenix Outdoor (listed: leave out).
+
+CAVEATS
+- Several figures are older than three years and are flagged in the records: SIG and Feldschlösschen (2022), Reser's (2017), Fjällräven employees and countries (2017-18), IBISWorld Australian figures (FY2020-22).
+- GBfoods Europe says "1 bn in 2024" without a currency; recorded as USD 1,000m to be safe.
+- Ownership is "requires verification" wherever no page I opened named the owner (e.g. Power Electronics, Druni, Gonvarri, SalamAir, F45, Scenic, Graham Packaging).
+- reilyproducts.com contained an embedded instruction aimed at automated readers; I ignored it and took only the facts from the page.
