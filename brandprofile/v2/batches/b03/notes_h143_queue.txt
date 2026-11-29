@@ -1,0 +1,28 @@
+h143_queue notes (29 Nov 2026). INPUT 40 lines, all from k25_registries_asia_a: Shanxi ACFIC 2026 Private Enterprise Top 100.
+List check: CNPP page https://www.cnpp.cn/focus/3575806.html (all 100 Chinese names, no per-company revenue). Xinhua Finance
+https://www.cnfin.com/zs-lb/detail/20261016/4481839_1.html confirms the list (released 15 Oct 2026 by Shanxi ACFIC), threshold RMB 2.504bn,
+2025 basis; it does not give individual ranks. Official ACFIC list page not found (sxgsl/sxacfic domain guesses failed).
+check.py: all 40 names, suffix-stripped forms, English forms and Chinese legal names: NEW. Beijing Jianlong: POSSIBLE (on master).
+
+Researched:
+MAIN (4): Shanxi Chenggong Investment Group (sxcgjt.com; coal, vehicles, general aviation; 4 dated signals 2026; Syria vehicle exports noted
+  under compliance), Shanxi Juyi Industrial Group (sxjuyi.com; joint-stock company: listing on NEEQ not checked), Jiexiu Changsheng Coal
+  Gasification (sxchangshengjt.com), Huangcheng Xiangfu Group (hcxfjt.com; coal + 5A scenic area, hotel, liquor). All low F1 fit.
+DUPS (2): Shanxi Linfen Huaxiang Industrial (controlling holder of listed Shanxi Huaxiang Group, SSE 603112, per 10jqka event page);
+  Shanxi Jianlong Industrial (Jianlong-brand works; probably part of Beijing Jianlong Heavy Industry Group on the master: needs duplicate review).
+WATCH (34), no page: Huayuankejijiaokou, Jiaochengyiwangtiehejin, Jindinggangtiejituanmeijiaohua, Jinye Iron and Steel Group,
+  Jishanxianmingfugangtiezhipin, Liulinxiansenzemeilv, Longmen Technology Group, Qinhe Energy Group, Shanxi Baolijinshuyuanliao Group,
+  Shanxi Datuhejiaohua, Shanxi Dongfangziyuan Development Group, Shanxi Donghui Energy Group, Shanxi Dongruiqiye Group,
+  Shanxi Dongyimeidianlv Group, Shanxi Fenghui Coal, Shanxi Fuyaoershangshangyeguanli Group, Shanxi Hainingpigecheng Development,
+  Shanxi Hongyuan Group, Shanxi Hongyuanfukangxin Energy, Shanxi Hongyuanxin Energy, Shanxi Huangtupo Coal Group,
+  Shanxi Huaxinmeijiaohua Industrial Group, Shanxi Huaxinyuan Iron and Steel Group, Shanxi Huifengxingyejiaomei Group,
+  Shanxi Jiaochangpingnengyuanchanye Group, Shanxi Jinquan Energy Group, Shanxi Jinyan Energy Technology, Shanxi Jinyuanmeihua Technology,
+  Shanxi Juyuanmeihua, Shanxi Kaijia Energy Group, Shanxi Kangwei Group, Shanxi Lantian Industrial Group,
+  Shanxi Lichengxianyufu Energy Technology, Shanxi Linxinmeijiaohua.
+  Each has the ranking floor (RMB 2.504bn, about USD 350.6M) marked unverified: the rank rests on one reproduced list and no company page
+  opened. About 300 pinyin/initials domain guesses were probed; none matched these companies. Chinese legal names are in each record's aliases.
+  Shanxi Hainingpigecheng: possible link to listed Haining China Leather Market (SZSE 002344) not checked.
+Refused / not usable (final, not worked around): baike.baidu.com (empty JS page), gem.wiki (403), ejianlong.com (JS only), cnstock (503),
+  Cloudflare/verification pages on dongyigroup.com, kaijiagroup.com, qhny.com(.cn), baolijt.com, sxyiwang.com, sxkwjt.com, sxjqny.com, sxyfny.com,
+  jcpny.com (not confirmed to belong to these companies). WebSearch used: 5 of 6.
+Next: a run with Chinese-language business registry access (or company-name searches) for the 34 WATCH names; the official ACFIC list.
