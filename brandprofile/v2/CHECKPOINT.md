@@ -16,7 +16,18 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 21:42 UTC (newest; the paragraphs below are kept for the history).** SENT at 21:40 UTC, one .xls card:
+**STATE AT 29 Nov 2026 21:48 UTC (newest).** Nothing new sent since 21:40. Twenty running. Queued at 21:44-21:47: `verq.py 52 8`
+(w52-w59: the last 272 unverified-figure names; the verification queue is now EMPTY) and `qh.py 175 20` (h175-h180: 411 names with a
+threshold figure from the follow-up sweeps k21b, y07c, y15, k27b, y14; every one of those sweeps' notes was read for how it got
+its pages first). Next free numbers: h181, w60. `z06_final_checks` launched at 21:47 (33 questions: every flag since z05 and the
+names still on `hold_extra.txt`; output `scratch_final/decisions_z06.jsonl`; apply like z05). SET ASIDE at 21:44: 71 y15 rows read
+from the Flourish chart embeds of a Supply House Times article (`scratch_final/HELD_y15_embedded_table_rows.jsonl`), with the 33
+Korean feed rows: the same open question for the user (may a page's embedded data be read when the site refused nothing).
+The HELD and QUARANTINED files are local only (scratch folders are not in git): if the container is lost, the sweeps' notes name
+the sources. Research files finished since the 21:38 build: h139, h131, h165, h138, h147, ver_w46, w44, w48: run `newpairs.py`
+and queue d18 / d19 at about fifteen. Check-ins: 22:27 UTC (`trig_01QA22ToNGguaQH5d8xcJboU`), 30 Nov 04:20, 1 Dec 00:10.
+
+**STATE AT 29 Nov 2026 21:42 UTC (the paragraphs below are kept for the history).** SENT at 21:40 UTC, one .xls card:
 `reports/F1-New-Brands-Research-Only.xlsx` with 11,877 qualified (High 10, Medium 796, Watchlist 7,638, Low 3,433; Tier 1 185,
 Tier 2 675, Tier 3 2,564, Tier 4 4,650, Tier 5 1,553, no tier 2,250) and 2,711 on Verification Required; list page version 10.
 It carries z05 and the reviews d16 (`dec_master_9.jsonl`) and d17 (`dec_within_09.jsonl`). The coverage workbook was NOT rebuilt
