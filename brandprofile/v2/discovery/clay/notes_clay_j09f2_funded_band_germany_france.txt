@@ -1,0 +1,77 @@
+Clay discovery stream, batch 3, KEY clay_j09f2_funded_band_germany_france (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09f_funded_band_europe (its NOTES read first). Tools: mcp__Clay__search-companies + load-more-search-results
+only. No enrichment, no render, no WebSearch, no WebFetch.
+Query: j09f's base filter unchanged - company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500",
+"501-1,000"), year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M"), locations.any(country_name = <country> and
+is_headquarters = true) - except that each country was split into ONE industry per query (task line), medical, biotech and
+semiconductors run alone.
+"Germany from page 2 / France from page 1": the split queries were started at page 0 and every row already saved by an earlier key
+of the series was dropped by an exclusion list (every domain and name in v2/discovery/clay/clay_j09*.jsonl: 1,780 domains, 1,821
+names; v2/batches/b03/scratch_cla/j09f2_excl.json). So no page j09f read is re-saved. Saver: scratch_cla/j09f2_save.py.
+OUT: v2/discovery/clay/clay_j09f2_funded_band_germany_france.jsonl (86 rows, appended after every page).
+Pages read: 10 pages that returned rows (the cap) plus 4 queries that returned zero rows.
+Leak not saved: SPRINT PAY TECHNOLOGY (sprint-pay.com; "Sprint Pay Cameroon SA", a Cameroonian company). OUTSCALE was saved with
+country France (Clay country field says United States; locality Saint-Cloud; a Dassault Systemes company, i.e. listed parent).
+
+Query : pages : rows returned : excluded as earlier-key repeats : saved : more remained?
+DE-M Germany, Medical Equipment Manufacturing : 1 : 1 : 1 (iVascular) : 0 : NO - FINISHED
+DE-B Germany, Biotechnology Research : 1 : 0 : 0 : 0 : NO - FINISHED (empty)
+DE-N Germany, Semiconductor Manufacturing : 1 : 0 : 0 : 0 : NO - FINISHED (empty)
+DE-F Germany, Financial Services : 1 : 1 : 1 (UCAMBIO) : 0 : NO - FINISHED
+DE-I Germany, IT Services and IT Consulting : 2 (p0-p1) : 40 : 16 : 24 : YES - UNFINISHED (continue at p2)
+DE-S Germany, Software Development : 2 (p0-p1) : 31 : 15 : 16 : NO - FINISHED
+FR-M France, Medical Equipment Manufacturing : 1 : 2 : 0 : 2 : NO - FINISHED
+FR-B France, Biotechnology Research : 1 : 0 : 0 : 0 : NO - FINISHED (empty)
+FR-N France, Semiconductor Manufacturing : 1 : 0 : 0 : 0 : NO - FINISHED (empty)
+FR-S France, Software Development : 2 (p0-p1) : 36 : 9 : 26 (1 leak not saved) : NO - FINISHED
+FR-T France, Technology, Information and Internet : 1 : 20 : 2 : 18 : YES - UNFINISHED (continue at p1)
+
+Still unfinished (for a follow-up run, same base filter, same exclusion list plus this OUT file):
+- DE-I Germany IT Services and IT Consulting: page 2 onward.
+- FR-T France Technology, Information and Internet: page 1 onward.
+- Not started: DE-T Germany Technology, Information and Internet; DE-C Germany Computer and Network Security; FR-I France IT
+  Services and IT Consulting; FR-C France Computer and Network Security; FR-F France Financial Services.
+- Observation: Biotechnology Research and Semiconductor Manufacturing are EMPTY in both countries under this filter, and Medical
+  Equipment and Financial Services hold 1-2 rows. Clay probably files such firms under other industry names ("Biotechnology",
+  "Pharmaceutical Manufacturing", "Semiconductors", "Banking", "Capital Markets") or with other revenue brackets; a follow-up
+  could run those names (not done here: the task kept the j09f query unchanged).
+- Extensions j09f listed (year_founded IS NULL, annual_revenue IS NULL, 51-200 and 1,001-5,000 staff, revenue 75M-200M) remain
+  untried for Germany and France.
+
+Counts by funding_range (saved rows):
+DE-I (24): unknown 24
+DE-S (16): unknown 14; $100M-$250M 1 (Scopevisio); $10M-$25M 1 (Avrios)
+FR-M (2): unknown 1; $10M-$25M 1 (ABM Pharma)
+FR-S (26): unknown 22; $100M-$250M 1 (Upsun); $50M-$100M 1 (padoa); $25M-$50M 1 (Naboo); $10M-$25M 1 (Ringover France)
+FR-T (18): unknown 16; $50M-$100M 1 (Clone); $25M-$50M 1 (Indy)
+All (86): unknown 77; $100M-$250M 2; $50M-$100M 2; $25M-$50M 2; $10M-$25M 3.
+
+Counts by check status (disc_check.py): NEW 80, POSSIBLE 4, ALREADY DELIVERED 2 (total 86).
+By part: DE-I NEW 22 / DELIVERED 1 / POSSIBLE 1; DE-S NEW 16; FR-M NEW 2; FR-S NEW 24 / POSSIBLE 2; FR-T NEW 16 / POSSIBLE 1 /
+DELIVERED 1.
+ALREADY DELIVERED: BTC IT Services GmbH (b03); Web3 Addicts DAO (b03 - a community DAO, not a company: the earlier delivery should
+be reviewed).
+POSSIBLE, my reading (decide in the duplicate review): Converge Technology Solutions Germany vs Converge Technology Solutions -
+the same group (German unit; now part of Pellera Technologies) - treat as a repeat; Nomadia vs Nomad - different; Forterro vs
+Forter - different; Indy (indy.fr, Lyon accounting app) vs Indykpol (Polish poultry) - different.
+
+Leads worth a researcher (Clay rows and the companies' own Clay text only; unverified):
+- Naboo (naboo.app, Paris): own text "raised over $100M (seed to series B)", last round led by Lightspeed; manages over $500M of
+  events a year (managed spend, not revenue). Clay range says $25M-$50M: the stated total needs an independent page.
+- Clone (getclone.io, Paris): own text "+EUR 100M raised", 2,000+ restaurant partners; Clay range $50M-$100M.
+- Upsun (ex Platform.sh, Paris): Clay $100M-$250M. Scopevisio AG (Bonn): Clay $100M-$250M. padoa (Paris): Clay $50M-$100M.
+- Scale stated in own text: Figaro Classifieds (EUR 60M revenue, undated; subsidiary of Groupe Figaro, private); Valiuz (retail
+  data alliance of about 20 retailers incl. Leroy Merlin, Decathlon, Auchan); PlentyONE (e-commerce ERP; 116M orders and GMV over EUR 9.8bn
+  in 2023 - GMV, not revenue); Checkmk-type monitoring firms were j09f repeats; VBET France (sports betting, partner of AS Monaco, OGC Nice, Argentina - existing sports
+  sponsorship); Nomadia (4,000+ clients, 92 countries); Dedale Intelligence (504 staff); Cafeyn (15 markets, 2.5M readers);
+  CONUTI (250+ staff, 80+ utilities); ADWEKO's parent x1F Group ("annual turnover of more than 190 million euros", 1,200+ staff -
+  x1F itself is the prospect, check it); LOYALTY PARTNER SOLUTIONS (American Express group - listed parent); Simpliciti (Groupe
+  Berto); AKANEA (ISAGRI group, family-owned - ISAGRI is the prospect).
+Not prospects as they stand (own descriptions): ipoque (Rohde & Schwarz, private - parent is the prospect), Lidl e-commerce
+(Schwarz Group unit), OUTSCALE (Dassault Systemes, listed), EchoSystems (Sopra Steria, listed), Travaux.com (Angi Inc, listed),
+Inviqa (Havas, listed), Virtual Forge (Onapsis), Avantpark (Parkingeye), Avrios (Shiftmove), Converge Germany (Pellera),
+BASSETTI Deutschland / QuestionPro GmbH / Forterro FR / Dext France / JustRelate France (country units of foreign groups),
+iteratec nurdemteam eG (employee co-operative holding iteratec), Pas@Pas (network common good), Web3 Addicts DAO (a DAO),
+Wikio / e-merchant (old pages of absorbed businesses).
+Size bands are not reliable: many 201-500 rows show 1-15 staff in employee_count (OphtAI 2, MEG 1, Ohmycorp 2, new Rai 3,
+Hellowork recruteur 3, booklinik 5, quofox 6, AnyCommerce 6, OUTSCALE 7, BASSETTI 10, ACCEDONS 11): treat as unverified.

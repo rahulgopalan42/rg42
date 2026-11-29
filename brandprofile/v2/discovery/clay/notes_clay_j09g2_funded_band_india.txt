@@ -1,0 +1,80 @@
+Clay discovery stream, batch 3, KEY clay_j09g2_funded_band_india (MODE clay2, brief_b04.md) - notes, 29 Nov 2026
+Follow-up to clay_j09g_funded_band_india (its NOTES read first). Tools: mcp__Clay__search-companies + load-more-search-results only.
+No enrichment, no render, no WebSearch, no WebFetch.
+Query unchanged from clay_j09g: company_type in ("Privately Held","Partnership","Self Owned"), company_size in ("201-500","501-1,000"),
+year_founded >= 2005, annual_revenue in ("5M-10M","10M-25M","25M-75M") stated explicitly,
+locations.any(country_name = "India" and is_headquarters = true), one industry (or the one Q5 group) per query.
+OUT: v2/discovery/clay/clay_j09g2_funded_band_india.jsonl - 192 rows, appended after every page. Saver: v2/batches/b03/scratch_cla/j09g2_save.py
+(skips every domain saved by j09g and every domain already in this OUT). Exclusion list: scratch_cla/j09g2_excl.txt (171 j09g domains).
+
+How "from page N" was handled without repeating a page: instead of re-reading j09g's pages and throwing them away, each re-run of a
+j09g query added `domain not_in (<the 171 domains saved by j09g>)`. Clay's order is otherwise the same, so the first page returned
+is the page after the last one j09g read (Software: old p3; the others: old p1). Three j09g rows had no domain (Refyne India, CG SEMI,
+Auxein Medical); they came back on these pages and were left out by hand (already in j09g). Classplus also came back without a
+domain; its website (classplusapp.com) is in j09g, so it was skipped. Telecommunications is a new query (no exclusion needed).
+Calls: 10 pages (the cap), all carrying rows; no pass-through pages.
+
+Query : pages read here : rows saved : more remained?
+Q1 Software Development : 3 (old p3-p5) : 59 : YES - UNFINISHED (continue: same query + exclusion of j09g AND j09g2 domains, from its first page)
+Q2 Financial Services : 2 (old p1-p2) : 39 : YES - UNFINISHED (continue the same way; Refyne skipped as already in j09g)
+Q3 Technology, Information and Internet : 1 (old p1) : 20 : YES - UNFINISHED
+Q4 Computer and Network Security : 1 (old p1) : 16 : NO - FINISHED (hasMore false; mostly 1-30 staff rows, size band wrong)
+Q5 Biotechnology Research + Medical Equipment Manufacturing + Semiconductor Manufacturing : 1 (old p1) : 18 : YES - UNFINISHED
+   (CG SEMI and Auxein Medical skipped as already in j09g)
+Q6 IT Services and IT Consulting : 1 (old p1) : 20 : YES - UNFINISHED
+Q9 Telecommunications (new part) : 1 (p0) : 20 : YES - UNFINISHED (from p1)
+
+Counts by funding_range per part (all rows saved):
+Q1 Software: unknown 55; $25M-$50M 2; $10M-$25M 2
+Q2 Financial Services: unknown 19; $100M-$250M 3; $50M-$100M 4; $25M-$50M 3; $10M-$25M 7; $5M-$10M 1; $1M-$5M 2
+Q3 Tech/Internet: unknown 13; $50M-$100M 1; $25M-$50M 1; $5M-$10M 4; $1M-$5M 1
+Q4 Security: unknown 16
+Q5 Biotech/Medical/Semis: unknown 18
+Q6 IT Services: unknown 19; $10M-$25M 1
+Q9 Telecom: unknown 18; $10M-$25M 2
+All rows: unknown 158; $100M-$250M 3; $50M-$100M 5; $25M-$50M 6; $10M-$25M 12; $5M-$10M 5; $1M-$5M 3.
+NEW rows: unknown 149; $100M-$250M 3; $50M-$100M 5; $25M-$50M 5; $10M-$25M 10; $5M-$10M 4; $1M-$5M 3.
+
+Counts by check status (disc_check.py): NEW 179, POSSIBLE 10, ALREADY DELIVERED 1, F1 PARTNER 1, IN MASTER 1 (total 192).
+By part: Q1 NEW 53 / POSSIBLE 5 / DELIVERED 1; Q2 NEW 35 / POSSIBLE 3 / IN MASTER 1; Q3 NEW 19 / POSSIBLE 1; Q4 NEW 16; Q5 NEW 18;
+Q6 NEW 19 / F1 PARTNER 1; Q9 NEW 19 / POSSIBLE 1.
+Not NEW: ALREADY DELIVERED Exterro India (b03; Exterro's India unit). F1 PARTNER Ecolab Digital Center (Ecolab captive centre; McLaren
+partner): leave out. IN MASTER "Ring" (paywithring.com, the Kissht lending fintech) matched a "Ring" on the master's NEW Cybersecurity
+tab - almost certainly Amazon's Ring doorbell brand, a different company: to decide in duplicate review (my reading, not confirmed).
+POSSIBLE, all look like different companies (keep): Media NV (Mediacorp etc.), Red Apple Technologies (Red Apple Group), SimplyFI
+(Simply/JoyTunes), ShellKode (Shell), OptiValue Tek (Optiv), University Living (Univers), NexGen Digital Infrastructures (NexGen,
+Aston Martin partner - different), axio (Axiom Space), FREED (Freedom Mortgage), Univest (Univé).
+Not caught by the check: "VWO (Now Wingify)" (vwo.com) is the same company as Wingify (wingify.com, saved by j09g) - one prospect.
+
+Funding leads (Clay range or description; confirm the equity total on an independent page; ranges are database rows = unverified):
+Clay $100M-$250M: FlexiLoans, Clix Capital, Profectus Capital (now a wholly owned UGRO Capital subsidiary per its own description; UGRO
+is listed - rule 7, likely out).
+Clay $50M-$100M: Jai Kisan, Open Financial Technologies (open.money), Edelweiss Asset Management (Edelweiss Group member), Varthana,
+Sugarbox Networks.
+Clay $25M-$50M: Detect Technologies, Pennant Technologies, Lentra (description: backed by BVP, Citi, HDFC, MUFG, SIG, Vy; 50+ banks),
+Indifi, axio (ex-Capital Float; Elevation, Sequoia India, Lightrock, Creation, Ribbit, Amazon), Chalo.
+Description sentences stating money raised: Bijak "~$33.5 MN (INR 250 Crores) across three rounds" (RTP Global, Sequoia, Bertelsmann India,
+Omidyar, Omnivore); Prosperr.io "$5.5 M"; CloudExtel - Macquarie Capital and Advencap acquired a majority stake in 2023 (an ownership
+change, not a raise amount); 2024 debt from NIIF IFL and Aditya Birla Finance (debt, not equity). Classplus (USD 160M) is in j09g.
+Other scale names in the band worth research: FINVASIA (dozen brands incl. Zulutrade, Shoonya; 6 countries), Niyo, FYERS (1M+ customers),
+Scripbox (AUM over INR 20,000 crore stated), Bandhan Mutual Fund, Baroda BNP Paribas MF (JV of Bank of Baroda and BNP Paribas),
+Motilal Oswal AMC (group parent listing to check), Ratnaafin (Ratnamani Sanghvi family group), Crest Digitel (Altius group), Webkul,
+Blazeclan, Minfy, SalesCode AI (Coca-Cola, PepsiCo, P&G clients), mFilterIt, The Dollar Business, IGS (830 staff).
+Subsidiaries / captive units (rule 7; confirm before research): PathPartner (KPIT Group, listed), VertexOne India (Vertex Business
+Services NA), Karza (Perfios), Quovantis (Emids), Laerdal Bangalore (Laerdal Medical, Norway), Exterro India, Ecolab Digital Center,
+OakNorth in India (OakNorth, UK), Angara Ecommerce (Angara Inc.), Bajaj Broking (100% Bajaj Finance, listed), DMI Housing Finance (DMI
+Finance), InCred Money (InCred Group), Jukshio (SukShi), ZETA India (ZETA Group), TeamLease Regtech (name links it to TeamLease; owner
+to confirm), Elegar Kerpen Kabel India (ex-LEONI India), Aurexion (eDAS).
+Listed or Russian link to check: Pelatro - its own description says "Listed on the London Stock Exchange in Dec 2017 (AIM: PTRO)" and
+offices/development centres in Russia: likely out on both counts (confirm current listing status).
+Data notes: blank domains where Clay gave a redirect/link host (Net Protector linktr.ee, Scripbox linktr.ee, FYERS onelink.me, Jobaaj
+short.gy) or none (Nezuware, Vehant, BlueportSolution, Startup India Initiative). Size bands are unreliable again: many Q4 Security rows
+show 1-30 staff; Startup India Initiative (11 staff) is a student programme, not a prospect. Koo's operating status is not stated
+in the row (check before research).
+
+Still unfinished (exact parts, same base query, exclude every domain in clay_j09g and clay_j09g2 OUT files):
+Q1 Software Development (old p6 onward); Q2 Financial Services (old p3 onward); Q3 Technology, Information and Internet (old p2 onward);
+Q5 Biotech + Medical Equipment + Semiconductors (old p2 onward); Q6 IT Services and IT Consulting (old p2 onward);
+Q9 Telecommunications (p1 onward). If a part runs past 10 pages, split by company_size ("201-500" then "501-1,000").
+Not run (carried from j09g): year_founded IS NULL variant of Q1-Q6 and Q9; annual_revenue IS NULL for India 201-1,000;
+revenue "75M-200M" for India 201-1,000.
