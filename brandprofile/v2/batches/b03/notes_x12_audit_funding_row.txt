@@ -1,0 +1,54 @@
+x12_audit_funding_row: completeness audit of funding rankings for Latin America, the Middle East and Turkey, and Africa (29 Nov 2026)
+Scope (tasks.md x09-x12 line): unlisted operating companies with total equity funding of USD 100M+ or one round of USD 75M+ since 1 Dec 2024.
+"Unlisted and qualifying" counts only names whose figure ON THAT SOURCE meets the scope (debt, securitisations, acquisitions, IPOs and
+names without a figure are not counted). found.py was run on every name (219 in DISC). WebSearch used: 4 of 4.
+
+Before starting: grep of v2/batches/*/notes_*.txt for lavca, contxto, distrito, magnitt, wamda, startups.watch, partech, big deal,
+disrupt africa, techcabal, crunchbase.com/news: no hits (zawya only, in k23). None of these sources had been used.
+
+Source access:
+- LAVCA: the Industry Data reports are paid (USD 695-1,095); the public pages name no deals. Only "2026 LAVCA Trends in Tech" names five companies.
+- Distrito: dataminer page returns 404. Its list of possible 2025 unicorns is quoted by Contxto, so it is counted under Contxto.
+- MAGNiTT: research page returns 403. Closest unused alternative: Wamda's monthly and quarterly MENA funding reports (20 pages read).
+- startups.watch: the reports page shows no public content. Alternatives: KPMG / 212 "Türkiye Startup Yatırımları 2025" (its top-10 table is
+  an image and could not be read) and Para Dergi's 40 notable startups of H1 2025.
+- Crunchbase News LatAm quarterly reports (Q4 2024 to Q3 2026, 8 pages): added as the closest unused LatAm alternative, since LAVCA,
+  Contxto and Distrito give almost no deal lists. (x09 uses Crunchbase News for the US only.)
+- Africa: The Big Deal: about 30 posts read (monthly, quarterly, 2025 in review, the Top 100 most-funded series, the unicorn post).
+  Partech 2025 Africa report page and the Disrupt Africa 2025 funding report PDF give mostly totals, with few company names.
+
+SOURCE | Crunchbase News LatAm quarterly funding reports Q4 2024-Q3 2026 (https://news.crunchbase.com/venture/latin-america-startup-funding-eoy-2024/ and seven later quarters) | listed on it: 32 | unlisted and qualifying: 15 | already known: 11 | not found anywhere: 4 | miss rate: 27%
+  not found: Enter (USD 100M Series B, May 2026, USD 1.2B valuation: researched to MAIN); Kesh Bank (USD 106.9M equity and debt seed, Aug 2026, USD 626M valuation);
+  Decade (USD 85M seed, Aug 2026); New Wave (Brazil, nearly USD 120M growth financing Q2 2025; found.py said LISTED? for New Wave Group, Sweden, a different company; instrument not stated).
+  Left out of the count: Black Giant (EnergyX; USD 225M, single lithium project company), OCN (USD 86M in 2024, date not shown).
+SOURCE | Contxto: "Venture capital in 2025" review and "Unicorns in Latin America 2025" (https://www.contxto.com/en/venture-capital/venture-capital-in-2025-the-year-of-artificial-intelligence-and-mega-investment-rounds/ ; https://www.contxto.com/en/venture-capital/unicorns-in-latin-america-2025-how-the-race-to-conquer-the-1-billion-mark-is-going/) | listed on it: 27 | unlisted and qualifying: 8 | already known: 8 | not found anywhere: 0 | miss rate: 0%
+  not found but no figure on the page (not counted as misses; in DISC): Ambar, Pipefy, RecargaPay, Mottu, CRM&Bonus, Flash Benefícios, Stark Bank, Agrofy; Los Andes (USD 10M, below).
+SOURCE | LAVCA 2026 Trends in Tech (https://www.lavca.org/research/2026-lavca-trends-in-tech/) | listed on it: 5 | unlisted and qualifying: 0 | already known: 5 | not found anywhere: 0 | miss rate: n/a (no per-company figures; all five known)
+SOURCE | Distrito (https://distrito.me/dataminer/) | listed on it: 0 | unlisted and qualifying: 0 | already known: 0 | not found anywhere: 0 | miss rate: n/a (page 404; list read via Contxto)
+SOURCE | Wamda MENA monthly and quarterly funding reports Dec 2024-Oct 2026, replacing MAGNiTT (403) (https://www.wamda.com/en/2025/01/mena-startups-raised-279-million-december-2024-44-debt to https://www.wamda.com/2026/11/mena-startup-funding-plunges-96-40-million-october-2026-megadeals-dry) | listed on it: 46 | unlisted and qualifying: 10 | already known: 10 | not found anywhere: 0 | miss rate: 0%
+  Qualifying and known: Barq, Tabby, Moove, Hala, Property Finder, Ninja, XPANCEO, Nawy, iMENA Group, Mal. Large debt-only deals (Tamara, Lendo, erad, TruKKer, ALLO, Forus) not counted.
+  Not found, below the thresholds on the page: Rize, COFE, Naran, Whiteshield, Labby, Ora Technologies, MYCRANE, Phys, Agenz, Kumulus, WakeCap, Lucky, HRA Experience, Yakeey, Merit Incentives, Taager, Khazna, ALLO (debt), Calo, Unipal, Autobia, JustAd, Trella, 009.
+SOURCE | KPMG / 212 Türkiye Startup Yatırımları 2025, replacing startups.watch (https://kpmg.com/tr/tr/home/insights/2026/03/turkiye-startup-yatirimlari-2025.html) | listed on it: 6 | unlisted and qualifying: 2 | already known: 0 | not found anywhere: 2 | miss rate: 100%
+  not found: Midas (getmidas.com; USD 80M Series B Aug 2025, USD 140M total: researched to MAIN; found.py answers ALREADY DELIVERED because of Midas, midas.com, the US car-service chain, a different company);
+  Sipay (USD 78M Series B Apr 2025 at USD 875M: researched to MAIN). Not counted: Trendyol Go (acquired by Uber), DOF Robotics (IPO), Good Job Games (USD 83M over two rounds), Easycep (USD 45M).
+SOURCE | Para Dergi, 40 notable startups of H1 2025 (https://www.paradergi.com.tr/girisimcilik/2025/08/18/ilk-yari-yatirim-ekosisteminde-one-cikan-40-girisim) | listed on it: 40 | unlisted and qualifying: 1 | already known: 0 | not found anywhere: 1 | miss rate: 100%
+  not found: Sipay (same as above). The other 39 are below the thresholds or have no figure (Dream Games: undisclosed, already delivered).
+SOURCE | Africa: The Big Deal posts Dec 2024-Nov 2026 incl. Top 100 most-funded series (https://thebigdeal.substack.com/p/top100a and about 30 other posts) | listed on it: 70 | unlisted and qualifying: 13 | already known: 13 | not found anywhere: 0 | miss rate: 0%
+  Qualifying and known: Spiro, Moniepoint, Tyme Group, TymeBank, Moove, Flutterwave, M-KOPA, Sun King, OPay, MNT-Halan, Interswitch, onafriq, Jumo.
+  Not counted: debt deals (d.light, Wave, Burn, Bokra, NALA, Sistema.bio), acquisitions (LXE Hearing/hearX merger, Bima, Tamweely, iKhokha, Pay@), listings (Optasia, Cash Plus, Jumia),
+  and rounds below USD 75M (Stitch, LemFi, PowerGen, SolarSaver, Yellow Card, Odyssey and others). 11 Top 100 names have no figure on the page and were not found anywhere:
+  Fido, CarePoint, Pula, Apollo Agriculture, ThriveAgric, Omnibiz, Cape Bio Pharms, SunCulture, Komaza, Ampersand, sabi (in DISC for a later check of their equity totals).
+SOURCE | Partech 2025 Africa Tech Venture Capital report page (https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report) | listed on it: 8 | unlisted and qualifying: 0 | already known: 3 | not found anywhere: 0 | miss rate: n/a (named deals are debt, a securitisation, an acquisition or tiny rounds; mega-rounds not named)
+SOURCE | Disrupt Africa, African Tech Startups Funding Report 2025 (https://disruptafrica.com/wp-content/uploads/2026/02/The-African-Tech-Startups-Funding-Report-2025.pdf) | listed on it: 2 | unlisted and qualifying: 1 | already known: 1 | not found anywhere: 0 | miss rate: 0%
+
+Totals: 50 qualifying listings across sources (a name on two sources counts on each); distinct qualifying companies not found anywhere: 6
+(Enter, Kesh Bank, Decade, New Wave, Midas, Sipay). Region view: LatAm 4 of 16 qualifying distinct names missed, MENA 0 of 10, Turkey 2 of 2, Africa 0 of 13.
+Reading: the database-style matches already cover the large, well-known MENA and African names (almost all are on the master).
+The gaps are 2026 LatAm rounds and Türkiye's largest 2025 rounds. found.py false matches to watch: Midas (US), Clip (Polish Clip Group),
+New Wave (New Wave Group), Lendo (Swedish Lendo), Stake (Easygo), Flash (Flash parking), Forus (US). Clip (clip.mx) is nonetheless KNOWN via disc_s11_financial.
+Sipay and Midas also sit in x10's scratch (tech.eu pull), not in any batch 3 output file at the time of the check.
+
+Files: MAIN x12_audit_funding_row.jsonl = 3 (Enter, Midas, Sipay; signals checked for all three); WATCH 0; DUPS 0; DISC 219.
+Not researched (in DISC): Kesh Bank, Decade and New Wave (qualify on the page); the 11 Africa Top 100 names and 8 LatAm names with no figure.
+Not reached: KPMG quarterly 2026 Türkiye reports; Wamda's quarterly reports for Q2/Q4 2025 and Q2 2026; MAGNiTT annual reports through another host;
+the Big Deal Top 100 table (an image; only the names in the text were read); the LAVCA data portal (members only). Nothing here is exhaustive.
