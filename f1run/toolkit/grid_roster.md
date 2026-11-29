@@ -40,7 +40,7 @@
 - Roland DG | Team Supplier | Digital printers
 - SEALSQ | Team Partner | Security chips
 - Shamir | Team Partner | Optical lenses
-- Skip | Team Partner | Food delivery
+- Skip | Regional partner (Argentina and Uruguay) | Unilever's LAUNDRY brand, NOT food delivery (corrected 29 Nov 2026 from Alpine's own page). Do not cite it as a food, delivery or e-commerce brand.
 - The James Brand | Team Licensee | Pocket tools
 - The Venetian Resort | Team Partner | Resort and casino
 - Trak Racer | Team Supplier | Sim racing rigs
