@@ -54,8 +54,9 @@ def brands():
         if any(x.startswith('DECLINED') for x in fl): continue
         dom = re.sub(r'^https?://', '', str(r.get('domain') or '').strip().lower()).split('/')[0].split(' ')[0].replace('www.', '')
         saved = prior.get(f"{it['src_tab']}|{it['src_row']}", {}).get('saved', [])
+        txt = plain(' '.join(str(x) for x in fl) + ' ' + str(r.get('legal_name') or '') + ' ' + ' '.join(str(x) for x in (r.get('sources') or [])[:0]))
         out.append({'user_name': it['user_name'], 'brand': r.get('brand') or it['brand'], 'domain': dom, 'score': float((r.get('priority') or {}).get('score') or 0),
-                    'saved': saved, 'hq': r.get('hq') or ''})
+                    'saved': saved, 'hq': r.get('hq') or '', 'text': txt})
     return out
 
 # ---------- title scoring ----------
@@ -153,18 +154,34 @@ def search_brand(b):
     if sum(1 for p in pool.values() if score(p.get('title'), b['brand'])[0] >= 70) < 5:
         org = find_org(b['brand'])
         if org and org[0]:
-            n0 = len(pool); sweep({'organization_ids': [org[0]]})
-            if len(pool) > n0: note = f'also searched by company name: {org[2]} ({org[1]})'
-    ppl = [{'id': p['id'], 'first_name': p.get('first_name'), 'last': p.get('last_name_obfuscated') or p.get('last_name'), 'title': p.get('title'), 'org': (p.get('organization') or {}).get('name')} for p in pool.values()]
+            before = set(pool); sweep({'organization_ids': [org[0]]})
+            for k in pool:
+                if k not in before: pool[k]['_fb'] = True
+            if len(pool) > len(before): note = f'also searched by company name: {org[2]} ({org[1]})'
+    ppl = [{'id': p['id'], 'first_name': p.get('first_name'), 'last': p.get('last_name_obfuscated') or p.get('last_name'), 'title': p.get('title'), 'org': (p.get('organization') or {}).get('name'), 'fb': bool(p.get('_fb'))} for p in pool.values()]
     return {'domain': b['domain'], 'pool': ppl[:400], 'note': note, 'at': time.strftime('%Y-%m-%d %H:%M')}
 
 def cands_of(b, srch):
     out = []
     for p in srch.get('pool') or []:
         sc, kind, reg, fam = score(p.get('title'), b['brand'])
-        if sc > 0: out.append({**p, 'score': sc, 'kind': kind, 'regional': reg, 'fam': fam})
+        if sc <= 0: continue
+        if p.get('fb') and norm(plain(p.get('org'))) != norm(plain(b['brand'])) and not GLOBAL.search(' ' + plain(p.get('title')) + ' '): sc = min(sc, 62)   # found under a subsidiary record
+        if fam == 'dm' and named_in(b.get('text') or '', p): sc += 10                                                    # the research names this person (e.g. as CEO)
+        out.append({**p, 'score': sc, 'kind': kind, 'regional': reg, 'fam': fam})
     out.sort(key=lambda c: -c['score'])
     return out
+
+def named_in(text, p):
+    fn = plain(p.get('first_name') or '').strip(); ln = plain(p.get('last') or '').strip()
+    if len(fn) < 2 or not ln or not text: return False
+    if '*' in ln:
+        m = re.match(r'^([a-z]+)\*+([a-z]*)$', ln)
+        if not m: return False
+        pat = r'\b' + re.escape(fn) + r'\b(?: [a-z]\.?)? ' + re.escape(m.group(1)) + r"[a-z'\-]*" + re.escape(m.group(2)) + r'\b'
+    else:
+        pat = r'\b' + re.escape(fn) + r'\b(?: [a-z]\.?)? ' + re.escape(ln) + r'\b'
+    return re.search(pat, text) is not None
 
 def label(dom):
     parts = [x for x in (dom or '').lower().split('.') if x]
