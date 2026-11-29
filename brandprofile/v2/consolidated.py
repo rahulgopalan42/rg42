@@ -14,13 +14,14 @@ from openpyxl.styles import PatternFill
 import build as B, score as S, older as O, public_format as P, templates as TP
 from register import norm, loose
 GREEN = PatternFill('solid', start_color='FF92D050', end_color='FF92D050'); TABGREEN = 'FF00B050'
-STATUS_FILL = {'Fully qualified': PatternFill('solid', fgColor='C6EFCE'), 'Qualified: figure indicative': PatternFill('solid', fgColor='FFF2CC'),
+STATUS_FILL = {'Qualified, but its parent or a shareholder holds a current F1 deal': PatternFill('solid', fgColor='F4B084'), 'Fully qualified': PatternFill('solid', fgColor='C6EFCE'), 'Qualified: figure indicative': PatternFill('solid', fgColor='FFF2CC'),
                'Qualified: ownership to verify': PatternFill('solid', fgColor='FCE4D6'), 'Qualified: figure indicative and ownership to verify': PatternFill('solid', fgColor='FCE4D6'),
                'Not yet qualified: financial verification required': PatternFill('solid', fgColor='F8CBAD')}
 EXTRA = ['Qualification Status', 'Where It Came From', 'Your Marking on the Older Sheet', 'Template Already Built? (Your Trackers)']
 GONE = re.compile(r'(?i)\blisted\b|shares trade|closed|liquidat|absorbed|merged|defunct|bankrupt|insolven|ceased|not a separate company|f1 partner|current f1')
 def status(d, watch=False):
     if watch: return 'Not yet qualified: financial verification required'
+    if d.get('_parent_f1'): return 'Qualified, but its parent or a shareholder holds a current F1 deal'
     ind = d['A']['conf'] != 'Confirmed capacity'; own = 'verification' in B.clean(d.get('ownership_type')).lower() or not B.clean(d.get('ownership_type'))
     return 'Qualified: figure indicative and ownership to verify' if ind and own else 'Qualified: ownership to verify' if own else 'Qualified: figure indicative' if ind else 'Fully qualified'
 def research_cells(d, watch=False):

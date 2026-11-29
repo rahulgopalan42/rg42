@@ -34,8 +34,8 @@ for _i in range(1, 100):                                    # batch 3 keys (see 
 _B3 = {'t': 'batch 3 sector research: ', 'u': 'batch 3 subsidiaries and portfolio companies: ', 'k': 'batch 3 country research: ', 'x': 'batch 3 cross-check against an unused ranking: '}
 def cluster_label(k):
     if k in CLUSTER: return CLUSTER[k]
-    q = re.match(r'^([rfge])(\d\d)_queue$', k)
-    if q: return {'r': 'Research queue carried over from batch 2, file ', 'f': 'Large companies found on rankings in batch 3, file ', 'g': 'Under-covered regions queue, file ', 'e': 'Large companies found on rankings in batch 3 (second set), file '}[q.group(1)] + q.group(2)
+    q = re.match(r'^([rfgeh])(\d\d)_queue$', k)
+    if q: return {'h': 'Unicorn-index companies no stream had found, file ', 'r': 'Research queue carried over from batch 2, file ', 'f': 'Large companies found on rankings in batch 3, file ', 'g': 'Under-covered regions queue, file ', 'e': 'Large companies found on rankings in batch 3 (second set), file '}[q.group(1)] + q.group(2)
     m = re.match(r'^([tukx])\d\d_(.+)$', k)
     return (_B3[m.group(1)] + m.group(2).replace('_', ' ')) if m else k
 class _Labels(dict):
@@ -161,14 +161,15 @@ def load(only=None):
             excluded.append((nm, 'Name matches a listed company and the line does not show it is unlisted: ' + disp, d['_cluster'])); continue
         note = next((x for x in hits if x[2] == 'info'), None)
         d['_sheet'] = note[1] if note else ''; d['_listed_name'] = disp if st == 'listed' else ''; d['_possible'] = disp if st == 'possible' else ''
-        pm = ''                                         # a subsidiary whose parent is already with the user is kept only as a separate brand, and says so
+        pm = ''; pf = ''                                # a subsidiary whose parent is already with the user is kept only as a separate brand, and says so
         for pn in (clean(d.get('parent_immediate')), clean(d.get('parent_ultimate'))):
             pn = re.split(r'\s*[\(;,/]', pn)[0].strip()
             if 'private equity' in own or 'venture' in own or (clean(d.get('pe_swf_owner')) and pn.lower() in clean(d.get('pe_swf_owner')).lower()): continue   # an investor that owns it is not the same account
-            if len(pn) > 2 and pn.lower() not in ('none', 'n/a', 'na', 'unknown', 'requires verification'):
+            if len(pn) > 2 and pn.lower() not in ('none', 'n/a', 'na', 'unknown', 'requires verification', 'north'):
                 pst, pdisp, psrc, _h = C.lookup(pn, batch=d['_batch'])
-                if pst == 'dup': pm = pdisp + (' (delivered in an earlier batch)' if psrc.startswith('delivered') else ' (on your master)'); break
-        d['_parent_master'] = pm
+                if pst == 'dup' and not pm: pm = pdisp + (' (delivered in an earlier batch)' if psrc.startswith('delivered') else ' (on your master)')
+                if pst == 'f1' and not pf: pf = pdisp + ': ' + psrc      # the parent or a shareholder holds a current F1 deal: the row is kept and marked, for the user to decide
+        d['_parent_master'] = pm; d['_parent_f1'] = pf
         keep.append(d)
     # one line per company across clusters and batches
     best = OrderedDict(); xdup = []
@@ -298,6 +299,7 @@ def row(d, watch=False):
     if clean(d.get('outstanding')): notes.append('Still to verify: ' + clean(d['outstanding']))
     if clean(d.get('distress')): notes.append('Strain noted: ' + clean(d['distress']))
     if RELATED.get(norm(clean(d['name']))): notes.append(RELATED[norm(clean(d['name']))])
+    if d.get('_parent_f1'): notes.append('Its parent or a shareholder holds a current Formula 1 deal (' + d['_parent_f1'] + '): check for a conflict before approaching')
     if d.get('_f1_note'): notes.append('Existing link with Formula 1 that is not a sponsorship: ' + d['_f1_note'])
     if d.get('_parent_listing'):
         pl = d['_parent_listing']; lab = 'Has a listed subsidiary; the group itself is not listed: ' if re.match(r'(?i)LISTED \((subsidiary|parent of listed subsidiary)\)', pl) else 'Listing to confirm: ' if re.match(r'LISTED:', pl) and re.search(r'(?i)may be', pl) else 'Subsidiary of a listed group: '

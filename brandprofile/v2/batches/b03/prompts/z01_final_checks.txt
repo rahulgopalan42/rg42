@@ -1,0 +1,41 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z01_final_checks. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch: 0 (WebFetch or curl with the declared user agent only). Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, or one taken private, stays: KEEP.)
+- A Russian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and page you found, or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each:
+1. flynas (Saudi Arabia): do its shares trade on the Saudi Exchange (Tadawul)?
+2. Serena Energia (Brazil): do its shares still trade on B3, or was it taken private?
+3. ISAGEN (Colombia): do its shares still trade on the Colombian exchange?
+4. Interceramic (Mexico): do its shares still trade on the Mexican exchange?
+5. NIPCO (Nigeria): it is a "Plc". Do its shares trade on the Nigerian Exchange or NASD OTC?
+6. Ikeja Electric (Nigeria): same question.
+7. Best World International (Singapore): do its shares trade on SGX, or was it delisted?
+8. Frigoglass (Greece): do its shares trade on the Athens exchange?
+9. Kastamonu Entegre (Turkey): do its shares trade? Does it still own plants in Russia, and who owns it?
+10. Namet (Turkey): do its shares trade, or does it only have listed bonds?
+11. EXFO (Canada): was it taken private (when, by whom)?
+12. Akdeniz Pe-Tur (Turkey): is it owned from Russia or part of a Russian tour operator group (for example Pegas Touristik)?
+13. Texas Lottery (United States): the revenue figure in its record was inferred. Find the latest sales figure on a Texas Lottery or state page.
+14. USI Insurance Services (United States): its record names Aon as parent. Who owns it?
+15. Evri (United Kingdom): its record names DHL as parent. Who owns it, and what stake does DHL hold?
+16. ARRI (Germany): who owns it now, a company (which one) or Thomas Riedel personally?
+17. Grupo Empresarial Ángeles (Mexico): is its Hospital Angeles brand a current partner of the Mexico City Grand Prix (look at the race's own partner page)?
+18. DICE (United Kingdom/United States): is it owned by Fever, and is Fever a current Formula 1 partner?
+19. Kelvion (Germany): has its sale to SLB closed?
+20. DB Schenker (Germany): is it now part of DSV, and does the DB Schenker brand still operate?
+21. Copeland (United States): is it listed?
+22. Diana Corporación (which country?): is it the same group as Diana Holding (Morocco)? Look at v2/batches/b03/g07_queue.jsonl for its record first.
+23. Tat Hong (Singapore): do its shares trade?
+24. Ardova (Nigeria): do its shares trade?
+25. Yinwang (China): is it a Huawei subsidiary, and is Huawei on the US Entity List?
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>"}. Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.
