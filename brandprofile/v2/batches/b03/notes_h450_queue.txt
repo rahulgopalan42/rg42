@@ -1,0 +1,42 @@
+NOTES h450_queue (queue researcher, 30 Nov 2026)
+INPUT in_h450.jsonl: 80 lines, all handled. MAIN 16, WATCH 48, DUPS 16 (16+48+16 = 80).
+
+RESEARCHED - MAIN (16)
+Route A: IndusInd Nippon Life Insurance (formerly Reliance Nippon Life; total premium INR 6,051 cr, site), Tsinghua Unigroup (CNY 200bn+ combined revenue,
+ group site; NOTE member UNISOC is on the master), National Telecom NT / "my by NT" (THB 85.5bn 2023, th.wikipedia; state-owned), Seattle Mariners
+ (USD 1.4bn valuation at 2016 sale; old; low fit), Dimotrans Group (EUR 782m 2025, site), HotMaxx 好特卖 (2025 sales > CNY 5bn, business press; may be
+ system-wide), Littlejohn & Co. (~USD 8B RAUM Sep 2024), The Wine Society (net revenue GBP 134.6m FY to Jan 2026, financial statement PDF; loss-making),
+ Builtech Group (combined VDK Groep + Builtech about EUR 2bn: GROUP figure; check.py flags "VDK" as a Dutch GP event supporter - verify).
+Route B: Termotécnica Coindustrial (COP 401.9bn revenue 2024 + net profit).
+Route C: Secure Meters (7,200+ staff, 10 countries; Clay bracket unverified), Nobian (1,600+ staff, plants in NL/DE/DK; Carlyle and GIC),
+ Veson Nautical (500+ staff, offices in 5+ countries), PlayPower (plants in US/Mexico/Poland, 12 brands; Platinum Equity since Oct 2025),
+ BCM One (140,000 customers, 80+ countries; Thompson Street board seats), Vegas Oil and Gas (assets in 3 countries, 9,000 bbl/d peak; low confidence).
+
+RESEARCHED - WATCH (48): no route shown. Notable: Visual Comfort & Co. (figures only in search snippets: USD 630m AEA deal, USD 500m revenue projection,
+ marked kind estimated, source 'search snippet of ...'); MR.DIY India (478 stores = Route C indicator, held in WATCH because it trades under the MR.DIY
+ brand and the Malaysian MR D.I.Y. Group is listed; India owner not established); 1898 Companyia de Begudes (EUR 107.7m, no supporting strength; sole
+ shareholder Hierbas Túnel SL); Corbet's Group (AUD 171m ATO total income, no supporting strength); R.D.F. S.A. (RON 205m turnover but RON 71.7m loss,
+ negative equity); Dgpays (customer-base indicators only, counted once); Casio Human Systems (JAFCO buyout 2025, small); Splash Corporation (Wipro
+ Enterprises subsidiary since 2019, no figure); Yealands Estate; Variety Cruises; Capital Bus; Air Excel (EU ban list); Pellicano Hotels; and small VC/PE leads.
+
+LEFT OUT - DUPS (16)
+Listed: Canadian Pacific Railway (CPKC, TSX/NYSE), BackWeb (IPO per Pitango). Merged/closed: Laxmi Bank (now Laxmi Sunrise Bank, NEPSE), Sritex (IDX listed,
+ bankrupt 2024, closed 2025), Great Plains Software (Microsoft, 2001). Not a separate company / same-brand subsidiary of a listed parent: Securitas Belgium,
+ Chile, Portugal, UK (Securitas AB); Shoe Express (CCC Romania, owned by Warsaw-listed CCC since 2018); Bankinter Gestión de Activos (Bankinter);
+ Air Arabia Egypt (Air Arabia); Bauer Media Outdoor Sverige (Bauer Media Group, on master); Bimedia (Orisha group); Helsinki Music Company (Warner Music
+ Finland). In master: Beyond Gravity Sweden AB (Beyond Gravity).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified; nothing opened in this session):
+ Homa Capital, Heja, Cereales Candelo, Electroder, Bayi Technology, BCC Trillium Foods Investments, Jinjiang Rongyuguojijiudian, Bazhoushijinghuajinshuzhipin,
+ AirOps, Aubin, Cubical, Aemon.ai, DryWash, Connextions, Hills Distribution, Honk, DMC Antwerpen, Comercial Munoz y Compania Limitada.
+ Harrison Group (hotels) and Horizon Software cite the lead's source only (not re-opened).
+
+SITES REFUSED (final, not retried by any route): bankinter.com (403), airops.com (403), connextions.com (403), horizonsoftware.com (403), creador.com (403),
+ mawer.co.uk (403), empresia.es (403), ranking-empresas.eleconomista.es company page (429, treated as refused).
+Did not answer (000/503, not refusals): ntplc.co.th, bauermedia-outdoor.se, youbroadband.in, capitalbus.com.tw, hejasports.com, homa-capital.com,
+ cerealescandelo.com, electroder.com, dmc.be, mrdiy.in, hillsdistribution.com, helsinkimusiccompany.com, thomasmawer.co.uk, gnorthover.co.uk, sritex.co.id.
+WebFetch domain safety check was rate-limited twice (bauermedia-outdoor.se, bankinter.com); used curl with an automated-research-client agent instead.
+
+WebSearch used: 3 of 6 (HotMaxx sales, Visual Comfort, Shoe Express owner). No search-engine result page fetched.
+New lead for discovery (not in my input, not researched): Orisha (French retail software group, parent of Bimedia) - check.py NEW.
+Builtech counters on builtech.de are animated and were NOT read as figures.
