@@ -1,0 +1,40 @@
+h498_queue - queue researcher, 30 Nov 2026. INPUT in_h498.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 10, WATCH 48, DUPS 22 (80 = 80; no name twice; every line parses as JSON).
+
+MAIN (route): Mayco International (C: 7,000+ staff, 40 locations, Stellantis/Toyota awards; owner not stated), Mountain Mike's Pizza (C: 300 locations; Technomic rank unverified, page 403),
+Caprari (C: 600 staff, 3 plants, Ambienta-owned, Feb 2021 report), Husse (C: ~40 countries, 800 franchisees; one association page), Valcucine (C: 285+ showrooms, global; BeNice Holding majority Oct 2024),
+RA Capital Management (A: AUM USD 14.4B+ at 31 Dec 2025, page-stated), Pakistan Railways (A: revenue Rs 93bn / USD 330M 2024-25 from Wikipedia, marked estimated; state-owned),
+Winc (A: revenue AUD 723.5m 2024 seen ONLY in a search summary of IBISWorld, which refused WebFetch 405: marked kind estimated, source 'search snippet of ...', unverified),
+Ningxia Jinyuhai Chemical and Ningxia Jinyuyuan Chemical Group (A on an INFERRED band: ranks 7 and 8 on the 2026 Ningxia private top 100, which the page says is ordered by 2025 revenue,
+with 5 firms above RMB 10bn and 5 at RMB 5-10bn; so RMB 5-10bn each. Worked out by me: kind "inferred", counts for nothing until a company figure is found).
+
+LEFT OUT (DUPS): already known - Avanade Spain (Avanade delivered b02), NNPC (delivered b03), Kyobo (Kyobo Life in master), Esri Deutschland (Esri in master), Mazars in US (Forvis Mazars in master),
+MBRF Ingredients (BRF in master); listed - MUFG, SmarTone (HKEX 315), Crowdworks (KOSDAQ 355390), Media Capital (share section in its investor pages; exchange not named on pages read),
+Ferrocarril del Pacifico (FEPASA, Bolsa de Santiago); not a separate company - Nippon Oil (now ENEOS), Alluvial (Galaxy Digital), Advanced Plan for Health (Virgin Pulse add-on),
+Codefresh (Octopus Deploy, Feb 2024), atSpoke (Okta, Aug 2021), Andera (redirects to Bottomline), Productos Familia Cajicá (plant entity of Productos Familia / Essity), Evercare Hospital Lekki (single hospital);
+holding - Groupe Dassault (GIMD); closed - Pakistan Steel Mills (government shutdown decision), HemenKiralik (domain now a spam/gambling page; not registry-confirmed).
+
+WATCH notable: Encanto Restaurants (Route C on 180+ restaurants / 3,000+ staff, but Chapter 11 on 5 Nov 2026 after Yum ended the franchise), Seatrans Chemical Tankers (NOK 1.17bn, Route B band,
+no support found), NOJA Power (ATO AUD 161.0m, Route B band; own site 429), Comelz (offices in 25+ countries, one indicator), Spectrum Medical (60+ countries, one indicator; CVC),
+Munich Private Equity (EUR 2.4bn, below AUM threshold), Ande (USD 52M funding), Jeongyookgak (court rehabilitation), C.E.T. Govora (loss-making), MASIVO CAPITAL (Bogotá bus operator,
+'EN REORGANIZACION', net loss), Datasec Consulting (lead's EUR 74.8m is not 2024: RON 16.4m and 12 staff in 2024).
+
+Corrections to leads: Datasec figure (above); MASIVO CAPITAL is a passenger-transport company in reorganisation (Supersociedades 1000 file); PRODUCTOS FAMILIA CAJI = PRODUCTOS FAMILIA CAJICA SAS;
+Arcticom (arcticom.com) is an Alaskan Motorola dealer owned by Bering Straits Native Corporation, possibly not the SEC borrower 'The Arcticom Group'; Ultima Sports sold its brand to Peregryn Motors;
+'Pfg' (ATO AUD 160.7m) is not obviously pfg.com.au (a small advice firm): identity open; husse.de is an unrelated textile printer (Husse pet food is husse.com).
+
+NO PAGE (WATCH with lead only, or no figure): Brown & Settle (site does not resolve), Scandinavian Print Group A/S (site not found), Smart Mobile (smart.bi safety check rate-limited twice),
+Evertek (evertek.tn does not resolve; Wikipedia rate-limited), Real supermarkets Paraguay (real.com.py did not resolve twice), Advanced Radio Telecom, The Arcticom Group (503), Marshall Excelsior (403),
+MCC Micro Commercial Components (403), MedChemExpress (403), Lonetree Limited (domain parked; Grant Thornton Wales PDF over the size limit), Yuhu (domain for sale), Margins (redirect only).
+
+REFUSED SITES (not read by any other route): nojapower.com.au (429), winc.com.au (429), smartone.com (403), shicata.co.jp (403), marshallexcelsior.com (403), husse.com (403), mccsemi.com (403),
+medchemexpress.com (403), restaurantbusinessonline.com Top 500 (403), wateralia.com (403), avantespacia.com (403), ibisworld.com (405). Safety check rate-limited: smart.bi, en.wikipedia.org (late in run).
+Not answering (503/DNS): groupe-burgermeister.com, masivocapital.com, encantorestaurants.com, campionhomes.co.uk, noja.com.au, arcticomgroup.com, nx-jyy.com, neiliansheng.com, atspoke.com.
+
+DOWNLOADS: two files WebFetch saved (Valora Analitik 1000-companies xlsx; Grant Thornton Surrey PDF) were copied to scratch_h498/dl, read with python -I / pdftotext, and deleted.
+
+WebSearch: 5 used (Okta-atSpoke, Encanto, Valcucine owner, Ningxia chemicals, Winc); the 6th was refused because the session's shared search budget is used up.
+
+NEW LEADS seen (not researched): Groupe Figaro (check.py NEW), Evercare Group (NEW, older sheet), Wateralia (Ambienta pump platform, NEW), BeNice Holding (Valcucine owner, NEW),
+Seatrans group (parent of Seatrans Chemical Tankers incl. Sea-Cargo).
