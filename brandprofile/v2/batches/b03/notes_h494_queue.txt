@@ -1,0 +1,20 @@
+h494_queue (queue mode), 30 Nov 2026. Input: in_h494.jsonl, 80 lines; all 80 accounted for.
+check.py run on every name, with website where known, without legal suffix, plus parent/trading names (Waterpik, Danis, Unifrutti, Giant, Spark, etc.).
+
+RESEARCHED
+MAIN (7): Miller's Ale House (C: 113 restaurants + Technomic rank 100; Roark Capital), Brightway Insurance (C: ~350 franchise agencies, USD 1.7bn premium placed; identity with the OBDC borrower 'Brightway' likely, unconfirmed), Water Pik (A: USD 1bn Church & Dwight acquisition 2017; subsidiary of listed group), COGEP (A: EUR 360M revenue, 3,200 staff, 250 offices; Waterland), Hotworx (C: 900+ locations + Franchise 500 rank from lead), Albedo (B: rounds 10+48+35 = USD 93M, last Jan 2024; Wikipedia's ~USD 140M total unreconciled), Public Investment Corporation (A: AUM R3.657tn; state-owned asset manager).
+WATCH (52): rest of the input with no route shown; 'no page' items carry the lead figure marked unverified.
+
+LEFT OUT (DUPS 21)
+Listed: Pakistan International Container Terminal (PSX); SNP (Frankfurt; Carlyle took control Apr 2025, delisting announced but not confirmed; DPLTA Nov 2025 -> re-check; EUR 296M revenue would qualify if delisted).
+Not a separate company / brand / national entity: Media Factory (Kadokawa imprint), Malfy (Pernod Ricard brand), McKinsey Colombia (McKinsey on master), FedEx Express Danmark, LISI Aerospace North America, Leo Burnett Istanbul, Greenyard Prepared Belgium, Amply Energy (now bp pulse), LIDA (redirects to M&C Saatchi), Skinny (Spark NZ sub-brand), Mustang (Giant Industries fuel brand), Pakistan Locomotive Factory (Pakistan Railways unit).
+Already delivered: Exportadora Unifrutti Traders (Unifrutti Group), European Drinks (European Drinks & Foods), Groep De Brauwer (Danis Pork Masters group; Danis delivered b02).
+Not commercial: PSP Investments (same as earlier b03 DUPS line). Closed/acquired: creditengine. Not a company / lead error: Adtech (Marlin category page), Elite Spice (not on Arsenal's portfolio).
+Consistency flag: PSP Investments in DUPS (earlier b03 decision) vs CPP Investments delivered (b02) vs PIC written to MAIN here: the build should apply one rule to public pension managers.
+
+NO PAGE (written to WATCH with lead data, nothing opened about the company itself): Milestone Hospitality, Malema Engineering (403), CMT Technical Services, Brilliance Technologies, Lü Interactive Playground, Prince Bazar, Monocle Asset Management, Seiden, Calzaturificio Claudia (unquote 429), Lawcris (403), Uride (503), Alia 2 (Trends Top 403), Gjeine Holding (largestcompanies aborted twice), Value Added Engineering, NACIONAL DE ELECTRICOS HH, Fabrica de Calzados Gino (526), Automocion Qualitauto, Automotor Premium, Estap, Ethio-Engineering Group, Technical Resources (identity from search-result summaries only).
+
+REFUSED / NOT READ (no workaround used): unquote.com (429, twice), malema.com (403), restaurantbusinessonline.com (403), lawcris.co.uk (403), trendstop.levif.be (403), lpamina.com (403), vaegroup.com.au (403), businesswire.com (403), hotworx.net safety check rate-limited once (www.hotworx.net read later via WebFetch), sparknz.co.nz safety check rate-limited (not retried with another tool).
+Route B candidates needing a page-stated figure plus support: NACIONAL DE ELECTRICOS HH (COP 362bn revenue, profitable), Technical Resources (ATO AUD 161.4m), Value Added Engineering (ATO AUD 162.0m), Gjeine (NOK 1.17bn), Alia 2 (EUR 75.4m).
+WebSearch used: 4 of 6 (SNP delisting, Global66 funding, Albedo funding, Technical Resources identity).
+Fact-check note: Media Molecule, Sterilex, Cambio (Investcorp per lead; Investcorp itself is on the master), Konrad (Ardian not confirmed) kept in WATCH.
