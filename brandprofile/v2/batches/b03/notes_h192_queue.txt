@@ -1,0 +1,39 @@
+h192_queue (queue mode), 30 Nov 2026. INPUT in_h192.jsonl: 80 lines, all handled.
+Researched: MAIN 26, WATCH 45. Left out (DUPS) 9.
+check.py run on every name with website, without, without legal suffix, English/local forms and parents (results in this run's tool log).
+
+MAIN (26): Telesign (C), BMLL Technologies (B), Eidra (C), Deepki (C), Inventia Healthcare (C), Zodiac Milpro (C), Adampak (C),
+Elemental Holding (B), Xona Space Systems (A, USD 420M from Series C+D on newsroom), Ona Therapeutics (A, EUR 104.2M from two rounds),
+Wallace/Hualaishi Food (C), Total Seafood Ecuador (C), Almar Water Solutions (C; parent Abdul Latif Jameel is on the master, kept and marked),
+Baylan Olcu Aletleri (C), Absolut / The Absolut Company (A, 2008 transaction; sister Pernod brands hold F1 deals), Ecura (B),
+Shenzhen Jiuxing Printing & Packaging (B, state-owned), BizReach (A; core operating company of TSE Prime-listed Visional, flagged),
+BMA Braunschweigische Maschinenbauanstalt (C), TSS - Total Site Solutions (B, figure not re-confirmed: ranking row did not render, site 503),
+Foodera Technologies (Kiremko) (B), Abu Auf (C), Caja Arequipa (C), American Golf (C, weak), Australian Gas Networks (C), H&L Advanced (C).
+
+Left out (DUPS 9): Worldline (listed Euronext Paris), Motor Oil Hellas (listed Athex), Manpower Israel (ManpowerGroup brand, F1 partner),
+Guardian (= Guardian Media Group, on master), Arla Foods Distribution (part of Arla Foods, on master), Raiffeisen Schweiz (already
+delivered b02 as Raiffeisen Switzerland), Spark Infrastructure (holding vehicle), Pacific Century Group (holding vehicle), AJIO (platform of
+the Reliance group; Reliance Retail already delivered).
+
+Judgement calls for the caller: BizReach kept although its parent Visional is listed and BizReach is its core business; 20th Century
+Studios and Hitachi Digital Services put on WATCH (Disney label; HDS merges with master company GlobalLogic on 1 Apr 2027); Absolut kept
+with established category conflict; Almar Water kept although its parent is on the master.
+
+Unverified figures (database row / Failory / community list / blog): Lokalise, Higher Logic, Mad Street Den, Luxury Presence, ClassWallet,
+CoLab, Concept Medical (Clay brackets); CodaMetrix, Vivasure, Arcfra (Failory); Grasshopper (community list); MMG (blog estimate);
+AGN IBISWorld estimate seen only in a search result (AGN qualified on network indicators instead).
+
+No page (WATCH with lead's data only): Aeroseal (site 403, BEV page did not show it), Altereo (503), Mohammed Ibrahim Alsubeaei & Sons (503),
+Acuon Capital (domain did not resolve), AM Green (timed out twice), Sportsology Capital Partners (domain is an unrelated site),
+Alpha Biopharma (domain did not resolve), Numaris (portfolio list only).
+Hosts that did not resolve in this session: www.alphabiopharma.com.cn, www.totalseafood.com, www.acuon.co.kr.
+
+Sites that refused (403, recorded as refused, not worked around): allen-heath.com, borsheims.com, aeroseal.com, luxurypresence.com,
+inventia.com, ajio.com, meeyland.com, colabsoftware.com, visional.inc, globenewswire.com, moh.gr, restaurantbusinessonline.com.
+Other failures: 429 at eidra.com and unquote.com; 503 at countrypurefoods.com, ajmkooheji.com, altereo.fr, panta.it, mmg-propeller.de,
+totalsitesolutions.com, alsubeaei.com, AER PDF; 445 at onatherapeutics.com; thewaltdisneycompany.com safety check rate-limited.
+funding.tech.eu (the Ona lead's source) was not used; Ona's rounds were confirmed on ara.cat.
+
+WebSearch used 6 of 6: Telesign revenue, Ona Series B, Caja Arequipa figures, IQVIA-Quotient, H&L Advanced, AGN revenue.
+News pages read (signals_checked yes) for 14 of 26 MAIN records; the rest are marked "no" because the news page refused or did not exist.
+All lines parse as JSON; no company appears twice across the files.
