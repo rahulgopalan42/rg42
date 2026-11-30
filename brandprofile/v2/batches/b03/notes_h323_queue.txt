@@ -1,0 +1,25 @@
+h323_queue - queue researcher, 30 Nov 2026. INPUT in_h323.jsonl: 80 lines, all handled (MAIN 9, WATCH 59, DUPS 12).
+check.py run on every name with website (where known) and without, plus legal-suffix-free, English and parent forms. Not one name was IN MASTER; check.py POSSIBLE matches (AMPAC~Ampacet, TeamSec~Team Secret, Boulangerie Louise~Boulanger, Odyssey AI~Odyssey Group) are different companies.
+WebSearch used: 5 of 6 (Editis revenue, Kromann Reumert revenue, Home Chef/Kroger, Ham-Let owner, Peacock Magic Bottle). No browser user agent; no refused site worked around.
+
+MAIN (route):
+- Endeavour Automotive (A, revenue GBP 277.2m FY2025, Companies House group accounts filed 17 Sep 2026; profitable). Retails Alpine and Lotus.
+- SBM Company (A, EUR 352M 2025; family-owned; Biogents is Tour de France official partner 2024-2026).
+- Home Chef (A, USD 250M sales 2017, old figure; Kroger subsidiary since 2018 per Food Dive).
+- Cablecol (B, COP 503.8bn revenue 2024, profitable, 12% market share).
+- Societatea Nationala a Sarii / Salrom (B, RON 453m 2024 turnover, net profit RON 111m; state-owned per governance page; RON rate not in brief table, used EUR 1 = RON 4.97; lead's EUR 109.6m could not be reproduced).
+- Editis (C, 2,500 staff, 55 publishing houses; owner Groupe IMI / Kretinsky; revenue not found).
+- Stonebridge (C, 160 hotels / 26,071 rooms, HOTELS 2026 rank 65; sbcos.com 403, owner unconfirmed).
+- AllOver Media / Momentara (C, 40,000 DOOH locations, 40+ Fortune 500 clients; revenue not found).
+- Seaspan (C, 125 vessels / 1.05m TEU in 2020, global offices, Maersk programme; parent Atlas Corp; CHECK whether any Seaspan/Atlas security trades).
+
+DUPS: Analytical Flavor Systems (now NielsenIQ), Hofer Lebensmittel (already delivered b02; Aldi Süd in master), Kodiak BP (bought by QXO, USD 2.25bn, Feb 2026), Cadbury (Mondelez brand), Canadian Natural Resources (TSX/NYSE), GEK Terna (Athens), Magnesitas Navarras (now Terresis, Groupe Roullier, already delivered b03), Access Bank Ghana (GSE-listed), AMPAC (now SK pharmteco), Ham-Let (UCT, Nasdaq, 2021), ZF Sachs Süspansiyon (ZF plant; ZF in master), Azul Cargo Express Macaé (local unit of Azul cargo).
+
+WATCH notes: Route B band revenue without stated support: Kayseri Yem, Akershus Traktor, Jiangxi Jinyangtaoci, Myojo Sansho, APIROS, PROMESA, BR Group, Sgh Petroleum, DESENVOLVE SP. One indicator only: ANAVEO (600 staff), Kromann Reumert (550 staff; revenue pages behind bot check), KGI Bank (NTD 800bn+ assets; parent listed), Personetics (bank customers, Top 50 fintech). Below thresholds: Stubben Edge (GBP 47.2m equity), Absorb LMS (USD 59M Failory), TeamSec (USD 7.6M), Lucky Financial (>=USD 20M), AllClear (GBP 12m 2017).
+AMT Genova: likely municipal (not confirmed); move to DUPS if so. Docomo Pacific: parent NTT Docomo is on the master (kept, marked). Adcubum: owned by Helsana (already delivered b03). Hikmicro: parent link to Hikvision and sanctions exposure need a page before ranking.
+
+No page ('no page', written to WATCH with the lead's figure unverified): Fosun Hani Securities (domain did not resolve), Bio Insumos Nativa (did not resolve), DSLR (not on visible portfolio page), Kyosai Technos (not on the GNT list; domains did not resolve), Baghdad Media City (Clay bracket only), Super Asia (did not resolve), Business Recorder (403), International Engineering (iecthai.com did not resolve; SET page 404; a PCL may be listed), China Reform Fund Management (crfund.cn did not resolve), Peacock Magic Bottle (site safety check rate-limited), G Sat (domain parked), Sgh Petroleum (sgh.com.au is a different company), DESENVOLVE SP (403), BR Group (brgroup.lv 406; brgroup.eu is a different Lithuanian company), Beijing Ming Shi Tang (identity uncertain vs Clay row).
+
+Refused / not reached: ham-let.com (403), sbcos.com (403), azulcargoexpress.com.br (403), voeazul.com.br (403), desenvolvesp.com.br (403), brecorder.com (403), thelawyer.com (403), meatpoultry.com (403), support.homechef.com (403), kromannreumert.com news (bot check), zf.com (403), brgroup.lv (406). Domains that did not resolve: fosunhanisec.com, kyosai-tec.co.jp, kyosai-technos.co.jp, peacock-bottle.co.jp, remeewire.com, crfund.cn, iecthai.com, zfsachs.com.tr, baekeokcoffee.com, myojo-sansho.co.jp, bioinsumosnativa.cl, superasia.com.pk. Rate-limited safety check: kgi.com, the-peacock.co.jp, job.mynavi.jp.
+
+New leads seen (not researched, not in INPUT): SK pharmteco (check.py NEW; owns former AMPAC Fine Chemicals; SK Group subsidiary), Terresis (Roullier, 960 staff, 70 countries; parent already delivered), Biogents (SBM subsidiary).
