@@ -1,0 +1,27 @@
+h282_queue (queue mode), 30 Nov 2026. INPUT in_h282.jsonl: 80 lines, all handled.
+Result: MAIN 9, WATCH 54, DUPS 17. WebSearch used 6 of 6 (Chief Telecom listing, Riddell owner, Inox Clean Energy DRHP, Cold Storage sale, Cynergy Bank, Twiga Foods).
+check.py run on every name with and without website, plus suffix-free / brand / parent forms (Kmotor, K-VA-T, Ytong, JTI, Kale Group, Twins Group, Bahria Town, Orkla, GIC, Vista, WEDOS, Sipay, etc.).
+
+MAIN (9): Inox Clean Energy (A revenue INR 2,046 cr FY26, DRHP filed Sep 2026 - would leave if it lists), Türk Ytong (B, ISO 2025 revenue TRY 4.16bn, profitable),
+ Cold Storage Singapore (B, S$125m sale to Macrovalue, profitable 2024), AD Industrie (A, but figure is from 2016 and own domain is parked - low conf),
+ Power Factors (C; owner Vista Equity Partners is on the master as Clay lead - kept, marked), P3 Logistic Parks (C; owner GIC delivered b01 - kept, marked),
+ DiscoverCars.com (C), All My Sons Moving & Storage (C; revenue only a Clay bracket, marked unverified), Lewis Services (C, 4,000 staff, employee-owned).
+WATCH (54): researched, no route met (31): Payabli (rounds add to USD 48M), RoboForce, IdeaSoft (Sipay-owned; Sipay is NEW and a better lead: USD 78M Series B),
+ dacadoo (tech/IP sold to Movement Group Nov 2026), Amplibit, Riddell (Fenway-owned; no current revenue; strong consumer brand - worth a revenue search),
+ Arrow Security, Kaupmees & Ko (EUR 99.3m, no support), ByggUt-Dahlström, Felix Austria (Orkla), Groupe Solstyce, Shikoku Instrumentation (Yonden group),
+ E. Sam Jones, Grupo Recamier, AVIA Italia, WEDOS (Vedos), Horizn Studios, Durst Group, Cantiere delle Marche, Watson-Marlow (Spirax business),
+ Bahria Foundation, Able Roof/Mr. Roof (USD 87M), Orkuveita Reykjavíkur, Commercial Radio HK, Caspian Drilling, Kingdom Breweries, Hopscotch, Yata,
+ Fuji Seisakusho (identity unresolved: the fuji-seisakusho.co.jp site is a control-panel maker), Gebr. Ortlinghaus, fischer group (family-owned, sponsors ski jumping;
+ no revenue page reached - likely qualifies once a figure is found).
+ 'no page' (23): KMOTOR, Central Restaurants Group, 6 Ballygunge Place, Barrio Tacos, AeriTek Global, Atlas Responsible Investors, Innoqua, Chanelle Pharma,
+ Digital Union, Boutique Group, Citystate Savings Bank, briz coffee, Pavimentos Andinos, Kale Oto Radyatör, Fujian Daquan Textile, J.K. Williams,
+ Espacio Productivo, Farrer & Co, Maestro Pizza, Ermetal, Cynergy Bank, O'Neill Vintners & Distillers, Hispakart. Lead figures kept, marked unverified.
+DUPS (17): listed - Laureate (Nasdaq LAUR), Tongling Nonferrous (SZSE 000630), Chief Telecom (TPEx 6561, Chunghwa ~59%);
+ master/delivered - K-VA-T convenience division (K-VA-T on master), Hes Kablo, BlueCrest, Emzor, JT International Canarias (JTI b03), Bertelsmann Education Group (Bertelsmann b03),
+ Liuzhou Shuangbaotai feed (Twins Group on master); not separate - HCA Healthcare UK, Bandai Namco Experience, Alion (absorbed into HII);
+ single-project vehicle - EDP Transmissão Norte Nordeste 2; in administration - Twiga Foods (Aug 2026); not commercial - Agoria (NPO), ADIF Argentina (state rail infrastructure).
+Refused sites (403/rejected, not worked around): ideasoft.com.tr, cspdailynews.com, trendstop.levif.be, wmfts.com, farrer.co.uk, cynergybank.co.uk; hopscotch.in about page 406.
+Hosts that did not resolve: kmotor.com.ec, kmotor.ec, bandainamco-ex.co.jp, 6ballygungeplace.com, ar.trenesargentinos.gob.ar, alionscience.com, atlas-ri.com, adindustrie.com,
+ chanellepharma.com/.ie, briz.be, jkwilliams.com.au, cdc.az, pavimentosandinos.com, innoqua.jp, maestropizza.com.sa. Safety-check rate limits hit on cynergybank.co.uk, exame.com, digitalunity.gr.
+Signals: news read for Türk Ytong, Inox Clean, Cold Storage, Power Factors, Lewis Services (signals_checked yes); not for P3, DiscoverCars, All My Sons, AD Industrie.
+Leads for others: Sipay (NEW), Macrovalue (NEW, Malaysian owner of Cold Storage/Giant), INOXGFL Group (NEW), Nakkaş Holding (NEW, apparent owner of Türk Ytong).
