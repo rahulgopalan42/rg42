@@ -1,0 +1,33 @@
+g17_queue (queue mode), 30 Nov 2026. INPUT in_g17.jsonl: 80 lines, all handled.
+Result: MAIN 28, WATCH 14, DUPS 38 (28+14+38 = 80). WebSearch used: 0.
+check.py run on every name with and without website, on short / English forms and on parent names.
+
+RESEARCHED - MAIN (28)
+Route A revenue (ranking figure): Schmid Pekintaş (İSO 500), Park Cam (İSO 500; parent Ciner Group IS ON THE MASTER - kept and marked, user decision open),
+ Öztiryakiler, Eksim (recorded as Eksim Holding; input row was its 8-staff power-trading arm), Pamyağ, Cevher Jant, Yarış Kabin, Yorglass, Aycan (Fortune 500 Türkiye),
+ Aslan Yapı, BCM Holding, Metag, Sembol, Tekfen Construction (sub of listed Tekfen Holding), LT Sambo (ENR Top 250 International 2025),
+ Thona Seguros, Carso Energy (unit of listed Grupo Carso), Multiva (Expansión 500), CS Brasil Frotas (SIMPAR), Grupo Hermes Pardini (Fleury), Rede d1000, CPTM (state-owned, loss-making) (Exame).
+Route A AUM: ESR (privatised July 2025; USD 60.9bn AUM).
+Route C indicators (Clay bracket unverified): Devki Group (18,000 staff, 28 factories), ECR Group Chile (20,000 staff, 21 branches), Abastible (6 countries, Copec sub), Empresas Banmédica (750k insured, clinics), Daraz (5 countries).
+Signals read (news pages): ESR, Devki, Eksim, Yorglass, Schmid Pekintaş and Aycan (IPO drafts on halkarz.com, not trading), Thona, CPTM, LT Sambo. Others signals_checked "no".
+
+WATCH (14)
+No page: G10 Transportes (503 / no answer), Barra Mansa Alimentos (parked domain), Ingenio Providencia (domains do not resolve), Kaufmann (kaufmann.cl 403 = refused, not retried), Clínica Internacional (site shows only navigation).
+Identity unresolved: Sistemas Colombia (only site found is a different, small Bogotá firm; needs NIT).
+Clay rows with no credible figure (bracket contradicted by staff 1-350): Diamond Paints, Deep Frontline Shippers, DevCom (US firm, Morocco link not shown), DBOI, Daneli, Directshot, Easy Market, "Empresa" (no name).
+
+LEFT OUT - DUPS (38)
+Already delivered / on master: Enppi, Ingenio del Cauca (=Incauca), Yapı Merkezi, Dentons Rattagan Arocena (Dentons), Equans Chile, Elite Professional Argentina and Perú (Softys), Axion Energy (PAE fuel brand), Banco GM (GM Financial).
+Listed: Phison, Realtek, Global Unichip, E Ink, Airtac, IGS, HK Electric, Fibra Monterrey, CMR (BMV), HEISCO (Kuwait), Raízen Centro-Sul (Raízen), DXN.
+Not a separate company: MSD Colombia, P&G Colombia, Diageo Colombia, Petrobras Colombia Combustibles, Parex Colombia branch, LATAM Cargo Colombia, Heinz (Kraft Heinz Brasil), DPD Argentina, Daily Sun (Media24), Discovery Vitality, Digger Classifieds (Standard Group), Enza Home Kuwait (Yataş).
+Compliance: QMMM (Nasdaq delisting after SEC suspension). Not a commercial prospect: Developer Student Clubs UNI, EASFA, Empresas Eléctricas A.G. (trade association), Empleos en Acción (parked domain).
+
+SITES REFUSED / FAILED
+Refused (final, not worked around): kaufmann.cl (403), empresascopec.cl (403), isin.twse.com.tw ("for security reasons" page), fortuneturkey.com to curl (403; read through WebFetch only, which it served).
+503 / no answer: carsoenergy.com, cevherwheels.com, yariskabin.com, aslanyapi.com.tr, tekfen.com.tr, g10.com.br, bancogm.com.br, airtac.com, axionenergy.com, deepfrontline.com; parked: bcmholding.com, barramansa.com.br, empleosenaccion.com.
+Did not resolve: qmmmholdings.com, d1000.com.br, pamyag.com.tr, ltsamboo.com, breca.com, kaufmann.com, ingprovidencia.com, enzahome.com.kw, directshotprod.com, easymarket.africa.
+Listing checks used stockanalysis.com public quote pages and company IR pages.
+
+OPEN POINTS
+Park Cam: parent Ciner Group is on the master. Tekfen Construction parent link inferred from name + Tekfen Holding profile. Rede d1000 owner (Profarma?) not confirmed.
+Hermes Pardini, Multiva, Thona, Banmédica, Daraz: owners not stated on a page. Turkish ranking firms: owners not stated (Fortune Turkey does not give them).
