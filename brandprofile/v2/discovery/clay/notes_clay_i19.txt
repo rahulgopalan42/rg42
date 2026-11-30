@@ -1,0 +1,23 @@
+clay_i19 (MODE clay, deeper paging), run 30 Nov 2026. Clay search-companies + load-more-search-results only; no enrichment, no render, no WebSearch, no web pages fetched.
+Filter on every query: company_type in ("Privately Held","Partnership","Self Owned"). Page caps (industry line): 1B+ P1=2, 500M-1B P2=2, 200M-500M P3=1.
+
+Hospitals and Health Care
+  1B-10B,10B-100B,100B-1T : 2 pages, 40 rows; hasMore still true (unfinished, cap reached)
+  500M-1B                 : 2 pages, 40 rows; hasMore still true (cap reached)
+  200M-500M               : 1 page, 20 rows; hasMore still true (cap reached)
+Pharmaceutical Manufacturing
+  1B+       : 2 pages, 40 rows; hasMore true (cap)
+  500M-1B   : 2 pages, 40 rows; hasMore true (cap)
+  200M-500M : 1 page, 20 rows; hasMore true (cap)
+Medical Equipment Manufacturing
+  1B+       : 2 pages, 40 rows; hasMore true (cap). Page 2 is mostly national units of multinationals (Mölnlycke FR/DACH/US, Mindray NA, Hoya Iberia, Philips teams).
+  500M-1B   : 2 pages, 40 rows; hasMore true (cap)
+  200M-500M : 1 page, 20 rows; hasMore true (cap)
+Biotechnology Research
+  1B+       : 2 pages, 40 rows; hasMore true (cap). Page 2 is almost all junk (tiny LinkedIn pages with inflated brackets: Biotekbyen, RGMBS 2024, Stealth BioTech, Roche/Thermo/IDEXX country pages).
+  500M-1B   : 2 pages, 40 rows; hasMore true (cap)
+  200M-500M : 1 page, 20 rows; hasMore true (cap)
+
+Total: 20 pages, 400 rows. Every query stopped at its page cap with more pages remaining; no industry left unreached.
+Clay labels several listed companies "Privately Held" (e.g. Owens & Minor, Hologic, Select Medical, Alkem, Oncoclínicas, Blau, Auna (NYSE), Rede D'Or, Hapvida, BioNTech, Galderma, UCB, Lupin US unit); copied as given, the check step filters them.
+disc_check.py: {'ALREADY DELIVERED': 88, 'NEW': 212, 'POSSIBLE': 28, 'IN MASTER': 65, 'LISTED': 7}
