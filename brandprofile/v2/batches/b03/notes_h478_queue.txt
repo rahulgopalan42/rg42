@@ -1,0 +1,53 @@
+h478_queue: notes (30 Nov 2026)
+
+INPUT: in_h478.jsonl, 80 lines, all worked through.
+check.py was run on every name, with the website where one was known, without legal suffix and under trading/English names
+(e.g. Easy, Eiffage, Mengniu, DuMont, Colosseum, Eldorado, Smyth, WinMart, Iconnet, Gonet, Rirakuru, NetNordic).
+
+RESEARCHED
+MAIN (11): Tactacam (A, EBITDA est.), Alsym Energy (B, USD 78M Series C + Tata backing), AccentCare (C), Chateauform' (A, EUR 277M
+2025 revenue from its own CSR report), Monginis (C), Eagle Security & Personnel Services (C; Clay bracket unverified), NetNordic (C;
+renamed from Netnordic Norway AS to the group), WinCommerce (A, ~VND 39tn est.; parent Masan listed HOSE: MSN), PLN Icon Plus (A,
+FY2021 revenue: old), Lubert-Adler (C; USD 10.5bn is equity raised, not AUM), Riraku (C; 603 stores, CVC-owned).
+WATCH (51): Ankere Therapeutics, Fortscale, grow&partners, Franq, FlapKap, Antevorta, Kechow Pharma, Colosseum Corporation, GrowXCD,
+DGS, Chen Moore and Associates, Klearcom, Donnafugata, Green Crew, Legacy Ventures, Legacy Management, Brownline, Eldorado (Ukraine),
+Early Growth, Cooper Motor Corporation (distress), Beijing Guixiangcun Food, Beijing Guorui Real Estate Development, Vandeputte
+Oliefabriek, Cover Syndicate, Integrated Service Solutions, Imes-Icore, DPS Engineering, Bob & Berts, Chazelles, PSB Academy,
+Moti Mahal Delux, Greene Turtle, Etana, SSC North America, ABK Biomedical, Smyth Companies, Fileorbis, Canopy Immuno-Therapeutics,
+Brush Group, Provus Turkey, Alimentos del Valle, Alza Obras y Servicios, Klever Programmatic, Lonvia Capital, ESCOTEL, Syntetica,
+Ancora Biotech, collabit, Blazing Star, BLI, Animall.
+
+LEFT OUT (DUPS, 18)
+already delivered: DuMont Mediengruppe (b03, as DuMont).
+listed: Marathon Petroleum (NYSE), Kdan Mobile (TPEx 7737), Nepal Investment Bank (NEPSE).
+not a separate company: Canonic Security (Zscaler), DHISCO (RateGain, 2018), LightSpeed Studios and Lightspeed LA (Tencent),
+  La Mer and Lab Series (Estee Lauder brands), Eiffage Rail (Eiffage, same brand), Flir Systems Trading Belgium (Teledyne FLIR),
+  Easy Retail S.A. (Cencosud banner, like HomeGoods), Mengniurupin (Mengniu (Yinchuan) Dairy, part of listed Mengniu).
+closed/merged: Chesapeake and Ohio Railway (into CSX 1987), ONE Swiss Bank SA (site redirects to gonet.ch).
+not a commercial prospect: PCG-Ares Sidecar Investment, PCG-TAC-CV (investment partnership vehicles).
+
+NO PAGE (written to WATCH with the lead's figure or none): Cover Syndicate, Alimentos del Valle (lead figure: COP 374.8bn revenue
+2024 and a profit; would be Route B if confirmed), Alza Obras y Servicios, Klever Programmatic, Lonvia Capital, collabit, Blazing Star,
+BLI, Syntetica (domain for sale), ESCOTEL, Ancora Biotech.
+
+ACCESS / REFUSALS (nothing worked around)
+- 403, left alone: marathonpetroleum.com, rategain.com ("Request Rejected"), masangroup.com, sec.gov (also with a curl agent string
+  "automated research client"; no further attempt), trendstop.levif.be, restaurantbusinessonline.com, cfnews.net, businesswire.com,
+  morningstar.com, bii.co.uk, easy.cl.
+- WebFetch safety check rate-limited: dgsspa.com (one later retry succeeded), provus.com.tr (later 503; left).
+- Did not resolve: collabit.co.jp, lonvia.com, guixiangcun.cn, cmcmotors.com, alimentosdelvalle.com, kleverprogrammatic.com
+  (guessed domains, probably wrong rather than blocked; other hosts resolved normally); cover.com.au EAI_AGAIN.
+- 503: fortscale.com, earlygrowth.com, plniconplus.co.id, gonet.ch, cmcmotors.co.ke.
+- Large PDFs (Chateauform CSR report, HOTELS lists, Grant Thornton Kent, PERE) were read with pdftotext from a temporary download
+  (company/publisher public files, default curl agent or the WebFetch copy); the PDFs were deleted, nothing kept in the repo.
+- WebSearch: 6 of 6 used (Alsym, Tactacam, Chateauform, WinCommerce, Riraku, Etana). Figures from search summaries were used only
+  after opening the page; aggregator totals (CB Insights, Multiples, Caplight for Alsym) are not counted.
+
+FLAGS FOR THE BUILD
+- Imes-Icore's lead came from ardian.com/expertise/our-portfolio; Ardian site maps are on the feed-audit class C list. Not confirmed
+  on Ardian's page; WATCH only.
+- Tactacam: EBITDA and valuation are press estimates (Reuters sources; Maslon via PE Professional); GTCR deal value undisclosed.
+- Eagle Security: revenue is a Clay bracket (unverified); Route C rests on the company's own 25,000 staff and 27 branches.
+- NetNordic: Norwegian-entity revenue NOK 1.2bn from the lead list (not reopened; largestcompanies page aborted).
+- PSB Academy: lead says BPEA/EQT owner; Wikipedia says ICG bought it in January 2018.
+- Gonet (Swiss private bank, absorbed ONE Swiss Bank) is NEW on check.py and was not researched: a lead for a later queue.
