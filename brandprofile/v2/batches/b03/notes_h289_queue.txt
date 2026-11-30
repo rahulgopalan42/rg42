@@ -1,0 +1,34 @@
+h289_queue (queue mode), 30 Nov 2026. INPUT in_h289.jsonl: 80 lines, all handled.
+Result: MAIN 21, WATCH 36, DUPS 23 (80 total). Every name was run through check.py with and without website, plus legal-name, English and parent variants.
+
+MAIN (21): Futamura Chemical (A revenue JPY 115.4bn), Follett (A revenue, 2022 encyclopedia figure), Clearsprings (A revenue GBP 1bn+; compliance notes),
+Forenede Service A/S (C), Martin Resource Management (C), Jifmar Group (C), Faith Technologies (C, ENR/Deloitte rankings), Prelios (A AUM EUR 35bn),
+Hospiten (C), Dollar Bank (C, assets USD 12.6bn), CFL INC PAR (B, revenue USD 117M + 19.7% net margin), LanzaJet (A equity USD 147M by rounds),
+Caidya (A equity USD 165M round), Novva Data Centers (A equity USD 450M), Quickbase (A revenue USD 200M 2022 estimate), Dynacom (C, database fleet: unverified),
+LingoAce (C, company-stated indicators), Long Son Petrochemicals (A parent backing, SCG), Elaf Group (C; parent SEDCO Holding is ON THE MASTER: kept and marked),
+Euroil (A sponsorship: Göztepe main shirt sponsor 2025-26), Eskayef (C).
+
+WATCH (36): Maybell Quantum, Hatboru, İlko İlaç, ARKU, Apploi, TGJones (restructuring), BAUAKTIV, Benchmark Genetics Iceland, Auxense Gestion,
+Bandai Namco Pictures, Cholamandalam MS Risk Services, AFT Fastener, KLR, Jiangxi Boshidayaoye, Integration (Korea), AJM Supermarkets,
+Africa Star Railway, Puidukoda, El Navazo, Brentwood Associates, Ekspla, Verdon, TRANSEL, Numan, Kettler Alu-Rad, HRE Wheels, Fletcher Auto Group,
+Next Generation Quantum, Healthcare Linen Services, SBC Tanzania, Saga Toyota, Formenton, Fujian Futian, Barob, Grupo Puentes y Calzadas, M.M. Fowler/Family Fare.
+Route B band without supporting strength (WATCH): Hatboru, İlko (TRY growth = inflation), ARKU, KLR, Jiangxi Boshida, Puidukoda, El Navazo, Verdon, TRANSEL, Saga Toyota, Formenton, Barob.
+
+DUPS (23): listed: Fresenius, Hubbell, Forrester, Chunghwa Telecom, Mixue, Bintang (Multi Bintang Tbk), Hero Cosmetics (Church & Dwight), Carita (L'Oréal), ALD Automotive (now Ayvens);
+not separate: DBS Bank, DBS Bank (Hong Kong), eloomi (Dayforce), ADL Biopharma (now Wacker León), Cotabato Light (AboitizPower), Elta (being merged into IAI, IAI on master),
+Secure Parking (now TIMES24, PARK24), AIOC (consortium); already known: FORVIS (= Forvis Mazars, master), Valbruna (delivered b03 as Acciaierie Valbruna), K&N's Foods (delivered b03);
+not a commercial prospect: Fundação José Silveira, Electricite du Liban; Bangladesh Pratidin (POSSIBLE via Bashundhara Group on master; link not stated on page: review).
+
+check.py false matches noted: Integration (Korea) -> "SM Group (Korea)"; DBS Bank (Hong Kong) -> "Citybus (Hong Kong)"; SK+F -> SKF (F1 partner); Transcom (b02 is Swedish CX firm, not Eskayef's parent); IAI -> IAI Corporation (Japan).
+
+no page (written to WATCH with lead figure marked unverified): Benchmark Genetics Iceland (benchmarkgenetics.com does not resolve), BAUAKTIV own site (does not resolve; franchise association page used),
+Auxense Gestion, Africa Star Railway (Wikipedia 429), AJM Supermarkets, Healthcare Linen Services, Verdon, Formenton, Barob, M.M. Fowler/Family Fare.
+
+Sites refused (final, not worked around): investor.hubbell.com (403), investor.forrester.com (403), cholainsurance.com (406), iai.co.il (Link11 492), trendstop.levif.be (403),
+weforum.org (403), marinelink.com (bot challenge), bd-pratidin.com (bot challenge), bp.com Azerbaijan page (403/5xx). Wikipedia answered 429 several times.
+Sites with TLS errors via curl (not bypassed): hatboru.com, tgjones.co.uk, lsp.com.vn, clearsprings.co.uk, dynacomtm.com, formenton.com.br, eskayef.com, edl.gov.lb, saga-toyota.co.jp, verdon.be, cflincorporadora.com.br, barob.com.au.
+WebFetch returned 503 for several hosts (hatboru, adlbiopharma, tgjones, auxense).
+
+WebSearch used: 6 of 6 (Caidya, Novva, Quickbase, Dynacom, Long Son, Elta); each figure used was then read on a source page except Dynacom's orderbook (search result only, marked).
+Open points: Follett and Quickbase revenue are dated estimates; Dynacom rests on maritime databases and needs a sanctions screen; TRANSEL identity (Transelca/ISA?) unresolved;
+Futamura's shareholders not stated; Euroil sponsorship from the season kit table only.
