@@ -1,0 +1,33 @@
+clay_i18 (MODE clay, deeper paging), 30 Nov 2026. Clay search-companies + load-more-search-results only; no enrichment, no render, no WebSearch.
+Filter on every query: industry = <industry> and company_type in ("Privately Held","Partnership","Self Owned") and annual_revenue in (<brackets>).
+Page limits used: P1=2, P2=2, P3=1 (industry line). 18 pages read in total; rows appended after every page.
+
+Appliances, Electrical, and Electronics Manufacturing
+- 1B-10B,10B-100B,100B-1T: pages 1-2 read (40 rows). hasMore still TRUE at stop (cap P1=2) -> unfinished.
+- 500M-1B: pages 1-2 read (40 rows). hasMore still TRUE at stop (cap P2=2) -> unfinished.
+- 200M-500M: page 1 read (20 rows). hasMore still TRUE at stop (cap P3=1) -> unfinished.
+Consumer Electronics
+- 1B+: pages 1-2 read (24 rows). hasMore FALSE -> complete.
+- 500M-1B: page 1 read (16 rows). hasMore FALSE -> complete.
+- 200M-500M: page 1 read (20 rows). hasMore still TRUE (cap P3=1) -> unfinished.
+Computer Hardware Manufacturing
+- 1B+: pages 1-2 read (37 rows). hasMore FALSE -> complete.
+- 500M-1B: page 1 read (11 rows). hasMore FALSE -> complete.
+- 200M-500M: page 1 read (20 rows). hasMore still TRUE (cap P3=1) -> unfinished.
+Wireless Services
+- 1B+: pages 1-2 read (35 rows). hasMore FALSE -> complete.
+- 500M-1B: page 1 read (2 rows). hasMore FALSE -> complete.
+- 200M-500M: page 1 read (20 rows). hasMore still TRUE (cap P3=1) -> unfinished.
+
+Total rows saved: 285 (v2/discovery/clay/clay_i18.jsonl). All industries reached.
+disc_check.py: IN MASTER 21, ALREADY DELIVERED 59, POSSIBLE 21, NEW 174, LISTED 7, F1 PARTNER 3.
+
+Observations for the next step (from Clay rows only, not verified):
+- Many rows are national subsidiaries / sales entities of listed groups (Panasonic, LG, Huawei, Epson, Samsung, Legrand India/Bticino,
+  Citizen, Toshiba Americas, Daikin Europe, Hitachi GLS) or carrier dealers (Verizon/AT&T/T-Mobile authorised retailers) - filter later.
+- Junk / placeholder rows in the low-employee 10,001+ buckets (Mia propia de mi, Dance Party Innovations, WIIE, Bolivarcoin, Marco Villa PTC,
+  monlanthautedatastudio, sakhigroup, JCK Contractors, Helmet Vision, Resharp.com, MY PC, Advance Global Technologies, Mineja, TKC) - drop.
+- Descriptions that say listed: Legrand (Euronext, CAC 40), LEM (SIX: LEHN), Orbbec (SHA:688322), Gome (HKEX parent), Fox Mobile (News Corp).
+- CoolIT Systems row carries Ecolab's description (Clay data error).
+- GOBOULT description mentions Formula 1 only as a metaphor, not a deal.
+- Remaining paging: Appliances 1B+ p3+, 500M-1B p3+, 200M-500M p2+; CE/CHM/Wireless 200M-500M p2+.
