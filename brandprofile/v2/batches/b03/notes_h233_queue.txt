@@ -1,0 +1,26 @@
+h233_queue (queue researcher), 30 Nov 2026. INPUT in_h233.jsonl: 75 lines, every line handled (MAIN 13, WATCH 49, DUPS 13).
+
+RESULT
+MAIN 13: Dunham's Sports (A revenue ~USD 1bn, encyclopedia estimate; 260+ stores), Blue Cross Blue Shield of Nebraska (A revenue USD 1,660m statutory 2021, Nebraska DOI exam report; mutual holding GoodLife Partners), Avicena Tech (A, USD 100M Series C Nov 2026 on own page), Marvel Studios (C, Disney subsidiary; box-office indicators), Autocirc (C, 1,400+ staff, 70 companies, 7 countries), Nasstar (formerly GCI; B, revenue >GBP 100m c.2018 per BGF - old), Youth Enrichment Brands (C, 3,000+ locations, 1m+ participants, 20 countries), Kaltun Madencilik (C, 1,700+ staff, exports; ISO TRY 5,286m lead figure in B band), IPL Schoeller (input "75% of Schoeller Allibert"; C, ~4,100 staff and 27 plants, 2025 merger), Electro Rent (C, weak: 560 "experts", 15+ countries), Dyness (C, own claims: 10 countries, 3 GWh), Westair Aviation (C, 30+ aircraft, 14 countries), Ralco Tyres / Ralson India (C, exports to ~70 countries, 125k tyres/day; Pirelli category conflict).
+Weak/conditional: Electro Rent, Dyness, Ralson (company's own claims only; listing/owner unverified), Dunham's (revenue estimate without year), Nasstar (revenue figure ~2018).
+Subsidiaries kept and marked whose parent/owner is on the master or delivered: Youth Enrichment Brands (Roark, delivered b03), Electro Rent (Platinum Equity, delivered b03), Netmeds (Reliance Retail, delivered b01; WATCH), Dong-Ah Construction (SM Group, delivered b03; WATCH). Ameritrust: lead said Fosun; site says division of AF Group (WATCH).
+
+LEFT OUT (DUPS 13): listed 4 (Abion KOSDAQ 203400; Backus BVL BACKUSI1; Banco AV Villas BVC; SBM Offshore Euronext Amsterdam); delivered/master 4 (Biltmore Estate = The Biltmore Company; ADDINOL; ANGE = Boulangerie Ange; ESET Southern Africa = ESET in master); not a separate company 3 (CCL Industries México - CCL Industries listed TSX; Apex Group Treasury - finance entity of delivered Apex Group; Petit Navire - brand of Thai Union); not a commercial prospect 1 (Espoonkruunu, City of Espoo non-profit housing); operating business sold 1 (Brazos Midstream: Delaware II to Western Midstream 2026, Midland assets to ONEOK Oct 2026, USD 4.425bn).
+
+LEAD FIGURES CORRECTED / NOTED
+- Jiangsu Zhongcaixinxingcailiao: name on list is 江苏中彩新型材料有限公司 (中彩, not 中材), RMB 909.4m FY2025 (Route B band, no support) - WATCH as Jiangsu Zhongcai New Materials.
+- Tere: lead sector "Industrial Machinery" is wrong; Tere AS is an Estonian dairy (WATCH).
+- GCI now trades as Nasstar (gcicom.net redirects to nasstar.com).
+- Schoeller Allibert merged with IPL in 2025 into IPL Schoeller (Dublin).
+- Felyx: sold to Cooltra March 2024 (WATCH).
+- Enshi Jiuyi: on CADA NEV TOP100 (rank 39, 18,311 NEVs) but NOT on the used-car TOP100 the lead also cited.
+- Traftec: part of VINCI Energies (listed VINCI); NOK 1,120m revenue with operating loss (lead, data.brreg.no) - WATCH.
+- Westair: lead's "30 million passengers" (Wikipedia list column) not reopened and doubtful.
+
+NO PAGE (WATCH with lead data marked unverified): Danisi Engineering (host does not resolve), FortNine (403), Anime News Network (403), Club Car Wash (site shows login/loading; carwash.com and accessnewswire 403), Bonitas (403), Ecosave (503), Angitia (503), Kera Health (522), NUCOPSA (no website), Dong-Ah Construction (dealsite 403; company site safety check rate-limited), Ashcourt Group (host does not resolve).
+
+SITES REFUSED (treated as final): fortnine.ca, animenewsnetwork.com, bonitas.co.za, carwash.com/accessnewswire.com, dealsite.co.kr (403). Not resolving: danisiengineering.com, yerevanbrandy.am, ashcourt.co.uk, espoonkruunu.fi. Down: ecosave.com.au, angitia.com, ange.fr (503), kerahealth.com (522), schoellerallibert.com/about-us (526).
+Wikipedia: several 404s (Blue Cross Nebraska, Felyx, Bonitas, Dong-Ah, Dyness, Petit Navire, Animo nl); used where it answered.
+WebSearch used 6 of 6: Backus listing, AV Villas listing, BCBS Nebraska figures, Club Car Wash, Felyx owner, Dong-Ah. Snippet-only facts are not used as figures.
+
+SIGNALS: news or home page with news read (signals_checked yes) for 10 of 13 MAIN; "no" for Electro Rent (news page shows no items), Westair (no news page) and Ralson (no news section).
