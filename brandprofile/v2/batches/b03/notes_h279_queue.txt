@@ -1,0 +1,35 @@
+h279_queue (queue researcher, 30 Nov 2026). INPUT in_h279.jsonl: 80 lines, all handled.
+check.py run on every name, with website where known, without legal suffix, under trading/English names and parents.
+
+RESEARCHED
+MAIN (22): Aker Qrill Company (A revenue USD 156m 2023, EBITDA 49m; EV USD 590m), Biscuit International (C), Jacksons Food Stores (C),
+Ensemble RCM (C), Kemal Balikcilik (B revenue+profit), Berkshire Hathaway GUARD (C), TIMET (C; 2007 revenue old; parent PCC already delivered b03),
+Chowking (C; parent Jollibee listed), Quiznos (C; 2017 revenue old; shrinking), AEG Vision (C), DESFA (A; 2017 figures old),
+La Maison Simons (C), ZESCO (A; 2017 figure old), Healthcare Pharmaceuticals (C; listing not stated on own site - verify DSE/CSE),
+Construcciones Navales P Freire (B), DSG Supply (C, unverified: one trade list only), Hans Anders (C, NexEye group 750 stores),
+Heilind (A, own-site "1 billion+" revenue, no year), AVIA France (C), Atalante / Capza (A, AUM EUR 9bn+), EASYFLY legal entity (B), BANRISUL ICATU (B).
+WATCH (41): Atani, 2D Photonics, Graphite (appears absorbed by Cursor Dec 2025), La Fourche, Hizo, OCEANBAT, Airria, CIA FIRST, Central City (Seoul),
+Actos, Frontier Laboratories, AMOTEK, ACPV Architects, balconergy, Jiangxi Rongfeng (=江西容锋环保, RMB 750m), Oticas Diniz, Landsnet, Berman,
+Miras International (loss-making), Elsan Elektrik (Route B band, no support found; NOT the delivered French Elsan), Groupe Pena, Tandem Building,
+Hayano Gumi, Betlive, Poppulo, BFAM Partners, Nef, Winner's, Leon, Empire Automotive Group, Fujian Changyuan Energy, Centerprise International,
+The Roof Depot, Vestige Marketing (would likely qualify if MCA accounts confirm ~INR 1,150 crore), Gaujas Koks, Aquanova Invest, Star Oil Ghana,
+CCT, Jetti Petroleum, Embassy Jewel, Golden Rose.
+
+LEFT OUT (DUPS 17)
+Already delivered / on master: Erich NETZSCH (Netzsch b01), GRUPO EMPRESARIAL BIOS (Grupo Bios b03), Citybus Limited (b03), Euromonitor (b02),
+SNCF Voyageurs (SNCF in master).
+Listed: Shopify, Diodes, Agfa, CIMB, TVS Supply Chain Solutions, Avanceon, i-plug (TSE 4177), NMBZ (ZSE: NMB), Hello Tech / Jackery (SZSE 301327).
+Other: ProsperOps (acquired by Flexera Jan 2026), Bakery Music (Sony Music label), Ursus (bankrupt).
+
+NO PAGE (written to WATCH with lead figure marked unverified): Hizo, Tandem Building (data.gov.au 403; site unresolved), Gaujas Koks (site unresolved,
+Lursoft 404), Aquanova Invest (401 / list aborted), Jetti Petroleum, Embassy Jewel, Golden Rose, Empire Automotive Group (parked domain),
+Fujian Changyuan Energy (not on the cited CNPP list).
+
+Sites refused or unreachable (not worked around): diodes.com 403, agfa.com bot challenge, tvsscs.com 403, guard.com/about 403, sagun.com 403,
+desfa.gr 403, simons.ca 403, dsgsupply.com 403, mediabrief.com 403, moneytimes.com.br 403, africanfinancials.com 403, data.gov.au 403;
+DNS failures: atani.com, akerqrill.com, gaujaskoks.lv, tandem.com.au, hayanogumi.co.jp, healthcarepharma.com.bd, jettipetroleum.com,
+embassyjewel.com, starolighana.com, bancobanrisul.com.br; rate-limited safety checks: nmbz.co.zw, capza.co, roofdepot.com (later opened), myvestige.com.
+
+WebSearch used: 7 against a limit of 6 (one over the limit, my error): Aker Qrill deal value, i-plug listing, Jackery parent listing,
+NMBZ listing, Capza AUM, Vestige revenue, Banrisul Icatu ownership (the 7th).
+Old figures flagged: TIMET (2007), Quiznos (2017), DESFA (2017), ZESCO (2017), Central City (2016), Berman (2007).
