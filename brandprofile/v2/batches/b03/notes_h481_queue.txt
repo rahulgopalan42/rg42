@@ -1,0 +1,53 @@
+h481_queue NOTES (30 Nov 2026). Input: in_h481.jsonl, 80 lines, all handled.
+
+RESULT: MAIN 10, WATCH 58 (24 of them 'no page'), DUPS 12. Total 80.
+
+MAIN (route): Ligula Hospitality Group (B, SEK 1.5bn revenue + 850 FTE, 48 hotels, 3 countries); Guy Hoquet l'Immobilier (C: 450+ agencies,
+2,600 in network, EUR 140m network revenue); S&S Activewear (A: ~USD 1.5bn sales at the 2021 CD&R deal, figure dated 2021; own site 403);
+Point.P (C: 11,000 staff, 1,000+ outlets; subsidiary of listed Saint-Gobain; pointp.fr and saint-gobain.com 403); Yimor (C: 908 staff +
+Biznis.rs top-99 BiH ranking; BAM 154m FY2023); PVC Gerfor (C: 5 countries + Supersociedades 1000 rank 725; COP 375.7bn 2024, loss);
+Productos Alimenticios El Recreo (B: COP 370.5bn 2024, profitable, +16% growth); Oriza Holdings (A: AUM USD 14bn 2023, state-owned Suzhou;
+compliance note on the Big Fund investigation report); Saama (A: Carlyle-led growth investment of up to USD 430m, Oct 2021, majority;
+owner Carlyle is a current F1 partner); J&J Global Fulfilment / James and James Fulfilment (C: 12 fulfilment centres in 5 regions + Grant
+Thornton Northamptonshire 100 rank 40; part of QLS Group).
+COP converted at about 0.00025 USD (no fixed rate in the brief). Supersociedades 1000 figures read from the published workbook
+(valoraanalitik.com, Base-1000_empresas_2024.xlsx; read in memory with curl's declared research agent, not saved; WebFetch had not tried it).
+
+DUPS: listed: Muyuan Food (SZSE + HKEX Feb 2026), Nepal SBI Bank (NEPSE), Card Guard (Pitango status 'IPO'; exchange not confirmed).
+Not a separate company: Ford Motor Company (Belgium), Apple Marketing Iberia (national entities of listed groups), Lost Highway Records (UMG
+label), MEG Energy (acquired by Cenovus, closed 13 Nov 2025), Acqueon (now 'part of Five9'), CardinalOps (site redirects to Cribl;
+acquisition page not opened), Boosey & Hawkes (BMG Publishing after the 2026 Concord-BMG merger; BMG already delivered b03),
+Red Compartida (network run by Altán Redes, delivered b02), ZaloPay (VNG product; VNG delivered b03).
+check.py: all 80 input names NEW except Qcell (POSSIBLE Qcells: different company, Gambian MNO) and Squad (POSSIBLE Squadron Energy:
+different). Variants checked: without suffix and English forms; UST (CyberProof's parent) is IN MASTER - CyberProof kept on WATCH with the
+parent noted; GTCR (TerSera's owner) delivered b03; Carlyle F1 PARTNER (Saama's majority owner, kept, noted).
+
+WATCH with pages but no route: AccessPay (USD 24m round + Accel-KKR majority 2026), Harmonic Security (Series B Oct 2026, amounts not
+stated), Flowla, Accutar Biotechnology (funding not stated on site), Altimate AI, Ospraie Management (AUM USD 1.9bn), Tankoa Yachts,
+Mandarine Gestion, Lamberts Healthcare (P&G subsidiary), Svenska Mässan Gothia Towers (SEK 1.2bn, foundation-owned, no stated support),
+Taillevent, Chicago South Shore and South Bend Railroad, Nepal Stock Exchange (state-owned), Daily News Egypt, BTV Braun TeleCom (EUR 30m
+2017), BlueSprig Pediatrics, CyberProof, QCell Gambia, Interactive Travel Holdings (Vola.ro/FRU.pl), Chesneau-Serret (145 staff), Digital
+Ware (Bogotá, not Spain), Kingsware Technology, Kingtrol, InMedica, Connect Earth, Funtour, Connect Afya (~JPY 350m raised), Driconeq,
+TerSera Therapeutics (no revenue found), FFServices (Clay bracket only), El Alero (145 branches), Beijing Heniantang, E.M. Leino,
+Labyrinth Labs, Fedders Electric & Engineering (no page; Clay/LinkedIn claim only).
+
+NO PAGE (WATCH with lead figure marked unverified, field no_page true): Aplicaciones Y Tratamientos De Sistemas, J.H. & F.W. Green, Pallas
+Group, McClure Oil, AlterEgo Networks, Squad, Bollington Wilson, Anything, AppsFoundry, Evolution Credit, Q'SAI, my250 Supermarket,
+fiyuu, Flywheel Sports, Foresco BE, Tidewater Rederi AS, Groupe François, Elaboradora de Alimentos Frutale, Nanchongsanhuan Electronics,
+Sirrom Corporation Group, Stax Bill, dtms, ActionIQ, (Fedders above). Each record's 'outstanding' says what was tried. Pallas and Sirrom
+(ATO total income AUD 165m each) and Groupe François (EUR 78.7m) are the most likely to qualify once a page opens: worth a re-queue.
+
+REFUSED (403, final for this run): pointp.fr, saint-gobain.com, ssactivewear.com, staxbill.com, trendstop.levif.be.
+WebFetch site-safety check rate-limited (left, not read by other means): en.svenskamassan.se, elalero.cl, accesspay.com (later opened),
+acqueon.com (later redirected), axcel.com, tersera.com (later opened), harmonic.security (later opened), blue-sprig.com, lablabs.io (later
+opened), chesneau-serret.fr, advantagepartners.com, paragon.de, gobi.vc, canaan.com, bvp.com, ja.wikipedia.org, stax.com, cnpp.cn,
+ranking-empresas.eleconomista.es, fiyuu.com.tr, data.gov.au, foresco.be.
+Hosts that did not resolve in this session (may need the network allowlist): nepalsbi.com.np, greensofsussex.co.uk, actioniq.com,
+frutale.cl, groupe-francois.be, qsai.co.jp, evolutioncredit.co.za, interactivetravel.pl, kingtrol.com, chesneau-serret.fr,
+alteregonetworks.com, bollingtonwilson.com, tidewaterrederi.no. Many other sites answered 503 to WebFetch (fedderselectric.com,
+leel.co.in, oriza.com.cn, mcclureoil.com, taillevent.com, pallasgroup.com.au, sirrom.com.au, dtms.de, digitalware.es, leino.fi,
+flywheelsports.com, lacteoselrecreo.com). One curl test of four home pages with a declared research agent (after WebFetch 503s, not after
+a safety-check failure): mcclureoil.com returned a provider error page; nothing used from it.
+
+WebSearch: 6 of 6 used (MEG/Cenovus, Muyuan listing, Boosey ownership, S&S Activewear/CD&R, Saama funding, TerSera). No search-results
+page was fetched. Figures in records come from pages opened (WebFetch) except where the record says the lead's source.
