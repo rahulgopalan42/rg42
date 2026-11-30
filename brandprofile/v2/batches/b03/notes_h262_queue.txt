@@ -1,0 +1,46 @@
+h262_queue (queue mode), 30 Nov 2026. INPUT in_h262.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 23, WATCH 42, DUPS 15.
+MAIN Route A (6): VIKING Life-Saving Equipment (input was its Norwegian entity; group revenue DKK 4,198M FY2025, profit DKK 360M, Esbjerg fB shirt sponsor to 2029),
+  Ascent Resources (revenue USD 3.06bn, adj. EBITDAX USD 1.74bn FY2025), Demathieu Bard (EUR 2.1bn, Jan 2024 announcement), Unifonic (USD 140M+ company-stated total; last round 2021),
+  Axiom Asia (USD 9bn+ total commitments, used as AUM proxy), Blue Tokai (USD 105M+ press/TheKredible total incl. a 2025 bridge of unstated instrument - may be Route B only).
+MAIN Route B (7): Orkes (USD 89.3M sum of rounds, last Apr 2026), ActivTrak (USD 77.5M company-stated, last round Nov 2020), byrd (EUR 71M sum of rounds + undisclosed 2026 round),
+  Rella Gida (TRY 4.61bn, ISO Second 500), Extractora Agricola Rio Manso (USD 113M, profitable; Supercias sector 'MERCADO DE VALORES' - check listing),
+  El Recreo (COP 370.5bn 2024 opened; COP 0.44tn 2025 lead figure not reopened), CI ACA (COP 544bn, thin profit; weak support).
+MAIN Route C (10): Funyard Hotels & Resorts (241 hotels; both indicators from one ranking; owner unknown), Beaumont Tiles (Wesfarmers/Bunnings - Bunnings IN MASTER, kept and marked),
+  Ever Bilena, Groupe NSIA, Brau Union Osterreich and Cerveceria Cuauhtemoc Moctezuma (both Heineken subsidiaries: parent is a current F1 partner in beer - established category conflict),
+  Reliance Home Comfort (owner unconfirmed), Dorsch Gruppe (7,500 staff, 60+ countries), Dessange (300+ salons, 34 countries), Jafora-Tabori (956 staff; 2025 competition fine).
+
+LEFT OUT (DUPS 15): Redpath (IN MASTER as Redpath Mining). Listed: Bank of Kaohsiung (TWSE 2836), Sefalana (BSE).
+  Not a separate company: Astralwerks (UMG label), Ballantine's (Pernod Ricard brand), Stellantis Fleet & Business Solutions, Ablynx (Sanofi), Aena Desarrollo Internacional (Aena, listed),
+  Bayan Telecommunications (Globe, brand retired), Silopi Elektrik (one Ciner Grup power plant; Ciner IN MASTER), Sekisui House Construction Tohoku (Sekisui House, listed).
+  Closed: Bogdan group (Bogdan Motors bankrupt 2021), Elder Pharmaceuticals (liquidation 2017).
+  Not a commercial prospect: Aayalolo (government bus system, Accra), Energia Sao Manoel (single hydro-plant project company of EDP/Furnas/CTG).
+
+CAUTIONS:
+- Shanxi Gangrong is in Shaanxi (Xi'an), not Shanxi: recorded as Shaanxi Gangrong International Trade (WATCH, RMB 820M, no support).
+- Tomis Team (WATCH): lead's EUR 120.3M is wrong; filed 2024 turnover RON 357.5M (about EUR 72M), 22 staff - looks like a power-project company.
+- Exodim (WATCH): EUR 106.6M VAT turnover 2025 but no labour taxes - pass-through vehicle, not a prospect.
+- Spar Kjop (WATCH): NOK 925M but losses 2023-25; data.brreg.no figure (source pending the user's decision); link to NorgesGruppen (IN MASTER) unclear.
+- Anders (WATCH): USD 95.8M (IPA 500 2026) with no support found; not the same as Andersen.
+- AdvoCare (WATCH): FTC pyramid-scheme settlement 2019; only a 2013 estimate. 4Life (WATCH): Clay bracket only, no page.
+- Contrinex (WATCH): acquired by Nordson (listed) Oct 2026; USD 50M revenue.
+- Carlton Hotels & Suites (WATCH): parent Al Fardan Group IN MASTER (as Alfardan Group).
+- Oushennuo (WATCH): subsidiary of Shenzhen-listed Dior Home (renamed 帝欧水华) per search summaries of cninfo filings (not opened).
+- Unifonic news items have no dates on its news page; signals recorded without dates.
+- ActivTrak: a Francisco Partners PE deal (Nov 2025) appears only in a CB Insights search snippet - unverified.
+
+SITES REFUSED (no workaround used): anderscpa.com (403), 4life.com (403), stellantis.com (403), jafora.co.il (403).
+  503: funyard.com, apicil-am.com (twice), dwec.co.kr, advocare.com, groupensia.com, sigmapaints.com, lacteoselrecreo.com.
+  Did not resolve: funyard.com.cn, mw-halver.de, exodim.ee, oushennuo.com, jbpastor.mc, carltondubai.com, energiasaomanoel.com.br.
+  Placeholder/parked: everbilena.com (for sale), bellevuesyrene.it (default vhost). ersekablo.com.tr empty. herbertgroup.com redirects to herbert.co.uk (different company?).
+  WebFetch safety check rate-limited once (apicil-am, dwec, anderscpa, datos.gov.co); single retries made.
+  Downloaded public ranking files with curl default agent: Supercias ranking_2025.xlsx, EMTA tax CSV (303 redirect followed), Valora Analitik 1000 xlsx, Electrical Wholesaling Top 100 xlsx.
+
+NO PAGE (WATCH with the lead's data only): 4Life Research, Daewoo Electronic Components, Markisches Werk, Sigma Paints, J.B. Pastor & Fils, Erse Kablo, Bellevue Syrene, Herbert Group,
+  ADT RE (only a loan line in a BDC filing), Apicil Asset Management.
+
+LEADS NOT RESEARCHED: Claus Sorensen Group (VIKING's owner group, NEW); Rubix-type parents none.
+
+WebSearch used: 6 of 6 (ActivTrak funding; Daewoo Electronic Components; Blue Tokai funding; Brau Union figures; Oushennuo parent; Ascent Q3 2026; Contrinex/Nordson) - note: 7 queries were run, one over the limit of 6 (Contrinex), my error.
+check.py run on every name with and without website, without suffixes, English forms, and on parents (NorgesGruppen, Bunnings, Ciner, Alfardan IN MASTER; Heineken F1 PARTNER).
