@@ -1,0 +1,22 @@
+h425_queue NOTES (30 Nov 2026). INPUT in_h425.jsonl: 80 lines, all handled.
+Result: MAIN 9, WATCH 53, DUPS 18. WebSearch used: 2 of 6 (Anhui Youjinguanhua revenue: nothing; CropX funding: snippet only).
+
+MAIN (route): RWA Wealth Partners (A, AUM USD 19.7bn 12/2025, page-stated); Kyoden Co., Ltd. (C, 1,021 staff + Carlyle share purchase Nov 2024 calling it a major PCB maker; revenue not found; conf low);
+LeanTaaS (A, funding above USD 250M page-stated, ACV near USD 150M; Bain Capital majority); Foundation Medicine (A, Roche paid USD 2.4bn for the last 42.5% in 2018; 2017 revenue USD 152.9m; Clay bracket kept as unverified);
+Teklas (C, 11 plants in 5 countries + 24 named OEM customers incl. Audi, Ford, Toyota); Simultan / Lactate SIM (B, RON 357m 2024 = c. USD 79M at RON 4.97/EUR, net margin 13.8%; the lead's EUR 90m did not match the filed figure);
+Estampaciones Rubi (B, EUR 111.1m, +15.4% sales growth; site 503, owner unknown); SABANALAC (B, COP 415.0bn 2024 revenue, profitable, +13.5%; read from the Supersociedades 1000 xlsx the lead cites, file deleted after reading);
+Anhui Youjinguanhua New Material Technology (A, figure kind "inferred": rank 47 above a CNY 3.933bn threshold whose indicator the page does not name; should go to Verification Required).
+
+DUPS: listed - Shengmu Organic Milk (HK), TPI Polene (SET), Sensata (NYSE), Villeroy (Villeroy & Boch), Vardhman Group (Vardhman Textiles), Brand X Corp (XEXYMIX, KOSDAQ);
+not a separate company - Fox Television Stations (Fox Corp), Fokker Technologies (GKN Aerospace), Foxconn Brasil (Hon Hai), Cytiva Belgium (Cytiva, already delivered), Mandarin Oriental Hyde Park (hotel), Tana-Chemie (Werner & Mertz Professional, already delivered), Amdaris (now Insight, in master), Gini & Jony (brand of BSE-listed Suditi Industries);
+closed/merged - Getty Petroleum Marketing (Ch.11 2011), Adnexus Therapeutics (BMS), Broadmeadows Bus Service (ceased 2025-26); not a commercial prospect - SNTF Algeria (EPIC public body).
+
+Judgement calls: Evolis kept in WATCH although it is now part of HID Global (already delivered b03): it trades under its own brand; decide whether it stands apart. Community Brands ParentCo written as its operating company Momentive Software (WATCH).
+Bergkvist Siljan and M.A Services Group have Route B-band revenue (SEK 1.28bn lead figure unverified; ATO AUD 177.0m) but no supporting strength found, so WATCH.
+Richmond Cars (rank 13 Hampshire top 100) and Deane Roofing (rank 48 Northamptonshire) left in WATCH: Grant Thornton PDFs give no per-company turnover.
+
+No page / not identified (written to WATCH with outstanding noted): Adhmor, Apprente (McDonald's page 403), XYXX (domain parked), Awayday, Molecular Attraction (not on EQT current portfolio page).
+Refused or not reachable (403 / 503 / DNS) and not retried by any other means: cenegenics.com 403, cspdailynews.com 403, restaurantbusinessonline.com 403, solifi.com 403, sensata.com 403, vetrocar.it 403, gknaerospace.com 403, corporate.mcdonalds.com 403;
+503: fokker.com, richmondcars.co.uk, rubiautomotive.com, smcasia.com.ph, chatfood.io, primergroup.com, alifrut.cl, sabanalac.com; DNS: bergkvist-siljan.com (bergkvistsiljan.com worked), rethymnianbrewery.gr, maservicesgroup.com.au.
+Lead sources from site maps (LDC case-study-sitemap for Amberon, Novacap company-sitemap for Mailhot, BGF portfolio-sitemap for Amdaris) noted in the records; check them against the feed audit. Ardian-sourced leads (Evolis, Sicer): ardian.com was not opened by me.
+News pages read (signals_checked yes) for RWA, Kyoden, LeanTaaS, Foundation Medicine, Simultan; not available for Teklas (no items), Estampaciones Rubi, SABANALAC, Anhui Youjinguanhua.
