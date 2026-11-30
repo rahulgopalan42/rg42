@@ -1,0 +1,28 @@
+h320_queue NOTES (30 Nov 2026). Input: in_h320.jsonl, 80 lines, all handled: MAIN 18, WATCH 45, DUPS 17.
+check.py run on every name with website, without suffix, English/alternative forms and parents (Tsuruha, CJ ENM, Dexelance, Lennox listed; Daymon, IVI RMA already delivered).
+
+RESEARCHED - MAIN (18): Chicago Trading Company (C), JunHe (C), Shipley Do-Nuts (C), Comarch (A revenue, delisted Mar 2025, CVC), Heritage Lifecare (C),
+hep solar (A sponsorship: VfB Stuttgart sleeve; value not published, conf low), Fifth Season (B valuation USD 900m, CJ ENM subsidiary),
+LUBRISA (B revenue USD 99.4m, regulator file did not open -> unverified; WorldSBK team partner), Atalay Findik (B revenue USD 86m, profitable, ISO 2nd 500),
+Alice Pizza (C: 215 pizzerias, 1,650 staff), KTX Corporation (C, thin: 228 staff, 6 countries, GNT100), Drug Eleven (A revenue JPY 59.5bn; Tsuruha subsidiary),
+AKZ (B revenue EUR 101m 2022, 19% net margin), Ardo (A turnover "1.4 billion", currency not stated), Angstrom NA / Angstrom Automotive Group (C: 4,000+ staff, 33 sites),
+TECfusions (A valuation USD 4.0bn pre-money in pending SPAC merger with Apex Treasury, expected close Q4 2026 -> REMOVE if it has listed), AmeriVet Partners (C),
+Dairy Day (C: 80,000 outlets, top-six brand; FY26 INR 1,000 cr is a company expectation).
+WATCH (45): below thresholds or one indicator only: Native (native.io is an AI retail-analytics firm, not the deodorant brand), Healey Brothers, IB Parks, Nindya Karya,
+Davide Groppi (Dexelance subsidiary), Monticello Motor Club, Transparent Labs, Shanghai White Cat (Hutchison, negative equity), Spryson (IndyCar partner), Kind Lending,
+Heat Controller (sale to Lennox announced), NVision Quantum, Doctrine (acquired by RELX Sep 2026), Hello Bello (Hyland's), APCO/EasyCare (OTPP >CAD250m stake),
+Celtic Renewables (GBP 48m equity), Arioso, Givon, Baoyu, Amoeba Energy, Shearer Supply, BigBox, Alaiko (merged into Zenfulfillment), AML-Riatol, Vidaa,
+Savile Hotel Group (119 hotels; one indicator), Khazna Tech, Automercados Plaza's, Liuzhou Chenhua Trading (RMB 637m, no support), American Steamship,
+AlliA, Beego, Bezirks-Sparkasse Dielsdorf, A.E. Koechert, Material Concept.
+LEFT OUT - DUPS (17): listed: Polycab, Hamilton Beach, Han's Laser, Pearson; already delivered: Daymon Worldwide, IVI America (= IVI RMA);
+not a separate company: Howmet Aerospace Mexico, ING Australia, Nayax EU, Bravo TV, Lagoon (Beneteau), Amgen Italia; merged/closed: Cairn India (Vedanta 2017),
+Cablemas (izzi 2015), Del Frisco's (Landry's 2019); holding vehicle: Abraaj Fertiliser Holdings BV; not a commercial prospect: QRDLab.
+
+NO PAGE (written to WATCH with lead only, route none): William Raveis (raveis.com 403, no Wikipedia), Digitel South Sudan (site does not resolve), Nikai (sites 503),
+MMM Group (identity unclear; mmm.com.pr does not resolve), Otrera (parked domain), Bricoprive (503), TaleMonster Games (source 404), Groska (list page empty),
+BooXkeeping (entrepreneur.com 404), Analytical Lab Group (site 503/not resolving).
+Sites refused (403, final): raveis.com, nayax.com, dexelance.com, celtic-renewables.com, shearersupply.com, investor.lennox.com. Not used further.
+Rate-limited once: scotsmanguide.com (second attempt worked). SEC bcred filing too large to open.
+Leads for later runs (check.py NEW): Zenfulfillment (Alaiko's successor; 14m orders/yr), Mainstay Maritime (parent of American Steamship), Indorama Eleme Fertilizer &
+Chemicals (Nigeria, 1.4m t urea; operating company behind Abraaj Fertiliser Holdings BV), Medhold (AML-Riatol group).
+WebSearch used: 4 of 6 (Nindya Karya revenue - none found; Angstrom; Shearer Supply; Dairy Day). Figures seen only in search snippets were not used.
