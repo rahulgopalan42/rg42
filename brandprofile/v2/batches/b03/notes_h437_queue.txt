@@ -1,0 +1,23 @@
+h437_queue NOTES (30 Nov 2026). Input: in_h437.jsonl, 80 lines, all handled.
+
+RESEARCHED
+MAIN (15): Megalabs (C), MedSênior (A revenue BRL 3.25bn 2025), Marlabs (C), Metro Trains Melbourne (C), Delachaux Group (C; input name "Delachaux"), Thai Watsadu (C), San Miguel Brewery (C), La Zaragozana (B), South East Water (C), Technology & Strategy (A revenue EUR 320M), MedRisk (C), La Française Group (A AUM; parent Crédit Mutuel is IN MASTER: marked), Corsair Capital (C), Zeigler Auto Group (C), Estrella Insurance (C).
+WATCH (41): Vervaeke, Accredited Distributors, Sportsshoes.com, Metroland Media Group (bankruptcy 2023), MESO SCALE DIAGNOSTICS, Busabout, Syncron, NET4GAS, Aqualisa, Elfa AB, Constructor Group, Clean Solutions Group, United Nigeria Airlines, K.C. Das Grandsons, SSS Defence, Jinjiang Jinfahuaxianzhizao, Guokang, Bee2link, Blue Phoenix Group, Nova Terminals, Atidot, Aavenir, Bytebeam, Gierd, Glint Solar AS, Destaxa, Friem, Afori, Calzados Gaimo, Calzados FAL, Defrancq Bouwspecialiteiten, F. Brazil Reinforcements, Legra Tex, FKG Oil Co./MotoMart, Moroso, GTI Asset Management, Gsun Fund Management, Balrog, Bambino, Thessaloniki Waterbus, Sara Vietnam.
+
+LEFT OUT (DUPS, 24)
+Listed: JAT Holdings (CSE), Javedan (PSX), Sandro Maje Claudie Pierlot (SMCP, Euronext Paris).
+Not a separate company / brand of a listed group: Kiko Retail España (KIKO Milano IN MASTER), Oxxo Chile (OXXO IN MASTER), Nippon Sanso Norge, Theon Sensors, Moov Africa Togo, Hele (Par Pacific), Spectra-Physics (MKS), GM Defense (GM, F1 partner), Car Next Door (Uber), Zipfer (Heineken, F1 partner), Zapproved (Exterro), data.world (ServiceNow), Typo (Cotton On, IN MASTER), Baieryiyaobaojian (= Bayer Healthcare China), Freshmark (Shoprite), GLG Korea (Sony Music label), Gas Natural Cundiboyacense (Vanti group).
+Already delivered under another name: NG Nordic Sweden AB (NG Group), Mead Johnson China (Mead Johnson), Busabout Wagga Wagga (= Busabout).
+Not a commercial prospect: Cirrus Advisory Services (EUR 20k FMO advisory engagement).
+
+check.py: every name run with and without website, plus variants (no legal suffix, brand and parent names). Notable: Corsair = delivered airline, a different company from Corsair Capital; Metroland matched a different listed "Metro Land Corporation".
+
+NO PAGE (written to WATCH with lead marked unverified): Aavenir (403), Afori (503), Blue Phoenix Group (503), Nova Terminals (DNS), Calzados FAL (503), Defrancq (403), F. Brazil Reinforcements (503), FKG/MotoMart (CSP 403, DNS), Moroso (403), Guokang (418), GTI AM, Gsun, Thessaloniki Waterbus, Sara Vietnam, Vervaeke (trendstop 403), Legra Tex, Accredited Distributors ("Access is Blocked").
+
+REFUSED SITES (not retried by any other route): iam.ma (403), thaiwatsadu.com (403), trendstop.levif.be (403), shoprite.co.za (403), accredited.com.au (blocked page), aavenir.com (403), moroso.it (403), defrancq.be (403), cspdailynews.com (403), guokang.com (418). Several new domains hit the WebFetch safety-check rate limit once; one later attempt each, as allowed.
+
+LEADS FOR A LATER RUN: Vanti (Colombian gas distributor, Brookfield; check.py NEW) as the prospect behind Gas Natural Cundiboyacense; Guokang (needs a Chinese-language page); Blue Phoenix Group (Waterland portfolio pages 3+).
+
+SNIPPET FIGURES (not read on a page): Zeigler revenue USD 527.8m (ZoomInfo, search summary) is in fin as kind "estimated", source "search snippet of ..."; Thai Watsadu store count (~88) only in stores_or_sites text, marked as from a search summary.
+
+WebSearch used: 5 of 6 (Megalabs, Thai Watsadu, MedSênior, Marlabs, Zeigler).
