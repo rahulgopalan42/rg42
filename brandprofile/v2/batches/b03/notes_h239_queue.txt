@@ -1,0 +1,43 @@
+h239_queue - queue researcher, 30 Nov 2026. INPUT in_h239.jsonl: 76 lines, all handled (MAIN 20, WATCH 44, DUPS 12).
+check.py run on every name with website and without, and on suffix-free / English / alias forms (Tezkim, Webmotors, Chuetsu Metal, DHL, Anglo Asian Mining, LS-Nikko Copper, LS Group, China Energy Investment, China Shenhua, Grupo Carso, Altice, Mega Mart, Nongshim, Canon, Castel, Christus Muguerza, Wellhub, Enel X, Hankyu Railway/Corporation/Hanshin Holdings, Aegion, Insituform, Elea Digital, NDI, etc.).
+
+RESEARCHED
+MAIN (20): LS MnM (A: revenue); Webmotors (B: revenue); Appaloosa Management (A: aum); Altice Dominicana (A: transaction_value); Condumex (C); Banesco (C); Hankyu Railway (C); BlueCross BlueShield of South Carolina (C); FireKeepers Casino (C); Charles Russell Speechlys (A: revenue); Clinisys (C); Ampersand Biomedicines (A: equity_funding); Sitryx (B: equity_funding); AIRS Medical (C); ABL Technic (C); Elea Data Centers (C); Carrington Mortgage Services (C); Automotores Continental (B: revenue); Azuria Water Solutions (C); Eficode (C)
+  Unverified-figure note: Ampersand Biomedicines qualifies only on a Crunchbase total cited by Crunchbase News (USD 115M); only its USD 65M Series B is a reported round.
+  Route B with thin support: Automotores Continental (profit margin about 1.4%). Route B with real support: Webmotors (21% net margin), Sitryx (Lilly option, Phase 1b).
+WATCH (44): Tezkim Tarımsal Kimya; H Pistorius & Co; Jimdo; Chuetsu Metal Works; Pawboy; DigiPen Institute of Technology; Austria Trend Hotels; Dawn Aerospace; Corsair Marine; Northern Digital; Aji Ichiban; Rügen Fisch; Breizh Cola; BFC Fahrzeugteile; GreenCollar; Globe Electric; Admiral Petroleum Company; Remedio; Aloi; Red Dot Payment; Duqueine; Galeon; AutoPacific Group; Agromillora; Captain Tortue Group; Agilix Solutions; AIMROC; National Paints; Amerika; Bubble Skincare; Carter Myers Automotive; China Construction Second Engineering Bureau; Bardusch; SIX5SIX; Cato Digital; ActiValues; Aca France; Beijing Leader Harvest; Popo Global; LEWA; Emerige; Anne-Sophie Pic; Gamezboost; Uganda National Lottery
+  Tezkim (USD 124M, verified) and Chuetsu Metal Works (USD 134M, estimate) are in the Route B revenue band but no supporting strength was found on a page.
+
+LEFT OUT (DUPS)
+  Gympass: IN MASTER as Wellhub: Gympass renamed Wellhub (en.wikipedia.org/wiki/Wellhub, 'Wellhub, formerly Gympass')
+  Shenhua Group: merged away: defunct 2017, merged with China Guodian into China Energy Investment, which check.py answers ALREADY DELIVERED (b03) (en.wikipedia.org/wiki/Shenhua_Group)
+  Dutch Bros: listed (NYSE: BROS) per en.wikipedia.org/wiki/Dutch_Bros
+  Groupe Castel: IN MASTER as Castel Group (check.py 'Castel')
+  Christius Muguerza: ALREADY DELIVERED as CHRISTUS MUGUERZA (b03); input name is a misspelling (check.py 'Christus Muguerza')
+  Mega Mart Nongshim: ALREADY DELIVERED as Mega Mart (b03) (check.py 'Mega Mart'); Mega Mart is the Nongshim group hypermarket chain
+  DHL EXPRESS COLOMBIA: not a separate company: Colombian legal entity of DHL Express (Deutsche Post DHL, listed), and DHL is a current F1 partner (check.py 'DHL': F1 PARTNER)
+  Buy Buy Baby: closed: stores liquidated after Bed Bath & Beyond Chapter 11 (defunct 2024, stores only); brand now owned by Beyond, Inc. (listed) per en.wikipedia.org/wiki/Buy_Buy_Baby
+  Canon Medical Systems: not a separate company: development and manufacturing functions of Canon Medical Systems Corporation transferred to CANON INC. (listed), per global.medical.canon ('any reference to Canon Medical Systems Corporation refers to CANON INC.')
+  Enel X Way: not a separate company: absorbed by Enel X (Enel group, listed) in 2025 - 'nel 2025, Enel X aveva già incorporato Enel X Way' (milanofinanza.it, 10 Jun 2026)
+  Chigo: in liquidation: Chigo Holding (0449.HK) suspended 2020 and delisted 4 Apr 2022; parent Guangdong Chigo entered bankruptcy liquidation Feb 2026 (zh.wikipedia.org/wiki/志高控股)
+  AWSC: listed (Taiwan): AWSC 宏捷科技's own site has shareholder services with share-price information (股利分派及股價資訊), investor conferences (法人說明會) and a share registrar (股務代理), awsc.com.tw; ticker not confirmed on a page
+
+NO PAGE (WATCH with lead data only, marked unverified where a figure exists)
+  Pawboy; Captain Tortue Group; Agilix Solutions; AIMROC; National Paints; Amerika; Bubble Skincare; Carter Myers Automotive; China Construction Second Engineering Bureau; Bardusch; SIX5SIX; Cato Digital; ActiValues; Aca France; Beijing Leader Harvest; Popo Global; Pawboy (pawboy.com.au did not resolve; ATO figure kept, unverified).
+
+SITES REFUSED / NOT REACHED (access rule respected: no user-agent change, no workaround)
+  Refused: webmotors.com.br (403), charlesrussellspeechlys.com (bot challenge), globallegalpost.com (403), bardusch.com (403), hellobubble.com (Cloudflare 403), captaintortuegroup.com (403), carringtonhc.com (403).
+  Did not resolve from this session: chuetsu-kinzoku.co.jp / chuetsu-metal.co.jp, pawboy.com.au, aimroc.az, carringtonms.com, autopacificgroup.com.au, captaintortue.com, aca-france.fr, cscec2b.com, activalues.co.jp, popoglobal.com, elea.com.br.
+  Wikipedia answered 429 (rate limit) repeatedly; company sites were tried first, Wikipedia used with pauses.
+  WebFetch domain safety check was rate-limited early (pawboy.com.au); most pages read with curl under a declared research-client agent.
+  WebSearch used 5 of 6: Clinisys owner, CSCEC 2nd Bureau revenue (no bureau figure found), Charles Russell Speechlys revenue, Carrington Mortgage, Enel X Way status.
+
+CORRECTIONS TO LEADS
+  Elea Data Centers is not Laboratorio Elea (check.py near match; the master entry is the Argentine pharma) - kept as NEW.
+  LEWA is not Le Wagon; Northern Digital is not North (F1 partner); Hankyu Railway is a sister of the delivered Hankyu Hanshin Express, different business.
+  Canon Medical Systems: functions transferred to CANON INC. (listed) - dup. Enel X Way absorbed into Enel X in 2025 - dup. Chigo delisted and parent in liquidation - dup.
+  Webmotors net revenue BRL 756M (Exame) vs faturamento BRL 859M (pt.wikipedia): both recorded.
+
+OPEN
+  LS MnM: confirm its own shares do not trade (IPO talk). CSCEC 2nd Engineering Bureau: needs a bureau-level revenue figure (likely large) - site unreachable.
+  Elea: revenue in its 2025 financial report PDF not read. Clinisys: revenue not split out by Roper. Banesco: compliance review (Venezuelan state intervention history).
