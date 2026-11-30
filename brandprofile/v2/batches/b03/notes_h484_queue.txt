@@ -1,0 +1,42 @@
+h484_queue (queue mode), 30 Nov 2026. Input: in_h484.jsonl, 80 lines; all 80 handled.
+
+RESEARCHED
+MAIN (9): REINS International (A revenue, FY2021 Wikipedia figure, flagged old), Pantheon Ventures (A AUM USD 88.5bn, AMG subsidiary),
+The 1916 Company (C; revenue USD 600M+ is a 2024 company projection in Glossy), Tur Bus (C; input name Empresa de Transportes Rurales SpA,
+legal entity of the Tur-Bus marks), Geocon (B; ATO total income AUD 163.6m), Citira (C), Globe Detective Agency (C; company-stated
+indicators, Clay revenue bracket unverified), PC Garage (B; filed turnover RON 366m 2024, profitable), Lindberg (C; Kering subsidiary).
+WATCH (51): the rest of the eligible names, most with no figure. Worth a second look: Mewbourne Oil Company (large private producer;
+only a database headcount and snippet-only revenue estimate), Bobbie (USD 70M round 2023; heavy celebrity marketing), Geniki
+Taxydromiki (press snippet EUR 73m 2023 revenue, loss; Clay bracket contradicts), Beijing Hongxing (Red Star baijiu, no figure),
+Bosch Energy and Building Solutions Italy (may now belong to listed Iren: snippet only; if confirmed, move to DUPS).
+
+LEFT OUT (DUPS, 20)
+listed: FDH Bank (Malawi SE), Fugro (Euronext Amsterdam), SBI Card (NSE/BSE)
+F1 partner: Hard Rock Cafe (Hard Rock International), BUKO Infrasupport (Buko, Dutch GP supplier)
+on master / delivered: FrieslandCampina Belgium (FrieslandCampina in master), TransIP (team.blue delivered), China Railway High-speed
+  (China State Railway Group delivered)
+not a separate company: Cisbio (Revvity), Actian (HCLSoftware division), Lillet (Pernod Ricard brand), Maati (Warner Music India label),
+  Religare Credit Advisors (BPEA/EQT), Schlumberger Danmark, ArcelorMittal Spain Holding, GIGABYTE CHINA, Gree Colombia
+merged / holding: DLC (sold to Addison Group 2019), NIDC Development Bank (merged into Rastriya Banijya Bank), MARVL HOLDING (holding vehicle)
+
+NO PAGE (written to WATCH with the lead's figure, marked unverified): M&R Hotel Management (mrhotels.com 503), Mobility Finland Ab, Oy,
+Aragon Wagen, Jempsons Group Holdings, Rocket Mobile, Qnnect (domain for sale), Bobcat (healthcare software; loan-book label only),
+Matignon Finances (503), Jmd Group, Ndoli Super Market, CareFam, Amaze.
+
+ACCESS
+Refused (403) and left: m2r.co.jp, lillet.com, henry-lemoine.com, trendstop.levif.be, pcgarage.ro, hartenergy.com, pressreader.com,
+metaforespress.gr. Not read by any other route.
+WebFetch safety check rate-limited at one point for hairfree.de, chilternrailways.co.uk, hibobbie.com, legendarysupplychain.com, actian.com,
+mewbourne.com; one later retry each worked for hairfree.de, hibobbie.com, legendarysupplychain.com, mewbourne.com; chilternrailways.co.uk
+and actian.com were not retried (Wikipedia used instead).
+Did not resolve (ENOTFOUND; guessed domains, probably wrong): mobilityfinland.fi, jempsons.co.uk, dedebitmfi.com, nidcbank.com.np,
+marvl.com.co.
+Two PDFs (HOTELS list 2026, AFG member list, a Greek accounts PDF) were read from WebFetch's saved copies with pdftotext; the Greek PDF
+(quest.gr GPS_31.12.24) proved to be a different, tiny Quest entity and was not used as Geniki evidence.
+WebSearch used: 5 of 6 (The 1916 Company, Mewbourne, Geniki, Lindberg, Bosch Building Solutions Italy).
+Search-snippet figures are marked kind "estimated", source "search snippet of <url>" (Geniki).
+
+check.py: every name run with and without website, without legal suffix and under trade / parent names; all NEW except those in DUPS.
+Note: Bosch Energy and Building Solutions -> POSSIBLE Bosch (master); kept on WATCH pending owner check (Iren).
+News page read (signals_checked yes) for Pantheon, The 1916 Company, Geocon, Lindberg, Chiltern, Bobbie, Geniki, Mewbourne, Archistar,
+Boxphish, Double Wood; not for the rest.
