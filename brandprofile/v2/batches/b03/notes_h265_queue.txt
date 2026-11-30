@@ -1,0 +1,16 @@
+h265_queue (queue researcher), 30 Nov 2026. INPUT in_h265.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, without legal suffix and under alternative/English names (e.g. CRC Group, Central GOK, SOTRA, Grupo Caja Rural, Ningbo Fotile, Covipacifico, Banque SYZ).
+
+RESULT: MAIN 17, WATCH 50, DUPS 13.
+MAIN (route): CRC Insurance Group (C), Barnas Hus (B), MeDirect (A backing), Aquila Capital (A AUM EUR 6.5bn), Daido Kogyo/DID (C, Tsubaki subsidiary since Jan 2026), PBMares LLP (B), Cartão de TODOS (C), Omnia Europe (B), Joblogic (A funding GBP 100m+ Vista, Sep 2025), Sinochem Holdings (A revenue), Kushner Companies (A, USD 16.1bn assets owned), Fotile (A revenue RMB 17bn+), JAB Holding (A AUM USD 70bn), Evercare Group (A fund backing), Caja Rural / Grupo Caja Rural (A sponsorship + C), Daewoo Express Pakistan (C), Bilgin Yachts (C).
+
+DUPS: in master / delivered / F1 partner: Auchan Supermarché, doTERRA, David Lloyd Clubs, Action Belgium, DXC Technology Danmark, Borealis Brasil, Bank SYZ. Listed: Figaro Coffee (PSE, delisting not completed), Bien Hoa Sugar (HOSE: SBT), Biostar (TWSE 2399), EDAG (traded shares per IR page). Not separate: Banco GM (GM captive finance; GM Financial on master). Single-project vehicle: Concesionaria Vial del Pacifico.
+
+NO PAGE (written to WATCH with lead figure marked unverified): Gas Land Petroleum (cspdailynews.com 403; own site empty), Blackwoods (503 x2; Wesfarmers 404), Abidjan Transport Company (sotra.ci 503), Central Iron Ore Enrichment Works (Metinvest timeouts), Abdulla Abdulghani & Bros (aagbros.com and toyota.com.qa do not resolve; aab.com.qa 503), South African Post Office (503 on both domains), Azersu (503), Drybar (403), Small (small.kz 403), M.W.N. Comercial De Alimentos (ABRAS PDF over 10 MB), Devki Steel (parked domain), Baltic Logistic Solutions (bls.lv 403).
+
+REFUSED SITES (final, not worked around): cspdailynews.com, bls.lv, covipacifico.co, cvacoop.com, biostar.com.tw, drybar.com, small.kz, sinochem.com, www2.jpx.co.jp (PDF 403). Domain safety check rate-limited once (mypaga.com, hbglobal.com, boeklunder.de); one later retry each worked.
+
+IDENTITY DOUBTS: HB Global (hbglobal.com is HK-listed Huabao, not the US ESOP company), Mce (mce.com.au is a small Whyalla consultancy, not obviously the ATO entity with AUD 211.9m income), Devki Steel, Abidjan Transport Company.
+
+WebSearch used: 5 of 6 (CRC Group, Aquila Capital, MeDirect, Daido Kogyo/Tsubaki, Fotile revenue). Figures seen only in search summaries were not counted.
+signals_checked: news/press pages read for most MAIN records; not for Barnas Hus, Omnia Europe, Sinochem (site 403), Evercare.
