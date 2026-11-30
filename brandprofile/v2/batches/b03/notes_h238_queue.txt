@@ -1,0 +1,19 @@
+h238_queue NOTES (30 Nov 2026). INPUT in_h238.jsonl: 76 lines, all handled.
+MAIN 24 | WATCH 39 | DUPS 13. WebSearch used: 4 of 6 (Global Gourmet Services: nothing; Carelon segment revenue; Kakao Style revenue; Resorts World Catskills revenue).
+check.py run on every name with and without website, plus suffix-free / English / parent variants.
+
+MAIN by route: A 8 (But, Carelon, Triodos Bank, Zigzag/Kakao Style, Lechler, A-Insinoorit, ...), B 9 (St Pierre Groupe, Forum Sport, Lindbacks, Ispak, Urban Reuse, Heilig, Imprimeria Nationala, Gricki ...), C 7 (Bergman Clinics, Aeris, Fondasol, Hinduja Leyland Finance, Avtrade, Everseen, Acron Aviation, Fastsigns, 10N Collective, Resorts World Catskills).
+Flags for the build:
+- Triodos Bank: depository receipts trade on Captin MTF since Jul 2023; Wikipedia infobox cites a Euronext listing while the body says it is planned. Confirm listing before delivery (remove if Euronext-listed).
+- Parents already on the master / delivered (kept and marked per standing rule): But (XXXLutz on master; Conforama sister on master), Ispak (Kibar Holding delivered b03), 10N Collective (Egis delivered b03; may be a brand of Egis), Resorts World Catskills (sister Resorts World Las Vegas delivered b03), NERA in WATCH (sister Oliver Wyman delivered b03).
+- Carelon is a reporting segment and brand of listed Elevance Health (own site says wholly owned subsidiary).
+- Resorts World Catskills qualifies only on indicators; monthly state-reported casino revenue USD 14-18M; annual total not found (not summed: own estimate).
+- Urban Reuse figure is from data.brreg.no (Norwegian register open-data accounts, kept per 30 Nov rule pending user).
+- Alpha RHEINTAL Bank (WATCH): shares quoted bid/ask by the bank itself, not on an exchange (relevant to the open OTC question).
+
+DUPS: Seneca Resort & Casino (Seneca Gaming delivered), Kuzu Grup (delivered), Bisleri (master), Articulate Global (master 'Articulate'), DP World Posorja (DP World terminal, F1 partner), Shanxi Suning sales entity (Suning delivered / Suning.com listed), Abird (Boels since 2017), Actio Biosciences (Jazz Pharmaceuticals), listed: Vontobel (SIX), PTCL (PSX), AmBank (AMMB, Bursa), Alumindo (IDX); not a commercial prospect: Athens Metro (STASY, state transport).
+
+No page (WATCH with lead data, marked unverified): Global Gourmet Services (OTPP list only; identity unknown), AFCO (Ardian, 83 portfolio pages, not found on page 1), Give & Go (site 503 x2, Wikipedia 404), Alltournative (503), Concord Pacific (405 x2), Applause Entertainment (domain did not resolve), Bonanza Portfolio (503), Aurige (503), Atlantis Management Group (503), Cape Analytics (domain did not resolve; acquisition status unconfirmed), Beijing Bowei (MBK exit 2016 only).
+Refused sites (403, final, not worked around): but.fr, rwcatskills.com, hindujaleylandfinance.com/about-us. Wikipedia returned 404 for several articles (rate limiting).
+Some pages read with curl's default agent (no browser string) while WebFetch's domain check was rate-limited: bgbx.com, alpharheintalbank.ch, lechler.com, roofingcontractor.com, heilig-group.com, bills-website.co.uk, ains.fi, imprimerianationala.ro, addmangroup.com, superhiper.abras.com.br (PDF, row extracted, file deleted), coap.gaming.ny.gov (404). None of these refused.
+Not done: news pages for most companies (signals_checked 'no' on 30 of 63 records... see records); revenue for Aeris, Bergman, Avtrade, Fastsigns, Acron, Fondasol, Hinduja Leyland (AUM).

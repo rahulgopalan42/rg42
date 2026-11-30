@@ -1,0 +1,44 @@
+h235_queue - queue researcher, 30 Nov 2026. INPUT in_h235.jsonl: 76 lines, all worked through.
+check.py run on every name with and without website, without legal suffix and under trading/parent names
+(e.g. Petroquímica Comodoro Rivadavia, Gymondo, adjoe, Polifish, Kinder/Ferrero, TPG, Alibaba).
+
+RESULT: MAIN 17 | WATCH 44 | DUPS 16 (PCR-ECUADOR is in DUPS as a regional unit and researched as its parent PCR in MAIN).
+
+MAIN (route): PCR / Petroquímica Comodoro Rivadavia (A revenue USD 552M LTM, EBITDA 303M; researched in place of PCR-ECUADOR),
+Karl Mayer (A revenue EUR 555M, 2018 - old figure), Lech-Stahlwerke (C: 800 staff, 1.2 Mt steel), Hänel (B, figure unverified),
+AliExpress (C; subsidiary of listed Alibaba; EU DSA fine Jul 2026), TPG Angelo Gordon (A AUM USD 73bn, 2023; parent TPG listed),
+CentralSquare Technologies (C; revenue/staff from database profiles = unverified), Adare Pharma Solutions (C, low conf),
+EquiLend (C: 400+ staff, 250+ institutional clients; WCAS majority Sep 2024), Stand (A valuation USD 1bn, Series C Oct 2026),
+Applike Group (C, unverified - Gazelle listing not visible on the Hurun page opened), Anabi Oil (C; 627-store figure from a
+refused CSP page = unverified; supplier Shell is an F1 partner), Fürst Medisinsk Laboratorium (B: NOK 1.09bn, profitable, +35%
+2023-25, official brreg accounts), Comunicaciones del Caribe (B: COP 564.8bn, profitable, +45%; Supersociedades xlsx),
+Delacre (B; now under Ferrero, which was delivered in b01 - kept and marked), Kaj Madsen (C: 1,300+ trucks + turnover ranking),
+CCMSI (C: 1,375 ESOP employee-owners, "largest independent TPA").
+
+ROUTE B WITHOUT SUPPORT -> WATCH (thresholds not loosened): Clark's Market (USD 107M 2022), Sardunya (TRY 5.2bn), Polifish/Politek
+(TRY 5.02bn), Jiangxi Province Hangyu New Material (RMB 910M 2023; lead name "Jiangxi Hangyu" = 江西省航宇新材料股份有限公司, rank 77),
+Joval Wines (AUD 214.6M total income), Antista (EUR 114M), V.R.A. Comércio (BRL 0.67bn), Serveng (BRL 762M), OKI Circuit
+Technology (JPY 20.2bn), Klue (USD 81M raised), Osivax (USD 89M Failory only).
+
+DUPS: listed - Arverne Group (Euronext Paris), Alliance Trust (now Alliance Witan, LSE), Padma Oil (DSE/CSE), Sartorius (Frankfurt),
+Banco Popular Colombia (BVC, PBPOPULAR), Horoz Lojistik (Borsa Istanbul: KAP disclosures and price-movement notice on its IR page).
+Not separate - OSIsoft (redirects to AVEVA), Arcam (product line of Colibrium Additive / GE Aerospace), Koura (now Orbia Fluor &
+Energy Materials, trading name of Mexichem Fluor), AMG Media Networks (Adani holding vehicle; NDTV listed), Telefónica Innovación
+Digital, Siemens Healthcare Belgium, AIA International NZ, Aramark Services, PCR-ECUADOR (unit of PCR).
+Already delivered - Acuity Insurance (= Acuity, b03).
+
+NO PAGE (written to WATCH with lead figure marked unverified): InMotion Hosting (site 403, Wikipedia 404), Grip Security (fetch tool
+refused grip.security), Labby (Wamda 404), Cellulant (site 403), Alivio Capital (site 503), Antista (domain does not resolve),
+BlueSG (domain does not resolve; status unknown), Astute Electronics (503), V.R.A. Comércio (ABRAS PDF too large), ATF (identity
+not confirmed: only an 'atf' logo among Quadrant Fund No.1 exits), Etude Généalogique Guénifey (guessed domain does not resolve).
+
+REFUSED / FAILED SITES (not worked around): cspdailynews.com 403, restaurantbusinessonline.com 403, inmotionhosting.com 403,
+cellulant.io 403, oki.com 403, trendstop.levif.be 403; unquote.com 429; equilend.com, serveng.com.br and data.gov.au hit the
+fetch tool's rate-limited safety check once (serveng opened on the single retry; data.gov.au not retried);
+georgesteuart.com 525; largestcompanies.com aborted.
+
+WebSearch used: 3 of 6 (CentralSquare headcount/revenue; 7NXT/Oakley deal; Banco FIE). Search summaries are noted as such where used.
+
+OPEN POINTS: Banco FIE may have shares on the Bolsa Boliviana (FIE.BO per a secondary page) - confirm; Jiangxi Province Hangyu is a
+joint-stock company - listing not checked; Delacre's parent change to Ferrero (date) not confirmed beyond the brand site's logo;
+Stand's website not confirmed; TPG Angelo Gordon markets under the TPG name (separate deal doubtful).
