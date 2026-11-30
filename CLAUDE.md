@@ -169,4 +169,10 @@ Standing points from it:
   33 Korean rows that k27b read through a chamber board's list feed are set aside (`scratch_final/HELD_k27b_korcham_rows.jsonl`) until
   the user decides. The same goes for 71 y15 rows read from the chart embeds of a Supply House Times article
   (`scratch_final/HELD_y15_embedded_table_rows.jsonl`). Whether such feeds may be read is the user's decision, not mine.
+  Found 30 Nov 05:40 UTC: the y04 sweep had read the FT / Statista growth rankings from the ranking page's own table feed (206
+  rows, `scratch_final/HELD_y04_statista_feed_rows.jsonl`); figures whose source is rankings.statista.com no longer count
+  (`score.FEED_HOLD`), which moves 47 companies on the 05:18 file to Verification Required until a page-stated figure is found
+  or the user allows such feeds. Kept, with a recommendation to keep and the question put to the user at 05:05: figures from
+  the Norwegian register's official open-data accounts service (data.brreg.no: the y12c sweep's 162 rows and Norwegian figures
+  in h108-h117, h148, h182, h198).
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

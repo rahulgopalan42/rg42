@@ -16,7 +16,16 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 05:38 UTC (newest).** Nothing sent since 05:22. RULE CHANGE 05:33 (`score.OWN_ESTIMATE`): a figure the
+**STATE AT 30 Nov 2026 05:46 UTC (newest).** Nothing sent since 05:22. SECOND RULE CHANGE 05:44 (`score.FEED_HOLD`): figures
+whose source is rankings.statista.com (the FT / Statista growth rankings, which the y04 sweep read from the page's table feed)
+no longer count; 47 of 55 records move to Verification Required; the 206 unresearched rows are in
+`scratch_final/HELD_y04_statista_feed_rows.jsonl`. With the 05:33 change (own estimates, 14 companies) that is 61 companies
+leaving the ranked tabs of the 05:18 file: TELL THE USER with the next file, and put the feed question to them once more with
+all its instances (33 Korean rows, 71 US distributor rows, 206 FT / Statista rows and 47 listed companies, 5 GIGA+ indicators;
+the Norwegian open-data service is kept). `verq.py` will pick the 47 up as newly unverified: `verq.py 68 6` after w60-w67.
+RUNNING at 05:46 (twenty): h205-h208, h210-h223, w60, w61. Pending: h224-h228 alternating with w62-w67, then clay_i13-i23.
+
+**STATE AT 30 Nov 2026 05:38 UTC.** Nothing sent since 05:22. RULE CHANGE 05:33 (`score.OWN_ESTIMATE`): a figure the
 researcher worked out themselves (fin kind not "reported" / "estimated": 67 entries marked "inferred") no longer counts as
 page-stated; 22 records on the list change and 14 move to Verification Required (named in CLAUDE.md): TELL THE USER with the next
 file. `tools/verq.py` now toggles that flag too; `verq.py 60 2` and `verq.py 62 6` queued w60-w67 (280 of 476 companies whose
