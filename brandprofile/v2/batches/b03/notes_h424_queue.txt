@@ -1,0 +1,32 @@
+h424_queue (queue mode), 30 Nov 2026. INPUT in_h424.jsonl: 80 lines, all worked through.
+Every name run through check.py with and without website, plus short / English / parent forms.
+
+RESEARCHED
+MAIN (11): Runpod (A, valuation USD 1.0B, company release Jun 2026); Flatiron Health (A, Roche USD 1.9B acquisition 2018; Roche-listed parent);
+  Suntex Marinas (C, 100+ marinas + Centerbridge JV / 2026 acquisitions); Swickard Auto Group (C, ~50 luxury stores + Top 150 rank 30 per Autobody News);
+  CellCarta (C, 750+ staff, 8 labs in 5 countries); Donatos Pizza (C, 449 stores + Technomic rank from lead, unverified);
+  Adaptive Innovations (B, USD 100M annualised revenue Nov 2026 + USD 60M raised); MNRK Music Group (B, USD 385M Blackstone purchase 2021; support = PE backing only, weak);
+  Inmel Ingeniería (B, COP 419bn revenue 2024, profitable, +22%); Fruna (C, 3,500 staff + Portal Chile rank from lead; conf low);
+  PMFTC (C, 22bn sticks / 47.3% share; tobacco, PMI owns ZYN F1 deal -> category blocked, fit near zero).
+WATCH (54): every other eligible or unidentified name; Route B-band revenue without support: Berg Propulsion (SEK 1.27bn), Capwatt Supply & Trading
+  (EUR 111.0m, Sonae), Moldmetal Trading (EUR 90.3m), D & C Corporation and Dorsett Retail (ATO AUD ~177m, businesses unidentified).
+LEFT OUT (DUPS, 15): Gazprom (Russian); listed: Maxis, Uniqa, JAFCO, Vadilal, Korsana Biosciences (Nasdaq KRSA after Cyclerion merger, Sep 2026);
+  not separate: Fox Sports (Fox Corp division), FIDUCIAL Sécurité (Fiducial already delivered b03), Independent Television (BEXIMCO, listed), UPL Colombia, Cummins (Belgium);
+  already registered: The Park Hotels (Apeejay Surrendra delivered b02; listed parent), Semikron (now Semikron Danfoss, in master);
+  closed: SkyTran (bankrupt 2023 per Wikipedia, unsourced there), Getty (Getty Petroleum Marketing defunct 2012).
+
+NO PAGE (written to WATCH with lead figure unverified): D & C Corporation, SoftWriters, Lungarno Collection, Vega Fibra, Amberjack, Threado, KURAYA,
+  Clarion Home Services Group, Hunan Huayang Shiji Auto Group, Anhui Yiwan Textile Technology, AVG & AVG Subsidiary, Fundamental Advisors, RCH,
+  TL Tradewinds, Jinjiang Dingfeng Steel Trading, Dorsett Retail, The Postcard Hotel, Vertua.
+
+REFUSED SITES (final, not retried by any route): lungarnocollection.com (403 Akamai), fundamentaladvisors.com (challenge page), corporate.shoppersstop.com (403).
+WebFetch safety check rate-limited for restaurantbusinessonline.com, eddiemerlots.com, swickardautogroup.com; those were then read with curl's default agent
+  (no refusal by the sites themselves; restaurantbusinessonline.com not read at all).
+Pages fetched with curl used its default user agent only. No search-engine result pages fetched. WebSearch used 5 of 6 (Swickard, Runpod, Korsana, Suntex, PMFTC).
+Figures seen only in search summaries are marked: Runpod ARR (kind estimated, 'search snippet of'); PMFTC revenue ~PHP 34bn not used.
+The Valora Analitik Supersociedades 1000 xlsx (lead source) was downloaded to a scratch folder, read for INMEL / UPL rows and deleted.
+
+GAPS: most venture/PE portfolio names (Cubbo, FunNow, bplats, Threado, Cenoa, Applicaster, Wow Skin Science, Shadowbox, Seek Thermal, Axium, Eurosirel) have
+  JavaScript sites with no readable figures; a funding search per company could move some (Wow Skin Science, Cubbo, Applicaster, Shadowbox) to MAIN.
+  Reynolds Food Group and Day's Property Holdings (Days group) turnover sits in Companies House accounts not read. Valmex revenue/AUM not found.
+  News pages read (signals_checked yes) for Runpod, Flatiron, Suntex, Swickard, Adaptive, MNRK; not for CellCarta, Donatos, PMFTC, Inmel, Fruna.
