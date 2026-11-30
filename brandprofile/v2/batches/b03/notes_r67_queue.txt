@@ -1,0 +1,14 @@
+r67_queue (queue mode), 30 Nov 2026. INPUT in_q67.jsonl: 38 lines, all Clay rows (one "Multiple sources"). WebSearch not used (limit 0).
+
+RESEARCHED: MAIN 2 (Elegancia Facilities Management - Route C, staff 6,000+ and 250 sites, parent Estithmar Holding listed; PAM Hotels - former RCD Hotels, Route C, 15,000+ staff and 3 countries, rebrand Jan 2026). WATCH 2 (KOOP Market - 4,500+ sales points, co-operative, one own indicator only; Personal Tech - no page, see below).
+
+LEFT OUT (DUPS 34):
+- national entity / division / branch of a listed group (22): Dell EMC, DHL eCommerce Turkiye, GAC Brasil, GE Power & Water, GFT Brasil, Hayleys Mobility, HCLTech ERS, KFH Bank Egypt, Majorel Egypt, McKesson Health Solutions, Omoda|Jaecoo France, Reuters Events Automotive, RIOgaleao, RPSG Power Business, Saint-Gobain China, Santander Private Banking Espana, Seatrium Brasil, Sinohydro Peru, The Hartford India, Twyford International Kenya, Yamaha Corporation of America, Zoomlion Gulf FZE (KFH Egypt: own stake/listing not confirmed; eg.kfh.com gave no figures, kfh.com.eg does not resolve).
+- listed (4): Grupo Elektra (live share price on its site), Manipal Hospitals (BSE/NSE since 5 Aug 2026), Waaree Energies (NSE/BSE, screener.in), GATE Wallah (Physicswallah Ltd, NSE/BSE since Nov 2025).
+- already on master / delivered (3): Grupo EMS (master as EMS), FCI Group (b03), Engoo (operated by DMM.com LLC, delivered b03).
+- not a commercial prospect (4): "Elon Musk" page, Hiring Finance Bharat, Sharkin Pvt Ltd, Saudi job portal.
+- F1 PARTNER via own brand (1): Surventis (ex-BASF Coatings; EUR 3.9bn sales 2025, ~10,700 staff, Carlyle majority with QIA, BASF 40%). check.py says Glasurit is a current F1 partner (Audi) and Glasurit is a Surventis brand. Flag for the caller: if the user treats the corporate name as separate from the Glasurit deal, Surventis would qualify on Route A (revenue). Signals read: launch 1 Jul 2026, Lola Cars T70S/Glasurit partnership 7 Oct 2026, NIO LoI 19 Nov 2026.
+
+NO PAGE: Personal Tech (Argentina) - no website in the lead, personaltech.com.ar does not resolve in this session; written to WATCH with the Clay row marked unverified.
+
+SITES THAT DID NOT OPEN: manipalhospitals.com (403, final; used Wikipedia instead), elegancia.qa (503 / tunnel closed; used estithmarholding.com), waaree.com (page empty to the reader; used screener.in), nseindia.com (503), kfh.com.eg (does not resolve). estithmarholding.com/Media/News loads items only through a data feed: not used, so Elegancia signals are unread (signals_checked "no").
