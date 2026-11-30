@@ -1,0 +1,21 @@
+h196_queue (queue mode), 30 Nov 2026. INPUT in_h196.jsonl: 80 lines, all handled.
+Counts: MAIN 30 (Route A 10, B 12, C 8), WATCH 37, DUPS 13. check.py run on every name with and without website, without legal suffix and under trading/English names.
+
+RESEARCHED - MAIN: Dole Sunshine Company (Dole Asia Holdings), KMD, Secureframe, Napier AI, Cycle0, Multi-Wing, MBL Group, Meitar, Qoala, 4Wall Entertainment, Fabbri Group, Sofgen Pharma (formerly Procaps Group; input "Unimed Pharmaceuticals Limited"), Brandywine Global, Daylight Security, Brunei LNG, Işık Çelik, Atlantic Container Line, Zenir Móveis e Eletros, Franzefoss, Alliance Air, Sanner, KHS&S Contractors, Kredivo, Vodafone Ukraine, Forge Biologics, Ķekava Foods, Emery Oleochemicals, Food Folk Sverige AB, FADESA, Ema.
+Flags for the build:
+- Sofgen Pharma (ex Procaps Group): delisted from Nasdaq 2025, SEC registration ended Mar 2026, still quoted on the OTC Expert Market (PROCF). Falls under the user's open OTC question. Revenue ~USD 380M is derived from two figures in the 20-F, not stated.
+- Atlantic Container Line (parent Grimaldi Group on master) and Vodafone Ukraine (parents NEQSOL Holding and Bakcell already delivered in b03): kept as branded subsidiaries, marked.
+- Alliance Air qualifies on state ownership; the Wikipedia revenue (INR 72.41bn, FY2021-22) looks wrong for a 21-aircraft airline and should not be relied on.
+- Figures taken from the lead without re-reading the source (registry/regulator files): Franzefoss (Brønnøysund), Ķekava Foods (Latvian open data), FADESA (Supercias ranking xlsx), Sanner (Weltmarktführerindex, marked estimated). Ķekava Foods: owner not checked; may belong to a listed group: confirm.
+- Food Folk Sverige: what it operates and its owner not confirmed.
+- Napier AI, MBL, Meitar, 4Wall, Brunei LNG, ACL, Forge, Emery qualify on indicators only (Route C).
+
+LEFT OUT (DUPS): listed - Waystar (Nasdaq WAY), Bambusa Therapeutics (Nasdaq BBTX IPO Oct 2026), Sajo Group (listed group); already delivered - Afflelou, Bitburger, Cinesa (legal entity), Clancy Docwra (= The Clancy Group), Esmalglass (= Altadia Group); not a separate company - Casarte (Haier brand), 24 Entertainment (NetEase studio), VLP Therapeutics Japan (Japanese entity of US VLP); merged away - Partnerships in Care (sold to Acadia 2014); holding vehicle - Shui On Holdings (flagship Shui On Land listed).
+
+WATCH (37): no route met or no figure on a page: Flex-Tek, Arcera Life Sciences, AD Education, Airloom, Right At School, Amedac, Yoyogi Animation Group, AutoGrab, Al Gebely Holding, SIES Salud, Amimer Energie, Asteria Aerospace, Aico Technologies, ALLO (debt only), 37signals, Vantage Event Medicine, Automotive Training Institute (site footer: Driven Brands), Acculube, MiCare, Abuelo's, Shaanxi Huading Liquor (revenue USD 138M but no Route B support; name is Shaanxi not Shanxi), Seagull Software, Brander Group, Au Bon Pain, 111 Capital, Infojini, Cyber Swarm, Forward Networks, Fluid Truck, Gold Candle (domain now redirects to Cadillac Mines, likely listed), Avi Medical, Dongil Togun, Behbehani Motors, Grupo Purdy, Novoair, Rite Foods, Henderson Engineers.
+
+NO PAGE (written to WATCH with lead figure marked unverified): Amedac, Aico Technologies, Al Gebely Holding (algebely.com did not resolve), MiCare (micare.com.my did not resolve; failory rate-limited), Brander Group (connection refused), Fluid Truck (503 twice), Avi Medical (403), Rite Foods (empty site), Infojini (redirect loop).
+
+REFUSED SITES (403 / WAF, recorded as refused, not retried, other sources used): investors.waystar.com, smiths.com, nec.com, investor.procapsgroup.com, vodafone.ua (WAF rejection), avimedical.com, hendersonengineers.com. Rate-limited (WebFetch safety check): failory.com, avimedical.com, cadillacmines.com (one later retry worked for cadillacmines). Hosts that did not resolve here: arcera.ae, zenir.com.br, micare.com.my, algebely.com, foodfolk.se.
+WebSearch used: 4 of 6 (Qoala funding, Brandywine AUM, Kredivo funding, Ema funding). No browser user agent, no data feeds, no git.
+Not done: news pages for KMD, Brandywine, Multi-Wing, Vodafone Ukraine, Emery and the registry-figure records (signals_checked "no").

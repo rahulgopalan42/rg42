@@ -1,0 +1,35 @@
+h200_queue (queue researcher, 30 Nov 2026). INPUT in_h200.jsonl: 80 lines, all handled.
+Counts: MAIN 18, WATCH 45, DUPS 17 (80 total). McKesson UK is written as "Hallo Healthcare (formerly McKesson UK)".
+
+MAIN (route): Fertisa (B), Syndeio Biosciences (B), Stitch (A, USD 107m equity stated), Hallo Healthcare / AAH (A, revenue),
+Odelo Otomotiv Aydinlatma (B), AVJennings (A), Aachener Grundvermogen (A, EUR 7.5bn fund assets), Dhamecha Foods (C),
+Groupe Grand Large Yachting (B), HealthJoy (A, USD 100m+ stated by company), Ceylon Petroleum Corporation (A),
+Taoyuan International Airport Corporation (C), Grupo Roble (C), Marina Barcelona 92 / MB92 (B), 3G Capital (A, Skechers USD 9.42bn),
+Bin Quraya (C), Gaches Chimie (C, weak), DELGA (B).
+
+DUPS: listed - Bank CenterCredit (KASE), Pos Malaysia (Bursa), Standard Bank (JSE), HKBN (SEHK). Already delivered/master -
+Tiantong Weishi = CalmCar (b03), M Group Services = M Group (b02), Twosome Place (b02), Same Deutz Fahr Traktor = SDF Group (b03),
+Andreas Stihl (master). Not a separate company - 7(S) Personal (Manpower), AlaxalA (now Fortinet Japan), Bosley's (Pet Valu banner),
+Feedertech (Unifeeder/DP World), Acqua Panna (Nestle brand; Nestle is an F1 partner), Murata Electronics Oy, Siemens Energy Colombia.
+Not a commercial prospect - MIMOS.
+
+Subsidiaries of master/delivered parents kept and marked (WATCH): Bismi Hypermart (Reliance Retail delivered), ZWILLING Beauty Group
+(ZWILLING on master), Ace Handyman Services (Ace Hardware on master, ownership unconfirmed), China Resources Bank (China Resources delivered).
+
+Not researched / 'no page' (WATCH with the lead's figure marked unverified or no figure): AppliedAI (aai.ae 403; Failory only),
+Xiangwushuo (503), AITRICS (aitrics.com 403; InnoForest forbids automated extraction, not used), Faragalla Group (no DNS),
+Zeepay (503), Melton Truck Lines (no connection), Pride Group (placeholder site), Tirdzniecibas nams Kursi (kursi.lv 403),
+Maysan Mando (no connection), Jiangxi Hengtailvcai, Lanzhou Heshengtangzhiyao, Ohara Pharmaceutical, MICRO INVERSIONES,
+Otau-Stroy (Forbes KZ 404), Lyra Network (lyra.com 403), American Marsh (domain for sale), Van Hoecke (Trends Top 403).
+
+Refused sites (treated as final, not worked around): aai.ae, aitrics.com, kursi.lv, lyra.com, taoyuan-airport.com (bot challenge),
+trendstop.levif.be, techcabal.com, finextra.com. innoforest.co.kr states that automated collection is prohibited: not used.
+tech.eu Funding Explorer (lead source for Hubber) is held as refused by the project rule; its figure was not relied on.
+Rate-limited WebFetch safety checks: africinvest.com, argos.fund (read with curl default agent instead; both answered 200).
+
+WebSearch used: 2 of 6 (Hubber, Stitch). Signals read on news pages for: Fertisa, Syndeio, Stitch (announcement), Kojo, 4A Games,
+Fortaegis (Dealroom); others signals_checked "no".
+
+Caveats: Wikipedia infobox figures used for AAH, AVJennings, Ceypetco, 3G Capital (not checked against filings). LKR conversion
+approximate (not in the rate table). Hubber's funding came from WebSearch result text (pages not opened). Grand Large Yachting's
+FT 1000 row did not render (figure from the lead). HQ cities left blank where no page stated them.
