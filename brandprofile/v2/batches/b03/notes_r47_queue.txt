@@ -1,0 +1,36 @@
+notes_r47_queue - queue researcher r47 (input in_q47.jsonl, 80 lines). Run completed 30 Nov 2026 as a continuation:
+the first run (cut off by a usage limit) wrote the first 28 DUPS lines; they are kept unchanged. This run covered the other 52 input lines.
+
+TOTALS (whole file): MAIN 12 | WATCH 28 | DUPS 40 (28 from the first run + 12 from this run). Every input line has exactly one line in one file
+(Novonor and Odebrecht are one company: researched as Novonor, Odebrecht in DUPS).
+
+RESEARCHED - MAIN (route): Swissgrid (A revenue CHF 1,483.5M 2025 + EBITDA), Energie 360° (A revenue CHF 711.5M 2025; City of Zurich main owner),
+Casino Barcelona (A, elEconomista EUR 613m lead; Grup Peralada), Ontario Teachers' Pension Plan (A, AUM CAD 279.4B; user may judge a pension plan
+is not a commercial prospect), Omega Healthcare Management Services (C: 36,000+ staff, Best in KLAS 2026; revenue only a Clay bracket),
+Persán (A, EUR 1,227M stated on persan.es), Orona (A, EUR 1,195M sales 2025, cooperative; Mondragon Corporation is on the master - user to decide),
+Scott Dunn (C; subsidiary of listed Flight Centre Travel Group), Ametller Origen / Casa Ametller (A, elEconomista EUR 599m lead; 147 shops),
+Andamur / GP Limite Andamur (A, elEconomista EUR 601m lead), Göknur Gıda (C: 800+ staff, exports to 90+ countries), Orion Services Group (C: 6,000 staff, 61 partner firms).
+
+RESEARCHED - WATCH (no route shown): Greenyard (listing unresolved: listed on Euronext Brussels at 31 Mar 2025, Deprez/Solum takeover bid announced 2025,
+outcome not confirmed; adj. EBITDA EUR 183M would qualify if delisted), Virtuagym (equity about EUR 11M), VivaGym (285+ clubs only), Riya Travel,
+Grimmway Produce Group (one indicator; strong signals), Granol, Ultra Music Festival, Völkl (brand of Elevate Outdoor Collective, NEW on check.py:
+the group could be researched), Orascom Hotels Management (arm of listed Orascom Development; Clay bracket only), Organización Carvajal
+(foundation-owned; Clay bracket only), Los Grobo Agropecuaria (insolvency proceeding Oct 2026), Studiosus.
+
+WATCH under 'no page' (lead kept, marked unverified): Novonor (script-only site), Ontario Power Generation (opg.com 403), Puy du Fou (puydufou.com 403
+to WebFetch; treated as refused for the whole site), Rehlat (403), Riyadh Airports (403; matarat.com.sa no answer), Rizon Jet (domain now redirects
+to an unrelated gambling site), Vox Media (403), Schiphol Group (403), Orion Innovation (403), Wasserman (teamwass.com -> the.team 403),
+Elaborados Carnicos Medina (elEconomista page 410), Grupo Peñafiel (no answer), Grupo Peñaflor (age gate only), Grupo Sello Rojo (no answer;
+sellorojo.com parked), SK Rent a car (no answer), Wilier Triestina (403).
+
+LEFT OUT this run (DUPS): listed - Gurit (SIX), Orizon Valorização (B3), Oriental Weavers (EGX), Otokar (Borsa Istanbul); not a separate company -
+Gavilon (rebranded to Viterra, now Bunge), MATSA (operation of listed Sandfire; matsa.es is an unrelated textile maker); IN MASTER via owner - Umbro
+(Iconix International), Mercartabria (Gadisa); not a commercial prospect - Adif (state public business entity), Solothurner Spitäler (cantonal
+public hospitals), Oil and Gas Job Search (job board); duplicate inside input - Odebrecht (= Novonor).
+
+SITES REFUSED (403, final; no workaround tried): puydufou.com, rehlat.com, riyadhairports.com, opg.com, voxmedia.com, schiphol.nl, orioninnovation.com,
+the.team (Wasserman), wilier.com. en.wikipedia.org answered 429 / WebFetch rate-limited; not retried. Pages read with WebFetch or curl's default agent only.
+Process note: one read-only `git status` (output discarded) was run by mistake while checking a file; nothing was changed in git.
+
+Main gaps: owners and revenue for many Route C / WATCH names; Greenyard delisting status; big names with refused sites (Schiphol, Vox Media,
+Wasserman, Orion Innovation, OPG, Puy du Fou) need another public source. Figures marked "elEconomista lead" were not re-opened on the company page.

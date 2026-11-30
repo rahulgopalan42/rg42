@@ -1,0 +1,33 @@
+r53_queue - queue researcher, input in_q53.jsonl (80 lines), 30 Nov 2026. No earlier output lines existed; all 80 lines worked in this run.
+WebSearch: 0 used. Pages read with WebFetch and with curl (default agent, scratch helper scratch_r53/g.py; no pages saved).
+
+RESULT: MAIN 18 | WATCH 10 | DUPS 52 (80 input lines; TABACALERA USA folded into Tabacalera as one prospect).
+
+MAIN (route): Energie Wasser Bern (A revenue, CHF 466m 2022 + profit CHF 34.7m 2025); Target Australia (C: 124 stores, ~10,000 staff; sister Kmart Australia IN MASTER);
+Trouw Nutrition (C: 8,000+ staff, 105 countries; parent Nutreco IN MASTER - kept and marked); Sii Poland (A: PLN 2,180m revenue 2025, PLN 252m profit; CMO named; sponsors Polonia Warszawa);
+Straive (C: 19,500 staff, EQT-backed; partner of Anthropic); Stradivarius (A: EUR 1,824m FY2021 via Wikipedia citing Inditex AR; parent listed, treated like Oysho);
+TASC Outsourcing (C: headcount 5,200 (2016-19), 1,600+ enterprise clients); Valensina (A: EUR 262m revenue; owner-managed since 2024);
+Tabacalera (C: 5,000 staff, 150+ countries, 50% of Habanos; tobacco and Cuba compliance flags); STEG Tunisie (A: USD 1.87bn 2013 - old; state-owned; financial strain reported);
+Atlas (Poland) (A: PLN 2,107m Forbes PL); Cecotec Innovaciones (A: EUR 472m / EUR 510m); A.G. Siderúrgica Balboa (A: EUR 476m; CL Grupo Industrial);
+Feníe Energía (A: EUR 468m; input sector was wrong, corrected to utilities); Comsa (A: EUR 493.6m 2024); Suntech (C: 55 GW shipped, 100+ countries; OWNER/LISTING OF PARENT UNVERIFIED);
+China Red (A: EUR 541m 2024, Málaga cosmetics wholesaler, no website found); Panamar Bakery Group (A: EUR 514.7m 2024, EBITDA EUR 33.0m).
+Revenue for Atlas, Cecotec, Balboa, Feníe rests on the input ranking (Forbes PL / elEconomista) - the elEconomista company pages for those returned 429 (rate limit) and were not re-read.
+
+WATCH: Suburbia (Liverpool subsidiary; only Clay figures), SRACO HR, Sundus, Tanimura & Antle (no figures; ESOP, 6 sites), Uludağ İçecek (no figures), Sınav Eğitim Kurumları,
+TALHA GROUP (no page), Stylacs (no page; 1-employee Clay row), Vichy Catalan Corporation (no revenue figure), TAQA Distribution (no page).
+
+LEFT OUT (DUPS): already delivered 9 (SONIC, ThaiNamthip, Starkey, Tully's, Sunrise, Tân Hiệp Phát, Unifrutti, INECO, Ficosa); on master / alias of master 7 (SPX FLOW, Chopard, Tiger = Maspex brand,
+Torku = Konya Şeker brand, Triskalia merged into Eureden, StarTrack = Australia Post, Aldi Dos Hermanas); F1 partner 1 (Suntory Global Spirits owns Jim Beam - Cadillac);
+listed 7 (Aebi Schmidt AEBI, SQM, Steel Partners SPLP, Taj/IHCL, Talaat Moustafa, Acciona, Tat Gıda); Russian 1 (Sportmaster); closed 1 (ST-Ericsson);
+national entity / division 17 (Sonepar France, Southwire Spark, Oysho España, H&M Spain, Nemak Exterior, Ball Iberica, CHS Iberica, Schreiber España, Intel CH, Airbus Helicopters España,
+Orange Business CH, Symantec CH, Pernod Ricard España, SUEZ UK, SPIE Global Services Energy, Swedwood, TABACALERA USA);
+not a commercial prospect 10 (Stock Market, UNSOED student forum, Syracuse University, two Turkish ministries, SLoCT, SPDM/PAIS, Svenska kraftnät, Staatsbosbeheer).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): TALHA GROUP (talhagroup.com 403), Stylacs (no answer), TAQA Distribution (taqa.com captcha; taqadistribution.com empty).
+
+SITES THAT REFUSED (final, not worked around): comsa.com (Cloudflare block), inditex.com and stradivarius.com and oysho.com (403), uludagicecek.com.tr (bot challenge), talhagroup.com (403),
+panamarbakery.com (403), taqa.com (captcha), ihcltata.com (403), ir.sqm.com (403). Rate limits: ranking-empresas.eleconomista.es 429 for several pages (WebFetch later opened China Red, Panamar, Vichy Catalan);
+en.wikipedia.org safety check rate-limited for some fetches. Hosts not reachable: ir.steelpartners.com, ikeaindustry.com, sportmastercorp.com, stylacs.com, steg.com.tn (503), uludag.com.tr (503).
+
+OPEN POINTS: Suntech owner and whether its parent trades; Sii Poland's 70% holder (Sii Group France) listing; Tabacalera's 2020 investor group; Tabacalera vs Tabacalera Perdomo (delivered b03) judged different companies
+(Madrid premium-cigar group vs Perdomo); Comsa and Panamar owners; Target/Trouw kept despite master-listed parent or sister (standing rule: kept and marked).
