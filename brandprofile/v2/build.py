@@ -51,6 +51,10 @@ def _related():
         for k, v in json.load(open(p, encoding='utf-8')).items(): R[k] = v
     return R
 RELATED = _related()
+# companies researched on a lead that a sweep read by another route after the site had refused, and that no other route found (tools/feedq.py, the a03 feed audit of 30 Nov 2026)
+FEED_HOLD = {}
+for _fp in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'batches', '*', 'feed_hold.json')):
+    FEED_HOLD[os.path.basename(os.path.dirname(_fp))] = {norm(str(r['name'])): r for r in json.load(open(_fp, encoding='utf-8'))}
 # companies whose lead came from a page read past a site's refusal (tools: the a02 access audit; batches/<batch>/access_hold.json)
 ACCESS_HOLD = {}; ACCESS_URLS = {}
 for _fp in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'batches', '*', 'access_hold.json')):
@@ -184,6 +188,8 @@ def load(only=None):
         if clean(d.get('f1_deal')): excluded.append((nm, 'Holds a current F1 deal (found when its news was read): ' + clean(d['f1_deal']), d['_cluster'])); continue
         if norm(nm) in ACCESS_HOLD.get(d['_batch'], {}) or any(u in ACCESS_URLS.get(d['_batch'], ()) for u in re.findall(r'https?://[^\s"\'<>)\]]+', json.dumps(d, ensure_ascii=False, default=str))):
             excluded.append((nm, 'Held: its lead came from a site that refuses automated requests and was read with a browser user agent (access audit, 29 Nov 2026); waiting for the user', d['_cluster'])); continue
+        if norm(nm) in FEED_HOLD.get(d['_batch'], {}):
+            excluded.append((nm, 'Held: its lead came from a list read by another route after the site had refused (feed audit, 30 Nov 2026: ' + str(FEED_HOLD[d['_batch']][norm(nm)].get('key')) + '); waiting for the user', d['_cluster'])); continue
         if d.get('_ver_out'): excluded.append((nm, 'Left out at the verification look: ' + d['_ver_out'], d['_cluster'])); continue
         if d.get('_own_listing'): excluded.append((nm, 'Its shares trade on an exchange (found when its news was read): ' + d['_own_listing'], d['_cluster'])); continue
         own = clean(d.get('ownership_type')).lower()
