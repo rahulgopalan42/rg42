@@ -1,0 +1,45 @@
+h204_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h204.jsonl: 80 lines, all handled.
+check.py run on every name with website, without, without legal suffix and in English/trading forms (plus parents).
+
+RESEARCHED
+MAIN (17): elumatec (B), Liviko (B), MyRepublic (A funding, low conf), Serentica Renewables (A funding USD 650m KKR),
+ Ably (A revenue), B & B Collection (B, profitable), Groupe Doublet (C), ABC Group (A revenue MUR 9.7bn), Stormshield (C, low),
+ Compagnie des Bauxites de Guinee (C), Essent (C), Nova Biomedical (A valuation, inferred from Investor AB share of assets),
+ Flaconi (A revenue 2020), Bob Evans Restaurants (A revenue 2017 + 436 sites), Apptegy (C, low), Chirisa Technology Parks (C, low),
+ Krayden (C, low).
+WATCH (45): no route shown or no usable page; see each record's exception_note / outstanding.
+
+LEFT OUT (DUPS 18)
+ Listed: Sea Limited (NYSE), Suncor (TSX/NYSE), Mitratel (IDX, Telkom sub), Distilleries Co of Sri Lanka (CSE), ADMIE/IPTO (51% held by
+  traded ADMIE Holding), Auto Nejma (Casablanca, NEJ) - Auto Nejma was check.py NEW: listing found on the bourse/AMMC pages.
+ Already delivered / master: P&V Assurances (P&V Group b03), Boon Rawd (b01; Singha F1 partner), Al Futtaim Engineering (Al-Futtaim master),
+  Anwar Group (b03), Host Healthcare (Medical Solutions Group, b03), Allianz Real Estate (now PIMCO Prime Real Estate; PIMCO b01),
+  Actividades Oleicolas (same address as Acesur, b02 - inferred), Gansu Dali Food (provincial plant pattern of Dali Foods, b03 - inferred).
+ Not separate: IsoPlexis (now Bruker Cellular Analysis).
+ Closed / merged: IronCircle (assignment for benefit of creditors, Jun 2026), 168 Communication (closed 2018),
+  Arbejdernes Landsbank (merged into listed Sydbank, AL Sydbank, Dec 2025).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified)
+ Senator International (503), Industrial Danec (503), Compania Electrica de Sochagota (DNS), Bridge Nt (data.gov.au 403), K1 (Exame shows top 10 only),
+ ASPMK-519 (503 / Forbes 404), Absolute Capital Partners (AFG PDF unreadable), Al Tamimi & Company (307 loop), Cozmo (503), Wearnes Automotive (503),
+ Borla (403), ARQUE Systems (DNS), Coca-Cola Bottling Co of Cape Cod (DNS), H Energy (DNS), AlpacaJapan (alpaca.ai 403), Pennoni (503).
+ Serentica: serentica.com is a parked domain; figures from mercomindia.com (one WebSearch).
+
+REFUSED SITES (403, not retried in any other way): suncor.com, alpaca.ai, trendstop.levif.be, a-bly.com (m.a-bly.com), rkkcs.co.jp, essent.nl, puig.com,
+ flaconi.de, borla.com, 52toys.com, thebambooworks.com, novabiomedical.com, data.gov.au, kef.com regional pages (404).
+ datos.gov.co open-data API not used (avoid reading data feeds).
+
+WEBSEARCH used: 4 of 6 (@properties/Compass, Auto Nejma listing, Serentica funding, 52TOYS IPO).
+
+JUDGEMENT CALLS for review
+ - ADMIE: treated as listed through ADMIE Holding (sole asset 51% of IPTO). If IPTO should count as a state-owned operator, move to research.
+ - Actividades Oleicolas and Gansu Dali Food: duplicate links inferred (shared address; plant pattern), not stated on a page.
+ - Nova Biomedical valuation is inferred (Investor AB: 3% of total assets; adjusted NAV SEK 1,087bn).
+ - Stormshield on Route C is weak (2022 revenue EUR 68m below Route B).
+ - Lead for "Bob Evans" read as Bob Evans Restaurants (private); Bob Evans Farms belongs to listed Post Holdings.
+ - At World Properties (@properties) is now a Compass subsidiary (closed Jan 2025); kept on WATCH.
+ - 52Toys: filed for HK IPO May 2025; if it has since listed it must leave.
+
+NEW LEADS SEEN (not researched, check.py NEW): Voilap Group (Italy, 100% owner of elumatec), PIMCO Prime Real Estate (part of delivered PIMCO),
+ Plateno Hotels Group (7 Days Inn parent), Demiryaka Holding (Coreal; sister Hascelik already delivered), ASKO Holding (Basak Traktor),
+ Chirisa Investments, Krayden Group, GP Acoustics (KEF).

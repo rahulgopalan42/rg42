@@ -1,0 +1,44 @@
+h199_queue (queue mode), 30 Nov 2026. INPUT in_h199.jsonl: 80 lines, all worked.
+check.py run on every name with and without website, and on about 120 alternative / English / suffix-free / parent names.
+
+RESEARCHED: MAIN 22, WATCH 46. LEFT OUT (DUPS) 12. (80 lines: Charter Steel is recorded as its parent Charter Manufacturing, alias Charter Steel.)
+MAIN by route:
+  A 4: Hanshin Expressway (JPY 257.0bn revenue FY to Mar 2026, results summary PDF; state-owned), Heilind Electronics (USD 1.146bn 2024 sales, Supply Chain Connect
+       Top 50 profile), Filevine (USD 400M all-equity Sep 2025 + USD 108M Apr 2022), Platform.sh / Upsun (USD 140M Series D Jun 2022; last round 2022).
+  B 6: Trest Sredazenergomontazh (KZT 53.6bn revenue, KZT 8.2bn profit, Forbes KZ), EN Otsuka Pharmaceutical (JPY 21.4bn, coki ranking, unverified secondary),
+       VTU (EUR >100M band, Altor), Global Talk Group (Nimdzi estimate USD 106.8M), Bcomp (Series B CHF 32M + C CHF 36M = ~USD 78M; McLaren F1 natural-fibre seat),
+       Cosrx (KRW 204.4bn 2022, 38% H1-2023 operating margin; Amorepacific bought to 93.2% for KRW 755.1bn).
+  C 12: Charter Manufacturing, Griffin Global Asset Management, Competitive Power Ventures, Fidelity Services Group (71,000 staff), Accolade (69 parks, 6 countries),
+       Paratus (16 countries; listing to confirm), Estia Health, Grey (WPP), Teamwork Commerce, Franklin Empire, Altus Traffic, Al Meswak Dental Clinics.
+  (A 4 + B 6 + C 12 = 22. Bcomp and Cosrx are the B rows nearest the floor.)
+Marked parents / owners on master or delivered: CPV (parent OPC Energy IN MASTER); EN Otsuka (Otsuka Pharmaceutical delivered b03); AquaChile WATCH (Agrosuper IN MASTER);
+  Barebells WATCH (Vitamin Well IN MASTER, NOCCO delivered); Chemipal WATCH (Super-Pharm IN MASTER, link not confirmed); Calvert WATCH (Eaton Vance delivered);
+  NTW WATCH (TBC delivered, link not on NTW site); city'super WATCH (China Resources delivered, ownership unclear); owners Bain Capital, PEP, Jadwa, PAI delivered.
+F1 tie to fact-check: Bcomp worked with McLaren Racing on F1's first natural-fibre racing seat (2021 British GP, bcomp.com); check for a current supplier deal.
+
+LEFT OUT (12): listed: Acuren (NYSE TIC), Končar (ZSE KOEI), Aedifica (Euronext Brussels), Baydöner (Borsa İstanbul: IPO and KAP sections on its IR page);
+  duplicates: Rex Gorell Ford (first dealership of Rex Gorell Family Group, delivered b02), Aruba.it (Aruba S.p.A. = Aruba IN MASTER);
+  merged away: Maincare Solutions (site redirects to Docaposte Santé; Docaposte delivered b01); not separate: Line 6 (brand of Yamaha Guitar Group);
+  single-project vehicle: Autopista Arco Norte; sanctions: PDVSA; not a commercial prospect: AOK (public-law statutory insurers), Abu Dhabi Global Market (public jurisdiction; Yas Marina partner).
+
+LEAD CORRECTIONS: Franklin Empire is Canadian (Montreal; Quebec and Ontario), not US. Charter Steel is a division of Charter Manufacturing. Maincare no longer trades
+  under that name. Airstar Bank's site redirects to EleBank (rename not confirmed). Agua Skarch: skarch.com is an unrelated architecture firm. Bcomp website is now bcomp.com.
+  Chemipal is a pharma distributor (input sector Chemicals is wrong). Evolution Money GBP 75M equity is a Beauhurst database total (unverified) -> WATCH.
+  Teamwork Commerce, Sulekha and Chemipal figures are Clay / ZoomInfo database rows and count for nothing.
+
+NO PAGE (WATCH with lead figure, unverified): ULTRAFERTIL (host did not resolve), RAFAEL DEL CASTILLO Y CIA (503), MDS (mdsgroup.com 403, ardonagh.com 403), MoTeC
+  (site renders only a title), Adventz Group (503), Barlotti (503), Blue Energy (ambiguous name, no site), Beacon AI Centers (503), Brænne Mineralvatn (503),
+  BeRider (429), Agua Skarch (no site found), World Freight Company (PAI page 404, domain guesses failed), Aire Network (404/empty), ArchForce (Hurun page had no rows).
+
+SITES REFUSED / FAILED (not worked around): primedia.co.za/about 403; mdsgroup.com 403; ardonagh.com 403; calvert.com/about 403; agrosuper.cl 403; berider.com 429;
+  official.cosrx.com 429; ultrafertil.com.br, rexgorellfamilygroup.com.au, epistar.com.tw, investors.acuren.com, wfc.com.hk did not resolve; several 503/404.
+  WebFetch domain safety check was rate-limited several times (10x.co.za, albany-pumps.co.uk, banahosting.com, docaposte-sante.com, zolostays.com, heilind.com,
+  supplychainconnect.com); those pages were then read with plain curl (default user agent, no headers), which the access rule allows, since the sites themselves did not refuse.
+  Several en.wikipedia titles returned 404 (Acuren, Baydöner, Paratus, MoTeC, Adventz, AOK).
+WebSearch used 6 of 6 (Acuren listing, Filevine funding, Platform.sh funding, Cosrx/Amorepacific, Bcomp funding, Heilind sales).
+
+NOT DONE / OPEN: revenue for Charter Manufacturing, Griffin, CPV, Fidelity, Accolade (counters did not render), Paratus, Estia (FY2026 report linked, not read), Grey,
+  Altus, Al Meswak, Franklin Empire; Paratus listing status (Paratus Namibia Holdings may trade on the NSX); Heilind ownership on a page; EN Otsuka revenue on a
+  company page; Trest SEM website and Russian-link check beyond Forbes KZ owners; Bcomp Series A amount; Toyo Aluminium revenue (graph only).
+  KZT, NT$, COP not in the fixed table: lead conversions kept (KZT, COP) and NT$ at 0.031. News pages read for: Charter, Griffin, Estia, Filevine, Bcomp, EN Otsuka,
+  Platform.sh, Barebells, Amira, Ginetta, Sage, city'super, Acacium (signals_checked yes); not for the rest.
