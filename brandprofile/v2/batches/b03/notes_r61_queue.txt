@@ -1,0 +1,34 @@
+r61_queue - queue researcher, INPUT in_q61.jsonl (80 lines), 30 Nov 2026. WebFetch only (WebSearch limit 0).
+
+RESULT: MAIN 27, WATCH 23, DUPS 30 (80 of 80 lines handled). Input names kept as aliases where the record name differs.
+
+MAIN (route): HackerRank (A funding: rounds on About page sum to ~USD 110M, last Series D Mar 2022), Congelados de Navarra (A, EUR 368m 2024 per elEconomista company page),
+Martinavarro, Argenta Ceramica, Eurobanan (A, elEconomista input figures), TopCC, SAK, Halg Group, Schatzle AG, HOCHDORF Swiss Nutrition, Alfred Muller AG,
+Thermoplan, AMAC Aerospace, FROMM Group, Offix Holding (Office World), Skyguide (A, CHF 2022 figures from the Swiss largest-companies list on de.wikipedia, kind estimated),
+USP Zdrowie, Aflofarm, Bury, ZPUE (A on Forbes PL input figure; the Forbes page returned 404 this session, so marked unverified in exception_note; Aflofarm also meets C),
+Lea Nature (A, revenue >EUR 150m 2015, old), Hulu (A transaction value: Disney paid Comcast USD 8.6bn + 438.7m), Hippocrates Holding (C: 686 pharmacies, 3,274 staff),
+Fundamental Hospitality (C, low confidence), Herff Jones (C), Hibu (C), Grupo SID (C, low confidence).
+
+Caveats on MAIN:
+- Skyguide is a public air-navigation service: probably not a commercial prospect (fit all 0); ownership not confirmed on a page.
+- TopCC: believed a Coop subsidiary (Coop Group is IN MASTER); coop.ch refused (403), so not confirmed.
+- HOCHDORF: 2022 revenue belongs to the former listed Hochdorf Holding before its operating company went to AS Equity Partners; current figure needed.
+- Bury: identity to confirm - bury.pl is a Lublin fruit and vegetable trader (550 staff); the input sector said electronics.
+- Offix Holding: offix.ch redirects to Office World Trade; link to the 2022 list entity not confirmed.
+- Hulu: being merged into Disney+ (app phase-out confirmed Nov 2026); marketing sits with Disney.
+
+DUPS: master/delivered/F1 (Granarolo, Grupo Cuprum, FUJIFILM Healthcare Americas, DB Schenker Schweiz, Scania Schweiz, HARMAN India, Heineken Mexico, Franchising Calzedonia Espana,
+Muller Schweiz); national entities/plants of listed groups (Fujikura Automotive Morocco, Adobe Schweiz, Grupo Volvo no Brasil, Infosys Consulting, TCS Switzerland, iProspect Spain,
+ICBC Argentina); holding vehicle (Cartera Mapfre); listed (Starrag -> StarragTornos on SIX since 8 Dec 2023; HDB Financial Services, CIN starts with L, listing date not confirmed);
+merged away (Poenina into Burkhalter 30 Jun 2022; Go Sport into Intersport Apr 2023); not commercial prospects (Kinderspital Zurich, Hospital Italiano, SIMI research group,
+Good Gamer Group, GL Management Services, Glasgow Marketing, Garment Buying House, Hotel Management Jobs, HR Vagas).
+
+WATCH: mostly Clay-bracket-only rows with no page figure: fresh (LVMH), H & Co, in.Pacto, GN10, Grupo Educa_d, GAC, Glidewell, Goldenpoint, Gopal (tobacco), Gulbahar (tobacco),
+Acerth, Corpus, HOPE, Madero, NPE, SADA, Trigo (one indicator: Spoleto 350+ restaurants), Zaragoza, Gurok, TX Markets, Ho-Chunk Gaming, Hunter, Iberchem (Croda subsidiary).
+
+no page (site refused or did not open; lead's figure kept as unverified in WATCH): GAC (gac.com 403), Glidewell (glidewell.com 403), Goldenpoint (403), Grupo SADA (403),
+Corpus (503), Acerth (500), GN10 (gn10.mx did not resolve), Grupo Educa_d (educad.pe did not resolve), Glasgow Marketing (edinburgh.website did not resolve).
+Refused sites (403, final): coop.ch, tx.group, gac.com, glidewell.com, goldenpoint.com, gruposada.com.br, fresh.com.
+Other failures: congeladosdenavarra.com 503, compagnieleanature.com 503, icbc.com.ar 503, bury.com DNS failure, Forbes PL ranking page 404, several Wikipedia articles 404.
+
+Not done: signals for many WATCH rows (news pages not opened); revenue confirmation for the Swiss list companies (only the 2022 ranking figure); SMG listing check for TX Markets.
