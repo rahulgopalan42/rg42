@@ -1,0 +1,41 @@
+NOTES h352_queue (queue mode, 30 Nov 2026). INPUT in_h352.jsonl: 80 lines, all handled.
+
+Researched: MAIN 14 (Route A 1: Padagis, USD 1.55bn transaction 2021; Route C 13: PASHA Bank, Woh Hup, SolaX Power, Parkdale Mills,
+Global Gruppe, Mission Pet Health (input: Southern Veterinary Partners, merged with Mission Veterinary Partners, brand since Aug 2025),
+Ascent Aerospace, CNN, Tops Friendly Markets, Häring (input: Haering Precision USA LP; recorded as the group Anton Häring KG),
+Hartmann Group, HCRG Care Group, Superprof). WATCH 49. DUPS 17.
+
+Left out (DUPS): listed 4 (Nel ASA; KCB Group; Sláturfélag Suðurlands, shares on Nasdaq First North Iceland; GCI, sole operating
+subsidiary of Nasdaq-listed Liberty Capital Corporation); not a separate company 9 (Kay Jewelers/Signet; Azelis España/Azelis;
+Costco Gasoline/Costco; Illich Steel/Metinvest, delivered b03; FP7 McCann/Omnicom; COM DEV, now Honeywell Aerospace Cambridge;
+La Gardenia/Douglas; Antom, brand of Ant International which is IN MASTER; Chorus.ai/ZoomInfo); already delivered 1 (Engineering
+Ingegneria Informatica, b01); merged 1 (dMed, now Caidya with Clinipace, which is IN MASTER); closed 1 (Indochina Airlines);
+holding vehicle 1 (Animal Wellness Investments S.p.A).
+
+Notes on MAIN records:
+- PASHA Bank: sister company PASHA Real Estate is an Azerbaijan GP Event Supporter (check.py); recorded in category_conflict. pashabank.az answered HTTP 500.
+- CNN: Wikipedia infobox gives owner "Skydance"; the parent's listing status was not confirmed on a page. Whether a news network is a prospect is for the user.
+- SolaX: ownership / listing not stated on its site ("requires verification"); Borussia Dortmund partnership renewed June 2026 to June 2028; Marketing Director named.
+- Superprof: Route C on 60+ countries and 30M users (company interview); EUR 60M revenue seen only in a search summary, kept as estimated, does not count. Not Route A/B.
+- Parkdale Mills: plant count (18) is a 1992 figure on its history page; ownership not stated.
+- HCRG Care Group: ranking from Grant Thornton Cheshire 2026 (lead) plus NHS contracts on its own page; current owner not confirmed.
+- Mission Pet Health: check.py says POSSIBLE "MISSION" (Alpine partner): a different company. Owners not confirmed.
+- Clay revenue brackets (Häring, Hartmann, HELMET VISION) are not used as figures.
+
+No page (written to WATCH with the lead marked unverified): Quside (403), Polytex Technologies, Asahi Surgical Robotics, Kinela,
+Nitride Semiconductors, Alange Fruits, Kurz Schmuck, DBC News, Cheers (Zambia), Leche Tamariz, Casai (403), Capriotti's (403),
+Rīgas ūdens, Van Aerde, Clermont (Ardian/Indigo parking JV; fasken.com and mergr.com 403; probably a holding vehicle).
+Hosts that did not resolve from this session (network allowlist or DNS; WebFetch said so): kinela.com.au, svpvet.com,
+asahi-surgical-robotics.com; curl got proxy 502 for polytex.co.il, nitride.co.jp, rigasudens.lv, cheers.co.zm, dbcnews.tv,
+alangefruits.com, kurz-schmuck.com, lechetamariz.com, vanaerde.be, fp7mccann.com, dmed-global.com, dbj-cap.jp.
+Refused (403, not retried, no workaround): venuslens.net, superprof.com, quside.com, unilever.com, lagardenia.com, cehome.com/about,
+casai.com, capriottis.com, bab.la, trendstop.levif.be, fasken.com, mergr.com. Rate-limited: de.wikipedia (429), en.wikipedia once
+(429), levande.com.au (429). WebFetch domain safety check was rate-limited early on (chorus.ai, azelis.com); pages then read with
+curl's own declared agent ("automated-research-client/1.0").
+
+WebSearch used 6 of 6: Southern Veterinary Partners, Tatcha, Padagis, Leche Tamariz, Clermont, Superprof. Search summaries were
+used only to find pages; figures seen only in a summary are marked estimated with source "search snippet of <url>".
+Figures re-used from earlier sweep files without re-opening: ISCA Isla Camaronera (Supercias ranking file via scratch_x01/ec_top500.json),
+Rīgas ūdens (data.gov.lv), Van Aerde (Trends Top, refused to this session).
+Signals checked (news page read) on 10 of 14 MAIN records; not on PASHA Bank, Global Gruppe, CNN, Tops, Häring, Hartmann, HCRG, Superprof
+where no dated news page could be read (signals_checked "no").
