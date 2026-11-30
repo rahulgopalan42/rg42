@@ -1,0 +1,41 @@
+h364_queue - queue researcher, 30 Nov 2026. INPUT in_h364.jsonl: 79 lines, all accounted for.
+Result: MAIN 9, WATCH 58, DUPS 12 (79). check.py run on every name, with website where known, without legal suffix, and on trading / English / parent names
+(Cohort, McDonald's China, Zhongtian Technology, Buffalo, Ecovacs, Embracer, Plaion, Deep Silver, Energex, Ergon, Greenergy-type aliases etc.).
+
+RESEARCHED - MAIN (9):
+ XR (Extreme Reach) - Route C (1,100 staff, 140 countries, 93 of top 100 advertisers; 2022 deal page); Gamut Capital majority, Ares minority.
+ MedVet - Route C (500,000+ patient visits 2024; 2,000+ staff in 24 locations 2019); Leonard Green minority 2024.
+ Consort Group (Consort NT) - Route C, thin (6 countries, 16 sites, French blue-chip clients); Ardian ownership not confirmed on a page opened.
+ GENUONE Sciences - Route B (Macquarie PE bought 100% from IMM PE for KRW 804.5bn in 2025, per Korean Wikipedia); K-OTC category: open question.
+ Silmaasema - Route A (EUR 267m revenue 2025, Coronaria subsidiary); Terveystalo (listed) announced EUR 574m purchase in 2026, pending approval: recheck.
+ Inver Energy - Route A on an OLD figure (EUR 485.9m turnover, year before 2017 sale); Greenergy subsidiary; ~120 forecourts.
+ Energy Queensland - Route A (AUD 5.289bn revenue 2022-23, via Wikipedia); Queensland Government owned. energyq.com.au and ergon.com.au: 403 (refused).
+ DATS 24 - Route A on an OLD figure (EUR 690.3m FY2012-13); Colruyt Group (listed) subsidiary, 145 BE + 37 FR stations.
+ Tineco - Route C (No.1 floor-washer share in nine countries; Ecovacs (listed SSE 603486) subsidiary); own revenue not disclosed.
+
+RESEARCHED - WATCH (58), main reasons:
+ Route B band without support: MEGAPROFER (USD 89.8m), Arania (EUR 119m), Remat SA (RON 419m 2024, thin margin), C&C EE (EUR 77.8m), SOSACOL (USD 81m),
+   WS Motors (AUD 192m), Hachikan (JPY 12.9bn).
+ Below threshold: Engineers Gate (AUM USD 4bn), Loconav (USD 37m round), 20Cube 3PL Solutions (INR 500 crore deal), Eskim (~USD 55m), Nagro (Failory USD 50m,
+   unverified), Kuhn Rikon (160 staff), OriginPoint (loan volume, not revenue).
+ Clay bracket implausible / unverified: LifeSafer, Lufter Aircraft Company, Lydech.
+ One indicator only or no figure: Regal Marine, August Home (Assa Abloy subsidiary, now sells Yale), LeSportsac (Itochu), Azul Hospitality, Cinema Sunshine,
+   Porite, Derby County, Sunrise Cooperative (CropLife rank 20, figure not found), Shurtan Gas Chemical Complex (state; UZS 1.4trn tax 2024), Pedersen & Partners
+   (56 offices / 50 countries), Champ Titles, Virospack, Hyperlight, Chunmi, Consort-type small firms, and the rest.
+
+LEFT OUT - DUPS (12):
+ listed: Cohort plc (AIM; input name garbled), Lenzing (Vienna), Dialog Axiata (Colombo), Melco Holdings (TSE 6676), ZTT (SSE 600522).
+ master / delivered / F1: Raising Cane's (IN MASTER), Janji Jiwa (delivered b03 as Kopi Janji Jiwa), Golden Arches China (McDonald's brand: F1 PARTNER per check.py),
+   PepsiCo Alimentos Antioquia (PepsiCo national entity; F1 PARTNER).
+ not a separate company: Dambuster Studios (Deep Silver/Plaion studio; Plaion delivered b03), Codigo 1530 (Pernod Ricard brand).
+ not a commercial prospect: Raukawa Settlement Trust (iwi charitable trust).
+
+NO PAGE (lead figure kept, marked unverified where it rested on a database row, in WATCH): Syntax Bio (syntax.bio did not resolve), Manuva, Studio Ousia,
+ GRID Communications, Lufter, Izola, Crystal Mini Market (Wikipedia 429), Islandsturnar, Autobuses Santa Fe, AP Plastics (parked domain), Anker Kassensysteme
+ (site not identified), Almacenes Bonifacio Cortegana, Agora Microfinance Zambia, Avant Consult, SOSACOL, WS Motors, Hachikan (company page 404), BEL Air Cargo (503),
+ C&C EE, Demeijingxi.
+REFUSED (403, recorded and not worked around): fundamentalsurgery.com, dynamosoftware.com, energyq.com.au, ergon.com.au, globenewswire.com (MedVet release).
+Other: WebFetch's domain safety check was rate-limited at the start; pages were then read with curl's own declared agent ("automated-research-client (curl)")
+ and WebFetch. Wikipedia answered 429 several times. melco-hd.jp and zttcable.com did not resolve (listing confirmed on Wikipedia and ztt.cn).
+WebSearch used: 4 of 6 (Extreme Reach, MedVet, Inver Energy, Tineco).
+Signals: news pages read for XR, MedVet, Consort, GENUONE, Silmaasema, DATS 24, Tineco (signals_checked yes); not for Inver Energy and Energy Queensland (no).
