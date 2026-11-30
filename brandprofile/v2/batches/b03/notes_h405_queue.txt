@@ -1,0 +1,17 @@
+h405_queue (queue mode), 30 Nov 2026. INPUT in_h405.jsonl: 80 lines, all handled (MAIN 9, WATCH 57, DUPS 14).
+check.py run on each name with and without website, plus short / suffix-free / English / parent variants.
+Fetching: WebFetch (rate-limited at times) and curl with a declared automated-research user agent via scratch_h405/t.py (text extraction to stdout; no pages saved). WebSearch used 4 of 6 (Kcell listing, AWEIL turnover, West Monroe size, parcelLab funding).
+
+MAIN (9): StockGro (A funding, company total ~USD 110M; may include venture debt), La Trobe Financial (A AUM AUD 26bn; Brookfield majority; sponsors Collingwood/AFLW and NFL Australia), Geely Riddara (C; brand of Geely Auto Group, may be a division), Alumisel (B revenue EUR 113.5m + rally/sailing sponsorship), Harbert Management Corporation (A AUM USD 8B+), Prophesee (A, company total ~EUR 150M funding; may include grants; Renault Group investor), West Monroe (C: 2,000 staff stated 2021 + MSD Partners investment; revenue only in search snippets, not used), Safiport (C: port capacity + USD 543M privatisation payment 2015), parcelLab (A: USD 112M Series C May 2021, TechCrunch; parcellab.com refused 403).
+
+DUPS (14): EMI Records (UMG label), Ethicon (J&J MedTech), ASP Conair (holding vehicle of Conair, delivered b02), Kumon North America (Kumon delivered b02), Manchester United (NYSE), Circle K Belgium (national entity of Couche-Tard), Omya Hustadmarmor (Omya in master), Rosenbauer (listed Vienna), Sports Authority of Thailand (not a commercial prospect: state agency), Perseus Operating Group (CSI operating group), Kcell (listed KASE; evidence from search results of kase.kz/aix.kz pages, not opened), Wintrust Mortgage (division of a Wintrust bank), HyperComply (acquired by SecurityScorecard, in master), IMA (IMA Group delivered b03).
+
+WATCH (57): no route shown on a page. Route B revenue-band companies without supporting strength: Green Energy Constructions (Ecuador, 4 staff), LVAGROO (Latvia), Ubitech Constructii (Romania), Glad Security (Australia, ATO), Mro Teknik Servis (Turkey, exports), PES Colombia. Magsaysay Maritime: only a Clay bracket (unverified). Procor: Marmon/Berkshire subsidiary (Marmon delivered b03).
+
+Refused / no page (access rule respected; nothing worked around):
+- 403: acro.aero inner pages, bpr.rw, kcbgroup.com, gladgroup.com.au, universalmusic.com, jnjmedtech.com (bot challenge), parcellab.com, kanzjewels.com, hugedomains (equitam.com).
+- Client challenge: prodrivenbrands.com.
+- No answer / 5xx: aeroprotec-group.com, bilbobus.bilbao.eus, ypsystem.co.jp, lvagroo.lv/.com, norwestfoods.com, charles-trent.co.uk / ctrent.co.uk, gtvbd.com, bdo.com.ph, siger.ma, aweil.in (site and annual report PDF), emirecords.com (500), 3stepsports.com (503), fastlube.com.pk, romanoautogroup.com, endonom.com, returnkey.co, action24.co.uk, businesswire.com.
+- 'no page' WATCH records (lead figure kept, unverified): Green Energy Constructions, LVAGROO, Mro Teknik Servis, PES Colombia, Glad Security, Henghuashuzi, Anhui Aokesi, Abc Recaudacion, YP System, Equitam, GTV, One Network Bank, Fast Lube, Romano Auto Dealerships, Siger, Kanz Jewels, ReturnKey, Charles Trent, Norwest Foods International, Bilbobus, Advanced Weapons and Equipment India.
+
+Open points: StockGro and Prophesee totals need an equity-only split; Riddara entity status; Safiport ultimate owner and revenue; West Monroe current revenue; AWEIL annual report 2024-25 (aweil.in 503); BPR Rwanda parent; Bang & Bonsomer has a Russian-language site (check for Russian operations).
