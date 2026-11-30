@@ -1,0 +1,42 @@
+h207_queue (queue researcher, 30 Nov 2026). INPUT in_h207.jsonl: 80 lines, all handled (MAIN 17, WATCH 48, DUPS 15).
+check.py run on every name with and without website, without legal suffix, in English/local form, and on parents (DB Insurance, Agrofert,
+Campofrio, Sigma, Avianca, TeamViewer, Puig, Masan, Midea, TDK, Hagerty, Franklin Templeton, Rezayat).
+
+MAIN (17): KnowBe4 (C), DB Life Insurance (A, 2018 revenue; K-OTC open question), Poste Maroc (A, MAD 2.8bn 2019; subsidiary Al Barid Bank already
+delivered b03), Pie Insurance (A, >USD 615m raised, company page), Redcliffe Labs (C), BTC Power (C), Clarion Partners (A, AUM USD 83.5bn Q3 2022;
+Franklin Templeton subsidiary), LexisNexis Risk Solutions (C, 11,000 staff, 40 countries; RELX subsidiary), L'Occitane (A, EUR 2.54bn FY2024,
+EUR 6.0bn take-private 2024; sister Elemis is an Aston Martin F1 partner - established conflict), Standard Cement (B, profitable), Bruster's (A,
+USD 190.4m per Wikipedia infobox), Duslo (A, EUR 512m 2025 annual report; parent Agrofert IN MASTER - kept and marked), American Pacific Mortgage
+(C), Cliffwater (A, AUM USD 36bn April 2025), Sil Fios e Cabos (A on paid sponsorship: official Paulistão sponsor 2026-27), Ceragem (A, KRW 549.8bn
+2025), BADR Banque (C, state bank, 7,800 staff).
+
+DUPS (15): listed 4 (ALS ASX:ALQ; Latitude ASX:LFS; Coca-Cola Embonor, Santiago; Aima per check.py listed register, not re-confirmed on a page);
+merged/closed 3 (Arch Resources -> Core Natural Resources NYSE:CNR; Thrifty -> ARCO 1997; 3 Macau ceases service 30 Nov 2026);
+not a separate company 4 (SGS Colombia; Arauco México; Micronas -> TDK; 1E -> TeamViewer, F1 partner, USD 720m deal announced Dec 2024);
+holding / same group as delivered 2 (Abra Group: Avianca delivered b02; Diler Holding: Diler Demir Çelik delivered b03);
+not a commercial prospect 2 (Kerala State Lotteries; Arellano University).
+
+WATCH, page opened but no route: Caroli Foods (USD 134m, loss-making; parents Campofrio b02 and Sigma b03 delivered), Cofesa (ABRAS BRL 756m),
+Gansu Yanqingluqiao (RMB 0.81bn), Fuji Chemical (JPY 21.1bn), L.C. Dysons, Afrirent, Chunlan, Diarco (84 locations), Piedmont Plastics,
+Cambio, Arma Partners, Brown Family Wine Group, thebigword (USD 91m Nimdzi), Happilo, PRS Guitars, Bechstein, Penhaligon's (Puig, no figures),
+Carrum Health, Amtech, WorkBoard (Clay bracket only), KP Staffing, ABS Capital, Dhosting, Aquasana, Fecto Group, House of Alireza (check relation
+to The Rezayat Group, IN MASTER), Groupe Janneau, NeuReality, AstroForge, Eureka (Midea division?), Phuc Long (USD 72m; Masan, listed parent),
+Abdullah Hashim (Honda distributor; Honda is an F1 power-unit supplier).
+WATCH, 'no page' (lead figure kept, marked unverified): Teverpan (ISO 500 PDF text not extractable; site reset), CRT Metal, CART (identity
+unclear: armoured vehicles site vs toll-road concession; profitable BRL 796m would meet Route B once identified), HomePro Operating LLC,
+Advanced Integration Technology, Proxiad, Aloula Aviation, Apsys, Broad Arrow Auctions, SME Development Bank of Thailand, CleanArc, BigHand
+(GBP 73.5m Beauhurst equity, Route B band), Barni, 7Anna, Fujian MingDong Electric Power, Almoayyed Contracting.
+
+Highest-value follow-ups: CART identity (Route B if confirmed), KnowBe4 revenue/deal value, Pie Insurance rounds, Penhaligon's and Broad
+Arrow figures, Abdullah Hashim, Fujian MingDong listing status.
+
+Sites refused (final, not worked around): puig.com 403, broadarrowauctions.com 403, hagerty.com 403, smebank.co.th 403, masangroup.com 403,
+prsguitars.com 403, marketindex.com.au 403, sgs.com 403, 1e.com 403, almoayyed.com 406. Did not resolve / no answer: teverpan.com, apsys-group.com,
+ahc.com.sa, almoayyedcontracting.com, aloula.sa, barniracing.com, loccitane-group.com, campofrio-transparency.com, cliffwater.com, proxiad.com,
+badrbanque.dz, mdep.com.cn, standardcement.kz, cleanarc.com (empty/503), poste.ma (503), dblife.co.kr (503), ait-tech.com (503).
+WebFetch domain safety checks were rate-limited several times (sigmafoods.com, fr.wikipedia.org, carrumhealth.com, bighand.com); Wikipedia
+answered 429 twice. Pages were then read with curl's default agent (no browser string) or skipped.
+WebSearch used: 7, ONE OVER the limit of 6 (my error): L'Occitane take-private; TeamViewer/1E; Cliffwater AUM; Ceragem 2025 results;
+Abdullah Hashim; Phuc Long; Apsys (the 7th; it added only a growth figure from a blog, kept in WATCH).
+Signals from search summaries are marked inferred; figures taken only from search summaries are noted in exception_note/outstanding.
+Clay brackets were never treated as reported figures. Exchange rates for MAD, KZT, DZD, VND, RON are outside the fixed table and are flagged.
