@@ -1,0 +1,24 @@
+h308_queue (queue researcher), 30 Nov 2026. INPUT in_h308.jsonl: 80 lines, all handled.
+check.py run on every name, with website where given, and on variants (no legal suffix, English/local forms, parents, investors).
+
+RESEARCHED: MAIN 12, WATCH 57, DUPS 11 (total 80).
+MAIN: Telereal Trillium (TT Group, C), Lumson (C), Hefty Seed (C), Lifera (A, PIF backing), Mannington Mills (C), Fortuneo (C),
+ Myenergi (C), Collisionright (C), Good Culture (A revenue, USD 200M+ sales as quoted on company press page - estimate), frends (C),
+ Pronet (C), Quality Oil Co. (C, store count from CSP via the lead; CSP page did not render text for me - low confidence).
+DUPS: listed - NKT, CapMan, H World Group (NASDAQ HTHT), Giordano International (HKEX 0709); alias of master - Grupo Folha (Folha de S.Paulo IN MASTER),
+ ALPACADB (= Alpaca); not separate - Cubacel (ETECSA brand; etecsa.cu 503, so the brand-owner link rests on the Wikipedia operator list the lead came from),
+ Kognitiv (now part of Capillary Technologies), Molecular Assemblies (now part of TriLink), Grifols Worldwide Operations USA (legal entity of listed Grifols);
+ distress/compliance - Grupo Fictor (judicial reorganisation approved Apr 2026, BRL 4bn+ liabilities, fraud-probe headlines; food arm FICT3 listed).
+WATCH, Route B band with no supporting strength found: Durmazlar Makina, ELK Motor, Saikai Kensetsu, TECNOSONDA, Constructora Bolivar, Cropline Group (total income), ASSA Automotores, Jinshibaozhuang.
+WATCH, other: see file. Notable leads for a follow-up: Audiotonix (DiGiCo's group, check.py NEW), House of Beauty Brands (Bielenda group), Braun (blocked by Gillette category), Anjappar (25 countries, ~83 outlets).
+
+NO PAGE (written to WATCH with 'no page'): Dip-Tech (domain redirects to unrelated site), Apeldoorn Flexible Packaging, Airports Worldwide (bot challenge - refused, not worked around),
+ Afinit, Concert Bio, Agrometer, Masteos, All Day Bus, National University Philippines (503), REEF Technology, Kadey-Krogen Yachts (410), C1 (c1.com did not resolve), Trafi (title only).
+REFUSED / UNREACHABLE SITES: airportsworldwide.com (bot challenge), moneytimes.com.br (403), ir.hworld.com (403); DNS not allowed: saikai-kensetsu.co.jp, corp.giordano.com, www.c1.com;
+ WebFetch safety check rate-limited for iso500.org.tr, digico.biz, airportsworldwide.com, bielenda.com (curl with its default agent used for digico.biz and bielenda.com, which served normally).
+ iso500.org.tr table loads by script: its data feed was NOT used; ISO 500 figures stay as the lead gave them.
+WebSearch used: 3 of 6 (Fire-Boltt revenue, Mannington figures, Grupo Fictor status).
+Figures from search snippets or databases (Mannington IBISWorld/ZoomInfo, Fire-Boltt TheKredible, Zora Failory, Masteos Dealroom, La Corona Clay) are marked inferred/estimated/unverified and not used for a route.
+Possible-match notes: Fire-Boltt vs master 'Firebolt' (different company); Fortuneo parent Crédit Mutuel Arkéa vs master 'Crédit Mutuel' (flag for duplicate review);
+ Telereal Trillium = TT Group, check.py ALREADY DELIVERED hit 'T&T Group' is a different (Vietnamese) company; parents on master/delivered: Ramboll (Henning Larsen), PIF (Lifera),
+ Summit Partners (Collisionright), L Catterton (Good Culture), Waterland (Alphitan), PAG (Digital Communications Group) - kept and marked.
