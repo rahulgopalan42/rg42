@@ -1,0 +1,36 @@
+h421_queue (queue mode), 30 Nov 2026. INPUT in_h421.jsonl: 80 lines, all worked through.
+check.py run on every name, with website where known, plus aliases (Roller, MEDA, Tessner Group, Elettronica, Infillion, Catalina Marketing,
+Shinsegae E&C, Agrosuper, AS Holding, Klas, Vispak, Bupa, Quest Diagnostics, 1Password, Fosun, Fitesa, Kroll Ontrack, Tree Digital Insurance Agency ...).
+POSSIBLE matches were other companies (EasyA, Emergent AI, Curve, Invenergy, FPG, Beyon) except Agricola Super (see DUPS).
+
+RESEARCHED
+MAIN 15: Catalina (C), Kitamura Holdings (C), Shinsegae Construction (A, FY2015 revenue, old), ELT Group / Elettronica (C), Tessner / ROLLER (A, 2014 revenue, old),
+  Pharmacy2U (C), Fitesa (C; the input row Fitesa Sweden AB is a plant of Fitesa, written as the group), AS Jelah / AS Holding (B), Ghana Broadcasting
+  Corporation (A state backing; low fit, may be better treated as a public body), Saramonic (C), LifeLabs (A, revenue CAD 970m per Quest; Quest owns it
+  since Aug 2024), Caylent (C), Booost (C), KLDiscovery (A, FY2020 revenue USD 289.5m, old; controlled by MGG and OTPP since the Aug 2024 restructuring),
+  Tree Digital (A sponsorship: Al-Hilal sleeve sponsor; value unknown).
+WATCH 52 (no route shown, or no page).
+DUPS 13: listed: Enjoy S.A. (Santiago, ENJOY), Profile Systems and Software (Athens, PROF), IDLC Finance (DSE), Phoenix Petroleum (PSE, PNX);
+  not a separate company: Fonovisa (UMG label, now FONO), Fox Entertainment (Fox Corp division), Sunac Culture & Tourism (Sunac segment, 01918 HK),
+  Anhui Xinyi solar glass (Xinyi Solar production company); vehicles: BGIF IV Fearless Utility Services, Bobtail AcquisitionCo, Ave (lender-filing names,
+  no operating company), BIX Capital (finance vehicle); probable alias: Agricola Super Limitada (likely Agrosuper, on the master; link not confirmed).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified):
+  AWK (unquote 429, awk.ch 503 x2), Curveball Leisure (403), Valorizacion Energetica De Aceites Y Grasas (no site known), Jinjiang Dajingzhihui (no site),
+  K.S. & C.A. Hunt & Son (no site; ATO figure AUD 178.7m kept), Inve (name truncated; no site; Supersociedades figure kept), Spicers (403),
+  MHC Asia (redirects to hmimanagedhealthcare.com, which served a verification challenge: refused), Metalcaucho (403), Bitaka (429 / 503),
+  Beyond Law (403), KOKURA ENTERPRISE (not found), VKL (logo only), LTC Mobile.
+
+REFUSED SITES (not retried by any other route): byitcorp.com 403, metalcaucho.com 403, fred.com 403, pharmacy2u.co.uk 403, profilesw.com 403,
+  sirsidynix.com 403, spicers.co.uk 403, curveball-leisure.com 403, agrosuper.com 403, beyondlaw.co.uk 403, namu.wiki 403, cspdailynews.com 403,
+  enjoy.cl (CerberusWAF bot check), hmimanagedhealthcare.com (verification page). Rate-limited (WebFetch safety check): ir.kldiscovery.com (later did not
+  resolve), axentiagroup.com, treedigital.sa. Did not resolve: fearlessutility.com, huntandson.com.au, intermediaprtnrs.com, inve.com.co, eurocebollas.com,
+  mhcasiagroup.com.
+
+WEBSEARCH used 5 of 6: Kitamura (returned only Yamada; wasted), Enjoy listing, Profile listing, LifeLabs owner (figures then read on Quest's newsroom
+  page), KLDiscovery restructuring (8-K and 10-K then opened). The Form 15 intention for KLDiscovery is from a search result only (marked in the record).
+OPEN POINTS
+- Shinsegae E&C: delisted 24 Feb 2025 but Wikipedia shows a K-OTC code: falls under the user's open K-OTC question.
+- Apono: apono.io redirects to 1Password's privileged-access page (1Password is an F1 partner); acquisition not confirmed.
+- Fred: parent LVMH holds the global F1 deal; kept on WATCH and marked.
+- Old figures (Tessner 2014, Shinsegae 2015, KLDiscovery 2020) need a current figure.

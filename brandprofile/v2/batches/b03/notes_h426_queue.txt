@@ -1,0 +1,23 @@
+h426_queue (queue researcher), 30 Nov 2026. INPUT in_h426.jsonl: 80 lines, all handled.
+Counts: MAIN 16, WATCH 46, DUPS 18 (80). WebSearch used: 6 of 6 (CentroMotion owner, Janus Henderson take-private, Sintetica, Zopper funding, St Hubert, Convera owner).
+check.py run on every name, with website where known, without legal suffix and under parent/former names.
+
+MAIN (route): Janus Henderson (A, AUM ~USD 500bn; taken private by Trian / General Catalyst / QIA group, closed 30 Jun 2026, delisted NYSE; the lead's hint that it is listed is out of date), Convera (A, revenue > USD 500M, formerly Western Union Business Solutions, owners Goldfinch Partners and Baupost; input name "Convera International Financial S.A R.L" written as Convera), Kyowa Pharmaceutical Industry (A, JPY 30.8bn FY3/2026), Zopper (A, USD 100M equity stated to Nov 2024), Anhui Zhengyumianfen (A, revenue at least the list's CNY 3.933bn entry floor; estimated), CentroMotion (C, 3,500+ staff, 22 plants; owner Lone Star Funds since Sep 2023), Driftwood Hospitality Management (C), Fratelli Cosulich Group (C), Frost & Sullivan (C), Rukavychka (C), The Lacarguy Family Of Dealerships (C), Mangusta / Overmarine Group (C), Eysa (C, Tikehau 08/2025), Centros Unico (C; HQ Spain, not Mexico as the lead said), Huevos El Huevon (B), Mclean Farm Sales (B).
+
+DUPS: Vion (IN MASTER as Vion Food Group); Thon Hotels (part of Olav Thon Group, already delivered b03); Angel Springs (now Culligan UK, Culligan delivered b02); Driftwood Capital (same hotel portfolio as Driftwood Hospitality Management in the HOTELS lists); listed or part of listed: FUZE Tea (Coca-Cola), Tanishq (Titan), Pure Barre (Xponential), Procter & Gamble Philippines; not separate: Compusoft US (Compusoft, now Cyncly), FRANCE 24 (France Médias Monde, state); merged away: Giant Industries, Tower Software (HP 2008), Approve (Tipalti); closed/liquidation: Vector Casa de Bolsa (licence revoked Dec 2025, en liquidación); Russian: MegaFon (Tajikistan unit of Moscow-based MegaFon); single-project vehicle: AUTOVIA NEIVA GIRARDOT; not commercial prospects: Industrial Development Bank of Pakistan, Ligue de Football Professionnel (association loi 1901, rights holder).
+
+Lead corrections: Frndly TV is owned by Roku (on the master), not Fox. Kyushu Mitsui Aluminium is now KM Aluminium, owned by Marumae's KMX since Apr 2025 (Marumae listing not confirmed). Sensera: sensera.com now redirects to Sensera Systems (jobsite cameras, Golden CO); the lead came from a semiconductor fab list, identity unclear.
+
+Not on the input but seen: McLean Poultry Pty Ltd (ABN 39114227744, ATO 2024-25 total income AUD 180.1m), a sister entity of McLean Farm Sales; Cyncly (owner of Compusoft, check.py NEW) - both candidates for a later queue.
+
+Refused sites (final; not retried by any route): awpsafety.com (403), trendstop.levif.be (403), cross-sync.co.jp (403), purebarre.com (403), tanishq.co.in (403), zeno.earth/about-us (403), cfnews.net (403).
+allabolag.se: a search page there answered WebFetch, but the site is on the session's refused list (it refused the declared agent before, 29 Nov); its result for Contractor Bygg was DISCARDED and not used.
+Did not resolve in this session's network (host must be allowed to use them): bracugandabank.com, crossbit.co.jp, gay-lussac-gestion.com, bogumpharma.fi, mcleanfarmsales.com.au, eysa.es (eysaservicios.com used instead).
+503 / 500 / 429 (tried twice where possible): dieterenlease.be, contractorbygg.se, nockenya.co.ke, mongstad.no, sainthubert.fr, largestcompanies.com, kohlberg.com, unquote.com, lejournaldesentreprises.com.
+WebFetch safety check rate-limited once for several new domains; retried once each (Convera, Brave group, JIP worked; gashawk.com not retried).
+
+no page (WATCH with the lead only, marked unverified): Crossbit, Gay-lussac Gestion, Bogum Pharma Oy (member list only), BA Components, AWP, D'Ieteren Lease, Contractor Bygg Holding Norr AB, Mongstad Group, CrossSync.
+
+Figures seen only in search summaries and NOT used as figures: CentroMotion (3,500 staff was then read on peprofessional.com and used), Sintetica 2018 revenue, St Hubert EUR 120-129M revenue and 2017 EUR 625M price, Convera USD 910M purchase price, Zopper FY23 revenue.
+
+Signals read (news pages) for: CentroMotion, Kyowa, Janus Henderson, Mangusta, Zopper, Convera, Fratelli Cosulich (undated items) and several WATCH records; not available (no news page or none opened) for Driftwood Hospitality, Frost & Sullivan, Rukavychka, Lacarguy, Eysa, Centros Unico, Huevos El Huevon, McLean, Anhui Zhengyu.
