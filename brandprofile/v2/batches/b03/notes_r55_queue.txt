@@ -1,0 +1,22 @@
+r55_queue (queue mode), 30 Nov 2026. Input in_q55.jsonl: 80 lines, all covered.
+No earlier output existed for this key; everything here is from this run. WebSearch: 0 used (limit 0). Never ran git.
+
+RESEARCHED
+MAIN (15): Turner & Townsend (A, transaction GBP 960m for 60%, CBRE 70%), Tristar Group (C), CH Media (A revenue), Gasverbund Mittelland (A, ranking revenue only), Universal Studios Japan (A, USD 2.3bn 2017 transaction), Universal Beijing Resort (A, state backing 70% Beijing Shouhuan), Vantive (A, USD 3.8bn Carlyle purchase), VELUX (A, EUR 2.96bn revenue 2024), VFS Global (A, USD 5bn valuation), Victaulic (C), VIPKid (A, ~USD 700m equity, last round Apr 2018), Vias Y Construcciones (A, ranking revenue; ACS subsidiary), Lindenhofgruppe (A, ranking revenue), Riva Group (C; input was its Spanish plant company Siderurgica Sevillana), Keytel (A, ranking revenue).
+MARKED for the user: VELUX (parent VKR Group is on the master) and Keytel (parent Grupo Hotusa is on the master) are kept and marked under the standing rule for subsidiaries whose parent is on the master. Vantive's owner Carlyle is a Red Bull Racing partner (kept, noted in category_conflict).
+WATCH (17): Tristone Flowtech, Triputra Group, Triveni Group, Troyka Holdings, Twyford, UGL (CIMIC sub; one indicator only), Uniteam Marine, World Steel Trade, Bollo Natural Fruit, Urbaser Sumeet, Vandermarliere Cigar Family (tobacco), Quiron Prevencion, Vapotherm, Vaco by Highspring, VIE at home, Vimtra Ventures, United Group (Turkey).
+
+LEFT OUT (DUPS 48)
+- master / delivered / F1 partner: Turkish Aerospace, TVH, udaan, Adamed, Bulgari Horlogerie, Lenovo Schweiz, Veeam, PreZero Spain, Würth Spain, Viant, TK Elevadores, Rhenus Alpina, Sanitas hospitals, TÜV NORD Korea, Finanzauto (= Tesya, delivered b03).
+- listed: UCB, Vallourec, Valterra Platinum, Urban Company, Diagnostyka, Highlight Communications.
+- national entity / division of a multinational: Ingram Micro (CH), Hitachi Energy Spain, JD Spain, Bechtle Schweiz, Chep España, Ericsson (CH), HP Servicios España, Saint-Gobain Placo Ibérica, Volvo Group España, two Veolia divisions, Wyeth Farma (Pfizer), Zara Diseño, Visteon Portuguesa, TW Capital Markets (Transwestern team).
+- closed / single asset: Trump Entertainment Resorts, Trump Taj Mahal, Tropicana Atlantic City (GLPI/Caesars property), Kernkraftwerk Leibstadt.
+- not a commercial prospect: UET Lahore alumni, uOttawa alumni, Uisce Éireann (State-funded water monopoly).
+- no identifiable company: trippetlabs, Uhane Team, up essência, Vaga Home Office 2.0, Verdelife Creations.
+
+NO PAGE (written to WATCH with the lead marked unverified): Triveni Group (empty site), World Steel Trade (domain for sale), Bollo (503 x2), Urbaser Sumeet (403), Quiron Prevencion (403 own site and quironsalud.com; no es.wikipedia article), United Group Turkey (503 x2), VIE at home (empty page).
+REFUSED SITES (403, not retried, no workaround): urbasersumeet.com, vapotherm.com, quironprevencion.com, quironsalud.com.
+DNS not resolvable in this session: investors.urbancompany.com, www.sidsevillana.es.
+
+LEADS NOT RESEARCHED (for a later run): Transwestern (check.py NEW), Grupo Tesya already delivered; Aegis Logistics' majority deal for Tristar (completion to confirm); KEDA/SUNDA as owners of Twyford.
+Signals checked (news page read) for: Turner & Townsend, Tristar, CH Media, Vantive, Lindenhofgruppe, Keytel; not for the others (news pages 404/503 or not reached).
