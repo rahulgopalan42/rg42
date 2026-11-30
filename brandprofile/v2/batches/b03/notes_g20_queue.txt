@@ -1,0 +1,34 @@
+g20_queue (batch 3, queue mode) - researcher notes, 30 Nov 2026
+INPUT: in_g20.jsonl, 80 lines (Colombia 15, Turkey 14, Brazil 14, Kenya 11, Nigeria 6, Argentina 5, Peru 4, Pakistan 3, Morocco 3, South Africa 2, Mexico 2, Chile 1).
+check.py run on every name with and without website, without legal suffix, and on English/brand forms and parents (Tramontina, Sucden, AT&T Mexico, Televisa, Grupo Bimbo, Gerdau, Huhtamaki, DyDo, Yücel Boru, Cerradinho, Limagrain, Mobilize, Amil, VISE, Argos, Ternium, Lindsay, Cencosud, ISS, Metaldom...).
+Listing checks: KAP BIST company list (755 titles, read in memory) for all Turkish names (none listed); B3 via InfoMoney quote pages and pt.wikipedia.
+WebSearch: 0 used. Nothing saved to disk except this run's scratch scripts (scratch_g20/).
+
+RESEARCHED
+MAIN (18): İlhan Demir Çelik, Yarış Kabin, Elif Plastik (Huhtamaki subsidiary), Çayırova Boru (Yücel Grup), Ankutsan, Kozlu Gıda, Della Gıda (DyDo DRINCO Turkey),
+  SAR Elektronik, Nitro Química (audited 2025 statements: revenue BRL 2.32bn, profit BRL 211.7m - matches the Exame row), Vicunha Têxtil, Camda (cooperative),
+  Diaco, Impresistem, Brinsa, Cóndor Specialty Coffee, C.I. Milpa, C.I. Metales Preciosos de Colombia, izzi (Route C; Televisa subsidiary).
+  Low confidence: Kozlu (name match to İSO 500 entry assumed), Della (site refused), SAR (Fortune page refused), Vicunha (site shows only a title), Diaco (owner unknown),
+  Impresistem, Cóndor and Metales Preciosos (Supersociedades row only; owners unknown).
+  Flags: Çayırova Boru is a sister of Yücel Boru (already delivered b03); Elif may have no marketing autonomy from Huhtamaki; Milpa is a coal/coke producer;
+  Metales Preciosos is a gold/metals trader (AML check advised).
+WATCH (13): Okyanus Enerji, Ahmet Ak Gıda, Sadık Otomotiv Akaryakıt, Femaş Metal, ESHO, ISS (South Africa, ISG subsidiary), JOB (Argentina), Liderman,
+  Madina Group of Industries, Medicall Talento Humano, Maroc Force Emploi, Medicam Group, MAKINA.
+
+LEFT OUT (DUPS, 49)
+- in master / delivered / via parent: Tramontina Internacional, Tramontina Cutelaria, Sucden Colombia, Elba Basınçlı Döküm, FNSS, Neomille (Cerradinho), Concretos Argos, Vigilancia y Seguridad (= VISE), LG Semillas (Limagrain).
+- F1 partner: Lenovo Colombia, SAP Colombia, Iusacell (AT&T Mexico), LinkedIn Kenya, Banco RCI Brasil (Mobilize).
+- listed: Ferbasa (FESA3/4), Jalles Machado (JALL3), Metalfrio (FRIO3).
+- not a separate company: ISS Chile, Banco Toyota, Stellantis Financiamento, Itaú Corretora, Ternium del Atlántico, Bimbo de Colombia, Jumbo Retail Argentina (Cencosud), Lindsay Africa, Loctite Latam, JMC Perú.
+- not a commercial prospect (at this scale): 22 Clay rows from Kenya, Nigeria, Peru, Argentina, Colombia, Pakistan, Morocco with 0-41 staff (USD 1-10bn brackets are artefacts), plus Marina Bay Distribution (single project).
+
+NO PAGE (written to WATCH with the lead's figure)
+- Fortune 500 Türkiye (fortuneturkey.com) answered 403 to the declared agent: treated as refused, not retried. Affects Okyanus Enerji, Ahmet Ak Gıda, Sadık Otomotiv (no own site confirmed) and SAR (figure unconfirmed).
+- Femaş Metal (femas.com.tr is Femaş Elektrik Motor, under rebuild), ESHO (esho.com.br does not resolve), Liderman (title only), Medicam (406 mod_security), MAKINA (no site).
+
+REFUSED SITES (not worked around): fortuneturkey.com (403), dydodrinco.com.tr (403), izzi.mx (ShieldSquare bot challenge), bancostellantis.com.br (403), jalles.com (403 restricted access),
+  statusinvest.com.br (403), investing.com (403), medicamgroup.com (406).
+Other: Exame Melhores e Maiores page is script-rendered (figures kept from the input); İSO 500 PDF tables did not extract as text.
+
+GAPS: owners not confirmed for İlhan, Ankutsan, SAR, Vicunha, Diaco, Impresistem, Brinsa, Cóndor, Metales Preciosos; few dated signals since Dec 2024 on these sites
+(most newsrooms stop in 2023-2024). izzi's own revenue is not split from Televisa's on the page opened.
