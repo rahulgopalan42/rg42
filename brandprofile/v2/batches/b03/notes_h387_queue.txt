@@ -1,0 +1,39 @@
+NOTES h387_queue (queue researcher, 30 Nov 2026). INPUT in_h387.jsonl: 80 lines, all handled.
+
+COUNTS: MAIN 18 | WATCH 46 | DUPS 16 | total 80.
+check.py run on every name with website where known, and again on names without legal suffix, short forms, English forms,
+trading/former names and parents. WebSearch used: 6 of 6 (Uzbektelecom, Shandong Xinhai, Mitime, Aqarmap, Geneva Swiss Bank, Luxion).
+Pages fetched with WebFetch or curl's default agent only; no user-agent change anywhere.
+
+MAIN (route, basis):
+- HITOWA (A, revenue JPY 73.1bn FY to Sep 2025, 8,794 staff, hitowa.com profile). PE owner MBK Partners (ALREADY DELIVERED) per lead only.
+- Toys R Us Asia (A, revenue ~USD 375m China+SEA FY to Jan 2017 - old; USD 760m sale 2018). Japan unit in civil rehabilitation Oct 2026.
+- Ukreximbank (A, 100% state backing; UAH 5.9bn pre-tax profit 2024; Wikipedia only). Wartime, low fit.
+- Mitime Group (A backing, low confidence): Geely subsidiary that built/owns Ningbo International Circuit (Wikipedia). Own site 503. High ecosystem fit.
+- Antioqueña de Porcinos (B): COP 449bn revenue 2024, net COP 19.5bn (Supersociedades 1000 table). COP not in rate table: lead's USD 110m used.
+- Route C: Taiyo Kogyo (1,046 staff, 11 overseas group cos; NOT Taiyo Holdings), Ostfriesische Tee Gesellschaft (800 staff, 8bn tea bags;
+  Meßmer campaign Oct 2026), Ramcar Group / Motolite (800k batteries/month plant, exports 13+ countries), LeadVenture (1,300 staff, 40,000 dealers;
+  TA portfolio), UNIX Autó (170 branches, 3,000+ staff, HU/RO/SK; Romanian entity EUR 97.7m directory figure), Phil Long Dealerships (~17 dealerships,
+  Denver Broncos partnership), Wholesale Electric Supply (995 staff, 89 locations, from EW Top 100 file), Sohnen Enterprises (1,200 staff, ~1m sq ft;
+  Clay revenue bracket unverified), Shandong Xinhai Technology (rankings only; low), National Gas Transmission (1,600+ staff, 5,000-mile grid),
+  PrimeFlight Aviation Services (17,950 staff, 235 airports), US Fertility (200+ physicians, Ovation lab network; low), Banque Atlantique / ABI
+  (8 countries, 150+ branches; BCP group; 2010 data; low).
+
+WATCH worth a second look: FirstFruits (OTPP stake > CAD 250M, no revenue found); Sherriff Electrical (AUD 185.8m ATO, Route B band, no support);
+Tatoli (EUR 73.6m EMTA, Route B band); Kaken Techno (JPY 11.8bn, B band); Italimentos (USD 83.5m, 803 staff, B band); Nurcan (exports USD 89.8m, B band);
+World Energy (SAF producer, no figure); Brigade Electronics (Kent rank 47, site refused); Shantha Biotechnics (Sanofi unit, Clay bracket only).
+
+LEFT OUT (DUPS): already delivered: Captain D's, Manila North Tollways (= NLEX Corporation), Placard (Santa Casa), OCIC (Canadia Group);
+IN MASTER under another name: Luxion Group (= former Utilita Group Ltd; Utilita Energy on master); listed: Public Bank Berhad, Olympus, Uzbektelecom
+(RSE Toshkent), IIJmio (IIJ brand), Höegh Autoliners Shipping (Höegh Autoliners ASA), ClearSale (now an Experian company); not a separate company:
+BSH Home Appliances (Belgian BSH entity, BSH IN MASTER), Grupo Catalana Occidente Tecnologia y Servicios AIE, Makedonia TV (Antenna Group channel),
+Budget Rent a Car (Egeria; Avis Budget brand licensee); merged away: Geneva Swiss Bank (into One Swiss Bank, 2021).
+
+NO PAGE (WATCH with lead data only): Shenzhen MTC (site 503 / no connect), Easy Buy (Wikipedia list only), Parentinc / theAsianparent (403, refused),
+Aqarmap (aqarmap.com.eg 403, refused; search summary only), Dorval Asset Management (site 503), Guangdong Nanxingtianhongguorenzhipin (no site),
+Candid Intelligence (domain for sale; identity unresolved), Arc Education (BDC borrower identity unresolved), Wizcom (FIMI holding vs bankrupt
+Wizcom Technologies unresolved), Nova Econômico (ABRAS PDF text layer lacked the name).
+REFUSED SITES (403, not retried): aqarmap.com.eg, community.theasianparent.com, brigade-electronics.com.
+Did not connect / 503: mitime.com, szmtc.com.cn, dorval-am.com, luxiongroup.com, ramcar.com.ph, gsbank.ch, nurcan.com.tr, sherriffelectrical.com.au,
+italimentos.com, wizcom.co.il, cerdosantioquia.com; doga-kobo.com not resolvable (used dogakobo.com).
+Signals pages read for: Taiyo Kogyo, OTG, LeadVenture, National Gas, US Fertility, Toys R Us Asia, Ukreximbank, Doga Kobo; others "signals_checked": "no".

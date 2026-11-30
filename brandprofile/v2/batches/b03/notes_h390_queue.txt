@@ -1,0 +1,44 @@
+h390_queue - queue researcher, 30 Nov 2026. INPUT in_h390.jsonl: 80 lines, all accounted for.
+Result: MAIN 11, WATCH 39, DUPS 30 (80). check.py run on every name with and without website, without legal suffix, and on
+trading / English / parent names (Smoore, Tenneco, Kpler, Savills, Fairfax, Prima Assicurazioni, Gruppo San Donato, Araz, etc.).
+
+RESEARCHED - MAIN (11): Stavian (Vietnam, Route C: 5,000+ staff, Fortune SEA 500 #219), Meadow Foods (Route A, GBP 429m revenue but from
+a 2021 article; owner likely Fairfax via Brit - to confirm), Tersan Tersanecilik (Route B, USD 88M exports + order book), FLEXOSPRING
+(Route B, COP 448.8bn revenue with profit; thin, no company page), Umarex (Route C; weapons category - compliance flag), Lomond Group
+(Route C), Permaconn (Route C, company claims only), Pohanka Automotive Group (Route A, USD 1.83bn revenue, Automotive News 2024),
+Oncourse Home Solutions (Route C, Genstar page only), VeloBank (Route A, PLN 1.77bn NII, PLN 523.5m net profit 2025, Cerberus),
+Veyseloglu Group (Route C via Araz: 12,622 staff, 345 stores; Baku GP fit).
+RESEARCHED - WATCH (39): Charlestowne Hotels, Dreamcatcher Company, Artus, Credipro, CROSSHILL OY, Hanssen (USD 122M, no support),
+AUTOCOM (USD 76M), Guangdong Shunchengtaoci, Hokkaido Television Broadcasting, Grupo GSH, 3T Biosciences, Mid America Pet Food, Nowsta,
+Clubbi, Avacare Health, Captura, Foundation EGI, C-mo, Digiforce, Beatpacking Company, AVANTEAM, BioIVT, Charleys Cheesesteaks, INTEROC
+(USD 83M), Palmers (insolvent 2025, now Change of Scandinavia), Smithers, Takenaka Seisakusho, el Nuevo Mundo, Arch Global Precision,
+Student Consultancy Forum and Technology Shout (Clay 1B-10B brackets are data errors: 7 and 3 staff), MJ Holding (USD 80.6M),
+Agrifeed (USD 126.6M, no support), FMC Dockyard, Bugler Group, Loadlink (Roper unit), Rapid Box, Arcademonk, DOT2DOT.
+
+LEFT OUT - DUPS (30):
+ listed: Indosat Ooredoo Hutchison (IDX ISAT), Max's Restaurant (PSE MAXS), Iar (BVB IARV), Rainbow Tours (GPW), Optotech (TWSE 2340).
+ merged / closed: Enerplus (Chord Energy 2024), Simbec-Orion (combined with Caidya - Caidya is a lead for a later run), International
+   Language Academy of Canada (bankrupt), Robinsons & Co (stores closed; online brand of Canningvale).
+ not a separate company: Navi Mumbai International Airport and North Queensland Export Terminal (single assets of the Adani group),
+   Dow-Key Microwave (Dover brand), Shenzhen Maikeweier (Smoore, HKEX), Bath Bus Company (FirstGroup), DRC Savills IM (Savills),
+   Systems Protection (Tenneco unit; Tenneco F1 PARTNER), MarineTraffic (Kpler, IN MASTER), Odfjell Terminals (Odfjell SE), Toyota Finance
+   (NZ captive), Vertex Aerospace (V2X), Holland Jachtbouw (VMG Yachtbuilders), Poonawalla Group (Serum IN MASTER), Takasbank (Borsa
+   Istanbul group, delivered), Rosemount Tank Radar AB (Emerson), C&A België (C&A on master).
+ already delivered: Cadent (Cadent Gas), Hollys F&B (Hollys), Prima Seguros (Prima Assicurazioni).
+ not a commercial prospect: Assai Investments Oy, GK Investment (holding vehicles).
+
+NO PAGE (lead kept, marked unverified, in WATCH): el Nuevo Mundo (elnuevomundo.com.mx did not resolve), Smithers (smithers.com 403),
+ Rapid Box (503), Guangdong Shunchengtaoci (no site found), MJ Holding, Takenaka Seisakusho (site rate-limited / takenaka-s.co.jp did not
+ resolve), Hokkaido Television Broadcasting (htb.co.jp safety check rate-limited).
+Refused (403 / 429, final): grupogsh.com, oncourse.com, nqxt.com.au, pohanka.com, virginiabusiness.com, bugler.co.uk, smithers.com,
+ scflive.com, marinetraffic.com, veyseloglu.az (429 twice). Hosts that did not resolve: www.nmiairport.co.in, www.palmers-shop.com,
+ www.takenaka-s.co.jp, www.dot2dot.eu, www.optotech.com.tw (EAI_AGAIN). Safety check rate-limited: htb.co.jp, takenaka-mfg.co.jp,
+ cerberus.com (velobank.pl worked on the second try).
+One search-engine URL (google.com/search) was fetched by mistake for el Nuevo Mundo; it returned nothing and nothing from it was used.
+
+WebSearch used: 6 of 6 (Meadow Foods, VeloBank, Pohanka, Smithers, Palmers, Veyseloglu). Facts seen only in search summaries were
+not used as figures (Smithers headcount, Palmers revenue, Veyseloglu USD 8bn ZoomInfo, VeloBank EBRD/IFC stakes are marked as such).
+Signals (news page) read for 5 of 11 MAIN records (Stavian, Tersan, Umarex, Lomond, VeloBank); Meadow Foods and Oncourse carry only an
+ownership event from other pages. Meadow Foods, FLEXOSPRING, Permaconn, Pohanka, Oncourse and Veyseloglu are marked signals_checked "no".
+Open questions: Meadow Foods' current owner (Fairfax sale process; PSC c/o Brit Services) and current revenue; Umarex weapons category;
+Lomond's 1,900-employee figure is from the LDC site-map lead (the case-study page opened says about 1,000 in Dec 2021).

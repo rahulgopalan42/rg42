@@ -1,0 +1,27 @@
+h391_queue (queue mode), 30 Nov 2026. INPUT in_h391.jsonl: 80 lines, all handled except one (Archduke).
+Counts: MAIN 16, WATCH 42, DUPS 21, not researched 1.
+
+MAIN (route): Ascot Lloyd (A, EBITDA est. GBP 30m+ and ~GBP 10bn funds under influence, 2022 Unquote), Dr.Jart+ (A, USD 500m revenue 2019, Wikipedia; Estee Lauder subsidiary),
+Dreyfus Söhne & Cie Banquiers (A, CHF 23.9bn client assets 2025), Rystad Energy (C; turnover NOK 1.33bn from ranking list), Astilleros Gondan (B, EUR 115.5m from ranking; weak support, low conf),
+Roojai Insurance (C; USD 60m Series C Nov 2025, SEA Games sponsor, 500+ staff), Glenview Capital (A, AUM USD 7.7bn 2019 - old), FORTOX (B, COP 448bn, profitable), ETAP (A, TND 1.65bn revenue 2018 - old; TND converted at 0.32, not on the brief's rate list),
+Open Grid Europe (A, EUR 1.22bn revenue 2021), Together Financial Services (A, FY26 underlying PBT GBP 223m - profit, EBITDA not stated), Viking Yachts (C, plant and group scale; revenue only a database estimate),
+Grupo Águilas (B, USD 490m enterprise value; 51% held by listed Ollamani - user decision whether a listed-parent controlled entity counts), Osmose Utilities Services (C, 7,000+ staff, 7 countries),
+RDC Concrete (C, 140 plants; parent Infra.Market ALREADY DELIVERED b03 - kept and marked), Axxela (C, named enterprise customers and pipeline network).
+
+DUPS: Turkuaz Polyester (delivered b03), Pfeifer Holz (= Pfeifer Group, delivered b03), Pueblo Bonito (master), C&A Buying (master C&A), Peter Warren (ASX), Mayora Indah (IDX), NS1 (part of IBM, F1 partner),
+Virgin Media Bristol (Virgin Media O2 delivered b01), Suzhou Shengdiya (Hengrui subsidiary, listed parent; found by WebSearch), Aerospace Growth Partnership (not a commercial prospect),
+Frontier Works Organization (Pakistan Army command), Integratel Perú (listed BVL), Guangdong Wanhe Group (holding of listed Vanward), Autopistas del Café (single-project concession), Tuhoe Te Uru Taumatua (iwi governance entity),
+Vietnam Development Bank (state policy bank), TD Cowen (part of TD), BIOVECTRA (now Agilent), internetstores (insolvent 2023, dissolved 2024), Opet Fuchs (taken over by FUCHS 2026), Dreamville Records (UMG imprint).
+
+Not researched: Archduke - the lead is only a borrower name in an SEC direct-lending schedule (msdl-20260930); no operating company identified and the filing was not reopened.
+
+No page (WATCH with lead data, unverified): Tan A Dai Thanh (tanadaithanh.vn 403), Burhill Group (site did not resolve), Pilbara Resource Group (ATO figure only; business not confirmed), Lone Wolf (lwolf.com 403),
+Potamkin Automotive Group (site rendered nothing), Tectra Sénégal (site did not resolve), Springfield Healthcare Group, Cluvi, CarePal, Ashdale Care, Vinagro, Cheba Hut (chebahut.com 403).
+
+Refused / unreachable sites (not worked around): krafton.com 403, drjart.com 403, dreyfusbank.ch (Vercel bot check), rystadenergy.com 403, lwolf.com 403, chebahut.com 403, tanadaithanh.vn 403, hoteldo.com 403, baike.baidu.com 403, qcc.com 405,
+unquote.com 429 on a second read; dreamotion.co.kr, elydia.sn, etap.com.tn, vdb.gov.vn, burhillgroup.co.uk, rdcconcrete.com did not resolve. Wikipedia returned 429 for some pages mid-run.
+Pages read with WebFetch or curl's default agent only.
+
+WebSearch used 4 of 6 (Shengdiya/Hengrui ownership; Viking Yachts size; Grupo Águilas deal; RDC Concrete revenue). Figures seen only in search summaries are marked kind "estimated", source "search snippet of <url>" (Viking revenue, RDC revenue).
+signals_checked = "yes" only for Mega Channel (WATCH), Roojai, Grupo Águilas, Osmose, Axxela; for the other MAIN records the news page could not be read (JavaScript-only or refused): signals_checked "no".
+Watch items with Route B-band figures but no stated support: Ardealul (EUR 97.2m; listing status on BVB not checked), Pilbara Resource Group (AUD 184.9m total income), Sanko Toyama (JPY 11.6bn), EDPACIF (USD 82.8m, 950 staff), ASTARTE-NAFTA (EUR 72.6m, below band).
