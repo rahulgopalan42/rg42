@@ -1,0 +1,29 @@
+clay_i17 (Clay discovery, MODE clay deeper paging, run 30 Nov 2026)
+Industries: Aviation and Aerospace Component Manufacturing; Defense and Space Manufacturing; Semiconductor Manufacturing; Computers and Electronics Manufacturing.
+Base filter on every query: company_type in ("Privately Held","Partnership","Self Owned"). Page caps (industry line): P1=2, P2=2, P3=1.
+Search only: no enrichment, no render. No WebSearch used. 20 Clay pages read.
+
+Aviation and Aerospace Component Manufacturing
+- 1B-10B,10B-100B,100B-1T: 2 pages, 40 rows; hasMore still TRUE at cap (unfinished).
+- 500M-1B: 2 pages, 40 rows; hasMore still TRUE at cap (unfinished).
+- 200M-500M: 1 page, 20 rows; hasMore still TRUE at cap (unfinished).
+Defense and Space Manufacturing
+- 1B+: 2 pages, 40 rows; hasMore TRUE (unfinished).
+- 500M-1B: 2 pages, 40 rows; hasMore TRUE (unfinished).
+- 200M-500M: 1 page, 20 rows; hasMore TRUE (unfinished).
+Semiconductor Manufacturing
+- 1B+: 2 pages, 40 rows; hasMore TRUE (unfinished).
+- 500M-1B: 2 pages, 22 rows; hasMore FALSE (complete: only 22 results).
+- 200M-500M: 1 page, 20 rows; hasMore TRUE (unfinished).
+Computers and Electronics Manufacturing
+- 1B+: 2 pages, 40 rows; hasMore TRUE (unfinished).
+- 500M-1B: 2 pages, 40 rows; hasMore TRUE (unfinished).
+- 200M-500M: 1 page, 20 rows; hasMore TRUE (unfinished).
+
+Total rows saved: 382. Industries not reached: none (all four covered to the page caps).
+disc_check.py: NEW 238, ALREADY DELIVERED 63, IN MASTER 44, POSSIBLE 25, LISTED 9, F1 PARTNER 3.
+
+Observations (for the researchers, not facts beyond the Clay rows):
+- Clay's "Privately Held" type is unreliable: many rows are listed companies or their units (ams OSRAM, HENSOLDT, Bang & Olufsen, u-blox, Mirgor, KTC, Doncasters per its own text, THEON, Indra, Airbus), national sales units of multinationals (Samsung Brasil/Espana, LG ME&A, Garmin Nordic, Miele Nederland, Uniview country pages), LinkedIn showcase pages and junk pages ("Hi" descriptions: NYS DOCCS, Lufter, Dohme). Revenue brackets on small pages are also unreliable. All saved as instructed; filtering is downstream.
+- Copied values only. Where Clay gave a website but no domain (Hanwha Aerospace, HONOR, Beaufort, BAE SAI Careers) the website is noted in desc and domain left blank.
+- A transcription slip on the first save of page 2 (Aviation 1B+) was corrected: the file was cut back to the 20 page-1 rows and page 2 re-saved in full; no duplicate rows remain from it.

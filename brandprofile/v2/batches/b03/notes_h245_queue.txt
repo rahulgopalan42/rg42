@@ -1,0 +1,44 @@
+h245_queue - queue researcher, 30 Nov 2026. INPUT in_h245.jsonl: 79 lines, all worked.
+check.py run on every name with and without website and on variants (legal suffix removed, English / short forms, parents):
+all NEW except Altur (POSSIBLE Alturki Holding: different company) and Albert Health (POSSIBLE Albert: different company).
+Parent / brand checks that mattered: Beretta Holding ALREADY DELIVERED (Holland & Holland is its subsidiary, kept on WATCH);
+Metinvest ALREADY DELIVERED (Azovstal = its destroyed plant, DUPS); Goldrush Group ALREADY DELIVERED (Gbets = its betting brand, DUPS);
+Nestle F1 PARTNER (KitKat) -> Chocolates Garoto kept with established category conflict; Avril ALREADY DELIVERED (17% foreign holder
+of Özlem Tarım may be Avril/Sanders - not confirmed, Özlem kept).
+
+RESULT: MAIN 18 / WATCH 50 (49 input lines + H5 Data Centers, the operating company behind the Hyscale JV) / DUPS 12.
+MAIN (route): Stark Tech (A sponsorship: Sabres NHL away patch, >USD 2M/yr, 5 yrs from 2026-27), Cell Signaling Technology (C),
+SK pharmteco (A parent backing), AlphaStruxure (A parent backing, conf low), bluu unit (C), Cultura (C), Applitools (B transaction,
+conf low), Epipoli (C, conf low), TRECX S.A. (B revenue + profit, Supercias official data), Hidden Level (A funding: Series B 35 +
+Series C 65 = USD 100M, two rounds from one article), Özlem Tarım Ürünleri (B revenue + EBITDA), STS-Isonor (B revenue + growth/profit,
+data.brreg.no - kept under the open question to the user), Aiya (C), Tirme (A EBITDA EUR 54.9M), Head Energy (C), Chocolates Garoto
+(A revenue BRL 2.5bn, 2016 figure flagged old, conf low), Privatmolkerei Bauer (C), Fischer Tire Tech (C).
+DUPS: Bureau van Dijk (absorbed into Moody's), Permatex (ITW product brand), CyanConnode (listed LSE CYAN), Hyscale (JV vehicle),
+Acromas (liquidated 2017), Bending Spoons US (parent listed Nasdaq BSP Jul 2026), Arkane Studios (Microsoft studio), Azovstal
+(Metinvest plant, destroyed), Aprovia (broken up 2007), Gbets (Goldrush brand), CESAR (not a commercial prospect: non-profit
+institute), Arçelik-LG Klima (manufacturing JV of two listed groups).
+
+Notable WATCH calls (figure or indicator present but route not met): H5 Data Centers (32 DCs / 4M sq ft, no revenue or owner -
+strong follow-up candidate); Bolla Oil (160+ stores, no revenue page); Qianna Hotel Group (297 hotels, owner/listing unknown, both
+indicators from one ranking); Shanghai Jielong Group (RMB 875M revenue, relation to listed Jielong company unchecked); Alcorn
+Construction (USD 104M, no support); Wycor (own site EUR 81M vs lead EUR 124.3M); Kevili (EUR 112M tax data, no page);
+Camicado (123 stores, one indicator); Friendly's (105 restaurants); ADCS Clinics (150+ clinics); Caja Morelia Valladolid
+(90 branches + shared Liga MX shirt deal); Team Cherry (4 staff; copies x price would be our own estimate, not used);
+Dscout / LeydenJar (Failory totals, unverified); Novelsat / CAT Technologies (ZoomInfo / Clay figures, unverified).
+
+NO PAGE (written to WATCH with what the lead gave, per brief_b04): Halal Products Development Company (pif.gov.sa refused 403;
+hpdc.sa empty), Khetan Group (domain parked), A&C systems (Hoegaarden; acsystems.be is another firm; trendstop 403),
+Kevili (kevili.ee 403), Celavi (logo only on L Catterton), A-Lian Bus (no article), LeydenJar (domain does not resolve).
+
+Sites refused or unavailable (not worked around): pif.gov.sa 403, cultura.com 403, cspdailynews.com 403, csnews.com 403,
+kevili.ee 403, trendstop.levif.be 403, hollandandholland.com 429. Not resolving in this session: trecx.com, leydenjar.com,
+qiannahotels.com, aiya-japan.com, cap-ingelec.fr. Rate-limited safety checks: novelsat.com (later opened), chaitin.cn (not opened).
+503: bolla.com (twice), acona.com, hyscale.com, fischer-tiretech.de. Golub BDC SEC filing too large to open (ADCS lead).
+The Supercias ranking xlsx (official regulator open data) was read in memory with curl's default agent, not saved.
+PDFs (Grant Thornton Sussex, Choiseul, AFG member list) were read from WebFetch's saved copies with pdftotext.
+
+WebSearch used: 3 of 6 (Stark Tech sponsorship, Applitools deal value, Bolla Oil store count; Bolla's search-snippet figures
+were NOT used - only the cstoredive page opened).
+Corrections made in the records: none of Applitools' deal value is treated as equity funding; Chaitin marked 'acquired by Alibaba
+Cloud' per Qiming only (unverified).
+Not researched beyond one page: Celavi, Khetan Group, A-Lian Bus, Alternative Patrimoniale, Cymax, Omnipack (no figures anywhere).
