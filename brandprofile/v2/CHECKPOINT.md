@@ -16,7 +16,21 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 04:50 UTC (newest).** Nothing sent since 04:34. OWNER CHECK COMPLETE (o01-o08, 284 ranking-only rows,
+**STATE AT 30 Nov 2026 05:00 UTC (newest).** SENT at 04:57 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+12,774 qualified (High 10, Medium 811, Watchlist 8,187, Low 3,766; Tier 1 189, Tier 2 681, Tier 3 2,683, Tier 4 5,163, Tier 5
+1,742, no tier 2,316) and 3,063 on Verification Required; list page version 13. SENT at 04:59: the coverage workbook (counts
+12,813 qualified, 3,084 to verify, register 113,562, not yet researched 83,889, sources 1,756, miss 41%). The build carries the
+reviews d22 (`dec_master_12.jsonl`) and d23 (`dec_within_12.jsonl`), the whole owner check (o01-o08) and second pass (p01-p04:
+11 of 153 confirmed; finished, do not extend), and the older backlog r46-r67 (all back). Next reviewer names: d24 ->
+dec_master_13.jsonl, d25 -> within_13 / dec_within_13.jsonl (copy d22 / d23). Taken off since 04:30: Suntory Global Spirits
+(owns Jim Beam, a Cadillac F1 team partner; its parent Suntory Holdings was delivered in batch 1: the user was told). RUNNING at
+05:00 (twenty): g18-g20, g22-g24, h181-h194. Pending: h195-h204 (queued 04:59 with `qh.py 193 12 --tier1`), clay_i13-i23 (21
+keys); next free numbers h205, w60, o09, p05. 65,506 names with a sourced lead below the standard thresholds are still unqueued.
+Still to do: void Shenzhen Huafuyang's ranking figure; a z07 fact check of the CHECK / RE-CHECK flags logged since z06 and of
+`hold_extra.txt` (AlphaTauri, Yanwen Logistics and the Russian-link names); questions for the user (embedded page data, the
+quarantined files, over-the-counter companies, sports leagues, pension plans, parents of listed companies). Check-in 05:10 UTC.
+
+**STATE AT 30 Nov 2026 04:50 UTC.** Nothing sent since 04:34. OWNER CHECK COMPLETE (o01-o08, 284 ranking-only rows,
 counted from the ver_o files): owner confirmed 123 (independent 86; subsidiary of a listed group 15, kept and marked; subsidiary
 of a private group 19; state-owned 3), not a separate company 7, closed 1, listed 0, owner not found 153. SECOND PASS with a
 search per company (`tools/ownq2.py`, p01-p04 -> `ver_pNN.jsonl`): p01 confirmed 1 of 39; the owners sit on registries that

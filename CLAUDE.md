@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 04:30 UTC, 12,309 qualified and 2,801 to verify; coverage workbook 04:33 (says 12,346).
+  Latest interim files: 30 Nov 04:56 UTC, 12,774 qualified and 3,063 to verify; coverage workbook 04:58 (says 12,813).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -137,7 +137,9 @@ Standing points from it:
   A record whose only sources are ranking pages shared by 15 or more records is a lead, not a list row (`build._discovery_only`:
   about 2,080 "read off a ranking only"); the 284 ranking-only rows that ARE on the list (their page is shared by fewer) are
   getting an owner check (`tools/ownq.py`, `tools/owner_prompt.txt`, `ver_oNN.jsonl`), because a researcher found three of six
-  such Chinese companies to be plants of listed groups.
+  such Chinese companies to be plants of listed groups. Result (30 Nov): of the 284, owner confirmed 123, not a separate company 7,
+  closed 1, not found 153; a second pass with a search per company (`tools/ownq2.py`, `ver_pNN.jsonl`) confirmed only 11 of the
+  153, because the owners sit on registries that refuse automated requests: do not spend more on them; they stay marked.
   Build rules since 20:10: a company the verification look found listed, or far below the database figure, comes off.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
