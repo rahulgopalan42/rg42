@@ -68,7 +68,8 @@ for k, p in wctx.items():
     else: unsure.append(('within', p[1], p[4], p[3] + ' / ' + p[6], why))
 groups = defaultdict(list)
 for x in list(par): groups[find(x)].append(x)
-rank = lambda n: info.get(n) or (9 if where.get(n) == 'older sheet' else 8, 0, 0, 0, disp.get(n, n))
+_r0 = lambda n: info.get(n) or (9 if where.get(n) == 'older sheet' else 8, 0, 0, 0, disp.get(n, n))
+rank = lambda n: (1 if where.get(n) == 'older sheet' else 0,) + tuple(_r0(n))   # a researched row is always kept over an older-sheet row: the lead file holds research rows only (fixed 30 Nov 2026)
 for g in groups.values():
     if len(g) < 2: continue
     g.sort(key=rank); keep = g[0]

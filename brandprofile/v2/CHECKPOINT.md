@@ -16,7 +16,29 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 06:32 UTC (newest).** SENT at 06:26 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 07:30 UTC (newest).** SENT at 07:24 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+15,466 qualified (High 11, Medium 884, Watchlist 9,424, Low 5,147; Tier 1 203, Tier 2 730, Tier 3 2,962, Tier 4 5,561, Tier 5
+2,637, no tier 3,373) and 6,204 on Verification Required (vcons OK; .xls 967,226 cells, 0 differ); list page version 16; SENT
+at 07:27 the coverage workbook (qualified 15,562, verification 6,332, register 110,547, not yet researched 73,276).
+Against the 06:24 file: 1,190 new on the ranked tabs (7 up from its verification list, Vanti among them); 47 no longer ranked
+(none to Verification Required: duplicates found by d28/d29, z08 removals and holds).
+BEFORE THE BUILD: d28/d29 applied (253 + 293 pairs); z08 applied (manual_dups out: YUANBAO TECH, Budapest Stock Exchange,
+Saudi German Health, Paras Healthcare, Dewan Group, Sanming Steel, Shockwave Medical, Aeroporto di Bologna, Transmec Ro,
+Triodos Bank, Behr AG; `ver_z08.jsonl` 23 patches; hold_extra cleared STAR7, Macquarie AirFinance, Grupo Rey, Berau Coal and
+added Uzbekneftegaz, AFP Cuprum, Cementos Melón, Quimpac, Creative Sensor, CanSemi, Versatile, CWGS Group, Ddangyo, Moia, L&T
+Cloudfiniti, AGR Petroleum Services); two build fixes (CLAUDE.md "Two build mistakes"); search-summary figures re-marked in
+h227, h247, h298 (`tools/snip.py` is run on every file as it is logged).
+RUNNING (20): h293, h294, h300-h317 queue files. PENDING: h318-h336, clay_i22, clay_i23. Unqueued sourced leads 52,610
+(`qh.py 337 <n> --tier1`). Clay searches i13-i21 are back.
+OPEN for the next fact check (z09, not written): the names in `hold_extra.txt`; Dynacom (sanctions), Amplitude Surgical
+(delisting), Panda Alüminyum and Deves and Artefact (listing), FabHotels and Inox Clean Energy and Curefoods (IPO filed),
+Cpl (owner), Jinling, TRANSEL / Transelca, LEAD Group, C Spire, Danube Home / Danube Group, Mainland Civil / Mainland Group.
+USER questions added since 06:32: Golden State Warriors (a sports team), Willowton (kept on WATCH for a price-collusion
+settlement), Purefert Balkans (PhosAgro-linked group), subsidiaries of F1 partners (Brau Union, Heineken México, ARC
+Resources, The Browser Company).
+Next check-in 07:28 UTC fires about now (send_later); re-arm after it.
+
+**STATE AT 30 Nov 2026 06:32 UTC.** SENT at 06:26 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 14,323 qualified (High 11, Medium 863, Watchlist 9,017, Low 4,432; Tier 1 197, Tier 2 709, Tier 3 2,835, Tier 4 5,325, Tier 5
 2,317, no tier 2,940) and 4,665 on Verification Required (vcons OK; .xls 867,776 cells, 0 differ); list page version 15; SENT
 at 06:29 the coverage workbook (qualified 14,406, verification 4,734, register 109,449, not yet researched 75,721, sources 1,756,

@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 06:24 UTC, 14,323 qualified and 4,665 to verify (sent 06:26); coverage workbook 06:27 (says 14,406).
+  Latest interim files: 30 Nov 07:22 UTC, 15,466 qualified and 6,204 to verify (sent 07:24); coverage workbook 07:25 (says 15,562).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -195,4 +195,12 @@ Standing points from it:
   (then set `score.FEED_HOLD = False` and put the HELD rows back); whether class A stays. Do not loosen any of it yourself.
   Also: a figure a researcher saw only in a search-result summary is not read on a page: `tools/snip.py` lists such records after
   each wave; re-mark the figure `kind: estimated`, `source: 'search snippet of <url>'`.
+- Two build mistakes found on 30 Nov 2026, both fixed, both to watch for:
+  (1) a verification patch that carries a page-stated figure AND `void_fin` for the same metric loses the new figure too
+  (`build.apply_patch` adds, then voids): write the void on one line and the figure on a later line of the same ver file (see
+  Sofgen in `ver_z08.jsonl`), or leave `void_fin` out when the old figure is already marked unverified;
+  (2) `dedupe_apply.py` kept an older-sheet row over a researched row when the older row scored higher, which dropped the
+  company from the research-only file (five cases: Lalamove, POSCO E&C, Axiom Math, Ambience, Cypress Creek): a researched
+  row now always wins. The "master pairs" the reviewers decide include older-sheet names, so a SAME decision there does not
+  always mean the company is on the user's master: read `dedupe_decisions.jsonl` before telling the user a repeat was avoided.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.
