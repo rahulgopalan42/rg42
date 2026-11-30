@@ -1,0 +1,22 @@
+h434_queue NOTES (30 Nov 2026). INPUT in_h434.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (6): Volue (C: 750+ staff, 2,500+ customers in 40+ countries; TA joined Feb 2026; listing status to confirm), Kinderhook Industries (C: USD 11bn committed capital raised, 500+ deals; not AUM), SkyWater (A: acquired by IonQ for USD 1.8bn, approved Jul 2026; now a subsidiary of IonQ), Mandom Corporation (B: CVC-backed MBO tender JPY 125.6bn completed Feb 2026, delisted May 2026; revenue figure only FY2013), Moda Operandi (A: USD 345m total equity stated Jan 2020; old), Allied Pinnacle (C: largest Australian flour supplier, 3,000+ customers; Nisshin Seifun subsidiary; no revenue).
+WATCH (55): no route shown. Includes lead figures that could not be confirmed (Clay brackets for KBI Biopharma, Leeford, Jobs In Sports; directory turnover for Zonneplan; Trends Top for J. Cortès and De Watergroep), Route B-band revenues without support (Polymer Direct AUD 175m ATO; Forchem; Ingenio La Cabaña, which is loss-making) and small venture/portfolio companies.
+
+LEFT OUT (DUPS, 19)
+- already delivered / on master or part of a master/delivered company: King Street Capital (delivered b03), GLORIA COLOMBIA (Grupo Gloria in master), Trans Studio (CT Corp unit, master), Bancoestado Centro de Servicios (BancoEstado delivered), RiskLens (acquired by Safe Security).
+- not a separate company: SMART Modular (site redirects to Penguin Solutions), Moov Africa CAR and Moov Africa Gabon Telecom (Maroc Telecom, listed), Geffen Records (UMG label), Eurest Catalunya (Compass Group), Svitoch (Nestlé factory/brand; Nestlé is an F1 partner in confectionery), Psga (Securitas Australia; from search summary only).
+- merged away: Aerodome (domain redirects to Flock Safety).
+- single-project vehicle: Trans Adriatic Pipeline; Cedate Limited (one 40 MW solar SPV).
+- not a commercial prospect: Uganda Broadcasting Corporation, Bus Vannin.
+- closed: S-Fone (2012). Sanctions: Yangon Airways (OFAC SDN).
+
+MARKED (kept, parent on master): KBI Biopharma (JSR), Jamuna Television (Jamuna Group).
+
+NO PAGE (written to WATCH with lead marked unverified): Maeden Innovation, JIT Mart, Haahr Benzin, Hancock, Wilson Automotive, Balaena Maritime, DIEM-VII (QP), Warren Distribution (only search summaries; Pritzker Private Capital owner 2020 unconfirmed on a page), Give and Go Prepared Foods (site 503).
+
+SITES REFUSED (403, not retried by other means): bbosch.cl, vitaledge.com, grupogloria.com, surewerx.com, warrendistribution.com, 91mobiles.com, trendstop.levif.be, lubesngreases.com, businesswire.com. Avoided apax.com (on the access-audit list). Not resolving: gloria.com.co, risklens.com, butanoquintanar.com (used .es), estuaryoils.co.uk, balaenamaritime.com. 503: haahrbenzin.dk, wd-wpp.com, giveandgo.com, aoqiwei.com, extremehospitality.com, moov-africa.cf. moodiedavittreport.com: safety check rate-limited. SEC filings for Ares and Barings BDC exceeded the fetch size limit.
+
+WebSearch used: 6 of 6 (Mandom deal; Moda Operandi funding; Zonneplan; Warren Distribution; PSGA; J. Cortès). Figures seen only in search summaries are marked as such and are not counted.
+Points to check: Volue delisting from Oslo Børs; Mandom current net sales; SkyWater revenue after the IonQ deal; Kinderhook AUM (Form ADV); IonQ and Nisshin Seifun listing confirmed only by check.py and general sources, not by a page opened here.

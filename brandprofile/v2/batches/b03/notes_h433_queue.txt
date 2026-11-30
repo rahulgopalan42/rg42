@@ -1,0 +1,32 @@
+h433_queue (queue mode), 30 Nov 2026. Input in_h433.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 43, DUPS 20. check.py run on every name, with website where known, and on variants (legal-suffix-free, English/trading names, parents).
+
+MAIN (route): Robinsons Retail Holdings (A revenue PHP 199.2bn 2024; delisted from PSE Aug 2026 after Gokongwei take-private), ITN (A revenue GBP 135.9m, 2019 - old),
+Industrial Light & Magic (C: ~2,000 staff, 5 studios), Jenner & Block (A revenue USD 408m, 2014 - old), Incedo Inc. (C: 4,000+ staff, 4 countries),
+Acvatot (B: revenue RON 457m 2024, profitable, growing), Autorentas del Pacifico / Mitta (C: 30,000 vehicles, 80+ branches; Mitsui subsidiary),
+Khosla Ventures (A AUM USD 15bn, Oct 2021), Ziggo (A revenue EUR 4.11bn 2023; VodafoneZiggo JV), AFFCO Holdings (C: 150k t exports, 80 countries),
+Surya Artha Nusantara Finance (A parent backing: Astra 60% / Marubeni 40%; weak), Greystone (C: USD 13bn originations 2025, USD 78bn servicing, 1,000+ staff),
+Lucidius (B: revenue RON 421m 2024, profitable), De Dietrich (C: 1,400 staff, 25 sites), Wanli Tire (A revenue CNY 7.03bn 2025; Shenzhen IPO filed 2026 - becomes ineligible if listed),
+Ensign Laboratories (C: 500 staff, exports, ATO income AUD 175.6m), Black & White Engineering (C: 1,000+ staff, 23 countries; Waterland-backed).
+
+DUPS: listed - Wienerberger, Jamuna Bank, YTN Group; not a separate company - ISS Palvelut (ISS), Datwyler Pharma Packaging Belgium (Dätwyler), Superfast Ferries (Attica),
+Clece Mayores (Clece, delivered), Viewpoint (Trimble product), Gull Petroleum (Chevron), Moov (Moov Africa Benin), Ginger Health (P&G legal entity), Aodesijidiandianti (= Otis Electromechanical Elevator, Otis group);
+already delivered / master - S&R Membership, Tourneau (now Bucherer), Aera (Aera Technology IN MASTER), Baker Tilly Advisory Group (Baker Tilly brand delivered b01);
+other - YUMA Concesionaria (single-project concession vehicle), Raheja Developers (in NCLT insolvency since 19 Nov 2024), Suspilne (public broadcaster, not commercial),
+Bus transport in Warsaw (not a company).
+
+WATCH with some research: Immunotec (taken private 2017 by Immuno Holding/Nexxus; only Clay bracket), Energifabriken (SEK 1.26bn list figure, no support),
+Dulces Y Conservas Helios (EUR 110m, no support), Eurodan-Huse (DKK 816m, no support), Batisanté (EBITDA EUR 16m 2022, below USD 20M), Wiener Städtische (VIG insurer; no unit figure),
+SHL (150 countries, owner/turnover unknown), Meyer Sound (~300 staff), Skorpios, Rinsed, Appnovation, CoinMENA, 8club, DankBank, Cimsense, enerix, CEC Renewables (debt only),
+Tunisair Express, Jinjiang Hengfan, Jiangsu Sushun, Expotel, M Corset, MAK-SYSTEM, St Math.
+
+no page (WATCH, lead figure unverified): Jaijaidin (403), Yan Wal Yun (503), Toyota Rent a Car (503), Sentry Aerospares (503), Elliott Brothers (empty page),
+Envisage Dental (403), MinervaAI and ArTack Medical (not fetched), Flex To Go, Compositence, DeliRec (domains do not resolve), Gpixel (404/500), Nitel (503),
+Diapason (503), Burmar (503), Fundthrough (403), Bugworks Research (503), Stratégie Media Conseil (403), Gate21 (placeholder site).
+
+Refused (403) and not retried by any route: immunotec.com, jenner.com, itn.co.uk, datwyler.com, jaijaidinbd.com, globenewswire.com, bakertilly.com,
+envisagedental.co.uk, maisonsetappartements.fr, fundthrough.com. de.wikipedia.org safety check was rate-limited (one try).
+Many company sites answered 503 during this run (likely transient); a later pass could retry them.
+WebSearch: 7 used against a limit of 6 (one over the limit, my error): Immunotec, Baker Tilly, Wiener Städtische, Raheja, Wanli Tire, Ensign Laboratories, Black & White Engineering = 7 (one over the limit of 6; my error).
+Conversions not in the fixed table: PHP at about 0.017, RON taken via the lead's EUR figure (EUR 1.10).
+Weak points: ITN and Jenner & Block rest on old figures; Khosla AUM is 2021; Surya Artha qualifies on parent backing only; Wanli may list soon.
