@@ -1,0 +1,20 @@
+h480_queue NOTES (30 Nov 2026). INPUT in_h480.jsonl: 80 lines, all handled: MAIN 10, WATCH 53, DUPS 17.
+
+RESEARCHED - MAIN (10):
+ Route A: Maerki Baumann & Co. AG (AUM, CHF 12.81bn client assets 2025, family-owned Syz, Abu Dhabi hub Feb 2026); Excalibur Army (revenue CZK 83.2bn 2025 per cs.wikipedia infobox; subsidiary of CSG N.V., listed on Euronext Amsterdam since 23 Jan 2026: decide whether wanted; defence: compliance screening); Orbis Investment Management (AUM USD 34bn June 2023, Wikipedia only; owner/listing not confirmed, conf low); Rivus Fleet Solutions (ex-BT Fleet Solutions; GBP 209.5m turnover 2019, older than three years; current owner not confirmed, conf low).
+ Route B: Fabilu S.A.S (Cali hospital operator, COP 376.1bn revenue 2024, profitable, +21%; from Supersociedades 1000 dataset).
+ Route C: FEAM Aero (52 line stations, ops US/UK/EMEA; Clay bracket marked unverified); Huck's Market / Martin & Bayley (136 stores, 2,500 staff, employee-owned); T. Mariotti (Genoa yacht/cruise yard, ~1,000 staff, Seabourn and Aman at Sea contracts); RSB Transmissions (Bain Capital 2024; 15+ plants India, USA, Mexico; OEM customers); Muwu BBQ (148+ stores 2019 plus ranking; store count dated, conf low).
+ Moved to WATCH after review: ECR Group Chile (9,399 SII workers; second indicator restated employees).
+
+WATCH (53): mostly portfolio-list start-ups and ranking-only names with no qualifying figure. Route B band but no support or below floor: SCT Transport (DKK 772m), Terasteel (RON 335m 2024, ~USD 74m), MJCP Holdings (AUD 165.7m, holding with no identified business), Progresif (state-owned Brunei telco, ~USD 46m).
+
+LEFT OUT - DUPS (17): already delivered: PerkinElmer U.S. Not separate / same-brand subsidiary of listed parent: FCC Environmental Services (FCC, Madrid), Expal Systems (now Rheinmetall Expal Munitions), Experis Paraguay (ManpowerGroup, F1 partner), Pulmuone Foods (Pulmuone, KRX 017810), Wuling Indonesia (SAIC-GM-Wuling), London Records (WMG), Lagavulin (Diageo), Lagunitas (Heineken, F1 partner), Loonshot Games (Krafton), Beijing Haoteng ... Fujian branch (分公司). Acquired/merged/closed: Dicom (GLS 2018), Chicago and North Western (Union Pacific 1995), Accuri (BD), Resolution1 (Fidelis 2015), Boldon James (HelpSystems/Fortra 2020). Not a commercial prospect: Nepal Rastra Bank (central bank).
+
+NO PAGE (written to WATCH, lead kept): Apoidea (503 twice), Legendary Capital (DNS fail / 503), Crocodile Matchets (DNS), Beijing Haixin Kejin (hisign.com.cn 503), Duuri (503), Inelo (503 .com and .pl), Kikitrade (DNS), Talentium (parked domain), Altara, Spectrum Health Care, Anunta, CarboFix, comnico (safety check rate-limited, not retried by other means), PestCo, Blue River Pet Care, Euro TechBridge, Fullsand, Evolia, Chiayi Bus, Blue Owl Leasing (SEC filing over 10 MB), Andia Lacteos, Maitice Gestion (DNS).
+
+REFUSED (403, final, not read by other means): trendstop.levif.be, wuling.id, btp-consultants.fr, fleetnews.co.uk, bluerivervet.com (guessed domain). Safety check rate-limited (left, no curl): wppartners.com, fcc.es, mariottiyard.it, comnico.jp, carbofix.com, anuntatech.com (commerce21.co.jp and talentium.com opened on the one later retry).
+Not resolved in this session: crocodilematchets.com, tmariotti.com, huckscstores.com, maitice.fr, kikitrade.com (guessed or offline hosts; may need allowing in network settings).
+
+WebSearch used: 3 of 6 (Rivus rename; Düker figures, snippet only, not counted; Vanden Borre turnover, nothing found).
+Currency note: CZK, RON and COP are not in the fixed table: CZK 0.044, RON 0.22, COP lead's conversion used; flagged in records.
+Figures from search snippets: none used as figures (Düker band named in outstanding only).
