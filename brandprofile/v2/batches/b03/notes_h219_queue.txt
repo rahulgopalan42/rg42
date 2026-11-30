@@ -1,0 +1,31 @@
+h219_queue (queue mode), 30 Nov 2026. INPUT in_h219.jsonl: 80 lines.
+Result: MAIN 24, WATCH 36, DUPS 18, held (not researched) 2. All lines parse as JSON; no company appears twice.
+
+MAIN (24): Tayaş Gıda (B revenue), AlertMedia (C), Alphadyne Asset Management (A AUM), Pertemps (A revenue >GBP500m, UK modern slavery registry; Cheltenham race sponsor since 2002),
+Indofil Industries (A revenue, figure UNVERIFIED: from search results summarising planify.in/wwipl.com, pages rate-limited), Hatzi Hinam (C), Airdo (C), Banco Ciudad (A, 2011 figures),
+Betonmast (A, NOK 7bn on own site), Hebei Sinogiant Group (C), Caymus Vineyards (C; NASCAR Haas Factory Team at COTA and Las Vegas 2025), Ascot Racecourse (C), BevMo! (A, 2009 figure, owner may have changed),
+Bergstrom Automotive (C), GBA Group (C), CoolIT Systems (A acquisition: Ecolab bought it for about USD 4.75bn, closed by July 2026), Faculty (B acquisition: Accenture, >GBP 740m),
+RX (Reed Exhibitions) (C), Jardine Motors / Zung Fu (C), Direct ChassisLink (C), Staff Service (C), Reward Gateway (C), COFOMO (C), Cambio (C).
+
+DUPS (18): listed - YTL Corporation, Winbond, Aptiv, Asiacell, Adore Beauty, Coco Ichibanya (Ichibanya TSE 7630), Banco Nacional de Bolivia, Hunan Huayin Electric Power (SSE 600744);
+not a separate company - Airtel Kenya, Nabors Drilling International (Colombia branch of NYSE: NBR), Itaú Vida, QatarEnergy LNG (QatarEnergy delivered b01), Acens (sold to Telefónica 2011);
+already known - Chandaria Group (Chandaria Industries delivered b03), Doctoralia (Docplanner in master), Muckleshoot Indian Tribe (Muckleshoot Casino delivered b03);
+not a commercial prospect / closed - Aga Khan University Hospital, Borneo SubOrbitals (defunct 2022).
+
+WATCH (36), of which 'no page' (nothing about the company opened; lead figure kept and marked unverified where there was one):
+Sunshine Chain Honbu (site did not resolve), Bharti Realty (503; parent Bharti Enterprises delivered b02), Cima Coesia (site did not resolve; parent Coesia IN MASTER),
+COMBUSTIBLES H&R LIMITADA., Loterie Nationale Maroc, Autobuses Futura, Pepsi-Cola Bottling Co. of McAlester, Arium Networks, 9lione, Agilis (not on the Kaszek page), Zanlakol.
+Other WATCH: no qualifying figure found (Paşabahçe, Harrison Motoring Group USD 144M without support, Safe Home Security USD 95M SDM estimate without support, GreenGeeks, Franco Tosi Meccanica,
+Arquitectonica, Abracon, BGH, Müller de Bebidas, Copenhagen Atomics, BCBS Rhode Island, Access Fuels, 111Skin, La Croissanterie, Abrigo, Industrial Scientific, Atlantic Bay (loan volume is not revenue),
+Dronamics (SPAC listing announced Nov 2026), Cambly, Cantieri di Pisa, Total Plastics International, Ada Yacht Works (domain for sale), Barcelona Wine Bar, Alta Resource Technologies, adda247 (USD 67M funding)).
+
+HELD, not researched (decision for the lead session): Am Thuc Mat Troi Vang (line 6) and Black Unique (line 75). Their leads say they were read through a page's own data feed
+("data via the page's own /Charts/SearchBusiness listing" on vnr500.vn; "API num=..." on hurun.net). Under the access rule a page's data feed is off limits, so I did not queue or research them.
+Also flag: line 3 (Combustibles H&R) came from the datos.gov.co Socrata resource endpoint (Colombian government open-data API); written to WATCH with the figure marked unverified.
+
+Sites refused (403, final, not worked around): pasabahce.com, sisecam.com, bursamalaysia.com, airtelkenya.com, airtel.africa, itau.com.br, adorebeauty.com.au, abracon.com, grupobgh.com,
+ascot.com, rxglobal.com, staffservice.co.jp, adda247.com, data.gov.au, gem.wiki. 401: alphadyne.com. Did not resolve: sunshine-chain.co.jp, cimaspa.com, pepsimcalester.com, loterie-nationale.ma.
+Rate-limited safety check: indofil.com (one later attempt worked), arquitectonica.com (later worked), planify.in, thecompanycheck.com.
+WebSearch used 4 of 6 (Pertemps turnover, Indofil revenue, Sinogiant, Ecolab-CoolIT).
+check.py run on every name with and without website, without legal suffix and under aliases/parents (Qatargas, RasGas, Docplanner, Muckleshoot Casino, Jardine Motors, Coesia, Recruit, Bharti Enterprises, etc.).
+Open points: Zung Fu's sister Jardine Motors Group (UK) is delivered b03 (different company, kept and marked); Staff Service's parent Recruit owns Indeed (F1 partner); Faculty and CoolIT now belong to listed acquirers.

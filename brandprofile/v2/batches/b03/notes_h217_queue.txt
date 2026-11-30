@@ -1,0 +1,40 @@
+h217_queue - queue researcher notes (30 Nov 2026)
+INPUT in_h217.jsonl: 80 lines, all handled.
+check.py was run on every name with and without its website, plus variants without legal suffix, English/local forms and parents.
+
+RESEARCHED
+MAIN (17): AA (A revenue GBP 1,272m FY26, PE-owned TowerBrook/Warburg), United Media Services (C), Hasslacher (C), DELGA (C),
+  Almalyk MMC (C, state-owned; check whether its shares trade), CFM Mozambique (C, state ports/rail; low fit), BGO (A AUM USD 86bn, Sun Life sub),
+  Arkitektfirmaet C. F. Moller (C), Ballast Nedam (C, Ronesans-owned), Memorial Hermann (A revenue, 2011 figure, not-for-profit),
+  Blue Canyon Technologies (B, USD 620m sale to MDA Space completed 27 Nov 2026; brand moving to MDA Space USA),
+  Cambium Learning Group (B, ~USD 900m Veritas deal 2018), Bully Hill Vineyards (C, sports sponsor), Assist Card (C, Flamengo shirt sponsor),
+  HD Hyundai Chemical (A revenue KRW 5.77tn 2023 from a search summary: unverified; now H&L Advanced), Hadeed (A, PIF bought it at SAR 12.5bn EV,
+  from search results), Berau Coal (A revenue 2012, distressed: bond default, delisted 2017).
+WATCH (45): Seamless.AI, Second Front, Shippo, Miraedo Construction, Alpha Records, Sukosol Group, Basilur, Advanced Call Center Technologies,
+  EAST-WEST TRANSIT, Interpork Plus, Industrias Alimentarias De Navarra, Palmiye Dokuma, Turkuvaz Plastik, Auralac, Okinawa Shokuryo, ATLANTIC FS,
+  Caviness Beef Packers, Hersil, Mangalis Hotel Group, Martin Belaysoud, PayTabs, AKUVO, Exabytes, Chateau Ksara, Bertazzoni, Zildjian,
+  Chip Ganassi Racing, Banco BIC, Uriage, Hanaro Mart, Bell Laboratories, Coolbrook, Conterra, Affordable Care, Tencarva Machinery, Biorasi,
+  DHZ Fitness, Aerowisata, Assura, Natrona Bottling Company, Bayway Auto Group, Aipai Group, ablic, Acquerello, Dcl Corp.
+  Several Route B revenue-band companies (USD 75-150m) went to WATCH because no page stated supporting strength (EWT, IAN, Palmiye, Turkuvaz,
+  Auralac, Okinawa Shokuryo, Atlantic FS, Dcl Corp). Affordable Care (380+ practices) and Bertazzoni (60+ countries) likely qualify but only one
+  indicator was confirmed.
+
+LEFT OUT (DUPS 18)
+  Already delivered / F1 / master: Korea Southern Power, Allspring, Fairbanks Morse (= Fairbanks Morse Defense), ADNOC (F1 partner),
+  Cinnabon (brand of GoTo Foods, on master), Loteria Nacional para la Asistencia Publica (= delivered Mexican Loteria Nacional),
+  Visma Software AS (Visma delivered b01), Omdaad (Oman JV of delivered Imdaad).
+  Listed: ING Group, United Overseas Bank, Vingroup, Silicon Power, Amara Raja, Banco Mercantil Santa Cruz, Donkey Republic, Hebei Jiantou (000600.SZ).
+  National entity of a multinational: Hutch (CK Hutchison, Sri Lanka), Airtel (Chad).
+
+NO PAGE (written to WATCH with lead figure marked unverified or no figure)
+  Alpha Records (site Not Found), Hersil (503), Turkuvaz Plastik (503), Auralac (503), Caviness Beef (503), ATLANTIC FS (atlanticfs.com is an
+  unrelated broker), Martin Belaysoud (host outside this session's network: martinbelaysoud.fr would need to be allowed), Exabytes (403).
+
+REFUSED SITES (403, not retried, no workaround): exabytes.com, bertazzoni.com, airtel.td, vingroup.net, pif.gov.sa.
+Domain safety check rate-limited: cfmoller.com, hdhyundaichemical.com (not retried).
+Many company sites answered 503 (ewt.lv, ian.es, cfm.co.mz, omdaad.com, beraucoal.co.id and others above).
+
+WebSearch used: 5 of 6 (Seamless.AI funding; Blue Canyon deal price; HD Hyundai Chemical revenue; Jointo Energy listing; Hadeed transfer).
+Figures resting on search summaries only (pages not opened) are marked in exception_note: Blue Canyon USD 620m, HD Hyundai Chemical revenue,
+Hadeed SAR 12.5bn, Jointo listing.
+Outstanding: Almalyk share listing; AA shareholder split; Sun Life / MDA Space listing on opened pages; owners of UMS, Assist Card, Uriage (Puig?).

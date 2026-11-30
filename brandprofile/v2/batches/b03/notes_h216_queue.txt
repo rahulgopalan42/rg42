@@ -1,0 +1,27 @@
+NOTES h216_queue (queue researcher, 30 Nov 2026). INPUT in_h216.jsonl: 80 lines, all handled.
+
+Counts: MAIN 24 (Route A 8, Route B 4, Route C 12), WATCH 47, DUPS 9.
+check.py: run on all 80 names with websites and on variants (legal suffix removed, English/former names, parent names). Only Boost Mobile was ALREADY DELIVERED; POSSIBLE hits (Bene vs Ben E. Keith/Benesse; Indian Vaccines Corp vs Hamdard; Clearspeed vs Clear) are different companies.
+
+MAIN - Route A: Acquia (Vista deal USD 1bn 2019; USD 173.5M VC before), Württembergische Versicherung (W&W P&C segment GWP EUR 2,004M H1 2026), Cegeka (EUR 1.3bn 2024), Global Atlantic (wholly owned by KKR: parent backing), Clearspeed (USD 110M total, company page), Lower.com (stadium naming rights 2021-25 + multi-year Crew partnership), Rubix (UK&I business > EUR 850M, Advent release).
+Route B: Halborn (USD 90M Series A Jul 2022 + 800 clients), LabGenius (GBP 70.9M Beauhurst + Sanofi/LG Chem deals), Peptilogics (USD 78M Oct 2025 + pivotal trial), PROEXPO (USD 132.4M revenue 2025, Supercias, + exports).
+Route C: Alan Wire, Grupo Vierci, Cigierre, Abano Healthcare, Balise Auto Group, Arendt & Medernach, Diamond Parking, James Finlay, Clayens NP, Apex Logistics, Argon&Co, Nash Squared, Baldota Group.
+
+DUPS: Alexforbes (listed JSE), Guangzhou Development Industry Holdings (listed Shanghai, former name), Bear Electric (listed SZ 002959), Bleximo (domain for sale), Cervecería Polar (Empresas Polar on master), Boost Mobile (delivered), AccorHotels (Accor, listed), Merry Maids (brand of ServiceMaster Brands, on master), Aeroporto di Bologna (listed - from knowledge, IR page would not open: VERIFY).
+
+Flags for the build / reviewer:
+- Abano Healthcare: formerly NZX-listed; no opened page says whether shares still trade. Check before delivery.
+- Apex Logistics: MBK exited May 2021; current owner not confirmed (may be a listed group's subsidiary).
+- Nash Squared: Route C rests on Harvey Nash's own 600 staff / 9 countries; group revenue only in search snippets (GBP 743M-1.1bn), not opened.
+- Baldota Group and Alan Wire: Route C on modest indicators, conf low.
+- Global Atlantic: USD 2bn from Japan Post Insurance is into a vehicle, not equity in the company; qualifies on KKR ownership.
+- Rabanne, Boston Whaler, Acqua di Parma, Pampered Chef: brands of listed groups (Puig, Brunswick likely, LVMH = F1 partner, Berkshire); kept in WATCH.
+
+No page (WATCH with lead marked unverified): EVEO (503), Grupo Idesa (503 x4; braskem-idesa safety check rate-limited), AIM Intelligent Machines (aim.tech did not resolve), HRA Experience (no site; Wamda 404), Indian Vaccines Corporation (RIL page 404; ivcol.in did not resolve), Ascale (ascale.com did not resolve), Centric Parts (503), Compu Dynamics (403), Bergkvist Insjön (503), AIL, A1 (not identified).
+
+Refused (403, final, not worked around): pamperedchef.com, rubix.com, compudynamics.com, annie-mac.com, merrymaids.com, acquadiparma.com, bostonwhaler.com, puig.com, sportbusiness.com.
+Not resolving: aeroporto.bologna.it, baldota.co.in (www), monarchbeverage.com (used monarchbeverages.com), aim.tech, hraexperience.com, ivcol.in, ascale.com.
+WebFetch domain safety checks were rate-limited for a while (cozey.ca, pwrx.com, argonandco.com, aim.tech, braskem-idesa.com, nashtechglobal.com, baldota.co.in); retried once later where possible.
+Wikipedia returned 404 (rate limit) and was not used.
+WebSearch used: 5 of 6 (Acquia deal, Lower.com naming rights, Rubix, Nash Squared, Inversiones Atlántida listing).
+Scratch: none kept beyond scratch_h216/names.txt.
