@@ -1,0 +1,36 @@
+h348_queue - queue researcher, 30 Nov 2026. Input: in_h348.jsonl, 80 lines, all worked.
+check.py run on every name, with website where known, on suffix-free / English / group / parent forms.
+
+RESULT: MAIN 13, WATCH 53, DUPS 14 (total 80).
+
+MAIN (route): Framo (B, Alfa Laval subsidiary; input "Framo Services AS"), Maag Grupp (B, input "Maag Agro"; figure is Maag Agro only),
+Ecolor (B, RON 431m 2024, profitable; lead's EUR 104.7m not confirmed), GENERARCO (B, profitable, +38%), Theben (C), Nacalai Tesque (A, JPY 24.76bn FY9/2025),
+ELITechGroup (C; now a Bruker company, not PAI), UMB (A, RON 14.3bn combined 2024), Lease a Bike (A sponsorship: Team Visma | Lease a Bike),
+Selle Royal (A, but revenue EUR 205m is FY6/2021: old), FairJourney Biologics (B, EUR 900m valuation 2024), Summer Fridays (C, retail-sales estimate + Sephora #1),
+Brasol (C, BRL 2.2bn invested, 250 MWp).
+
+Flags for the build:
+- Lease a Bike: JV of Volkswagen Financial Services (check.py: F1 PARTNER) and Pon.Bike (Pon Holdings on the master). Kept and marked in category_conflict.
+- ELITechGroup, Framo, Asharq News: subsidiaries of listed groups (Bruker, Alfa Laval, SRMG).
+- Summer Fridays figure is retail sales (estimated), not company revenue.
+- UMB USD conversion uses about RON 4.5/USD (RON not in the fixed table).
+
+DUPS: Babilou Family (delivered b02), Urbacon (= UCC Holding, delivered b03), Dragoneer (delivered b03), TCS Uruguay sucursal Colombia (branch of listed TCS),
+FUJIFILM Production (Fujinon brand of listed Fujifilm), Hoang Anh Gia Lai (listed HOSE: HAG), Sidra Medicine (non-profit, entity of Qatar Foundation, delivered),
+Sofar Solar (check.py: listed Shenzhen SOFARSOLAR; listing not confirmed on a page I opened), Jindal Africa (site redirects to listed Jindal Steel),
+Conoco (brand of listed Phillips 66), 7-Eleven Australia (owned by listed Seven & i since April 2024), Malta International Airport (Malta Stock Exchange issuer),
+National Housing Bank (statutory body, not a commercial prospect), Cherry Creek Mortgage (site now redirects to Guild Mortgage; Guild delivered b02).
+
+No page (WATCH with lead figure marked unverified or no figure): Nikku Seimitsu (only METI list read), Ajofrinera Guerrero, Readypost, FTV Company,
+Fulton Innovation (503 / reset; Clay USD 1-10B bracket probably a parent's), Greenshields JCB, Holography Ltd., Sabetrans (parked site), Advanced Alloys Group (403),
+Liquor Distillery Organization, Fujian Xunxinglalian, Jord International (403), Kagoshima Lease, bswift (403), Fullmóvil (bot challenge, not pursued),
+Qulabs.ai, Klinger Advanced Aesthetics, Paradigm Geophysical, Captive8, ARPEGE (403), Arrow Tru-Line, ARDENPLAST, Eton Solutions (domain is a different firm), ONS MSO.
+Identity doubts: Champeau (site found is a Quebec hardwood firm; Ardian's Champeau may differ), SenOps (site found is a medical distributor; lead was a vending list).
+Route B band but no support found -> WATCH: Aluform Pekintaş (USD 100M), Sabetrans (USD 133M), Jord International (USD 129M), Kagoshima Lease (USD 94M).
+
+Refused sites (403 / challenge, not retried, no workaround): jord.com.au, advancedalloys.co.uk, advancedalloysgroup.co.uk, selleroyalgroup.com, bswift.com,
+arpege.co.jp, nhb.org.in, maltairport.com, furnishedfinder.com/about-us (WebFetch), fullmovil.com (challenge).
+Access: WebFetch plus curl with an automated-client user agent only. No browser UA, no feeds. WebFetch domain safety checks were rate-limited early in the run.
+WebSearch used: 6 of 6 (UMB, 7-Eleven Australia, Selle Royal, FairJourney, Summer Fridays, Brasol); every figure kept was then read on a page, not a snippet.
+Wikipedia: used twice (METI list, NHB India).
+signals_checked "yes" only for Theben, Ziggi's Coffee, RLL, Brasol; the rest "no" (no newsroom opened), a gap for scoring.

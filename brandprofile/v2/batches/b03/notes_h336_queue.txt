@@ -1,0 +1,39 @@
+h336_queue - queue researcher, 30 Nov 2026. INPUT in_h336.jsonl: 80 lines, all worked.
+check.py run on every name with and without website, legal suffix and English/alias forms; renamed MAIN records re-checked (all NEW;
+"Rocket" POSSIBLE matches Rocket Software / Rocket Factory Augsburg, different companies; "Tempo" POSSIBLE on master is a crypto company,
+different from Tempo (ex-RedoxBlox)).
+
+RESULT: MAIN 16, WATCH 41, DUPS 23 (80).
+MAIN (route): Unilog (C), Onfly (C), United Pacific / Rocket (C), Bubbakoo's Burritos (C), Nagatanien (A, revenue JPY 119.1bn, delisted
+by MBO 27 Sep 2024), Tartu Mill (A, group sales EUR 340m+ 2025), Elif (C, Huhtamaki subsidiary), Sunbulah Group (C), Fort Vale (C, weak),
+Oenergy (B, revenue EUR 123m + 45% CAGR), Airport Development Group (B, ATO total income AUD 198m + IFM/Palisade backing), Appfire (A on
+Reuters estimate of ~USD 300m revenue; EBITDA ~USD 100m), Excitel (C), Radio Systems Corporation / PetSafe Brands (C), Jeff Wyler (C), Madero (C).
+DUPS: in master / delivered 4 (Semikron Danfoss, Tiffany, Jägermeister, Sinopec); listed 4 (Enity - Nasdaq Stockholm since 13 Jun 2025;
+MKS - Nasdaq MKSI; Habeco - HOSE BHN; Khind - Bursa 7062); not a separate company 10 (Castle Rock, Cervepar, Dascom Americas, Publicis
+Media Sweden, Atlas Copco Support Services, Nestle Purina Colombia, Porsche Experience, Hellenic Duty Free Shops, Maxxis, INVEX Casa de
+Bolsa); closed/merged 3 (Hanwha Convergence merged into Hanwha Energy Oct 2024; Shgardi shut Oct 2025; APS Healthcare acquired 2012);
+not a commercial prospect 1 (Land Bank South Africa); not a company 1 ("Quantum Computing Software").
+WATCH reasons: Route B band without stated support (Ege Fren, Ferpacific, Liuzhou Fuzhen, Altripan, Dal Pozzo, Poly Gürteks, Ichibata);
+small / no figure (Adenia - USD 1.1bn raised, Applyo Jena, Apsis, Bluprynt, Alsur, Loðnuvinnslan, Bookbot, CAP West, AGC Consultoría,
+PD AeroSpace, Vattanac Bank - PBT USD 3.3m, Court Square - fund V USD 3.8bn but firm AUM not stated, Machado Meyer, Southern States,
+LaForce, Downey, Seesaw, Tempo/RedoxBlox, 2 Moto, Boby Chemmanur, Rodan + Fields - revenue undisclosed); Clay bracket contradicted by staff
+(Dance Party Innovations); compliance (K and Georgian Spirit - owner dual Georgia/Russia citizen).
+
+NO PAGE (written to WATCH with the lead, unverified): Bluprynt (Cloudflare 403), Architecture & Planning Group (apgarch.com 403),
+Mori Iron Works (site 503), InfiRay (503; link to listed Raytron 688002 unconfirmed - if it is Raytron's brand it should go out),
+BMC Grocery, Liuzhou Fuzhen, Fujian Shengjie (chamber rankings only), Dal Pozzo, AMCP Pet (sec.gov 403), ProstoPay, Wasabi (ambiguous),
+Kensington Hotel (ambiguous, likely single site), Royal Ceramica Egypt (403 / no DNS), Probiomed, 2 Moto (registry only).
+
+REFUSED SITES (not worked around): bluprynt.com (403), apgarch.com (403), sec.gov (403 to declared agent), appfire.com (Vercel checkpoint
+429), healthcarefinancenews.com (challenge), royal-ceramica.com (403), investor.mks.com (403), wikipedia (429 rate limit).
+WebFetch domain safety checks were rate-limited early; most pages were read with curl and its declared agent
+"automated-research-client/1.0". One Google Drive PDF (Vattanac Bank Annual Report 2025, linked from the bank's own annual-report page)
+was downloaded to a scratch subfolder, read with pdftotext and deleted.
+
+FIGURE CAVEATS: Appfire revenue/EBITDA/valuation are Reuters source estimates (Aug 2024), funding rounds (TA USD 100m 2021 + Silversmith
+~USD 50m 2020) read only in a search snippet. Onfly: the BRL 240m (USD 43m) 2025 Tidemark round is on its own page; the Failory total is
+unverified. Oenergy figure is from the Sole 24 Ore ranking table (company listed there, rank 101). ADG's ATO total income may include
+non-operating items. Tartu Mill AS (single company) taxable turnover EUR 87.2m; the group figure EUR 340m+ is on the company page.
+Unilog: Investcorp lists it under Realized - current owner requires verification.
+
+WebSearch used: 6 of 6 (APG, Hellenic Duty Free, Appfire, Rodan + Fields, Shgardi, APS Healthcare).

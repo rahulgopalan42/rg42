@@ -1,0 +1,33 @@
+h344_queue (queue researcher), 30 Nov 2026. INPUT in_h344.jsonl: 80 lines, all handled.
+RESULT: MAIN 15, WATCH 49, DUPS 16.
+
+MAIN (route): ArchKey (A revenue USD 1.7bn 2024 via Siteline/EC&M), Viz Branz (C), Extractora Quevepalma (B), ACHAT Hotels Group (C, weak),
+Saint-Care Holding (A revenue JPY 56.3bn; MBO by Color Inc. completed, delisting from TSE Prime), Neobiotech (C), Wright Service Corp. (C),
+Kulim (Malaysia) Berhad (A, 2019 revenue; state-owned via Johor Corporation), Sasebo Heavy Industries (B; 100% Namura), Tamini (A revenue EUR 266.7m 2025; Terna),
+KIK Consumer Products (A EBITDA ~USD 400m, 2022 Bloomberg estimate), Mox Bank (C; parent Standard Chartered is an F1 partner: category blocked),
+Lux Collective (C, weak), JSW Neo Energy (A transaction value INR 12,468 crore), Senvion India (A parent backing USD 100m from alfanar; alfanar IS IN MASTER, kept and marked).
+
+DUPS: Black Duck Software (master), D1 Capital (b03), Schuelke (b03), Nouryon USA (F1 partner parent), Kennametal (NYSE), CNX Resources (NYSE),
+Ascom Sweden AB (SIX-listed parent's national entity), Galileo (acquired), Africa EMS Mpanga (single-project vehicle), FERCHAU UK (national entity;
+parent FERCHAU is NEW and worth a separate look: ~10,000 staff, >EUR 945m revenue), Fermentis (part of Lesaffre, on master), FIFA World Cup 2026 (not a
+company), Howden Iberia (Howden delivered b01), Axus Finance (Ayvens/Societe Generale group), Igretec (public intercommunale), Skyn (LifeStyles brand, on master).
+
+LEFT ON WATCH WITH A FIGURE IN THE ROUTE B BAND BUT NO SUPPORT: Toraman Tekstil, Guangxi Xingliu Food, TRODO, Constructora Melendez, Celsantas
+(Yucel group; Yucel Boru NEW, may qualify itself), Abbe Vic (entity unidentified). SOCIEDAD PORTUARIA EL CAYAO (SPEC LNG): revenue ~USD 119m and
+very profitable, Promigas 51% / Vopak 49%, but a single-terminal JV: left on WATCH for a decision on the single-project rule.
+
+NO PAGE (written to WATCH with the lead's data): Calu e Angela, ARX Group SA (arx.ch unrelated, arx-group.ch 503), Abbe Vic, Unibeton (no DNS / 503),
+CRISL (503), TRODO (trodo.com 403), PuREC (safety check rate-limited), Aino Tapahtumat Oy, Scanfrost (parked domain), Spartan College (403),
+Energywith (no DNS; domain for sale), Constructora Melendez (empty page).
+
+REFUSED (final, not worked around): trodo.com 403; trendstop.levif.be 403; www2.jpx.co.jp 403; promigas.com 403; spartan.edu 403; data.gov.au 403.
+Other failures: vopak.com 429; several sites 503 (abbeydevelopments.co.uk, unibeton.com, crisl.com, arx-group.ch, cheerio-entertainment.de).
+
+WebSearch used: 6 of 6 (ArchKey revenue, Saint-Care revenue/MBO, Axus ownership, SPEC ownership, KIK owner/figures, JSW Neo).
+Figures resting on a search summary only were not used, except where a page was then opened (Saint-Care: nikkeiyosoku page; SPEC: lngprime, valoraanalitik;
+KIK: Bloomberg Law page; JSW Neo: Outlook Business page). Saint-Care delisting date (13 Mar 2026) appears only in a search summary: not recorded as fact.
+
+Signals: news pages read for ArchKey, ACHAT, Hanwha Robotics, Euclid Vision, Saint-Care, Neobiotech, Wright, Tamini, KIK, Mox, Lux, Sasebo, Senvion India,
+JSW Neo, GEW, Orkan, Moana. Not read (signals_checked "no"): Viz Branz (site rendered title only), Quevepalma, Kulim (media pages 404).
+Leads worth a follow-up: FERCHAU (parent of FERCHAU UK), Yucel Boru group, Moana NZ revenue (interim report 2026), Story Homes turnover (Companies House 02275441),
+Abbey Developments turnover (Companies House 00348843), Yonghe King store count (Jollibee annual report).
