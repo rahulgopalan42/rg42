@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 05:18 UTC, 13,338 qualified and 3,540 to verify; coverage workbook 05:21 (says 13,394).
+  Latest interim files: 30 Nov 06:24 UTC, 14,323 qualified and 4,665 to verify (sent 06:26); coverage workbook 06:27 (says 14,406).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -147,9 +147,8 @@ Standing points from it:
   Oleon, Sofgen Pharma, Nova Biomedical, Fujian Nanping Aluminium, Woori Card, CaratLane, National Grid Corporation of the
   Philippines, Permodalan Nasional Berhad, Apollo Vredestein, Fred. Olsen Cruise Lines, Kylie Cosmetics): SAY SO with the next file.
   They are in the verification queue (w60, w61); `tools/verq.py` now picks such companies up.
-- Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
-  one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
-  duplicate review and fix the patch matching before the next full build.
+- Settled 30 Nov: Matheson Tri-Gas was renamed Nippon Sanso Matheson in April 2026 (one company; the old name is in
+  `manual_dups.json`), which ends the score wobble between the two rows.
 - Access rule, restated 29 Nov 2026 20:40 UTC after a breach: the sweep k21c_registries_nordics read allabolag.se, proff.no and proff.dk
   with a browser user agent after they answered 403 to the declared one. That works around a refusal. Its 1,407 rows are quarantined
   (`brandprofile/v2/batches/b03/scratch_k21c/QUARANTINED_disc_k21c_registries_nordics.jsonl`): not queued, not researched, not counted,
@@ -191,7 +190,8 @@ Standing points from it:
   states a figure (verification files w74-w83 queued for 368 of them);
   kept: official open-data services (class A: brreg, IFC, IATI, Estonia, Latvia, datos.gov.co, ATO, the French register, SEC adviser
   search), the Inc42 RSS feed, and the six v02 site maps (their sites answer curl's own agent).
-  SAY ALL OF THIS with the next file. The user decides: delete or keep the quarantined rows; whether class B feeds may be read
+  Said with the 06:24 file (30 Nov), in which 121 ranked companies of the 05:18 file are held and 103 moved to Verification
+  Required; verification files w74-w84 had already put most feed-figure companies back on a page-stated figure. The user decides: delete or keep the quarantined rows; whether class B feeds may be read
   (then set `score.FEED_HOLD = False` and put the HELD rows back); whether class A stays. Do not loosen any of it yourself.
   Also: a figure a researcher saw only in a search-result summary is not read on a page: `tools/snip.py` lists such records after
   each wave; re-mark the figure `kind: estimated`, `source: 'search snippet of <url>'`.

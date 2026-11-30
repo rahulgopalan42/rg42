@@ -16,7 +16,31 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 06:02 UTC (newest).** Nothing sent since 05:22. FEED AUDIT (a03) APPLIED at 05:58 with
+**STATE AT 30 Nov 2026 06:32 UTC (newest).** SENT at 06:26 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+14,323 qualified (High 11, Medium 863, Watchlist 9,017, Low 4,432; Tier 1 197, Tier 2 709, Tier 3 2,835, Tier 4 5,325, Tier 5
+2,317, no tier 2,940) and 4,665 on Verification Required (vcons OK; .xls 867,776 cells, 0 differ); list page version 15; SENT
+at 06:29 the coverage workbook (qualified 14,406, verification 4,734, register 109,449, not yet researched 75,721, sources 1,756,
+miss 41%). Against the 05:18 file: 1,248 new on the ranked tabs (115 restored from its verification list); 263 no longer ranked
+(103 to Verification Required; 160 off both: 121 feed hold (tech.eu 92, Hurun 26, Nikkei 2, Inc. 1), 39 duplicates, listings
+and verification drops); 96 of its verification rows are on neither tab now (22 feed hold).
+BEFORE THE BUILD: d26/d27 applied (11 master repeats, 19 list repeats); z07 applied (out: A-Pro, Fendt, Almalyk MMC,
+Constellation Oil Services, Musco Lighting, African Alliance Insurance, AlphaTauri; ver_z07.jsonl 13 patches; hold_extra adds
+Taipei Financial Center Corporation, Berau Coal, Macquarie AirFinance, Purefert Balkans, STAR7, Triodos Bank); manual_dups by
+hand: BentallGreenOak = BGO, Matheson Tri-Gas = Nippon Sanso Matheson, Fairstone Bank = Fairstone Bank of Canada; feedq.py
+extended to any discovery row whose source is a feed address (753 more rows; totals: class C 1,596 rows, class B 4,702 rows,
+196 companies held); w74-w84 all back (most feed-figure companies now have a page-stated figure).
+RUNNING (20): h242-h254 queue files, clay_i15-i21. PENDING: h255-h268, clay_i22, clay_i23. Unqueued sourced leads 57,421
+(`qh.py 269 <n> --tier1`). Clay searches i13 and i14 are back (431 new names in `discovery/clay/`): they enter the register and
+the queue through `qh.py`.
+OPEN for the next fact check (z08, not written): Amic Energy and Borusan Cat and Lucta (Russian links), TMS International
+(owner, listing), YUANBAO (Nasdaq: YB?), AFP Cuprum and Shinsegae Food and W Concept and ACV and Budapest Stock Exchange
+(listing), Arcada (turnover), Angel Wealth (Angel One?), Saudi German Health, the names in `hold_extra.txt`.
+USER questions added today: ANT1 Group (holds the F1 broadcast rights in Greece: kept, marked), S. Alam Group (left out on
+compliance grounds), non-profit hospital systems (Baylor Scott & White, RWJBarnabas, Banner Health, Memorial Hermann: kept),
+Disney units (Marvel Studios, Lucasfilm: kept and marked).
+Check-in scheduled 06:41 UTC (send_later); re-arm after it fires.
+
+**STATE AT 30 Nov 2026 06:02 UTC.** Nothing sent since 05:22. FEED AUDIT (a03) APPLIED at 05:58 with
 `tools/feedq.py --apply` (details: CLAUDE.md "FEED AUDIT"): 1,575 class C rows quarantined, 3,970 class B rows held, 26 lines
 taken out of queue files h233-h240, 179 companies held by the build (`feed_hold.json`; 114 are on the ranked tabs of the 05:18
 file), `score.FEED_HOST` widened (about 278 companies move to Verification Required), 17 figures in the Turkish sweep's own
