@@ -1,0 +1,37 @@
+NOTES h487_queue (queue researcher, 30 Nov 2026). INPUT v2/batches/b03/in_h487.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 16, WATCH 44, DUPS 20 (80 lines; Astara Mobility + Astara Retail = one prospect, Astara; Ningxia Dayaoxiaoshou Services written as its brand owner Dayao).
+
+MAIN (route): H2O Innovation (A revenue CAD 253.3M FY2023; Ember-owned since Dec 2023; Ocean Race Europe sponsor 2025),
+Hidria (C: 2,000+ staff, plants in Slovenia/Germany/China; revenue >EUR 400M seen only in a search snippet), Harren Group (C: 2,465 staff, 23 countries),
+McAlister's Deli (C: 500+ restaurants, Technomic rank 61 per lead; parent GoTo Foods is on the master, kept and marked), PEAK6 (C),
+Bushu Pharmaceuticals (C: ~1,600 staff, 4 plants; KKR), Astara (A: turnover EUR 5B 2025), Estudios Técnicos (B: COP 366bn revenue, profitable),
+Pollo Andino (B: COP 365bn, profitable; IN REORGANISATION - distress), Cappelen Damm (B: NOK 1.18bn; parent Egmont is IN MASTER, kept and marked),
+LaNova Medicines (B: Sino Biopharm deal up to USD 950.9M), Sentorum (A: USD 1.95bn 3M/Bain JV; 3M is a current F1 partner - category_conflict established),
+Der Grüne Punkt (GreenDot) (C; no figure), Meadow Partners (A: gross AUM USD 6.6bn, own site; site has template text, recheck), Dayao (A: RMB 3.2bn sales 2022, press),
+Sensors Data (A: Series D USD 200M + USD 89M earlier = ~289M equity; last round 2022).
+
+DUPS: Penghua (delivered), Enap Refinerias (part of ENAP, delivered), Agari (Fortra, master), Celeno (Renesas), ThoughtTrace (Thomson Reuters), Agenovir (Vir),
+Mobil (ExxonMobil), Pace Pakistan (listed PSX), Pak Datacom (listed PSX), Doğtaş (brand of KAP-listed Doğanlar Mobilya Grubu), Burger Brands Belgium (Burger King
+operator; Burger King on master), Mitsubishi Energy Business Group (part of Mitsubishi Corp), Magneoton (Warner Music Hungary), Hanwha Team Thunder UK (Hanwha
+Aerospace unit), Dow Suomi Oy (Dow national entity), The Dalmore (brand of Whyte & Mackay, delivered b02), Astara Retail (same as Astara), cCAM (Merck 2015),
+The Fife Arms (single hotel of Artfarm), RCP MB Investments B (holding vehicle).
+
+WATCH reasons: start-ups and small firms with no figure near a threshold (Ambyint, ActiveComply, Bricklane, Ebenbuild, IT Koolituskeskus, AquaExchange, Arkeus,
+Getmobil, Fido, Hustar, Actively AI, ecoPals, Lanmi, VarmX, Geekie, Loans Canada, El Foro Toledo, Help Confort, Clinicas Mi, Eagle Air, Genii Capital, John Turner,
+Italcanditi); Route B band with no supporting strength (Wetterbest, Antap International, Auspat International, Ningxia Geruijingxi Chemical - rank-inferred);
+Clay bracket only (Hayward Quartz, H & H); listing unconfirmed (Enaex Servicios: Enaex group 8,000 staff/12 countries, but Enaex's own listing must be checked);
+others: Rosino (Sinopharm leasing arm), Loadlink (Roper), Sabafon (Yemen; compliance), Beijing Huntunhou, Saima Telecom, Chung Hsing Bus.
+'no page' (nothing about the company opened): Bowhunter, Corners, Bright Futures, Jones Bros Ruthin, General Services Antwerp, Terapeak, AMEE, Novis Supermarkets
+(list entry only), Auspat International (business not identified).
+
+REFUSED / NOT REACHED (not retried by any other route): sloveniatimes.com 403; avcj.com 429; businesswire.com 403; thedalmore.com 403; trendstop.levif.be 403;
+helpconfort.com 403; restaurantbusinessonline.com 403; linkedin.com 403; sec.gov 403 to curl (the ARCC 10-Q was too large for WebFetch; file deleted);
+WebFetch safety check rate-limited once each for english.sta.si, total-slovenia-news.com, sbpgroup.com, hig.com (later read), gruener-punkt.de (later read),
+portobellocapital.es (later read), varmx.com (later read), geekie.com.br (later read), corners.co.kr (then 503). Did not resolve: bushu-seiyaku.co.jp,
+et.com.co, jonesbrosruthin.co.uk, ccambiotherapeutics.com, itkoolitus.ee. 503: terapeak.com, amee.com, saima.kg, chbus.com.tw, lanovamed.com.
+Search snippets used as figures (marked kind "estimated", source "search snippet of <url>"): Hidria revenue >EUR 400M; Bushu 2014 EV JPY 77.3bn.
+
+WebSearch used: 6 of 6 (Hidria/Gonvarri, Bushu, LaNova, Sentorum, Dayao, Sensors Data).
+Downloaded one public file: Valora Analitik Supersociedades 1000 xlsx (scratch_h487/base1000.xlsx) to confirm the two Colombian rows.
+signals_checked "no" for: McAlister's Deli, Bushu, Estudios Técnicos, Pollo Andino, Sensors Data (no news page opened).

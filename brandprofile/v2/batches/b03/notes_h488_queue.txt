@@ -1,0 +1,28 @@
+h488_queue - queue researcher, 30 Nov 2026. INPUT in_h488.jsonl: 80 lines, all handled.
+Counts: MAIN 9, WATCH 54, DUPS 17. WebSearch used 4 of 6.
+
+MAIN (route): GiFi (C; in judicial reorganisation since 3 Nov 2026 - see distress), Sequa Corporation / Chromalloy (A, 2007 USD 2.7bn
+acquisition - old; owner Veritas Capital since Dec 2022), Imagine Communications (C; unverified Clay bracket only; acquired by
+Lumine Group, TSXV, 1 Jul 2026), McKibbon Hospitality (C; 89 hotels / 11,011 rooms, HOTELS 225), Perceptive Advisors (A, AUM USD 11bn
+Jun 2026), GHO Capital (A, AUM USD 10.5bn; combining with CBC Group, close early 2027), Chemark Rom (B; topfirme filed-accounts
+directory figure, marked unverified), INNOSILICON (C on own-site claims, conf low; Clay bracket unverified), Bäcker Görtz (B, EUR 130m 2022).
+
+DUPS: IN MASTER: Vantage Data Centers (Retained Vantage ...), Hillstone. Holding of an already delivered brand: Icahn Automotive (Pep Boys).
+F1 PARTNER not known to check.py: Loop Earplugs - Official Earplug Partner of McLaren F1 Team (2025, renewed 5 Mar 2026). Suggest adding to roster.
+Listed: Modiin Energy (TASE). Closed/merged: Mercury Asset Management, Celeno (now Renesas), EACOM (Interfor).
+Not a separate company / same-brand subsidiary: Entel PCS, Pak Suzuki Motors, Genzyme Flanders (plant), Magnolia Network (channel),
+Lot No. 40 (brand), IMOU Italy (sales entity), PowerChina Colombia branch, coubic (now STORES, Inc.), Clinique du Parc Monceau (Almaviva Santé clinic).
+
+No page (WATCH with lead only): Mega Saver (cspdailynews.com 403 - refused), ArmourZero (403 - refused), Hydo (503), DynaSteel (empty),
+Geo Energetica (DNS), Ventaleon, BP Rights, BPG IV (unidentified SEC borrower names), Aretto, Clinique des Princes (DNS), RPS Technologies,
+AgVend (safety check rate-limited). Drivator Equity AB: drivator.com DNS failure; allabolag not used (off limits).
+
+Refused / not used: cspdailynews.com 403, armourzero.com 403, businesswire.com 403, fsncapital.com 403, harveynorman.com.au bot check.
+WebFetch safety check rate-limited at times (acg.com.au, abr.business.gov.au, novomix.com.br, ui-investissement, naxicap); retried once later only.
+chemark.ro 421 twice; sequa.com and paksuzuki.com.pk 503.
+
+Leads for other researchers (not in this input, check.py NEW): STORES, Inc. (Japan, st.inc - commerce/booking platform that took in Coubic);
+Almaviva Santé (French private clinic group); AAMCO and Precision Tune Auto Care (Icahn Automotive franchise brands); CBC Group (Singapore
+healthcare PE, USD 10.8bn AUM - check.py's delivered 'CBC Co' looks like a different company); The Comfort Group / Sleepyhead (NZ parent of
+SleepMaker per search summary). Data check: Australian Comfort Group revenue AUD 162.3m is ATO total income (class A source) but no
+page-stated Route B support was found, so it is in WATCH.

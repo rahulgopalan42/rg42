@@ -1,0 +1,46 @@
+NOTES h485_queue (queue researcher, 30 Nov 2026). INPUT in_h485.jsonl: 80 lines, all handled.
+Totals: MAIN 10, WATCH 52, DUPS 18. WebSearch used: 3 of 6 (DRB/Vontier, Baoruilong revenue, Amber Therapeutics funding).
+
+RESEARCHED - MAIN (10)
+Route A: Pathway Capital Management (AUM > USD 95bn, Nov 2025; acquired by Clearlake Jun 2026 - parent Clearlake delivered b01);
+  DRB Systems (USD 170M revenue expected 2021 per Vontier SEC exhibit - old figure; subsidiary of listed Vontier);
+  Amber Therapeutics (USD 100M Series A, Jun 2024, release on BioSpace; site amber-tx.com).
+Route C: Sciens Building Solutions (2,500-3,000+ staff, 40+ acquisitions, Jaguars NFL sponsorship Jul 2026; owner Carlyle = current F1 partner, noted);
+  Dresser Utility Solutions (850 staff, RMG acquisition Oct 2026; Blackstone ETP agreed to buy from First Reserve);
+  Unilode Aviation Solutions (145,000 ULDs, 600+ staff, 550+ airports - 2021 EQT release; 2026 airline contracts);
+  Enex (450+ Shell stations, 200+ upa! stores; Portal Chile rank 21; 100% Quiñenco, listed parent);
+  Roshan (6m subscribers, 900 staff, USD 700M+ invested, AKFED-owned; compliance note: Afghanistan under Taliban authorities);
+  Grote Industries (1,600+ staff, 5 countries; Clay bracket not relied on);
+  Groupe Synov (1,000+ staff, 14 entities, 10 French sites; EUR 170M only in LinkedIn text via Clay = unverified).
+
+WATCH (52, no route shown): Taiv, Brady Solicitors, DYMATRIX, Karinya Trading (ATO AUD 164.3m, business unknown), Klikon Group Holdings
+  (ATO AUD 163.6m; klikon.com.au redirects to AC3), Catch AI, Cookat, Area28, Geeks, Gameplanet, Holiday Inc., Hopae, Claranor, noknok,
+  Hat Creek Burger Co., Liberty Now, Mavik Capital (USD 4.2bn deployed, no AUM), Ambient.ai (only USD 20M round found), Ionisos (11 sites,
+  5 countries, no figure), EA Technology, Braidwater Group, Actionstep, Appwrite, isEazy, Arinex, caVos Biotech, CORDER, GEMS (Saudi; owner
+  unknown since Jadwa's 2019 exit), Gaudena, FES Limited, Area 01 Media (turnover only inferred from rank 2,011 > EUR 118m - does not count),
+  Lakrids by Bülow, Minera Kraftstoffe, Minnoco, Carnegie Club at Skibo, Donckers (EUR 77.5m lead figure, trendstop 403), Empresas Biosur,
+  Dei BioPharma, Ningxia Baoruilong, Ningxia Baoting, Beijing Huakeyi Instrument, Action Media Holdings, Retail Apparel Group, Quadra Tooling,
+  Chiriqui National Railroad, Bobcat of Connecticut, Ekbo Capital, Tieto-Tapiola, NTV Bangladesh, C.I. West Metals (COP 368bn, loss),
+  Paulson & Co., John Good Group.
+
+LEFT OUT - DUPS (18)
+  listed: Rogers (Fido/chatr), SEACOR Marine (NYSE: SMHI), Kuo Brothers (TPEx 8477), Feronia (TSXV).
+  duplicates / F1 partner: The Bicester Collection (= Value Retail, delivered b03), BUKO Waakt (BUKO = F1 partner, Dutch GP),
+    Aetherflux (renamed Cowboy Space, delivered b03), Grupo Armas Trasmediterránea (operations sold to Baleària, delivered b02).
+  not a separate company / same-brand subsidiary: Skechers Colombia (Skechers delivered b02), Marcus Hotels & Resorts (The Marcus Corporation),
+    LIQAL (now Dover Fueling Solutions), Fuji Oil Europe (Fuji Oil Group), Del Monte Kenya (Del Monte Corporation, NYSE: DMC), Machete Music (UMG label).
+  merged away / closed: Advanced Microgrid Solutions (Fluence), Apptus (acquired), Unique Pub Company (Enterprise Inns 2004), TeamBuy.ca (closed).
+
+NO PAGE (written to WATCH with the lead only): Catch AI, Gaudena, FES Limited, Lakrids by Bülow (lakrids.com 503 twice), Dei BioPharma,
+  Action Media Holdings, Retail Apparel Group, Quadra Tooling, Chiriqui National Railroad, Ekbo Capital, Tieto-Tapiola (largestcompanies page aborted).
+
+ACCESS: refused and not retried by any other route: ir.seacormarine.com (403), trendstop.levif.be (403), 3i.com portfolio (403).
+  WebFetch safety check rate-limited (one later retry only): baleariacanarias.com (worked on retry), quinenco.cl (worked via /en/),
+  enex.cl (second retry not attempted beyond pages already read), ionisos.com (worked via /en/), unilode.com (worked on retry), johngoodgroup.co.uk (worked on retry).
+  Hosts that did not resolve (not retried): sciensbuilding.com (correct site found via Carlyle: sciensusa.com), skechers.com.co,
+  amber-therapeutics.com (correct site amber-tx.com), retailapparelgroup.com.au, dei-biopharma.com, delmonte.co.ke, westmetals.com.co,
+  tietotapiola.fi, ekbo.fi, areaonemedia.com.
+  No search-engine result pages fetched; no curl used.
+
+LEADS FOR OTHERS: Baleària (delivered b02) now owns the Armas operations. Clearlake (delivered b01) owns Pathway. Possible check: whether
+  Enex still owns US/Paraguay operations (not on pages read).
