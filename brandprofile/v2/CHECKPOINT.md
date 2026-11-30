@@ -16,7 +16,19 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 29 Nov 2026 22:08 UTC (newest).** Nothing sent since 22:01. z06 APPLIED at 22:07 (not yet in a file the user has):
+**STATE AT 30 Nov 2026 04:26 UTC (newest).** USAGE LIMIT: at about 22:08 UTC on 29 Nov every researcher stopped with "You've hit
+your weekly limit, resets 4am (UTC), out of usage credits" (the second time the run has used up the account's allowance; the
+first was 28 Nov). The worker restarted and the old agents are not addressable (ListAgents shows none), so at 04:22 on 30 Nov the
+cut-off keys were launched again, each told to keep the lines already written and do only the rest. Complete when the limit hit:
+h178, w57. RUNNING at 04:26 (twenty): h174, h176, w56, w58, o05, o06, o07, r46-r57, d20 (w59 is back). `newpairs.py` ran at 04:25:
+41 master pairs -> `d20_dedupe_master10` -> dec_master_11.jsonl; 63 within pairs, within_11 -> `d21_dedupe_within_k` ->
+dec_within_11.jsonl (d21 is first in pending). WHEN BOTH ARE BACK: dedupe_apply.py b03, build with --hold, tier_sort, vcons,
+to_xls, cmp_xls, send, list page, coverage workbook, commit. That file carries z06 (Chryso, TV8, Guangdong Jingbangda off; Yanwen
+Logistics held), the owner checks and h175-h179. Nothing has been sent since 22:01 on 29 Nov. Check-ins: 05:10 UTC
+(`trig_01T1aVAiP3maRKMpwq18qUxm`), 1 Dec 00:10. If the limit stops the run again: the weekly allowance is the user's; say so in
+the next message and do not expect the run to finish the backlog within one allowance (about 85,000 names not researched).
+
+**STATE AT 29 Nov 2026 22:08 UTC.** Nothing sent since 22:01. z06 APPLIED at 22:07 (not yet in a file the user has):
 `manual_dups.json` +5 out (Chryso, Quickmart, TV8, VDK Groep, Guangdong Jingbangda Supply Chain Technology), `ver_z06.jsonl` (14
 patches), `hold_extra.txt` (VDK Groep settled; the Yanwen line now names the record, "Yanwen Logistics": under the old wording it
 was NOT held, so it is in the 21:38 and 21:58 files; 17 of the 33 questions stay unconfirmed and their holds remain). In the user's
