@@ -1,0 +1,29 @@
+h324_queue - queue researcher, 30 Nov 2026. INPUT in_h324.jsonl: 80 lines, all handled (MAIN 11, WATCH 51, DUPS 18).
+
+RESEARCHED - MAIN (11)
+Route A: DoorLoop (equity USD 130m added from rounds on its About page: 10m seed 2021, 20m A 2022, 100m B 2024 led by JMI); andar (revenue KRW 236.7bn 2024, ko.wikipedia; Echo Marketing 70.91% parent).
+Route B: Arcona AB (turnover just over SEK 1.5bn 2025 on its own page; Veidekke group since 2014); RIPCONCIV Construcciones Civiles (Supercias 2025: sales USD 98.8m, net profit USD 5.3m, 13,715 staff; Supercias sector 'Mercado de Valores' - probably a debt issuer, a Cia. Ltda. cannot list shares).
+Route C: Neuroth (1,350 staff, 280 sites, 8 countries); Steak 'n Shake (426 locations, 20,732 staff; Biglari Holdings, NYSE); Les Petits Chaperons Rouges / Grandir (about 800 nurseries, 5 countries; revenue figure only from 2015); DexKo Global (Brookfield; 65,000 products, 40,000 customers, 40+ AL-KO sites on 4 continents); South Star Drug (500+ stores, Top 500 Corporations; page names Robinsons Retail); Armonea (103 locations; Trends Top no. 2 in Belgian elderly care, overall rank 737); Boulangerie Sophie Lebreuilly (1,200+ staff, 90+ bakeries, 2 workshops).
+
+WATCH (51): no route shown. Of these, 'no page' (nothing about the company opened; lead figure kept as unverified): Artima, Biaoguo, bioFeeder, Alleasing, CAES Systems, Enrichment Technology Company, Bouvier Gestion, LXE Hearing, Golden Star Ferries, Ploder, Sunenergy, Hiley Automotive Group, Freeform, Bharat 24, ABL Finland (association list only).
+Route B band without stated support: Sem Lastik (TRY 3.41bn net sales FY2025, ISO 500), Liuzhou Yangruiming Materials (RMB 628m, city top-100 list).
+One indicator only: Sunshine Gasoline Distributors (448 stores, CSP 2026 rank 19), Avidbots (12+ countries), Quandela (130 staff; funding not on its pages), Hofmann Menue (1,200 staff from PitchBook only).
+Database brackets contradicted by pages: BIOSTRIKE (start-up voucher company), Bharat 24 (Clay USD 1-10bn).
+Parent figure only: No7 Beauty Company (The Boots Group, already delivered b02), Fresh N' Famous Foods (Jollibee, listed).
+
+LEFT OUT - DUPS (18)
+Listed: Star Health (NSE/BSE since Dec 2021), ImageSat International (TASE 2022), Access Bank (NGX: ACCESSCORP), SulNOx (AQSE), KUEHG = KinderCare (Wikipedia infobox NYSE: KLC; article text inconsistent; investor site 403 - reviewer may confirm).
+Merged away: Intrawest (into Alterra, already delivered), Healthcare Trust of America (into Healthcare Realty, NYSE: HR, Jul 2022).
+Already delivered / duplicate: Sewell Automotive, People Electrical Appliance Group (= People Holding Group), Unite Private Networks (combined with Segra, delivered; Cox Enterprises in master), Premier Restaurants Latvia (McDonald's operating entity of Premier Capital / Hili Ventures, delivered; McDonald's flagged F1 partner), Cactus Jack Records (POSSIBLE master 'Cactus'; artist imprint).
+Not a separate company: Hyundai Motor Group (its own legal page: not a company), Bertelsmann Content Alliance (Bertelsmann initiative; Bertelsmann delivered).
+Not a commercial prospect: L.A. Care (public authority), AMTAB (City of Bari's bus company), Esporte Clube Bahia (football club, 90% City Football Group).
+Compliance: Intercam Banco (FinCEN primary money laundering concern, Jun 2025; CNBV intervention).
+
+SOURCES REFUSED (final, not worked around): group.neuroth.com 403; investors.kindercare.com 403; sec.gov exhibit (CAES) 403; freeform.co 403; goldenstarferries.gr 403; mcdonalds.lv 403; chinapeople.com 403; intercam.com.mx 403. WebFetch safety check was rate-limited for www.no7beauty.com, www.biglariholdings.com, group.neuroth.com (not retried in a loop). Wikipedia returned 429 to curl; WebFetch used instead. Many sites gave no answer or 503 (no7beautycompany.com, upnfiber.com, ploder.at, sunenergy.it, hofmann-menue.de, abl.fi, lac-co.co.jp, alleasing.com.au, enrichment-technology.com, lxehearing.com, bouvier-gestion.fr, caes.com, amtab.it, artima.nl, anjou-volailles.fr, sophielebreuilly.com, bharat24live.com).
+The Supercias 2025 ranking workbook (public, official) was downloaded to scratch to read one row and deleted at once; nothing kept.
+
+WebSearch used: 5 of 6 (Intercam; Star Health + HTA; People Electrical revenue - nothing found; UPN; Hofmann Menue).
+
+SIDE LEADS seen (not researched, for the register): Premier Capital plc (Malta, McDonald's licensee, revenue > EUR 710m, bonds listed, owned by Hili Ventures - delivered; trades only as McDonald's); Ten Coves Capital (Bettercomp's investor; NOT FOUND ANYWHERE); Veidekke (Arcona's parent; on disc_k03).
+
+OPEN: Echo Marketing listing (andar parent), Robinsons Retail stake in South Star Drug, Veidekke listing, Armonea owner (Colisee?), Grandir current shareholders, CAES status inside Honeywell, DexKo revenue.
