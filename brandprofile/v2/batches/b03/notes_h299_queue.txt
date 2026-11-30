@@ -1,0 +1,33 @@
+h299_queue notes (30 Nov 2026)
+
+INPUT: in_h299.jsonl, 80 lines. All 80 accounted for: MAIN 20, WATCH 43, DUPS 17.
+check.py run on every name with and without website, plus variants (legal suffix dropped, English/trading names, parents).
+
+MAIN (20): Crop's (group, EUR 620m; input entity Crop's Ready Meals), Kitaka Denki (B), Motolite (C), Honshu-Shikoku Bridge Expressway (A, toll revenue JPY 70.2bn FY2025),
+Gee Automotive (C), Far East Hospitality (C; parent Far East Orchard listed, ultimate Far East Organization IN MASTER, Toga delivered b03: possible overlap),
+MacLean Power Systems (C, Blackstone), Johns Hopkins Aramco Healthcare (C; parent Aramco is F1 partner), Lasko (C), Guild Mortgage (A, Bayview USD 1.3bn take-private),
+Levelpath (A, over USD 100m raised, stated total), RackBank (C), Billease (C), Fermax (C), NourNet (C), Daiohs (C), Alliance Electronics (C), AmazingTalker (C),
+Sattva Group (C; input name Salarpuria Sattva), Laboratoires Gilbert / Groupe Gilbert (C).
+Many Route C records rest on the company's or owner's own pages only: marked unverified in exception_note, conf low.
+
+DUPS (17): Omni Hotels (master), Salvador Caetano Auto Africa (master parent), Ersa (Kurtz Ersa delivered), Members Exchange (MEMX delivered),
+Feastables (brand of Beast Industries, delivered; note for that record: Feastables 2024 sales ~USD 250m, profit >USD 20m per Bloomberg/Gulf News),
+Efor Gubre (Efor Holding delivered); listed: Bank Makramah (PSX), Dusit Thani (SET); F1 partner: Quintevents (quint.co lists Formula 1);
+not separate / vehicle: Far Eastern Group, Covioriente (single project), Atlas Copco SAE, GSK Capital, Greenbrier Mexico, PasswordBox (now True Key);
+not a commercial prospect: Mapua University, Export-Import Bank of China.
+
+WATCH (43) includes the 'no page' cases (lead figure kept, marked unverified):
+no page: Magimix (403 refused), PES Colombia (503), Fujian Jiebangwulianwang (503), SV Lakshmi International (DNS), GRUPASSO (DNS), Fresco Georgia (404),
+Butler Capital Partners (503), Gleeds (403 refused), Kris-Tech Wire (parked domain), Comium (503), Belgomazout (DNS), Taishan Beer (domain serves unrelated site),
+Joe Gibbs Racing (403 refused), TADA (no text; mvlchain.io 403 refused), Biological Industries (503), AdHawk Microsystems (DNS), China Shine (404), Plasticos Rival (DNS).
+Others in WATCH with pages but no qualifying figure: Gulf Capital (AUM counters render as placeholders), NewSpace Research, Globus Family of Brands
+(Avalon Waterways brand already delivered), G.S. Long, Schoox (Vista since 2021), Davao Doctors Hospital, Charbonnel et Walker, ParityQC, Push Doctor,
+Frescatto, Iberconsa, Base Operations, Formas AI, Healthily (GBP 51m raised, below threshold), Amal Therapeutics (HTGF exit), Barvinok (sold 2015), Functionalab,
+ALGO ARTIS, Ono Hawaiian BBQ, Invenda, Eva Solo, Circle Cardiovascular Imaging, Bill Forge (Kedaara exited, buyer unnamed), Alteon Health (realized 2022), Milvus Robotics.
+
+Refused sites (final, not retried with any other agent): magimix.com, gleeds.com, joegibbsracing.com, mvlchain.io, trendstop.levif.be, businesswire.com.
+WebFetch safety check rate-limited once (groupe-gilbert.fr, mapua.edu.ph, joegibbsracing.com, macleanpower.com, kedaara.com); retried once later as allowed.
+Hosts that did not resolve (may need network allow-list or do not exist): svlakshmi.com.au, grupasso.com.br, ir.guildmortgage.com, nournet.com.sa,
+adhawkmicrosystems.com, belgomazout.be, rival.com.ec.
+WebSearch used 6 of 6: Gee Automotive revenue (no figure), MacLean ownership, Guild/Bayview, Levelpath total, Feastables sales, Sattva figures.
+Sattva: crisil.com rating rationale opened with WebFetch (normal reader, no refusal).
