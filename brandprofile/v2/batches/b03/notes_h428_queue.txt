@@ -1,0 +1,34 @@
+h428_queue NOTES (30 Nov 2026). Input in_h428.jsonl: 80 lines, all handled.
+Result: MAIN 14, WATCH 45, DUPS 21 (80). WebSearch used: 5 of 6.
+
+MAIN (route): Ernest Doe / Doe Holdings (A revenue GBP 151.0m FY2025, Companies House accounts); Vertex Holdings (A AUM USD 7.0B, own site);
+ALSA (A revenue GBP 1,488.3m FY2025, Mobico results RNS PDF; subsidiary of listed Mobico; operates in Bahrain and Saudi Arabia);
+Green Bay Packers (A: national revenue USD 453.2m on packers.com; total USD 753m only from a search snippet, marked estimated);
+Quest Nutrition (A: USD 1bn acquisition by Simply Good Foods 2019, Wikipedia; figures old; parent site 403);
+Vulkan Gruppe (A estimated: ~EUR 280m = entry threshold of rank 1,000 in the 2026 family-firm ranking; vulkan.com 403);
+Dries Van Noten (B: EUR 89.6m from the lead's Trends Top reading, unverified here because trendstop refused; Puig majority backing);
+LiveU, Grass Valley, FCR Media, Tatravagónka, SPL linen, Runwood Homes, Jinjiang Gangyi (all C on indicators).
+Grass Valley's revenue and staff are Clay rows (unverified); its USD 220m is debt, used only as a scale indicator.
+
+DUPS: IN MASTER: Aquasec (Aqua Security), Mecachrome. Listed: ICB, Islami Bank Bangladesh, Wah Seong (now Wasco Berhad), Vinte.
+Not a separate company: Grant Thornton China (network member; Grant Thornton on master), Arcos Dorados Chile (F1 partner match),
+Daikin Belgium, DAF Trucks België, Kemira Chemicals Oy, SumTotal (Cornerstone, already delivered), GPM Investments (ARKO),
+Times Car (Park24 group), Gamko (ITW division), Full Circle (EA studio), CourseKey (now Portico), PTT Philippines (PTT brand, PTTOR).
+Gone: Cruz Foam (IP sold to TemperPack), Advanced Inhalation Research (historic Polaris holding). Same company: Vulkan = Vulkan Gruppe.
+Not verified on an opened page (from general knowledge, flagged): ARKO Corp and Simply Good Foods / Puig listing status (Quest and DVN parent_listed left "requires verification"); DAF = PACCAR group.
+
+Leads corrected: Smag Group revenue is RON 242m (2024) = about EUR 49m, not EUR 89.6m. Soulshine Farms: Platinum Equity provided credit, not ownership.
+Runwood Homes: Evera Living Runwood Topco/Bidco companies set up Aug 2026 at its address: likely ownership change (inferred).
+Donaldson Timber Systems is a loss-making subsidiary of James Donaldson Group (parent not researched; check.py NEW).
+Ruby Energy: only the intermediate holding company's accounts read (GBP 33m dividends from subsidiaries in 2024); group turnover not found.
+
+Refused (403, final, not worked around): vulkan.com (a second path was also tried by mistake, also 403, nothing obtained), ernestdoe.com,
+park24.co.jp, vinte.com.mx investor page, thesimplygoodfoodscompany.com, mobicogroup.com page (the RNS PDF on the same host opened),
+rappler.com, puig.com, cspdailynews.com, trendstop.levif.be, alsa wiki 404. 503: rubyenergy.co.uk, icb.gov.bd, seka.com.gr, pttphils.com,
+northia.com.ar, edwardsoil.com. 429: unquote.com, burgasbus redirect. Did not resolve: doe.co.uk, vulkan-gruppe.de, jic.com.cn,
+jic-capital.co.jp, fresmar.com.co, 1percentclub.club, botniamarin.fi. Companies House scanned accounts read as page images (Doe, Ruby, Donaldson).
+
+No page (WATCH with lead's data only): Comercializadora Fresmar (lead COP 415.4bn revenue, unverified), Bakery (Egeria->3i, name unknown),
+Edwards Oil Co., 1% Club, Rappler, Azalea (BBDC filing too large to fetch), Botnia Marin.
+Signals: news pages read where they existed (Doe via accounts, Vertex, Padecasa, LiveU, Simply.TV, BreezeBio, Umwelt, Packers, Grass Valley, ALSA via results).
+Open questions for the build: whether a sports club (Packers) counts as a commercial prospect; JIC Capital identity not confirmed (Japan Investment Corporation assumed, quasi-public).

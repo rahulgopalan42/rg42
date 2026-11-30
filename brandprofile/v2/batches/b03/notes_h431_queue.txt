@@ -1,0 +1,26 @@
+h431_queue (queue mode), 30 Nov 2026. Input: in_h431.jsonl, 80 lines, all handled.
+Every name run through check.py with and without website, plus suffix-free / English / parent variants (Warema Renkhoff, Scott Bader Company, Western Bulk, Thyssengas GmbH, Walser Automotive Group, Health Fitness Corporation, Trustmark, Sharecare, New Television S.A., Champions Group Holdings, Service Champions, Key Foundry, Hearst Communications, Gulf Oil Limited Partnership, Gildemeister, Balmain, TANESCO, Puerto de Barranquilla, PRO Unlimited, ChamSys, Kino Flo, Lumine Group, BDO, Codeway Group, Cubico Group, GTAA, Freshworks and others).
+WebSearch used: 3 of 6 (Cynerio acquisition, TOMIA owner, Walser revenue).
+
+RESEARCHED
+MAIN (15): SK keyfoundry (A revenue), Warema (A revenue, 2021 figure), Tanzania Electric Supply Company / TANESCO (A revenue, state-owned), Balmain & Co (B revenue + FUM), Sociedad Portuaria Regional de Barranquilla (B revenue + profit), Hearst Television (C; PARENT ON MASTER: The Hearst Corporation; kept under the open subsidiary question), Champions Group (C), Scott Bader (C), Thyssengas (C), Automotores Gildemeister (C), Magnit (C; the US workforce firm, not the Russian retailer), Chauvet Lighting (C), Codeway (C), Walser (C; revenue only in a search snippet, marked estimated), Toronto Pearson (C; operator GTAA is a non-profit: user to decide eligibility).
+WATCH (49): 1Balance, AegisAI, GoFreight, Dataplor, Zip Water, Bistrots Pas Parisiens, BAART Programs, D'Angelo & Sons Construction, Galaxy Graphics, Brilliant Plumbing International, HealthFitness, Healthways, Star Channel, Apoyo Y Logistica Industrial Canarias, Banook, Intermarket, Anshanshidaguangmingxiran, Sun Tyre & Wheel Systems, Broman Group Oy, Elmer's Restaurants, Burns Engineering, Ensemble Investments, Tomia, Newport Healthcare, Stella Environmental Services, Redbud, Apian, Comnovo, Fitek, Armo, GOHOO, LTL Pharma, Mellerio, Bizao, CDCI, YKT Filo Kiralama, Wavah Group, Bring Out, Cypher Wallet, Decoy, Easy Bathrooms, Jinjiang Handong Trading, Cloutfit, Casquip Starch, National Bedding Company, Custom Ingredients, Found Performance, Glassbox Asset Management, Solutionreach.
+
+LEFT OUT (DUPS, 16)
+Listed: Wilmar International (SGX), Rizal Commercial Banking Corporation (PSE), Ittehad Chemicals (PSX: ICL), Milky Mist Dairy (IPO completed per its own IPO page; listing date not on page), Western Bulk Chartering (Euronext Growth Oslo).
+Not a separate company: Cynerio (acquired by Axonius, July 2025), Garrett Thermal Systems (Honeywell UK legal entity), Linatex (Weir product range), K2 Advisors (Franklin Templeton; brand retired Oct 2024), 1click (acquired by Freshworks), Danone Rotselaar SP (Danone site), BDO Australia (member firm of BDO, which is IN MASTER).
+Single-project vehicle: MCV (Midland Cogeneration Venture), Ovidiu Development (power producer, 9 staff).
+Closed: Mojo 3G (Thai MVNO, closed Jan 2017).
+F1 brand: Gulf Oil (US Gulf Oil LP uses the Gulf brand; Gulf Oil International is a current F1 partner per check.py).
+
+NO PAGE (written to WATCH with the lead's data, marked): Brilliant Plumbing International (hhsn.cn does not resolve), Healthways (healthways.com does not resolve), Sun Tyre & Wheel Systems (parked domain), Broman Group Oy (broman.fi redirects to an unrelated host), Elmer's Restaurants (elmers.com 403), Burns Engineering (503), Ensemble Investments (parked domain), Bizao (domain redirects to an unrelated US tyre shop), CDCI (does not resolve), YKT Filo Kiralama (ykt.com.tr is another firm), Wavah Group, Bring Out (do not resolve), Cypher Wallet (503), Cloutfit (blocked), Casquip Starch, National Bedding Company, Custom Ingredients (503), Found Performance (parked), Glassbox Asset Management (does not resolve).
+
+REFUSED SITES (not retried by any other route): trendstop.levif.be (403), elmers.com (403), easybathrooms.com (403), hearst.com/broadcasting (403), cloutfit.ai ('Your request was blocked'). ibisworld.com returned 405 on the second try (first try hit the shared safety-check rate limit). Several domains hit the WebFetch safety-check rate limit once (codeway.co, ibisworld.com, bringout.co.jp, spventures.com.br); codeway.co and spventures.com.br opened on the single retry.
+Hosts that did not resolve (may need allowing, or may not exist): www.healthways.com, www.glassbox-am.com, www.wavahgroup.com, www.bringout.co.jp, www.cdci.ci, www.hhsn.cn.
+
+Points for the build / user:
+- Tomia's lead came from vistaequitypartners.com/companies (page, not the Vista site map); it is on WATCH in any case.
+- Newport Healthcare's lead came from the Onex site map (onex.com/sitemap-0.xml); researched from its own site, WATCH.
+- Easy Bathrooms: the Grant Thornton PDF was read with pdftotext from the WebFetch download; it names the entity CUBICO GROUP LIMITED (Easy Bathrooms), rank 50.
+- TANESCO revenue converted at about TSh 2,330 per USD (no fixed rate in the brief).
+- Hearst Television and Toronto Pearson need the user's decisions (parent on master; non-profit operator).

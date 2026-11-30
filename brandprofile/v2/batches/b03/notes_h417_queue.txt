@@ -1,0 +1,53 @@
+h417_queue (queue mode), 30 Nov 2026. INPUT in_h417.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 17 | WATCH 34 | DUPS 27 | not researched 2 (total 80).
+
+MAIN (route): Octus (formerly Reorg) A transaction USD 3.535bn (LSEG deal, Oct 2026); Chicago Cubs A (Forbes est. revenue USD 599m,
+valuation USD 5bn); Cincinnati Reds A (Forbes est. revenue USD 336m, valuation USD 1.6bn); Cohen & Co C (900 staff, ETF audit ranking);
+Confluent Medical Technologies C (2,000+ staff, 8 sites in 3 countries; not Confluent Inc.); Freeport LNG C (DOE 1.4 bcf/d authorisation,
+about 20% of US LNG exports pre-2022); Comando G8 C (named enterprise customers, national bases; staff/revenue only from Clay = unverified,
+conf low); Covelya Group B (Kraken Robotics bought it for CAD 615m, closed 2 Jul 2026; now a subsidiary of TSX-V-listed Kraken);
+Drum Asfalt B (RON 525.6m 2024 turnover, profitable, fast growth; topfirme.com directory of filed accounts); Libyana C (6.3m subs, 800+
+staff; state-owned); Anhui Shuguang Chemical Group A (revenue CNY 3.54bn 2024 from its withdrawn Shanghai IPO prospectus via 36Kr and
+Stockstar); JLA C (about 900 staff, 22,000+ customers; Cinven since 2018); Tameeni A sponsorship (shirt sponsor of nine Saudi Pro League
+clubs 2025-26); Seventh Generation A (old figures: USD 200m revenue 2015, Unilever deal ~USD 700m 2016; conf low);
+La Financiere de l'Echiquier A (AUM about EUR 26bn, Apr 2026); Agricola Ancali C (1,123 workers, SII top sales band, 12 farms;
+78% Bethia S.A.); Sinopec Lubricant C (60+ countries, Singapore plant, named customers; 2019 page; lubricant category close to blocked).
+
+LEFT OUT (DUPS 27): listed 6 (Strabag, Honda Atlas Cars, Thai Rubber Latex, Philippine Telegraph and Telephone (PSE, trading suspended),
+Petropoulos AEBE, Borgestad); already delivered / master 3 (Coolblue Belgie, Conway = Conway The Convenience Company, Sokos Hotels = S Group);
+not a separate company 8 (Bluehole = Krafton, Fitbit = Google, Securitas Colombia, Securitas A/S, Diversey Espana (Solenis), Toyota Motors
+de Mexico, Fishlabs (Embracer studio), Bharti Airtel International = holding vehicle); merged/closed 5 (Platfora, Anobit, Marcum = CBIZ,
+Air Sinai, Brantu (domain for sale)); holding vehicles 2 (Violas SGPS, Acek Desarrollo y Gestion Industrial); not a commercial prospect 2
+(CPA = Wheeler Accountancy, a small Santa Barbara practice mismatched to a Clay row; Bad Vibes Forever = music-copyright estate vehicle);
+Russian/sanctioned 1 (IFD Kapital Group).
+
+NOT RESEARCHED (no page identifying the company):
+- Aurelia Netherlands: only lead is a borrower line in the Blue Owl (OBDC) 10-Q; the filing is over 10 MB and WebFetch cannot open it; no
+  company site identified.
+- Surmann: "name recalled" lead with no list page; surmann.de redirects to a Reformhaus (health-food shop) blog, which is probably not the
+  intended company.
+
+NO PAGE / site refused or failed (WATCH written with what was found, or noted in the record):
+- 403 (refused, final): toyota.mx, krafton.com, libyana.ly, restaurantbusinessonline.com (Technomic Top 500 figures for Costa Vida and
+  Duffy's), lubesngreases.com, hartenergy.com.
+- 503 / not resolving: freeportlng.com (and its SCIR pages), paulsrud.no, acek.es, drumasfalt.ro, astirpalace.com, errevisystem.it,
+  fishlabs.net, comandog8 news (2020 only), pcmotorgroup.co.uk/.com, peiraiki.gr, ahsgchem.com, hanggongyan.com, sinopecgreatwall.com.
+- Rate-limited safety check (retried once): portalchile.org, ancali.cl, lialijewellery.com, sinopecgreatwall.com, lbpam.com.
+- proff.no was read once by WebFetch (it answered) for Roar Paulsrud; because earlier sweeps found proff.no refusing scripted requests,
+  its figure is noted in the record but not relied on.
+
+FIGURE QUESTIONS FOR THE BUILD:
+- Roar Paulsrud AS: largestcompanies.com lists NOK 1.29bn turnover; proff.no gives NOK 5.5m and 1-4 staff. Kept in WATCH as unverified;
+  the list figure is probably a unit error.
+- Covelya, Freeport LNG, Sinopec Lubricant: search-result summaries gave extra figures (Covelya 2025 revenue guidance CAD 249-275m;
+  Freeport ~USD 12bn project debt; Great Wall 1.58m t domestic volume). Not read on a page, so not counted (recorded in exception_note).
+- Astir Palace Vouliagmenis: top-5 Greek tourism company by 2024 EBITDA (ICAP CRIF), but no per-company figure: WATCH.
+- Cohen & Co, Confluent Medical, Comando G8: revenue only a Clay bracket (unverified); they rest on Route C indicators.
+
+NEW LEADS seen during research (check.py NEW, not researched here): Gonvarri (Riberas family steel processing, 27+ countries), Cotesi
+(Violas family ropes/nets), Bethia S.A. (Chilean group, parent of Agricola Ancali), Sonardyne (Covelya's main company; now Kraken-owned),
+Cegeka (Belgian IT group, owner of Citymesh), Golchha Organization (Nepal), Grant Thornton Advisors (now owns CBIZ/Marcum; check.py:
+POSSIBLE Grant Thornton on master).
+
+WebSearch used: 6 of 6 (Freeport LNG, Covelya price, Anhui Shuguang, LFDE AUM, IFD Kapital, Sinopec Lubricant).

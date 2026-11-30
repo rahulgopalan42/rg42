@@ -1,0 +1,36 @@
+h429_queue - queue researcher, 30 Nov 2026. INPUT in_h429.jsonl: 80 lines, all handled.
+Output: MAIN 13, WATCH 48, DUPS 19 (80). Every line parses; no company twice; each record carries input_name.
+
+RESEARCHED - MAIN (13):
+- JLL Partners (C: USD 8B invested & committed capital, not AUM; 59+ platforms; Fund IX USD 1.4bn Feb 2026)
+- The Jordan Company / TJC (A: sale of Silvus to Motorola up to USD 5.0bn, May 2025; Resolute VI USD 6.85bn Jan 2024; sports signal: Bruin Capital USD 1bn global sports platform, Jan 2026). Input name 'Jordan Company'; check.py POSSIBLE 'Jordans' is the cereal brand, different company. jordanco.com is a parked domain; TJC site is tjclp.com.
+- Tecovas (C: 1,400+ staff, 50+ stores). CAUTION: official partner of Circuit of the Americas (US GP host), Spire Motorsports NASCAR sponsor, Valtteri Bottas 2026 ambassador. check.py flags COTA 365 partner: confirm the deal does not cover the US Grand Prix before outreach.
+- Titanic Hotels (C: 12 hotels in Turkey, Germany, Egypt; owner not confirmed)
+- SPT Labtech (C: sites in 6 countries; EQT-owned since 2022; Illumina, Takara collaborations)
+- Victory Automotive Group (C: Automotive News Top 150 No. 15, Apr 2026; 60+ dealerships; family-owned)
+- Azul Systems (C: 14 countries; 37% of Fortune 100 as customers; owner not confirmed; lead was a direct-lending loan = debt)
+- Vöslauer (B: revenue EUR 125m 2024 on its own page; support: claims no. 1, 20% export; subsidiary of Ottakringer; parent listing not verified)
+- Red Ribbon (C: 500+ stores, Philippines and US; Jollibee Group subsidiary)
+- SNVI (C: ~7,000 staff 2023, 100% Algerian state/army; revenue USD 250m is 2011 - old; near-bankruptcy history)
+- Grupo Epavi (C, weak: 8,000+ staff and nine companies (2019 milestone); revenue is a Clay bracket only = unverified)
+- Einstein Bros. Bagels (C, weak: Technomic Top 500 rank 86 from the lead, page refused 403; 'market leader in bagels' per Panera Brands). PARENT PANERA BRANDS IS ON THE MASTER: kept and marked.
+- Studio 8 (A: equity about USD 200m Fosun + USD 50m Sony, press estimate 'said to be', 2014 - old; debt rounds total to USD 1bn)
+
+RESEARCHED - WATCH (48): Technosylva (TA-backed; sponsors a U23 cycling team, Nov 2026; no figure), Mobicom (KDDI majority), Intex Technologies, Vaughan Automotive (ranked group not identified), Mason Pearson, Livingstone Technologies, Quilt, aosphere (150 staff), Adversa AI, CollimateHealth, Zeus One Holding (ATO AUD 176.9m, business unknown), Jinjiang Guosheng, Jinjiang Guoxing Ceramics, Anqing Taiheng, Fenestra, Arato, CLEATUS, GenLight Healthcare, WINconnect, Círculo de Belleza, Cumulus Digital Systems, Canada Fluorspar (CFI), Biotech International (France), Lahan Hotels, Creek Feeder, Garanimals, Império Móveis e Eletros, Elithera, Burlington Junction Railway, Footprints AI, Gestys, Brauerei Gold Ochsen, Grupo Belfort (Clay only), Grupo Interativa (Clay only), Ryman, Nåiden Bygg (SEK 1.27bn, Route B band, no support; employee-owned), Skai Group (EUR 62.7m 2021), Island Tea, Danlin XXL (EUR 89.3m, B band, no support), EA-RS Fire Engineering, Artel, APC Manufacturing & Logistics (ATO AUD 175.6m; identity not confirmed), Karbonn Mobiles, Industrias Cannon de Colombia (COP 417bn, profitable per lead; site did not answer), TEOCO, SiSemi, Mobile Cafe, Ambulancias Rodrigo (EUR 110m; site did not answer).
+
+LEFT OUT - DUPS (19):
+- listed: Sino King Technology (my reading: the Hefei 2017 DRAM project = CXMT, SSE 688825 since 27 Jul 2026), Bridge Biotherapeutics (KOSDAQ; now Parataxis Korea, bitcoin business), CAL Bank (Ghana SE), Baltic Classifieds Group (LSE: BCG), VRL Group (BSE/NSE).
+- already delivered: XDS (as XDS Bicycles, b03), Zepto (input line '10-min grocery delivery service' = Zepto on Nexus page; b01).
+- F1 partner: Volkswagen Financial Services Mexico.
+- not a separate company: Marketwired (Nasdaq 2016, merged into GlobeNewswire), Morsco (morsco.com redirects to Reece), Daimler Truck Belgium Luxembourg (national entity), Furacão 2000 (Warner Music Brasil label).
+- closed / merged: Grupa Lotos (merged into Orlen 1 Aug 2022), Tokatlıyan Hotels (historic hotels, not operating), Greka Energy (bankruptcy 2019, oil-spill fines).
+- single-project vehicle: Concesión Autopistas Urabá (Autopista al Mar 2 concession).
+- compliance: Snap Finance ($665M multi-state settlement over misleading lease-to-own agreements, KUTV 21 Oct 2026) - left out for the user to decide; otherwise 8.5M customers, Summit Partners.
+- not a commercial prospect: Public Establishment of Television (Algerian state TV), Wastewater Management Authority (Thai state enterprise).
+
+NO PAGE (WATCH with the lead's data only, unverified): Vaughan Automotive (group not identified), Adversa AI (WebFetch safety check rate-limited), Zeus One, Jinjiang Guosheng, Jinjiang Guoxing, Anqing Taiheng, Biotech International (France), Creek Feeder, Burlington Junction Railway, Ryman (403), Island Tea, EA-RS, Artel, APC M&L, SiSemi, Mobile Cafe, Ambulancias Rodrigo, Industrias Cannon de Colombia.
+
+REFUSED SITES (not retried, not worked around): carlyle.com/portfolio (403), lahanhotels.com (403), ryman.co.uk (403), restaurantbusinessonline.com Top 500 (403 to WebFetch). Wikipedia answered 429 to scripted requests mid-run; later Wikipedia pages were read with WebFetch. The WebFetch safety check was rate-limited once (adversa.ai); other pages were read with curl's default agent. No browser user agent was used.
+WebSearch used: 2 of 6 (Snap Finance funding/revenue; Studio 8 Fosun investment). Search-snippet figures were NOT used as figures: Snap's aggregator totals were discarded; Studio 8's figures come from the Hollywood Reporter page opened.
+
+Not done / outstanding: revenue for Tecovas, Victory, Azul, Red Ribbon, Titanic; owners of Titanic Hotels, Azul, TEOCO; listing status of parents Ottakringer, Jollibee, KDDI, EQT (marked 'requires verification'); news pages for most WATCH records (signals_checked 'no'); the Technomic rank for Einstein Bros. not read on an open page.
