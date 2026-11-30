@@ -1,0 +1,21 @@
+h298_queue (queue researcher), 30 Nov 2026. INPUT in_h298.jsonl: 80 lines, all handled (MAIN 18, WATCH 40, DUPS 22).
+check.py run on every name, with website where known, on stripped/trading names and parents (MB Energy, Marquard & Bahls, FM, Rate, Pon, OYO/PRISM, SFR, Element Materials Technology, GFL, Murugappa, etc.).
+WebSearch used: 6 of 6 (Highland Homes, Jiahui funding, Evidia, Suja owner, Royal Exchange, Suja IPO).
+
+RESEARCHED - MAIN (18): Cinerius Financial Partners (A, AUM EUR 20bn), Highland Homes (A, revenue USD 2.2bn - UNVERIFIED: search summary only, builderonline.com refused 403), Jiahui Health (A, USD 500M funding - unverified, Caplight only), MB Energy (formerly Mabanaft; C; parent Marquard & Bahls IN MASTER - kept and marked), Guaranteed Rate Affinity (C; parent Rate IN MASTER - kept and marked), Swapfiets (C; owner not confirmed), L'Erbolario (C), Phiten (C), Falkensteiner Hotels/FMTG (C), Garber Automotive Group (C), QScale (C; Goldman Sachs Alternatives to acquire), CFC (C), Bento Box Entertainment (C; Fox subsidiary), Facilicom Group (C, 21,831 staff), Crescent Pharma (C), AJi Group (C), Evidia (C - staff/site figures from search summary only), FRESKBANA S.A. (C; revenue USD 104M in Route B band).
+
+WATCH (40): Norky's, Latus Bio (USD 97M Series A, Route B band, no support), Fruit Riot, askelie, ALUVATION, INSTANT SYSTEMS (it is instantsystems.se, Sweden, per Vending Europe page 2), Hylas Yachts, FMH Group, EnSource Energy Services, AlgaleX, Barte, Alliage Care, MehirApp, EnviroSpark, Empower New Energy, Amasya Seker (USD 96M, B band, no support), Aerospares 2000, Bluebird Foods (PepsiCo sub, conflict), Liuzhou Chuangyu Wuzi (B band), Amana Big Bazar, Alma ibudafelag, Bin There Dump That, BBGI (possible passive vehicle), Good Day Pharmacy (B band), WESS (B band), Bank Zimmerberg, NetRom, Allorion, Ken Robotech, Innopia Tech, Nspira (Clay bracket implausible), Royal Exchange General Insurance, Lubi Solar, Jim Russell Racing Drivers School, Eskimo, Bike Bazaar, Aculys Pharma, DAIHO INDUSTRIAL, AI Altius, Chantecler.
+
+LEFT OUT - DUPS (22):
+ listed: Kurogane (TSE 7997, Kurogane Kosakusho), Bet Shemesh Engines (TASE), ALTEO (Budapest; inferred from investor pages), Coromandel Engineering (BSE 533167), Suja Life (Nasdaq SUJA, IPO 7 May 2026)
+ not a separate company / merged / acquired: Beacon (Valero brand), Oxford Ionics (IonQ), BFY Brands (PepsiCo), Baltcom TV (now Bite Latvia), Publicis Communications Norway, NTS (Element, on master)
+ already on master / delivered: FM Global (delivered as FM), GFL Environmental Services USA (delivered b02), Oyo US (PRISM/OYO on master), Altice France (SFR delivered b03)
+ F1 partner: Quint (F1 official hospitality partner)
+ closed: Etna (stores closed), ARI10 (services ended 1 Jul 2026)
+ not a commercial prospect: Export Finance Australia, NYS DOCCS, Grameen (Grameen Bank statutory authority), Malayan Colleges Laguna (college; iPeople listed)
+
+NO PAGE (written to WATCH with lead data, unverified): EnSource Energy Services (ensourceinc.com does not resolve), EnviroSpark (domain is a hosting placeholder), Amana Big Bazar, Alma ibudafelag (almaibudafelag.is does not resolve), Jim Russell Racing Drivers School (site does not resolve, no Wikipedia article), Eskimo (eskimo.gr 503, eskimo.com.gr no DNS), Bike Bazaar (503 twice), Aculys Pharma (DNS failure), DAIHO INDUSTRIAL (not on Advantage Partners page as read), AI Altius (no EDGAR entity).
+
+REFUSED / FAILED SITES: builderonline.com (403), fm.com (403), businesswire.com (403), royalexchangeplc.com (503 Retry-After 3600), innopiatech.com (503), suja.com (503), lubisolar.com -> lubielectronics.com (no data). Page-reader safety check rate-limited for enr.com, ari10.com (retried once OK), bankzimmerberg.ch (retried once OK), chantecler.it (retried once OK). No user-agent changes, no feeds.
+
+FLAGS FOR THE BUILD: figures read only in search summaries (Highland Homes revenue, Evidia staff/sites) are marked unverified in exception_note. Jiahui's USD 500M rests on Caplight only. Latus Bio: May 2026 USD 97M appears to include the 2024 USD 54M (my reading).
