@@ -1,0 +1,35 @@
+h193_queue (queue researcher, 30 Nov 2026). INPUT in_h193.jsonl: 80 lines, all handled.
+Result: MAIN 23, WATCH 39, DUPS 18. check.py run on every name with and without website, without legal suffix and in English/local form.
+
+MAIN (route): Kasteel Metaal (B), Ding (C), Oschadbank (A backing), Chromalloy (A valuation est. >USD 10bn, sale/IPO exploration Oct 2026),
+Anwil (C), North Highland (C), Frankenmuth Insurance (A, USD 1.3bn DWP 2025), H&F (A, JPY 24.9bn FY3/2026, parent AMADA),
+ADB Safegate (C, Carlyle), Teknopanel (B), Purdys Chocolatier (C), Empresa Colombiana de Cementos (B), Arcus Infrastructure Partners (A, AUM EUR 12.4bn),
+Ampcus (C), ACG (C), Leipziger Messe (B), Glamox (A, NOK 4,436m, Triton Fund IV), Chrono24 (A, funding >EUR 200m to 2021, valuation >USD 1bn),
+Sonae Sierra (A, AUM EUR 6.9bn), Flash Express (A, USD 550m raised to Jun 2021), Issey Miyake (C), COMPAGAS (B), China General Nuclear Power Group (A backing;
+check.py says LISTED? because the register names the group after listed unit CGN Power: decide).
+
+DUPS: listed: Kalbe Farma, Major Cineplex, Investec, Cheng Shin Rubber, Bruker. Already delivered / master: Al Dahra, Smart Adserver (= Equativ), DoubleLine,
+Prosper Marketplace, Bavaria, ALLEN, Colas Danmark (part of Colas), Badische Stahl-Engineering (part of Badische group), Banas Dairy (markets as Amul).
+Closed / acquired: DEFY Media (closed 2018), Agnostiq (absorbed into DataRobot). Not a commercial prospect: Agricultural Development Bank of China (policy bank),
+Bipadosa (investment holding, CNAE 6431).
+
+WATCH reasons: Route B band without support (Leburić-Komerc, Gansu Mingsheng Hanhai, MAKE Wellness, Stanion, Aqniet, Mondi Mobilya unverified), one indicator only
+(Farmers Home Furniture, Providus Bank, LG Magna e-Powertrain), no figure (Crystal Bio Solutions, Bahgat Group, Rösle, Atlas Antibodies, Dakota Supply Group, Resonia,
+Altibbi, Aldo Solar, AP Racing, Millers Oils, Hypnos Beds, Central Madeirense, A&W Restaurants, Brasserie de Tahiti, Pacific SOGO, Cube Construction, 20i, Kyte,
+Digi Belize, Xian Electric Engineering, Cadiou Industrie), held for identity (Proyectos y Desarrollos Viales del Pacífico: probable single-project vehicle;
+Agma Lahlou-Tazi: listing status unconfirmed; Rsgx: business unknown).
+
+no page (nothing opened about the company; WATCH with lead fields): Datagen (503), Grupo Jaremar (503), Bengal Group (empty page), Hanco (DNS), Aichi Elevator (DNS),
+Drzavna Lutrija Srbije (503/404), Rsgx (DNS), Cadiou Industrie (503; cadiou.com redirects to Atalian).
+
+Sites refused (403, recorded as refused, not worked around): adbsafegate.com, ding.com, farmershomefurniture.com, sterlitepower.com, glamox.com (incl. its PDF),
+chrono24.com, dsgsupply.com, covipacifico.co, businesswire.com. bangkokpost.com redirects bots to a tollbit paywall: not followed. Not resolving in this session:
+rsgx.com.au, hf-net.co.jp, hanco.com.sa, aichi-elevator.co.jp, ecocementos.com, issey-miyake.co.jp, mondi.com.tr, pacific-sogo.com.tw, bahgatgroup.com, digi.bz.
+Unavailable (503/loops): oschadbank.ua, jaremar.com, cadiou.fr, compagas.com.br, aqniet.kz, lutrija.rs, acg-world.com, datagen.tech, makewellness.com.
+The lead's tech.eu figure for Chrono24 was not used (tech.eu treated as refused); funding taken from a FashionUnited article.
+
+WebSearch used: 6 of 6 (Frankenmuth premiums, Chromalloy, Chrono24, Glamox, Sonae Sierra, Flash Express); each finding was re-opened with WebFetch before use,
+except where noted (Glamox figures from the GLX Holding Q1 2026 PDF on Euronext).
+Figures taken from the lead without reopening the source (marked in exception_note): Teknopanel ISO 500, Leipziger Messe 2024 revenue, COMPAGAS Exame, Mondi ISO,
+Rsgx ATO.
+Open questions: CGN group vs listed CGN Power; Agma listing; Sonae Sierra parent stake; who owns the ~24% of Glamox AS outside GLX Holding.
