@@ -12,10 +12,11 @@ T = open(os.path.join(bd, 'prompts', 'h11_queue.txt'), encoding='utf-8').read()
 a = "companies the user asked about by name and that no research stream had found, each with the figure found on an investor or company page on the day the user asked; confirm the figure, check that each is unlisted and read its news page"
 assert a in T and 'WebSearch limit: 0 (WebFetch only)' in T
 T = T.replace(a, "companies found by the discovery sweeps, Clay searches and earlier discovery runs that nobody has researched, each with the figure and source its lead gave; confirm ownership, listing status and the figure on independent pages, and read the news page").replace('WebSearch limit: 0 (WebFetch only)', 'WebSearch limit: 6, for companies whose own pages will not open or whose figure needs a second source (WebFetch for the rest)')
+ACCESS_ADD = "\nACCESS, added 30 Nov 2026 09:10 UTC (tightens the rule above, never loosens it): never fetch a search engine's results page (google.com/search, bing.com/search, duckduckgo and the like) with WebFetch or curl: searching is done with the WebSearch tool only, within its limit. Before you open a company's own site, read the lead's note: a site named there as refused (403, bot check, challenge page) stays off limits for you too, by any tool.\n"   # added 30 Nov 2026 after two researchers fetched a search engine's results page and a fact checker requested a site that had refused
 new = []
 for n in range(start, start + count):
     if not os.path.exists(os.path.join(bd, f'in_h{n:02d}.jsonl')): break
-    k = f'h{n:02d}_queue'; open(os.path.join(bd, 'prompts', k + '.txt'), 'w', encoding='utf-8').write(T.replace('h11', f'h{n:02d}')); new.append(k)
+    k = f'h{n:02d}_queue'; open(os.path.join(bd, 'prompts', k + '.txt'), 'w', encoding='utf-8').write(T.replace('h11', f'h{n:02d}').rstrip('\n') + '\n' + ACCESS_ADD); new.append(k)
 pp = os.path.join(bd, 'pending.txt'); pend = [l.strip() for l in open(pp) if l.strip()]
 isq = lambda x: re.match(r'^[rgeh]\d\d+_queue$', x) or x.startswith('clay_i')
 disc = [x for x in pend if not isq(x)]; rest = [x for x in pend if isq(x)]; head = []
