@@ -1,0 +1,36 @@
+h328_queue (queue researcher), 30 Nov 2026. INPUT in_h328.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 44, DUPS 19 (80). WebSearch used: 4 of 6 (yfood, Vauban AUM, Brag House listing, Wow Skin Science figures).
+
+RESEARCHED - MAIN (route): yfood (A revenue EUR 150m 2025; parent Nestle is a current F1 partner via KitKat: category conflict recorded),
+Vauban Infrastructure Partners (A AUM GBP 8.8bn per Natixis IM page; same page also says EUR 3bn: conflict noted; parent Natixis IN MASTER, kept and marked),
+Strukton (A revenue EUR 1.6bn 2024, nl.wikipedia; parent Oranjewoud N.V. listed per Wikipedia as of 2023), CRC Group (C: 6,000+ staff, USD 33bn premium placed; CD&R/Stone Point),
+Impact Group (C: 850 staff, 22 companies), Oxylabs (C: 500+ staff, 15,000 clients), Camli Yem Besicilik (B revenue USD 83m, Yasar Holding; ISO page not re-opened, rate limit),
+CARIAD (C: 4,000+ staff, hubs on 3 continents; VW subsidiary, Audi F1 conflict), Matsuura Machinery (B revenue JPY 16.49bn, 80.6% exports),
+Busitalia (C: 2,900 staff, 1,900 buses; parent Trenitalia IN MASTER and FS delivered b03: kept and marked), Osukalns (B EUR 88m, Lursoft via lead),
+Asco Industries (A ~EUR 300m; parent Montana Aerospace listed), Sullivan Tire and Auto Service (C: 125+ sites, Red Sox partnership, ESOP 1,247),
+Wow Skin Science (B funding ~USD 95m; loss-making, falling revenue), Humanic (C: 150+ stores, 9 countries), Frimancha (B EUR 123.8m; parent Vall Companys delivered b03),
+Olga (formerly Triballat Noyal) (A EUR 335m, 2022 figure: old).
+
+WATCH (no route shown): Delisle, Red Rover, Osenat, Opus Group, ISCO Industries, Trico (parent First Brands in Chapter 7 liquidation), Leader Bank, LW Entertainment,
+Origin, eClinical Solutions, Humm Kombucha, eXmoor Pharma Concepts (USD 60m), Asana Rebel, C2MAC Group, Legit Security (USD 73.5m Failory), Bingo Box, AnotherBall,
+Elevate Now, Hunter ST, Sporter.com, Birdman, Econ Healthcare (may be listed: runs an IR site), Angel Island Capital, Antidote, Ecolocity, TradeDepot, Concert Health,
+The Kent Cos., Godrej Infotech (parent Godrej & Boyce IN MASTER), Iceland Drilling, Brenden Theatres, Guangxi Guiliu New Material (RMB 606m, Route B band, no support),
+Beijing Huitong Luhua Auto Sales, Blackbear, Breakthrough Properties, Acetaia Giusti, Green Cola Company, Europlacer, SAMACO (parent Al Nahla IN MASTER; sells Audi/Porsche in KSA),
+Coffeeteam (EUR 108.9m trading turnover, no support), Jean Yip Group, Generika, SPV Chelsea 1 Oy, Musca.
+
+LEFT OUT (DUPS): already delivered 1 (Primearth EV Energy = Toyota Battery); listed 1 (Brag House, Nasdaq TBH); not a separate company 8 (Home Box - Landmark Group IN MASTER;
+Anodot - Glassbox; Allocate Software - RLDatix IN MASTER; Capitol CMG - UMG; BT Media and Broadcast - BT Group; Light & Wonder International; Baker Hughes Ecuador entity;
+AN Railway - Genesee & Wyoming short line; Asas Ambalaj - Constantia Flexibles, delivered b02; Frasers Property Australia); not identifiable 2 (Quantum Algorithms, Amalfi);
+closed / exited 1 (Beatrice Foods); single asset or project vehicle 2 (Accra Mall, Costera Cartagena Barranquilla concession); not a commercial prospect 2 (Taspen, Ceylon Electricity Board).
+Note: Asas Ambalaj is a different company from ASAS Aluminyum (delivered b03 as ASAS).
+
+NO PAGE (written to WATCH with the lead's data): AnotherBall (izumo.com outside the session network), Hunter ST (not identified; hunterst.com is a different firm),
+Birdman (site 503), Ecolocity (not on Advantage Partners page as read), Concert Health (403), Breakthrough Properties (503), SPV Chelsea 1 Oy.
+
+REFUSED / unreachable sites (not worked around): natixis.groupebpce.com (Radware bot challenge), homeboxstores.com 403, landmarkgroup.com 403, lwtheatres.co.uk 403,
+concerthealth.io 403, cspdailynews.com 403, sporter.com 403, rldatix.com 403, trendstop.levif.be 403, iso500.org.tr (WebFetch safety-check rate limit),
+vauban-ip.com 503, firstbrandsgroup.com 503, bingobox.com 503, kentcos.com 503, triballat.fr 503, birdman.mx 503; DNS: izumo.com, investor.econhealthcare.com, braghouse.com;
+unquote.com 429. Wikipedia answered 404 for several titles (Yfood, Trico Products, Leader Bank, Home Box, RLDatix).
+
+Lead-source cautions: Accra Mall came from an Actis WordPress portfolio feed (class B feed); CONCESION COSTERA came from datos.gov.co (class A open data). Neither is used as a figure.
+Possible new names seen (not checked/queued): RLDatix parent (in master), Glassbox (NEW), Al Nahla Group (in master), Leder & Schuh AG (NEW), Yasar Holding (NEW), Oranjewoud N.V. (NEW; listed per Wikipedia).
