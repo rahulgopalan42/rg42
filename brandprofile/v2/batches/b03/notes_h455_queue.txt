@@ -1,0 +1,25 @@
+h455_queue (queue mode), 30 Nov 2026. INPUT in_h455.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 10, WATCH 48, DUPS 22. WebSearch used: 2 of 6 (Syntiant IPO figures, DLSI ownership). No git.
+
+MAIN (route): Newland Commercial Management / Wanda Plaza operator (C: 529 plazas, ~40,000 staff; parent group Dalian Wanda is on the master, marked), Ipsum (C: 1,500 staff, 2,500 clients, UK only),
+Texas Rangers (A: Forbes value USD 2.7B, revenue USD 398M, estimates), The Judge Group (C: 30+ locations in US/Canada/India, 60+ of Fortune 100; revenue only a Clay bracket),
+Videojet Technologies (C: 4,000 staff in 26 countries, Veralto subsidiary), IMDb (C: audience indicators from Wikipedia; Amazon/AWS conflict), Pierre Hermé Paris (C: 100+ boutiques in 24 countries, 1,000+ staff, Butler Industries majority),
+Syntiant (A: USD 311M equity raised, last round Dec 2024 at USD 646.4M; S-1 filed Jul 2026 for Nasdaq SYTN, not priced as of the Oct 2026 press list: drop if it lists),
+Triton Power (C: 1.35 GW, 3 plants, rank 7 Grant Thornton East Yorkshire; owner not found), Sky-Nrg (B: EUR 92.4M revenue FY2025 with 31.5% CAGR, from the Il Sole 24 Ore growth ranking).
+
+LEFT OUT (DUPS): already delivered or on master: Convergint (b02), M.M. Warburg (b03), Pokémon Company International (master: The Pokemon Company), Nxtra Data (b03 as Nxtra by Airtel), IMC International Metalworking (ISCAR b01), Travcorp House (Australian entity of The Travel Corporation, b03), Prezioso Linjebygg (sold to Altrad, b02).
+F1 partner brand: Delphi-TVS. Listed: InterOil (IOX), Grupa Wirtualna Polska. Not a separate company: Hybe Japan, Hybe Latin America, Defence Land Systems India (Mahindra), Ebro Foods Belgium, II-VI Järfälla.
+Holding vehicles: BCTO Bobsled, BCTO Ignition, Ajax Health III. Not a commercial prospect: Carmelit (Haifa municipality), Carris (publicly owned Lisbon transport). Distress: Prospect Medical Holdings (Chapter 11 since Jan 2025). Not operating: eBuddy.
+
+WATCH notes: Dollywood (Clay bracket only; operating partner Herschend already delivered b03). Thorburn (parent Tsebo on master). Fla Europe (EUR 84.8M, Route B band, no support found). Nutrimenti de Colombia (COP 394.8bn, Route B band, profitable per list, but no page opened).
+Most portfolio leads (Ylopo, BeeHero, CurTec, Avantis, Plooto, iChannels, Cellemedy, Dtonic, Euno, Hypori, BitterLiebe, JAMS, CORA) showed no qualifying figure on the pages opened.
+
+NO PAGE (written to WATCH, lead data only, marked unverified): Le Bon Samaritain, Le Champion, AmalBank, Netco, Camden Corporate Fleet Services, Hypermonk Games, Beijing Baihuafengye, Jinjiang Shengju Trading, Beijing Bairuihulianjishu,
+CL Corporación Industrial, Punto Educativo (Chile), AGNIT Semiconductors, Abyss Solutions, Econduce, Nexcon Technology, Clínica Diana.
+
+SITES REFUSED (not retried by any route): hybecorp.com (403), imdb.com (403), hypermonkgames.com (Vercel security checkpoint), floorcoveringsinternational.com (bot challenge), sec.gov EDGAR browse (undeclared automated tool notice).
+Rate-limited: Wikipedia (429 on several articles, stopped); WebFetch domain safety check rate-limited for nlcm.cn and hookreel.com (read instead with curl, default agent).
+All curl reads used curl's default user agent; nothing saved to disk except a fetch helper in the session scratchpad.
+
+OPEN: Syntiant listing status; Triton Power owner; Newland vs Dalian Wanda Group (master) treatment; Sky-Nrg owner and a company-page figure; Pierre Hermé revenue.

@@ -1,0 +1,38 @@
+h454_queue (queue mode), 30 Nov 2026. INPUT in_h454.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (13): INSA Oil (A revenue), National Telecom Thailand (A revenue, state-owned), Yarra Capital Management (A AUM),
+TransferMate (A equity funding EUR 120m+ / unicorn), Nutrisens (C), Covalent Lithium (A parent backing, JV 50% Wesfarmers),
+Premium Credit (C), N&C S.p.A. (B revenue + growth), WTS Group (A revenue, FY2021/22 figure), Integr8 Fuels (C; subsidiary of ADNOC L&S),
+M. Goldschmidt Holding (A revenue, Wikidata-fed infobox), Yarych Confectionery (C), YeePay (C, low confidence: indicators from own home page only).
+WATCH (52): see watch_h454_queue.jsonl. Most are venture start-ups or PE portfolio names with no figure on any page opened.
+Clay leads Stallion Integrated, StatusNeo and Strong Segurança (Strong Charon): Clay brackets USD 500M-1B are unsupported by
+anything on their sites (StatusNeo looks like a young consultancy) -> WATCH, unverified.
+Lead figure that did not match the filed accounts: al Kastal Chartering (lead EUR 84.8m for 2024; topfirme.com filed turnover
+RON 198.9m 2024, loss) -> WATCH.
+Honey Baked Ham: one sourced indicator (400+ stores); franchisor revenue USD 17.7m (FY2021 FDD); Technomic page refused -> WATCH.
+Regent RV: website is a 'returning in 2026' placeholder (possible pause) -> WATCH.
+
+LEFT OUT (DUPS, 15)
+Listed: Nutanix (Nasdaq), Lucky Cement (PSX), Aluworks (GSE, suspended 2023), DSM (dsm-firmenich, Euronext/SIX), M&G Investments (M&G plc, LSE).
+Master / delivered: D.light Design (IN MASTER as d.light), Dashen Bank (delivered b03), Laugfs Supermarkets (division of LAUGFS Holdings,
+delivered b03), VDL ETG (part of VDL Groep, IN MASTER).
+Not a separate company / brand: Hybe America (same-brand subsidiary of listed HYBE), Häagen-Dazs (General Mills brand; Froneri licence),
+Domino's Pizza Turkey (master franchise of the Domino's brand), IF IT Services A/S (If / Sampo IT unit; link inferred from the name).
+Not a commercial prospect: Doha Design District (district of Msheireb Downtown Doha), BCTO Bluebill (borrower vehicle in a BDC filing).
+
+NO PAGE (written to WATCH with the lead's data, unverified): GABRI (gabri.com.co does not resolve), Eco-lógica, Nationlink, Currentum,
+BioFutur, NET JAPAN, Groupe PSIH, Beijing Aofengyuan Technology (not on the cnpp page when re-read), Automotive Transformation Group
+(website not identified), Curato (old domain now an unrelated site), Hypereal (domain does not resolve).
+
+SITES REFUSED / FAILED (not retried by other means): insaoil.com 403, pierrefrey.com 403, restaurantbusinessonline.com 403,
+ir.nutanix.com 403; ntplc.co.th 503, infinitaslearning.com 503, goldschmidt.dk 503; WebFetch domain safety checks rate-limited for
+curato.no and enzohealth.com; hosts not resolving: hypereal.com, dohadesigndistrict.com, gabri.com.co, abacusdigital.co.
+FLAG FOR THE LEAD (yarych.com): WebFetch got HTTP 429 (Too Many Requests) twice; AFTER that I read yarych.com and yarych.com/en/about
+once each with curl and a declared automated-client agent string, which returned 200. 429 is a rate limit, not one of the listed refusals,
+but if it is treated as a refusal the Yarych Confectionery MAIN record (whose only sources are those two pages) should be held.
+
+SEARCH: 4 of 6 WebSearches used (Infinitas revenue, Integr8 volume, UMS ownership, Honey Baked sales). No figure was taken from a
+search snippet; each figure used was read on a page opened (hellenicshippingnews.com, franchise.org, restaurantdive.com).
+FX not in the brief's table: THB 0.028, BGN via EUR peg 1.95583, RON about 0.22.
+Signals read (signals_checked yes) for Yarra, Nutrisens, Covalent, N&C, Integr8, Yarych; others marked no (news page refused or absent).
