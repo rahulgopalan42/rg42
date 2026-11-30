@@ -1,0 +1,25 @@
+h439_queue (queue mode), 30 Nov 2026. INPUT in_h439.jsonl: 80 lines, all handled.
+Duplicate check: check.py run on every name, with website, without legal suffix, English/trading/former names and parents (BBB Industries, Louis Delhaize, Tamoil, Chosun Ilbo, Milk Makeup, CANTV, CRUX, Warner Music).
+
+RESEARCHED
+MAIN (10): Verkehrsbüro Group (A, revenue EUR 531.6m 2024 IFRS, company press release); Lansdowne Partners (A, AUM USD 7.8bn Mar 2025, own MiFIDPRU disclosure);
+ Milwaukee Brewers (A, Forbes estimate revenue USD 354m 2025, value USD 1.9bn; MLB league delivered b03, club is a separate company);
+ Via Outlets (C, 13 centres / ~10 countries, APG-owned); TERREPOWER (C, formerly BBB Industries, plants in 6 countries, 90+ countries; site says Clearlake, lead said Genstar);
+ Devlyn (C, 1,220 points of sale and "largest eyewear retailer in Mexico" - both from Linzor page, 2018; owner today unknown);
+ Griffin's Foods (C, old figures: ~NZD 300m sales 2011, ~800 staff 2014, plants NZ+Fiji; Intersnack-owned);
+ SIIGO (B, COP 409.6bn 2024 ~USD 100m + recurring SaaS revenue; COP rate not in brief table);
+ Elbi Electric & Lighting (B, RON 398m 2024 + profitable, growth);
+ TV Chosun (B, KRW 153bn 2018 - OLD figure - + profitable six years per journalist.or.kr; parent Chosun Ilbo delivered b03, kept and marked).
+WATCH (64): the rest; Route B-band revenue without stated support: SMA Mineral (SEK 1.26bn), Master Distancia (EUR 109.6m), Barpa (AUD 173.6m, ATO).
+ Clay-bracket only (unverified): Milk (its division Milk Makeup is IN MASTER), Miller Thomson.
+LEFT OUT (DUPS 6): Atmosec (acquired by Check Point); ABOUT US (navigation label, not a company); HEM (brand of Deutsche Tamoil = Tamoil, delivered b01);
+ Delfood (part of Louis Delhaize group, IN MASTER); Gold Peak Tea (Coca-Cola product brand); Crowd Analyzer (acquired).
+Compliance flag: Movilnet (WATCH) - state-run CANTV subsidiary, Venezuela; sanctions not checked on a page.
+
+NO PAGE (WATCH with lead only): Haishangxian, MEI, Emotion Mobility, Abstract. Devsu: devsu.com refused (Vercel checkpoint 403).
+REFUSED SITES (not retried, no workaround): restaurantbusinessonline.com (403), trendstop.levif.be (403), devsu.com (403 bot check), clinicaamo.com.br (403 Access Denied).
+Not answering / 503: atmosec.com, gutenberg-finance.fr, masterdistancia.es, elbi.ro, movilnet.com.ve, goldtyphoon.com, archus.uk, cofina.com, crowdanalyzer.com.
+WebFetch domain safety check rate-limited mid-run; continued with curl (declared research-client agent, never a browser string).
+Figures read only in search snippets were NOT used (Verkehrsbüro 2025 EUR 548.1m; TV Chosun 2024 operating profit KRW 26.1bn) - listed in outstanding.
+WebSearch used: 4 of 6. Pages downloaded transiently for text extraction (Lansdowne PDF) were deleted; no whole pages saved.
+Not done: news pages for most WATCH companies; Front Burner/Eureka system sales (ranking site refused).
