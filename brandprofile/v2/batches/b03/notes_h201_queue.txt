@@ -1,0 +1,29 @@
+h201_queue - queue researcher, 30 Nov 2026. INPUT in_h201.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, plus suffix-free, English, local-language and parent names.
+
+RESEARCHED
+MAIN (23): ICBC Leasing (A backing), China Rare Earth Group (A state), NH NongHyup Life (A revenue 2019), Cypress Creek Renewables (C),
+Akelius (C), PXG (C), Colsubsidio (A revenue; non-profit caja - commercial status for user), Big Chefs (C), Amplify (A funding USD 215m),
+Beale Infrastructure (C, low), GLOBO Language Solutions (B revenue USD 98m), Acra Lending (C), Beanfield (C), CSL Seqirus (A revenue, CSL
+vaccines USD 2.2bn; demerger delayed), iNova Pharmaceuticals (B, USD 930m 2017 deal), Walkro (B, 2017 turnover), Arctic Vision (A, Series B
+>USD 100m 2021), Healthe Care (C), Rise Baking Company (C), Axitea (B), All Hearts Company (C, low), Aescape (A, USD 128m total),
+Zero One Automobile (A, RMB 2.68bn rounds; HKEX filing - re-check listing).
+WATCH (43): the rest; no route shown, or figure unverified (Glenhawk Beauhurst, Negev ZoomInfo, DIMEX Failory, Paymate tracker, Abacus/Yoobic Clay),
+or compliance (Ajanta/Oreva: Morbi bridge collapse), or figure too old (UACJ Foil FY2013), or below threshold (Blykalla, Sateliot equity ~EUR 40m).
+LEFT OUT (DUPS 14): in master Hemlock Semiconductor, Khansaheb, Bettzeit (=Emma Sleep), ShipStation Global (=Auctane merger); already delivered
+CBL, Akron Grupo, Accelerated (part of Athletico); listed Microvast, Alliance Resource Partners, Bank Muscat; not separate First National Bank (PA),
+Al Hilal Bank (ADCB); closed BluSmart, Quandoo.
+
+FLAGS FOR THE BUILD
+- Sure: ultimate parent Beyon is a current F1 partner (Bahrain GP); WATCH.
+- Parents on master/delivered: Aquis (SIX, master), Alixio (Ardian, master), Zero One (investor Momenta, master), Healthe Care (PEP, b01), Rise Baking (Platinum Equity, b03).
+- Ginori 1735: parent Kering owns Gucci (Alpine partner).
+- Sateliot lead figure came from funding.tech.eu (treated as refused); not used. Company page used instead.
+
+NO PAGE / REFUSED
+- Refused (403, recorded, not worked around): drsturm.com, ginori1735.com, puig.com newsroom, autogeek.net, bioworld.com.
+- Did not resolve (outside network): cypresscreekrenewables.com (used cypresscreekenergy.com redirect instead), alixio.com, uacj-foil.co.jp, motsur.com.ec, allhearts.co.jp.
+- 503/404/empty: icbcleasing.com, nhlife.co.kr, cslseqirus.com, glpetroleum.com, solarsaver.co.za, axitea.it, icis.com, many en.wikipedia titles (404).
+- No page at all: Alixio, Motsur (regulator figure only), Cameron Coca-Cola (Wikipedia list name only), Alliance Animal Health (allianceanimalhealth.com is an unrelated Fort Worth clinic) - all on WATCH with lead marked unverified.
+WebSearch used 6/6 (Arctic Vision, Zero One, CSL Seqirus, Sateliot, Dr. Barbara Sturm, iNova). Search summaries were confirmed on an opened page where possible; where not (Sturm sales), the record says unverified.
+signals_checked "yes" where a news page/section was read; many company sites gave no dated news.

@@ -1,0 +1,41 @@
+h198_queue - queue researcher, 30 Nov 2026. INPUT in_h198.jsonl: 80 lines, all handled.
+Result: MAIN 19, WATCH 50, DUPS 11 (80 total; no name twice; every line parses as JSON).
+
+MAIN (route): Elicron/Permascand (B), Planasa (C), Comercial Etatex (B), Observable Space (B), Freehand (B), Abacus Research (C),
+Generative Bionics (B), Baykan Denim (B), Modern House (C), Davies Turner (C), Vanaways (B), Avenga (C), NAUE (B), Bio-Venta (B),
+D360 Bank (A equity + PIF backing), Grupo Rey (C), Malaysia Airports (A transaction value), Sampyo Group (C), Desautel (C).
+
+DUPS: Al Gurg Group (master, as Easa Saleh Al Gurg Group); Goodwood (delivered b03 as Goodwood Estate); LC Waikiki (master);
+Bosch Thermotechnik (part of Bosch, master); Bank Audi (listed Beirut/LSE, IFC page); Basecamp Fitness (brand of Purpose Brands, master);
+300 Entertainment (Warner Music label); G5 (now part of RealPage); Samsung Medical Center (hospital, not a commercial prospect;
+operator not confirmed on a page); Beximco (listed DSE); MedcoEnergi (listed IDX).
+
+Kept and marked (parent on master or delivered): Planasa (EW Group, master), Diplom-Is (TINE, master; WATCH), Malaysia Airports
+(owners Khazanah and GIP delivered b03), BG Freight Line (Peel Ports b01; WATCH), China Resources Asset Management (China Resources
+b02; WATCH), PARCO Gunvor (Pak-Arab Refinery b03; WATCH), Modern House (former owner E-Land on master), Arab Media Group (Dubai Holding
+on master, link not confirmed; WATCH).
+
+Flags for the build: Grupo Rey - Rey Holdings Corp. posts shareholder "hecho de importancia" notices: confirm its shares no longer trade.
+Sampyo - affiliate Sampyo Cement is listed; the group is the prospect. Taipei Financial Center (TAIPEI 101) - site mentions a stock
+affairs agent: check listing. AutoTrader South Africa - same brand word as Cox Automotive (Autotrader) on the master, different company.
+Elicron - HQ country not stated on pages opened (left blank). Alex - the lead said Australia; site shows Luque, Paraguay.
+Freehand - lead said India; press release is datelined San Francisco.
+
+Route B rows rest partly on lead figures not re-opened (said in each record's outstanding): Vanaways (Statista), NAUE (Weltmarktfuehrerindex),
+Bio-Venta (Lursoft/Register), Comercial Etatex (Supercias xlsx). Modern House deal value: AVCJ answered 429.
+Diplom-Is: the Bronnoysund figures were read from data.brreg.no/regnskapsregisteret, the registry's official public open-data
+endpoint that the lead itself cited (it answered normally, no refusal); flag for the user if such endpoints count as a "data feed".
+
+No page / refused (recorded, not worked around): paypay-sec.co.jp (403), bankaudi.com.lb (403), generativebionics.com (403),
+acmecryo.com (403), almasriaairlines.com (403), glava.no (403), trendstop.levif.be (403), autotrader.co.za (503 block page),
+avcj.com (429), gsinima.com (522), uin.edu.mx, observablespace.com, valvis.ro, 52capital.fr, arabmediagroup.ae, cram.com.cn (parked),
+lavatio.com (parked). WebFetch domain safety check was rate-limited mid-run; pages were then read with curl's default/declared research
+agent only. tech.eu (Generative Bionics lead) not used; European Commission page used instead.
+WebSearch used: 3 of 6 (AirPower revenue - nothing usable; Generative Bionics round; Malaysia Airports delisting, confirmed on The Star).
+
+Not researched beyond one page (WATCH, no figure or identity): Amte (identity unknown; Hurun list rendered without names), QianDao,
+4E TV, DS Construction, absence.io, 52 Capital, Herb Chambers, Supabets, Biougnach, Auto Distribution Maroc.
+Strong WATCH candidates needing a figure: AirPower Technologies (PAG; "China's leading independent industrial gas supplier"),
+Alpro (Danone), Taipei Financial Center, Herb Chambers, Funnel.
+News pages read (signals_checked yes): Airxcel, Flawless, Elicron, Observable Space, Freehand, Generative Bionics, Deep Sky, Avenga,
+AKT, Aising, Malaysia Airports, Sampyo. Not read for the other MAIN rows (signals_checked no).

@@ -1,0 +1,51 @@
+NOTES h194_queue (queue researcher, batch 3), 30 Nov 2026
+INPUT v2/batches/b03/in_h194.jsonl: 80 lines, all worked. Output: MAIN 20, WATCH 45, DUPS 15 (20 + 45 + 15 = 80).
+check.py run on every name, with website where known, without legal suffix and under alternative names (e.g. Sorgesana, Fix Network,
+Aditya Infotech, Liquid Intelligent Technologies, Nuvei, PIL, Amber Beverage Group, Asahi Kasei Medical / MILIFE CARE).
+WebSearch used: 6 of 6 (Aditya Infotech listing; Antylia deal value; Al Borg ownership; Owens & Minor P&HS deal; Cynet funding; Asahi Kasei Medical deal).
+
+RESEARCHED
+MAIN (20): Route A: Delphi Financial Group (2012 acquisition USD 2.66bn, Tokio Marine subsidiary), Antylia Scientific (USD 1.34bn
+Brookfield/CDPQ deal, May 2025). Route B: Trendyol Go (Uber 85% for ~USD 700M), Infravision (USD 91M Series B, GIC), LUMICKS (USD 93M
+Series D + Series A), NorSea (NOK 1,438m revenue, NOK 211m operating profit, Wilhelmsen), Cynet (USD 78M equity to 2021), Mack Rides
+(EUR 122m revenue 2024, world-market leader), Asahi Kasei Medical (JPY 56.5bn carve-out to Integral; renamed MILIFE CARE from Apr 2027).
+Route C: Kaltim Prima Coal, ICONICS, Compass Education, Lantern, Ludvig & Co, FAMAR, Al Borg Diagnostics (2016 indicators), Owens & Minor
+P&HS, Yemekhane (TRY 5.7bn sales, 2,406 staff, loss-making), Bounteous (~4,000 staff), Air Tahiti.
+WATCH (45): no route shown on a page opened; includes Clay-bracket-only and Failory-only companies (unverified figures count for nothing):
+Pallet, Qapita, FieldPulse, FintechOS, Flip, Obvious (ex-Flatfile), MoonBiotech; sub-threshold funding: AutoLeap, SiLC, Ordermentum,
+HyImpulse, Uniqus; Route B band revenue without support: Maison Berger Paris, Frigolandia, Quzhou Dongfang Shangsha, Cain Travel,
+Connecting Capital (holding company; possibly a vehicle, not a prospect).
+
+LEFT OUT (DUPS 15)
+- F1 partner: Fix Auto (Fix Network = Haas).
+- Listed: CP Plus (Aditya Infotech, NSE/BSE Aug 2025), Adyen (Euronext Amsterdam), Ukrnafta (PFTS, Frankfurt).
+- Already on master / delivered (via parent or new name): Liquid Telecommunications (= Liquid Intelligent Technologies), Binance Japan
+  (Binance), SafeCharge (Nuvei), Advance Container Line (PIL), Amber Distribution Latvia (Amber Beverage Group, delivered b02).
+- Not a separate company: Acciona Mobility (ACCIONA, listed), Ainsworth Pet Nutrition (now Smucker), Atlantis Sanya (Fosun resort),
+  20th Television (Disney unit), Accessories Marketing (ITW legal entity).
+- Gone: Agripure (Navis exit 2004, no current company found).
+
+NOT RESEARCHED / 'NO PAGE' (written to WATCH with the lead's figure marked unverified)
+- Amante (amante.com does not resolve; RIL subsidiaries page 404), Ambilight / 光羿科技 (site does not resolve; Hurun page has no list),
+  A-Pro (Statista page did not render the entry; site 503; LISTING STATUS NOT CHECKED - check before any use), Amerigo Group (AfricInvest
+  grid only), MoonBiotech (site 503), Xianherun Property (name not found on the CNPP Xi'an top-100 page the lead cited).
+
+REFUSED / UNREACHABLE SITES (not worked around)
+- Refused: antylia.com (403), airtahiti.com (403), compass-group.com (bot challenge "Challenge Validation").
+- funding.tech.eu: opened by WebFetch for Pulpex, but CLAUDE.md treats the tech.eu Funding Explorer as refused, so its Pulpex figure
+  (EUR 75M, Feb 2025) was DISCARDED; Pulpex stays in WATCH as unverified.
+- Host not resolvable in this session: mobility.acciona.com, ainsworthpets.com, sparkracingtech.com, schwyzer-kb.ch (used szkb.ch),
+  norsea.no (used norseagroup.com), thesnib.co.uk, ambilight-tech.com, amante.com.
+- 503 / 429 / 404: delphifin.com, eurest.com, famar.com, alborglaboratories.com, paccor.com, moonbiotech.com, apro.co.kr,
+  zhengxinjipai.com, unquote.com (429). WebFetch safety check was rate-limited once (franchiseverband.com, cnpp.cn, airtahiti.com,
+  uniqus.com); one later retry each where needed.
+- data.brreg.no: the Norwegian registry's public open-data service (accounts and entity record) was used for NorSea; nothing refused.
+
+OPEN POINTS FOR THE BUILD
+- Trendyol Go: possible duplicate of Trendyol (IN MASTER) as its former division; now 85% Uber. Kept in MAIN, flagged in `outstanding`.
+- Delphi Financial Group: check.py POSSIBLE match to "Delphi" (Alpine F1 partner) is a different company (US insurer); kept.
+- Air Tahiti is not Air Tahiti Nui (delivered b03); kept.
+- Al Borg: Investcorp lists it as realised; current owner and listing status not found.
+- Asahi Kasei Medical price (JPY 56.5bn) comes from trade-press search results (pj.jiho.jp), not a page opened.
+- Coveris Global Rigid: current name of the business not confirmed (successor sites unreachable).
+- Spark Racing Technology: founded by Frédéric Vasseur; check his current shareholding / F1 team link before outreach.
