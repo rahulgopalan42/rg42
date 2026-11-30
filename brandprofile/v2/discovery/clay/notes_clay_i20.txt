@@ -1,0 +1,44 @@
+clay_i20 (MODE clay, deeper paging), run 30 Nov 2026
+Industries: Business Consulting and Services; Law Practice; Accounting; Staffing and Recruiting.
+Filter in every query: company_type in ("Privately Held", "Partnership", "Self Owned"), no location filter.
+Page caps (industry line): P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M). Search only; no enrichment, no rendering, no WebSearch.
+
+Queries, pages read, rows saved, where each stopped:
+- Business Consulting and Services | 1B-10B,10B-100B,100B-1T: 2 pages, 40 rows. hasMore=true at stop (UNFINISHED, cap reached).
+- Business Consulting and Services | 500M-1B: 2 pages, 40 rows. hasMore=true at stop (UNFINISHED, cap reached).
+- Business Consulting and Services | 200M-500M: 1 page, 20 rows. hasMore=true at stop (UNFINISHED, cap reached).
+- Law Practice | 1B+: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Law Practice | 500M-1B: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Law Practice | 200M-500M: 1 page, 20 rows. hasMore=true (UNFINISHED).
+- Accounting | 1B+: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Accounting | 500M-1B: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Accounting | 200M-500M: 1 page, 20 rows. hasMore=true (UNFINISHED).
+- Staffing and Recruiting | 1B+: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Staffing and Recruiting | 500M-1B: 2 pages, 40 rows. hasMore=true (UNFINISHED).
+- Staffing and Recruiting | 200M-500M: 1 page, 20 rows. hasMore=true (UNFINISHED).
+Total: 20 pages, 400 rows. All four industries reached. Every query still had more pages: the next run should continue
+from page 3 (1B+ and 500M-1B) and page 2 (200M-500M) of each industry with the same filters.
+
+disc_check.py result: NEW 217, IN MASTER 94, ALREADY DELIVERED 43, POSSIBLE 29, F1 PARTNER 16, LISTED 1.
+
+Quality notes for the researchers (from the rows themselves, not checked further):
+- Much of this segment is not a separate brand: national member firms of the Big Four / BDO / Grant Thornton / RSM / Mazars /
+  Baker Tilly networks (KPMG India, PwC Middle East, EY Japan ...), law-firm legacy pages after mergers (Allen & Overy,
+  Shearman & Sterling, Cadwalader, Herbert Smith Freehills, Ashurst, Moss Adams, Friedman, Marcum), and units of listed groups
+  (Protiviti = Robert Half NYSE:RHI; Marcum and CBIZ Advisory = CBIZ NYSE:CBZ; Manpower Belgium/Luxembourg and Experis Paraguay =
+  ManpowerGroup; Motion Recruitment = Kelly; Randstad Argentina; Page Outsourcing = PageGroup; MIGSO-PCUBED = ALTEN; SG Analytics =
+  Straive; Quess Staffing; Orizon = BREXA Holdings; PERSOL CAREER BRS; Rothstein Kass = KPMG).
+- Clay revenue brackets are often wrong for job boards and placeholder pages (Pasta dos Lobos, Government Jobs, Law Office "wer",
+  CA Firm, CPA, xyz "This is just a test", Confidential / Confidential Careers, Gamma Recruitment, Work from Home Jobs, Remote Work
+  (Jobicy), İş İlanları, Muhasebe Bürosu, Muhasebe İş İlanları, Accounting Lounge, DISNAKERJA, EMPREGO, Trabajo Sí Hay, Wazaef
+  Alyoum, Saudi Employment, 5twz UAE jobs, VAGAS DE EMPREGOS, Russia Jobs (trudvsem.ru), Empresa Confidencial). These are noise.
+- Employer-branding / careers pages of other groups: AKIJ Resource (Bangladesh), Abul Khair Group (Bangladesh), Andalusia People
+  (Andalusia Health, Egypt/KSA), Columbia Shipmanagement - Jobs, Expleo Group UK Jobs. The underlying groups may be worth a look.
+- Real private candidates of scale, as Clay states them (unverified): Allegis Group (desc: "$12.3 billion in revenues"), Aya
+  Healthcare, Medical Solutions, Insight Global, Express Employment International, Reed (family-run), Alvarez & Marsal, Guidehouse,
+  Slalom, ZS, Kearney, Roland Berger (desc: revenues over EUR 1 billion in 2025), Simon-Kucher, Stefanini, Devoteam, Talan,
+  Ayesa, Applus+, Dulsco, Innovations Global, Tradesmen International, Fragomen, Epiq, Consilio, Mindlance (desc: ~$400M revenue),
+  Orizon (desc: EUR 277.7M 2025 revenue, but owned by BREXA), Workforce Saudia, Al Tamimi & Company.
+- One row had a "|" in its name (Saudi Employment); written correctly after a parse retry. RGF Staffing NL had no employee count
+  in Clay (null).
+Access: Clay MCP only; no website was fetched, nothing refused.
