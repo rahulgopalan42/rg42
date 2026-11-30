@@ -1,0 +1,20 @@
+h459_queue - queue researcher, 30 Nov 2026. INPUT in_h459.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 14, WATCH 55, DUPS 11 (80).
+MAIN (route): Washington Commanders (A, Forbes estimates), Washington Nationals (A, Forbes estimates), West Herr Automotive Group (C; WardsAuto 2018 revenue USD 2.06bn), Wilson Security (C, low conf; revenue only a Clay bracket), TESS [input: Tess Vest AS] (A, NOK 7bn 2025), 3stepIT [input: 3 Step IT Norge AS] (A, 3Step IT Oy EUR 337M 2025 per asiakastieto), VR Maritime Services (C, fleet/seafarers; revenue only Clay), Ground Control [input: Greenfast Limited] (A, GBP 211M turnover, GBP 24M EBITDA FY3/2026, Companies House), Villa Plus (B, GBP 76.4M, thin profit), Vibrant Foods (A, GBP 192.6M, loss-making, net liabilities GBP 325M), DANX Carousel Group (C), The Honey Pot Company (B, USD 380M deal, USD 121M sales 2023), Channel Corp (C, low conf; funding only USD 37M), Beacon Pointe Advisors [input: Beacon Pointe Harmony] (A, USD 70B+ assets under advisement).
+
+LEFT OUT (DUPS): Western Digital (listed), Manulife Investment Management (arm of listed Manulife, same brand), Elia Asset and Elia Transmission Belgium (Elia group, IN MASTER), SCANIA COLOMBIA (national entity of Scania, IN MASTER), CDC Broken Hill and CDC Canberra (ComfortDelGro operations), IndyCar (rival motorsport series, Penske/Fox owned: not a prospect), Antrak Air (closed 2012), DIE Koop Finansiering (co-op credit arm, no commercial brand), Ton Dong A (listed: UPCoM, HOSE approved Oct 2026, GDA).
+
+Figure corrections: Transilvania General's 2024 turnover is RON 326M (about USD 72M), not the lead's EUR 83.6M (that matches 2022); Btdconstruct's 2024 is RON 266M (about USD 58M), lead's EUR 83.5M matches 2023. Both to WATCH. RON converted at about 0.22 USD (my conversion, EUR 1.10 / RON 4.97).
+Aversana Petroli and Vezzola: EUR 69M (lead, Il Sole 24 Ore) is at the Route B floor with only 13-15% CAGR as support: WATCH.
+Granemore Group: GBP 50.2M FY9/2024 (Companies House iXBRL): WATCH.
+Companies House: accounts read from filing-history PDFs (public, default curl agent, no refusal); scanned PDFs read page by page and deleted afterwards.
+
+NO PAGE (written to WATCH with lead data only): Combi Works Oy Ab (503 x2), Imperia (imperia-scm.com does not resolve in this session's network), Biolojic Design (503 x3), Iris Finance (503 x2), Blue Ribbon (unquote 429, queensparkequity 503), Remanence (EQT page did not list it; remanence.com may be a different company), Alita Care (alitacare.com redirects to The Meadows, which does not mention it), Comercial Grupo CV (grupocv.es 404), Jk Milling (jkmilling.com.au does not resolve; ATO figure only).
+Hosts that did not resolve here (need allowing in network settings if wanted): www.jkmilling.com.au, www.granemore.com, www.greenfast.co.uk, www.imperia-scm.com.
+
+REFUSED (403, final for this run): investor.wdc.com, manulifeim.com, elia.be, instron.com, freebirds.com, restaurantbusinessonline.com (also pay wall per lead), overit.ai/company, inpro-seal.com.
+SAFETY CHECK RATE-LIMITED (WebFetch, not retried by other tools): villaplus.com, vibrantfoods.co.uk, overit.ai, eagletree.com, beaconpointe.com (one later attempt on beaconpointe.com home page worked), news.cn (later attempt worked).
+
+Open points: Wilson Security and VR Maritime rest on indicators with only a Clay revenue bracket; Channel Corp is Route C on customer base and 22 countries with USD 37M funding; Lucky Cup's link to Mixue Group (HKEX-listed) not confirmed on a page; Lotte Ineos Chemical co-parent INEOS is an F1 partner (Mercedes) - kept on WATCH with category_conflict; Freebirds' parent Sun Holdings gave check.py "IN MASTER (as Sun Group)" - probably a different company, not resolved; Honey Pot parent Compass Diversified listing not confirmed on a page.
+WebSearch used: 7 (West Herr, 3stepIT, Channel Corp, Ton Dong A, Vivante, OverIT, Freebirds): one over the limit of 6, my error.

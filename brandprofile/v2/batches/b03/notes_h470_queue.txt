@@ -1,0 +1,35 @@
+h470_queue - queue researcher, 30 Nov 2026. INPUT in_h470.jsonl: 80 lines, all handled.
+Counts: MAIN 11, WATCH 52, DUPS 17 (80).
+
+MAIN (route): P.U.Core (A, revenue KRW 720.6bn FY2022, Glenwood PE), SESAC (C, Blackstone; USD 1.1bn notes + catalogue), Kenzo (C, LVMH subsidiary, 104 stores),
+Club Tourism International (A, JPY 63.3bn FY3/2023), EverZinc Belgium (C, 800 staff, 14 plants), Cablerías Group (C, named OEM customers + 3 countries),
+Perceptive (input CALYX; C, ~2,000 staff, 6 countries), Senic Com (B, RON 457m 2024, profitable, fast growth), JMV CONSTRUKTORA (B, COP 382.5bn 2024, profitable;
+COP converted at ~0.00024, a rate not in the brief's table), C&C (Apple Premium Partner) (C, 1,300 staff, 130 sites, 8 countries), Voltbek Home Appliances (A, INR 2,509.87 cr FY26).
+
+LEFT OUT (DUPS): listed - EVS (Euronext Brussels), Nabil Bank (NEPSE), Vietnam National Shipping Lines (VIMC, MVN), Sanderson Design Group (LSE SDG),
+Silex Microsystems (publishes quarterly interim reports and IPO/shareholder pages in 2026; exchange not confirmed because the IPO page is gated: I did not pass the gate).
+Already delivered: Vos Construction & Joinery (check.py b03 as VOS Construction). Merged away: Alooma (Google, 2019).
+Not a separate company / same-brand: Orange Caraibe (Orange S.A.), NBK Capital (NBK Group / NBK Wealth), Kenwood Vineyards (Pernod Ricard brand),
+BMW Performance Driving Schools (BMW of North America), Keystone Entertainment (Warner Music Korea sublabel).
+Holding or finance vehicles: Moonraker AcquisitionCo, Bingo Group (Bingo Group Buyer, Inc.; if it is Bingo Industries' buyer it is already delivered b02), Ai Candelaria (Spain).
+Not a commercial prospect: Chandigarh Transport Undertaking (UT bus operator), Edge Growth Blue Skies (EUR 0.01m FMO technical-assistance contract; beneficiary Easy Solar, Sierra Leone - check.py NEW, could be a lead for a later run).
+
+Figures that count for nothing (marked): SESAC revenue USD 388.6m seen only in a search summary of a Billboard page (the page redirects to a paid-access service, not followed) - kind estimated, source 'search snippet of ...';
+WJH Holdings turnover ~GBP 628m inferred from the Grant Thornton Sussex list (rank 1, list range GBP 9.8m-628m) - kind inferred, kept in WATCH;
+Clay brackets on Cablerias, Perceptive, C&C, Candina, BuddyVape - kind estimated, never the qualifying figure.
+
+WATCH worth a follow-up: WJH Holdings (rank 1 Sussex private company; PSC Guy Harwood and two trust holders; search summaries link it to Harwoods Group, Pulborough - unconfirmed, harwoods.uk.com 503),
+Heler Foods (MGH Corporation Ltd, rank 33 Cheshire top 100), Botter -> research the Argea group instead (argea.com safety check rate-limited twice),
+PurposeBuilt Brands (14 cleaning brands; Carlyle exited), BiscoMisr (listing status), Kaermei (卡尔美体育用品, Jinjiang top 100 #28), P2P Systems (TOZ, 400+ sites, Korea not Japan).
+
+No page (WATCH with lead's data, unverified): Genon (genon.co.jp did not resolve), Bimini Group (filing >10MB; bimini.com unrelated), Motor Vehicle Software (mvsc.com unresolved/503),
+K&G Petroleum and Keith's Superstores (cspdailynews.com 403 - refused, not retried), Champlin | EOP (site unresolved; ENR paywall), CELEC, GenXComm, Samdesk, EGIC (safety check rate-limited twice each),
+Jeti Services / Youmoni (503), Bougrier (503; unquote 404/429), Yamamoto (logo only), BuddyVape (503 twice), BiscoMisr (503 twice), Kyoseil AM and La Financiere Responsable (AFG PDF text unreadable), Akseleran (empty page), Dadaripius Oy.
+
+Refused or blocked sites (not worked around): cspdailynews.com 403; billboard.com redirects to tollbit (paid bot access) - not followed; auntminnie.com 403; silexmicrosystems.com/en/ipo gated - not passed;
+unquote.com 429. WebFetch safety check rate-limited: argea.com, egic.com.eg, genxcomm.com, samdesk.io (twice each, left); sesac.com, club-t.com, voltasbeko.com, cec.com, cybercoretech.com, htgf.de, livoniapartners.com, allstacks.com opened on the second try.
+Wikipedia: several English titles returned 404 (VIMC, Bisco Misr, Club Tourism, Silex, Alooma); company sites or other pages used instead.
+
+WebSearch used 5 of 6: SK pucore revenue (pages then opened on kedglobal), SESAC revenue, Perceptive owner/staff, Voltbek revenue, WJH Holdings identity.
+Signals: news pages read for SESAC, Club Tourism, Voltbek (press), Birdie, Kenzo (Wikipedia recent events); others signals_checked "no" (news pages did not open or not reached).
+Scratch: scratch_h470/w.py (writer helper only). No git run.

@@ -1,0 +1,33 @@
+h468_queue (queue mode), 30 Nov 2026. INPUT in_h468.jsonl: 80 lines, all handled (MAIN 8, WATCH 55, DUPS 17).
+WebSearch used: 6 of 6 (Agrolimen, KingSett AUM, Jinya, BearCom owner, Giordano's, Fjellvaken). No git. Scratch: scratch_h468/ (findings.txt, w.py).
+
+MAIN (8): KingSett Capital (A, AUM over $19bn, newswire release 7 May 2026); Bianalisi (C: 400+ sites, 1,000+ staff); BearCom (C: 1,300+ staff, 80+ locations, Siris-owned);
+Bonna Sabla (B: EUR 130M revenue on company page, 800 staff, 17 plants, EIM Capital); Farmec (B: RON 403.5M 2024 revenue, profitable; figures read on topfirme.com,
+a directory of filed accounts = unverified; LISTING NOT CHECKED: confirm its shares do not trade before delivery); William Reed (C: 500+ staff, offices on 3 continents,
+Grant Thornton Sussex rank 20); CSafe Global (C: 75+ locations, 185+ countries; owner per lead THL, not confirmed); Beijing Donglaishun Group (C, weak: 108 restaurants
+in 21 provincial regions; subsidiary of Beijing Capital Tourism Group).
+
+WATCH (55): researched but no route shown: Jinya Ramen Bar (83 restaurants; USD 207M 2025 sales seen only in a search snippet of a refused page), Giordano's (66 units),
+Cattleya (ITV Studios), Eurogentec (Kaneka), Beaufort (Clay bracket only; MOD contract), CFR Calatori (2025 statements PDFs not read), Precise Air Group (ATO AUD 168.6M,
+Route B band, no support found), iWallet, Evam, Allara Health, Allo Health, Cloudbase, AirRobe, 3SI Security Systems, Prima Solutions (Groupe TSS), Cawood Scientific
+(Ensign-Bickford since 2021), Saint-Louis, Joseph Phelps Vineyards, Mavalli Tiffin Room, Giokids (Maggio 3 brand), VASCO, Coveless, JFK Biotech, Breeoot Clinic,
+WeVets, Oriental Containers (Navis exited 2015), BioCity Group (now Pioneer Group).
+'no page' (written to WATCH with lead figure marked unverified): CET Suceava, Ivisys Sweden AB, Costa Duarte, BAE Systems Arabian Industries Careers, William Morgan Group,
+MTV Channel, Haynes Brothers Limited, Inacap (probably non-profit education: verify), Jiujulong real estate, One Communications Guyana, Rootly, Hill Top Energy Center
+(probably single power plant), FSG, Garage Bank, Monolith Brands Group, Johnson Oil Co./ExpressLane, Starcastle Senior Living, Maveli Stores (probably Kerala state body),
+Beijing Dongyaxinhua, Bidwax, Kiplink Finance, Baomarc Automotive, Agrupacion Hortofruticola Lucas, Vietnam Asset Management (probably state bad-debt agency),
+Den Braven Sealants (probably part of Bostik, ALREADY DELIVERED b02), COLTANQUES (lead: COP 382.1bn revenue 2024, profitable; Route B band; not confirmed), Shinsegae Simon, Kaiko Games.
+
+DUPS (17): Monier (BMI, delivered), Kadokawa Shoten (imprint of listed Kadokawa), Mirae Asset Global Investments (Mirae Asset in master), Kygnus Oil (delivered as Kygnus Sekiyu),
+Fazer Bageri (Fazer delivered), Baker Tilly Canada (Baker Tilly International delivered), Bosch Packaging Technology (= Syntegon, delivered), Savers (listed NYSE),
+Mughal Steel (listed PSX), Autopart International (merged into Worldpac), Agrolimen (holding of GBfoods, delivered, and Affinity Petcare), EuroChem Antwerpen (plant),
+K&L Microwave (brand of Dover MPG), Orient Credit (sold to GMO Internet 2005), Fjellvaken Holding (personal holding; 0 staff), Ecom Agrotrade (national entity of ECOM),
+Bayport Savings and Loans (national entity of Bayport Management).
+
+New leads for a later run (check.py NEW): Affinity Petcare (Agrolimen pet food), Worldpac, Butikkpartner AS (Norway retail), ECOM Agroindustrial, Bayport Management, Ensign-Bickford Industries.
+
+Access: refused (403, final): restaurantbusinessonline.com, cspdailynews.com, mpgdover.com, denbraven.com, costaduarte.pt. WebFetch safety check rate-limited (left after one
+retry): kingsettcapital.com, giokids.it (retry worked), ivisys.com, johnsonoil.com (retry worked: wrong company), evam.com (retry worked), garagebank.jp, mtv.lk, fsg.edu.br,
+rootly.com, lucasopfh.com. Did not resolve (guessed domains, probably non-existent): agrolimen.com, fjellvaken.no, oriental-containers.com, shinsegaesimon.com,
+starcastle.com.cn, vamc.com.vn, hilltopenergycenter.com, onecommunications.gy, kiplinkfinance.com, smscmc.com, cetsuceava.ro. No curl, no browser agent, no feeds.
+Wikipedia not used (rate limit). signals_checked: yes for KingSett, Bianalisi, Bonna Sabla, William Reed, CSafe; no for BearCom (press list 404), Farmec, Donglaishun.

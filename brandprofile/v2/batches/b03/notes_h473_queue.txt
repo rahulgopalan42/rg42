@@ -1,0 +1,49 @@
+h473_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h473.jsonl: 80 lines, all worked (PalauCel appears twice; one WATCH record).
+
+RESULT: MAIN 16 (Route A 2, Route B 2, Route C 12), WATCH 42, DUPS 21. Every line parses as JSON; each input name appears once.
+check.py run on every name, with website where known, without legal suffix, and under trading / parent / former names
+(Baker Tilly, Kavli, Kick, Coto, Zenith, Urbaser, Bain Capital, Heineken, HYBE, Exor, Masan, Orlen, Platinum Equity, Mercedes-Benz, etc.).
+WebSearch used 6 of 6 (ConcertAI funding, POC owner, Grabango closure, Micun store count, Vinacafe listing, CorDx); limit reached.
+No git run. Scratch in v2/batches/b03/scratch_h473/ (names list and the append helper only; no pages saved).
+
+MAIN
+- Route A: ConcertAI (USD 150M Series C at USD 1.9bn valuation, Mar 2022, Sixth Street page; ~1,000 staff; news page read: Bayer deal, CEO change);
+  Metrolit (company states project turnover over SEK 1.6bn a year = USD 152M; the ranking's filed SEK 1.21bn is Route B range: borderline).
+- Route B: Abastecemos de Occidente and Agroindustria del Riofrio (Colombia, ~USD 93M revenue 2024, profitable; support is thin: read from the
+  Supersociedades 1000 xlsx on valoraanalitik.com; trading brand and owners not found).
+- Route C: QTeam (100+ centres, 900+ staff, Belgium), QuVa Pharma (3,000+ hospitals, five 503B plants; Bain Capital, delivered b01, kept and marked),
+  ABBYY (13 countries, 10,000+ customers; Marlin Equity; Russia check open), Liberty Oil (1bn+ litres a year), Canovate (exports to 65 countries,
+  40,000 m2 plant), Dayton Superior (US, Canada, LatAm, China, Australia; 17,000 products; current owner unknown), Goldfish Swim School
+  (6,500 instructors, 200,000 swimmers a week), South Staffordshire Group (1.3m people served, Cambridge Water, owner unknown),
+  Micun Banfan (1,400+ stores Aug 2024), Enda Tamweel (61% of Tunisian microfinance, 2018 data), Deportes Sparta (829 staff, 73 locations,
+  top SII sales band), National Logistics Corporation (9,000+ staff, dry ports; state/military status to verify).
+
+LEFT OUT (DUPS 21)
+- Listed: National Foods (PSX NATF), Camelot Ghana (GSE CMLT), Vinacafe (HOSE VCF, Masan 98.79%), Vinare (HNX VNR), Rede D'Or (B3 RDOR3).
+- Already delivered / on master: Collins Barrow (now Baker Tilly Canada; Baker Tilly International b01), Alexion Pharma Spain (Alexion b03),
+  O Kavli AB (Kavli b03), Kick Streaming (Kick b03), Coto Media (Coto b02), Zenith Vehicle Contracts (Zenith on master; taken as the same company).
+- Not separate / plant / vehicle: ExxonMobil Petroleum & Chemical (Belgian entity; Mobil 1 F1), Kingfisher beer (Heineken brand; F1 partner),
+  Labixiaoxin (operating company of HKEX 1262), Contemporary Star Energy (single-plant Stellantis-CATL JV), COMPAS Aguascalientes (one plant).
+- Closed / merged: Grabango (ceased Oct 2024), Lotos (into ORLEN 2022), Chemins de fer de l'Est (into SNCF 1938), Set FM (to PledgeMusic).
+- Not a commercial prospect: Norfund (Norwegian state development finance institution).
+
+LEAD CORRECTIONS
+- First Grain: the lead's "EUR 80.4m" (same number as QTeam's) is wrong; topfirme shows RON 186.6m turnover 2024 (RON 396m in 2022). WATCH.
+- POC: Investcorp shows it as realised; revenue USD 72.6M 2022 only in a search snippet of Preqin. WATCH.
+- Dayton Superior: Odyssey owned it June 2000 to April 2009 only (realised).
+- Cercles de la Forme: Montefiore has sold it (26 Paris clubs). WATCH.
+- Abode: the Five Elms company is Abode (abodehr.com, Toronto recruiting SaaS), not goabode.com (home security).
+
+NO PAGE (WATCH with lead only, marked "no page"): Burgeranch (403), Hobson & Porter (503 twice), Alifresca (503 twice), SentientScience (503 twice),
+Bloop (not on Phoenix Court pages 1-2), Bishop Street Underwriters (host does not resolve), North Star Acquisitionco (SEC filing over fetch size),
+KOZ Entertainment (kozent.com does not resolve).
+
+REFUSED / NOT READ (left, no workaround): trendstop.levif.be (403), bakertilly.ca (403), nfoods.com (403), vinacafebienhoa.com (403),
+stellantis.com release (403), contemporarystarenergy.com (403), app.burgeranch.co.il (403), cspdailynews.com (403 on second try; first was a
+WebFetch safety-check rate limit), poc.com (429). Hosts that did not resolve in this session: camelotghana.com, shang-xia.com, palaucel.com,
+kozent.com, bishopstreetunderwriters.com. One mistyped fetch (geant-casino.com) did not resolve and is unrelated.
+WebFetch safety-check rate limits hit on several first tries (sparta.cl, starcodemarco.cl, jaggards.com.au, norfund.no, bloomprocurement.co.uk,
+paragon.de, resourcepartners.pl, kristoil.com); each opened on one later try.
+The valoraanalitik xlsx is a published file linked from a news page (not a data feed); read with openpyxl from WebFetch's saved copy.
+
+SIGNALS: signals_checked "yes" on ConcertAI, QuVa, Goldfish (newsroom/news page read); others "no" (no dated news page found or site did not open).

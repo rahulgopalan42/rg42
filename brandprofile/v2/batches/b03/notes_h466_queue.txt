@@ -1,0 +1,60 @@
+NOTES h466_queue (queue researcher, 30 Nov 2026). Input: v2/batches/b03/in_h466.jsonl, 80 lines, all worked.
+Files: MAIN h466_queue.jsonl 6; WATCH watch_h466_queue.jsonl 57; DUPS dups_h466_queue.jsonl 17 (6 + 57 + 17 = 80).
+check.py run on every name, with website where known, without legal suffix and under trading/English names (plus parents:
+Güntner, A-HEAT, Danfoss, Framatome, REMONDIS, SPIE, JVCKENWOOD, Fiskars, Kayne Anderson Capital Advisors, Craveworthy, Anatolia).
+
+RESEARCHED, MAIN (route met)
+- PIB Group (PIB Limited lead): revenue over GBP 500m, 4,000+ staff, 11 markets; backed by Apax and Carlyle; new CEO Nov 2026, US entry Sep 2026. Route A.
+- MidOcean Partners: AUM USD 12bn+ (own home page, undated). Route A. HQ not on a page opened, left blank. Not the same as "Midocean" (b02, promotional products).
+- The Best Connection Group: GBP 349m turnover 2021 (company page; older than three years, flagged); employee-owned since 2024. Route A.
+- Kayne Anderson: USD 21bn AUM (Senior Housing News, May 2026; scope firm vs real estate arm unclear); PERE 100 2026 rank 34, USD 6,902m five-year
+  fundraising, HQ Los Angeles (read in the PERE PDF). Route A. OPEN: check.py flags "Kayne Anderson Capital Advisors" as LISTED? (its listed
+  closed-end funds share the name; adviser's own shares not confirmed); a search result headline says Bridgepoint (listed) is to acquire
+  Kayne Anderson Real Estate: article refused (403), terms unread. Reviewer should decide.
+- Joskin (Ets. Joskin): EUR 147m consolidated turnover 2025, 900+ staff, 60+ export countries, 100% family-owned (company's own brochure PDF). Route A.
+- Verdox: USD 80M equity (Feb 2022, as stated on own site), Breakthrough Energy / Norsk Hydro backing, XPRIZE award. Route B; last round old.
+
+LEFT OUT (DUPS)
+- Already known: Arriva UK Trains (Arriva on master), ARY Digital (ARY Digital Network delivered b03), Heathrow (Heathrow Airport delivered b02),
+  Corp. Nacional del Cobre de Chile (Codelco delivered b01).
+- Listed: Union Bank of the Philippines (PSE: UBP), Korea Gas Corporation (KRX 036460), Banque de Tunisie et des Emirats (Bourse de Tunis).
+- Not a separate company: Royal Doulton (Fiskars brand), Jefferson's Bourbon (Pernod Ricard brand), Critica Infrastructure (part of Henkel),
+  Jaeggi Industries (Romanian entity of the Jaeggi brand, part of Güntner Group), Adient Automotive (Spanish entity of NYSE-listed Adient),
+  Scotia GBS Colombia (Scotiabank captive), Bock (bock.de redirects to Danfoss; Danfoss on master), BHR Group (now Framatome BHR; Framatome on master),
+  SAG (sag.de redirects to SPIE, listed).
+- Not a commercial prospect: Corp. Nacional Forestal (CONAF, Chile's forest service).
+
+WATCH (no route shown) - main reasons
+- Figure only on a database / directory row (unverified): Air Alsie (DKK 788m, largestcompanies list, no year), Burger-In Oy (EUR 105m, list row),
+  ASK Industries (Clay bracket; JVCKENWOOD subsidiary), Asiaf Development (Clay bracket), Ascend (Clay bracket; partner firms' revenues only),
+  Asia Gaming (Clay bracket, 9 staff), ABLS (EUR 81.6m per lead; likely a non-profit ASBL: if confirmed, move to DUPS).
+- Figure seen only in a search snippet: Whitworths (GBP 114.8m 2022, The Grocer refused with 405); marked kind estimated, 'search snippet of'.
+- Figure below threshold or Route B without support: L.H. Perry & Sons (AUD 167.8m ATO total income = USD 110.7m; 70+ fuel sites but no
+  stated profit/growth), Beijing Dingcai Technology (CNY 495m 2025; ALSO quoted on NEEQ 875079 since 29 May 2026: the OTC question is open
+  with the user), MixMode (USD 45M Series B 2022; earlier rounds not stated), BrainQ (USD 40M + 5.3M), Kadokawa Daiei Studio (JPY 3.5bn FY2021).
+- Parent holds the budget / parent already delivered: Jardin d'Acclimatation (LVMH, F1 partner), Delete (REMONDIS, delivered b02), UnionDigital Bank (UnionBank, listed).
+- No scale figure found: Banque Zitouna, Boes Group, Castelein Sealants, Jernigan Oil Co. (56 stores), Genghis Grill, CESO Inc., Gautier,
+  CES Consulting Engineers Salzgitter, Harris Holdings (Grays), Harrison SD Holdings (both holding companies; trading brand not identified),
+  Agraria Santa Ana 1800, Conyser, Construcciones Justo Pino, Alkymi, 360Player, Intowow, CleanFiber, AlgoX2, Aigentsphere, IPRally,
+  Istognosis, Keren Finance, Betterleap, Beijing Deshoutang, OPV, Mohona TV, Monsoon Films.
+
+NO PAGE (written to WATCH with the lead's data, per brief_b04 'Queue researchers')
+- WHP Telecoms (whptelecoms.com refused 403), Zygo (zygo.com refused 403; ametek.com 429), Ets. L. Lacroix Fils (trendstop refused 403; guessed
+  domain did not resolve), Burger-In Oy, Asia Gaming (realslots.com did not resolve), ResQ (resq-club.com safety check rate-limited, and may be
+  a different company), Eyecue (503), SCJ TV Shopping (scj.vn 503), OPV (opv.com.vn did not resolve), enza (not on Raed portfolio page),
+  Futurtec (not on Vision Fund page), Eco-Nor (not on Norfund page; may be a single-project vehicle), Maroun's Supermarkets, Martinez Hermanos,
+  ONAMOB (2008 subscriber figure only), Jinjiang Yuechuang Xinda and Jinjiang Zhongkai Zhaofeng (Chinese names found on the cnpp list only), ABLS.
+
+SITES REFUSED (final, not worked around): unionbankph.com (403), kayneanderson.com (403), whptelecoms.com (403), zygo.com (403),
+trendstop.levif.be (403), cspdailynews.com (403), connectcre.com (403), thegrocer.co.uk (405).
+WebFetch safety check rate-limited (tried once more later, then left): danfoss.com, sag.de (second try showed a redirect to spie.de),
+opv.com.vn, mixmode.ai (second try worked), zygo.com (second try 403), abls.be, resq-club.com.
+Hosts that did not resolve (likely wrong guesses, not network blocks): lhperry.com.au, burgerin.fi, boes-group.com, harrisgrays.co.uk,
+lacroixfils.be, kadokawa-daiei-studio.co.jp, keren-finance.com (kerenfinance.com worked), abls.be, realslots.com (EAI_AGAIN), opv.com.vn.
+No browser user agent, no feeds or APIs used. PDFs (PERE 100, Joskin brochure) were downloaded by WebFetch and read with pdftotext.
+
+LEADS FOR LATER: Güntner Group (A-HEAT; check.py NEW) as the parent of Jaeggi; Craveworthy Brands (Genghis Grill parent, NEW);
+Anatolia (Whitworths' Turkish owner, NEW).
+
+WebSearch used: 4 of 6 (Whitworths, Kayne Anderson, Joskin, Beijing Dingcai). Figures in search summaries were used only after reading
+them on a page (Joskin PDF, 10jqka article), except Whitworths (snippet only, marked as such).

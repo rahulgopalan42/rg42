@@ -1,0 +1,40 @@
+h465_queue - queue researcher, 30 Nov 2026. INPUT in_h465.jsonl: 80 lines, all accounted for.
+
+RESEARCHED
+MAIN (11): Casa Optima (A, revenue EUR 260M 2024, reported), Arizona Diamondbacks (A, Forbes estimate), MidEuropa / Mid Europa Partners
+(A, EUR 6.8bn raised and managed since inception - cumulative, not current AUM; flagged), Crestview Aerospace (C, named OEM customers +
+450,000 sq ft), Porcicultores APA (B, COP 384.5bn revenue 2024 from the Supersociedades 1000 table + profitable), Haslin Constructions (B, ATO
+total income AUD 167.7M + ATO taxable income AUD 9.9M), Bamburi Cement (C, plant scale + 851 staff; revenue only 2015; NSE trading suspended
+Feb 2025, delisting not confirmed), Our Home (formerly Velocity Snack Brands; C, national brands acquired + USD 182.5M acquisition),
+Pramerica Fosun Life Insurance (A, RMB 12.6bn insurance revenue 2025 per Lanjing News; 50:50 JV of two listed groups), Jamba (A on a search
+snippet only - USD 462M system sales; marked "search snippet of"; parent GoTo Foods IN MASTER, kept and marked), Resource Management Service
+(A, USD 5.8bn AUM, 30 Jun 2026).
+WATCH (53): most are start-ups or small firms with no qualifying figure; see each record's exception_note.
+DUPS (17): RSI Home Products (merged into American Woodmark -> MasterBrand), Zowie (BenQ brand, BenQ delivered), Arriva Rail London (Arriva in
+master), Perf Restaurants / Burger King Philippines (Burger King in master), Joyn and Kabel Eins (ProSiebenSat.1 / Seven.One, listed),
+Fullerton Financial Holdings (Temasek holding vehicle), Mobitel (wholly owned by listed SLT, trades as SLT-MOBITEL), Janssen (J&J Innovative
+Medicine), Eaton Towers (exited, domain for sale), Bonfy (now Kiteworks, in master), Exact Sales (part of RD Station), East Africa Growth
+Holding (an FMO project for I&M Group Plc), CISRO (redirects to listed SFA NEXEL), Unilever Philippines (national entity), Aiah (acquired by
+Sprout Solutions), Minus Forty QBD (now part of AeriTek; AeriTek written to WATCH).
+
+NO PAGE (written to WATCH with the lead's figure, if any, marked unverified)
+Velde (velde.no 503 x2), Berner Food & Beverage (503 x3), Acuntia (503 x2), Copefrut (503 x3), Jay Petroleum / Pak-A-Sak (rate-limited then
+503; CSP 403), Hardwater Holdings (no site found), Enhance (UAE; 503 and investor page did not render), Katko Capital (katko.fr does not
+resolve), RT Deposit Solutions (GTCR page 307), Health Transportation Group (ProA grid only), Alex AI (Peak XV name only), Ceres Liner (only an
+unofficial guide site), Better Medical (Livingbridge name only). Identity not confirmed: Alioth, Alive.com (Polaris lists names only).
+
+SITES THAT REFUSED OR FAILED (not retried by any other route)
+403: borderfree.com, cspdailynews.com, nation.africa, qsrmagazine.com, businesswire.com. Rate-limited WebFetch safety check:
+restaurantbusinessonline.com, nrn.com, gotofoods.com (second visit), pakasak.com, haslin.com.au (first visit; later visits worked).
+Did not resolve: bamburicement.com, optrex.co.jp, katko.fr, pramericafosun.com, hardwaterholdings.co.uk.
+One public file downloaded with curl's default agent: the Supersociedades 1000 xlsx on valoraanalitik.com (the lead's own source), kept in
+scratch_h465/ to read Porcicultores APA's row.
+
+WEBSEARCH: 6 of 6 used (Casa Optima, Bamburi, Our Home, AeriTek, Pramerica Fosun, Jamba).
+
+OPEN POINTS
+- Jamba's figure rests on search-result summaries only; it needs a page (restaurantbusinessonline / qsrmagazine) before it can count.
+- Bamburi Cement: confirm the NSE delisting and a current revenue figure.
+- MidEuropa: current AUM (site gives cumulative funds raised and managed).
+- Currencies without a fixed rate in the brief were converted at approximate rates (COP 0.000245, RON 0.22, KES 0.0098 for 2015); stated in
+  each record.
