@@ -1,0 +1,33 @@
+NOTES h296_queue (queue researcher, 30 Nov 2026). INPUT in_h296.jsonl: 80 lines, all handled.
+check.py run on every name, with website, without legal suffix and under trading/English names (Sortly, Zuvamesa, Ekici Peynir, CelcomDigi, EPI, W. C. Bradley, Travelstack, GOP etc.).
+
+RESEARCHED
+MAIN (16): ACBR (C), Holiday Club Resorts Oy (C), Elpen (C), MediaQuest Holdings (A revenue, Wikipedia figure FY2022), Matter Motor Works (A funding USD 104m page-stated total, Inc42), Ductil (B), Lohr (C), CALCADOS DAKOTA (B, lead's Exame figures), ULTRACEM (B), Gianni & Origoni (C), Jeisys Medical (B take-private value), Esperi Care (A revenue EUR 473m), FabHotels (B, Travelstack Tech total income INR 725 cr; SEBI-approved IPO not yet listed: remove if it lists), EOS GmbH (A revenue EUR 360m 2022), Berlin Brands Group (A, 2020-21 figures), Kookaburra (C, Wikipedia only).
+WATCH (50): the rest of the eligible names; most have no figure on a page or a Route B figure with no supporting strength.
+Marked: Pit Boss (Dansons) - parent W. C. Bradley Co. already delivered b03; Esperi Care - owner Triton delivered b01; Rightsline - owner Hg delivered b01; Berlin Brands Group - owner Bain Capital delivered b01; Holiday Club - parent Mahindra Holidays listed.
+
+LEFT OUT (DUPS 14)
+Duplicates: Littler (= Littler Mendelson on master), DANA Indonesia (delivered b02), Champagne Charles Heidsieck (EPI, delivered b03).
+Listed: Esprit Holdings (SEHK 330), Kaifa (SZSE 000021), Baytex Energy (TSX/NYSE BTE), Nayuki (SEHK 2150), Grace Kennedy (JSE GK).
+Not a separate company: ALSO Belgium, Generali Austria, Digi Telecommunications (CelcomDigi; not page-confirmed, sites 503/403), LONGi Solar.
+Closed: Superpedestrian. Compliance: Fly Baghdad (EU air safety ban Dec 2024; US sanctions 2024, rescinded Aug 2026).
+
+NO PAGE (written to WATCH with lead figure marked unverified or no figure)
+AGS American Services Investments (SEC refused the automated request; possibly the borrower entity of AGS/PlayAGS, already delivered b02 - check),
+Ghantoot (ghantoot.ae does not resolve; ghantoot.com HTTP 445), INTERNACIONAL DE ELECTRICOS (inelectricos.com does not resolve), Risewell Homes (403),
+JE Pistons (403), PowerHouse Data Centers (empty page), Flow Progressive Logistics (flow.ventures 404), Airlake Terminal Railway (Wikipedia list only).
+
+SITES REFUSED / NOT RESOLVING (not worked around)
+403: restaurantbusinessonline.com, celcomdigi.com, risewellhomes.com, jepistons.com, kookaburrasport.co.uk, globenewswire.com. SEC EDGAR returned a short refusal page to curl.
+Not resolving in this session: ductil.ro, iwate-toyopet.co.jp, kainscience.com, ghantoot.ae, ghantootgroup.com, inelectricos.com, kettleinsurance.io.
+503/522: mediaquest.ph, digi.com.my, cnt.gob.ec, cnt.com.ec, rightsline.com, berlin-brands-group.com, flybaghdad.net.
+
+FIGURES TO RE-CHECK
+- Ductil: RON 499.0m 2024 turnover (topfirme) converted at ~0.22 USD/RON (rate not in brief table); lead said EUR 114.6m. Owner/listing not confirmed.
+- MediaQuest: PHP 12.2bn FY2022 from a Wikipedia infobox with reliability tags; PHP at 0.0175 (rate not in brief table).
+- Jeisys: deal value is my calculation from the offer price (KRW 13,000 x 72%) plus market cap KRW 977.9bn; delisting initiated Sept 2024, completion not page-confirmed.
+- MagicSchool: only the USD 45m Series B is page-confirmed; ~USD 62m total from search snippets.
+- ImageFIRST: plant/branch counts and Calera ownership from search snippets only (count for nothing).
+- Workleap: CDPQ CA$125m seen only in a URL slug; company says it is bootstrapped.
+
+WebSearch used: 5 of 6 (Matter funding, Jeisys deal, Travelstack IPO, ImageFIRST, MagicSchool). No git run.
