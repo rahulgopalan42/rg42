@@ -1,0 +1,42 @@
+h205_queue (queue mode), 30 Nov 2026. INPUT in_h205.jsonl: 80 lines, all handled (MAIN 27 + WATCH 38 + DUPS 15 = 80; each name once).
+check.py run on every name with and without website, plus suffix-free / English / parent / trading-name variants (Vista Global, Esteve,
+Al Naboodah, Global University Systems, DAMAC, Bidvest, Telenor, KDDI, Nippon Paint, Compass Group, Abans, Dah Chong Hong ...).
+
+RESULT: MAIN 27, WATCH 38, DUPS 15.
+MAIN by route: A 14 (Adcock Ingram, Beter Bed, Kateeva, SSE Airtricity [sponsorship], National Telecom [state], Third Wave Coffee [funding],
+Engelhorn, Philippine National Oil Company [state], Permobil, OMICRON electronics, Essential Energy [state], A&O Hostels, Fresha, Botter / Argea);
+B 2 (Royal Van Beest Group - EBITDA margin 21.7%; Datawords - Nimdzi estimate + 97% client retention); C 11 (Neftestroyservice, Covia,
+Master Electronics, Almeida Junior, au Jibun Bank, Bon Appetit Management, #1 Cochran Automotive, Busways, Dunn-Edwards, BCS Group, Jaidah Group).
+Strongest: Fresha (USD 285m raised, >USD 1bn valuation May 2026, profitable), Argea (EUR 462m 2025), Permobil (SEK 6.2bn revenue,
+EBITDA SEK 1.4bn), OMICRON (EUR 333m), Adcock Ingram (ZAR 9.6bn; delisted from the JSE 11 Nov 2025).
+Low-confidence MAIN to re-check first: Neftestroyservice (one ranking page), Bon Appetit (parent Compass inferred from links), Cochran,
+BCS Group, Jaidah Group (indicators only), Datawords (estimate), Kateeva (funding total from 2016), Covia (owner after 2024 unknown).
+Kept and marked: DAMAC Digital (WATCH; sister DAMAC Properties is an F1 partner), Arden University (WATCH; parent GUS delivered b02).
+Moved MAIN->WATCH on review: Rick Case (19 dealerships + 11 franchises restate one network), Meritus Gas Partners (ranking not opened).
+
+DUPS (15): already delivered: Cashfree (as Cashfree Payments), Esteve Healthcare (group Esteve delivered b02); master: Al Naboodah Construction
+Group (Al Naboodah Group); listed: Singtel (SGX), Aberdeen Group (LSE), Sunoco (Sunoco LP, TXSE), Broadwind Energy (BWEN), Abans (Abans PLC, CSE);
+not a separate company: Jet Edge International (now Vista America, part of F1 partner Vista Global), 3 (Hong Kong brand of HTHKH / CK Hutchison),
+Aranzuzu (a mine of Aura Minerals), Nobiskrug (insolvent 2024, taken over by Lurssen); closed: Aegean Speed Lines (ceased 2026), DCH Food Mart
+(all stores closed Mar 2024); not a commercial prospect: Fauji Foundation (charitable trust holding listed companies).
+
+NO PAGE (written to WATCH with the lead figure marked unverified): Telenor Linx AS, RTM Tarim Kimya, Haji Husein Alireza & Co., Medifarma, Menatam,
+R.F. Atacado De Alimentos, Frontier International Agri, DIANA AGRICOLA, Pan-American Life Insurance Group, Kenya Charity Sweepstakes,
+Heunghwa, Neo Motors (title only), Coca-Cola Bottling Shqiperia (bottler not named on coca-cola.com/al).
+WATCH for other reasons: Route B band but no stated support (Gursoy, Tesco (Miyagi), MINASLIGAS, Crystal Farms, Kelio, Gansu Shikefeng - the
+last may be a regional plant of the Shikefeng fertiliser group: owner check); funding only as Clay range or search summary (JULO, Bunjang -
+possibly about USD 100m over KRW 56bn + 82bn rounds, re-check on DART); one indicator only (Johnson Yachts, Alfred H Knight, Groupe Haladjian,
+Astrobotic - acquired by Voyager Technologies Jul 2026); no figure (Bank Zero, Arkansas BCBS, Civo, Calibrate, Integrity Staffing - SIA paywall,
+DAMAC Digital, Bowman Automotive, Baladin - Pramac hospitality partner only, Arden University); distressed (Party City); identity unknown
+(Aldyar Alarabiya - main shirt sponsor of Al-Taawoun, would be Route A sponsorship once identified and listing checked).
+
+SITES THAT REFUSED (403, final, alternative used or none): omicronenergy.com (used de.wikipedia), essentialenergy.com.au (used en.wikipedia),
+aohostels.com (used en.wikipedia), arden.ac.uk (used en.wikipedia), hthkh.com, trendstop.levif.be, hankyung.com.
+Unavailable (503): beterbedholding.nl, jetedge.com, medifarma.com.pe, ntplc.co.th, hha.com.sa, shikefeng.com, dianaagricola.com,
+panamericanlife.com, menatam.be. Did not resolve: heunghwa.co.kr, frontierag.com.au, johnsonyacht.com, nobiskrug.com, aldyar.com.sa,
+kenyacharitysweepstake.co.ke, rtm.com.tr (EAI_AGAIN). Too large to read: ISO 500 2025 PDF, ABRAS 2026 PDF. Safety check rate-limited once:
+insight.co.kr (not retried). No user-agent changes, no feeds, no caches used.
+WebSearch used 6 of 6: Adcock Ingram delisting, Kateeva funding, Permobil sales, Argea revenue, Fresha funding, Bunjang funding. Every figure
+used in a record was read on a page opened with WebFetch, except the Bunjang round (search summary only; marked unverified in WATCH) and the
+Permobil SEK 1.5bn distribution signal (marked inferred).
+signals_checked = yes for 13 MAIN records (news/press page or dated article read); no for 14 (no readable news page).
