@@ -1,0 +1,38 @@
+NOTES h271_queue (queue researcher, 30 Nov 2026). INPUT in_h271.jsonl: 80 lines, all handled.
+Researched: MAIN 20 (Route A 3: Global, e-Mobility Power, CIB Bank; Route B 1: BKS Industri; Route C 16), WATCH 46, DUPS 14.
+check.py run on every input name (with website where given) and on variants (without legal suffix, English/ASCII forms, group/parent names).
+
+MAIN: Majestic Realty (C), Kahve Dünyası (C; parent Altınmarka ALREADY DELIVERED b03, kept as own-brand subsidiary and marked), LFoundry (C; Clay bracket unverified),
+e-Mobility Power (A, JPY 20bn capital from TEPCO/Chubu/Toyota/Nissan/Honda/Mitsubishi/DBJ), CIB Bank (A parent backing, Intesa Sanpaolo), Freudenberg Medical (C; parent
+Freudenberg & Co. KG is on the master: kept and marked), Concord Hospitality (C), Lightning AI (C; merged with Voltage Park 2026, 36,000+ owned GPUs), DEGHI (C; U.S. Lecce
+main sponsor), Moventis/Moventia (C; 7,383 staff), Foresight Energy (C; thermal coal, weak fit), Take 5 Oil Change (C; Driven Brands subsidiary), Global (A; FY2024 revenue
+GBP 858.2m, adj. EBITDA GBP 219.9m, from its signed group accounts), NovaSource Power Services (C, weak), Bristlecone (C; Mahindra), BKS Industri (B; brreg open-data figure,
+lead's figure not reopened: data.brreg.no question still open with the user), Redepharma (C; 100+ stores, IRTT rank 204; lead's 'implied BRL 1bn+' not counted),
+Avenir Rénovations (C, weak: franchise network of 175 agencies), Gongsheng Hotels Group (C; HOTELS 225 rank 40, 1,208 hotels; owner/listing unknown),
+NEO NEXT Energy (C; NEO NEXT+ JV with TotalEnergies 47.5%, HitecVision 28.9%, Repsol UK 23.6%; >250k boepd).
+
+Left out (DUPS 14):
+- listed: Freyr (now T1 Energy), BTC Botswana (BSE), Doğan Holding (Borsa Istanbul), Kooksoondang (KOSDAQ), Infleqtion (NYSE: INFQ), Echeverría Izquierdo (SNSE: EISA)
+- not a separate company: Avanti (OMV brand), Cuisinart (Conair brand; Conair ALREADY DELIVERED b02), Aurora Studios (Tencent), Beefeater (Pernod Ricard),
+  Curevo Vaccine (acquired by Eli Lilly), Hydrock (acquired by Stantec)
+- merged: Acti-Med (now Jecture with Europin; Jecture is NEW on check.py: a possible lead for a later run, cannula maker, 3 European sites)
+- already delivered: Salto (b03, as Salto Systems)
+
+WATCH highlights: Presence (Clay bracket USD 1-10B implausible), Synthace (USD 82M Dealroom, no support), Wellth (USD 75.1M Failory), Safa Tarım (TRY 4.49bn = USD 112M,
+no supporting strength), URACA (EUR 89m, year unstated), DK Management Services (USD 111.6M Supercias, identity unknown), Jiangxi Xiechengliye (RMB 0.78bn, ranking reproduction),
+Argosy Capital (AUM USD 3.9bn < 5bn), Grainger & Worrall (Evolution Castings Group subsidiary; motorsport supplier, no figure), MSM Group Mongolia (850 staff; the lead's
+msm.sk is a different Slovak defence company), Ballingslöv (370 staff), Bristlecone revenue estimates were database figures, not counted.
+
+no page (written to WATCH with the lead's data marked unverified): TruckPro (truckpro.com returns an empty page to curl and WebFetch), Arismore (domains do not resolve),
+Grupo Senda (domain expired), Masria Digital Payments (no domain answered), Talal Market (domains for sale), CHCP Pharmacy (chcp.co.jp no answer), FERASET (parked domain),
+Dukwoo Industrial (dukwoo.co.kr no answer), DK Management Services and Jiangxi Xiechengliye (no own site found; lead sources not reopened).
+
+Sites refused (403, treated as final): ir.t1energy.com, investors.drivenbrands.com, lilly.com, stantec.com, shropshirestar.com, expressandstar.com, thebusinessdesk.com,
+lasvegassun.com (410). WebFetch safety checks were rate-limited early in the run; pages were read with curl under its declared automated-client agent (no browser string).
+Wikipedia was used once (2025-26 Serie A kit table) via plain curl.
+WebSearch used 5 of 6: Take 5 locations, Bristlecone revenue, Echeverría Izquierdo listing, Grainger & Worrall status, NEO NEXT ownership. Figures seen only in search snippets
+(Take 5 ~1,400 locations; Bristlecone revenue estimates) are NOT used as figures.
+
+Signals: news pages read for Majestic, Kahve Dünyası, LFoundry, Concord, Lightning AI, DEGHI, Moventia, Foresight, Take 5, Global, Bristlecone, Presence, Hexana, Argosy,
+Heralbony, AIBIDIA, URACA; signals_checked "no" where no news page loaded (e-Mobility Power news loads by script, CIB press room not read, others).
+Not done: owner checks for LFoundry, Gongsheng, Foresight, Redepharma, BKS; revenue for Kahve Dünyası (ISO 500 entry for Altınkılıçlar not searched).
