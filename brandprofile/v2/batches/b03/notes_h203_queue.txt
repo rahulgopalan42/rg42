@@ -1,0 +1,41 @@
+h203_queue (queue mode), 30 Nov 2026. INPUT in_h203.jsonl: 80 lines, all worked (35 MAIN, 34 WATCH, 11 DUPS).
+check.py run on every name with and without website, plus suffix-free / English / trading-name forms and parent names (about 140 forms).
+
+MAIN by route:
+  A 6: Sanef (EUR 1.75bn revenue, 2018: old), Bounce (USD 194M stated total to Jan 2020; small Series F Mar 2026), GAME 7 (NY Rangers first jersey patch,
+       multi-year, value undisclosed: conf low), Medicare Life Insurance (JPY 160bn capital from Sumitomo Life), Sweet Security (USD 120M stated total, Nov 2025),
+       Ethniki Insurance (GWP > EUR 0.8bn 2024; Piraeus Bank bought 90.01% for EUR 600m).
+  B 7: Hamburg Messe und Congress (EUR 88m 2024, city-owned), GSS (Beauhurst GBP 74.2m, unverified total), Equipe Zorgbedrijven (EUR 70.7m, undated/old),
+       Norline Ag (EUR 83m Argos card, undated), Abby Care (USD 82M Series C Oct 2026), Tat Nişasta (TRY 5.5bn FY2025, ranking-only support: conf low),
+       Fredrik & Louisa (NOK 1,345m 2025, profitable, +38% in two years).
+  C 22: Laborie, Tommy's Express, Alliant Credit Union, Plaza Premium Group, Horizon Yachts, Boisset Collection, BMZ Group, OGF, American Financial Network,
+       ACNR, Bavaria Yachtbau, CapTech Ventures, 123Dentist, Bionic, Allvue Systems, Citcon, Zone & Company, Healthia, Wahed, Advansor, ActionCOACH, Batteries Plus.
+Marked parents / owners on master or delivered: Sanef (Abertis IN MASTER); Medicare Life (Sumitomo Life on master); Allvue (Vista IN MASTER);
+  Equipe (Nordic Capital delivered b01); Healthia (PEP delivered b01); Fitness Connection (Roark delivered b03); Mariana Express Lines (PIL IN MASTER);
+  China Resources Ng Fung (China Resources delivered b02). Keith Prowse already resells F1 hospitality (Silverstone). Birel ART makes the CL Charles Leclerc kart.
+
+LEFT OUT (DUPS 11): Japan Lottery Association (not a commercial prospect: non-profit foundation); American Axle de México (entity of NYSE-listed AAM);
+  Archer Materials (ASX: AXE); Aksa (Kazancı group brand; Kazancı Holding and Aksa Doğal Gaz delivered b03); Dirt Devil (TTI brand, HKEX);
+  AlRashed Group (POSSIBLE alias of master 'Rashed Abdul Rahman Al Rashed & Sons Group'); Blue Health (holding vehicle, realised);
+  8th Avenue Food & Provisions (merged into Post Holdings 2025); 679 Recordings (Warner Music UK label); A&R Logistics (site redirects to Quantix, delivered b03;
+  not confirmed); GPT Infraprojects (listed: QIP and LODR sections).
+
+LEAD CORRECTIONS: Plaza Premium is Hong Kong-based (not China). Laborie operates from Portsmouth NH (registered office Mississauga). Game7 is GAME 7, a Mark Messier
+  sports brand, not the web3 DAO. Yifengjiulingliye revenue is RMB 977m (FY2023) and it is a lithium processor (Mining & Metals, not Utilities). Third Intelligence
+  and ArkBio do not appear on the source pages the leads cite. Bokra's USD 59M is a sukuk (debt). Ancient Nutrition, 226ERS (EUR 7m sales), Tongrun (170 staff),
+  Aruba Airlines (one A320) are small. Actioncoach lead was the French network: record is for the global franchise.
+NEW LEAD for a later run: 江西九岭锂业股份有限公司 (Jiangxi Jiuling Lithium, rank 17 on the 2024 Yichun private top-100, RMB 3,537m, NEW on check.py); Korus Group
+  (Italy: Birel ART, Tatuus, IAME, Kart Republic; NEW on check.py).
+
+NO PAGE (WATCH with the lead's figure marked unverified): Ardea Partners, Catwalk Worldwide, Core Sound Imaging, ELECTRONICA SIGLO XXI ELECTROSIGLO (Supercias
+  USD 138.7M would meet Route B if confirmed), Macavi (BRL 0.62bn would meet Route B if confirmed), Mariana Express Lines, China Resources Ng Fung, ArkBio,
+  Bailey Ladders, Alliance Cosmetic Group, 1-10 Inc.
+
+SITES REFUSED / FAILED (not worked around): alliantcreditunion.org 403; sanef.com 403; boissetcollection.com 403; ri.animaeducacao.com.br 403; game7.io 403;
+  businesswire.com 403; jla-takarakuji.or.jp 503; baileyladders.com 503 / .com.au site error; accredited-inc.com 503; supercias ranking xls 503; tatnisasta.com.tr 503;
+  crngfung.com.hk 503; macavi.com.br 503; catwalkworldwide.com 503; arkbiosciences.com 503; ardea.com empty; geniemode.com empty;
+  financialcontent PSG page redirect loop. Hosts that did not resolve (ENOTFOUND): coresoundimaging.com, electrosiglo.com, mell.com.sg; after the third I stopped
+  trying new hosts, as the fetch tool instructs. WebFetch domain safety check was rate-limited once (dirtdevil.com, 123dentist.com; 123dentist retried once, OK).
+  data.brreg.no (Norwegian official open accounts data) was used as the lead gave it.
+WebSearch used 5 of 6 (Bounce funding, GAME 7 sponsorship, Sweet Security total, Abby Care rounds, Ethniki ownership/GWP). Wikipedia used where company sites failed.
+signals_checked yes on 22 of 35 MAIN records.
