@@ -1,0 +1,26 @@
+h316_queue (queue mode), 30 Nov 2026. INPUT in_h316.jsonl: 80 lines, all handled.
+Researched: MAIN 13, WATCH 46. Left out (DUPS): 21.
+
+MAIN (route): Veracode (A valuation USD 2.5bn, 2022), Monat Global (A revenue USD 380m 2022, Wikipedia), Munck Gruppen (A DKK 4.8bn, profitable),
+Åbro Bryggeri (A SEK 2.0bn 2024, sv.wikipedia), Kiddy Land (A JPY 40.9bn, Takara Tomy subsidiary), Irish Life Health (A GWP EUR 0.72bn 2024, Milliman),
+Arano Group (A EUR 176.6m, Bencis page), Sarıbekir Ambalaj (B TRY 4.27bn + exports), COMBUSTIBLES HYR (B COP 505.6bn, profitable 2024),
+A.R.L. Cluj (B RON 485.6m, 10% margin, 98.6% Strabag), Poclain (C: 10 plants/20 subsidiaries + 500-999 staff), Deine Urologie (C: 41 sites + 800 staff),
+Hey Banco (C: deposits + customers; subsidiary of listed Regional SAB).
+
+DUPS: listed: Grab, Elnusa, Ipsos, Hongkong Electric Company (HKEI group), Guide Infrared, Orient Cable, Halla Group (HL Group), Multi (Multilaser).
+Already delivered / master: STACKIT, Sedus, Codorníu Raventós, CFM (Capital Fund Management), International SOS The Americas, Godrej Interio (Godrej & Boyce),
+Coworth Park (Dorchester Collection), BWOC (now MB Energy / Marquard & Bahls), Crescent Enterprises (Crescent Group: Crescent Petroleum in master, Gulftainer delivered).
+Closed / merged: BluTV (dissolved Apr 2025), Digi Hungary (into One, 2025), CPA Global (Clarivate, 2020). Not separate: Siynergie (Synergie Italia, Synergie SE listed).
+
+No page (written to WATCH, lead data marked unverified): Bismillah Group (parked domain), Medique, Idlewood Electric, Wadhwa Group (503), Gunn Auto Group (403/503),
+Harada Group (only a J1 shirt-sponsor listing), AirMap (503), Exsa Gayrimenkul (503), S&S Petroleum (CSP 403), J&J Global Fulfilment (host did not resolve; LDC case not in sitemap).
+Notable WATCH items worth a later look: Real Café (Exame BRL 612m with BRL 44.5m profit could not be read on the page; would be Route B),
+Pact Construction (ATO AUD 203m income not reopened; parent ABN Group already delivered b02), Round Table Pizza (400+ restaurants, new owner FBG Bid Co. June 2026),
+Sportek S.A.S. (USD 101m sales but loss and negative equity, unidentified business), Yurt Çimento and Kawatoku and Mais Barato (Route B band, no support found).
+
+Refused / unavailable sites (not worked around): kawatoku.com 403, gunnauto.com 403, cspdailynews.com 403, dorchestercollection.com 403, idx.co.id 403.
+Hosts that did not resolve in this session: tristao.com.br, ri.grupomulti.com.br, micromic.de (micromic.com used), jjglobal.co.uk, arl-cluj.ro.
+Rate-limited safety check once: thriva.co, qpiai.tech (single retry worked).
+ABRAS PDF (26 MB) and the Supercias ranking xlsx were read with curl's default agent and parsed in memory / deleted at once; no page kept on disk.
+WebSearch used: 4 of 6 (Veracode valuation, Hey Banco, Irish Life Health premiums, A.R.L. Cluj).
+Currency: RON converted at about 0.22 (not in the fixed table); COP as the lead (about 0.000245).
