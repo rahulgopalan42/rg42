@@ -1,0 +1,45 @@
+NOTES h227_queue (queue researcher, 30 Nov 2026). INPUT in_h227.jsonl: 80 lines, all handled.
+Result: MAIN 22, WATCH 44, DUPS 14 (80).
+check.py run on every name with and without website, without legal suffix, under English/trading names and parent names
+(also CoreX, Antenna TV, Indicor, Best Cafe Enterprises, Gold/A-Mark etc.).
+
+MAIN (22): Hapro Electronics (B, NOK 1,196m 2025 registry), ehotel (B, FT1000 EUR 118m, 77.6% CAGR), Corner Bakery Cafe (C),
+Acclime (C, 2,000+ staff, 20 markets, Warburg Pincus Dec 2025), BWF (C, 1,750 staff, 15 sites; family), Ability Tecnologia (C, 3,000+
+staff, 1,700 vehicles), Advik Hi-Tech (C, 4,000+ staff, Germany acquisition Jan 2025), Hordijk Groep (B, EUR 118m, EBITDA margin 11.8%),
+Amber Taverns (C, ~190 pubs + Grant Thornton ranking), Struers ApS (B, DKK 995m; owner Indicor), Emircom (C, 1,508 staff, 6 offices),
+Classic Legends (C, ~410 touchpoints, 22,279 units Apr-Aug 2026; Mahindra-backed), AFGRI (A, R20bn+ turnover, 4,000+ staff, 7 countries),
+Argo Energia (B, BRL 773m revenue, BRL 375m profit; GEB/Redeia JV; input name ARGO TRANSMISSAO), Altimeter Capital (A, AUM USD 6.75bn),
+BDP Building Design Partnership (C; Nippon Koei subsidiary), Nova Scotia Power (C; Emera subsidiary), City Edge Developments (A, state
+backing NUCA/HDB), Côte Brasserie (A, GBP 148m undated Wikipedia figure: unverified), Arp-Hansen (A, DKK 1.3bn 2018: old), Cala Group
+(A, GBP 1,255m 2023; sold for GBP 1.35bn 2024), ANT1 Group (C; NOTE: holds Formula One broadcast rights in Greece - decide whether
+that is an F1 deal).
+
+DUPS (14): AnHeart (absorbed by Nuvation Bio, listed), McBride (LSE), Leitz (ACCO Brands brand), Seoul Asan Medical Center (already
+delivered as Asan Medical Center), Adventist Medical Center Manila (non-profit church hospital), Aeronautical Radio of Thailand (state
+ANSP), Novo Nordisk Colombia (national entity), ADATA (TPEx 3260), APR (Korea Exchange), Banco General (100% of Latinex-listed Grupo
+Financiero BG), Applied Optoelectronics (Nasdaq), National Lottery Authority Ghana (public body), Brugg Kabel (BRUGG Group already
+delivered; name-based), Yıldırım Holding (possible duplicate of CoreX Holding, already delivered: YILPORT now under CoreX).
+
+WATCH (44): no route met or no page; Route B-band revenue with no supporting strength: Jiajiafu, Jinlilong Rubber Track, PDM
+Constructors, Delafruit, Righi, Diniz Adient, Best Fab, Umebayashi Kensetsu, Intervlees, Access Electric Supply.
+Others: POS Media Group, Somon Air, Anthony Inc, Kaon AI, Agpm Klesia AM, 24 Hour Home Care, Braizon, Flexion Robotics, ADHAP, Won
+Construction, Aftershock PC, Master Motors, Algo, Tasali, Nar Mobile, Benchmark Gensuite (Vista minority), Hosting Ukraine, Hibar, JM
+Bullion (possibly A-Mark/Gold.com subsidiary), Kale Kimya, Superior Skilled Trades, Alares, AKPET, Carl Hansen & Søn, Arvida (Stonepeak
+take-private; value not found), Bobby Rahal Automotive Group, Bumi Laut, Alexandra Llewellyn, Doluca, B&I Contractors, Baijia (Fujian)
+Underwear, Ethiopian Electric Power, Kipa, American Veterinary Group.
+
+no page (written to WATCH with lead figure, unverified): Anthony Inc (sec.gov, anthonyintl.com, dovercorporation.com all 403), Kaon AI
+(502), Agpm Klesia AM (502), Braizon (502), Intervlees (cert mismatch; trendstop 403), Tasali (526), Best Fab (406), Hibar (reset),
+Kale Kimya (expired cert, WebFetch 503), AKPET (cert mismatch, WebFetch 503), Bumi Laut (403/502), Kipa (502), Alares (title only),
+Doluca (age gate only).
+
+Sites refused (recorded as final, no workaround): unquote.com (sign-in), sec.gov 403, anthonyintl.com 403, dovercorporation.com 403,
+investors.nuvationbio.com 403, pdmconstructors.com 403, autocarpro.in one article 403 (another opened via WebFetch), acclime.com press
+release and news pages 403, trendstop.levif.be 403, aerothai.co.th (WAF challenge), elestrechodigital.com (Anubis bot check), cartoq.com
+402, bestfab.com.au 406, nar.az 403, adata.com 403, investors.ao-inc.com 403, bruggcables.com 403, amvetgroup.com 403, bumilaut.com 403.
+Wikipedia rate-limited the scripted client (429); Wikipedia pages were read with WebFetch instead (ordinary page reader, no refusal).
+
+WebSearch used: 2 of 6 (Classic Legends revenue/stake; Yıldırım Holding figures). Classic Legends FY24 revenue INR 710.84 crore and
+Mahindra 60% stake come only from the search summary (not opened): marked unverified.
+Fields to verify: Ability Tecnologia shows an investor relations page (check for traded securities); Hordijk's activity (site is
+script-rendered); ehotel revenue may be gross booking value; Struers' ultimate owner; Côte and Arp-Hansen figures are undated/old.
