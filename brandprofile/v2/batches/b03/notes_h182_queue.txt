@@ -1,0 +1,24 @@
+h182_queue (queue researcher), 30 Nov 2026. INPUT in_h182.jsonl: 80 lines, all handled.
+check.py: every name run with and without website, plus English/local/alias forms (Robotera, 星动纪元, FlashParking, Arch Labs, Cinemaximum, Seven Investment Management, Enlyte, 더휴식, 오아시스마켓, etc.). All NEW or POSSIBLE matches that are clearly other companies (Boost Juice, Phenom, Chandaria, Flashbots, Aurora, MEDITECH, Premier Inc., Archer/Archaea). HotelsCombined: KAYAK is ALREADY DELIVERED (b03); HotelsCombined left in WATCH as a probable KAYAK duplicate.
+
+RESEARCHED
+MAIN (25): Robot Era (A valuation >RMB10bn), Ubie (A funding >USD125M), AGMC (C), FlashParking (A funding, rounds summed USD313M), SB Payment Service (B), Credgenics (B), Lincoln Investment (A AUM), WIS International (C), CSI Companies (C), The Huesik (B), Kjosavik (B), ECS Payments (B), FSS (C), Job Today (C), Gigs (C), Adaltra (B), TVS Emerald (B), Arch (C), Shengli Oilfield Shengda Supermarket (B), Medit (A acquisition KRW 2.4tn), Gathern (A sponsorship, low confidence), Mars Cinema Group (C), Infranity (A, capital raised used as AUM proxy), AddVita (B), Auror (C).
+WATCH (48): Upway, 365 Data Centers, Boost, Aramsco, Kyligence, AutoFi, AndHealth, Housi, Watu Credit, Phenomenex, Blue KC, Grand Casino, Instashop, RedDoorz, Botanic, Tangram, Amenitiz, Greenly, Appcharge, Premier Group Insurance, Meltem Kimya, Healsun, Tianjin Yihong (艺虹, check NEEQ listing), EcoCeres, Afriqiyah, 10 Chambers, APEF, Chiquinho, Quantum Pacific Group, Nolan Group, Eterno, AiDash, Deciphex, Oasis Market, King Jouet, 7IM, T-Gaia, DQS, Theriault, HotelsCombined, Neodent, CH&CO, Carrier Commercial Refrigeration, Farmacias Santamartha, Reliance Garage, BoCom Leasing, Elektrisola, IPLP.
+
+LEFT OUT (DUPS 7)
+listed: International Company for Water and Power Projects (= ACWA Power, Tadawul 2082), Bank of Africa (Casablanca), Cash Plus (Casablanca IPO Nov 2025).
+not a separate company: 100 Pipers (Pernod Ricard brand), Andritz Fiedler (ANDRITZ brand), Genex Services (folded into Enlyte; Enlyte check.py NEW, a lead for a later run).
+acquired by an F1 partner: Listen Labs (Salesforce agreement, Nov 2026).
+
+NO PAGE (written to WATCH with the lead figure marked unverified)
+DQS Solutions & Staffing (domain did not resolve), A.F. Theriault & Sons (did not resolve), Instashop (403), RedDoorz (403), 7IM (502 x3), CH&CO (503 x2; compass-group.com bot challenge = refused), Carrier Commercial Refrigeration (did not resolve), Neodent (empty page; straumann.com 403), Farmacias Santamartha (did not resolve), Reliance Garage (list page 404), BoCom Leasing (did not resolve), Elektrisola (page only 'Loading'), IPLP (Unquote 404, domain did not resolve), Grand Casino (page only 'Loading').
+
+REFUSED SITES (not worked around): instashop.com, deliveryhero.com, reddoorz.com, t-gaia.co.jp, king-jouet.com/nous-connaitre, straumann.com, beckersdental.com (403); compass-group.com (bot challenge). Hosts that did not resolve: agmc.ae, dqssolutions.com, carriercommercialrefrigeration.com, iplplastics.com, theriaultshipyard.com, santamartha.com.ec, bocomleasing.com, quantumpacificgroup.com. WebFetch safety check was rate-limited once for gigs.com, funding.tech.eu, dealstreetasia.com, cashplus.ma, chiquinho.com.br, acteragroup.com; one later attempt succeeded for all but funding.tech.eu (Eterno stays unverified).
+
+FLAGS FOR THE CALLER
+- Kjosavik: the figure comes from data.brreg.no/regnskapsregisteret (Brønnøysund's official open-data accounts service). It is the lead's own source and it did not refuse, but it is a data endpoint rather than a page: check it against the access rule before counting it.
+- Medit: lead says a Series B of KRW 140bn in Q3 2025 after the MBK buyout; not confirmed.
+- SB Payment Service: parent SoftBank Group is flagged by check.py as a current F1 partner (recorded in category_conflict).
+- Lead figures not re-opened (Wikipedia rate-limited): SB Payment Service revenue FY2019, TVS Emerald revenue FY2023, Grand Casino arena naming rights, Gathern deal value.
+- Strong WATCH candidates that need one more page: T-Gaia (Bain take-private ~JPY127bn; revenue would likely put it on Route A), 7IM (AUM), Chiquinho (1,007 stores; one more indicator), King Jouet (240+ stores; revenue), Elektrisola and Farmacias Santamartha (Route B if their figures are confirmed).
+WebSearch used: 4 of 6 (Robot Era, ACWA Power listing, Medit, T-Gaia).

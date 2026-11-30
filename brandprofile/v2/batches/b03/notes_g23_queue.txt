@@ -1,0 +1,47 @@
+g23_queue (queue mode), 30 Nov 2026. INPUT in_g23.jsonl: 80 lines, all handled. WebSearch not used (limit 0).
+check.py run on every name with website, without, without legal suffix and in ASCII/English/brand forms.
+
+RESULT: MAIN 23 (Route A 22, Route C 1: Tetakawi) | WATCH 27 | DUPS 30.
+
+MAIN: Lorenzetti, Grupo Marilan, Pastificio Selmi, Lojas Le Biscuit, Refinaria de Petróleo Riograndense (Brazil, Exame Melhores e Maiores 2026 figures);
+Permoda (KOAJ), Carvajal Pulpa y Papel, Papeles Nacionales, Unidrogas, Electrificadora del Meta (Colombia, Supersociedades 1000 2024);
+Dilek Gıda, İskur Tekstil, Bilfen, Groseri, Gürmat, Kayseri Metal Center (Fortune 500 Türkiye 2025 company pages);
+Tirsan Kardan, Çekok Gıda, Ege Çelik Endüstrisi, Opsan, Samsun Yurt Savunma (CANiK), Erdem Soft Tekstil (İSO 500 2025 company pages);
+Tetakawi (Mexico, Route C on indicators: 22K+ workforce, five campuses 6.5M sq ft, 60+ foreign manufacturer clients).
+Most MAIN records are low-fit domestic B2B firms; best fits: Tirsan Kardan, Tetakawi, Lorenzetti. CANiK is a firearms maker (category effectively blocked; flagged).
+
+LEFT OUT (DUPS 30): already delivered / in master 6 (Bifa = 'Bifa' b03; The Elite Flower b03; Tianshi = Tiens Group master; TFS = Takealot b01;
+Louis Dreyfus Company Colombia b02; Rollmech b03 - check.py only matched it with its website, the dotted-İ legal name read NEW).
+Listed 4: Verisure Alarmas (Verisure plc, Nasdaq Stockholm since 8 Oct 2025), CI&T (NYSE), Valid (B3), CEE-T (B3 tickers EEEL3/EEEL4, CPFL-controlled).
+National entities of multinationals, captives and holdings 17: AstraZeneca Colombia, Sanofi-Aventis de Colombia, Oracle Colombia, BNP Cardif Brazil, Banco John Deere,
+Banco Fidis (Stellantis), Volvo Chile, Volvo Trucks México, Walmart Connect Chile, Walmart Marketplace Chile, Xylem LATAM, Zoomlion Chile/Latam/Pakistan, Schlumberger Surenco;
+plus State Grid Holding (Brazilian holding of State Grid Corp. of China) and Venture Otto South Africa (Venture Global group entity).
+Not a commercial prospect 3: TSHJ Al-Zour Refinery Project EPC#1 (single-project JV), Visualette (parked domain), xlc (Clay row mismatched to an unrelated US firm).
+
+FLAGS FOR REVIEW
+- Tirsan Kardan: check.py POSSIBLE 'Tırsan' (master). The Tiryakiler group page lists only Tirsan Kardan and Tiryakiler Oto Makina; master's Tırsan appears to be
+  trailer maker Tırsan Treyler (k24 put Tırsan Treyler in DUPS as the same brand). Kept as a different company; needs a decision.
+- Refinaria Riograndense: confirm its own shares do not trade on B3 (not settled by any page opened).
+- Lorenzetti: IR page covers debentures only; confirm no share listing.
+- Gürmat: 'ebitda' fin entry is FVÖK (EBIT), so EBITDA is at least that.
+- Fortune Türkiye company URLs: the WebFetch redirect target (index.php?p=334802&fcode=...) sometimes returns an empty table; full slugs with F-codes work.
+
+WATCH (27) and 'no page' list
+- Ranking figure but no page about the company: Clínica Imbanaco (imbanaco.com and quironsalud.com 403), Grupo Energético de las Americas (no site; gea.com.co is a law firm),
+  JGDB Holding (no site; holding), AR Colombo (no site), Colombo S.A. (colombo.com.br 403). These meet Route A on paper once identity and ownership are confirmed.
+- Clay rows with no qualifying page: Supermercados Peruanos (entity behind Plaza Vea/Makro/Mass/Vivanda of listed InRetail; no entity revenue), AEDC (KANN 60% / FGN 40%;
+  audited statements are scanned PDFs, revenue not read), AB Microfinance Bank, Technocrime (15,000 guards, 18 branches, one country), Tanzifco, Talyaa, Abacus Africa
+  (Kenya office of Abacus Global), UNNA Infraestructura (AENZA group concessions), ZKB (Zahir Khan & Brothers), Viru Group (JS-only site).
+- no page at all: Vestimundo (gef.com.co reset/503), Zentria (reset/503), United Aryan (503), Synergy E&P (domain redirects elsewhere), Transport Ouhaddou,
+  Transportes Balarezo, WI Estate, Your Health your Wealth, Youth Action Kenya (likely NGO), Trinity International Logistics (wixsite), Tajiri Group (domain dead),
+  URS Certification Maroc (likely national office of a certification body).
+- Clay 'USD 1B-10B' brackets in this input were mostly implausible (tiny apps, parked domains, NGOs); none was used as a figure.
+
+REFUSED / UNAVAILABLE SITES (not worked around): lebiscuit.com.br 403, colombo.com.br 403, koaj.co 403, imbanaco.com 403, quironsalud.com 403, tirsan.com.tr 403,
+statusinvest.com.br 403, cpfl.com.br 403, bilfen.com (human-verification page: treated as refused). 503/reset: selmi.com.br, ri.valid.com, opsan.com.tr,
+electrificadoradelmeta.com.co, emsa-esp.com.co, zentria.com.co, gef.com.co, unitedaryan.net, samsunyurtsavunma.com (522). Not resolving: pastificioselmi.com.br,
+samsunyurt.com, dilekgida.com.tr, kayserimetalcenter.com, iskur.com.tr, canik.com.tr, transportesbalarezo.com, youthactionkenya.com, urs.ma, wiestate.pe, businessempire.top.
+All fetches used WebFetch or curl with an automated-research-client agent. One PDF (AEDC 2025 statements) was downloaded to scratch_g23 to extract text,
+found to be image-only, and deleted.
+
+signals_checked: yes for 4 MAIN records (Riograndense, Carvajal, Gürmat, Tirsan Kardan); the others' news pages did not render (JS) or do not exist.
