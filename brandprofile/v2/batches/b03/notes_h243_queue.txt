@@ -1,0 +1,48 @@
+h243_queue - queue researcher notes (30 Nov 2026)
+
+INPUT: in_h243.jsonl, 79 lines. All 79 accounted for: MAIN 25, WATCH 37, DUPS 17.
+check.py run on every name, with website where known, without legal suffix and under trading / English / parent names.
+
+MAIN (25)
+ Route A (8): NOVA Chemicals (revenue USD 3.5bn, 2016, old; now Borouge International), BrandSafway (USD 6.7bn valuation 2019),
+   Bank J. Van Breda (client assets EUR 30.2bn, AvH page), Albingia (GWP EUR 354.9m 2025), Kakao Enterprise (parent backing: Kakao
+   KRW 257bn rights offering; loss-making, capital impairment), Haodf (about USD 300m equity 2007-2017, press estimate; now Ant Group,
+   shrunken), CK Birla Group (about USD 3bn, Wikipedia; group of companies, two listed units), Parametric Portfolio Associates (AUM
+   USD 680bn read ONLY in a search summary; MS press page and parametricportfolio.com refused 403 -> fin kind "inferred", needs a page).
+ Route B (4): Glasswall (equity GBP 65.5m Beauhurst + Five Eyes government customers), AMBACAR (USD 118.6m Supercias), Defaş Madencilik
+   (TRY 5.05bn ISO; weak support), Sweep (USD 99.9m Failory only -> unverified, will go to Verification Required).
+ Route C (13): CTAIMA, Max Aicher, Ampd Energy (thin), Cirtec Medical, eStruxture, Aéroports de la Côte d'Azur, Celerion, Schwing Stetter,
+   Dangbei (2021 indicators), Kenter Groendus (input name Groendus; groendus.nl redirects), Chainlink Labs, Blarney Castle Oil, AI Dream.
+
+WATCH (37): Folkart, Cliffe Dekker Hofmeyr, Fazoli's, Araminta Campbell, Grupo Matarromera, EBC Brakes, Enersion, Dymon, Half Price Books,
+ Helrom (debt only), Broxel (Clay bracket only), Cruisers Yachts, Allervie Health, Harmony Healthcare IT, ACO Hud, RISCO Group (ZoomInfo only),
+ Adacotech, Scripbox (below thresholds), Bigendian Semiconductors, Enocta, AltScore, GSH Group, Erkunt Traktor (ArmaTrac), Reliance Digital
+ Health, BigTree Technology & Consulting, ACP Holding GmbH, Helicore Biopharma (USD 65m), Akua, Vanilla (Failory only), Focused Health,
+ NextTech Group, Abaco, BLOOM FRESH International, APAC HR Tech, Archer Capital, Cavender Auto Family, Bryan Garnier.
+
+DUPS (17)
+ Master / delivered: MAG IAS (MAG Group Holding, b03), Armstrong Cable (Armstrong, b03), Nesto Hypermarket (Nesto Group, b03),
+   Mccarthy Holdings (McCarthy Building Companies, master), Eightfold (Eightfold AI, master).
+ Listed: Cameco (TSX/NYSE), Chicmax (HKEX 2145), BTR China (BSE 835185), Cords Cable Industries (Indian listed-company CIN).
+ Not a separate company: Berliner Glas (ASML), AdTheorent (merged into Cadent), Tibet Power (State Grid regional company), Sports Illustrated
+   (brand of Authentic Brands Group), Arista Records (Sony Music label), Astral Tequila (Diageo brand), Case Logic (appears to be Thule brand;
+   owner to confirm). Not a commercial prospect: BCRED Verdelite JV (credit-fund holding vehicle).
+
+NEW LEADS seen (not researched, not in input): Cadent (AdTheorent's acquirer; check.py NEW apart from POSSIBLE "Cadent Gas", different
+ company); Authentic Brands Group (check.py NEW, older sheet only); Borouge International (NOVA's new parent; unlisted, 50/50 XRG/OMV);
+ the company behind "Focused Health" (three NASCAR race title sponsorships in 2026, incl. COTA) is worth identifying.
+
+NO PAGE (written to WATCH with the lead's data only): Araminta Campbell (503), ACO Hud (aconordic.se 503), Abaco (503), NextTech (403),
+ Bryan Garnier (DNS failure), BLOOM FRESH International and APAC HR Tech (EQT page has no list; bloomfresh.com is an unrelated florist),
+ GSH Group (AfricInvest page has no details), Cavender Auto Family (503).
+
+REFUSED SITES (recorded, not worked around): cliffedekkerhofmeyr.com 403, hpb.com 403, parametricportfolio.com 403, morganstanley.com
+ press page 403, coverager.com 403, cspdailynews.com 403, nexttech.asia 403. WebFetch domain safety check rate-limited once
+ (chain.link, allerviehealth.com); chain.link later opened; allerviehealth.com does not resolve (allervie.com used instead).
+
+WebSearch used: 6 of 6 (Parametric AUM, Chicmax listing, Dangbei funding, Kakao Enterprise financials, Haodf funding, BTR listing).
+ Figures from searches were used only where a page then opened (Kakao: kakaocorp.com and newstomato.com; Haodf: huxiu.com;
+ BTR: einpresswire.com). Parametric's AUM and Chicmax's listing rest on search summaries (Chicmax: Freshfields / HKEX filing URLs given).
+
+Caveats: several Route C records are thin (Ampd Energy, Dangbei with 2021 data, Max Aicher ownership unclear). NOVA's revenue is from 2016.
+ CK Birla Group is a family conglomerate whose two main operating companies are listed; the record is for the private group.
