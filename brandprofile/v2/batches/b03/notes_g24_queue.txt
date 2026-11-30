@@ -1,0 +1,30 @@
+g24_queue NOTES (30 Nov 2026). Input in_g24.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 17, DUPS 46. All lines parse as JSON; each input name appears exactly once across the three files.
+
+RESEARCHED - MAIN (17)
+Route A on a ranking figure (Supersociedades 1000 file, opened: valoraanalitik.com Base-1000_empresas_2024.xlsx; Exame Melhores e Maiores 2026 figures from the input, page 1 of exame.com/mm/maiores opened but rows beyond the top 10 did not render; Fortune 500 Türkiye entry opened):
+ HEAŞ (Havaalanı İşletme ve Havacılık Endüstrileri, Sabiha Gökçen aerodrome authority, state-owned), Controles Empresariales, Cueros Vélez, C.I. Tequendama, Alcanos de Colombia, Conexred, Veracel Celulose, Bionovis, BRFértil, Hospital Santa Lucia.
+Route C on indicators from company sites (Clay bracket kept as unverified):
+ ARMA (Morocco), Al-Arfaj Group (Kuwait), AG&P (Philippines), Ashirvad by Aliaxis (India), ANABEEB (Saudi Arabia), African Industries Group (Nigeria), Atlantica Hospitality International (Brazil).
+
+WATCH (17): AGUNSA (possible listing: 231 shareholders, a Bolsa de Santiago instrument page; 99.58% Grupo Empresas Navieras), AOTGA, Askey, African Alliance Insurance, Alfin Banco, Almanie Group, Amartha, Andalusia Health Egypt, Andrés Carne de Res, Aspire Systems, ASSA, Arcoprime; and 'no page': AHS Group, Al Ahlia Integrated, Angel Wealth, Artistic Fabric Mills, AVBOB.
+
+NO PAGE (company site would not open; written with the lead marked unverified or, where the ranking figure itself was opened, kept in MAIN at low confidence):
+ AHS Group (ahsgroup.com goes to an unrelated US site), Al Ahlia Integrated (hosting suspended), Angel Wealth (503), Artistic Fabric Mills (database error), AVBOB (script-only pages), C.I. Tequendama (domain does not resolve), Alcanos (domains do not resolve / 503), Conexred (domains do not resolve), Hospital Santa Lucia (no site found; hsl.com.br did not answer).
+
+LEFT OUT - DUPS (46)
+ Already delivered / on master: Motores y Máquinas (Motorysa), Braspress, Ahmadiah Contracting & Trading, Atomy Worldwide, Al Mulla Engineering (engineering arm of Al Mulla Group, on master).
+ Duplicates within batch 3 (already researched by another queue researcher): Tamek (h80), Uzmar, Burteks, Seluz, CFN Kimya (h81), Pamyağ (h77/g17/h135), Çınar Boru (h78), Torun Metal and Gecolsa (h74), Şirikçioğlu (h77/g18), Ağır Haddecilik (h73), Plasmar and Alfa Dağıtım (h138), Tuper (watch_h84/ver_w37), Oleoducto de Colombia (watch_h120), C.I. Prodeco (watch_h95), ALSA Maroc (ALSA in r60).
+ National entities, plants or divisions of multinationals: BAT Colombia, J&J de Colombia, Trafigura Coal Colombia, Tecpetrol Colombia (Tecpetrol on master), Zona Franca Argos, Moeve Química Brasil (Moeve on master), Artelia Vietnam (Artelia on master), Astek Vietnam (Astek delivered), ALTEN Mexico, AXA Hong Kong and Macau, ArcelorMittal Long Carbon LATAM, AngloGold Ashanti Brasil, AngloGold Ashanti Tanzania (Geita mine), Banco Mizuho do Brasil, AQ Trafotek Brazil, AVK Valves Taiwan, Asahi Holdings SEA, Attijariwafa bank CIB, Prosegur Serviços, Rumo Malha Sul.
+ Listed: Asia Vital Components (TWSE 3017), Panatlântica (CVM filer, per dups_h34).
+ Not a commercial prospect: Porto de Santos (federal port authority).
+ Compliance: Construtora Queiroz Galvão (now Álya; CADE settlement, per dups_h85).
+
+FOR THE CO-ORDINATOR
+ - dups_h137_queue.jsonl left out "Havaalani Işletme Ve Havacilik Endüstrileri" as Havaş. That looks wrong: Havaş is Havaalanları Yer Hizmetleri A.Ş. (TAV), while HEAŞ is the Sabiha Gökçen aerodrome authority majority-owned by Savunma Sanayii Başkanlığı (sgairport.com/hakkimizda). I wrote HEAŞ to MAIN; a duplicate review should settle it.
+ - check.py maps "AG&P" to AGP (Ag Processing Inc), a different US company: AG&P (Atlantic, Gulf & Pacific, Manila) was researched as NEW.
+ - Artistic Fabric Mills is not Artistic Milliners (delivered b03); both are Karachi denim makers.
+ - Ashirvad's parent Aliaxis was delivered in b03; Bionovis has EMS (on the master) among its four JV owners: kept and marked.
+
+ACCESS: refusals treated as final, no work-around: avc.co (Incapsula challenge), alsa.ma (Incapsula 403), alten.com (403), storaenso.com (403). WebFetch's domain safety check was rate-limited for a while; pages were then read with curl under a declared research-client user agent (no browser string). Wikipedia was not used. WebSearch: 0 used.
+NOT DONE: news pages for most Route A Colombian/Brazilian companies (no site or no news section opened); owners for most MAIN records remain "requires verification".

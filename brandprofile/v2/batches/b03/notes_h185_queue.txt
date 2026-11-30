@@ -1,0 +1,33 @@
+h185_queue (queue mode), 30 Nov 2026. INPUT in_h185.jsonl: 80 lines, all worked.
+check.py run on every name with and without website, and on 100+ alternative / English / suffix-free forms and parent names.
+
+RESEARCHED: MAIN 21, WATCH 47. LEFT OUT (DUPS) 12.
+MAIN by route: A 10 (AcuityMD funding USD 156M sum of rounds + USD 955M valuation; Energoatom; Taiwan Water Corporation; Hitachi Solutions (FY2021 figure, old);
+  HL Klemove; A.mart; Slovenska sporitelna (net profit); Grands Moulins de Paris; Freightliner); B 1 (Roha Dyechem, Hurun valuation estimate + 25 countries);
+  C 10 (Akido, BRG Group, Besse, Radix, AAA, Boyden, Actalent, Keen (2011 estimate), Fisher & Paykel Appliances, Air Works, Anycubic).
+Marked subsidiaries / parents on master or delivered: Actalent (parent Allegis Group IN MASTER); Freightliner (new parent CMA CGM IN MASTER, sister CEVA = Ferrari partner;
+  former parent Genesee & Wyoming delivered); Grands Moulins de Paris (parent VIVESCIA delivered); Air Works (Adani sister units delivered);
+  Leica Geosystems (WATCH; parent Hexagon = Red Bull Racing partner). Cassava Technologies (WATCH, no page) is the parent of Liquid Intelligent Technologies (IN MASTER).
+  FAMILIA DEL PACIFICO (WATCH) is probably an entity of Grupo Familia (ALREADY DELIVERED): not confirmed on a page, kept off MAIN.
+
+LEFT OUT: StarkWare (IN MASTER as StarkWare Industries); Circa Resort (delivered b02); Genesis BBQ (owner of bb.q Chicken, delivered b03);
+  listed: 51Talk (NYSE American COE), Blue Owl Capital (NYSE OWL); not separate: Personal (Telecom Argentina brand, listed), Reckitt Mexico, AstraZeneca Belgium,
+  Inwido Finland Oy (Inwido AB listed), Yamaha Kumamoto Products (Yamaha Motor plant), Arpico (brand of listed Richard Pieris); merged away: Husky (Cenovus, 2021).
+
+LEAD CORRECTIONS: Best Achizitii figure is RON 153.1m (2024), not EUR 135.1m -> WATCH. Al-Ittefaq Steel: the website given (ittefaqsteel.com) is a Pakistani company
+  with an IPO section, not the Saudi firm. Radix is Houston-based (not India). AfterShip is Hong Kong-based (not Canada), equity USD 69M. Freightliner Clay bracket USD 1-5M is wrong.
+  Electrolit is not an alcoholic drink. Prologue revenue fell to EUR 44.4m after disposals (may be listed: shareholder area).
+
+NO PAGE (WATCH with lead figure, unverified): Nordic Vehicles Group, Cassava Technologies, Maiz Del Paramo, Adamjee Group, Zer Yag, Sawicki Group, COI (would meet Route B on
+  the lead's Exame row: USD 148M revenue + 17% net margin, if confirmed), Al-Ittefaq Steel, Nexeo Plastics, Anhui Province Energy Group, Lucas TVS (Craft row INR 41.9bn FY2023,
+  unverified; would qualify if confirmed), Bhutan Lottery.
+
+SITES REFUSED / FAILED (not worked around): aftership.com 403; astrazeneca.be 403; energoatom.com.ua 403; emiratespost.ae 403; fdlawrence.com 403;
+  panasonic.com (global/energy) 403, so the Panasonic Energy integrated report on that host was not used; hitachi-solutions.com block page; tofler.in 403;
+  personal.com.ar and telecom.com.ar could not be fetched; maizdelparamo.es, sawicki.com.au, zeryag.com.tr, amart.com.tw did not resolve; several 404/503
+  (airworks.in, lucastvs.com, cassava.co, grupocoi.com.br, alittefaqsteel.com). WebFetch domain safety check was rate-limited once (retried once later).
+WebSearch used 5 of 6 (AfterShip funding, HL Klemove revenue, Panasonic Energy, Lucas TVS, Anycubic). Wikipedia used where company sites failed.
+
+NOT DONE / OPEN: current revenue for Hitachi Solutions (latest FY2021), Keen (2011 estimate), Fisher & Paykel (2010); Panasonic Energy figure on an open page;
+  owners for BRG Group, Radix, Boyden, Besse (family ownership is the lead's hint), Keen; BRG leadership compliance not checked.
+  TWD converted at an assumed 0.031 (Taiwan Water, A.mart); UAH, NZD, RON, KZT not in the fixed table (KZT/RON figures kept from leads where given).
