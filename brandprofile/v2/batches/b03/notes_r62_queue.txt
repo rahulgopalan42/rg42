@@ -1,0 +1,41 @@
+r62_queue (queue mode), 30 Nov 2026. INPUT in_q62.jsonl: 80 lines, all handled.
+MAIN 22 | WATCH 14 | DUPS 44.
+
+Researched, MAIN (22): EWL Energie Wasser Luzern Holding, BLS Cargo, Reishauer, Quickline, Schweizer Zucker, Zweifel Chips + Snacks,
+Tarchini FoxTown, Schurter Holding, Bauwerk Group, Traveco Transporte, Genossenschaft ZMP, Wasserwerke Zug, Georg Utz Holding,
+Reichle & De-Massari, Basler Verkehrs-Betriebe, ITRIS, Induni, Schenker Storen, Irritec (Route C), Inter Europol, Baltis Investment
+(holding of Porta KMI Poland and Invest Komfort), L&R Distributors (Route C, low confidence).
+Swiss revenue figures come from the Handelszeitung/D&B top-500 table on de.wikipedia (marked "estimated"); newer figures were added from
+company pages or Wikipedia articles where found (EWL CHF 373.5m 2025, Zweifel CHF 315.5m 2025 from its own media page, Schweizer Zucker,
+Schurter, Utz, R&M, WWZ, BVB, Quickline network CHF 249m).
+WATCH (14): Keeta, DSS International, IGT Solutions (now Atain), ITC Infotech, JP Minda Group, Jubilee Casino, Kinetic Green, Kimball Midwest,
+Later, INFUSE, KEIN, LakeB2B, Jones New York, Ithalomso Waste Management. All rest on a Clay bracket or a ranking only (marked unverified).
+
+Left out (DUPS 44):
+- already delivered / in master / F1 partner (check.py, incl. alias checks): iFood, Infineum, International SOS, Johnstone Supply, Kavak,
+  Blancpain, Kitopi, Rieker, Leica Microsystems, Montres Breguet (Breguet), Festina-Candino (Festina), Juma Al Majid, Knight Frank MENA,
+  Migros Online, Kuok Group Singapore, Vebego Schweiz, Kaplan Pathways MENA, KPMG Australia, KFC Pakistan, Iveco Brasil (F1 partner),
+  Lakson Tobacco (Lakson Group), Lactalis Canada (Groupe Lactalis), Saviva (merged into Transgourmet, delivered b02),
+  Aluflexpack (absorbed into Constantia Flexibles, delivered b02).
+- listed: Itaú Unibanco, Itaú Chile, Inter (Inter&Co), Jana Small Finance Bank, Koton, APG SGA.
+- not a separate company: Loomis Schweiz, Kia India, Kia Perú, IQOS Romania.
+- not a commercial prospect / no operating company: Schweizer Paraplegiker-Stiftung, INACAP, IBM-T (Togo/Côte d'Ivoire), IPMIL,
+  Ivy Advocate, Intern Lane (domain for sale), icon44, IELT Formation, Jason Ritchie, ITPExpo.
+
+No page (site refused or did not resolve; kept on WATCH with lead marked unverified): Keeta (keeta-global.com empty), DSS International
+(no site found), Kinetic Green (site "Coming Soon"), INFUSE (403), KEIN (403).
+Refused sites (403, treated as final, other sources used): utzgroup.com, rdm.com, iqos.ro, infuse.com, keinstudio.com, itpexpo.com,
+itau.com.br. Did not resolve: kotonyatirimciiliskileri.com, ieltformation.com, ipadraomilitar.com.br, alternative-world.org,
+dss-international.ch, kiaindia.net.
+
+Points for the reviewer:
+- Schweizer Zucker and Wasserwerke Zug: shares not exchange-listed but held widely (Zucker shares trade off-exchange through banks):
+  same open question as K-OTC companies.
+- BLS Cargo: 52% BLS AG, which is ALREADY DELIVERED (b03); may count as the same prospect.
+- Baltis Investment: the outreach brand is Porta KMI Poland (1,700 staff, five plants, export to 43-50 countries).
+- ITC Infotech: its home page links an announcement about a combined entity with Happiest Minds (target USD 1bn revenue by FY28):
+  check whether it is merging into a listed company before it is upgraded.
+- Keeta: Meituan's international delivery arm; kept on WATCH as a subsidiary of a listed group pending a page on its markets.
+- Basler Verkehrs-Betriebe is a cantonal public-law transport company: kept as state-owned, but it is close to a public body.
+- signals_checked "no" on several MAIN records where the news page did not load or did not exist (Quickline, Schurter, Bauwerk, Traveco,
+  WWZ, Utz, R&M, BVB, Induni, BLS Cargo, FoxTown, Baltis, L&R, Schweizer Zucker).

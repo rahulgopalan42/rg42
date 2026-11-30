@@ -1,0 +1,49 @@
+NOTES r50_queue (queue researcher, batch 3). Input v2/batches/b03/in_q50.jsonl, 80 lines. Finished 30 Nov 2026.
+This run is a continuation: an earlier run was cut off by a usage limit after writing 31 DUPS lines; those 31 lines were kept
+unchanged and the remaining 49 input lines were researched here. Every input line now has exactly one line in MAIN, WATCH or DUPS.
+
+TOTALS (whole file): MAIN 18, WATCH 14, DUPS 48 (31 from the earlier run + 17 here). All lines parse as JSON; no name repeats.
+
+MAIN (route met, 18): Open Country Dairy (C), Affinity Petcare (A revenue), Jealsa Foods (A), Tradeinn Retail Services (A),
+Windar Renovables (A), Zarmen (A revenue PLN 2,426m, EBITDA PLN 176m, Forbes PL), Mibelle (A, now owned by Persán since 2025),
+LV-St.Gallen = LAVEBA Genossenschaft (A, CHF 613m 2025), Pyramid Consulting (C), QualityAI ex-Qualitest (C, conf low),
+Mount Meru Group (C; Jul 2026 deal to buy Vivo Energy Rwanda/Malawi), Punjab Group (C, 460 campuses), New Hope Group
+(A, CNY 230bn+ sales), Relais & Châteaux (C, members' association), RINA (C, 7,000 staff, 70 countries), Runergy Solar (C),
+Rodonaves (C), Rose International (C, conf low).
+Revenue figures from the elEconomista ranking (Affinity, Jealsa, Tradeinn, Windar) are the lead's ranking figures of filed accounts,
+recorded as reported; the company pages opened confirmed the business but not the figure.
+
+WATCH (14): PT.Pratama Abadi Industri, Rajco USA Inc., Q Collection, Mohinani Group, Royal Gulf International General Trading,
+Royal Red - Marketing, Naturipe Farms, Rencol Components, Ripley Chile, REVOOBIT, Richa Global Exports, Gesternova, Peninsulaco,
+Grupo Hermanos Martin.
+  no page (nothing about the company could be opened; written to WATCH with the lead's figure, not dropped):
+    Mohinani Group (mohinanigroup.com 403), Royal Red - Marketing (no website), Ripley Chile (ripley.cl 403),
+    Gesternova (gesternova.com 403; elEconomista captcha), Peninsulaco and Grupo Hermanos Martin (elEconomista captcha; no site found).
+  Gesternova, Peninsulaco and Grupo Hermanos Martin carry ranking revenue of EUR 539-544m (Route A level) but business/owner are
+  unconfirmed: promote them once a page confirms what they are. Ripley Chile becomes DUPS if Ripley Corp's shares trade (unchecked).
+
+DUPS added here (17):
+  listed: Puig (BME:PUIG), RD Saúde (B3 RADL3), Randoncorp (B3 RAPT4), REPT BATTERO (HKEX 0666), Molinos Agro (BCBA MOLA),
+    Molinos Río de la Plata (BCBA MOLI), Riachuelo (B3 RIAA3, Guararapes), Resorts World Sentosa (treated as Genting Singapore's own
+    business; inference flagged in the DUPS line: b03 kept Resorts World Las Vegas, so the caller may want to revisit).
+  closed/merged: Raycom Media (merged into Gray Television, Jan 2019).
+  not a separate company: PT Surya Madistrindo (Gudang Garam Tbk distribution arm), Nigerian Bottling Company (Coca-Cola HBC's
+    Nigerian operating company), RTL Deutschland (RTL Group unit under the RTL brand), Nutrien Ag Solutions (Nutrien retail
+    segment), Mio Mio (soft-drink brand of Vivaris / Berentzen-Gruppe).
+  merged into another input line: Miraka (now part of Open Country Dairy), PT Sumber Masanda Jaya (Pratama Group plant).
+  already delivered: Kabelwerke Brugg = former name of BRUGG Group (delivered b03).
+
+SOURCES REFUSED (final, not worked around): puig.com, ri.rdsaude.com.br, ri.randoncorp.com, pratama.co.id, gesternova.com (403),
+mohinanigroup.com (403), ripley.cl (403), riachuelo.com.br (403), nutrienagsolutions.com.au (403), gentingsingapore.com (403),
+ptsumber.com (bot check on the second visit; the first WebFetch read was used), ranking-empresas.eleconomista.es (captcha after
+one read). Not resolvable from this session: landverband.ch, nbc.com.ng. Rate-limited: Wikipedia (429 late in the run), WebFetch
+domain safety checks (opencountry.co.nz, affinity-petcare.com; read later with curl under a declared research user agent).
+Pages were read with WebFetch or curl with an "automated-research-client" user agent; no browser string, no feeds, no caches.
+
+NEW LEADS seen while researching (not researched, not in the input; check.py NEW): Persán (Seville; 2025 revenue EUR 1.227bn,
+EBITDA EUR 135m, mibellegroup.com), Respect Energy (Poland, Forbes PL 100 list, valuation PLN 1,603m), Brugg Cables (now part of
+Terna Energy Solutions, bruggcables.com), Berentzen-Gruppe (listing unchecked).
+
+GAPS: news pages not read for Affinity, Jealsa, Tradeinn, Punjab Group, Relais & Châteaux, Runergy and Rodonaves (signals_checked
+"no"); ownership unconfirmed for Open Country Dairy, Tradeinn, Windar (founded by Grupo Daniel Alonso), QualityAI (Bridgepoint
+inferred from a board seat) and Runergy (listing status to check). WebSearch was not used (limit 0).
