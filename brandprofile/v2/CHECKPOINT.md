@@ -16,7 +16,17 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 05:00 UTC (newest).** SENT at 04:57 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 05:12 UTC (newest).** Nothing sent since 04:59. G files complete (g17-g24: 640 lines, MAIN 176, WATCH 170,
+DUPS 294). Names with a sourced lead (`qh.py --tier1`) give about 30% MAIN (h182-h185, h188: 121 of 400). RUNNING at 05:12
+(twenty): h181, h186, h187, h189-h205. Pending: h206-h216 (queued 05:08 with `qh.py 205 12 --tier1`), then clay_i13-i23 (22
+keys); next free numbers h217, w60, o09, p05; 64,538 names with a sourced lead still unqueued. Research files finished since the
+04:53 build: r64, ver_p02, g17-g24, h182-h185, h188. NEXT CYCLE at about fifteen: newpairs, d24 -> dec_master_13.jsonl, d25 ->
+within_13 / dec_within_13.jsonl (copy d22 / d23), build, send both workbooks. New access flag put to the user at 05:05: figures
+read from the Norwegian register's official open-data accounts service (data.brreg.no: the y12c sweep's 162 rows and the
+Norwegian figures in h108-h117, h148, h182) are kept, with a recommendation to keep them; take them out only if the user says so.
+Check-in 06:01 UTC (`trig_01PziMqSGKUuzQvLF3mr93S5`).
+
+**STATE AT 30 Nov 2026 05:00 UTC.** SENT at 04:57 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 12,774 qualified (High 10, Medium 811, Watchlist 8,187, Low 3,766; Tier 1 189, Tier 2 681, Tier 3 2,683, Tier 4 5,163, Tier 5
 1,742, no tier 2,316) and 3,063 on Verification Required; list page version 13. SENT at 04:59: the coverage workbook (counts
 12,813 qualified, 3,084 to verify, register 113,562, not yet researched 83,889, sources 1,756, miss 41%). The build carries the
