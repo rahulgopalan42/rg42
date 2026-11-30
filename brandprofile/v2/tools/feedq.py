@@ -15,6 +15,8 @@ Without --apply it only reports."""
 import collections, glob, json, os, re, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, H)
 from register import norm
+import score as S
+C_ADDR = re.compile(r'(?i)funding\.tech\.eu|vdata\.nikkei\.com|//(www\.)?inc\.com/(profile|inc5000)')   # feed addresses of sites that refused: class C wherever they appear
 BD = os.path.join(H, 'batches', 'b03'); SF = os.path.join(BD, 'scratch_final')
 SRC = [  # key, class, discovery files, pattern on the row's source, what was read
     ('warburg_wpjson', 'C', ['v17_pe_megafunds'], r'warburgpincus\.com', 'Warburg Pincus holdings list through wp-json after the list page answered 403'),
@@ -73,6 +75,17 @@ def main(apply):
                     names[cls].setdefault(norm(str(d.get('name') or '')), key); moved[(cls, key)] += 1
                 else: rest.append(d)
             keep[fp] = rest
+    for fp in sorted(glob.glob(os.path.join(BD, 'disc_*.jsonl'))):        # any other sweep's row whose source is a feed address (score.FEED_HOST): the audit listed 50 sources, not every row
+        if fp not in keep: keep[fp] = rows(fp)
+        rest = []
+        for d in keep[fp]:
+            src = str(d.get('source') or ''); m = S.FEED_HOST.search(src)
+            if m:
+                cls = 'C' if C_ADDR.search(src) else 'B'; key = 'feed_address:' + re.sub(r'[^a-z0-9.]+', '_', m.group(0).lower())[:30]
+                d2 = dict(d); d2.update({'_set_aside': key, '_class': cls, '_from': os.path.basename(fp), '_what': 'source is a feed address'}); add[cls].append(d2)
+                names[cls].setdefault(norm(str(d.get('name') or '')), key); moved[(cls, key)] += 1
+            else: rest.append(d)
+        keep[fp] = rest
     clean = set()                                                        # names some other route found: a discovery row that stays, or a record in a sweep's or sector task's own files
     for fp in glob.glob(os.path.join(BD, 'disc_*.jsonl')):
         for d in (keep[fp] if fp in keep else rows(fp)): clean.add(norm(str(d.get('name') or '')))
@@ -87,7 +100,7 @@ def main(apply):
         for d in L:
             nm = norm(str(d.get('name') or '')); src = str(d.get('source') or '')
             cls = 'C' if nm in names['C'] else ('B' if nm in names['B'] else '')
-            if not cls or not ANY.search(src): rest.append(d); continue
+            if not cls or not (ANY.search(src) or S.FEED_HOST.search(src)): rest.append(d); continue
             inq[cls] += 1
             if key in pend: cut[cls] += 1; continue                      # not launched yet: the line leaves the file
             rest.append(d)
