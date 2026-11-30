@@ -1,0 +1,30 @@
+h413_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h413.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 14 (Route A 4: Sheehy Auto Stores revenue USD 2.2bn 2023; FERI AuM EUR 50.7bn Sep 2025; Hopu AuM USD 15bn 2025 (Wikipedia);
+SURJ Sports Investment PIF backing. Route B 1: Pollo Fiesta, COP 428.6bn revenue 2024 with stated profit (COP converted at 4,000/USD: no fixed rate in brief).
+Route C 9: Trivitron, Compass Hospitality, ATI Restoration, Rock Rail, Rhapsody, CallTower, Reolink, Heavy Industries Taxila, Munitions India; most low confidence.)
+WATCH 44, DUPS 22. Every line parses as JSON; 80 distinct names, one per input line.
+check.py run on every name with and without website, under short/English/former names and parents (Klüh, Argenbright, Marelli, Belfor, PIF, MLP, embecta, Genuit, Leoch...).
+WebSearch used 3 of 6 (Trivitron revenue: none found; Sheehy revenue: led to vada.com page; FERI AuM: led to institutional-investment.de PDF). No git run.
+Scratch in v2/batches/b03/scratch_h413/ (writer script and record batches only; no web pages saved there).
+
+LEFT OUT (DUPS 22)
+- Listed: JRC (TSE, listing notice Aug 2023 on Integral page), Belrise Industries (NSE/BSE, NIFTY 500), PBCOM (PSE: PBC), Jingdong Group (= JD.com), RateGain, Sinclairs Hotels (NSE SINCLAIR / BSE 523023).
+- F1 partner: Grupo CIE (runs the Mexico City Grand Prix).
+- Already delivered / regional entity: Beaconhouse (b02), Berkeley Services UAE (Klüh, b02), Amberstone Security (site redirects to ASEL/Argenbright, b02),
+  Marelli Mako Turkey (Marelli, b02), Super Sports (SuperSport, b03).
+- Part of another company: San Miguel Aerocity (SMC airport vehicle), Festival Mushroom Records (WMG label), Felix (Nestlé Purina), BestDrive Helsinki (Continental network),
+  Ithaca Holdings (HYBE, 2021), Pirate's Booty (Hershey), ChromoTek (Proteintech), Anagog (redirects to Intent HQ), Servian (redirects to Cognizant).
+- Holding vehicle: Compagnie Maritime Belge (major shareholder of listed CMB.TECH). Its other stakes (Delphis, ASL Aviation per Wikipedia) are possible separate leads.
+
+WATCH highlights (figure in Route B band but no support): Bni Invest AB SEK 1.3bn (business not identified), EA Group S.Coop. EUR 113m, McLean Poultry AUD 180m (ATO),
+Tecnomega USD 75.5m, Peeters OIW EUR 92.8m (lead only). Owen Mumford (now part of listed embecta) and ADEY (part of listed Genuit): no figures found.
+
+NO PAGE (written to WATCH, unverified): Blisspack (site empty), Seniors Money (domain did not resolve), Blue Star Cargo, Peeters OIW (Trends Top 403; site did not resolve),
+Lao Telecom (site shows banner only), True Credits, Energis (Poland; may no longer exist).
+
+REFUSED / NOT OPENED: trendstop.levif.be (403), ir.jd.com (403), virginiabusiness.com (403), comici.jp (403), jpx.co.jp listing page (403), unquote.com (429).
+Did not resolve: seniorsmoney.com.au, opentv.gr, peeters-oiw.be, marellimako.com, hopuim.com, surj.com.sa, eagroup.es, ltc.laotel.com. 503: tecnomega, munitionsindia, hit.gov.pk, taithailand, acesion, bebeboutik.
+
+LEADS FOR LATER: Proteintech (owner of ChromoTek), Intent HQ (absorbed Anagog), Rock Infrastructure (parent of Rock Rail), Delphis and ASL Aviation (CMB stakes),
+Belfor Franchise Group (possible DoodyCalls parent, not confirmed), Leoch link of Anhui Lishi Power (not confirmed).
