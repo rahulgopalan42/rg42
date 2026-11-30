@@ -1,0 +1,48 @@
+h225_queue (queue researcher, 30 Nov 2026). INPUT in_h225.jsonl: 80 lines, all handled (MAIN 20, WATCH 40, DUPS 20).
+check.py run on every name, with website where known, without legal suffix, in English/local forms, and on parents and group names
+(Equiniti, Zehnder, Arcosa, Amorepacific, Embracer, Banyan Tree, SK Innovation, Reliance, Harim, Attica, Ryanair, Ardonagh, AlNowais,
+HES Kablo, Akdeniz Chemson, Boluda, Accelya, eMedia, Villar/All Value).
+
+MAIN (20):
+- Route A: Manutan (EUR 906M 2021/22; family take-private, delisted Feb 2023), ABA Bank (net income USD 255M 2023; 100% National Bank of
+  Canada), NS Home Shopping (KRW 476.8bn 2017; K-OTC open question; parent Harim Holdings listed), Sharjah National Oil Corporation (state
+  backing with commercial mandate), Coaction Specialty Insurance (adj. operating income USD 118.2M 2025, GWP USD 1.5bn, USD 200M equity
+  Sep 2023; TowerBrook/Further Global), ACUD (EGP 48bn revenue, EGP 26bn net profit FY2024; state/military owned).
+- Route B: Kalepa (USD 14M A + 75M B = 89M, Nov 2026, USD 470M valuation), mnemonic (NOK 1.22bn, profitable, registry accounts),
+  Organización Solarte (COP 493bn 2024, profitable), Constructora Capital Medellín (COP 571bn 2024, 21% net margin), The Envest Group
+  (AUD 218.8M ATO total income, 2,500 staff; parent Ardonagh ALREADY DELIVERED b01, kept and marked).
+- Route C: Teriyaki Madness (220+ shops, Technomic Top 500), Samskip (22 countries, Alphaliner; Boluda Shipping acquiring, Boluda Lines/
+  Towage delivered b03), N Kid / TINI Corp (3,116 staff, 104 outlets), SkyUp Airlines (1,200 staff 2022, 3 countries), American
+  Poolplayers Association (275k members, 4 countries; low fit, conf low), 22nd Century Technologies (6,000+ FTEs, USD 3B+ awards),
+  E-T-A (13 country companies, Weltmarktführer champion), AJW Group (rank 2 Sussex private Top 100, global offices, Airbus agreement),
+  Batf Group / Badefu (rank 22 Foshan private Top 100, AkzoNobel MoU; conf low).
+
+DUPS (20): already delivered or same group 6 (AST -> Equiniti b03; Martur -> Martur Fompak b03; Akdeniz Chemson b03 (TIM rank 243, the
+garbled name "200 142.950.439,32 -%10,8"); Danway -> AlNowais b03 group; Nakkaş Holding -> HES Kablo b03; ACG Materials -> Arcosa on master);
+listed 3 (SMTL Group BVB; Acer TWSE 2353; Adventa Berhad Bursa); not a separate company 8 (Acova = Zehnder brand; Aestura = Amorepacific
+brand; AXA Colpatria = AXA national entity; Sherwin-Williams Sweden (F1 partner parent); Angsana = Banyan Tree brand; Accelya US; ANEK Lines
+-> Attica Group; SK Incheon Petrochemical = SK Innovation refinery site); Lulu Group (retail arm Lulu Retail Holdings listed ADX, per check.py);
+closed 1 (Lauda, ceased 2020); not a commercial prospect 1 (Midland Oil Company, Iraq Ministry of Oil).
+
+WATCH, page opened but no route: Studiekring (600 staff, NL only), R2G Polska/Apaczka (Alsendo), Wuxi Tianhui (CNY 622M), Liuzhou Rongfeng
+(CNY 920M), Taishi Shokuhin (JPY 20.5bn), Tartu Coop (EUR 118M, 617 staff), CTC Externalización (EUR 131.5M, -14%), SingerLewak (USD 111.8M,
+no support found), LVC Companies (USD 83M SDM estimate), AgFe (USD 3B invested), Arcos (Vista + Bain, no figures), IPQS, ZeroEyes (Clay
+bracket only), Supio / Sola Security / Komodor (Failory totals only = unverified), Bombay Shaving (USD 64M / 180M), nextProtein, Lithium Werks
+(Reliance, no figures), Alkimia Interactive, Cinnamon Air, Arrowhead Products, e.tv (parent not confirmed), AMBS/ALLTV, Chef Middle East,
+Accident Care Alliance, Brace, Elastics, aaant, e4 Strategic, Autoplus.
+WATCH, 'no page' (lead figure kept, unverified): Isera & Scaldis Sugar, Acorus, Utopia Farms (USD 129.6M, 4,937 staff per Supercias lead),
+Grupo Santa Maria (identity not found), Abela & Co, 3MA Group, Ada International, Agrotop, Booming Tech.
+
+Leads for a later run: Accelya group (Vista; 2,900+ staff, 250+ airlines; check.py flags the listed Indian subsidiary, so confirm the group's
+status); Lulu Group's Indian mall business (Lulu International Shopping Malls) not researched; Utopia Farms identity; SingerLewak private
+equity backing (would give Route B support); Samskip owner before the Boluda deal.
+
+Sites refused or not answering (final, not worked around): komodor.com 403, restaurantbusinessonline.com 403, singerlewak.com 403,
+abelaandco.com 403, acorus.fr 403, ababank.com 403, phnompenhpost.com 403, cfnews.net 403, trendstop.levif.be 403, luluhypermarket.com 403,
+constructoracapital.com 403, angsana.com 403, manutan.com (Radware bot check), chefmiddleeast.com 429; 503: e4.co.za, utopiafarms.com,
+mnemonic.io/about, ajw-aviation.com, acud.eg, agrotop.cl, grupostamaria.com.br, acer.com; do not resolve: 3ma-group.com, sk-ipc.com,
+iserascaldis.be, ctc-externalizacion.com, utopiafarms.com.ec. Public files downloaded with curl's default agent and deleted after reading:
+Supersociedades 1,000 base (valoraanalitik xlsx), TIM İlk 1000 2025 PDF.
+WebSearch used: 5 of 6 (Manutan delisting, ABA Bank, Arcos/Bain, Coaction, ACUD). Manutan figures rest on search-result
+summaries of AMF and company documents (pages refused); marked in the record.
+COP converted at about 0.000245 and EGP at about 0.02 (no fixed rate in the brief).
