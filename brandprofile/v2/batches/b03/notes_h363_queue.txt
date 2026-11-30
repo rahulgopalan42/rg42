@@ -1,0 +1,29 @@
+h363_queue NOTES (30 Nov 2026). INPUT in_h363.jsonl: 79 lines, all worked through.
+Researched: MAIN 20, WATCH 37. Left out (DUPS) 22.
+MAIN routes: A 8 (Le Conservateur AUM EUR 12.2bn; Energy Capital Partners AUM $18.5bn; Dana Petroleum revenue GBP 1bn 2013 (old);
+  United Family Healthcare take-private ~$1.6bn; Groupe Flammarion revenue EUR 310.7m 2021; BekaertDeslee revenue EUR 400m+;
+  ALEF group net sales EUR 440m+; Jamkrindo net profit Rp1.07tn 2024 + state backing), B 5 (Cruzeiro SAF, Tokyo Big Sight, TIPSA,
+  Golosinas Trululu, Organización Suma), C 7 (PATLITE, Mantel Group, Aspris, Stoughton Trailers, LEITNER, Nishitetsu Hotels, Szynaka Meble).
+Records recorded under a different name than the input: Mantle Group -> Mantel Group; Alef Distribution Ro -> ALEF group (Romanian row is a
+  national entity; group recorded); Flammarion Beaux Livres -> Groupe Flammarion (imprint line, not a company); Conservateur Gestion Valor ->
+  Le Conservateur group; Aurora Plastics -> Aurora Material Solutions (renamed; owner now Nautic Partners, not Wind Point).
+Marked for the user: BekaertDeslee parent Haniel is IN MASTER; 123FormBuilder joined Kiteworks (IN MASTER); TIPSA majority-owned by Geopost
+  (IN MASTER; owner read only in search results); Dana Petroleum parent KNOC already delivered b03; Aspris revenue only in a search snippet
+  (marked estimated, 'search snippet of mergr'); Vísir transaction figure only in a search snippet; Cruzeiro is a football club (rights holder);
+  Tokyo Big Sight is a metropolitan-government venue operator; Organización Suma is in insolvency reorganisation.
+Left out: listed 5 (aucfan TSE 3674, Dhaka Bank DSE, Yokogawa TSE 6841, Lopez Holdings PSE LPZ, Baihong group HKEX 2299);
+  not a separate company 11 (QXO Building Products, Curio Pictures, LEONI România, BentoML (part of Modular), Frucor/Suntory Oceania,
+  Harsco Rail (Enviri division), Victoria's Secret Beauty, Kwai for business, LifeCell (AbbVie), QBE Insurance NZ, CytoSport/Muscle Milk);
+  duplicates 3 (RACQ Bank = RACQ in master; Universidad Europea de Madrid = Universidad Europea in master; Autobuses de Oriente = Mobility ADO
+  delivered b03); closed 2 (Gas Atacama dissolved 2019; GreenN licence revoked); not a commercial prospect 1 (Norske Tog, state rolling stock).
+no page (written to WATCH with the lead's figure unverified): Klub (getklub.com parked), Steinmetz Opel Tuning, Dasco Australia (IBISWorld 405),
+  White Stripe Foods (domain does not resolve), Corporación Nexum (nexumcorp.com is an unrelated Indian firm; nexum.com.ec 503), Erisyem (503),
+  Amutec (Unquote 429; amutec.it does not resolve), AP Adhesives (SEC 403 to a declared agent; domain does not resolve), KoçDigital (503 x3).
+Refused / not reachable (not worked around): sec.gov Archives (403 to curl with a declared research agent: refused, final); frucorsuntory.com 403;
+  mergr.com 403; businesswire.com 403; portaltela.com 403; editions.flammarion.com ('requested URL was rejected'); unquote.com 429;
+  ibisworld.com 405 then domain check rate-limited; largestcompanies.com, ecpgp.com, dana-petroleum.com: WebFetch domain safety check
+  rate-limited (not retried in a loop); bentoml.com, apadhesives.com, amutec.it, whitestripefoods.com.au do not resolve from this session.
+WebSearch used: 6 of 6 (Baihong listing; Aspris revenue; Cruzeiro revenue; UFH take-private; TIPSA owner; Vísir owner).
+Two Grant Thornton PDFs were downloaded to scratch only to read two rows and deleted right after; no whole page kept.
+Signals: news page read for PATLITE, Mantel, Stoughton, LEITNER, ECP (Wikipedia), UFH (no items after Nov 2024), Allu, Synhelion, Dodge, Aurora;
+  not read for the rest of MAIN (signals_checked "no").
