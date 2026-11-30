@@ -226,7 +226,7 @@ def keep_saved(b):
 CAPS = {'dm': 1, 'cm': 1, 'spons': 2, 'cmo': 2, 'comms': 2, 'mkt': 3, 'brand': 2, 'part': 1, 'adv': 1}
 def choose(b, srch, enriched_ids):
     """candidate ids to enrich now for this brand, given what is already kept or enriched"""
-    kept = keep_saved(b)
+    kept = [k for k in keep_saved(b) if k['score'] >= 66]          # weak saved contacts (e.g. plain 'Marketing Manager') do not stop us finding senior people
     have = kept + [e for e in ENR.values() if e.get('user_name') == b['user_name'] and e.get('keep')]
     need = 5 - len(have)
     if need <= 0: return []
@@ -341,7 +341,7 @@ def cmd_final():
     for b in brands():
         kept = keep_saved(b); ppl = []; seen = set()
         new = sorted([e for e in ENR.values() if e.get('user_name') == b['user_name'] and e.get('keep')], key=lambda e: -e.get('score', 0))
-        allp = sorted(kept + new, key=lambda x: (0 if x.get('kind') == 'dm' else 1, -x.get('score', 0)))
+        allp = sorted(kept + new, key=lambda x: (0 if x.get('score', 0) >= 66 else 1, 0 if x.get('kind') == 'dm' else 1, -x.get('score', 0)))   # senior people first, weak saved contacts only to fill
         used_roles = set()
         for x in allp:
             em = (x.get('email') or '').lower()
