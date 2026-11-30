@@ -1,0 +1,24 @@
+h202_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h202.jsonl: 80 lines, all worked through.
+
+RESULT: MAIN 10, WATCH 50, DUPS 20 (80 total).
+MAIN: PGL (input "HB Education", route A revenue 2018, old), Adagio (C), Palm (A, EUR 2.0bn), Hunters (A, USD 118M equity, Globes), Assore (C, delisted 2020), Park Place Dealerships (A, subsidiary of listed Asbury), OCASO Seguros (A, EUR 1.17bn premiums, verified in its 2025 consolidated report), enercity (A, EUR 6.2bn; minority owner Thüga already delivered), Globalization Partners / G-P (A, USD 4.2bn valuation and ~USD 1bn ARR, Jan 2022), Macquarie AirFinance (C, conf low: both indicators from one ranking page, owner not confirmed).
+
+LEFT OUT (DUPS): on master or delivered: Heidi (Heidi Health), CSS Versicherung (CSS Insurance), Daman, a16z (Andreessen Horowitz), Cooper's (Coopers Brewery; Bangladesh attribution was a list error), AIsphere (PixVerse; link from researcher knowledge, NOT confirmed on a page: please confirm), Brightback (now Chargebee, on master).
+Listed / F1: HSBC (NZ branch), Saudi Aramco (listed and F1 partner), Samart Group (SET).
+Not a separate company: Pöyry Finland (AFRY), Bechtle Belgium (Bechtle AG), Pax Technology UK (PAX), Verescence La Granja (plant of delivered Verescence), ICTSI Rio Brasil Terminal 1 (single ICTSI terminal), Kalypso (consolidated under Rifline; Rifline itself NEW but rifline.it did not answer: a lead for a later run), 5minlab (KRAFTON studio), ABC Arbitrage AM (arm of listed ABC arbitrage).
+Not a commercial prospect: AGN International (association of independent firms).
+Decision needed: Musco Lighting is on the Yas Marina Circuit partners page (check.py note); put in DUPS as a possible current Grand Prix deal. If a circuit supplier listing does not count, it should be researched as a prospect.
+
+WATCH (no route met), main reasons: revenue only in the Route B band with no stated supporting strength (Ege Kimya, Jiawanjia, Shaanxi Bode, Yılmaz Redüktör, Yemekhane, Gansu Liaoyuan, Supermercados Irani, Eesti Pagar, Vawdrey, DAIWA Sendai, Perry's, Meliorator, Leiters, Peter Kwasny, Remedia, Neoxam); loss-making (Isachsen Anlegg, SKY FRIEND); funding under or just under thresholds (Aurora Labs USD 97M but pivot/restructuring Jan 2025; Hi Rasmus one USD 50M round); indicators too thin (AnimaWings, Acti-Kare, Bar Louie after bankruptcy, Dukil, Groupe Burger et Cie, +móvil, cdmon, ASI Controls); no figure on pages opened (Allm/"Alm", Herschel, 29CM, Achaia Clauss, Alides, Wilkhahn, Every Man Jack, Black Bear Diner, MISA, Zamtel, Fresh Electric, China Resources Capital).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, or no figure): China Resources Capital (crcapital.com.cn no answer, crc.com.cn empty), Gift & Go (see below), 29CM (29cm.co.kr and musinsa.com 403), Mighty Corporation (Wikipedia 429, jt.com 403), Farmaceutica Remedia (sites no answer), Groupe Burger et Cie, COMANAV, Commonwealth Rolled Products (403 / no answer), Coregas (403), ITEC (403), +móvil (empty page), Cooratiendas, Rangs Group (no text), Grupo Terra (no answer, WebFetch 503), 76 S.p.A. (sec.gov 403).
+
+REFUSED SITES (recorded, not worked around): freshelectric.com 403, 29cm.co.kr 403, musinsa.com 403, jt.com 403, yr.com.tr 403, commonwealthrolledproducts.com 403, coregas.com.au 403, itecequipment.com 403, sec.gov 403, en.wikipedia.org 429 (several articles), asburyauto.com 429. Only the declared automated agent and WebFetch were used.
+
+ACCESS-RULE FLAG for the sweep y04_exceptional_bands: the Gift & Go lead says its figures were read from "the feed"; the Statista ranking page as served shows "0 companies", so the values were probably taken from the page's data feed. Not used as a fact here; the sweep's other rows from that source may need the same review (CLAUDE.md access rule).
+
+Sources used: company sites; İSO 500 company pages; Companies House (search, filing history, PSC); Brønnøysund open data (data.brreg.no, the lead's own source); Unquote; Globes; CBT News and Auto Remarketing; PVCP newsroom; Accor brands page; Point Nine portfolio; Dealroom Nordics; ColoradoBiz Top 200; coki.jp; CNPP ranking reproductions; etoday.co.kr; aviationa2z; Ocaso 2025 consolidated management report (PDF, read with pdftotext, not kept).
+WebSearch used 4 of 6 (Hunters total, Park Place owner, Ocaso premiums, G-P valuation); each figure then confirmed on a page opened, except the Park Place founder detail, which is marked as from the search summary.
+WebFetch's domain safety check was rate-limited for several sites (egekimya.com, 5minlab.com, macquarieairfinance.com).
+
+Gaps: signals were checked (news page read) for 7 of the 10 MAIN records (not Park Place, Macquarie AirFinance, Ocaso: no news page found). Revenue for Assore and Adagio not found; PGL needs its FY2025 accounts read; G-P figures date from 2022.
