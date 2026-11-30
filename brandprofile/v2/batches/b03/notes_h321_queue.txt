@@ -1,0 +1,40 @@
+h321_queue NOTES (30 Nov 2026)
+
+INPUT: v2/batches/b03/in_h321.jsonl, 80 lines, all worked through.
+Result: MAIN 17, WATCH 45, DUPS 18 (17 + 45 + 18 = 80 input lines; checked: no name missing, none twice). All lines parse as JSON.
+check.py run on every name, with website where known, without legal suffix, under alternative/English names, and on parents (Jollibee, PHINMA, Kangwon Land, Berlin Packaging, Central Bottling Company, Vinda, Jump Trading, Konecta, Infinya/Veridis, IMG Group, Galadari).
+WebSearch used: 6 of 6 (Sarawak Energy figures, J. J. Keller, Hendy Group, Viome funding, HHAeXchange/Hg, Jump Financial).
+
+MAIN (17)
+Route A: SAQ (CAD 4.05bn revenue FY2022-23, state monopoly, Canadian GP home market), BTCL (BDT 44.35bn 2023-24; BDT converted at ~0.0082, not in fixed table),
+China Chengtong Holdings Group (CNY 4.78bn operating income 2023, central SOE), Hendy (GBP 1.1bn turnover 2024; loss-making, covenant breaches 2025),
+Smashburger (USD 338m 2016 - old figure; Jollibee subsidiary; Colorado Rockies sponsor 2026), Viome (USD 175m total financing, last round Aug 2023),
+Hadera Paper / Infinya (about NIS 1.7bn revenue; ILS converted at ~0.27; 100% Veridis since Jul 2023; TASE delisting not confirmed on exchange page).
+Route C (indicators): Sarawak Energy (5,203 MW, state-owned, exports to Indonesia; revenue not read, site refused), Empresa Naviera Elcano (30+ vessels, 6 countries; revenue EUR 124m in B range),
+Digitel GSM (3m subscribers - 2018 or older; nationwide LTE/5G; Venezuela sanctions environment flagged), Hancock Victorian Plantations (170,000 ha, 3m t wood/yr, 700 staff),
+mydentist (500+ practices, 3.8m patients; Bridgepoint 2025), IMG Worlds of Adventure (1.5m sq ft park, Disney/Marvel licences), Ooni (3m ovens sold, 34+ countries, 275 staff),
+Naturals Salon (1,000+ salons, 5 countries), Amtivo (500+ staff, 27 countries), HHAeXchange (650k caregivers, 125m visits/yr, offices NA/EU/Asia; HGT GBP 24m share of Hg deal).
+Signals checked (news page read): SAQ, Digitel, HVP, Hendy, Smashburger, Viome, Naturals, Amtivo, HHAeXchange. Others "signals_checked": "no".
+
+DUPS (18)
+Listed: California Resources (NYSE CRC), HYBE (KRX), Index Living Mall (SET ILM), Standard Nuclear (IPO July 2026, STDN).
+Not a separate company: High1 Resort (Kangwon Land), ING Deutschland (ING Groep), Nippon Paint India, Bristol Myers Squibb de Colombia, IAG NZ (IAG), Nestle Professional (Nestle; F1 partner),
+Access Bank Botswana (Access Bank), Neviot (Central Bottling Co., already delivered), Bruni Glass (Berlin Packaging, already delivered), De Beers Jewellers (De Beers Group, already delivered).
+Merged/acquired: Comdata (merged into Konecta, IN MASTER), Autumn (acquired).
+Not a commercial prospect: Shenzhen Stock Exchange, Korea Securities Depository.
+
+WATCH (45): Route B-range figures without supporting strength (Soland Invest - turnover roughly halved; Gursoy Yem/Toros Yem; APOLO; Sukagawa Gas; Kennett; Rede Menor Preco;
+Spaas Kaarsen; SZK del Ecuador), below-threshold funding (OXCCU ~USD 53m, Portnox USD 59.5m, Playter ~USD 62m unverified, Tamamliyo), indicators short of two
+(Elliott Baxter - rank 18 Hampshire top 100, no figure; J. J. Keller - Deloitte Wisconsin 75 rank 64, revenue only in database estimates; Priority Wire & Cable - 21 DCs;
+Stylo; Hududgaztaminot - UZS 4trn tax paid implies large revenue but no page states it; Herron Todd White; Smart Energy Solutions; Ames Taping Tools; Documaster; 3E; Kingsley Gate),
+small or state bodies (GainJet, Hirter, Food Terminal Inc., Relais Vert, PHINMA Education - 2019 figures, TenPeaks, Hippo Harvest, Basic.Space, amptalk, Billpocket, Qrypt, Fujian Ludigang).
+
+No page (written to WATCH with lead marked unverified): Motorsport Live (no identity), Lazzara, Nyriad (nyriad.com did not resolve), Aro Systems (CapMan page 404),
+Alitheon (404), DCA Services (Platinum page 404), Hanking Electronics (domain redirects to unrelated site), Jump Financial (site 503; possible affiliate of Jump Trading,
+already delivered - unverified), Drypers Asia (Navis realised 2004; current owner possibly Vinda, already delivered - unverified), deGustibus (former True North company only).
+
+Sites refused or unavailable (not worked around): hybecorp.com 403, crc.com 403, iag.co.nz 403, nestleprofessional.us 403, sarawakenergy.com 403, phinma.edu.ph 403,
+trendstop.levif.be 403 (Spaas figure left unverified); ing.de 503, btcl.gov.bd 503, cctgroup.com.cn 503, hududgaz.uz 503, kennett.com.au 503, redemenorpreco.com.br 503,
+spaas.com 503, infinya.co.il 503, comdatagroup.com 503, jumpfinancial.com 503; bridgepointgroup.com bot challenge.
+Not resolving in this session's network: elcano-sa.es, apolotubos.com.br, spaascandles.com, nyriad.com, suzuki.com.ec.
+Rate-limited WebFetch safety check: jjkeller.com press page, superhiper.abras.com.br (ABRAS ranking PDF).
