@@ -1,0 +1,30 @@
+h309_queue - queue researcher notes (30 Nov 2026)
+INPUT in_h309.jsonl: 80 lines, all handled. MAIN 22, WATCH 44, DUPS 14.
+check.py run on every name, with website where given, and on variants (no legal suffix, English/trading names, parents).
+
+MAIN (22): Fage (A revenue USD 898m FY2025), United Launch Alliance (A revenue USD 1.3bn 2022, JV of Boeing/Lockheed), Kanken Techno (A JPY 30.7bn),
+Capstone Investment Advisors (A AUM USD 14.6bn), SimonMed Imaging (C), Dewhirst Group (C, low conf), KT Erhvervsbyg (B DKK 1,015m + profit),
+Metrostav (A CZK 57.4bn; CZK rate 0.043 assumed, not in rate table), Cognac Remy Martin (A EUR 622m 2023; brand of listed Remy Cointreau - confirm it
+counts as its own prospect), CABB (A EUR 755m 2023, Permira), Restalia (C), Railpool (C), Limbach Gruppe (A EUR 1.2bn FY2020, old figure),
+Raphe mPhibr (A equity: USD 100m Series B Jun 2025, total USD 145m reported), Perkebunan Nusantara (C, state), Carpathian Springs (B RON 538.8m + profit),
+Quimpac de Colombia (B, lead data only - unverified), San-Ei Gen (A JPY 91.9bn; Super Formula title entry 'San-Ei Gen with B-Max'),
+Grupo Recalvi (C; Celta Vigo shorts sponsor, motorsport division), The Office Group (C; Blackstone/Brockton), Gen II (C; USD 2T+ AUA), Sesterce (C, low conf).
+
+Left out (DUPS 14): already delivered/master - WELLERGRUPPE (=Weller Holding), Hammerer Aluminium, Bhatbhateni, GH Bank, OFS Fitel, Baxi (part of delivered
+BDR Thermea), Bridas (holding of delivered Pan American Energy); listed - NSE Industries, First Sensor, Minami-Nippon Bank; merged/closed - U.S. Security
+Associates (Allied Universal, in master), Alliance Atlantis; Russian-owned - GNC-Alfa (Rostelecom); public body - IKK classic.
+TMSA (Brazil) is NOT the delivered Tanger Med Special Agency: kept in WATCH.
+
+No page (WATCH with lead figure marked unverified): Linkclusion, Hein Electric Supply (heinelectric.com is another company), Antwerp Terminal Services,
+Pr (PR Holdings Pty Ltd), TMSA, Fujian Jinjiang Rural Commercial Bank, CV Movel, Grupo Luksic (probably a holding - check), NK Recycle, Good Face Project,
+Billbird, Elyakim Ben Ari Group.
+Did not resolve / no answer: kdd.com.kw, ptpn.co.id, ats-antwerp.be, linkclusion.com/.co.jp, ussecurityassociates.com, fage.eu (503), cvmovel.cv,
+billbird.pl, goodfaceproject.com, restalia.es, carpathian-springs.ro, golling (gollingauto.com).
+Refused (403, treated as final): news.lockheedmartin.com, alcresta.com/news. Wikipedia via curl answered 429 (rate limit); read through WebFetch instead.
+WebSearch used: 4 of 6 (FAGE results, Raphe round, TOG revenue, San-Ei Gen figures).
+
+Watch-list items that may qualify with one more source: BayernInvest (AUM not stated anywhere opened), Ultra Maritime (acquired by Lockheed Martin; Clay
+bracket only), Klick Eesti / Acens / Kahramanmaras Kagit / Ingeurbe (Route B band, no stated support), Hankyu Hanshin Hotels (36 hotels, one indicator),
+GXS Bank (parent capital not found), Confluence (TA-backed, no figure), Lifeline Fire & Safety (motorsport supplier, high technical fit, small).
+Signals: news pages read for Fage, ULA, Kanken Techno, Capstone, SimonMed, Raphe, Sesterce, Alcresta, Tribute, BayernInvest, Ultra Maritime (signals_checked yes);
+the rest signals_checked no.
