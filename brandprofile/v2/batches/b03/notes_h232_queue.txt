@@ -1,0 +1,58 @@
+h232_queue - queue researcher, 30 Nov 2026. INPUT in_h232.jsonl: 80 lines, all handled.
+
+RESULT
+MAIN 23: Park & Anlegg (B), Sunclass Airlines (C), Accurus Aerospace (C), easyHotel (C), Dean Dorton Allen Ford (B), AusNet (C),
+  SK Planet (C), Nuzoa Salud Animal (B), Associated Weavers Europe (A), Bonterra (A, EBITDA > USD 100M stated by Apax), Altor Equity
+  Partners (A, EUR 12bn+ committed), Santee Cooper (C), Banner Health (A), Donatos (C), Crescent Real Estate (A, USD 17bn+ at cost),
+  Cementos Melón (C, weak: one sourced indicator; revenue only in a search snippet), Kleiberit (C), Bär & Karrer (C), Bell Flavors &
+  Fragrances (C), Brandon Steven Motors (C), Banco Santa Fe (C), Atlantica Hospitality International (C), Cecotec (A, EUR 528m).
+WATCH 41 (no route shown, or no page). DUPS 16.
+
+LEFT OUT (DUPS)
+- F1 partner / regional entity: Breitling USA (Breitling, Aston Martin partner).
+- Already delivered / master: 70% of Utac Ceram (UTAC, b02); APM Terminals Gothenburg (APM Terminals, b02); Almapay (= Alma, master);
+  Cashalo (app of Oriente, master); Avaada Electro (manufacturing arm of Avaada Group, b01).
+- Listed: Rheinmetall (Xetra), FirstRand (JSE: FSR), Lulu Hypermarket (Lulu Retail Holdings, ADX since 14 Nov 2024), Gülermak (Borsa
+  Istanbul since 18 Feb 2025), AVIS Southern Africa (licence business of Zeda, JSE).
+- Merged / closed: Klaus (now Zendesk QA), Air Mandalay (ceased 2018).
+- Not a commercial prospect: Asispa (non-profit association), KOMIR (Korean state agency), EMAPA (Bolivian state food-support enterprise).
+
+KEPT AND MARKED (parent already known)
+- Waxing the City (WATCH): brand of Purpose Brands, IN MASTER.
+- Cerro Wire (WATCH): Marmon company; Marmon Group ALREADY DELIVERED b03.
+- Nuzoa: owner PAI Partners was delivered in b01 (as an investor, not the same company).
+- Sunclass: Norwegian Air Shuttle announced (16 Jun 2026) it will buy parent Nordic Leisure Travel Group; completion not confirmed.
+- SK Planet: lead came from the Korean Wikipedia category of K-OTC designated companies (open question with the user whether OTC counts).
+- Embassy Group (WATCH): embassyindia.com now presents Embassy Developments Ltd (CIN starting L = listed); may be a listed duplicate.
+- Banner Health kept although nonprofit: it sells commercial insurance brands (Banner|Aetna etc.).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified)
+Brassivoire (brassivoire.com did not resolve), ARDATEM (503), ACCION DEL CAUCA S.A.S. (no site), BIDV MetLife (site 403),
+Bembe (bembe.com.au did not resolve), Moinho Paulista (site 403, Exame page shows only top 10), Crum Electric Supply (503),
+Maschinenfabrik Köppern (koeppern.de 503 three times), Jinma (list entry only), CA E&C (site 503), Alimtec (alimtec.cl did not resolve).
+
+REFUSED / FAILED SITES (not worked around)
+403: luluretail.com, norwegian.com IR, easyhotel.com corporate, inc.com, trendstop.levif.be, bidvmetlife.com.vn, moinhopaulista.com.br,
+cemnet.com. Did not resolve: alimtec.cl, nordicleisuretravelgroup.com, arcadiaship.gr, brassivoire.com, bembe.com.au. 503: obli.com,
+koeppern.de, crumelectric.com, aeonmotor.com.tw, ardatem.com, caenc.co.kr, tundra.com. WebFetch domain safety checks were rate-limited
+for a while (arcusfm.com, kleiberit.com, baerkarrer.ch); each was retried once later and opened. proff.dk figure for Sunclass seen only in
+a search snippet (proff.dk refuses automated requests): recorded as estimated/unverified.
+
+LEAD SOURCES TO NOTE FOR THE ACCESS RULE
+- BIDV MetLife: the lead's VNR500 rank was read through the VNR500 page's own /Charts/SearchBusiness listing (a page data feed). Not
+  relied on; record has no figure.
+- ACCION DEL CAUCA: lead read from the datos.gov.co Socrata resource JSON (official open-data API, like data.brreg.no). Not opened here.
+- Park & Anlegg: figure from data.brreg.no (the Norwegian register's open-data accounts service), which the user has been asked about
+  and which is kept for now.
+- DISCOM: figure from the published Supersociedades 1000 workbook on valoraanalitik.com (a downloadable file, opened directly).
+
+FIGURES TO WATCH IN THE BUILD
+- Sunclass revenue DKK 4,069m: Wikipedia table with unclear units plus a proff.dk snippet; marked estimated; Route C rests on 12 aircraft
+  and 2.07m passengers.
+- Cementos Melón revenue CLP 249.8bn (2024): search snippet only; marked estimated; also a 2024 loss per a cemnet headline (site 403).
+- Associated Weavers EUR 172m: company page, undated; the legal entity's filed turnover is lower (EUR 127-140m).
+- Altor and Crescent: committed capital / investment at cost used as the AUM measure.
+- Ugur: lead's figure is an inference from an ISO 500 rank (kind "inferred").
+
+WebSearch used: 6 of 6 (Lulu ADX listing, Sunclass revenue, Associated Weavers, Bonterra, Melón, Cecotec).
+News pages read (signals_checked yes) for 14 MAIN records; not reachable or not read for 9.
