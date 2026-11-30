@@ -1,0 +1,37 @@
+h252_queue - queue researcher, 30 Nov 2026. INPUT in_h252.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (17): Ferroli (A revenue, 2022 est.), Equip Outdoor Technologies/Rab (A revenue GBP 117.0m FY26), Boucher Automotive Group (C),
+Three Ireland (C), Meineke Car Care Centers (A revenue 2021, old), Cult Beauty (A revenue 2020, old), Altus Power (A transaction USD 2.2bn),
+Bausparkasse Schwaebisch Hall (C, Wikipedia figures 2017), Desitin Arzneimittel (B revenue EUR 127m), Askrindo (A revenue 2019, IDR at ~0.000063),
+Paras Healthcare (C; IPO documents posted - LISTING MUST BE CHECKED), Avalon Healthcare Solutions (C), Trusted Talent (C), Ducab (A revenue 2009, old),
+Grupo JCA (C), Global Cloud Xchange (B transaction USD 512m), Movit Products (C, weak).
+WATCH (40): Goiko, Arab Bridge Maritime, Focus Group, Formula E (rival championship), Harpoon Brewery, Bentour Reisen, Durian Industries,
+Continental Automotive Group (identity uncertain: site found is an Anchorage group), Cionic, Domob (acquired by BlueFocus per Qiming page),
+Aerem Solutions, Envision Radiology, Sakai Sangyo (Toyama), Foshan Chengde New Material, Supermercados Mialich, Sik Makas Giyim (Cross Jeans),
+City Facilities Management, Richline Group, OASIS International, CanSemi (MAY BE LISTED: investor page code 301660), Churchill Mortgage,
+Culture Biosciences, adivo, Gizmo, FirstQFM, MilesWeb, Komar Industries, Atelier Meriguet-Carrere, Atlantic Investment Management, Berios,
+Agamee Prakashani, Indorama Eleme Petrochemicals, Quimpac (listing to check), GovX, China Railway 14th Bureau Group, Altares, Celli Group, FEAL,
+FGA Fondo de Garantias, JB Metropolitan Distributors.
+
+LEFT OUT (DUPS, 17)
+Duplicates: Andel Holding (master: Andel Group), Danantara (delivered b03), ASB (master: ASB Bank), KAG (delivered b03), Imagine Marketing (boAt, delivered b01).
+Listed: Antero Resources, Coca-Cola HBC, Brave Bison (AIM), Rami Levy (TASE), CTI Centre Testing (check.py LISTED? match; not reopened).
+Not a separate company: Carphone (Currys), Cetilar (PharmaNutra product brand), Bangkok Hospital (BDMS), Daimler Truck Renting Espana, Tabnine (domain redirects to Tricentis).
+Not a commercial prospect: Christelijke Mutualiteit (statutory health fund), AGEHAB (Goias state agency).
+
+NOT RESEARCHED (no page about the company opened; no line written)
+- NewBoy (UAE toys/home): no website known, no page found.
+- Bette (German bathroom maker): bette.de redirects to my-bette.com, which refused (403); Wikipedia titles tried returned 404.
+- MRI Trading (Swiss metals trader): mritrading.com is an unrelated US fashion shop; mri-trading.com answered 503.
+- Grupo Castellana (Spain, real estate): grupocastellana.com answered 503.
+- ASTU / Altyn Asyr (Turkmenistan mobile operator): only a Wikipedia disambiguation line; no figures, ownership not confirmed.
+- Cor (Mexico): the cited 500-empresas list has no entry named "Cor" (closest: Cor. Interamericana de Entretenimiento); identity unresolved.
+
+NO PAGE (written to WATCH on the lead's figure, marked unverified): Celli Group (503), FEAL (403 feal.ba, Biznis.rs 404), FGA (403), JB Metropolitan Distributors, Richline (403).
+
+SITES REFUSED (403, treated as final): ducab.com, icd.gov.ae, richlinegroup.com, my-bette.com, feal.ba, fga.com.co, 3i-infrastructure.com, id.me.
+Rate-limited safety checks (not retried): harpoonbrewery.com, schwaebisch-hall.de, fiaformulae.com. Host not resolvable: crcc14.com.
+Figures read only in search snippets or database rows were NOT used (Ferroli SpA 2024, Goiko 2025 revenue, Ducab 2022, Richline estimates).
+WebSearch used: 6 of 6. check.py run on every name, with website where known, without legal suffix and in English form.
+Main gaps: many figures are old (Ducab 2009, Cult Beauty 2020, Meineke 2021, Askrindo 2019, Bausparkasse 2017); listing status open for Paras, CanSemi, Quimpac.
