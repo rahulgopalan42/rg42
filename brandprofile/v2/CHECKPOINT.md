@@ -43,6 +43,11 @@ not applied list-wide: the user has not answered.
 New holds for the user to decide: MPT (Myanmar state operator), Ukrtatnafta, Viva Armenia, Snap Finance (left out by a researcher
 over a USD 665M settlement). Sports teams keep arriving (about 15 this morning) and stay on the list under the open question.
 
+Throughput, 10:32 UTC: with twenty researchers the shared WebFetch safety check is rate-limited and "no page" rows rose from about
+10 to 25-39 a file (h464, h481, h486, h490, h495). Running FIFTEEN at once from 10:32 to see whether that drops (refill only when
+fewer than fifteen are running); if it does not, go back to twenty. Those files' no-page rows are leads worth a second pass later
+(grep "no_page" / "no page" in their watch files): not yet re-queued. The user was told.
+
 Research: files h415 to h479 are in (h480 to h499 running at 10:25); next free h number 517; about 38,000 sourced leads unqueued;
 pending.txt holds h500 to h516, clay_i22, clay_i23. Check-ins: 11:10 UTC, fallback 14:10 UTC, 1 Dec 00:10 UTC.
 
