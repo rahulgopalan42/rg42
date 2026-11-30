@@ -1,0 +1,36 @@
+r54_queue (queue mode), 30 Nov 2026. INPUT in_q54.jsonl: 80 lines, all covered. No earlier output existed (only scratch_r54/names.txt).
+Pages read with WebFetch and with curl under a declared automated-client user agent (scratch_r54/g.py); no browser string, no refusal worked around.
+
+RESEARCHED
+MAIN (19): The Economist Group (A revenue GBP 370.7m FY Mar-2026), The Heritage Group (C), The Getz Group (A, revenue >USD 2bn undated, owner not stated),
+TekniPlex (C: 9,000 staff, 13 countries), TIMEX Garments (C), Trax Group (C), TCL CSOT (C, subsidiary of TCL Technology: parent link inferred),
+Tecnimont (C: EUR 1.3bn Argentina contract 2026-07 etc.; sole shareholder MAIRE S.p.A.), The Gibraltar Life Insurance (C: total assets JPY 9.44tn, 763 branches/offices; Prudential Financial group),
+Westfalia Fruit (C: 8,000 staff, 17 countries), ZG Raiffeisen (A: revenue well over EUR 1bn, co-operative), Żywiec Zdrój (C, Danone group),
+Behr Bircher Cellpack BBC (A on lead CHF 430m 2022, Behr family), Acino (A on lead CHF 440m 2022; owner not stated), GVFI International (A on lead CHF 425m 2022; imports CHF 648.1m FY2025),
+Laboratorios Normon (A EUR 493.0m), Harinera Vilafranquina (A EUR 433.0m), Cementos Portland Valderrivas (A EUR 487.1m; listing/owner NOT checked: site did not respond), Aludium (A EUR 527.0m).
+Spanish revenue figures are from the CURRENT elEconomista national ranking pages (qPagina=5,6), which have moved on from the lead's rank numbers.
+WATCH (19): Tectra (30 agencies only), Team for the Planet, Vilsa (450 staff, one plant), TelevisaUnivision, Times Internet (parent Bennett, Coleman on master: kept and marked), Tottus, Telefónica Tech,
+The Magnum Ice Cream Company (LISTING STATUS NOT VERIFIED - check before any use), Thomas Cook, TOPSHOP TOPMAN, The Binding Site (probably absorbed into Thermo Fisher), TEXA, Vigor Alimentos,
+tidakada, Terux-s, Avinatur Producciones Avicolas, Friselva, Mcr Info Electronic, Hiper Usera.
+
+LEFT OUT (DUPS 42)
+Already delivered (11): Vivescia, TEKsystems, Ochsner Sport, The Parts Authority, TONI&GUY, Toptal, Jaeger-LeCoultre, Transguard Group, Hans Oetiker Holding (Oetiker), Roca Sanitario (Roca), Patel (Grupo Vall Companys pork brand).
+In master (4): Moeve Gas And Power, TEEKANNE Deutschland, Tetra Laval International, Dachser Spain.
+F1 partner: Akzo Nobel Coatings (AkzoNobel/Sikkens).
+Listed (7): TATA Power, TGS, Thai Foods Group (SET: TFG), Redeia, CPH Chemie + Papier (CPH Group), Codere Online (Nasdaq CDRO), Riba Mundo Tecnologia (Euronext Growth Milan).
+Not a separate company (9): H&M Hennes & Mauritz (CH), Toyota Motor Europe, Toyota Motor Thailand, Tokyo Electron Singapore, Topre America, FedEx Express Spain, Productos Capilares L'Oreal, Ferroglobe Spain Metals, Grupo Empresarial Santander (holding).
+Not a commercial prospect (8): Kantonsspital Baselland, Transports publics genevois, Birmingham Metropolitan College, The Punjab School, The Tarot Guild, The Yorkshire Mafia, Team Pro (small AV contractor), ThePowerHouse (domain now gambling spam).
+Closed / no operating company: The Art Institutes (closed 2023), Technicolor Group (site now a brand-legacy page of 'established, Inc.').
+
+NO PAGE (WATCH with lead marked unverified)
+TEXA (texa.com, texa.it 403), Vigor Alimentos (vigor.com.br, grupolala.com 403), Thomas Cook (403), TOPSHOP TOPMAN (403), Magnum Ice Cream (magnumicecream.com, unilever.com 403),
+Telefónica Tech (telefonicatech.com 403), tidakada (Cloudflare 403), Terux-s/freewallet.org (region block 403), Avinatur, Friselva, Hiper Usera, MCR (sites did not respond or empty).
+
+SITES THAT REFUSED (recorded as refused, not retried with other agents)
+groupmaire.com (Radware bot check), telefonicatech.com, investors.televisaunivision.com, texa.com, texa.it, vigor.com.br, grupolala.com, magnumicecream.com, unilever.com, thomascook.com,
+topshop.com, tpg.ch (Incapsula), bmet.ac.uk, tidakada.com, freewallet.org, aludium.com, ir.thermofisher.com. WebFetch domain safety check was rate-limited for economist.com, tekni-plex.com, set.or.th (one later retry of set.or.th worked).
+Wikipedia REST API returned non-JSON (rate limit) and was not used.
+
+GAPS
+Owner not confirmed on a page for Getz, TekniPlex, Acino, Normon, Aludium, Cementos Portland Valderrivas, Harinera Vilafranquina, GVFI (shareholders appear to be its customers);
+parent listing (TCL Technology, MAIRE, Prudential Financial, Danone) not confirmed on a page; news pages not read for Getz, Gibraltar Life, Żywiec Zdrój, BBC, Acino, GVFI and the Spanish companies.
