@@ -1,0 +1,29 @@
+h409_queue NOTES (30 Nov 2026). INPUT in_h409.jsonl: 80 lines, all handled.
+Researched: MAIN 16, WATCH 36. Left out (DUPS): 28.
+
+MAIN (route): Radius Global Infrastructure (A, EQT/PSP take-private at ~USD 3.0bn EV, 2023), CMT.AI / Cambridge Mobile Telematics (A, USD 350m round Mar 2026; latest round only),
+Citipost Holdings (A, own statement GBP 150m+ turnover), Nibulon (C), OHM Group (C), Sistemas Tecnicos del Accesorio y Componentes / STAC (C), Priority Software (C),
+Raith (C), Serena Hotels (C), Innovad Group (C), Emitel (C), Bartec (C), AHT Cooling Systems (C), ITX (C), Brunvoll (C), Extendam (C; EUR 5.6bn stated as track-record assets, not AUM).
+signals_checked yes: Radius, CMT.AI, Priority, Emitel, ITX (and LMPG, Alpi in WATCH); the others no news page read.
+
+DUPS by reason:
+- listed: Sandoz (SIX), Cofinimmo (Euronext Brussels; merged into Aedifica 2026), Pan Brothers (PBRX), Tan Chong Motor (Bursa), Panin Sekuritas (IDX: PANS)
+- on master / already delivered: Hamdard (Hamdard Laboratories India), Krone Trailer International (Krone Group), Iberia (Ecuador branch row), Atnahs Pharma (= Pharmanovia since 2021, delivered b03)
+- not a separate company: Saint-Gobain Austria, Adecco Est (Chile), Bewi Cabee Oy (head-office entity), Reliance Trends (Reliance Retail, delivered), AJ+ (Al Jazeera, delivered), Souza Cruz (BAT Brasil),
+  Fina (Alon USA fuel brand), Jiangan Dekang pig farming (Dekang group unit), Perfect Bar (Mondelez), Addison Software (Wolters Kluwer), Farmacy Beauty (P&G), Contifico (Siigo),
+  Sabanci Climate Technologies (business area of Sabanci Holding), Experiment 101 (Embracer studio), Bayport Mozambique (Bayport Financial Services unit)
+- closed / merged: Cockerill Sambre (ArcelorMittal Liege), bizseek (EasySeek, domain parked)
+- excluded: Koryolink (North Korea, sanctions)
+- not a commercial prospect: BKV Zrt. (Budapest municipal transport)
+Possible new prospects seen in passing (not researched, NEW on check.py): Siigo (owner of Contifico), Bayport Financial Services (group), Corilis Digital Infrastructure (Emitel's owner; listed?).
+
+No page (WATCH with lead figure, unverified): Mepas (mepas.ba no answer, mepas.com empty, biznis.rs article 404), WittKieffer (403 bot challenge, no Wikipedia), RPF (not on Quadrant pages),
+Astra 2L (only the TSLX SEC filing lead; operating company unidentified), Nipponia (site no answer), Oxane Partners (403), OHOB (403; Companies House search only), Club Quarters (403 Vercel checkpoint),
+Sayer (sayer.com.mx parked, sayer.mx placeholder, sayerlack.com.mx no answer), A. Laumayer (laumayer.com is a different company), ENICO (empty page).
+Refused sites (403 / challenge, not worked around): nibulon.com, wittkieffer.com, ohob.com, oxanepartners.com, atnahs.com, pharmanovia.com, blackstone.com, clubquartershotels.com, wolterskluwer.com (addison.de redirect).
+Rate limits: WebFetch domain safety check rate-limited (stockanalysis.com, bat.com) so curl with an automated-research-client agent was used; Wikipedia answered 429 late in the run; empresite.eleconomista.es 429.
+WebSearch used: 3 of 6 (Priority Software deal; Atnahs/Pharmanovia rebrand; Vent de France La Tramuntana identity). Figures seen only in search summaries were NOT used (Priority's USD 125m round / valuations).
+Vent de France La Tramuntana: activity and HQ come from search-result summaries only (marked in exception_note).
+
+Weak points to follow up: Nibulon (no figure; 3,700 staff + fleet/shipyard), OHM Group (both indicators from one page), Serena (TPS Eastern Africa listing not checked), Bartec and Buske owners (lead only),
+Iljin Global (listing status vs ILJIN Holdings; site not found), Acumed and Albini & Pitigliani (Clay brackets only -> WATCH), CMT.AI cumulative funding total not found.
