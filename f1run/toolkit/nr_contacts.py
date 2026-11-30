@@ -77,7 +77,8 @@ OFFTOPIC = ('counsel', 'legal', 'lawyer', 'attorney', 'investor relations', 'hum
             'driver', 'pilot', 'nurse', 'physician', 'doctor', 'pharmacist', 'chef', 'designer', 'photograph', 'editor', 'writer', 'journalist', 'producer', 'internal comm', 'employee comm', 'employer brand')
 ROLEWORDS = set(('head of director vp svp evp avp vice president senior sr executive exec global worldwide group corporate and marketing brand brands branding communications communication comms officer chief managing '
                  'ceo coo cmo cco cro chairman chair chairwoman chairperson sponsorship sponsorships partnerships partnership public relations pr advertising media growth strategy strategic creative reputation affairs external '
-                 'customer commercial revenue operating the for at in to a on general manager integrated lead leader co deputy joint division').split())
+                 'customer commercial revenue operating the for at in to a on general manager integrated lead leader co deputy joint division '
+                 'amministratore delegato consejero directeur diretor presidente direttore directora responsabile leiter marketingleiter geschaftsfuhrer de del della di du e et y und').split())
 MINUS = ('intelligence', 'insight', 'enablement', 'excellence', 'analytics', 'operations', 'digital', 'product marketing', 'trade', 'channel', 'field', 'performance', 'content', 'crm', 'automation', 'event',
          'sales', 'social', 'ecommerce', 'e-commerce', 'lifecycle', 'loyalty', 'technology', 'planning')
 LEGAL = set('inc plc ltd limited corp corporation company co sa ag se nv ab spa holdings holding hd the'.split())
@@ -90,13 +91,14 @@ def score(title, brand=''):
     if (' at ' in t or '@' in t) and nb[:5] not in norm(t): return 0, '', False, ''
     spons = 'sponsor' in t; mkish = spons or 'marketing' in t or 'brand' in t
     if any(k in t for k in JUNIOR): return 0, '', False, ''
+    if any(k in t for k in ('account director', 'account executive', 'account manager', 'onboarding', 'talent acquisition', 'employer brand', 'recruit', 'seasoned')): return 0, '', False, ''
     if any(k in t for k in OFFTOPIC) and not mkish: return 0, '', False, ''
-    isceo = 'chief executive' in t or re.search(r'\bceo\b', t) is not None
+    isceo = 'chief executive' in t or re.search(r'\bceo\b', t) is not None or any(k in t for k in ('amministratore delegato', 'consejero delegado', 'directeur general', 'director general', 'geschaftsfuhrer', 'diretor presidente', 'diretor-presidente'))
     if 'founder' in t and not (isceo or 'president' in t or 'chair' in t): return 0, '', False, ''
     chief = 'chief ' in t or re.search(r'\bc[mcrbgd]o\b', t) is not None
     vp = any(k in t for k in ('vice president', ' vp', 'svp', 'evp', 'avp', 'head ', 'head,', ' lead ', 'vice-president'))
     gm = 'general manager' in t
-    director = 'director' in t or (gm and any(k in t for k in ('marketing', 'brand', 'communication', 'sponsor', 'public relations', 'corporate affairs', 'advertising'))); mgr = 'manager' in t
+    director = 'director' in t or 'direttore' in t or 'directeur' in t or 'directora' in t or 'diretor' in t or 'leiter' in t or 'responsabile' in t or (gm and any(k in t for k in ('marketing', 'brand', 'communication', 'sponsor', 'public relations', 'corporate affairs', 'advertising'))); mgr = 'manager' in t
     s, kind, fam = 0, '', ''
     if spons: s, kind, fam = (104 if (chief or vp or director) else 90 if mgr else 0), 'mk', 'spons'
     elif 'chief marketing' in t or re.search(r'\bcmo\b', t) or 'chief brand' in t: s, kind, fam = 100, 'mk', 'cmo'
@@ -127,9 +129,9 @@ def score(title, brand=''):
         if g and not regional: s = min(107, s + 3)
     return s, kind, regional, fam
 
-EXEC_TITLES = ["chief executive officer", "ceo", "president", "managing director", "chief operating officer", "chief marketing officer", "chief commercial officer", "chief revenue officer",
+EXEC_TITLES = ["chief executive officer", "ceo", "amministratore delegato", "consejero delegado", "directeur general", "director general", "geschaftsfuhrer", "president", "managing director", "chief operating officer", "chief marketing officer", "chief commercial officer", "chief revenue officer",
                "chief brand officer", "chief communications officer", "chief growth officer", "chief customer officer", "chairman"]
-MKT_TITLES = ["marketing", "brand", "communications", "sponsorship", "sponsorships", "partnerships", "advertising", "corporate affairs", "public relations"]
+MKT_TITLES = ["marketing", "direttore marketing", "directeur marketing", "director de marketing", "responsabile marketing", "marketingleiter", "brand", "communications", "sponsorship", "sponsorships", "partnerships", "advertising", "corporate affairs", "public relations"]
 STATUS = ['verified', 'likely to engage']
 
 GEN = set('group company corporation holdings holding international global industries industrier inc plc ltd limited corp co sa ag se nv ab spa the oyj asa as bv gmbh kk tbk bhd pte llc lp sab cv de publ'.split())
@@ -216,6 +218,7 @@ def keep_saved(b):
         tt = ' ' + plain(p.get('title') or '') + ' '
         if re.search(r'specialist|coordinator|analyst|assistant manager|associate (brand |marketing )?manager|intern\b|trainee|consultant|public inbox|investor relations', tt) and not re.search(r'director|vice president|\bvp\b|head of|chief', tt): continue   # junior or generic saved contact
         s, kind, reg, fam = score(p.get('title'), b['brand'])
+        if s <= 0: continue                                   # empty, junior or off-topic title
         l1, l2 = label(em.split('@')[1]), label(b['domain'])
         ok = (not b['domain']) or l1 == l2 or (len(l2) >= 4 and (l2 in l1 or l1 in l2)) or norm(b['brand'])[:6] in norm(em.split('@')[1])
         if not ok: continue
@@ -223,12 +226,13 @@ def keep_saved(b):
     out.sort(key=lambda x: -x['score'])
     return out[:5]
 
+FILL = False
 CAPS = {'dm': 1, 'cm': 1, 'spons': 2, 'cmo': 2, 'comms': 2, 'mkt': 3, 'brand': 2, 'part': 1, 'adv': 1}
 def choose(b, srch, enriched_ids):
     """candidate ids to enrich now for this brand, given what is already kept or enriched"""
     kept = [k for k in keep_saved(b) if k['score'] >= 66]          # weak saved contacts (e.g. plain 'Marketing Manager') do not stop us finding senior people
     have = kept + [e for e in ENR.values() if e.get('user_name') == b['user_name'] and e.get('keep')]
-    need = 5 - len(have)
+    need = (3 if FILL else 5) - len(have)          # gap-fill mode: bring thin brands up to 3
     if need <= 0: return []
     cnt = collections.Counter(x.get('fam') or x.get('kind') for x in have)
     titles = collections.Counter(norm(x.get('title'))[:28] for x in have)
@@ -238,13 +242,15 @@ def choose(b, srch, enriched_ids):
     if not cnt['dm']:
         d = [c for c in cands if c['fam'] == 'dm' and c['score'] >= 68]
         if d: take(d[0])
-    for floor in (70, 56):
+    caps = dict(CAPS, dm=2) if FILL else CAPS
+    for floor in ((70, 56, 40) if FILL else (70, 56)):
         for c in cands:
             if len(picks) >= need: break
             if c in picks or c['score'] < floor: continue
-            if titles[norm(c['title'])[:28]] >= 2 or cnt[c['fam']] >= CAPS.get(c['fam'], 1): continue
+            if floor < 56 and (c.get('regional') or c.get('fb') or c['fam'] not in ('mkt', 'brand', 'comms', 'spons', 'cmo', 'dm')): continue   # gap fill: the brand's own marketing people, no regional or name-search records
+            if titles[norm(c['title'])[:28]] >= 2 or cnt[c['fam']] >= caps.get(c['fam'], 1): continue
             take(c)
-        if len(picks) >= max(2, need - 1): break
+        if not FILL and len(picks) >= max(2, need - 1): break
     return picks[:need]
 
 def valid(m, b):
@@ -340,7 +346,7 @@ def cmd_final():
     ROLE = {'dm': 'decision_maker', 'mk': 'vp_marketing', 'cm': 'cro'}
     for b in brands():
         kept = keep_saved(b); ppl = []; seen = set()
-        new = sorted([e for e in ENR.values() if e.get('user_name') == b['user_name'] and e.get('keep')], key=lambda e: -e.get('score', 0))
+        new = sorted([e for e in ENR.values() if e.get('user_name') == b['user_name'] and e.get('keep') and score(e.get('title'), b['brand'])[0] > 0], key=lambda e: -e.get('score', 0))
         allp = sorted(kept + new, key=lambda x: (0 if x.get('score', 0) >= 66 else 1, 0 if x.get('kind') == 'dm' else 1, -x.get('score', 0)))   # senior people first, weak saved contacts only to fill
         used_roles = set()
         for x in allp:
@@ -377,6 +383,7 @@ if __name__ == '__main__':
     elif a[0] == 'extra': cmd_extra()
     elif a[0] == 'enrich':
         mx = int(a[a.index('--max') + 1]); mn = float(a[a.index('--min') + 1]) if '--min' in a else 0
+        FILL = '--fill' in a
         cmd_enrich(mx, mn)
     elif a[0] == 'final': cmd_final()
     elif a[0] == 'status': cmd_status()
