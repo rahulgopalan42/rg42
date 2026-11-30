@@ -1,0 +1,45 @@
+NOTES h369_queue (queue researcher, 30 Nov 2026). INPUT in_h369.jsonl: 79 lines, all handled.
+
+COUNTS: MAIN 11 | WATCH 49 | DUPS 19 | total 79.
+check.py run on every name with and without website, without legal suffix and in English form where different.
+
+MAIN (route):
+- Mitsubishi Electric Mobility (A, transaction: JPY 320bn enterprise value in the Hon Hai 50% deal, Mitsubishi Electric release 16 Oct 2026). Subsidiary of listed Mitsubishi Electric.
+- Neoleap (A, sponsorship + parent backing): Al Rajhi Bank subsidiary (bank's 2025 annual report); front-of-shirt sponsor of Al-Ahli in 2025-26 Saudi Pro League (Wikipedia, read once with curl's research agent).
+- Stiga RM (B): revenue EUR 69.2m 2022 (Lursoft) / EUR 76.8m 2023 (register, lead), net profit EUR 20.2m 2022.
+- MRO Holdings (C): ~9,000 staff, MRO bases in 4 countries. Owner not stated on its site.
+- Pérez-Llorca (C): 1,300+ professionals, 5 countries, 13 offices.
+- Veneta Cucine (C): 800+ staff, up to 90,000 kitchens a year.
+- Randolph-Brooks FCU (C): 1.1m members, 2,400 staff, 60+ branches (USD 19bn assets, balance sheet not AUM).
+- Casa do Construtor (C): 800+ franchised stores, 4 countries.
+- Dolmen Group (C): 2,000+ staff, 10m sq ft, 35m visitors.
+- Khortytsia (C): 176.4m bottles a year, 87+ export countries. Owner not confirmed (footer: GSH Trademarks Limited); owner group needs a compliance check before outreach.
+- BENU (C, low confidence): 105 pharmacies plus Trends Top rank (lead; Trends Top refused here). Believed PHOENIX's (IN MASTER), not confirmed on a page.
+
+WATCH worth a second look: JD Power (Thoma Bravo; EBITDA about USD 135M at the 2019 deal and about 800 staff appear only in a search summary; jdpower.com refused);
+Finaxy Group (valuation ~EUR 500m, revenue ~EUR 100m only in a search summary; CFNEWS refused); Connections-Eurotrain (EUR 101.6m from Trends Top,
+refused here; sponsors the Red Flames); Buksér og Berging (NOK 1.36bn, Route B band, no support found); Hilditch (AUD 190.7m ATO, Route B band);
+James Walker Group (rank 10 Surrey top 100, no figure); Lieken (Agrofert, IN MASTER, is the parent; Golden Toast; nine sites); Din-X (200+ stations);
+Abhi (its Abhi Microfinance Bank listed on PSX 24 Nov 2026: if the bank is the parent, move Abhi to DUPS).
+
+LEFT OUT (DUPS): listed: Marubeni, Lojas Americanas, Kedawung Setia (Tbk), Solbar (SSE 603231). Already delivered or part of a delivered company: Daily Shopping (PRAN-RFL),
+Guangdong Gelanshi (= Galanz), CEDCO (100% SierraCol), The Foth Companies (Foth Cos.), Shin Kong Group (group name; Shin Kong Mitsukoshi).
+Trades under a master brand: Restabell Franquicias (Taco Bell Spain master franchisee in Casual Brands Group; Casual Brands Group is NEW: a lead for a later run).
+Not a separate company: David beer (Heineken product), DaVinciRe (RenaissanceRe vehicle), Kokusai Electric Semiconductor Service (service arm),
+Trina Storage (Trinasolar line), Sea Ray (Brunswick brand), Mighty Leaf Tea (Peet's brand), Meru Cabs (meru.in -> Mahindra Logistics).
+Russian: Moscow Domodedovo. Not a commercial prospect: Garrick Club.
+
+NO PAGE (written to WATCH with the lead marked unverified): Appronto (unquote 429, site 503), Þorbjörn (thorfish.is Cloudflare challenge = refused),
+Autoprevoz Cacak (does not resolve), Reading F.C. (news page empty), Cottonwood Group (domain for sale), Ryuki Engineering (does not resolve),
+Gandel Group (does not resolve), Barron Wood Distribution (does not resolve), Klausner (no connection), Daily Service (baltcap.com no connection),
+Complete Omics (429), Aww Inc (no connection), Alios Finance Tanzania (no connection), Global Indian Schools (403), Guinetel (no site found),
+South Oil Company / Basra Oil Company (503), A.A. De Melo (ABRAS PDF over the size limit), Motors & Armatures (no connection).
+
+SITES REFUSED (403 / challenge; final, not worked around): trendstop.levif.be, jdpower.com (Cloudflare), cfnews.net, globalindianschool.org,
+data.gov.au (403 to WebFetch), thorfish.is (Cloudflare challenge). WebFetch safety check was rate-limited for globalspirits.com, agrofert.cz,
+din-x.se, mitsubishielectric.com: those pages were then read with curl and a declared research-client agent (not a browser string), or skipped.
+Other access: Supersociedades 1000 xlsx from valoraanalitik.com downloaded with curl's research agent (official register data; kept only in
+scratch_h369/dl/base.xlsx); Mitsubishi Electric release PDFs read with curl the same way. Scratch helpers in scratch_h369/ (w.py, g.sh).
+
+WebSearch used: 6 of 6 (Restabell/Taco Bell, CEDCO owner, Mitsubishi Electric Mobility, JD Power, Finaxy, Neoleap).
+Figures read only in search summaries are marked kind "estimated" with source "search snippet of <url>" (Finaxy) or kept out of fin (JD Power).

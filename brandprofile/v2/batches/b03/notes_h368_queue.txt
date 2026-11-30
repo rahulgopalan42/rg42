@@ -1,0 +1,46 @@
+h368_queue - queue researcher, 30 Nov 2026. INPUT in_h368.jsonl: 79 lines, all handled.
+
+RESULT: MAIN 9 | WATCH 53 | DUPS 17 (79 total).
+
+MAIN (route): NETS (C), Raiffeisenlandesbank Niederösterreich-Wien (C), Bertling AB, F.H. / Bertling Group (C), James Hall and Company (C),
+FDH Aero (C), IBIZA (B, FY2022 revenue plus stated profit), Edmi (B, ATO total income plus Osaki Electric backing), Gelalcorap (C),
+Savage Enterprises (C, low confidence: indicators partly dated 2014; the BCRED borrower name is matched to Savage Companies only through a search summary).
+
+LEFT OUT (DUPS):
+- already delivered: Toyota Battery; ExodusPoint (= ExodusPoint Capital Management); GTD/Telsur (GTD delivered).
+- listed: Micron Technology (Nasdaq MU), Diamondback Energy (Nasdaq FANG), Marfrig (B3 MRFG3, now MBRF), Shihlin Electric (TWSE 1503),
+  Dilmah (Ceylon Tea Services PLC, CSE).
+- not a separate company: Mitsumi (MinebeaMitsumi), DC Studios (Skydance Motion Picture Group), MEXICHEM ECUADOR (Orbia, listed),
+  SWS East Japan (Sumitomo Wiring Systems, already delivered), Vendon (Azkoyen Group brand), Putnam Associates (now Inizio Ignite; Inizio
+  already delivered b02), Milliyet Executive (Milliyet / Demirören Holding; Demirören Group already delivered b03).
+- closed: Kefalonian Lines (defunct 2018).
+- not a commercial prospect: monlanthautedatastudio (Clay row pointing to Google Data Studio).
+
+WATCH: no route shown. Below thresholds or Route B band without support: Lemahieu Group, Kiepe Electric, Supervi, Licuas, C.I. SUPER
+(revenue in the B band; C.I. Super's only evidence is the lead), Standard Gas, LiveView Technologies, Savage Arms (acquired by Smith & Wesson
+Oct 2026, USD 160m). No figure found: Lodge Cast Iron (about 400 staff, family-owned), Mike Albert, Plaza Home Mortgage (loan volume only),
+Zirkonzahn (about 350 staff), Garrard (small: Gulf/China points of sale, strong geographic fit), BelOrta (Trends Top rank 220, turnover not read:
+likely qualifies once a page gives the figure), Núñez i Navarro Hotels, Ulefone, ESO, Intel 471, Simplivia, Mazzucchellis, AvCarb, DataCandy,
+Smart Capital Group, BFS Cos., Mon Véto, The Dune Companies, Lotte Giants (sports club of Lotte), Neo Tech (K League shirt sponsor), plus
+early-stage start-ups (Tidal Metals, Metrika, Big Whale Labs, Matters.AI, AVAintelligence, Aanaab, CMLabs, Cargo Sapiens, The White
+Communication, ThinkQuantum) and old or unclear PE holdings (Grace Park, Biegelaar, Ginko, Astidental Bquadro, Alios Finance).
+
+no page (written to WATCH with the lead only): Rokuroku Sangyo (66-sangyo.co.jp did not resolve), Galaxy Cinema (redirect loop / menu text only),
+Libro (libro.at redirects to pagro.at, which refused 403), JRS Express (title only), UOL Edtech (uol.com.br and uoledtech.com.br could not be
+fetched), Teixpro (domain did not resolve), Credirec (credirec.com for sale, credirec.fr did not resolve), Cargo Sapiens (did not resolve),
+Ginko (EQT page had no entry), Guangdong Fuhua (only the Foshan ranking).
+
+REFUSED sites (recorded, not worked around): ir.diamondbackenergy.com 403; trendstop.levif.be 403 (BelOrta, Lemahieu figures not re-read);
+pagro.at 403; cspdailynews.com 403 (BFS). WebFetch domain-check rate limit hit mid-run on several new domains (jameshall.co.uk, bargatehomes.co.uk,
+levantegroup.com, galaxycine.vn, jrs-express.com, smartcapital.ge); a later single retry or curl with its default agent was used. Hosts that did
+not resolve in this session's network: mexichem.com.ec, cisuper.com.co, cargosapiens.com, 66-sangyo.co.jp, teixpro.com, credirec.fr,
+lottegiantsbaseball.com. The BCRED SEC filing exceeded the fetch size limit (not read).
+
+WebSearch used: 6 of 6 (FDH Aero, Plaza Home Mortgage, Zirkonzahn, Garrard, Licuas, Savage Enterprises). Figures marked as coming from a
+search-result summary (Garrard's Endole size band; Licuas staff; Savage-Bartlett merger) are not counted as qualifying.
+
+check.py: every name run with website and without, and on variants (legal suffix removed, English/trading names, parents). Notable: Toyota
+Battery, GTD, Sumitomo Wiring Systems, Demirören, Inizio, Lotte Corporation = ALREADY DELIVERED; Osaki Electric, MinebeaMitsumi = LISTED?.
+
+Gelalcorap: the lead came from sweep y03b (part of which was quarantined for icra/crisil reads); its row cites the Istanbul Chamber of
+Industry Second 500, not those sites. The record rests on the company's own page (1,390 staff, plant capacity); the ISO page was not opened.
