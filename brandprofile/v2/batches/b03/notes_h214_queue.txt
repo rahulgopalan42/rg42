@@ -1,0 +1,41 @@
+h214_queue (queue mode), 30 Nov 2026. INPUT v2/batches/b03/in_h214.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 22, WATCH 40, DUPS 18 (80). Every line parses as JSON; no name appears twice.
+
+check.py: every name run with and without website, without legal suffix and under English / trading / former / parent names
+(e.g. Saxun, AHAM Capital, Amova, Galeries Lafayette, Heritage Environmental Services, Vinci Airports, AuguStar, Ohio National,
+Intermestic, Al Mada, Stellantis, SGB-SMIT, Org Group, Barmer Ersatzkasse). All input names answered NEW or a POSSIBLE that was a different company,
+except: BPP (ALREADY DELIVERED as BPP University), Aerodom (part of Vinci Airports, ALREADY DELIVERED), Zoff (brand of listed Intermestic).
+
+MAIN (route): SV SparkassenVersicherung (A revenue/premiums), La Redoute (A; parent Galeries Lafayette IN MASTER, kept and marked), Burcu Gida (A;
+draft IPO prospectus Nov 2026: if it lists it leaves), Bapy Mining (B, profitable), A-LIGN (C), Ferrous Processing & Trading / FPT (C; Cleveland-Cliffs
+subsidiary), AHAM Capital ex Affin Hwang (A AUM; buyer Amova ALREADY DELIVERED, kept and marked), Appleby (C), Morgan McKinley (C), Codoon (A funding:
+rounds added, last Feb 2018), cellcentric (A parent backing; Toyota joining), Banco Agricola (C), Koorsen Fire & Security (C; NHL helmet sponsor),
+ControlUp (A ARR USD 100m), Constellation Insurance (A AUM 2020 / USD 1bn deal 2021, old), Black's Tire (C, low: 61 stores + NASCAR race titles),
+Afghan Wireless (C; compliance flag), Aareon (A revenue EUR 450m+), Arcwood Environmental (C; lead's "formerly Heritage-Crystal Clean" was wrong: it is
+ex Heritage Environmental Services), FreeWheel (C, Comcast), Barmer (A budget; public-law statutory insurer: reviewer to decide whether it belongs in
+DUPS as not a commercial prospect), Grand Hyper (C).
+
+WATCH: Saxun (Gimenez Ganga), TFC Poultry, Yamase Denki, Dynadot, Gorilla Glue (strong fit, no figure: worth a second look), Sapphire Technology,
+Manisol, Beekman Group, A. Wankmuller, Aventon, Neal's Yard Remedies, Bellaflora, Cicis, CQ fluency, Purvis Industries, Andor, Cars & Bids,
+Baas Verkley, AutoSavvy, AI Vivo, Auxia, Tiffin Motorhomes, Atlas Roofing, Appgas, Kakao VX, Nina Ricci, Bahrain Bay Development, Cooltra,
+LEIDSA, Tresguerras, BEIT, Bossoms Boatyard, Accouter Group, Maxigenes, Gemciler Guven Metal, A Dong ADG, Brico Plan-It, COMEL Transformatori,
+PGA Sompo Insurance, Atlantic Auto Group.
+
+DUPS: listed 8 (Sony, Durr, Hemas, Erawan, Nadec, ACL Cables, Helium One, Guangxi Guidong / Guangxi Energy 600310; Zoff via Intermestic = 9);
+national entity / not a separate company 6 (Kyndryl Colombia, Tronox Pigmentos do Brasil, Sopriam/Stellantis, Aerodom/Vinci Airports,
+Cerveceria Hondurena/AB InBev, Isuzu Astra Motor Indonesia); merged away 1 (Kinki Coca-Cola Bottling, 2009); already delivered 1 (BPP);
+Russian link 1 (Vietsovpetro: 49% Zarubezhneft, fact check advised).
+
+No page (written to WATCH with the lead's figure marked unverified): LEIDSA (leidsa.com 403), Purvis Industries (403), Brico Plan-It (Trends Top 403),
+Bossoms Boatyard and Accouter Group (WebFetch domain safety check rate-limited twice; accouter.com 503), A Dong ADG (adg.com.vn did not resolve).
+Sites refused and recorded as refused (not worked around): leidsa.com, purvisindustries.com, trendstop.levif.be, kakaovx.com, beekman.co.za, puig.com (403),
+aham.com.my (402). Hosts that did not resolve in this session: erawan.co.th, sopriam.ma, comeltransformatori.it, isuzu-astra.com, autosavvy.ca, adg.com.vn.
+
+Access notes for the reviewer: (1) Manisol: I queried the datos.gov.co open-data resource (the Colombian national open-data portal's published
+dataset endpoint, which the lead also used; nothing refused). If the user treats such endpoints as a data feed, drop that figure. (2) A Dong ADG: the
+lead read VNR500 through the page's own SearchBusiness listing (possible data-feed rule issue); I did not use it.
+
+WebSearch: 6 of 6 used (Burcu IPO, AHAM, Codoon funding, Constellation, Arcwood, Guangxi Guidong).
+Open points: Burcu's two 2025 revenue figures disagree (TRY 5.26bn vs 6.8bn); AHAM deal closing; ControlUp HQ; Constellation current figures;
+Atlantic Auto Group identity; Kakao VX current status (Korean Wikipedia uses the past tense); COMEL may be one prospect with SGB-SMIT.
