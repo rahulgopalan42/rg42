@@ -1,0 +1,27 @@
+clay_i15 notes (30 Nov 2026). MODE clay, deeper paging (industry line: P1=2, P2=2, P3=1). Search only; no enrichment, no render, no WebSearch.
+Filter on every query: company_type in ("Privately Held","Partnership","Self Owned"). 20 pages read, 20 rows each, 400 rows saved to clay_i15.jsonl.
+
+Queries (industry | revenue brackets): pages read / rows saved / where it stopped
+1. Automotive | 1B-10B,10B-100B,100B-1T: 2 pages / 40 rows / stopped at P1 cap, hasMore=true (UNFINISHED)
+2. Automotive | 500M-1B: 2 pages / 40 rows / stopped at P2 cap, hasMore=true (UNFINISHED)
+3. Automotive | 200M-500M: 1 page / 20 rows / stopped at P3 cap, hasMore=true (UNFINISHED)
+4. Motor Vehicle Manufacturing | 1B+: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+5. Motor Vehicle Manufacturing | 500M-1B: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+6. Motor Vehicle Manufacturing | 200M-500M: 1 page / 20 rows / hasMore=true (UNFINISHED)
+7. Motor Vehicle Parts Manufacturing | 1B+: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+8. Motor Vehicle Parts Manufacturing | 500M-1B: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+9. Motor Vehicle Parts Manufacturing | 200M-500M: 1 page / 20 rows / hasMore=true (UNFINISHED)
+10. Truck Transportation | 1B+: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+11. Truck Transportation | 500M-1B: 2 pages / 40 rows / hasMore=true (UNFINISHED)
+12. Truck Transportation | 200M-500M: 1 page / 20 rows / hasMore=true (UNFINISHED)
+Every query still had more pages; next run should resume at page 3 (1B+, 500M-1B) and page 2 (200M-500M) of each.
+All four industries reached; none skipped. No enum value rejected.
+
+Observations (for the checker, not facts researched): many rows are national subsidiaries / plants / R&D centres of listed groups
+(VW, Toyota, Honda, Mercedes, Bosch, Denso, Aisin, Bridgestone, DHL, Geopost) or public companies tagged Privately Held by Clay
+(e.g. Renault Group, Iveco Group, CIE Automotive, Tegma, Anadolu Isuzu, Ola Electric, Ather, Motherson). F1 teams/partners appear
+(Aston Martin F1 Team, McLaren Group, Alpine, Dallara, Prodrive, Mercedes-AMG). Clay revenue brackets are database figures, not page-stated.
+One row's name contains '|' (FAGOR EDERLAN | Global Automotive Components): saved exactly.
+
+disc_check.py result: 400 rows: NEW 252, POSSIBLE 37, IN MASTER 28, ALREADY DELIVERED 72, F1 PARTNER 7, LISTED 4.
+All lines parse as JSON.
