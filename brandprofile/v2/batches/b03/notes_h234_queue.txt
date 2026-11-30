@@ -1,0 +1,28 @@
+h234_queue (queue researcher), 30 Nov 2026. INPUT in_h234.jsonl: 78 lines, all worked through.
+check.py run on every name with and without website, without legal suffix and under alternative/English names (scratch_h234/args.json).
+
+RESEARCHED
+MAIN (16): Baylor Scott & White Health (A revenue USD 15.5bn FY Jun 2024), RWJBarnabas Health (A revenue USD 6.4bn 2022), Brooklinen (A revenue >USD 200M, CEO Jul 2026, profitable),
+  Armatis (A revenue EUR 220M+, 10,000 staff), Boulevard Labs (B valuation ~USD 800M Jul 2025, revenue +500% in 3 yrs), Bizcap Au (B total income AUD 214.6m, 7 countries, fast expansion),
+  Kee Safety (B revenue GBP 100m+ 2021, 780 staff, 10 countries), EEW Group (C: 1,514 staff, 6 plants in 4 countries; NOT EEW Energy from Waste),
+  China Civil Engineering Construction Corporation (C: 40+ countries, major rail contracts; 100% CRCC), Veridos (C: governments in 100+ countries, offices in 7; JV of G+D and Bundesdruckerei, both delivered b03),
+  Product Madness (C: 7 countries, NFL licence; Aristocrat subsidiary), National Geographic (C: 280M Instagram followers, 29 editions; Disney 73% JV),
+  Arrow Exterminators (C: 200+ service centres, largest family-owned US pest control: own-site claims, low conf), Central Romana Corporation (C: largest DR sugar producer, port/airport/Casa de Campo; compliance note on 2022 US WRO lifted 2025),
+  Fecovita (C: 5,000 producers, 25,000 ha; low conf), Jøtul (C: 618 staff and 7 foreign subsidiaries, 2015 data; low conf).
+WATCH (44): no route shown, or figure unverified. Includes W Concept (Route B-band revenue only from a search summary; loss-making), Garuda Aerospace (valuation ~USD 250M), Infomaniak (CHF 26M 2020; SIX listing planned),
+  Airports Corporation of Vietnam (95.4% state; 2015 IPO, probably trades on UPCoM: confirm), Budapest Stock Exchange (MNB 81.35%; Wikipedia says it 'went public' 2023: confirm), SDIC Huajing Power Holdings (probably former name of listed SDIC Power, 600886),
+  Koch Fertilizer (parent Koch Industries IN MASTER), BCBS North Dakota (affiliated with Cambia, IN MASTER, from Feb 2026), Centuary Mattress (IPL Sunrisers Hyderabad sponsor, no figure), ASKA Insurance (aska.ua redirects to vuso.ua: possibly merged into VUSO).
+LEFT OUT (DUPS 18): listed: Nepal Telecom, AG Neovo, D2L, DoorDash, Digital 9 Infrastructure, Caldwell, Supreme Ventures, BancoSol (probable, Bolsa Boliviana category), Dap Yapı (DAP Gayrimenkul listed 2023);
+  closed/broken up: AMP Capital; not separate / on master: CBORD (now Illumia, IN MASTER), Solplast (division of Armando Alvarez, delivered), Aman Rosa Alpina (Aman, IN MASTER), Envision Racing (Envision, IN MASTER),
+  Atlantis (Kerzner, IN MASTER), Garden of Life (Nestlé Health Science, IN MASTER), Enlaza (business unit of Grupo Energía Bogotá), General Holding Corporation (Senaat) (state holding vehicle, site defunct).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Haji Husein Alireza (503), Air People International (DNS), Uçak Tekstil Turizm (503; ucak.com.tr is a different company), POLO FILMS (403 refused),
+  Kureha Kensetsu (DNS), Wholesale Supply Group (domain parked), ADM Jizzakh (rate-limited), Kroman Celik (503), Allied Petroleum (apl.com.pk is Attock Petroleum), Makro Uzbekistan (503/rate-limited),
+  Destination Sport Experiences (dsexperiences.com is an unrelated blog), Cyberknight Inc. (503), Bionda (rate-limited), Clyde Boats (404). W Concept: dealsite.co.kr 403; other Korean press rate-limited.
+
+SITES REFUSED (403, not retried): wconcept.co.kr, agneovo.com, polofilms.com.br, gardenoflife.com, jamstockex.com, dealsite.co.kr, namu.wiki.
+Many later fetches hit the WebFetch domain safety-check rate limit (brixton, gardenoflife, kroman, polofilms, makro.uz, bionda, adm.uz, asiae, bizwatch, newstomato).
+Lead website errors: Carbon Holdings lead 'carbon3d.com' is a different company (Carbon 3D printing).
+WebSearch used: 6 of 6 (Boulevard funding, Garuda funding, Brooklinen owner/revenue, BCBSND revenue, Supreme Ventures listing, W Concept revenue).
+Search-summary figures are marked unverified/estimated; none is used as a qualifying figure except where a page was opened (Boulevard: TechCrunch; Brooklinen: Business of Home).
+Corrections made in-run: removed HQ cities and one description detail that had not come from a page.
