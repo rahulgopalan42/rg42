@@ -16,7 +16,23 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 04:36 UTC (newest).** SENT at 04:31 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 04:50 UTC (newest).** Nothing sent since 04:34. OWNER CHECK COMPLETE (o01-o08, 284 ranking-only rows,
+counted from the ver_o files): owner confirmed 123 (independent 86; subsidiary of a listed group 15, kept and marked; subsidiary
+of a private group 19; state-owned 3), not a separate company 7, closed 1, listed 0, owner not found 153. SECOND PASS with a
+search per company (`tools/ownq2.py`, p01-p04 -> `ver_pNN.jsonl`): p01 confirmed 1 of 39; the owners sit on registries that
+refuse automated requests, so do NOT spend more on these rows: they stay "ownership to verify" (p02-p04 were already running).
+The older backlog (r files) is finished except the ones running; it yields 7 to 27 qualified names per 80 lines. QUEUED at
+04:46: `qh.py 181 12 --tier1`: h181-h192, the first 960 of 67,435 unresearched names with a sourced lead below the standard
+thresholds (the standard-threshold queue is EMPTY); they go ahead of clay_i13-i23, which add database rows to a register that
+already has 66,475 such names waiting. HELD: AlphaTauri (Red Bull group brand?). RUNNING at 04:50 (twenty): r58, r63-r66,
+g17-g24, p02-p04, h181-h184. Pending: h185-h192, clay_i13-i23 (19 keys); next free numbers h193, w60, o09, p05. Research files
+finished since the 04:30 build: h174, h176, ver_w56, w58, o05-o07, p01, r46-r57, r59-r62, r67. NEXT CYCLE at about fifteen more:
+newpairs, d22/d23, build, send both workbooks. To do in that build: void Shenzhen Huafuyang's ranking figure (trade volume, not
+revenue); CHECK flags in the log (Dragados Offshore against Dragados, Resorts World Sentosa against Resorts World Las Vegas,
+Magnum, ITC Infotech, TopCC, Skyguide). New questions for the user: do sports leagues count (NFL left out as a rights holder);
+is a pension plan a commercial prospect (Ontario Teachers' is on the list). Check-in 05:10 UTC.
+
+**STATE AT 30 Nov 2026 04:36 UTC.** SENT at 04:31 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 12,309 qualified (High 10, Medium 802, Watchlist 7,894, Low 3,603; Tier 1 187, Tier 2 678, Tier 3 2,624, Tier 4 4,941, Tier 5
 1,713, no tier 2,166) and 2,801 on Verification Required; list page version 12. SENT at 04:34: the coverage workbook (counts
 12,346 qualified, 2,823 to verify, register 113,542, not yet researched 84,659, sources 1,755, miss 41%). The build carries z06,
