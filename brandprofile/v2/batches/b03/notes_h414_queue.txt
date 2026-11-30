@@ -1,0 +1,47 @@
+h414_queue (queue researcher), 30 Nov 2026. INPUT in_h414.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (10): Antargaz (C), BGH Edelstahlwerke (A revenue EUR 740m), Oxford Economics (C), Ferpinta (C), RBmedia (A transaction >USD 1bn, 2023),
+ Sanimax (C; input SANIMAX DE COLOMBIA recorded as the group), NongHyup Retail (A revenue KRW 1.39tn FY2025, loss-making),
+ Magnati Payments (A valuation up to USD 1.15bn, 2022), Candescent (A transaction USD 2.45bn, 2024), Adler & Allan (C).
+WATCH (45): KAZAKA Financial Group, KAJI, Aura Futures, BODYTECH COLOMBIA, BRASFORT, Condado Tacos, San Miguel Properties,
+ San Miguel Integrated Logistics Services, Haddad Supermarkets, Anhui Lukong Environmental, PINTURAS UNIDAS, CONORQUE,
+ J.A Kjellberg & Söner, Autocora, Constantine Group, Administradora de Ventas al Detalle, Heavy Mechanical Complex, Airelles
+ (input Les Airelles Courchevel, recorded as the collection), Suruga Giken, Franz Eigl, Fideas Capital, Nmg, Jinguanjiankangchanye,
+ Energobit, Robot Coupe + Magimix, PureSpectrum, CI Hub, Aclaimant, Ananda, FashionGuide, SoCash, Bluworks, Commune,
+ Shelly Automotive Group, CooperWynn Capital, DreamMaker, Aussafer Due, Hailian Huifeng, Cortex Intelligence, Trunativ,
+ J&J Africa, Blossom Energy, Bellew Electrical, ATL MRO, F&I Sentinel.
+
+LEFT OUT (DUPS 25)
+ already known: Hudson Bay Capital, TCG Group, Sinn Spezialuhren (as Sinn), BKD (now Forvis Mazars, IN MASTER), RODE (IN MASTER)
+ listed: LG U+, Philippine Business Bank, YouGov, Beta Glass, Sino Hotels (HKEX 1221)
+ not a separate company: Rubbermaid (Newell), Firemonkeys (EA), FilmTec (DuPont), Fibrelite (OPW/Dover), Fiction Records (UMG),
+   Dream Vacations (World Travel Holdings), Amora Maille (Unilever), Blue Train (Transnet)
+ holding vehicle: Compagnie Nationale à Portefeuille
+ not a commercial prospect: İstanbul Aydın Üniversitesi, Gesplan (Canary Islands public company), Thai Credit Guarantee Corporation
+ compliance: Ostchem Holding (Firtash, Ukrainian and UK sanctions)
+ closed / merged away: Pirch, Jiffy
+
+NO PAGE (written to WATCH with the lead's data, marked): KAJI, Haddad Supermarkets, Anhui Lukong (Baidu Baike gave no content),
+ CONORQUE (domain does not resolve), J.A Kjellberg & Söner (identity), Nmg (nmg.com.au 403), Jinguanjiankangchanye, Suruga Giken,
+ SoCash (domain now an unrelated casino guide), Trunativ (domain for sale), J&J Africa, Blossom Energy, Bellew Electrical
+ (bellew.ie does not resolve; waterlandpe.com rate-limited), ATL MRO (domain redirects to unrelated site), F&I Sentinel.
+
+SITES THAT REFUSED OR FAILED (not worked around): lguplus.com 403, restaurantbusinessonline.com 403, maille.com 403,
+ pinturasunidas.com 403, rubbermaid.com 403, bodytech.co 403, nmg.com.au 403, magimix.com 403, magnati.com 403; 503: tcg.or.th,
+ bluetrain.co.za, ostchem.com, robot-coupe.com; DNS: conorque.com, fideas-capital.com (fideas.fr worked), gpyt.es,
+ constantinegroup.co.uk (constantinegroup.com worked), f-isentinel.com, fisentinel.com, bellew.ie; WebFetch safety check
+ rate-limited: ananda.net, waterlandpe.com, pt.wikipedia.org (cooperwynn.com and shellyautomotive.com worked on retry).
+ baike.baidu.com returned no content. Grant Thornton Surrey PDF read with pdftotext from the saved WebFetch copy.
+
+WEBSEARCH: 6 of 6 used (Sino Hotels listing, Constantine Group, Administradora de Ventas al Detalle, NongHyup Retail revenue,
+ Airelles revenue, Magnati valuation).
+
+LEADS FOR LATER (not in my input, NEW in check.py): World Travel Holdings (parent of Dream Vacations; "largest vacation retailer in
+ the US"); VINCI Energies (parent of Energobit); UGI International (parent of Antargaz, AvantiGas, Flaga); Peters & May (Constantine
+ yacht logistics); LOV Group (owner of Airelles and formerly Betclic).
+
+CAVEATS: Magnati may be folded into Network International (IN MASTER) under Brookfield's plan; if done, it becomes a repeat.
+ NongHyup Retail is a sister of NongHyup Bank (delivered b02). Anhui Lukong revenue floor is my reading of a ranking threshold
+ (kind "inferred", counts for nothing). Administradora de Ventas al Detalle may be a retail group's payroll entity. Bodytech
+ Colombia is a different company from Bodytech (Brazil) delivered in b03.
