@@ -1,0 +1,26 @@
+h224_queue (queue researcher), 30 Nov 2026. INPUT in_h224.jsonl: 80 lines, every line handled.
+
+RESULT
+MAIN 24: Ardene (C), Karnaphuli Group (C), UPSA (C), Cartones America (B), Istanbul Gold Refinery (A revenue), Sesame HR (C, Levante UD main sponsor), CapitaLand Development (C), Aethon Energy (C), Amplitude Laser (C), Britânia (C, weak), ClassDojo (A funding/valuation), Mozzart (A, EBITDA inferred from EUR 45.5m net profit), Applied Systems (A, EBITDA >USD 550m press estimate; H&F exploring sale at up to USD 10bn), Japan Polypropylene (A revenue JPY 143bn), Bae Kim & Lee (C), Enerya Enerji (C, weak), Dymatize (A, about USD 280m = 12.1% of BellRing FY2025 net sales), Emovis (C), Bank of Utah (A sponsorship: PGA Tour title), Naqvi Injury Law (A sponsorship: NHL helmet), Leica Biosystems (C), King Oscar (C, weak), CSN Collision (C, 300+ sites), 365 Retail Markets (C).
+WATCH 33 (no route shown, or no page). DUPS 22.
+Subsidiaries kept and marked whose parent is on the master or already delivered: Emovis (Abertis, IN MASTER), Enerya (Ahlatcı, delivered), UPSA (Taisho indicated, delivered), CapitaLand Development (Temasek, delivered), Applied Systems (owner H&F, delivered), Bateel (L Catterton, delivered; WATCH).
+
+LEFT OUT (DUPS): listed 6 (ABR Holdings, AAEON, Binani Industries, AIS, Banco de Fomento Angola - BODIVA since Sep/Oct 2025, Esval - listed per es.wikipedia category, verify); not a separate company 7 (Naver Webtoon, ABS-CBN Convergence, Azulão Geração, AlpInvest/Carlyle, CVC DIF, Coslight India, Wavemaker); closed 1 (Kika Leiner, liquidated 2025); holding vehicle 1 (Aragocias); not a commercial prospect 1 (Iraq National Oil Company); master/delivered 5 (Competitive Foods = Hungry Jack's, Blue Cross NC, ABC Fitness, Accolade Wines = Vinarchy, Centurion Boats = Correct Craft); possible repeat 1 (TiAuto ~ TI Automotive).
+
+HELD, NOT RESEARCHED (access rule): Bach Viet Group. The lead says its VNR500 rank was read "via the page's own /Charts/SearchBusiness listing", i.e. a page's data feed, which the briefs put off limits (same case as the held k27b korcham rows). Not researched and not written to MAIN/WATCH/DUPS; for the user to decide.
+
+LEAD FIGURES CORRECTED
+- Navrom: lead gave EUR 128.5m for 2024; topfirme shows RON 308.6m for 2024 (about USD 68m at an assumed RON 0.22; net loss) and RON 565.5m for 2023. WATCH.
+- UPSA: Choiseul gives only an eligibility range, not a company figure.
+- Southern Cross Aluminium, Poyraz Poyraz: lead figures not reopened (ISO page rendered no rows; ATO dataset not reopened; company site does not resolve). WATCH, Route B band without support.
+
+NO PAGE (written to WATCH with the lead's data marked unverified): Chase Up, A.A. Rano, Devans Modern Breweries, Collecting Cars (403), Rome Coca-Cola Bottling, Boomerang Carwash (carwash.com 403, own site 503), Ketal, Bouzguenda, Baosheng Wire & Cable (listing status of Baosheng Science & Technology to be checked), Bob Loquercio Auto Group (source is a review ranking).
+
+SITES REFUSED (403, treated as final): navrom.ro, aaeon.com, appliedsystems.com (www1), justenergy.com, axahealth.co.uk, wavemakerglobal.com, bateel.com/about-us, collectingcars.com, carwash.com.
+HOSTS NOT RESOLVING IN THIS SESSION (network allowlist or dead): southerncrossaluminium.com.au, ohnoseiko.co.jp, japan-pp.co.jp, ketal.com.bo, devansbreweries.com, bouzguenda.com, cokebottlingrome.com.
+Wikipedia: many 404s (rate limiting or no article); used where it answered.
+WebSearch used 4 of 6: Mozzart profit, BellRing/Dymatize sales, Applied Systems sale report, BFA listing.
+
+WEAK OR CONDITIONAL MAIN RECORDS (flagged in exception_note): Britânia, Enerya, King Oscar (Route C from one source each); Bank of Utah and Naqvi Injury Law qualify on sponsorship alone; Mozzart EBITDA inferred from net profit; Applied Systems figures are press estimates; Cartones America uses the lead's assumed COP rate (COP not in the brief table).
+Owners not confirmed: UPSA (Taisho indicated by a compliance link), Amplitude Laser, Sesame HR, Britânia, 365 Retail Markets (Providence Equity board members only), Hart & Cooley/Duravent Group.
+Signals: news page read for 16 of 24 MAIN records (signals_checked yes); not read for CapitaLand Development, Britânia, ClassDojo, Mozzart, Japan Polypropylene, King Oscar, CSN Collision, 365 Retail Markets.
