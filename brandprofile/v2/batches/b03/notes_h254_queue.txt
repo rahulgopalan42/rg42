@@ -1,0 +1,55 @@
+h254_queue (queue mode), 30 Nov 2026. Input: in_h254.jsonl, 80 lines.
+
+RESULT: MAIN 20, WATCH 45, DUPS 11, not researched 4 (80 in total).
+check.py run on every name with and without website, plus suffix-free, trading and English forms (scratch_h254/check1.txt).
+
+MAIN (20): Route A 1 (Trèves, revenue EUR 750m 2024); Route B 5 (Lofotprodukt, Niverplast, Urbagec, Papeles y Cartones,
+Robot General Trading; all revenue 75-150M with growth or profit support); Route C 14 (Milan Laser, CrossFit, MDVIP, ATC Drivetrain,
+Scorpio Group, Webedia, Gainsight, Consolidated Precision Products, Global Dental Services/Clove Dental, Exxelia, Thenamaris,
+Hand & Stone, Ignazio Messina, CJ Darcl). [Count: 1 A + 5 B + 14 C = 20.]
+No Clay bracket was used as a qualifying figure anywhere; every Clay bracket is noted as unverified in exception_note.
+
+LEFT OUT (DUPS 11):
+- master / delivered / F1: Cooper (= Cooper Consumer Health, delivered b02), KNDS Deutschland (KNDS in master), EG America (EG Group in
+  master), Federal-Mogul Motorparts (DRiV solution group of Tenneco, a current F1 partner).
+- listed: Espaçolaser (B3 IPO 2021), Ayala Land (PSE: ALI; search, one of 3 searches used for listing checks), ATEN International (TWSE
+  investor pages and TWSE index inclusion).
+- not a separate company: Attendo Terveyspalvelut Oy (Attendo, listed), Gamegoo (acquired by Tencent), Komori Machinery (manufacturing
+  base of listed Komori Corporation).
+- not a commercial prospect: Bangkok Mass Transit Authority (public bus authority).
+
+MARKED (kept): Webedia (Fimalac, on master, may be the owner: not confirmed); Trenord WATCH (Trenitalia on master holds 50% per Clay);
+Big Ten Network WATCH (Fox, older sheet); CJ Darcl (CJ group parent per lead, not confirmed; DRHP filed for IPO).
+Lead/website mismatch: 'ATC' (Hg, Netherlands) carried website atcreman.com = ATC Drivetrain (US remanufacturer). Researched as ATC
+Drivetrain; Hg's ATC (if a different company) is still unresearched.
+
+NOT RESEARCHED (4):
+- CDC (Quadrant PE logo only; company not identifiable).
+- Antara IT (not on the Endeavor page section that opened; no site).
+- Brazil Trade Shows Partners (Victoria Capital: invested 2007, realised 2011; no current company page found).
+- Athlete (lead website is the Wikipedia article on 'athlete'; borrower in a lender's SEC filing; company not identifiable).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Bando Kiko (lead domain belongs to Bandou Denki;
+www.bando-kiko.co.jp did not resolve), Brownstown Electric Supply (host did not resolve), Karan Beef (503), b-spokes (503),
+Pharmatrade (no site), Baltimore Orioles (orioles.com and mlb.com 406), Trenord (trenord.it 403), Movecta (503), Promotora Colombia
+(lead feed only; not reopened).
+
+REFUSED / NOT OPENED (final, not worked around): clovedental.in 403, propelis.com 403, trenord.it 403, mb.com.ph 403,
+bworldonline.com 403, moneytimes.com.br 403, riotimesonline.com (safety check rate-limited). Cengage reports and earnings 8-K PDFs on
+cengage.widen.net are password-protected: treated as a wall, so Cengage stays on WATCH without a figure.
+Hosts that did not resolve in this session's network: www.bando-kiko.co.jp, www.bischoffgroup.co.uk, www.payca.com.co,
+www.brownstownelectric.com.
+
+Data files opened with curl (default/declared automated agent, public files): Valora Analitik Supersociedades 1000 (2024) xlsx
+(Papeles y Cartones confirmed: COP 551.4bn revenue, COP 86.4bn net profit); Supercias Ecuador ranking 2025 xlsx (LIDENAR confirmed:
+USD 115.6m sales, 51 staff, sector 'MERCADO DE VALORES'). Both deleted after reading. Norwegian figures from data.brreg.no (Lofotprodukt).
+
+WebSearch used: 5 of 6 (Milan Laser locations; CrossFit owner; Espaçolaser figure/listing; Ayala Land listing; Del Monte Philippines).
+Del Monte Philippines' segment figure (USD 397.8M Philippine sales FY2026) came only from a search summary (source pages 403): marked
+"inferred" and the company kept on WATCH.
+
+Signals: news pages read for Milan Laser, CrossFit, MDVIP, Webedia, Gainsight, Exxelia, CJ Darcl, Wrist, Cengage, Marken
+(signals_checked yes); others no.
+Main gaps: owners unconfirmed for most Route C companies (Scorpio, Thenamaris, Trèves, Exxelia, ATC, MDVIP, Webedia, Clove);
+no revenue for CrossFit, Gainsight, CPP, Milan Laser. Worth a follow-up: Propelis Group (SGS & Co + parent), Del Monte Philippines own
+accounts, Cengage figures (IPO status), Trenord accounts from FNM annual report.

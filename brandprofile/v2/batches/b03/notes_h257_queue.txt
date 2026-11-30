@@ -1,0 +1,51 @@
+KEY h257_queue (queue mode). INPUT in_h257.jsonl: 80 lines, all handled. Verified 2026-11-30.
+Result: MAIN 20 (Route A 5, B 8, C 7), WATCH 42, DUPS 18. WebSearch used: 3 of 6 (Avanti West Coast, Zhejiang Meisheng, Shockwave price, Cerity AUM = 4 queries; Cerity and Shockwave together count as 2 -> total 4 of 6).
+
+check.py: every name run with and without website, without legal suffix, and under English/trading/parent names
+(scratch_h257/args.txt, scratch_h257/check1.txt). Caught by trading/parent names: Atlético Madrid (IN MASTER as Atlético de Madrid),
+Citrin Cooperman Advisors (IN MASTER as Citrin Cooperman), Blizzard Tecnica (Tecnica Group ALREADY DELIVERED b01), Ambio/AmbioPharm
+(now CordenPharma, ALREADY DELIVERED b03), Avon Products (Avon International ALREADY DELIVERED b03). Name clashes judged different
+companies: AGP Limited vs AGP (Ag Processing) - but AGP Limited is PSX-listed anyway; Bluebell Cars vs Bluebell Group (Korea);
+Matrix Energy vs Matrix (Alpine); FORTÉ vs Forter/Forte Labs; SATA vs Satair; Welling vs Wellington Management.
+
+MAIN (route, basis):
+- A: Continentale Versicherungsverbund (premiums EUR 5.10bn 2025, mutual); Cerity Partners (AUM USD 206.7bn, Jul 2026, Genstar);
+  Cityblock Health (USD 406m sum of three rounds on its press page, last May 2021; >USD 1bn valuation 2020);
+  Shockwave Medical (J&J acquisition USD 13.1bn - UNVERIFIED: price seen only in search results, trade pages 403);
+  LogiNext (company page says "over USD 100 million" funding; Inc42 says USD 50M - conflict, conf low).
+- B: Blue Earth Therapeutics (GBP 59m equity + Bracco backing; Bracco IN MASTER, kept and marked); Guardz (USD 84M sum of rounds);
+  Ferro Döküm (TRY 4.70bn, ISO 500); Evidi (NOK 987m, brreg open data, +25% growth, back to profit); ZND (EUR 109.7m, 11.8% EBITDA margin);
+  Ideal Standard (EUR 600m V&B acquisition, conf low, revenue not found); SATA (EUR 110m on company site).
+- C: Lendmark (550+ branches, 500k customers); GymNation (52+ gyms, 4 countries; conf low); Encompass Digital Media (1,250 staff,
+  facilities in 4 countries); Nayak (1,500+ staff, 60+ European stations); Englefield Oil / Duchess (119 stores, 1,500+ staff);
+  Axles India (3 plants, 400k capacity, named OEM customers; conf low); STS Aviation Group (5 countries, USAF KC-46 CASPER prime award);
+  Accely (2,000+ staff, offices in 11 countries).
+Subsidiaries kept and marked: Shockwave (J&J), Blue Earth Therapeutics (Bracco, on master), Ideal Standard (Villeroy & Boch, listed),
+Cerity (owner Genstar delivered b03), STS (investor H.I.G. delivered b03); Cuauhtémoc Moctezuma Retail in WATCH (Heineken = F1 partner).
+
+DUPS (18): in master/delivered 5 (above); listed 4 (Cascades TSX, AGP Limited PSX, Bank Syariah Indonesia IDX:BRIS, Alumetal -> Hydro);
+not a separate company 7 (Epsilon Maritime Odessa branch, Saint-Gobain Isover Ibérica, Food Network (WBD/Skydance channel), Aplazame
+(brand of WiZink Bank - WiZink is NEW on check.py, a lead for a later run), Airtel Bangladesh (Axiata), EZVIZ UK & Ireland, BBPC Ecuador
+(royalty holding vehicle, 4 staff)); Russian 1 (Eldorado); not a commercial prospect 1 (Vanderbilt Health, non-profit academic system,
+though it sponsors NHL jerseys).
+
+Lead corrections: Vigo (Turkey) - the Great Hill Partners page is a different Vigo (US money transfer, sold to First Data);
+FORTÉ - lead website fortedigital.com is Forte, a European consultancy, not the Kansas AV integrator; Ceratech Japan - ceratech.co.jp is
+NTK Ceratec (Niterra); Hilaire Van der Haeghe - vdh.be is Vander Haeghen & C° (insurance). Meisheng ranking figure is RMB 850m
+(85,000 x 10k), not 8.5bn. Ambio Holdings now part of CordenPharma.
+
+No page (WATCH with lead figure marked unverified or no figure): Welling (welling.com.cn 503 twice), Spotcap (spotcap.com ENOTFOUND -
+may have ceased), Matrix Energy (ENOTFOUND), Emulsion Flow Technologies (ENOTFOUND), Bluebell Cars (503; GT PDF 404), Sawani (redirects to
+milafglobal.sa, 404), CS-Online (503), Amplegest (site renders no text), Zhejiang Meisheng (one search found nothing), Hilaire Van der
+Haeghe (trendstop 403 - refused), Ceratech Japan, Foshan Haicheng, Enoé (site not found), FloSports (site renders no text).
+Refused (403, not worked around): trendstop.levif.be, idealstandard.com, villeroyboch-group.com, njbiz.com, cardiovascularbusiness.com,
+dicardiology.com, massdevice.com. Rate-limited safety check once: ceritypartners.com (later opened), trendstop, vdh.be.
+Hosts not resolving (may be the session's network allowlist): www.spotcap.com, matrixenergy.com.ng, www.emulsionflow.tech.
+
+Signals: news pages read for Continentale, Shockwave, Lendmark, Cityblock, Guardz, Cerity (press), LGI, Evidi, ZND, SATA, STS, Axles
+India, Avanti, Arıkan, EFI. Not found / not loading: Nayak (feed did not load), Encompass (news 404), GymNation, Englefield, Ferro
+Döküm (no news section), Ideal Standard (403), Accely, LogiNext, Blue Earth.
+Weak points: Shockwave price unverified; LogiNext funding conflict; GymNation and Axles India Route C conf low; Ideal Standard revenue
+missing; Avanti West Coast (WATCH) passes to DfT Operator on 7 Mar 2027.
+Open data used: Evidi figures from data.brreg.no (Norwegian register's open-data accounts, kept per the 30 Nov note); Autonal figure from
+datos.gov.co open data (lead; not re-read, in WATCH).
