@@ -1,0 +1,31 @@
+h211_queue (queue mode), 30 Nov 2026. INPUT in_h211.jsonl: 80 lines, all handled.
+Result: MAIN 20 (Route A 6, B 5, C 9), WATCH 49, DUPS 11. WebSearch used: 3 of 6.
+
+MAIN: Sarnova (A, revenue USD 1,154m FY2025, Investor AB report), Asahi Breweries (A, JPY 741.9bn; sponsors Super Formula 2026),
+ACE Rent a Car (A, USD 187m trade-press estimate, low conf), Ammerländer (A, EUR 1,679m 2022, dated), Endovascular Engineering
+(A, Series B 42m + Series C 80m = USD 122m, last round Apr 2026), FirstCape (A, NZD 43bn FUA+FUM combined), Connected Kerb (B, GBP 65m
+equity + National Wealth Fund backing), Vision RT (B, GBP 97.2m, profitable), TipRanks (B, USD 77m round 2021 + Prytek parent; weak),
+Linjebygg (B, NOK 1,303m, profitable; parent Altrad already delivered), Apco Infratech (C, low), Carmel Winery (C, low), Colt DCS (C),
+Sportisimo (C), AmeriHome (C), Aubert (C), Costa Farms (C), Nisshin Fire & Marine (C), CemAir (C), Bob Evans Restaurants (C).
+
+DUPS (11): listed - Banca Intesa Beograd (BELEX, per Wikipedia), Canadian Solar (Nasdaq), HaadThip (SET: HTC), Karbon-X (OTCQB: KARX;
+OTC question open), Brimag Digital Age (TASE), China Tian Lun Gas (HKEX), Obiz (share page on its own site, exchange not shown: confirm);
+not separate - Bennett Transportation & Logistics (Bennett Family of Companies, delivered b03), Affligem (Heineken brand, F1 partner);
+merged/defunct - Acsendo (redirects to Crehana), 110sport (domain for sale).
+
+Route B band but no stated supporting strength (left in WATCH, not loosened): TechTrans International (USD 82.4m), SANMINDEC
+(USD 133m), Vatan Plastik (USD 134m), Big Mais (USD 105m), Shaanxi Sanyi Youyan (USD 134m), RENEE (USD 78m tracker estimate).
+Unverified-only figures (Clay bracket / Failory / Dealroom): Fran Connect, MAXI BAZAR, EdSights, YUANBAO TECH; TipRanks' Dealroom total not used.
+
+No page (WATCH, lead figure if any marked unverified): Lotarija na Makedonija (site 503), Avendus (site rejected), Firstpost (WebFetch
+refused), Community Veterinary Partners (DNS fail / 503), 406 Energy Holdings (Carlyle profile empty), Pollock Orora (503),
+JEOL Resonance (503/404), AASC (SEC file too large), Seaconnect (alphaliner rate-limited), Amazon Papyrus (domain for sale), Mindshare (522).
+Sites refused or failed (not worked around): bancaintesa.rs 403, sportisimo.cz 403, investors.canadiansolar.com 403, siliconcanals 403,
+avendus.com rejected, firstpost.com refused; www.anciraauto.com, www.colt-dcs.com, www.cvpvets.com did not resolve; safety-check rate
+limits on alecoq.ee, sanmiguelindustrias.com, alphaliner.axsmarine.com. icra.in/crisil.com not used (quarantined sources).
+
+Checks: check.py run on each name with and without website, without suffix, English/alt forms and parents. Parents on the master or
+delivered (kept and marked): Altrad (Linjebygg), Pentland Group (Berghaus), China Resources (Pacific Coffee). AUREA Technology is not
+Aurea Group (delivered). Signals_checked yes for 13 MAIN/WATCH records with a news page read.
+Gaps: revenue for Colt DCS, Sportisimo, Aubert, Costa Farms, Bob Evans, CemAir (Route C only); owners for Vision RT, Aubert, CemAir,
+Bob Evans; Asahi category conflict (Heineken; sister Peroni).
