@@ -1,0 +1,43 @@
+h186_queue - queue researcher, 30 Nov 2026. INPUT in_h186.jsonl: 80 lines, all handled.
+Every name was run through check.py with and without its website, plus variants (no legal suffix, English/short forms, parents).
+
+RESEARCHED
+MAIN (30): Lark Health (A funding), Aermont (A AUM/commitments), Ideagen (C), Genedata (C), CitiusTech (C), A Place for Mom (A valuation),
+ Blaze Credit Union (C), Berjaya Sompo Insurance (C), Acme Brick (C), Pfleiderer (C), American Seafoods (C), 1-800-Pack-Rat (C),
+ Xeneta (B funding), Money Design (THEO) (A AUM, JPY 800bn), Czarnowski Collective (C), Affinit (B revenue), 20-20 Companies (C),
+ Groupe Routin (B revenue), Acme Formulation (C), Maysan Mando (B revenue), Savory Solutions (A revenue EUR 470M), Mibau Stema (C),
+ Rhythm Automotive Group (A revenue JPY 48.9bn), Bellwether (A AUM USD 80bn), '47 (C; parent New Era is an F1 partner), Banque Cantonale
+ de Fribourg (A state backing), Dockweiler (C), ProXES (C), Apex International Energy (C), Pluang (A funding, rounds added to USD 113M).
+WATCH (37): Foody, Absolute Yachts, Jacobson Group (Gola), Ghirardelli, Apivita, ADQ Aviation and Aerospace Services, Elevate, padoa,
+ Carbon6, Cytospire, Headout, NEXI Korea, AccuMedical, ABAX, Advyteam, Newleos, Citryll, OCN, Form Health, GB Racing, Grafise Holdings,
+ Mahindra First Choice Wheels, Omnea, Bolt Ventures, Ecology Auto Parts, 24S, Yanming Biology, Casa Alvorada, Sichuan Xinghaofeng Food,
+ 's Fachl, Mutiny, Introhive, Enhans, Breye, Sax LLP, ZeBrands, CEAEXPORT.
+LEFT OUT (DUPS 13): listed - SABESP, Geregu Power, Brill Shoe Industries; not a separate company - A.J. Canfield (defunct, KDP brand),
+ Lily's (Hershey brand), 14th Floor Records (Warner label), Astra Daihatsu Motor (Daihatsu, IN MASTER), City Electric Supply (City
+ Electrical Factors group, IN MASTER), ETN Turistar (Grupo IAMSA, delivered); merged away - Eversholt Rail (into Beacon Rail, delivered),
+ Clarity AI (into Glass Lewis); closed - Air Antilles (liquidated Apr 2026); not a commercial prospect - Translation Bureau (Canadian govt).
+
+FLAGS FOR THE BUILD
+- Banque Cantonale de Fribourg: check.py has a bare "BCF" IN MASTER (All New Brands); bcf.ch and the full names are NEW. Decide whether
+  the master's BCF is this bank (it may be the Australian retailer BCF).
+- Blaze Credit Union: check.py has "Blaze" delivered in b02 under that short name; confirm it is a different company.
+- '47: kept per brief (parent New Era Cap is a current F1 partner, Red Bull Racing); category_conflict "established".
+- Input row "Elevate" carried a description of Elevate Credit (RISE/Elastic), but its Felicis source is the Elevate brain-training app;
+  researched as the app.
+- Acme Brick: lead says "~USD 600M acquisition"; no page opened confirms a sale; kept as Berkshire Hathaway subsidiary.
+- Apex International Energy: sale to a subsidiary of listed United Energy Group agreed Feb 2025; completion not confirmed.
+- Affinit's KRW 110bn 2025 financing is described as loan-type: not counted as equity.
+- Mibau Stema, CEAEXPORT: registry/regulator figures are the leads' (brreg data page, supercias xlsx), not reopened here.
+
+LEADS FOR A LATER RUN (not researched; check.py NEW): Glass Lewis (merged with Clarity AI, Sep 2026; 900+ staff, 20 offices).
+
+NOT RESEARCHED / NO PAGE (written to WATCH with lead's figure marked unverified): Apivita (apivita.com and puig.com 403), ADQ Aviation and
+ Aerospace Services (adq.ae has no mention; portfolio 404), AccuMedical (503), Mahindra First Choice Wheels (403), 24S (403),
+ ZeBrands (zebrands.mx did not resolve), CEAEXPORT (503).
+
+SITES THAT REFUSED (403, treated as final): foody.com.cy, cityelectricsupply.com, golausa.com (gola.co.uk redirect), apivita.com, puig.com,
+ abax.com, mahindrafirstchoice.com, 24s.com, linkedin.com. Hosts that did not resolve in this session: canfieldsbeverages.com,
+ zebrands.mx, nexikorea.com, groupe-routin.com, geregupower.com, maysanmando.com.tr, casaalvorada.com.br, ecologyautoparts.com.
+ he.wikipedia.org safety check was rate-limited (not retried). tech.eu deal page not opened (session rule: treated as refused).
+
+WebSearch used: 5 of 6 (Lark funding, Brill listing, Rhythm Automotive, Pluang rounds, Apex production).

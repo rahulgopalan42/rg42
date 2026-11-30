@@ -1,0 +1,22 @@
+h189_queue (queue mode), 30 Nov 2026. INPUT in_h189.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, plus name variants (no suffix, English/trading names, parents).
+
+RESULT: MAIN 21 | WATCH 47 | DUPS 12 | not researched 0 (every input line has a record or a DUPS line).
+
+MAIN (route): Bontaz (A revenue EUR 272m), ECGC (A state backing), Gersim Impex (B revenue ~USD 101m + profit; lead's EUR 135m did not match the 2024 filing), Kajabi (A equity USD 550m 2021 / valuation USD 2bn), Continentale Versicherungsverbund (A premiums ~EUR 4.1bn), Omran Group (C), PCI Pharma Services (C: 8,000 staff, 38 GMP sites), Aargauische Kantonalbank (A profit CHF 197m, state-owned), Global HITSS (C: 14,000 staff, 8 countries; division of listed America Movil), HEI Hotels & Resorts (C), Diamond Communications (C, owner unverified), Chaayos (B: equity >USD 90m + growth/EBITDA), Grupo Ramos (A ~USD 1bn sales), Crescent Electric Supply (C; revenue figure is 2012), Mayr-Melnhof Holz (C: 1,695 staff, 4 countries), Ayana Renewable Power (A transaction EV USD 2.3bn), Avant (A valuation 2015, old), New Otani (A revenue JPY 52.2bn; listing to confirm: profile shows no market or code), Daekwang Group (A group sales KRW 1.8tn, lines unknown), Seval Kablo (B exports USD 145m +28%), 99 (C).
+
+DUPS: Korea East-West Power, Cooke Aquaculture (= Cooke Inc.), Acqua Minerale San Benedetto (already delivered); Eurofins, GMM Grammy, Nakilat, Al-Ghazi Tractors, ENGIE, BinDawood (listed); Arquus (= John Cockerill Defense, delivered); Smurfit Westrock Navarra, Baxalta Colombia (national entities/plants of listed groups).
+
+WATCH reasons: Route B band with no stated support (VK Tranzits, Monami, Ro-Gruppen, Gansu Runzekang, Trim-Rite, Transpes, Sanrei Foods, Carvajal Empaques, Ethan Global, Nippon Menard, Imaweb France, VSI, BBX Sweet, Tianyuan, South Oil (loss-making), Kumas Manyezit); no figure or one indicator only (Giga Computing, Gmobile, China Media Capital, Dewesoft, Black Semiconductor (equity mostly IPCEI grant), Vispring, Holt Cat (database estimates only), Casino di Sanremo, Bernardaud, Allen Berg, Airtech, Grupo Vips, AB Sport, AiM Tech, Ad Astra, Apatura, Lionsgate Play, ATP Electronics, Aetos, Liquid I.V., Bottlers Barbados, BNK Capital, HungerStation, Globus Bank, Crown Beverages).
+Likely to qualify with one more page: Holt Cat, BNK Capital, HungerStation, Dewesoft, Global-scale VSI (700 staff, 50 countries but revenue in B band), Grupo Vips.
+
+NO PAGE (written to WATCH with lead figure unverified): Abwaab (abwaab.com 403), Assmang (assmang.co.za 403), Kroon-Oil (kroon-oil.com 403), Adani New Industries (adani.com page 404, ANIL not named), Glusco (glusco.com.ua does not resolve), Combiphar (site serves title only), Crown Beverages (crownbevs.co.ug does not resolve).
+
+SITES REFUSED (403, treated as final): gruporamos.com, deliveryhero.com, unilever.com, eurofins.com/investors, crescentelectric.com, naw.org, grupovips.com, casinosanremo.it, kroon-oil.com, assmang.co.za, abwaab.com, aetos about page 404 only. Rate-limited: 99app.com (429).
+UNREACHABLE from this session (no connection / DNS): seval.com.tr, kumas.com.tr, daekwang.co.kr, bnkcapital.co.kr, glusco.com.ua, crownbevs.co.ug, sj.com.sg, news.kajabi.com. Repeated 503: bindawood.com, arquus-defense.com, apatura.co.uk, bnkcapital.co.kr.
+Ayana's own site is a script-only page; its JS bundle was not read (data-feed rule).
+Two PDFs (ISO 500 2025, TIM 1000 2025) were downloaded to the scratchpad with default curl, grepped for one row each and deleted.
+
+WebSearch used: 6 of 6 (Holt Cat; Chaayos; Crescent Electric; Grupo Ramos; Ayana; BinDawood/New Otani listing). Facts were taken only from pages then opened, except where a record says "database estimate".
+Currency: RON (Gersim) and KZT (South Oil) are not in the fixed rate table; USD values there are approximate (RON ~4.97/EUR) or the lead's.
+Signals: news pages read where they opened; 'signals_checked' = "no" where no news page could be opened.
