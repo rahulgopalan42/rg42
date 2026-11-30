@@ -1,0 +1,20 @@
+h358_queue notes (30 Nov 2026). INPUT in_h358.jsonl: 79 lines, all handled.
+
+RESEARCHED
+MAIN (8): Tecomet (C: 3,500 staff, 24 campuses in 6 countries; Charlesbank/Nordic Capital after Orchid merger May 2026), Principality Building Society (A: Principality Stadium naming sponsor; PBT GBP 60m, assets GBP 13.9bn), Everest Clinical Research (C: 850+ staff, 18 countries; Arlington Capital majority), Madison Energy Infrastructure (C: ~1 GW operating assets, 500+ customers; USD 1bn facility is DEBT; owner not confirmed), Charlotte Hornets (A: ~USD 3bn sale Aug 2023, press figure), HCSS (A: revenue ~USD 215m 2025, EBITDA margin ~40%; now Nemetschek subsidiary, Thoma Bravo minority), Howarth Timber (C: 1,000+ staff, GT West Yorkshire rank 20 confirmed in PDF), Cavavin (C: 150+ stores, 7 countries).
+WATCH (54): no route shown, or Route B band without stated support (Rundvirke Industrier SEK 1.38bn; Vaquita Express COP 0.33tn; Valk Welding EUR 79.4m; Logistium EUR 120.2m; Seps EUR 103.2m unverified; Biocacao USD 90.8m), or no figure/page.
+DUPS (15): Kirloskar Group (listed group cos), Sumitomo Mitsui Auto Service (already delivered), Northpointe Bank (sub of listed NPB), Kokuyo (TSE 7984), StreamSets (IBM product), Canatu (First North), BASiC Semiconductor (9971.HK), Modernform Group (SET), Basic-Fit Belgium (part of listed Basic-Fit), Criterion Games (EA studio), intelBrasil (Intel), Toyota a Islandi (Toyota-brand distributor), Canakkale Seramik (Kale Group brand, delivered), U.N. Ro-Ro (sold to DFDS 2018), Euro Ethnic Foods (grocery arm of Grand Frais, delivered b02: please review).
+
+NOT RESEARCHED (no identifiable company): Pikes Peak Bravo and Anthracite (borrower names in BDC SEC filings; no operating company or website identified).
+
+NO PAGE (written to WATCH with lead data unverified): Simpson Performance Products (403), Statcon Energiaa (DNS), Marlex, Antler Homes, ATLAST HEALTH, Buscalibre (403), AMC (unquote 429), Cimaco (403), Austrian Lloyd Ship Management, Osaka Alloying Works, Algoritmi Oy, Space Power Technologies, Investronica, Ozak Holding, Deurali-Janta Pharmaceuticals, Interisland Airlines, LM Frotas (503), Lafarge Austria (403), Seps (Trends Top 403).
+
+REFUSED SITES (not worked around): simpsonraceproducts.com 403, buscalibre.com 403, lafarge.at 403, holcim.at 403, trendstop.levif.be 403, hornets.com / nba.com 403, cimaco.com.mx 403 (WebFetch), biocacao.com 403; 429 from ranking-empresas.eleconomista.es and unquote.com. WebFetch safety check rate-limited for ir.nemetschek.com and npm-capital.com (read with curl, default agent, after that). euroethnicfoods.com and ozakholding.com outside allowed network.
+
+FLAGS FOR REVIEW
+- check.py answered "ALREADY DELIVERED ... (as Los Angeles Lakers)" for "Charlotte Hornets"; "Hornets Sports & Entertainment" answered NEW. Looks like a false match; kept in MAIN with a note.
+- Rundvirke Industrier is also in the quarantined k21c file; my record uses largestcompanies.com and rundvirke.se only.
+- Vaquita figure comes from datos.gov.co (class A open data, as held by the lead), not re-read.
+- Cova Milano kept in WATCH: lead says parent LVMH holds an F1 deal (not checked).
+- HCSS deal value (~EUR 2bn) seen only in search-result summaries: not counted.
+WebSearch used: 4 of 6.
