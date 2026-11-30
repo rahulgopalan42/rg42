@@ -1,0 +1,36 @@
+h389_queue (queue researcher, 30 Nov 2026). INPUT in_h389.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 14, WATCH 49, DUPS 17 (14 + 49 + 17 = 80).
+MAIN: NAGICO Insurances (A, GWP over USD 150m), CreatorIQ (B, "over $80m" total capital, equity share unverified), StashAway (B, USD 86.5m),
+Nicolas / Maison Nicolas (A, EUR 221m 2024 per Xerfi; parent Castel Group IN MASTER, kept and marked), OMNIA Partners (C), Prijsvrij
+(A, EUR 1bn 2024 group revenue; Feyenoord sponsor; new sports-travel manager), Mercell (C, owner unconfirmed), Pneus Levorin (C, possible
+Michelin link), Quiport (C, JV of ASUR / Odinsa / HAS-DC), Veonet (input "Veonet Lense"; C), Avanta (C), Connected Health (C), EMPACOR (B),
+VERIS S.A. (B).
+DUPS: listed - Takeda Machinery (TSE 6150), Palfinger, Matahari (LPPF), Resorts World Bhd (= Genting Malaysia), Enbridge, Strattec Mexico;
+IN MASTER - Polarium Energy Solutions (= Polarium); not separate - Dos Equis (Heineken brand; Heineken is an F1 partner), Saint-Gobain
+Weber Cemarksa, GFH Capital, DORC (now ZEISS), c-LEcta (Kerry), Playa Hotels & Resorts México; closed / merged - Grupo BIG (to Carrefour
+Brasil 2022), Xerotech (liquidation Feb 2025), Trojan Yachts (closed 1992); not a commercial prospect - Stealth BioTech Startup.
+
+Check.py: every name run with and without website, without legal suffix and in English form. Parents on the master: GoTo Foods (Carvel),
+Castel Group (Nicolas). "Weber" IN MASTER is a different brand; Saint-Gobain Weber Cemarksa left out as a national entity anyway.
+
+NO PAGE (WATCH with lead's figure marked unverified): KFF Holding (kff.lv does not resolve), Marquee Group (Grant Thornton PDF over size
+limit), Crafty Crab (domain redirects elsewhere; restaurantbusinessonline refused), Brčko-Gas (list page 404), ALBORAUTOS (site 404),
+Fore Uluslararası (fore.com.tr DNS failure), Australia By Saint (business not identified), Uzmetkombinat (uzmetkombinat.uz / uzbeksteel.uz
+did not open), imobile-3GX, Sermes CRO (403), LIST (503), Beam for Fusion (403), Insempra (503), Hokuo Service, Forty First Parameter,
+Flying Dragon Airlines (domain does not resolve).
+
+REFUSED (403, final, not worked around): restaurantbusinessonline.com, trendstop.levif.be, stb.ua, linkedin.com, sermescro.com,
+beamforfusion.com, playaresorts.com.
+Hosts that did not resolve in this session: www.takeda-machinery.co.jp, www.kff.lv, www.uzmetkombinat.uz, www.flydragonair.com,
+www.fortyfirstparameter.com, www.veonet.eu (veonet.com used instead), www.fore.com.tr.
+
+Lead sources to note for the feed audit: AutoXpress came from act.is's WordPress portfolio feed (class B); I used only the company's
+own page and kept it in WATCH. Connected Health came from bgf.co.uk's site map; I used BGF's portfolio page and the company site.
+ALBORAUTOS / KFF / Australia By Saint figures come from official open-data services (class A); not re-opened.
+
+WebSearch used 4 of 6 (Shanghai Shanghu owner - not found; CreatorIQ funding; Nicolas revenue; Xerotech status). Figures used only
+from pages then opened (search summaries not used as sources).
+
+Gaps: CreatorIQ equity vs debt split; owners of Mercell, Veonet, EMPACOR, VERIS, Levorin; revenue for OMNIA, Avanta, Veonet,
+Quiport; Sikich size and owner (no page stated them); Unity Trust Bank owner / listing status.
