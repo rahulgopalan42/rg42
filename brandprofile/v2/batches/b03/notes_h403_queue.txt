@@ -1,0 +1,34 @@
+h403_queue (queue researcher), 30 Nov 2026. INPUT in_h403.jsonl: 80 lines, all handled.
+check.py run on every name, with website where given, plus variants without legal suffix / English or trading forms
+(e.g. HS1 Ltd, London St Pancras Highspeed, The Brock Group, Walkers Global, Resonac, Allpark, PERI, Olympic Brewery, Banco Azteca).
+
+RESEARCHED
+MAIN (8): The Brock Group (A revenue ~USD 1.3bn, company page 2024), High Speed 1 / London St. Pancras Highspeed (A transaction value,
+GBP 3bn EV 2017 - old), Johnstons of Elgin (B revenue GBP 94.2m 2024 + return to profit), Family Express (A revenue USD 250m, Wikipedia only:
+unverified), Castolin Eutectic (C: 1,600 staff; 6 plants, 40+ offices), Walkers law firm (C: 10 jurisdictions; Offshore Firm of the Year 2025;
+Vitruvian stake in WPS Jan 2026), SABSEG (C: 6 countries, 52 offices, 615k clients, 430 staff), Rick Case Automotive Group (C: No.1 Honda and
+VW volume location 2025; dealer network; F&I revenue USD 108.9m read only in a search snippet -> kind estimated, unverified).
+WATCH (52): no route shown on pages opened. With a page but no qualifying figure: Plessey, Fabian Oil (employee-owned), Sabiha Gokcen/ISG
+(48.4m passengers; one indicator only), Seguros Azteca (parent Banco Azteca is on the master: marked), John Lobb (Hermes), Accurx (USD 38m 2021
+round; total not found), Agrint, Circuit & Chisel (products shut down), PlayMetrics, Slurrp Farm, Concil, Azulev, DreamForTek, Yamahachi Dental,
+Vietnam Exchange (state body? decide), Red Ribbon (500+ branches; Jollibee, listed parent; second indicator missing), ENCHAPES DECORATIVOS
+(USD 78m, 748 staff; no Route B support found), Kekava ABT (EUR 70.8m 2022, profit EUR 5.2m, but 0 staff: likely project vehicle), Dansk
+Traeemballage (DKK 848m is a directory row; 29 branches), Dowell Windows (AUD 182m = USD 120m; Chaberol-owned; no support), Sky Angkor,
+PairSoft, PS&Marketing, Eredivisie Media & Marketing.
+LEFT OUT (DUPS 20): listed: HUTCHMED, Hamilton Lane, Sabre, Showa Denko (now Resonac), Powerchip, Kazakhtelecom, Novaland, GSK Pakistan, Estapar
+(B3 ALPK3); in administration: Poundland (25 Nov 2026); already delivered: Riedel Glas; not a separate company: Mythos (Carlsberg brand), Recko
+(joined Stripe), FedEx Colombia branch, Pierre et Vacances Espana, Bank of Africa Kenya, Peri Sakarya (PERI), Abarrotes Economicos (Walmart Chile);
+not a commercial prospect: 15484880 Canada Inc. (holding vehicles), Baltiska Handels (investment holding).
+
+NO PAGE (written to WATCH with the lead's fields, unverified): Katel, S-Dental Group (host did not resolve), Oriental Hotel Kobe (403),
+AB Initio Biopharmatherapeutics, Ekt, Eigen, Biotube, Institute of Global Citizenship, Atex, Fortwell, De Neuville, Aikeyiliaoqixie, Bicol Isarog,
+ASC Communications, Equalis Capital France, Empresa Propia, English 1 (both Clay rows from LinkedIn; likely mismatches), Chipshol, Newton Group
+(newton.co.uk is BNY Newton, a different firm; GT Oxfordshire rank 13 could be Newton Europe: not verified), Centregreat Trade, Guangdong Yucheng
+(403), Rml Automotive (rmlautomotive.com is an unrelated blog), Cineland (429), Lorelay Transport Charter (trendstop 403), Onestock (403),
+AZA Finance (403), Knoetic (redirects to cpohq.com, 404), Eleven Film.
+
+REFUSED SITES (not worked around): autonews.com (403), ri.estapar.com.br (403), onestock-retail.com, azafinance.com, walkersglobal.com (curl 403;
+WebFetch opened one news page), orientalhotel.jp, trendstop.levif.be, globallegalpost.com, cineland (429), yuchenggroup.com.
+Wikipedia answered 429 to some requests. WebFetch domain safety check was rate-limited for sabihagokcen.aero and segurosazteca.com.mx.
+WebSearch used: 6 of 6 (Rick Case, Brock, Johnstons, Estapar listing, Walkers, HUTCHMED listing).
+News pages read (signals_checked yes) for Brock, HS1, Johnstons, Family Express, Walkers, SABSEG, Rick Case; Castolin news page 404 (no).

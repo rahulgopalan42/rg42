@@ -1,0 +1,52 @@
+NOTES h393_queue (queue researcher, 30 Nov 2026). INPUT in_h393.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 19, WATCH 41, DUPS 20 (19+41+20 = 80). All lines parse as JSON; no company appears twice.
+check.py run on every name with and without website, without legal suffix and under trading/group names.
+
+MAIN (route): Volksbank Wien (C), Toppan Merrill (C), Dwango (A revenue JPY 49.0bn), UDC Finance (B transaction NZD 762m + 2018 profit),
+Mornflake (C, weak), Richmond Hotels / RNT Hotels (C), K Raheja Corp [input 'Raheja Group'] (C), Delfin Ultracongelados (B),
+CI Metales La Union (B), Constructora Solanillas (B, low edge), Puertomar (C), Inter Venezuela (C, low), Muse Group (C),
+Safex Chemicals (A revenue INR 1,585 cr; IPO pending, not listed as of 27 Oct 2026), Checkers Drive-In (C), Hyundai LNG Shipping
+(A transaction KRW 3.8trn EV incl. debt; sale to Sinar Mas pending), Ecofi Investissements (A AUM EUR 11.8bn), Ampace [input
+'Xiamen Xinnengan Technology'] (C, weak, owners unconfirmed), Q36.5 (A sponsorship, low confidence: ProTeam title sponsor, value unknown).
+
+LEFT OUT (DUPS):
+- listed: Peabody Energy (NYSE BTU), ERG (BIT), Panjit (TWSE 2481), Comvex (BVB AeRO CMVX).
+- master / delivered / F1: Golden Gate Capital (ALREADY DELIVERED b03; was briefly written to MAIN, removed), Thomas Food International
+  (= Thomas Foods International, IN MASTER; input lacked the 's'), Xiamen Haichenchuneng = HiTHIUM (IN MASTER as Hithium Energy Storage),
+  Ticketmaster India (Ticketmaster on master; regional entity), Pirelli Lastikleri (Pirelli F1 partner; national entity).
+- not a separate company: Vistra Operations, Toho International (US arm of Toho), Hotel Café Royal (single hotel), Avent (Philips Avent),
+  Maintenance Connection (Accruent product), Duyvis (PepsiCo production B.V.).
+- other: Azito (single-project power plant), Wacanda Marine (closed 1988), Gallop (acquired), TIENDA DE ROPA DAMA Y CABALLERO (not an
+  identifiable company), Rubber Authority of Thailand (state body, not a commercial prospect).
+
+NO PAGE (WATCH with lead only): 4M Analytics (site did not resolve; Viola list did not show it), Arrow Labs (site did not resolve;
+Global Ventures list did not load), Colegium (site 403 = refused, not retried). Alex Andersen Ølund: only the ranking page opened (own
+sites 503).
+
+REFUSED / NOT OPENED (403 final): checkersandrallys.com, restaurantbusinessonline.com, fastcompany.com, businessobserverfl.com,
+superiorpak.com.au (incl. about page), cavalier.be, colegium.com, linkedin.com, apgroup.com. 503: safexchemicals.com, raot.co.th, oelund.dk,
+olund.dk, excelsiorgama.com, cryotera.com, atl-rakennushuolto.fi, dkmedtech.com, q36-5procycling.com, comvex.ro, krahejacorp.com (raheja.com).
+Did not resolve: ticketmaster.in, metaleslaunion.com, hlng.co.kr, prestonautogroup.com, 4m-analytics.com, arrowlabs.ai, wacanda.com, weiye.com.
+IBISWorld returned 405. No user-agent changes, no feeds or caches used.
+
+DISCOVERY-ROUTE FLAGS for the orchestrator (feed audit): Azito's lead came from an Actis 'WordPress portfolio feed' (act.is) - class B
+per the feed audit; it went to DUPS anyway (single-project vehicle). 15below's lead came from an LDC case-study site map
+(ldc.co.uk/case-study-sitemap.xml); it went to WATCH. Neither row was used for a figure.
+Figures from official open data (class A) used: datos.gov.co Supersociedades (CI Metales La Union, Constructora Solanillas, fetched with
+curl default agent), data.gov.lv (Metalekspo, lead only), ATO via data.gov.au (Superior Pak, lead only), Supercias Ecuador (Puertomar, lead only).
+
+WEBSEARCH: 6 of 6 used (Harrington, Safex x2, Checkers, Hyundai LNG, Superior Pak). Facts were taken only from pages then opened; search
+summaries not used as facts except where noted as 'not page-read' in exception_note/distress (Checkers owner change, Superior Pak owners,
+Safex ChrysCapital USD 50m).
+
+GAPS / FOLLOW-UP:
+- Checkers current owner (lenders after Oak Hill?) and system sales.
+- Hyundai LNG Shipping: closing of Sinar Mas sale; once closed the ultimate parent is Sinar Mas (Indonesia).
+- Ampace shareholders (ATL / CATL?) and revenue; if majority owned by a listed group, record parent.
+- Muse Group: controlling owner not stated; confirm no Russian control (exclusion rule) before outreach.
+- K Raheja Corp: unlisted promoter group of three listed entities (Mindspace REIT, Chalet Hotels, Shoppers Stop); 13,000 staff is group-wide.
+- Toppan Merrill revenue; Richmond Hotels revenue; Mornflake turnover (Agri Food Holdings accounts); Calder Group turnover.
+- Volksbank Wien: confirm no share class trades (site shows IR / ad-hoc / covered bonds pages).
+- Preston Auto Group (Pa): prestonmotor.com match to the lead is unconfirmed.
+- Prime100 appears to be part of Hill's / Colgate-Palmolive (consent text) - unconfirmed.

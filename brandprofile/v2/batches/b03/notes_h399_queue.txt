@@ -1,0 +1,37 @@
+NOTES h399_queue (queue mode, 30 Nov 2026). INPUT v2/batches/b03/in_h399.jsonl: 80 lines, all handled. WebSearch used: 3 of 6.
+
+RESEARCHED
+MAIN (9): Viriyah Insurance (A, GWP THB 42.9bn 2025), Yellow Brick Road (A, revenue AUD 312.4m FY26; delisted from ASX Nov 2023),
+Fubon Hyundai Life Insurance (A, protection premium KRW 623.4bn 2025 + KRW 700bn rights issue backed by Taiwanese shareholder; loss-making),
+HSO (C, 3,000 staff, 2,000+ clients), nShift (C, 20,000+ customers, 500+ staff in 8 countries), EFESO Consulting (C, 75+ countries, 1,500 projects/yr),
+Office Ally (C, 80,000+ healthcare organisations, 1.1B transactions/yr), Al Ahly Sabbour Developments (C; input name 'Sabbour'; 65 projects,
+Oman expansion; sales EGP 32.5bn 2024 read only in a search snippet, marked estimated), National Broadband Ireland (C, 564,000+ premises, 1,800 jobs).
+WATCH (58): Eurosemagro (filed 2024 turnover RON 77.7m, large losses; input EUR figure not supported), XING Mobility, Nova Estrela (BRL 421.6m, B band
+no support), Greenlight Capital (AUM USD 1.6bn 2020), iTSCOM (Tokyu subsidiary, 705 staff, no revenue), Transearch, James Purdey & Sons, Restonic,
+Ray Skillman, VanDyk Mortgage (loan volume only), Zodiac Nautic, Eidos Montreal, Unisoku, Autocares Torres, YUFO-IC and Zenith Epigenetics (Clay
+USD 1B+ brackets not credible), Recheis, RZ-Gruppen, Reca Norm (Wurth group; Wurth on master), Velilla, Magi Enterprises, AUTOLIDER Ecuador,
+Euro Live Technologies (B band, no support), Cavello, Darjeeling (Chantelle store chain; Chantelle already delivered), Zhoushan Changhong Shipbuilding
+(one indicator: R&D top-500), Feidachu, Assepro, Eminente (LVMH, F1 conflict), Plug Ins (Al-Futtaim, on master), iD Medical Group, H2 Analytics,
+Abselion, Biome, Aumet, and the 'no page' set below.
+
+LEFT OUT (DUPS, 13)
+already delivered / on master: Route Inn (Route Inn Japan), WS Audiology USA II (WS Audiology), Wellmark (Wellmark Blue Cross Blue Shield, b03),
+C.I. Busscar de Colombia (b03). listed: Tgs ASA (Oslo). not a separate company: Photonis (Exosens, Euronext Paris), Plato's Closet (Winmark brand),
+Zawya Arabic (LSEG). other: Enterprise Community Partners (non-profit), Moreas Motorway (single-project concession), Bernina Railway (a line, not a
+company), Artemis 2 (borrower vehicle), '632 49.453.800,60 %70,6' (mis-parsed PDF row, unidentifiable).
+
+NO PAGE (written to WATCH with lead marked unverified)
+Peranel (Access Denied), A Security, OnCusp, Carelane, Adaptive6 and Kaiber (Vercel security checkpoint = refused), Downjoy, Shringar Films,
+Quantified Energy, Comrad, Balaji EPZ, Chatbook, Brava, Avontuur.nu (522), MLS Innovation (domain for sale), Globe Janakantha, National Power
+Corporation (napocor.gov.ph 403), Seacon Square, Guangdong Xiongfeng, Estuary, Cine Center (WAF 403), Plug Ins (bot challenge), Ray Skillman
+(Cloudflare block), Velilla (parked), Magi Enterprises, AUTOLIDER, Euro Live, Chalvignac, Dice Digital Innovation Centre, Transearch.
+
+REFUSED SITES (not worked around): wellmark.com (403), rayskillman.com (Cloudflare), adaptive6.com and kaiber.ai (Vercel checkpoint),
+pluginsme.com (challenge), cinecenter.com.bo (WAF), peranel.com, napocor.gov.ph, wuerth.com (403). vandykmortgage.com: WebFetch safety check rate-limited.
+
+FLAGS FOR THE BUILD
+- Viriyah: 'Public Company Limited' since 2012; no page opened says whether shares trade on the SET. THB converted at 0.029 (not in fixed table).
+- Al Ahly Sabbour: sales figure from search snippet only (kind estimated); shareholders not read.
+- Office Ally, HSO, nShift, EFESO: PE owner from the lead only (Francisco Partners / Bain / Eurazeo), not confirmed on a page.
+- Fubon Hyundai Life: parent named only as a Taiwan-based largest shareholder in the article; Fubon Financial stake not read.
+- Yellow Brick Road total revenue may be gross commission before broker payouts.

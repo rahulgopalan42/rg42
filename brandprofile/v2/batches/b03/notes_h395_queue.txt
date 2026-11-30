@@ -1,0 +1,23 @@
+h395_queue NOTES (30 Nov 2026). Input: in_h395.jsonl, 80 lines, all handled (79 written: MAIN 11, WATCH 51, DUPS 17; ARL not researched).
+
+RESEARCHED
+MAIN (11): Metro AEBE / My market (A revenue EUR 1.67bn FY2025), Eiffel Investment Group (A AUM EUR 8bn incl. uncalled commitments), Morrisroe (A revenue GBP 190m FY Oct 2025), Preed Life (A revenue KRW 276.7bn 2024; sub of Woongjin, listed), Parts Town (A revenue USD 2.5bn 2024, Leonard Green), Naviga (C: ~500 staff, 1,400 customers in 42 countries), Aviva Resorts / Rio Quente (C: 10 hotels, 2,600 rooms, 33,000 club families, ATP Challenger host), Union Home Mortgage (C: 155+ branches, USD 7bn lending 2024), Tri Petch Isuzu Sales (C: 391 dealers, 83,535 vehicle sales 2025), Iver (A revenue SEK 3bn, 1,300 staff), AAI (A valuation >USD 1bn, press-reported, kind estimated).
+WATCH (51): Cyberday, de Novo Solutions, Aubamar Hotels, Towa Denki, Preiļu siers (B band, no support), Casino de Spa (B band, single venue), Edouard 7, Tian Yuan Law Firm, Patriot Memory, Prestone (sub of Recochem; no figure), Hurtwood, Trident Home Loans, Cap Vert, HCP Packaging, Nutrition & Santé, Ultrachip, VapeEZ, Multibygg Sydost, Monolith Construction, Car Planet, GAS HUB, Tan-alize, Access Equipment Group, Multidimensionales (loss-making), Yerevan Ararat Brandy Factory, Gonet & Cie, Reaseguradora Patria, VyStar, Watlow, Minutocorp, Double Kwik, Parry Agro, Asolvi, Fantu, D1 Training, Yungu (Gu'an) Technology, Benguela Railway, Gigi, 4ways, Eastbridge, Docosan, Artboard Studio, Cometa, 8th Ring, ICHIBOSHI, Sara Sae, Avexion Trinaps, Boostability, Beyond Honeycomb, Netgain, QANTM.
+
+LEFT OUT (DUPS, 17)
+Already delivered: Raiffeisen Schweiz (= Raiffeisen Switzerland, b02), Raisin Bank (Raisin, b03), EsclatOil (Bon Preu, b02).
+In master: EA Sports (Electronic Arts).
+Listed: Sansiri (SET), Ghandhara Isuzu (PSX GHNI), Pebblebrook (NYSE PEB), Guangdong Xinghui = 广东星徽精密制造 (SZ 300464), Caulis (TSE Growth).
+Not a separate company: Edelweiss beer (Heineken), Westpac NZ (Westpac), Edison Next Spain (Edison/EDF), Wellcraft (Beneteau), Cegelec Belgium (VINCI Energies).
+Other: Universidad Técnica de Manabí (not a commercial prospect: public university), Azura Power West Africa (single-project vehicle), Irancell (Iran sanctions; SDN list not checked).
+
+NOT RESEARCHED
+ARL: borrower name in a BDC schedule of investments (sec.gov bcsf filing); an acronym with no description, so it cannot be identified without opening a filing that is too large; no line written.
+
+NO PAGE (written to WATCH with the lead's figure only): Edouard 7 (edouard7.fr parked), VapeEZ (503), Multibygg Sydost (503 / DNS), Car Planet (404/503), GAS HUB (parked/blank), Tan-alize (503), Access Equipment Group (DNS/503), Multidimensionales (DNS), Yerevan Ararat Brandy Factory, Gonet & Cie (TLS failure via proxy), Reaseguradora Patria (empty/parked), VyStar, Watlow, Fantu, Benguela Railway (DNS), Cometa, 8th Ring, ICHIBOSHI (DNS), Nutrition & Santé, Hurtwood (parked), Beyond Honeycomb, QANTM.
+
+REFUSED SITES (not worked around): gil.com.pk 403; araratbrandy.com 403; beyondhoneycomb.com 403; optionfinance.fr 403; autosphere.ca 403; vystarcu.org bot challenge (perfdrive/ShieldSquare); watlow.com IIS 404.19 request filter to curl; visionox.com script challenge. newswire.ca and autosphere.ca hit the WebFetch safety-check rate limit.
+Many hosts answered 503 to WebFetch because their certificate could not be verified through the proxy (gonet.ch, qantm.com.au, tanalize.com.tr, multibygg.se, accessequipment.com.au, nutritionsante.com).
+WebSearch used: 6 of 6 (Metro AEBE listing, Eiffel AUM, Preed Life, Prestone/Recochem, Parts Town, AAI). Search-summary-only facts (Eiffel ownership by team + Impala; Prestone acquisition from KIK in June 2024) are noted as unverified in 'outstanding', not used as facts.
+
+Points for the build: Metro AEBE listing status not confirmed on a page (company pages show no IR; check.py NEW). AAI valuation is a press report (Calcalist; company did not comment) and has no company page. Tri Petch Isuzu trades under the listed Isuzu brand: decide whether the distributor counts as its own prospect. Yungu (Gu'an) may be a plant of a listed display maker (unverified): kept on WATCH as a lead only. Parry Agro's parent Murugappa Group is on the master (Left Out): kept and marked.
