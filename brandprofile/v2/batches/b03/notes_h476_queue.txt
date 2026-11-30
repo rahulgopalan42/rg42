@@ -1,0 +1,36 @@
+h476_queue - queue researcher, 30 Nov 2026. Input: in_h476.jsonl, 80 lines. All 80 handled.
+
+Researched: MAIN 4, WATCH 63, DUPS 13 (80).
+MAIN:
+- Pathstone (Pathstone Family Office), Route A AUM: USD 125B for Pathstone Family Office LLC (USD 185B+ with affiliates, 31 Dec 2025; includes advisory/administration assets), pathstone.com/about.
+- Alpine Bio (formerly Nobell Foods), Route A equity funding: USD 100M raised to date after a USD 75M Series B, 23 Jul 2021 (Latham & Watkins page). Old funding; the name change rests on the lead plus a search summary (both company domains did not resolve).
+- Synagro, Route C: 1,100+ employees, 17M+ tons/yr, 1,000+ customers, two 2025 acquisitions. Owner per its own news: Goldman Sachs West Street Infrastructure Partners III since Dec 2020; current owner not restated.
+- SkySpecs, Route C: offices in 7 countries, 165+ GW served, named utility testimonials; USD 20M round Mar 2025 (total equity not found).
+
+Left out (DUPS):
+- listed: Nawaloka Hospital (Nawaloka Hospitals PLC, CSE NHL.N0000); Kebni AB (publ, share section; exchange not named on page).
+- not a separate company / part of a group already handled: McBride Denmark (McBride plc factories); Ferrero Ardennes (Ferrero, delivered b01); Steggles Foods Mt Kuring-Gai (Baiada Poultry, delivered b02); Legacy Recordings (Sony Music label); Dohme Industries Romania (same name as the Jamaica row, written once).
+- closed / merged: Chemins de fer de Paris a Orleans et du Midi (into SNCF 1938); Ampool (acquired by HPE).
+- not a commercial prospect: Chemins de fer de Provence (regional public railway, Region PACA regie).
+- vehicles: Belwind (single-project offshore wind farm company); PAKNK Netherlands Treasury and Blackstone Donegal (borrower vehicles in BDC filings; operating company not identified).
+- check.py: Kargo Technologies is NOT the delivered "Kargo" (b02 Kargo is a US adtech firm); written to WATCH.
+
+WATCH notes worth a second look:
+- Independence Drilling (Colombia): COP 380bn revenue 2024 (USD 93M per lead) but net loss COP -55.1bn; own site refused (403).
+- Almendras Llopis: revenue about EUR 132M only inferred from neighbouring ranks on elEconomista (figure hidden) - kind "inferred", counts for nothing.
+- Kargo Technologies: 40,000-truck network, 200+ enterprise clients; equity total not found.
+- Karpatkey (kpk): "USD 8B+ deployed", not stated as AUM.
+- Personal Paraguay (Nucleo S.A.): 67.5% Telecom Argentina (listed) and trades under the parent's own brand "Personal": may fall under the same-brand subsidiary rule.
+- Primo Foods: business unit of JBS Australia; Left Bank Pictures: Sony Pictures Television (Sony Group listed); La Grande Epicerie and L'Epee 1839: LVMH maisons (parent holds the F1 deal).
+- Dohme Industries and Dongguan Chun Yip: Clay USD 500M-1B brackets contradicted by everything else (LinkedIn description "Hi"; 1 employee); likely bad Clay rows.
+
+No page (WATCH with lead data only, sources empty): Independence Drilling (site 403), Demilec (site 403), Dohme Industries, Dongguan Chun Yip, Blue Rubicon, Amperos, Academic Management Services, Coastal Aviation (503), LFPI REIM (503), swiss smile (503).
+
+Sites refused (final, not retried by any other route): unquote.com (429), lagrandeepicerie.com (403), trendstop.levif.be (403), independence.com.co (403), rgigroup.com (403), demilec.com (403), offshorewind.biz (429).
+WebFetch safety check rate-limited: faturab2b.com (twice; left, used Sawari's portfolio page instead). kargo.tech, cal-cargo.com and primo.com.au were rate-limited once and opened on the single later retry. No curl used at all.
+Did not resolve: leftbankpictures.com, belwind.eu, academicmanagementservices.com, dntox.com, amaroqtherapeutics.com, nobellfoods.com, alpine.bio, cp-provence.fr, chunyipkeypad.com, formafina.mx, almendrasllopis.com, dohmeindustries.com (mostly guessed domains).
+Many 503s (nawaloka.com, coastal.co.tz, gremillet.fr, erhospitality.com, swisssmile.com, lfpi.fr, baiada.com.au, leftbankpictures.co.uk).
+Lead provenance: Blue Rubicon came from LDC's case-study site map (ldc.co.uk/case-study-sitemap.xml) - check it against the feed audit.
+
+WebSearch used: 4 of 6 (Alpine Bio funding; Nawaloka listing; 6WIND owner; Belwind owners). Figures from search summaries were not used; each was confirmed on a page opened.
+Signals: news page read for Synagro, Pathstone, SkySpecs, LBA Hospitality, Katalon, Smythson; not readable for Alpine Bio.
