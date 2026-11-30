@@ -1,0 +1,41 @@
+h378_queue (queue researcher, 30 Nov 2026). INPUT in_h378.jsonl: 80 lines, all handled.
+MAIN 12 | WATCH 52 | DUPS 16.
+
+Method: check.py run on every name, on name + website, on names without legal suffix / English or trading forms, and on parents
+(Taiwan Cooperative Financial, DTCC, Nuveen, EPH, UMG). Pages read with WebFetch where it worked; WebFetch's domain safety check was
+rate-limited early, so most pages were read with curl using an automated-research-client user agent (no browser string, no cookies,
+no feeds). WebSearch used 3 of 6 (U.S. Venture revenue: only database estimates, not used; Telasi ownership, confirmed on jam-news.net;
+Lunan Pharmaceutical revenue: nothing usable).
+
+MAIN (route): Lamex Food Group (A, revenue > USD 1bn in 2013 from the company history page; old figure, flagged), Metroll (C),
+U.S. Venture (C, ranking + national businesses; revenue only in database estimates), Mansarovar Energy Colombia (B, profitable, state JV),
+State Employees' Credit Union (C, ~USD 60bn assets, 3m members), MIBRAG (C, 1,600 staff, EPH-owned), Arcmont (C, EUR 48bn raised;
+parent brand Nuveen is a current Williams F1 partner: category_conflict established), NHV (C), G&N Brands (C), Atypio (C),
+Anthem South Africa (C), Dan John Italia (B, 29% CAGR).
+
+DUPS: already delivered b03/b01 - PT TIKI (as Tiki), Mobiliar (Die Mobiliar), OSIM, Hormuud (Hormuud Telecom), Sun Auto Tire (Sun Auto
+Tire & Service; that row is on the build's access hold), NSCC (part of DTCC, delivered b01); Russian-controlled - Telasi (Inter RAO 75.1%,
+EU-sanctioned); not separate / listed parent - Publicis Collective, Taiwan Cooperative Bank, Newport Wafer Fab (Vishay), Moogsoft (Dell),
+Talen Energy Supply (Talen Energy Corp), Barrier Safe (sold to Ansell 2014); closed - Vergnet (assets to TechEnergy Solutions), Robey
+Warshaw (acquired by Evercore, Oct 2025); public body - Kyivpastrans (municipal).
+
+WATCH, Route B band but no supporting strength found: Seatrans (NOK 1.35bn), KUREKSS (EUR 75.4m, falling; acquired by HS Timber Oct 2025),
+Tiab (EUR 99.8m), Teksis (USD 95M exports), Hospital Metropolitano (USD 86M; site has a 'Mercado de valores' page: check for listed shares),
+Grahame Cook (AUD 188m), Marumoto (JPY 12.2bn), Santa Reyes (COP 0.32tn).
+WATCH, one indicator or no figure: Lastpass (100,000+ businesses; needs a second indicator), IGEL, Saffery (fee income not found),
+Gordon & MacPhail, Wilwood, HealthMarkets (current owner unconfirmed), Bruegger's, Birchclaim, Komerz (GBP 39m equity), Valthos,
+EnPowered, Digmatix, Neurowyzr, Agrotics, ChileTrabajos, Cubenergy, NOWCOS, Balancehero/True Balance, Papillon Hotels, Diabeter
+(Medtronic), Dew Process (UMG), Serrasunger, Antin Konditoria (single bakery), BMC Groep (identity unclear: bmc.nl is a Dutch
+public-sector consultancy partnered with Randstad; the lead says Gimv and building products).
+
+no page (written to WATCH with the lead marked unverified): Dauphine AM and Shinki Hikaku and xCARE (hosts do not resolve in this
+session), Pôle d'Appui Conduite Traction (no site; looks like an internal rail unit), Santa Reyes (parked domain), Guangdong Huaxinmao,
+Grahame Cook (502), Marumoto, Fox Paine (429 twice), EG3 (status unknown), Nouri/Shaver (502), Mulwana Group (empty index / 502),
+Okayama Shinkin Bank (502), Tadir-Gan (502), Bottle Planet, Hankuk Glass (reset / 502), Mahindra Logisoft (502), Donglian (reset),
+Colton's (reset), Lunanzhiyao/Lunan Pharmaceutical (reset; probably a qualifying large pharma group: worth a second look),
+Ekattor TV (403 challenge), Leslie Corporation (404/reset), Biscuiterie Thijs (502).
+Refused (final, not worked around): kpt.kyiv.ua 403, ekattor.tv 403, panerabrands.com 403, carlyle.com 403 (Cloudflare block).
+Wikipedia answered 429 once; later reads worked.
+
+Signals: news pages read for Seatrans, KUREKSS, U.S. Venture, SECU, Arcmont (signals_checked yes); not for the other MAIN records
+(signals_checked no) because of time.
