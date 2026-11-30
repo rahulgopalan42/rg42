@@ -1,0 +1,26 @@
+h430_queue (queue researcher), 30 Nov 2026. Input: in_h430.jsonl, 80 lines, all handled.
+
+RESULT: MAIN 13, WATCH 57, DUPS 10 (13 + 57 + 10 = 80).
+
+MAIN (route): Teréga (A, revenue EUR 524m 2025), MatrixCare (B, 2018 ResMed purchase USD 750m; independent since Sep 2026, new owner not named), Morson Group (A, revenue > GBP 1.3bn, Onex Partners V majority), Biscuits Bouvard (A, ~EUR 575m), Thinkproject (C, 650+ staff, 11 countries), RealTruck (C, 6,000+ staff, 35+ facilities), Gujarat State Petroleum Corporation (A, INR 18,000 crore FY2022), Koscom (A, KRW 279.6bn 2016 - OLD figure, conf low), Tokyu Resorts & Stays (C, 2,237 staff, ~105 facilities), Yelo / Alwefaq Transportation Solutions (C, 90+ branches + Saudi Pro League shirt deals; listing not fully confirmed), Grupo Madero (A, gross revenue BRL 2.3bn 2025, adj. EBITDA BRL 596m), Statera Energy (C, 2.5 GW built/under construction, GBP 1.5bn committed investment), Industrias Puropollo (B, COP 415bn 2024 + profitable; weak support, conf low).
+
+LEFT OUT (DUPS): Yahagi Engineering (= listed Yahagi Construction), Advion BioSciences (same as Advion), Julius Baer Group (SIX listed), SiTime (listed, SITM), Burlington Northern Railroad (merged into BNSF Railway, which is IN MASTER), Garden Gourmet (Nestlé brand), Walchand group (group of separate companies; Walchandnagar Industries NSE-listed), Asoc Chilena de Seguridad (non-profit statutory mutual, not a commercial prospect), Wagner Pizza (brand company of European Pizza Group, which is IN MASTER), Ittefaq Iron Industries (PSX listed).
+
+FLAGS
+- Hassan Allam Property Management: parent Hassan Allam Holding is on the master; kept in WATCH and marked.
+- Garden Gourmet / Wagner: Nestlé (F1 partner) is the brand owner / a co-owner.
+- Mobiuz (WATCH): former Russian link (MTS 50.01% of UMS after 2014); company page now names Uzbekistan's Ministry of Digital Technologies as founder.
+- Wave Money (WATCH): Myanmar; check sanctions exposure.
+- Bauelemente: the lead's EUR 89.2m is wrong; filed 2024 turnover is RON 312.3m (~USD 71m), below Route B.
+- Teréga is a joint venture: Snam 40.5% and Enagás 31.5% (both listed) - no single controlling parent.
+
+NO PAGE (written to WATCH with the lead's data, unverified): Zenitas (522; Adamantem page rate-limited), Clinicy (503), Snooze (snoozeeatery.com 403; Stripes page used), Svenska Retursystem, Arubial, Gruppo Battistolli, Energy North Group/Haffner's, Maxxam, CommSolid, Filmin, Ginjer AM, Bright Table, Jinjiang Haina Machinery, Anqiushiluanyaoye, Crown CT Management, Azurite, Banasegur, SNCFT, Fidia (identity unresolved).
+
+SITES THAT REFUSED (403 or challenge; treated as final, nothing worked around): morson-group.com, snoozeeatery.com, solabia.com, thousandtrails.com, haffners.com, battistolli.it, juliusbaer.com, gardengourmet.de, sabq.org, filmin.es, hainajx.com, anitin.com (403 on second page), retursystem.se.
+ACCESS NOTE: retursystem.se answered 403 to curl's own agent; an earlier WebFetch of its homepage had returned only a description. Under the standing rule (a site that serves WebFetch but refuses a scripted request counts as refused) I did not use anything from it: the Svenska Retursystem record rests only on the lead's figure.
+Other access: WebFetch domain checks were rate-limited mid-run (fidia.it, mevp.com, adamantem.com.au, danielespinosa.com, yelo.sa, walchand.com); I used curl with its default agent instead. Wikipedia answered via curl until it returned 429 (sv.wikipedia). No search engine result pages were fetched. WebSearch used 4 of 6 (Morson revenue, Yelo/Alwefaq listing, Madero revenue, European Pizza Group ownership); figures were then read on the pages, not in the search summaries.
+The Puropollo figure was checked in the Valora Analitik Base-1000 xlsx (a file the publisher links for download); the file was read and deleted, not kept.
+
+SIGNALS: news pages read for Teréga, MatrixCare, Morson (via third-party pages), Biscuits Bouvard, Tokyu R&S, Madero, Statera; not for Thinkproject (newsroom 404), RealTruck, GSPC, Koscom, Yelo, Puropollo.
+
+OUTSTANDING: MatrixCare's new owner; Koscom current revenue; Yelo/Alwefaq listing status and fleet; RealTruck owner; Madero net revenue 2025 and whether Madrid FIP is Carlyle's vehicle; Sqorus revenue (not rendered); Solabia revenue.
