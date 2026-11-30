@@ -1,0 +1,34 @@
+h357_queue (queue mode), 30 Nov 2026. INPUT in_h357.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 12 | WATCH 56 | DUPS 12 (80 in total).
+MAIN (route): Kimball International (C; HNI subsidiary; revenue USD 594.4M and deal value USD 503.7M read only in search-result
+summaries of HNI SEC filings -> marked estimated/snippet), PGA TOUR Superstore (C; PGA TOUR retail partner, USD 10M + 7.6M golf grants),
+Envirotainer (A; SEK 2.6bn sales 2023; EV EUR 2.8bn sale to EQT/Mubadala 2022), Fintyre (C; 6M+ tyres, 10-12 depots; Pirelli conflict),
+AMB (A; ~EUR 180m revenue at Feb 2021 Peak Rock deal: old figure), Antares (A; >USD 130M funding to date incl. USD 25M debt -> ~USD 105M
+equity, last round Dec 2025; falls to Route B if earlier rounds held debt), Catalyst Brands (A; USD 9bn revenue at launch; NOTE its brand
+Brooks Brothers was already delivered in b03 - duplicate reviewers should decide), SECURA Insurance (A; direct written premium >USD 1bn 2025),
+Odgers (C; 33 countries, 200 partners), Light Conversion (C; 800+ staff, 10,000+ lasers, offices US/CN/KR/JP), Rafidain Bank (C; 146
+branches, ~45% of Iraqi banking assets 2017), INKA (C; state-owned, 5,000 staff, exports; 2017 figures).
+
+LEFT OUT (DUPS): already delivered 3 (Pike Electric = Pike Corporation; Josun Hotels & Resorts; EIG); listed 2 (MISC Berhad, Phison);
+not a separate company 4 (BB Electronics -> Kitron; Corina Snacks = PepsiCo Cyprus entity; BASF Antwerpen; Inovyn Sverige AB);
+merged away 2 (Camascope joined PCS; Golan Telecom merged with Cellcom 2020); not a commercial prospect 1 (IEEE Student Branch Univ. of Moratuwa).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): eCommera (503), R.H. Technologies (host did not resolve),
+InPrime Finserv (pages carry only the name), First Engineering (host did not resolve), ECUAJUGOS (host did not resolve), Bpo (503),
+Choithram Supermarket (403), CrazyLabs (403; Wikipedia 404), ON Industries, Australia Wide Coaches (503), GRUPO EMPRESARIAL MERCURY,
+Filoteks (placeholder site; TIM PDF >10MB), H Troon, Productos Alimenticios Doria (403), Warren & Brown, Initiate (India) Bharat,
+Inssa Freight, African Century Real Estates.
+
+SITES REFUSED (403, treated as final): investors.hnicorp.com, aserti.fr, crazylabs.com, choithrams.com, trendstop.levif.be,
+pastasdoria.com, toofaced.com, sharecast.com, linkedin.com. Hosts that did not resolve: rh-tech.co.il, firstengineering.com.sg,
+ecuajugos.com, corp.sorabito.com, onda-s.co.jp, interbalkan-hospital.gr, athensmedicalgroup.gr, investors.hornby.com, warrenandbrown.com.
+Safety-check rate-limited: ans.org, pony.ai (so the link Beijing Xiaomayixing -> Pony.ai, listed, stays unconfirmed; WATCH).
+
+WebSearch used: 5 of 6 (Kimball revenue, Antares funding, Catalyst Brands scale, Kühne revenue, Hornby delisting). Figures seen only in
+search summaries were not used as reported figures (Kimball marked estimated with 'search snippet of <url>'; Hornby delisting date and
+Phoenix stake noted as search-summary only; Kühne revenue not found).
+
+Worth a second look: Kühne (Carl Kühne KG, Hamburg; revenue in Bundesanzeiger accounts would likely qualify), Hornby (delisted
+Apr 2025; Scalextric licensing angle; revenue not found), Productos Alimenticios Doria (Route B band with stated profit in lead),
+Jungent (Baltic group revenue), Envirotainer (confirm EQT/Mubadala completion), Odgers (ownership/revenue), Light Conversion (revenue).
