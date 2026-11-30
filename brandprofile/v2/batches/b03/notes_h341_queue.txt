@@ -1,0 +1,29 @@
+h341_queue (queue researcher), 30 Nov 2026. INPUT in_h341.jsonl: 80 lines, all handled.
+check.py run on every name, with website where known, and on variants (legal suffix dropped, English/short forms, parents):
+Rongke -> IN MASTER (Dalian Rongke Power); 7 Brew -> IN MASTER; Whispering Angel (Chateau d'Esclans) -> F1 PARTNER (Silverstone);
+Enterprise Mobility IN MASTER; Allianz Partners, Merlin, Accell, Mintel, Saltoki, Caisse des Depots, Actis, Veritas ALREADY DELIVERED.
+
+RESULT: MAIN 15 | WATCH 45 | DUPS 20.
+MAIN: Ambar Energia (C), Citgo (A revenue; 2021 figure; PDVSA sanctions/compliance note), Crescent Capital Group (A AUM USD 54bn),
+Mediocredito Centrale (A state backing), Sanbe Farma (C), South College (C), Ken Ganley Automotive Group (C), Simpolo Vitrified (C),
+Aspira (C), Arcfield (C), Hanwha Life Financial Service (C), Namics (A revenue JPY 128.2bn FY2025, high conf), Aho Group Oy (C),
+Centrotherm (A revenue EUR 211m FY2025; squeeze-out approved 30 Jun 2026, delisting not confirmed - remove if shares still trade),
+BLU Logistics Colombia (B revenue USD 119m, +31% growth, turned profitable).
+DUPS: listed - Far EasTone, Xiabuxiabu, IPG Photonics, Microlife, Quantum Space (NYSE: QSPC since 24 Nov 2026), Copa (Compania Panamena de Aviacion);
+master/F1/delivered - Rongke Power, 7 Brew, Chateau d'Esclans, Enterprise Truck Rental, Allianz Care, Legoland (Merlin), Raleigh (Accell);
+merged away - Easynvest (Nubank), Black Swan Data (Mintel); not separate/not commercial - Cezame Music (APM label), Nephele III BV,
+Japan Railways Group, El Ekbal National School, 'electronic components' (Clay junk rows).
+WATCH notable: Kosner (Spanish HVAC brand, main sponsor of Osasuna, Baskonia to 2028, Primera Federacion; kept off MAIN because it looks
+like Saltoki's in-house brand and Saltoki was delivered in b03 - decide); Sapporo TV (USD 98m, no Route B support); Akim Metal (USD 78m);
+Guangxi Jiasheng HR (USD 76m; list name is 嘉晟 not 嘉诚); Justin's (Hormel sold 51% to Forward Consumer Partners Oct 2025);
+Dynaudio (Goertek); eTheRNA (being acquired by Valerio Therapeutics); Fisher Funds (FUM not found - would qualify on AUM if a page states it);
+MetroPlus (public not-for-profit plan); Ophir Optronics (MKS brand).
+
+NO PAGE (WATCH, lead only, unverified): Salon Line (site 403 refused), Putoline (HTTP 520 x2), Aela Energia (Actis page empty, aelaenergia.cl no DNS),
+Americo Chemical Products (guessed site no DNS, SEC filing too large), CDC Croissance (site no DNS; only on AFG members PDF), Bomming Vision (bomming.com 503).
+Refused / unavailable sites: salonline.com.br 403, rs-taichi.com 403, xiabu.com 403, cezamemusic.com 403, qz.com 403; studer-cables.com, americochem.com,
+cdcroissance.com no DNS; intratuin.nl, it/nl.wikipedia, quantumspaceinc.com hit the safety-check rate limit once (quantumspaceinc.com later opened).
+Data files read locally (downloaded by WebFetch, parsed with openpyxl/pdftotext): Valora Analitik Supersociedades 1000 xlsx (BLU), EW Top 100 xlsx (Loyd's), AFG members PDF (CDC Croissance).
+WebSearch used 6 of 6 (Aho Group, Kosner, Quantum Space, Fisher Funds, Centrotherm, Intratuin). Search-snippet figures were NOT used as figures
+(Aho group revenue EUR 170m is from the Vainu page, a database row, marked estimated/unverified).
+signals_checked yes for 21 records (MAIN 9, WATCH 12); news pages not reachable or not read for the rest.

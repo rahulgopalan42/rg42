@@ -1,0 +1,35 @@
+h340_queue NOTES (30 Nov 2026)
+
+INPUT: v2/batches/b03/in_h340.jsonl, 80 lines, all worked through.
+Result: MAIN 14, WATCH 53, DUPS 14 (81 records = 80 input lines + Perform Properties, the successor of EQ Office, written to WATCH). All lines parse as JSON; no name twice.
+check.py run on every name, with website where known, without legal suffix, and under alternative names/parents (Shapoorji Pallonji, JS Group, ADM, Kiko, IRIS Software Group, NexantECA, VNLIFE, Printify, SIX Group, BME, EF Education First, Grupo Bimbo, Aurubis, Carmignac, Hanwha Energy/Solution, Perform Properties, Optima Health, EBARA, Head, Prime Life Technologies, Toyota, Panasonic).
+WebSearch used: 4 of 6 (IRIS valuation, Printful valuation, VNPAY valuation, ARC take-private).
+
+MAIN (14)
+Route A: IRIS Software Group (EV GBP 3.15bn, Dec 2023, company release), Printful (valued >USD 1bn, USD 130m Bregal Sagemount round May 2021; revenue >USD 200m 2020; Printify merger announced Nov 2024),
+  VNPAY (USD 1bn valuation per VnExpress 2020 - press estimate; VNLIFE relationship unconfirmed), Hanwha Impact (KRW 2.57trn revenue 2022, ko.wikipedia; owned by Hanwha Energy 52% and Hanwha Solution 48%),
+  Dsquared2 (about EUR 200m brand turnover - 2013, old).
+Route B: Rondo Energy (USD 85m raised per press quoted on its news page; Aramco/Microsoft/Rio Tinto backing), Muziker (EUR 80m 2023, 47 countries, festival partnerships),
+  ARST (EUR 118m 2022, profitable, 2,283 staff, Sardinian region-owned; fit very low), Homecorp Constructions (AUD 197.4m ATO 2024-25; owned by Toyota-Panasonic venture Prime Life Technologies).
+Route C: Paramount Bed Holdings (MBO by Kimura family, TSE delisting 5 Feb 2026; 4,555 staff; subsidiaries in 8 countries), Domia Group (Cinven Oct 2024; 28,000 maids + 20,000 tutors, 609 agencies),
+  ARC Document Solutions (taken private late 2024 by CEO-led TechPrint Holdings; H1 2024 net sales USD 145.9m; 140 locations), Vansan (EBARA Group; 550 staff, exports to 70 countries), Taşyapı (major PPP/infrastructure projects; low confidence).
+Signals checked (news page read): Paramount Bed, IRIS, Printful, Rondo, Muziker, Domia; others "no".
+
+DUPS (14)
+Listed: Eikon Therapeutics (Nasdaq EIKN, IPO Feb 2026), Interfor (TSX IFP), Jahangir Siddiqui Group (PSX JSCL), Colombo Dockyard (CSE DOCK).
+Already delivered / in master: Carmignac Gestion (as Carmignac), EF Design and EF SET (EF Education First), Shapoorji Pallonji Mideast (Shapoorji Pallonji Group), MEFF (BME / SIX Group, in master).
+Not a separate company: Aurubis Beerse (Aurubis plant), BIMBO ECUADOR (Grupo Bimbo), PAM (now part of Optima Health Group; Optima Health is NEW on check.py and was not researched).
+Merged away: EQ Office (into Perform Properties, Blackstone; successor in WATCH).
+Not a commercial prospect: Hanoi Radio Television (state broadcaster, merged into Hanoi Media Group Jan 2026).
+
+WATCH (53): below-threshold or Route B-range figures without support (Waltz Health USD 55.5m Failory, Turkuaz Seramik, Taypa, Senxinmiao, Herogra, Autoworld, Sysav, Supermercado Carol),
+  no figure found (Quantum Source Labs, Reisswolf, Jott, CEME, FGE NexantECA, ADM Investor Services, Perform Properties, Virgin Hotels - 7 hotels, Galliard Homes - Essex rank 9, Kastner, Aqua Lung - now Head-owned (Head is IN MASTER),
+  Unleash - Deloitte Fast 500 rank 70 with blue-chip users, Nabel, Nesfiskur, Aptpod, 54th Street, Century Media (Sony), Cheval des Andes (LVMH, F1 partner)), small start-ups (Sofatutor, Relation, Brightwave, autarkize, Archipelo, BookingPal, FatakPay, Pirika, Janice Wong, Toters, Blue Satellite),
+  and leads that could not be identified (3Line Holdings - 3line.co.uk is a branding agency, maybe another company; Fujian Xiangxing - not on the list page read; Emerald Headway - Navis exited 2008).
+Lead corrections: Vansan's owner is EBARA Group (lead: Turkven); Aqua Lung's owner is Head since June 2025 (lead: Montagu); EQ Office is now Perform Properties; PAM is now Optima Health.
+
+No page (written to WATCH with lead data, marked): Premier Fuels (522), Lebua Hotels (503 / Wikipedia 404), Cheval des Andes (503), Herogra (503), Altereo (503), Hellenic Seaplanes (503), FatakPay (403),
+  Kiko Luggage (only K League sponsor table), Koka (domain did not resolve), Supermercado Carol (did not resolve), American Trailer Rental Group (atrg.com is a different firm), NC Eve, NUR Macroprinters (status not confirmed), Buenos Días.
+Sites refused or unavailable (not worked around): dsquared2.com 403, fatakpay.com 403, virginhotels.com 403, e27.co 403, streetinsider 403, aqualung.com 429, many 503s (lebua, advansgroup, domia-group, altereo, herogra, hellenicseaplanes, cheval-des-andes, nasdaq.com);
+  DNS not resolving in this session: jsgroup.com.pk, koka.com.sg, supermercadocarol.com.br (may need allowing in network settings); WebFetch domain safety checks rate-limited for admis.com and sec.gov once each (retried once later).
+Not done: revenue for IRIS (only database / analyst figures in search results), Paramount Bed sales, VNPAY current valuation, Optima Health (successor to PAM) not researched.

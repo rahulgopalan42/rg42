@@ -1,0 +1,46 @@
+h347_queue - queue researcher, 30 Nov 2026. INPUT in_h347.jsonl: 80 lines, all handled.
+Result: MAIN 15, WATCH 54, DUPS 11 (15 + 54 + 11 = 80). Every line parses as JSON; no name appears twice.
+
+check.py: all 80 input names run (with website where known); MAIN names re-run with website, without suffix and under
+trading / English names (Kirchhoff Group, EtihadWE, BrightPay, 正新鸡排 / Zhengxin Food Group, Berlin Brands Group, Mitsubishi UBE
+Cement, Dost Findik ...): all NEW except EtihadWE / Etihad Water and Electricity = POSSIBLE 'Etihad' (McLaren partner Etihad
+Airways): a different company (federal utility owned by Emirates Investment Authority), kept and noted in category_conflict.
+Discovery Capital Management POSSIBLE 'Discover': different company (WATCH). Estrella POSSIBLE 'Estrella Galicia': different.
+Extra checks: Schüller -> ALREADY DELIVERED (b03, Schüller Küchen); Aragen Life Sciences (= GVK BIO) -> ALREADY DELIVERED;
+Concurrent Technologies, Estee Lauder, North West Company, UBE, Mitsubishi Materials -> LISTED (parents of JV/subsidiaries).
+
+MAIN (route): Kirchhoff Automotive (A, group revenue EUR 3.2bn expected 2026, group figure), Eleda (A, > SEK 23bn 2025, Bain),
+UBE Mitsubishi Cement (A, JPY 538.3bn FY3/2026, 50:50 JV of two listed groups), MVP Health Care (A, USD 7bn combined with
+Independent Health; MVP-only figure seen only in a search summary), Mafengwo (A, > CNY 3bn equity raised by Feb 2023, last round
+F 2023), Chal-Tec / Berlin Brands Group (A, EUR 300m 2020: old, low conf), Gic Nosag Metal (B, RON 475m 2024 + profitable; figure
+from a directory of filed accounts), Dost Fındık (B, ISO 2025 TRY 3.0bn + pre-tax profit), Lavoropiù (C, 120+ offices, paid sports
+sponsorship), Etihad Water and Electricity (C, 2m people / 500k accounts, 23,000 km network, UAE Pro League sponsor),
+AWG Mode (C, 250 stores, 2,500 staff), National Bank of Commerce Tanzania (C, Absa subsidiary, 51 branches, 1,200 staff),
+Bright Software Group (C low, 400,000 customers, 3 countries, Hg), Zhengxin Chicken (C low, 9,545 stores, revenue estimate; in
+sharp decline), Alaska Commercial Co. (C, 38 stores, 1,000+ staff; owner North West Company not confirmed).
+Note: input said Gic Nosag 'EUR 105.3m': RON 475m is about EUR 95.6m / USD 105m.
+
+DUPS (11): already delivered - Schüller Möbelwerk, GVK BIO (Aragen); listed - Concurrent (AIM), Hoa Phat (HOSE), MTR (HKEX 66),
+Kadokawa Dwango (= KADOKAWA, TSE 9468); not a separate company - Clinique (Estée Lauder), Jared (Signet), Cinepoly Records (UMG
+label; not re-opened), Teledyne LeCroy (Teledyne); not a commercial prospect - Severance Hospital (Yonsei University Health System).
+
+WATCH notable (could move up with one more page): Sugita Ace (MBO by UMK completed Dec 2025, delisting; sales not read - EDINET
+PDF unreadable here), Nova Sea (no figures on own site; Brreg accounts not opened), Productora Cartonera (USD 94m, 475 staff, no
+support), POLLOS SAVICOL (USD 83m), Ünpa (USD 101m exports), Hvo Services (AUD 194.7m; probably the Hunter Valley Operations
+JV service entity, not a brand), Imai Sangyo (JPY 14bn 2022), Sichuan Kuanzhaiyinwu (RMB 0.54bn), Morgan Philips (400+ staff,
+20+ countries), Starface (US/UK national retail only), Oxygen and Argon Works (FIMI: leading Israeli industrial gas supplier),
+Africa Improved Foods (500+ staff, DSM/IFC/FMO/Rwanda), Estrella (Southern Cross, 5 LatAm countries), Biocombustibles Sostenibles
+del Caribe (USD 118m but loss-making).
+
+no page (WATCH with lead's data only, marked unverified): Daily Inqilab, Adelphi Holdings, Lam Eng Rubber, Fujian Xiongxing,
+Mobitel (Iraq-Kurdistan), Discovery Capital Management, FSM Telecom, Combustia, Ercuis, Starbridge, Radical Motorsport, SK Plug
+Hyverse, QuiX Quantum, Selcup, Carrington Mortgage, SenseMesh, Kisshokichi, CarbonRun, Caimi, Aroma Bit, K-Life, Brandlovrs,
+Athenic AI, Eyesense, ARMetallizing, Ardelin, One Click LCA, FinMaq, Hinduja National Power, Alupress Berlin, Carwada Bilan,
+Asian Marine Transport, AmpersCap, Bumper, Kenko Tokina (company page 404).
+
+Refused / unreachable sites (not worked around): carringtonmortgage.com 403, carringtonhc.com 403, carringtonms.com 503,
+oxar.co.il 403, maxima.co.il 403, cache-cache.fr 403, berlin-brands-group.com 503; DNS failures (not resolvable in this session):
+zhengxinchicken.com, radical-sportscars.com, hinduja-group.com, sk-plughyverse.com, universalmusic.com.hk; WebFetch safety check
+rate-limited: kirchhoff-automotive.com (second page), paragon.de, oneclicklca.com.
+WebSearch used: 6 of 6 (GVK/Aragen, MVP revenue, Zhengxin stores, Chal-Tec revenue, Sugita Ace TOB, Mafengwo funding).
+Search-summary-only figures were NOT used as figures (MVP USD 3.9bn, Chal-Tec staff estimates).
