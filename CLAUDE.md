@@ -175,4 +175,24 @@ Standing points from it:
   or the user allows such feeds. Kept, with a recommendation to keep and the question put to the user at 05:05: figures from
   the Norwegian register's official open-data accounts service (data.brreg.no: the y12c sweep's 162 rows and Norwegian figures
   in h108-h117, h148, h182, h198).
+- FEED AUDIT, 30 Nov 2026 05:50 UTC (`brandprofile/v2/batches/b03/scratch_final/feed_audit.md`, a read of local files only): the
+  earlier sweeps had read 50 sources through a data endpoint instead of the page. Acted on with `brandprofile/v2/tools/feedq.py`
+  (run it with `--apply` before EVERY build: researchers still running may add to it):
+  class C, read by another route AFTER a refusal (Warburg Pincus wp-json, Hurun API in v09 after the permission check refused a bulk
+  download, Nikkei data files behind a pay wall, tech.eu Funding Explorer in x10, Inc. 5000 in y09, site maps of H&F, Stone Point,
+  Vista, Ardian, Radical, Battery): 1,575 discovery rows in `scratch_final/QUARANTINED_feed_rows.jsonl`, and 179 companies
+  researched on such a lead that no other route found are held by the build (`batches/b03/feed_hold.json`, `build.FEED_HOLD`):
+  114 of them are on the ranked tabs of the 05:18 file the user has (tech.eu 85, Hurun 26, Nikkei 2, Inc. 1), 22 on
+  Verification Required;
+  class B, a page's own feed with nothing refused (Fortune Türkiye 500, Hurun China 500 and Unicorn Index, Forbes private
+  companies JSON, KKR, Car Dealer and Food Engineering chart embeds, VNR500, several WordPress portfolio lists, BDC, Alteria,
+  HongShan, SBI): 3,970 rows in `scratch_final/HELD_feed_rows.jsonl`; companies already researched stay, but a figure whose source
+  is a feed address counts for nothing (`score.FEED_HOST`), which moves about 278 companies to Verification Required until a page
+  states a figure (verification files w74-w83 queued for 368 of them);
+  kept: official open-data services (class A: brreg, IFC, IATI, Estonia, Latvia, datos.gov.co, ATO, the French register, SEC adviser
+  search), the Inc42 RSS feed, and the six v02 site maps (their sites answer curl's own agent).
+  SAY ALL OF THIS with the next file. The user decides: delete or keep the quarantined rows; whether class B feeds may be read
+  (then set `score.FEED_HOLD = False` and put the HELD rows back); whether class A stays. Do not loosen any of it yourself.
+  Also: a figure a researcher saw only in a search-result summary is not read on a page: `tools/snip.py` lists such records after
+  each wave; re-mark the figure `kind: estimated`, `source: 'search snippet of <url>'`.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

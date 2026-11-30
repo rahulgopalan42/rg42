@@ -16,7 +16,23 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 05:46 UTC (newest).** Nothing sent since 05:22. SECOND RULE CHANGE 05:44 (`score.FEED_HOLD`): figures
+**STATE AT 30 Nov 2026 06:02 UTC (newest).** Nothing sent since 05:22. FEED AUDIT (a03) APPLIED at 05:58 with
+`tools/feedq.py --apply` (details: CLAUDE.md "FEED AUDIT"): 1,575 class C rows quarantined, 3,970 class B rows held, 26 lines
+taken out of queue files h233-h240, 179 companies held by the build (`feed_hold.json`; 114 are on the ranked tabs of the 05:18
+file), `score.FEED_HOST` widened (about 278 companies move to Verification Required), 17 figures in the Turkish sweep's own
+files re-marked. Verification queued for 368 feed-figure companies: w74-w83 at the head of `pending.txt` (18 left: `verq.py 84 1`).
+Search-summary figures re-marked in h192, h194, h210, h217, h219, h221, h225, h24 (`tools/snip.py`).
+RUNNING (20): h227-h239 queue files, w67, w70, w72, w73, d26_dedupe_master13 (299 pairs -> dec_master_14.jsonl),
+d27_dedupe_within_n (289 pairs, within_14 -> dec_within_14.jsonl), z07_final_checks (48 questions ->
+scratch_final/decisions_z07.jsonl). PENDING: w74-w83, h240, clay_i13-i23. Unqueued sourced leads: about 62,000 minus the held
+rows (`qh.py 241 <n> --tier1`).
+NEXT BUILD, when d26, d27 and z07 are back: apply z07 (ver_z07.jsonl patches / manual_dups "out" / hold_extra), `dedupe_apply.py
+b03`, `feedq.py --apply`, `snip.py`, then the build cycle. SAY with the file: the feed audit numbers above; 14 own-estimate and 47
+Statista-feed companies moved to Verification Required less those a page restored (w60-w62, w68); Chryso, Quickmart, TV8, VDK
+Groep, Jingbangda, Suntory Global Spirits and L'Occitane came off; five access-hold companies of 29 Nov leave.
+The 06:01 check-in trigger fires about now: re-arm the next one with send_later.
+
+**STATE AT 30 Nov 2026 05:46 UTC.** Nothing sent since 05:22. SECOND RULE CHANGE 05:44 (`score.FEED_HOLD`): figures
 whose source is rankings.statista.com (the FT / Statista growth rankings, which the y04 sweep read from the page's table feed)
 no longer count; 47 of 55 records move to Verification Required; the 206 unresearched rows are in
 `scratch_final/HELD_y04_statista_feed_rows.jsonl`. With the 05:33 change (own estimates, 14 companies) that is 61 companies
