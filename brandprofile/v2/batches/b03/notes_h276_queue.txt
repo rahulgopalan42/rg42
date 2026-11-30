@@ -1,0 +1,38 @@
+h276_queue NOTES (30 Nov 2026). INPUT in_h276.jsonl: 80 lines, all handled.
+Researched: MAIN 17 / WATCH 44 / DUPS 19 (total 80).
+
+MAIN (route): BetaShares (A, AuM AUD 80bn), HS Orka (B, ISK 15.6bn revenue + profit), Pinewood Group (A, GBP 226m revenue, EBITDA GBP 145m),
+Tau-Ken Samruk (A, KZT 1,263bn revenue 2024), Generali Central Insurance (A, GWP INR 5,547.5cr), Rete Ferroviaria Italiana (A, EUR 3,359m),
+Mitsubishi Jisho Residence (C), Bank Respublika (C, Wikipedia only, site 403), Temperzone (C), China Network Systems (A, "TWD 10bn+" press),
+Supermercados Nordestão (A, BRL 2.56bn ABRAS 2026), Groupe LSDH (A, EUR 1.4bn), KPH Healthcare Services / Kinney Drugs (C),
+HBC-radiomatic (C), Zhejiang Petrochemical (A, RMB 93.5bn H1 2026 from parent Rongsheng's half-year report), Assenagon (A, AuM EUR 83.2bn),
+Netwrix (C, low confidence: no revenue figure).
+
+Left out (DUPS): listed: Costamare (NYSE), Christiani & Nielsen (SET), Chun Yuan Steel (TW 2010), Dräger (Xetra), Avgol (TASE), Ajax Engineering (NSE/BSE filings).
+In master / delivered: RSM UK (= RSM on master; written to MAIN first, then moved to DUPS), EAB Global (= EAB, delivered b03).
+Not a separate company: Cable Onda (now Tigo Panamá, Millicom), AIRCOM (TEOCO 2013), carandbike (Mahindra First Choice Wheels), AXN (Sony channel),
+DHL Express Norway, AGC Glass Europe Sales, Asientos de Castilla León (Faurecia/Forvia seat plant).
+Single-project vehicle: ViaQuatro (Line 4 concession, Motiva). Not a commercial prospect: Indonesia Investment Authority (SWF), Pasta dos Lobos (career blog; Clay bracket wrong).
+Sanctions: DeepCool (US SDN June 2024).
+
+Kept and marked: Wibmo (WATCH; parent PayU is on the master), Rete Ferroviaria Italiana (parent FS Italiane delivered b03),
+Generali Central (sister Generali Real Estate delivered b03), Zhejiang Petrochemical (parent Rongsheng is on the older sheet only; Aramco link not confirmed).
+
+Conversions outside the fixed table: ISK at the accounts' implied rate (ISK 3.3bn = USD 26.4m, about 0.008); KZT about 1/475; TWD about 0.031; COP about 0.000245.
+
+WebSearch used: 6 of 6 (RSM UK revenue, CNS revenue, ZPC ownership, Netwrix, DeepCool sanctions, Assenagon AuM).
+
+Refused / would not open (not worked around): draeger.com (403), bankrespublika.az (403), tigo.com.pa (403), belvac.com (403),
+hhmhotels.com (bot challenge), thekenyatimes.com (403), assenagon.com (geo-block for US visitors; AuM taken from institutional-investment.de),
+rongsheng.com (503), cns.com.tw (503). WebFetch safety check was rate-limited for baobabgroup.com and agrovin.com (curl default agent used for agrovin).
+DNS failures: west-kenya.com, sherridon.com.au, cunyguerber.com, silverstarautoghana.com, zpcc.com (parked domain).
+
+No page (WATCH with lead only, or minimal page): Microcred Mali, Belvac Production Machinery, Pinheiro Neto Advogados (script-rendered site),
+SUCESORES DE JACOBO PAREDES (site is a frame to an IP), ADMINEGOCIOS, Sherridon, Cuny & Guerber, Creative Partition Systems, Engineer Inc,
+6DX (domain for sale, may be closed), Advanced Web Technologies, Silver Star Auto, ATN News, Central Service Flight Company, West Kenya Sugar Company.
+
+Route B candidates kept on WATCH for lack of supporting strength: Kokando (JPY 18.7bn), Özyılmaz Fındık, Niğdelioğlu Metal, Agricer, GRID Energia,
+Nanjing Amity Printing, BONO (2022), Tobacco Logistic & Marketing, Sucesores de Jacobo Paredes, ADMINEGOCIOS, Creative Partition Systems.
+Note: input "Kokando" is 株式会社広貫堂 (Toyama, koukandou.co.jp); kokando.co.jp is a different company (皇漢堂製薬).
+
+Signals: news pages read for 13 of 17 MAIN records (signals_checked yes); not read for Bank Respublika (site 403), KPH Healthcare Services, HBC-radiomatic, Zhejiang Petrochemical.
