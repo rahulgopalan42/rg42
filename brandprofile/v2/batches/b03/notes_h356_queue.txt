@@ -1,0 +1,46 @@
+h356_queue (queue mode), 30 Nov 2026. INPUT in_h356.jsonl: 80 lines, all worked through.
+
+RESEARCHED
+MAIN (19): FICT (C), BandLab (B), Aspire Pharma (A, revenue GBP 118.2m FY2025 from Companies House accounts), Arbor Lodging (C),
+Jawa Motorcycles / Classic Legends (C, low conf), Styrkás (A, ISK 58.9bn sales 2025, annual report), Canadian North (C),
+Cegal AS (C), Çiftay (C), Blundstone (C), ConnectWise (A, USD 243m revenue / USD 1.2bn valuation 2019), PREBEL (B),
+GRUPO DEFA (B), Autosécurité (C), RJ Schinner (C), Yoshino Gypsum (A, JPY 123.6bn 2019 per ja.wikipedia), Ergomed (A,
+GBP 145m revenue 2022; Permira take-private GBP 703m), Startorus Fusion (A valuation implied by Hurun unicorn index named on
+its own page, low conf), Stanley PMI (C).
+WATCH (36): Legal Vision, Bunny Studio, African Century, Arxes-Tolina, Filament, Pigments Services, GODPROEX, Osigu,
+Carolina Ale House, Caliola Engineering, Clientis AG, Bolcahindi, Chengdu Zhongxinhai, Answer, Hoburne, Alfons Håkans,
+SORA Technology, Kässbohrer Transport Technik, Empresa Monforte, Andrew Scott, Fuzhou Minyun (branch), Carman's Fine Foods,
+Obermeyer, Wanma, Global Communication Net, Crevier, Thirty-One Gifts, Tecnimede, Librelato, Faïencerie de Gien, Thunkable,
+Schroth Safety, SaxonQ, Steinex, Marcos Automoción, NJ Lenders.
+
+LEFT OUT (DUPS, 25)
+Listed: Beijing Qihu Technology (Qihoo 360, SSE 601360; link by name only), OKM Corporation (TSE 6229), PCCW (SEHK 8),
+EFG Hermes (EGX/LSE), MindChamps (SGX announcements 2026), Delta Brac Housing Finance (DSE), LG Innotek (KRX), Kingdom Holding (Tadawul).
+Already delivered / master: Amadys (= Netceed, delivered b03; amadys.com redirects to netceed.com), Indonesia Port Corporation
+(= Pelindo, delivered), Coral Seyahat (= Coral Travel, delivered), Memac Ogilvy (Ogilvy delivered), JSR Micro Kyushu (JSR in master),
+Base (Telenet brand; Telenet in master).
+Not a separate company / single site or concession: Copenhagen Records (UMG label), Cook Compression (Dover), IDEXX Water LATAM,
+TRANSPORENT (trades as Sixt), Postbank (Deutsche Bank branch), Ingulets (single plant; owner not confirmed on a page),
+Auckland One Rail, Queen Alia airport (AIG), Mumbai International Airport.
+Not a commercial prospect: Icahn School of Medicine at Mount Sinai, ICI Radio-Canada Télé.
+
+NO PAGE (written to WATCH with lead figure marked unverified): Filament (EQT page did not show it), Pigments Services and Answer
+(BDC borrower lines only), GODPROEX (godproex.com does not resolve), Bolcahindi (503), Chengdu Zhongxinhai, Andrew Scott,
+Fuzhou Minyun, Wanma (503), Global Communication Net, Thirty-One Gifts (503, wiki 404), Tecnimede (403), Thunkable (404),
+Marcos Automoción (empty page), NJ Lenders, Carman's (site 503/timeouts; ATO figure from lead).
+
+REFUSED SITES (not retried, other sources used): aspirepharma.co.uk 403 (used Companies House accounts), carolinaalehouse.com 403,
+canadiannorth.com 403 (used Wikipedia), connectwise.com 403 (Thoma Bravo page, Holland & Knight release), trendstop.levif.be 403,
+tecnimede.com 403, contractpharma.com 403. No user agent changes; Companies House document fetched with curl's default agent;
+Supersociedades figures from datos.gov.co (official open data, class A).
+
+NOTES ON FIGURES
+- ISK and COP are not in the brief's rate table: ISK at about 0.0072, COP at about 0.000245 (the rate the lead used).
+- BandLab: equity from rounds USD 53m (Dec 2021) + USD 25m (May 2023) on pages; a USD 12m Apr 2022 extension seen only in a
+  search headline (marked estimated, source 'search snippet of ...').
+- Blundstone: '25 million pairs of the 500 series' seen only in a search summary; Stanley PMI employees (1,500) from PitchBook only.
+- Yoshino Gypsum revenue is 2019 and from Wikipedia (kind estimated). ConnectWise and Ergomed figures are 2019 and 2022.
+- Startorus: valuation of USD 1bn+ is inferred from 'Hurun Global Unicorn Index 2026' named on its own site; no funding figure.
+- Cegal revenue rests on a largestcompanies.com list (unverified); qualifies on Route C (800+ staff, nine countries, page-stated).
+
+WebSearch used: 6 of 6 (BandLab, Aspire Pharma, Blundstone, ConnectWise, Stanley/PMI, Ergomed).
