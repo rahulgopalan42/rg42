@@ -1,0 +1,32 @@
+h268_queue NOTES (30 Nov 2026). Input: in_h268.jsonl, 80 lines, all handled.
+Result: MAIN 15, WATCH 50, DUPS 15. check.py run on each name with and without website, without suffix and under alternative names.
+
+MAIN (route): Railway (A funding, USD 100M Series B Jan 2026), Cathay Life Insurance (A revenue, old Fortune figure), Cecabank (A on profit EUR 98.4M 2025),
+Eurofragance (A revenue CHF 185M 2025; Givaudan majority stake pending), Tikkurila (A revenue 2021, PPG subsidiary), Jason's Deli (A revenue USD 405M 2021, Wikipedia),
+Ahava (A revenue >USD 150M as of 2015, stale; Fosun-controlled; settlement-production controversy noted), Global Hotel Alliance (C), Mrs. Fields (C),
+Bravus Mining and Resources (C), Buy It Direct (C), Coburn Supply Co. (C, both indicators from one ranking table: unverified), Burak Tarım Ürünleri (B),
+RiksTV AS (B, recurring subscription revenue as support), Entur (B, state backing; brreg open-data figure; weak commercial prospect).
+
+DUPS: listed - Arif Habib Corporation (PSX), Binh Minh Plastic (HOSE), btc (BSE Botswana), Supermaxi (Corporación Favorita, Quito/Guayaquil exchanges);
+master/delivered - Coop Schweiz (master as Coop Group), SAME Deutz-Fahr (delivered b03 as SDF Group); not separate - Dalmia Group (group of listed cos),
+Hospital São Luiz (Rede D'Or units), Adecco Personnel Services (Adecco Belgian entity), Bare Snacks (PepsiCo brand), Chubb Resseguradora (Chubb entity);
+closed/distress - AzSamand (closed 2010), Tongaat Hulett (failed business rescue, liquidation hearing 2026); junk Clay rows - "None", "Não existe".
+
+WATCH: 45 leads with no route shown plus 1Kosmos (USD 57M), Peach Payments (~USD 31M), Enlighty AI, Signal (Failory USD 75.2M, unverified), Servicios WFSE Ecuador (3 staff).
+Route B revenue-band leads with no supporting strength found: Heinzmann, Sensiba, Tummers, Kimak, Tinervis, Serrano, Altaş Yağ (Çotanak), Scyne, Yamanashi Toyota,
+Shanxi Guangdayaoye, MORELCO (loss-making).
+Items needing a listing check before any use: Creative Sensor (may trade in Taiwan), Dewan Group (Pakistani group, listed affiliates likely), Sanming Steel (steel ops may sit in a listed subsidiary).
+
+no page (no page about the company could be opened; written to WATCH with lead data): Dewan Group, Eric Salmon & Partners, Fulgor Milano, Fortune Pharmacal,
+Cambodian National Insurance Company, Demontrond Automotive Group, Foshan Tianqi Copper, Gindre Duchavany, R. Carvalho Supermercado, Kimak Systems & Design,
+Tinervis Group, Serrano Autosserviço, Homeland Acquisition Corporation, Denshi Seigyo Kokusai, Advanced Cooling Technologies, Shanxi Guangdayaoye, MORELCO,
+Yamanashi Toyota, LifeLoop, Biondi Santi, Sanming Steel (list page only), Coburn Supply (ranking only), Bravus (own site 403; Wikipedia used).
+
+Refused or unavailable sites (not worked around): cecabank.es (bot challenge), bravus.com.au (403), jasonsdeli.com (403), fluke.com about/careers (403),
+coop.ch (403), heinzmann.com (503 to WebFetch), csi-sensor.com.tw (503/no text), ceres.gr and baresnacks.com (no answer), global-kinect.com (outside network).
+WebFetch domain safety check was rate-limited for cecabank.es, cathayholdings.com, fortive.com; curl with a declared research agent was used for other company sites.
+WebSearch used 3 of 6 (Railway funding, Givaudan/Eurofragance, Cathay Life figures); snippet-only figures were not recorded, pages were opened.
+
+Signals: news pages read for Railway, Eurofragance, Cathay Life (Q4 2025 summary), Archimed and Banque Heritage (WATCH); signals_checked "no" for the other MAIN records.
+Gaps: Fluke (clearly large but only a 2016 staff figure; site refused), Lotte Property & Development (legal status unclear), GROOVE X funding total, Archimed total AUM,
+Ceres Hellenic fleet, Global Hotel Alliance shareholders.
