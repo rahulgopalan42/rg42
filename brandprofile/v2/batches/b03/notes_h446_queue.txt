@@ -1,0 +1,32 @@
+h446_queue (queue mode), 30 Nov 2026. INPUT in_h446.jsonl: 80 lines, all handled. MAIN 6, WATCH 50, DUPS 24.
+
+MAIN (6): Palms Casino Resort (Route B, USD 650m purchase by San Manuel Nation 2021; owner's Yaamava' resort delivered in batch 2),
+Rain For Rent (C: 65+ locations; US, Canada, UK, Europe; Clay revenue bracket unverified), Radiant Pharmaceuticals (C: 6,500+ staff,
+exports to 25+ countries; Clay bracket unverified), Lindsay Goldberg (A: USD 24bn committed capital; Fund VI USD 4.9bn Jan 2026),
+TVS Vehicle Mobility Solution (C: ~3,000 staff, 200+ outlets; Mitsubishi Corporation investor), UNION DE ARROCEROS (B, unverified:
+COP ~400bn revenue 2024 from the list file and a search snippet only; profitable; COP rate assumed 0.00025, not in the fixed table).
+
+DUPS (24): master/delivered: Ada Support (master 'Ada'; if that is another firm, Ada Support qualifies on >USD 200M raised per
+ada.cx/about), Great Wolf Lodge (Great Wolf Resorts on master), Wings Air (Lion Air Group on master), Ukroboronprom (master as Ukrainian
+Defense Industry), RECARO Aircraft Seating (Recaro Group delivered b03), UD Astra Motor Indonesia (UD Trucks / ASTRA delivered).
+Listed: Kot Addu Power (PSX), MTNL. Merged/closed/acquired: Husky Energy, Wilko, Parkia (now Indigo Neo), MMCinemas (Cinemex), Axis
+Security (HPE), Democrance (Igloo). Not separate / division: State Insurance (IAG NZ), Hand Held Products (Honeywell), Harvest Records (UMG),
+Nokia Solutions and Networks Asset Management Oy. Funds / holding vehicles: Convergence Partners Communications and Digital Infras funds,
+FlyWheel Acquireco, BCC CPK investments, GAPCO AIV Interholdco, Tank Infra (PTT platform).
+
+WATCH: mostly small firms with no figure (start-ups, regional services) and leads whose only figure is a ranking position.
+'no page' (WATCH with lead figure, nothing readable): Adepto, King Savers, Dekopasaj, Besson Chaussures, Caring, Greenridge Property,
+Jinjiang Pengde Textile, Baoning, Growth Properties Hospitality Management, Handshake Software, Us Health Partners, Betonbau Group,
+KK Supermarkets, Activa International Insurance Company, Dharm Diam, Fowle & Co Limited, Comercial Amar Hermanos.
+
+Refused sites (final, not retried by any tool): wilko.com (403), carlyle.com (403 Cloudflare), dekopasaj.com (403 bot check),
+besson-shoes.com (403 bot check), kingsavers.mu (403), iag.co.nz (403), caring.co.kr (403), palms.com (403 to WebFetch; the session's
+permission check then refused a command that included it, so it was not read), blackstone.com (403), unquote.com (login wall).
+Not reachable (proxy 502 / no answer, not refusals): brisker.nl, betonbau.de, routier.ro, unionarroceros.com, hochuen.com, anemos.aero,
+dharmdiam.com, baoningcu.com, growthproperties.com, handshakesoftware.com, ushealthpartners.com. WebFetch domain checks were
+rate-limited for a period (ada.cx media centre, recaro.com, several others); curl with an automated-research agent string was used
+for sites that had not refused. 4 of 6 WebSearches used (RECARO revenue, Net Health owner, Axis/HPE, Unión de Arroceros).
+
+Leads for other researchers: Air Nostrum (the regional airline, check.py NEW) is a stronger prospect than its MRO subsidiary;
+Igloo (insurtech that absorbed Democrance) not checked.
+Signals: news pages read for Lindsay Goldberg, Rain For Rent (no post after 2022) and Palms / Great Wolf via Wikipedia; others not.

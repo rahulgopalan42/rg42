@@ -1,0 +1,22 @@
+h442_queue - queue researcher, 30 Nov 2026. INPUT in_h442.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (8): New York Mets (A, valuation USD 3.2bn Forbes est. + USD 2.4bn 2020 purchase), Thinventory/ByBox (C), Mosaic Health (C, USD 4bn revenue projection by Elevance executives), TouchTunes (C), Trime (C, low conf: no revenue; Platinum Equity majority deal Oct 2026), New Horizon Academy (C: 104 centres, 2,650+ educators), Vulcan Moatize/Nacala (C, low conf: coal; production wording unclear), MPT Myanmar (C, low conf; compliance flag: state enterprise of the military-led government).
+WATCH (52): includes Route B-band figures without supporting strength (Boreal Buss NOK 1.25bn, Only Tickets EUR 109M, Layer 8 Networks AUD 174.9M ATO, C.I. Carbocoque COP 404bn loss-making, Lambrechts EUR 87M unverified), Clay-bracket-only National Heritage Academies, and small start-ups/portfolio leads.
+
+LEFT OUT (DUPS, 20)
+listed: Vopak (Euronext), Semen Indonesia (IDX:SMGR)
+already delivered / in master / F1 partner: Ukrainian Railways, LGT Bank, Argus (= Argus Media), Helaba Invest, Village Roadshow Theme Parks, Deloitte Consulting & Advisory, Vietravel (same brand as Vietravel Airlines), Old Course Hotel (single hotel of Kohler, in master)
+not a separate company / merged / closed: QuadPay (Zip Co), Paxata (DataRobot), Evialis (InVivo/Solevial), Autotalks (acquired), CMGC (now Wellpath), Baishengcanyin (Fuzhou entity of Yum China, inferred from the name 百胜餐饮（福州）), Hifa Oil (sub-brand of Hifa Petrol), Telefunken Semiconductors (insolvent 2013), Tursa (3 Hilton hotels of Sabancı)
+not a commercial prospect: AarBus / Aarhus Sporveje (public bus operator under Midttrafik)
+
+NO PAGE (written to WATCH with lead data marked unverified): Happ. (appworks.tw fetch safety check rate-limited), Git N Go (CSP 403, domain parked), Bayou (Ares 10-Q too large to fetch), GoShare (goshare.co 403), FJC Topco (trading business unknown), Lambrechts (Trendstop 403; own site not found), Smashfoods, Money Square Holdings.
+
+REFUSED / UNREACHABLE SITES (not retried by any other route): cspdailynews.com 403; trendstop.levif.be 403; goshare.co 403; sydenhams.co.uk 403; fiercehealthcare.com 403; beckerspayer.com 403; unquote.com 429. DNS not resolved in this session (outside allowed network): money-square-hd.co.jp, minacia.co.jp, vulcan.co.mz, telefunken-semi.com, lambrechts-herentals.be.
+
+LEADS SEEN, NOT IN INPUT (not checked further)
+- Wellpath (US correctional healthcare, H.I.G.; ~USD 1.5bn revenue at the 2018 merger, ~15,000 staff) is NEW per check.py but filed Chapter 11 in Nov 2024 and faces 1,395+ lawsuits: distress and compliance, not proposed.
+- Hifa Petrol (Bosnia and Herzegovina fuel retailer) NEW per check.py; not researched.
+- Gantner's likely parent Salto Systems already delivered b03; Bexel's parent SM Group already delivered b03; Kaler Kantho's parent Bashundhara Group is IN MASTER (kept in WATCH as a marked subsidiary).
+
+WebSearch used: 4 of 6 (ByBox revenue, Mosaic Health, Vulcan Moatize, CMGC).
