@@ -1,0 +1,19 @@
+r63_queue NOTES (30 Nov 2026). INPUT in_q63.jsonl: 80 lines, all handled (Clay rows and the Handelszeitung/D&B Swiss list and Forbes Polska 2025 rows).
+WebSearch: 0 used (limit 0). WebFetch only, normal agent. No git.
+
+RESEARCHED: MAIN 38, WATCH 12.
+MAIN Route A (revenue on a ranking or page): CH Media (input AZ Medien), Interhome, Beauty Alliance Schweiz, Eveline Cosmetics, Martins, Camion Transport, Visilab, Holdinova (ex Holdigaz), EBL, Stadtwerk Winterthur, St. Galler Stadtwerke, Variosystems, Centravo, Schmid Gruppe, Trisa, Florin, Kirchhofer, Mediaposte, Apart, Victoria Dom, CLIP Group, Piekarnia Oskroba, Coop Vitality, Mystic Lake Casino Hotel (sponsorship + indicators).
+MAIN Route C (indicators; revenue only a Clay bracket, marked unverified): Lucky Brand, Maersk Container Industry, Maison Margiela, Max Fashion, MRC Group (incl. Marco MKT), Lucta, MCI Group, Mondo (input Mondo America), Muller & Phipps Pakistan, Naranja X, McCann (input McCann UAE, researched as global network), Microland, MCM Worldwide, MCV Egypt.
+WATCH: MAF Shoes, Majestic Pride Casino, Maverick Gaming (Chapter 11 Jul 2025), Marchon Eyewear, MP Group, MSX International, Mitra Prodin, Modenik Lifestyle, Mutual Funds Karo, Elmin Aga & Sohn Holding, MediaHub Egypt, Meduca.
+
+LEFT OUT (DUPS 30): already delivered or in master 11 (Bernina, Lionbridge Games, LRS, Sigvaris, Martur Fompak, MED-EL, Rado, NZZ, Mammut, Nando's SA, Makro Atacadista); McDonald's franchisees 4 (McDonald's flagged by check.py as F1 partner via Arcos Dorados; they have no own brand); Mercedes-Benz national entities 2 (F1 PARTNER brand); national entities/divisions of other groups 8 (LG Electronics Brasil, Minth North America, Veritas Schweiz, Leo Colombia, LVMH Fragrance Brands, Coop@home, Top Tip/Lumimart = Coop's Livique, ERNI = TE Connectivity brand); closed/merged 2 (MC Sports liquidated 2017; Interroute acquired by GTT 2018); not a commercial prospect 1 (Monash PhD Internships); no identifiable company 1 (mLive77); same company 1 (Marco MKT = MRC Group; NOT the Spanish PR firm 'Marco' delivered in b02).
+
+PARENT ON MASTER OR DELIVERED (kept and marked): Maison Margiela (OTB in master), Max Fashion (Landmark Group in master), Marchon (VSP Vision delivered), Mediaposte (La Poste Groupe delivered), Coop Vitality (Coop in master), Maersk Container Industry (parent A.P. Moller-Maersk listed).
+Possible conflicts: Visilab majority owner GrandVision (EssilorLuxottica group, owner of Ray-Ban/Oakley F1 deals per check.py) - parent chain not confirmed on a page.
+
+NO PAGE (figure from lead only, in WATCH, unverified): MSX International (msxi.com 403, refused), MediaHub Egypt (no website), Meduca (meduca.cl does not resolve), Elmin Aga & Sohn (only the ranking line).
+SITES REFUSED (403, not retried): marchon.com, maxfashion.in, landmarkgroup.com, msxi.com. Other failures: camion-transport.ch (no website active), martinsdistribuidor.com.br (503), trisa.ch (500), mcsports.com and clip.pl (DNS), victoriadom.pl (empty page), several Wikipedia titles 404 (used Wikipedia search pages instead).
+
+DATA NOTES: Eveline - Forbes PL PLN 1,085m vs pl.wikipedia 2024 PLN 657m (profit PLN 91.6m); both kept. Visilab ranking CHF 232m vs CHF 251m (2017). EBL CHF 229.8m (2019). CH Media CHF 406m (2025) is the operating company of AZ Medien. Schmid CHF 210m (2025).
+OPEN: owner not on a page for Beauty Alliance (equal-share AG), Holdinova, Centravo, Coop Vitality, Variosystems, Lucta, Apart, CLIP, Oskroba, MCI Group, MRC Group, Microland, MCV, Mondo, St. Galler Stadtwerke. Parent listing to confirm: HomeToGo (Interhome), Grupo Financiero Galicia (Naranja X), McCann's parent, Sungjoo Group (MCM).
+Low-fit note: many Swiss rows are domestic utilities and local firms (fit mostly 0-1); kept because they meet Route A, not because they fit.

@@ -1,0 +1,23 @@
+r58_queue (queue mode), 30 Nov 2026. INPUT in_q58.jsonl: 80 lines (49 Clay rows, 31 independent web research rows from the elEconomista Spain ranking and the Handelszeitung Swiss top-500 list). All 80 handled.
+
+RESULT: MAIN 18, WATCH 12, DUPS 50.
+
+MAIN (route): Atotech (A, revenue USD 1.2bn 2024, MKS brand), Arxada (A, CHF 2bn 2025 sales), Suntory Global Spirits / Beam Suntory (A, USD 3.1bn per Wikipedia, undated; parent Suntory Holdings already delivered b01, kept and marked),
+Sesé / Trans Sese (A, ranking revenue EUR 387m; 15,000 staff, 15 countries), Grupo Puentes (A, EUR 342m 2024), Costa Food Group (A, EUR 359m 2024), PVH (A, ranking EUR 384m), Cincaporc (A, EUR 353m 2024, EBITDA EUR 27.6m),
+Harinera del Mar (A, ranking EUR 382m; looks high for one mill, flagged), Nedgia (A, EUR 360m 2024; Naturgy group), ESA Switzerland (A, CHF 369m 2022 ranking),
+AVENIR GLOBAL (C), Behaviour Interactive (C), Boccard (C), Biomerics (C), Bocar (C), Arterra Wines Canada (C), Biotech Healthcare Group (C).
+Route C records rest on page indicators only; their Clay revenue brackets are marked unverified in exception_note.
+
+WATCH: ARLANXEO (site renders by script: no owner or figures; Aramco ownership NOT confirmed on a page), BAC Baltimore Aircoil (Amsted unit, no figures), Balmain (only 2015 revenue estimate and 2016 purchase price), BOND, Best Version Media, Brandy Melville, Bray International,
+and 'no page': Bitcasino (403), Bizgurukul (403), Network Steel (elEconomista 410, no site found), B Plus Giocolegale (betplus.it outside allowed network), Aurbindo EMS (no website).
+
+DUPS: listed 13 (Banco de Bogotá, BCP, Banco de Occidente, Banco Macro, Bancolombia, Bandhan, BPI, BBVA Argentina, BBVA Colombia, Merlin, Audax, Inficon, Brisa Bridgestone Sabancı); master or delivered 14 (Ariat, Kistler, Boyner, Barrière [found only under 'Groupe Barrière'],
+Associated Wholesale Grocers, Banco Popular Dominicano, Bimba y Lola, Bitzer, Juan Fornés = masymas, DISA, Dyneff España, Atende = Clece, Alpa = Uvesco, Atlantis = Kerzner International); national entities/plants of multinationals (Nokia Spain, BorgWarner Spain, Nippon Sanso España, Denso Barcelona, BBVA México,
+Bosch Brasil, Bosch Global Software, Boston Scientific Costa Rica, DHL Parcel Iberia, Brink's Brazil, Brenntag Química, Lactalis Forlasa, Aldi Pinto, Hermanos Fernández López = Orsero, Acciona Generación Renovable, Arctic = Beko Romania); holding/finance vehicles (Holding de Negocios de Gas, Endesa Financiación Filiales, BRG Sports);
+not a commercial prospect (Kantonsspital Graubünden, Olympic Broadcasting Services [IOC], Bristol Waste Company [council-controlled], Basic Computer Skills).
+
+Sites refused (final, not worked around): bancodeoccidente.com.co 403, nedgia.es 403, bizgurukul.com 403, bitcasino.io 403, grupofernandez.es 403. Not reachable: betplus.it (DNS outside session network), atlantis.com 503, ranking-empresas.eleconomista.es intermittently 410/429.
+Wikipedia answered 429 several times; used company sites first.
+
+Follow-ups: Riddell (BRG Sports' remaining operating business, check.py NEW) not researched; owners still to confirm for Arxada, Sesé, PVH, Puentes, Costa Food, Behaviour, Avenir, Bocar, Biomerics, Arterra; Harinera del Mar revenue to confirm.
+signals_checked yes for Sesé, Behaviour, Arxada, Arterra, Bocar, Biomerics (and WATCH: ARLANXEO, BAC); the rest no.
