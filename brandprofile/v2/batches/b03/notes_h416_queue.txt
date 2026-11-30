@@ -1,0 +1,37 @@
+h416_queue (queue mode), 30 Nov 2026. INPUT in_h416.jsonl: 79 lines, all checked with check.py (with and without website, without legal suffix, English/trading forms, parent names).
+Result: MAIN 12, WATCH 37, DUPS 23, not researched 7 (79 in total).
+
+MAIN (12):
+- WellSky (input "Kinnser"; Kinnser was absorbed into Mediware/WellSky): A, valuation over USD 3bn (2020 press, TPG + Leonard Green). Old figure.
+- ROSEN Group (Stans, CH): C, 4,000+ staff, 110+ countries; Partners Group investment (stake unknown). check.py POSSIBLE matches (Rosendin, Rosenberger, Rosen's Diversified, Rosenthal) are different companies.
+- Relias (Bertelsmann Education Group; Bertelsmann delivered b03, private): C, 13,000 organisations; conf low (no Relias revenue).
+- Jeanologia (Valencia; Carlyle since Dec 2018): C, 70+ countries, 1,000+ clients, 4,000 machines.
+- Cadence Education: C, 350+ schools in 30 US states; revenue only a Clay bracket (unverified).
+- POWDR (input "Snowbird"; Snowbird is one of its 7 resorts): C.
+- AGUNSA (input "Agencias Universales S a"): C; 99.578% owned by listed Grupo Empresas Navieras (SNSE: NAVIERA, revenue USD 1,101m FY2025). USD 799.3m 2024 sales seen only in a search summary (marked estimated). OPEN: whether AGUNSA's own shares trade (231 shareholders on its register).
+- Parasol Group (Caroola Group): C, 250,000+ contractors paid; conf low.
+- Papadopoulos (E.J. Papadopoulos S.A.): A, EUR 233.8m sales 2023, profitable, 1,607 staff, 69 countries, shares not listed (audited FY2023 notes PDF). Strongest record of the file.
+- Syndicate Holding Group (SHG, Riyadh): A sponsorship, Al-Nassr front-of-shirt USD 40m / 3 yrs (press estimate) and Saudi Jockey Club platinum sponsor (Sep 2025). Owner and website unknown.
+- Trofa Saude: C, about 25 hospitals and clinics, largest private operator in northern Portugal; Vila Nova family.
+- Anhui Qianwei New Material Technology (安徽潜威新材料科技有限公司): A on a lower bound (ranking entry threshold CNY 3.933bn, 2023); ranking-only record, owner NOT checked (needs the owner check: may belong to a listed group).
+
+LEFT OUT (DUPS 23): already known: Zhong Lun (delivered b03), ICICI Prudential AMC (ICICI Prudential Mutual Fund delivered b01), Spitz (S. Spitz in master), Setur Marinas (Setur delivered b03), BigMat Tevisa (BigMat delivered b03), Chery Jaguar Land Rover (sells only JLR brands; JLR delivered b03), Spacemob (acquired by WeWork 2017; WeWork delivered). Listed: SBA Communications (NASDAQ), Thai President Foods (SET: TFMAMA), Himalayan Bank (NEPSE), Hinopak Motors (PSX: HINO), Abu Qir Fertilizers (EGX), Caris Life Sciences (NASDAQ: CAI). Not separate: Rofin (redirects to Coherent), Firesprite (PlayStation Studio; SIE in master), Stora Enso Wood (division), Papastratos (PMI subsidiary; PMI owns ZYN), Eldon (redirects to nVent Hoffman), Continental Benelux (Continental AG sales entity), Liberty Costa Rica (Liberty Latin America country brand), Confiserie Roodthooft (brand of Astra Sweets), Duden Institute (Duden franchise network), Caraustar (Greif since Feb 2019).
+
+WATCH (37): no route shown: Simoniz, Liaigre, First Aid Beauty (P&G brand), Lival (EUR 112m, Route B band, no support), Marketing Petroli (4 staff), Rekab (SEK 1.3bn, subsidiary of listed Wästbygg Gruppen), Nurel (EUR 112.9m, Grupo SAMCA), Mac Puar (EUR 112.6m), SOBERANA (COP 422.9bn, <1% margin), Producto, Corbett Bookmakers, Partridge of Hampshire, Cornthwaite, Planted Solar (about USD 64M equity), Quorso, Circulose, Anima, Config, AcreTrader, Thai Maritime Navigation, PNCC, Freedom Fuels, Jinjiang Aide Garment (晋江艾德服饰, the lead's "Aidefushi"), Tynor (Kedaara 2026, 60 countries), Tirupati Group (2014 data only), Bolt Insight, Cowork Latam, fiCommerce, AE Live (ex Alston Elliot; aelive.com parked), Beming, QCP Group, Haixiang Auto Group, Fetcch, Financière de l'Arc, Avalign Technologies, AMDT (AUVESY-MDT, input "Auvesy"), Corner Bakery.
+
+NO PAGE (written to WATCH with the lead figure marked unverified): Marketing Petroli (topfirme 404 on reopen), Producto (producto.com.au did not resolve), Corbett Bookmakers (corbettsports.com 503), Partridge of Hampshire (no site found), Cornthwaite Holdings (cornthwaite.co.uk parked), AcreTrader (503), Corner Bakery (restaurantbusinessonline.com 403, site did not resolve), Beming (beming.fr 503; only the investor list).
+
+NOT RESEARCHED (7, no page identifying the company):
+- Eres Gestion: eres-group.com 403 (refused, final); Eurazeo search shows no result.
+- BlueArch: not on page 1 of incubatefund.com portfolio (pages 2-11 not read).
+- KEYPORT SOLUTIONS: keyportsolutions.co.jp did not resolve; not in the visible part of the Advantage Partners portfolio page.
+- Maris Investments: GTCR portfolio URL (from its sitemap) returned a 307 redirect; not followed further.
+- Audria Group: the BXSL SEC filing exceeds the fetch size limit; no other page found.
+- Bong Mining Co: en.wikipedia Bong_Mines returned 404 (Wikipedia rate limiting); single Liberian iron-ore mine and railway per the lead.
+- Philippine Sinter: philsinter.com.ph did not resolve; the lead was a recalled name (parent JFE Steel, delivered b03, per check.py).
+
+Refused / not reachable: investor.carislifesciences.com 403, setur.com.tr 403, papadopoulou.gr/en/company 403 (the FY2023 accounts PDF on the same site opened normally), auvesy-mdt.com 403, eres-group.com 403, restaurantbusinessonline.com 403, axios.com 403, businesswire.com 403, storaenso.com 403. Domains that did not resolve: tirupatigroupug.com, corner-bakery.com, macpuar.com, lival.fi, producto.com.au, partridge-uk.co.uk, philsinter.com.ph, syndicate.com.sa, keyportsolutions.co.jp, tmn.co.th. Safety-check rate limit hit once (several domains); retried once later. No workaround attempted.
+
+Leads for a later run: Astra Sweets (Turnhout; NEW), Grupo SAMCA (Nurel's parent; NEW), Grupo Empresas Navieras (listed), Caroola Group (NEW; same prospect as Parasol).
+WebSearch used 6 of 6 (WellSky ownership, Agunsa revenue, Papadopoulos turnover, Syndicate Holding / Al-Nassr, Caraustar / Greif, Anhui Qianwei shareholders). Figures taken only from pages opened, except AGUNSA's USD 799.3m (marked estimated, "search snippet of" the report URL).
+Conversions: EUR 1.10, SEK 0.095, CNY 0.14, AUD 0.66, SAR 0.267 (brief table); COP at the lead's rate.
