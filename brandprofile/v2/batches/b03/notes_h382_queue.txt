@@ -1,0 +1,39 @@
+h382_queue - queue researcher, 30 Nov 2026. INPUT in_h382.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (14): Fotile (Route A, revenue CNY 17bn+ 2025), Weishaupt (A, EUR 926m 2024), Apryse (C), Tangerine Bank (C), Intelex (B, USD 570m acquisition 2019),
+  Trade Bank of Iraq (A state backing; 2016 figures, compliance to screen), Thetford (C), 0x Labs (C; USD 70m Series B confirmed), Litmos (C),
+  Schoenherr (C), Genoa Healthcare (C; parent Optum is on the master: kept and marked), Diverse (C), Oasis Fertility (C), Ehitustrust (B, EUR 74.6m).
+WATCH (41): Frontenac (USD 3.8bn committed < AUM threshold), Natural Balance, Telrad, Boval, Artcaffé, Beacon Industrial Group, Mogrify, Cicada,
+  HG Power Transmission, Bankers, Bunch, Onato, Evolo.AI, Almouneer, Ünika, ContactMonkey (USD 55m), Deutsche Investment KVG, Neudoerfler, Resharp,
+  Guy Savoy, Malagos Chocolate, Service First Mortgage, Valley United Co-op, Aries Alliance (2020 safeguard), Comptoir de Location, Dosa Plaza,
+  Taiwan Rolling Stock (China Steel subsidiary, 255 staff), Sigma Co. Hiroshima (not the delivered camera maker Sigma Corporation), Brico Belgium,
+  Layden Group, Bourne Group, Brede Management Consultants, Ouro Verde, ILA Vietnam, Registered Nurse Experts, CIAMSA, Vallecilla, Sayınlar Gıda,
+  Peppermint Hotels, Eveready Pictures, Elles Oberflächen Systeme.
+
+LEFT OUT (DUPS 25)
+  listed: nLIGHT, Mothercare (AIM), CyCraft (TWSE Innovation Board 7823), Osang Healthcare (KOSDAQ 036220)
+  not a separate company: Disney Publishing Worldwide, Disney Advertising, Reuters Connect, YIT Danmark, IQVIA RDS Spain, ALSOK Fukushima, Abbott Ecuador,
+    Hutch Sri Lanka (CK Hutchison), Phyathai Hospitals (BDMS brand), Precise Mortgages (trading name of CCFS), Pavilion Energy (now Shell; redirect),
+    Aurexia (now Sopra Steria; redirect), Guangdong Jingda enamelled wire (Foshan base of SSE-listed Jingda 600577; link by name/location),
+    Baltijas Tranzita Serviss (redirects to Freeport of Riga)
+  holding / finance vehicle: Nordic Ferry Infrastructure (over Molslinjen and Torghatten, both ALREADY DELIVERED), Thevelia US
+  already delivered: ARENIMAR (HM Hotels)
+  not a commercial prospect: National Dairy Development Board (statutory; Mother Dairy IN MASTER), Termoficare Oradea (municipal heating)
+  closed / administration: Zender (active 1969-2008), Larco (special administration, asset tender)
+
+NO PAGE (written to WATCH with lead marked unverified): Brico Belgium (brico.be and trendstop 403), ILA Vietnam (ila.edu.vn 403), Registered Nurse
+  Experts (503), CIAMSA (503), Vallecilla (host did not resolve), Peppermint Hotels (did not resolve), Eveready Pictures (did not resolve),
+  Ouro Verde (did not resolve; search summaries say it merged with Unidas in Oct 2022 = Grupo Unidas, Unidas ALREADY DELIVERED b03: likely a duplicate,
+  three Brazilian press pages answered 403), Bourne Group (business unknown), Brede (business unknown; brede.com.au empty index).
+
+REFUSED SITES (403, not worked around): phyathai.com, ila.edu.vn, brico.be, trendstop.levif.be, brasilturis.com.br, mercadoeeventos.com.br, garagem360.com.br.
+Hosts that did not resolve from this session: ouroverde.net.br, diverse.pl, telradnetworks.com, beaconindustrialgroup.com, hgpower.com.my,
+  laydengroup.com, valleyunited.coop, vallecilla.com.co, peppermint-hotels.com, evereadypictures.com.
+Other: genoahealthcare.com domain safety check was rate-limited once (second try opened); TİM 1000 PDF exceeded the fetch size (Sayınlar figure kept from the lead).
+
+WEBSEARCH: limit was 6; I ran 7 (Fotile revenue, Weishaupt turnover, Intelex price, 0x funding, Osang listing, Brede, Ouro Verde) - one over the limit, my error.
+  Figures used were read on opened pages (jiemian.com, schwaebische.de, ishn.com, theblock.co, alphasquare.co.kr), except where marked as search-only
+  (0x Series A USD 15m not counted; Ouro Verde merger kept as unverified in WATCH).
+Name checks: check.py run on names with website, without legal suffix and English forms; nothing excluded on the older sheet. Sigma Co. (Hiroshima) is a
+  different company from delivered Sigma Corporation. HQ fields left blank where no page stated them (Apryse, Intelex, Trade Bank of Iraq city).

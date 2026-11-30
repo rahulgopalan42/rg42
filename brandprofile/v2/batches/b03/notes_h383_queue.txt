@@ -1,0 +1,21 @@
+h383_queue (queue researcher), 30 Nov 2026. INPUT in_h383.jsonl: 80 lines, all handled.
+Researched: MAIN 17 (Route A 4: Disneyland Paris, PCSO, Taiwan Sugar Corporation, Norstella; Route B 6: Tollenaar Industries, Zalaris, Moldova Farming, Durack Civil, Aussafer, Jaboneria Wilson; Route C 7: Solarwatt, Mang Inasal, Lifeways, Gentiva Health Services, Furniture Village, Pickalbatros, Barogo). WATCH 43. DUPS 20.
+check.py run on every name, with website where known, without suffix and in English / local forms (Dr. Oetker, Ryohin Keikaku, Taisugar, Euro Disney, Consydera, Distribuciones Juan Luna, 金意陶, 每日黑巧, 하이파킹, Kona BidCo, Mars...).
+
+Left out (DUPS): already on master or delivered 7 (Oetker Group = Dr. Oetker; Syntegon Telstar = Syntegon b01; Riyadh Air Metropolitano = Atletico de Madrid / Riyadh Air; Fullgoal; Shardul Amarchand Mangaldas; Otokoc; Pulianjishu = 普联技术有限公司 = TP-Link, on master); listed 5 (PPB Group, New Vision Group, Thunder Tiger, Muji/Ryohin Keikaku, Lavipharm - Lavipharm's current trading not re-confirmed, Wikipedia infobox says "was Lavi"); not a separate company 3 (Disney Theatrical Group, Roche Finland, Bridgestone Europe); closed or merged 3 (Baltimore and Ohio Railroad, Windflow Technology, EXIM Bank Bangladesh merged into Sammilito Islami Bank); not a commercial prospect 2 (RGMBS 2024 = an event; Shanghai Clearing House = state market infrastructure).
+
+Points to note:
+- Zalaris was delisted from Euronext Oslo Bors (last trading day 10 Nov 2026) after Kona BidCo's offer: now private and eligible. Backers of Kona BidCo not named on any page opened. Its revenue rests on a directory row (largestcompanies.com, year not stated): marked estimated / unverified.
+- Taiwan Sugar: Wikipedia infobox shows ticker 1237.TW while the article and press call it an MOEA state-owned corporation; listing not confirmed on an exchange page. Revenue NT$31.6bn 2025 from Economic Daily News. TWD, PHP and RON are not in the brief's rate table: approximate rates used and said in exception_note.
+- Moldova Farming: topfirme shows RON 343.1m turnover 2024 (the input's "EUR 98.4m" does not match); registered activity is cereal farming, not alcoholic drinks.
+- Furniture Village: the ~GBP 400m FY2025 sales figure was seen only in a search-result summary (article page 404): marked estimated, source "search snippet of ...". Route C rests on 1,050 staff and 50+ stores.
+- Norstella valuation (~USD 5bn, 2022) is a deal-site estimate; EU merger filing confirms joint control by Hg, WCAS and Warburg Pincus. Hg itself was delivered in b01.
+- Nature's Bakery: now part of Mars, Incorporated (on the master): kept in WATCH and marked.
+- Durack Civil: ATO total income figure (data.gov.au, official open data) taken from the lead, not reopened.
+- Jaboneria Wilson: site files reference Alicorp (listed, Lima) - possible parent, not stated: verify before delivery.
+- New lead for a sweep (not in my input): Sammilito Islami Bank (Bangladesh, state-owned, formed from five Islamic banks incl. EXIM; check.py NEW).
+
+No page ('no page', written to WATCH with the lead figure marked unverified): Dreamprice (403), Aptus 1724 (SEC filing too large for the reader), Divio Capital (divio.fr does not resolve; AFG member list only), CASALIMPIA (403/503), Noctua (429 twice), i-Kool 3G, Elton Oil (503), TJSB Sahakari Bank (503, Wikipedia 404), Primary Residential Mortgage (403), Tritone (503), ASK Gras Savoye (domain does not resolve; Amethis page only), Touchdown Acquirer (filing only), Sln Tekstil (domain does not resolve), VISION & MARKETING S.A.S. (domain for sale), Boutinot International (403, Wikipedia 404).
+Sites refused (recorded, not worked around): cspdailynews.com 403, disneylandparis.com 403, dreamprice.mu 403, boutinot.com 403, casalimpia.com 403, pcso.gov.ph 403, mb.com.ph 403, primeres.com 403, bus.com 403, moea.gov.tw 403, unquote.com 429, noctua.at 429.
+Grant Thornton Cheshire PDF and AFG PDF: no text layer for Lifeways/Boutinot figures (image PDF). PDF text was extracted locally from the page reader's saved copy only to read the relevant line; extracted text deleted.
+WebSearch used: 5 of 6 (Zalaris delisting, Taiwan Sugar revenue, PCSO revenue, Furniture Village revenue, Norstella valuation).

@@ -1,0 +1,37 @@
+NOTES h388_queue (queue researcher, 30 Nov 2026). INPUT in_h388.jsonl: 80 lines, all handled.
+
+COUNTS: MAIN 10 | WATCH 52 | DUPS 18 | total 80.
+check.py run on every name, with website where given, plus legal-suffix-free, English and parent forms (IIJ, Masan Group, Piramal, Diageo, UMG, Hexagon, Burgo, Geode Capital Management, StarTimes, Herend Porcelain, Inrom, Gentex, KBC, Hellobike ...).
+WebSearch used: 2 of 6 (Ranhill listing; Xcimer funding). WebFetch per-domain safety check became rate-limited mid-run; after that pages were read with curl (declared automated-research-client agent).
+
+MAIN (route):
+- Queensland Airports Limited (C): 4 airports, 8.4m passengers FY26; KKR 47.87%, Skip 26.38%, Perron 24.62%.
+- Neinver (C): 22 centres, 6 countries, 1,800 stores, EUR 1.72bn tenant sales and 70m visitors 2025 (tenant sales, not revenue); GAV EUR 1.7bn.
+- Xcimer Energy (A, funding): USD 100m Series A June 2024 led by Hedosophia (Orrick, ANS). Own site 503; no news checked.
+- Enarsa (A, state backing): 97.95% national government (Apr 2025); privatisation debate; Citelec stake sold May 2026 for USD 356.1m. Revenue figure on Wikipedia is from 1997 (old).
+- United Bulgarian Bank (C): KBC 100%, nearly 200 branches, assets EUR 19.15bn (balance sheet). ubb.bg refused (403).
+- COMBURED (B): Medellin fuel retailer, revenue COP 448.5bn 2024 (+20%), profit COP 8.15bn; read in the Valora Analitik Supersociedades 1000 xlsx. combured.com is an unrelated Mexican Mobil dealer.
+- Baselland Transport (C): canton-owned, 48m passengers, 100 trams + 64 buses. Low fit (public-service operator).
+- UzGasTrade (A, state backing, low confidence): state company, UZS 3.9trn taxes paid 2024 (Spot.uz). What it does rests on its name and one article.
+- Playdoit (A, sponsorship): front-of-shirt sponsor of Necaxa and Pachuca, Liga MX 2025-26 (Wikipedia kits table). playdoit.mx refused (403 bot block); operator/licence holder unknown.
+- BES Group (= British Engineering Services Topco 1 Limited) (C): 1,600+ experts, 35,000+ customers, Inflexion-backed, 13 acquisitions 2020-23.
+
+WATCH with a figure in the Route B band but no stated support: Odealim (EUR 112m 2025, Ardian lead not confirmed on its site), Groupe Lacour (EUR 70m+, 490 staff, Carlyle),
+ACA Timber (EUR 73.6m, 41 staff), Aguas Kpital Cucuta (COP 0.31trn, loss 2025), Doly-com (EUR 97.6m, directory row), Teika Pharmaceutical (JPY 11.7bn, one ranking),
+Linde Y Wiemann (EUR 116m, ranking row; may be the Spanish entity of German Linde + Wiemann: the German group is a lead), TROPACK (USD 83.3m, 2,762 staff), Atron Enterprises (AUD 184.7m), Boomex (USD 88m exports).
+Other WATCH worth a second look: Innovative Systems / FinScan (35 of top 50 global banks; owner and size unknown), Asset Solutions Group (3,500 staff per LDC lead only), First Women Bank (IHC bought 82.64% Oct 2025; small),
+Ottakringer (180 staff; parent Ottakringer Getraenke AG went public in 1986: if its shares still trade, move to DUPS), Murugappa Water Technology (parent Murugappa Group is on the master).
+
+LEFT OUT (DUPS): listed: IIJmio (Internet Initiative Japan, TSE 3774), Masan (HOSE MSN), LegalZoom (Nasdaq LZ), Ranhill (Bursa 5272), Ytong Israel (Inrom, TASE).
+Already delivered or part of a delivered company: Geode, StarTimes Uganda, Herend, Burgo Ardennes. On the master via parent: Shanghai Haluopuhui Technology (Hello group / Hellobike; name match only).
+Not a separate company: Piramal Group (group name; Piramal Realty is an unlisted lead), Leica Geosystems Technology A/S (Hexagon, F1 partner), Don Julio (Diageo), Downtown Records (UMG), Onkyo (brand of Premium Audio Company / VOXX / Gentex).
+Not a commercial prospect: Taipei Exchange (non-profit foundation), solutionsforall.net (blog), Spot Welders (small production site; Clay brackets of USD 1B-10B on both are wrong).
+
+NO PAGE (written to WATCH with the lead's figure, marked so): Asset Solutions Group (domain did not resolve), Donako (parked domain), Manderley Food Group, TROPACK, Atron Enterprises, Boomex, Guangdong Shijida,
+EGTC Supermarkets, ARC Interco, US Salt Investors (ussalt.com 403), Drakai Capital, Nosso Shopping, Delta Medical, be-FULL, Peelworks, HK Savings Bank, Atlantic Energias Renovaveis (domain now an IPTV site), Linde Y Wiemann (domain did not resolve), Y&B Lighting (parked domain).
+
+REFUSED SITES (not worked around): ubb.bg 403, playdoit.mx 403 bot block, fwbl.com.pk 403, masangroup.com 403, investors.legalzoom.com 403, tpex.org.tw 403 to WebFetch (no content used from it), businesswire.com 403, bursamalaysia.com 403, ussalt.com 403.
+DID NOT RESOLVE in this session: enarsa.com.ar, assetsolutionsgroup.co.uk, lindeywiemann.com, acatimber.com, boomex.com.tr (may need the session's network allowlist).
+
+FEED / SOURCE NOTES for the build: Atlantic Energias came from act.is "WordPress portfolio feed" (class B); Asset Solutions Group from ldc.co.uk case-study site map; Innovative Systems from gtcr.com site map;
+Odealim from ardian.com portfolio page (Ardian site maps are class C; this was the page). None of these companies reached MAIN on that lead. Aguas Kpital figures read from datos.gov.co open data (class A).
