@@ -1,0 +1,40 @@
+h240_queue NOTES (30 Nov 2026). INPUT in_h240.jsonl: 77 lines; 76 written, 1 not researched.
+Researched: MAIN 17, WATCH 36. Left out (DUPS) 23.
+
+MAIN (route): Velox Electro Nordics (B: NOK 1.07bn 2025, +149% growth, profitable; Brønnøysund open-data accounts), elho (B: EUR 112.7m, 8.9% avg EBITDA margin),
+Form Sünger (C: ISO Second 500 rank 35 + exports to ~100 countries; ISO "public 100%" capital share conflicts with parent Erciyes Anadolu Holding: verify),
+Maghreb Steel (A: MAD 6.2bn 2025; MAD converted at ~0.10, not in the fixed-rate table), A2Mac1 (C: facilities in 6 countries + named carmaker customers),
+Govee (C: 80+ countries, 21M app users, Texas A&M sponsorship), China Classification Society (C: 5,500 staff, 130+ offices; state-owned non-profit),
+Amic Energy (A: Amic Ukraine turnover EUR 214.5m 2022; RUSSIAN LINK flagged for fact check: ex-Lukoil networks, allegations denied, Ukrainian investigation open),
+Aviator Airport Alliance (C: 3,500 staff, Lufthansa/SAS contracts; parent Avia Solutions Group already delivered b01: kept and marked),
+Banistmo (A: USD 1.418bn sale price, assets USD 10.4bn), Capio (C: 15,000 staff, 241 units; parent Ramsay Santé is IN MASTER and listed: kept and marked),
+Chungho Nais (A: KRW 510.2bn 2025; owner Carlyle, which is a current F1 partner (Red Bull): marked in category_conflict),
+D.A. Davidson Companies (A: net revenue USD 719M FY2024 via Built In citing the annual report; own site 403), Lean Technologies (A: Series A USD 33M 2022 + Series B USD 67.5M Nov 2024, page states 100M+),
+Hygenco (A: USD 105M equity round Jun 2026, IFC/Fullerton/Siemens), Aluplast (A: EUR 300m+ revenue, 2017 figure: old), Axon' Cable (C: 770 staff, subsidiaries in 7 countries).
+
+WATCH: COFE, FlexCompute (Failory 81.9M unverified; company states only 22M + undisclosed 2026 round; has a motorsport CFD partnership), HMNC Brain Health (Dealroom 88M unverified),
+Hubei Xianliang Auto Investment, Xi'an Shunlu Logistics (input 'Xianshunlu' = 西安顺路物流有限公司), Apple Cinemas, 19six Architects, Socialinsider, Rampart Exterior Services,
+Flokser Kimya (TRY 5.1bn, Route B band, no support), AQUA (Haier Japan), J Trust Royal Bank (input ANZ Royal Bank; renamed 2019), United Racing Şans Oyunları, Comply,
+Casa Auto Group, China Construction Third Engineering Bureau, Wemhöner, Lacrem, Germans Distribuidora, Maeda Seikan, Regan (entity unidentified), NATURAL ONE (identity unresolved),
+AgriPartners, Amoy Food (CITIC; CITIC Capital already delivered), JouwWeb, Lindner Traktoren, Connectec Japan, Candela Medical (database estimates only), Babble,
+ASTCA, Alphajet Fair Investors, Eris Property Group, Wibon Construction, Broadcast | Agência Estado, An Giang Coffee, Actfy.
+Route B-band companies without a stated supporting strength (profit, growth, recurring revenue) were kept on WATCH, not loosened.
+
+Left out: listed 7 (Elior, UCB, Harmony Gold, Robi, Basler, Sichuan Leshan Electric Power 600644, Arbuthnot Latham = principal subsidiary of AIM-listed Arbuthnot Banking Group);
+IN MASTER / ALREADY DELIVERED 6 (Barceló, Fender, Pipelife Norge, Copag, PiSA Colombia, Mi Comisariato = El Rosado);
+not a separate company 7 (Ariola Japan, Bridgestone do Brasil, Bridgestone India, Cooper Lighting = business unit of Signify, an F1 partner, HALO on the Mercedes car,
+Nippon Gases = Nippon Sanso Europe, rebranded 2026, Art Series Hotels = Accor brand, Central Retail Vietnam); closed 1 (Air Dilijans);
+not a commercial prospect 2 (Athens-Macedonian News Agency, Intradel).
+
+no page (written to WATCH with the lead's figure, marked unverified): Apple Cinemas (403), Casa Auto Group (403), Eris Property Group (403), Alphajet Fair Investors (no DNS),
+Wibon Construction (no DNS), Broadcast (fetch blocked), Actfy (503), 19six Architects (not opened), Lacrem (lacrem.com no DNS; elEconomista profile opened),
+Germans (germans.com.br no DNS; ABRAS PDF opened), Maeda Seikan (maedaseikan.co.jp / maeseikan.co.jp no DNS; coki ranking opened).
+
+not researched: Nera (Poland?): the source page only names "Nera" in a teaser for a startups-of-the-month article; no page about the company found, no website in the lead.
+
+Sites refused (403, final; not retried with any other agent): applecinemas.com, dadavidson.com (and its annual report PDF), eris.co.za, casaautogroup.com, amic.pl.
+Hosts that did not resolve in this session: lacrem.com, cts-group.no, germans.com.br, maeseikan.co.jp, maedaseikan.co.jp, alphajet-fi.com, wibon.co.kr, anzroyal.com.
+Several Wikipedia articles returned 404 (Basler AG, Candela, Govee, Cooper Lighting Solutions, Aluplast EN, Maghreb Steel); German/French versions used where they existed.
+WebSearch used 6 of 6 (Leshan listing, Candela, Basler, Lean, D.A. Davidson, Chungho Nais).
+check.py run on each name with and without website, without suffix and in English/trading forms (Barcelo, Pipelife, Fender, El Rosado, Ramsay Santé, TJK, Avia Solutions, CITIC Capital, Royal Group,
+Carlyle, Signify hits recorded above). Downloaded ABRAS PDF read with pdftotext in scratchpad and deleted.

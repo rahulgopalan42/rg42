@@ -1,0 +1,25 @@
+clay_i13 (MODE clay, deeper paging, 30 Nov 2026). Industries: Entertainment Providers; Spectator Sports; Broadcast Media Production and Distribution; Gambling Facilities and Casinos.
+Filter on every query: company_type in ("Privately Held","Partnership","Self Owned"). Page caps: P1=2, P2=2, P3=1. Search only; no enrichment, no rendering, no WebSearch.
+20 Clay pages read, 376 rows saved to clay_i13.jsonl (rows appended after every page).
+
+Entertainment Providers
+- 1B-10B/10B-100B/100B-1T: pages 1-2 read (40 rows); hasMore still TRUE (stopped at cap P1=2, unfinished).
+- 500M-1B: pages 1-2 read (40 rows); hasMore still TRUE (cap P2=2, unfinished).
+- 200M-500M: page 1 read (20 rows); hasMore still TRUE (cap P3=1, unfinished).
+Spectator Sports
+- 1B+: pages 1-2 (40 rows); hasMore TRUE (unfinished). Many junk rows (federations, fan clubs, individuals) at this bracket.
+- 500M-1B: pages 1-2 (40 rows); hasMore TRUE (unfinished). Mostly US major-league teams.
+- 200M-500M: page 1 (20 rows); hasMore TRUE (unfinished). Football clubs, F1 teams (McLaren, Mercedes, Red Bull Racing), DAZN, SPORTFIVE, Stats Perform.
+Broadcast Media Production and Distribution
+- 1B+: pages 1-2 (40 rows); hasMore TRUE (unfinished). Page 2 mostly junk rows.
+- 500M-1B: pages 1-2 (40 rows); hasMore TRUE (unfinished).
+- 200M-500M: page 1 (20 rows); hasMore TRUE (unfinished).
+Gambling Facilities and Casinos
+- 1B+: pages 1-2 (31 rows); hasMore FALSE after page 2 (complete).
+- 500M-1B: pages 1-2 (25 rows); hasMore FALSE after page 2 (complete).
+- 200M-500M: page 1 (20 rows); hasMore TRUE (unfinished).
+
+Industries not reached: none. Unfinished queries (more pages remain): all except Gambling 1B+ and Gambling 500M-1B.
+Notes: Clay "Privately Held" tag includes listed companies and listed-group subsidiaries (e.g. iHeartMedia Nasdaq, Tribune Media NYSE, Azerion Euronext, UFC/On Location of TKO, LeoVegas of MGM, Sisal of Flutter); kept as found, the check flags them later.
+Many rows are JVs/subsidiaries (Universal Beijing/USJ of Comcast, Sky Italia, Eurosport of WBD, Sony Pictures Networks India). Many Spectator Sports 1B+ and Broadcast 1B+ page 2 rows are junk (associations, fan clubs, personal pages).
+disc_check.py counts: NEW 220, ALREADY DELIVERED 63, IN MASTER 48, POSSIBLE 31, F1 PARTNER 9, LISTED 5 (total 376). All lines parse as JSON.
