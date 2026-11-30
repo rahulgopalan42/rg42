@@ -16,7 +16,19 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 05:24 UTC (newest).** SENT at 05:19 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 05:38 UTC (newest).** Nothing sent since 05:22. RULE CHANGE 05:33 (`score.OWN_ESTIMATE`): a figure the
+researcher worked out themselves (fin kind not "reported" / "estimated": 67 entries marked "inferred") no longer counts as
+page-stated; 22 records on the list change and 14 move to Verification Required (named in CLAUDE.md): TELL THE USER with the next
+file. `tools/verq.py` now toggles that flag too; `verq.py 60 2` and `verq.py 62 6` queued w60-w67 (280 of 476 companies whose
+place rests on an unverified figure; 198 left: `verq.py 68 6`). Pending order: w60, w61, then h224-h228 alternating with w62-w67,
+then clay_i13-i23 (24 keys). HELD since 05:25: Grupo Rey (do Rey Holdings' shares trade). RUNNING at 05:38 (twenty): h202, h203,
+h205-h208, h210-h223. Research files finished since the 05:17 build: h192-h201, h204, h209. NEXT CYCLE at about fifteen:
+newpairs, d26 -> dec_master_14.jsonl, d27 -> within_14 / dec_within_14.jsonl (copy d24 / d25), build, send both workbooks.
+CHECK flags for a z07 fact check (not yet written): Bcomp (built McLaren's natural-fibre seat, 2021), Taipei Financial Center
+(listed?), A-Pro, STAR7, CTBC Bank, Zero One Automobile and the other pending Hong Kong listings, AmeriHealth Caritas (figure
+from a search summary), the five h190 exclusions made from memory, Texas Children's against Children's Mercy. Check-in 06:01.
+
+**STATE AT 30 Nov 2026 05:24 UTC.** SENT at 05:19 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 13,338 qualified (High 10, Medium 826, Watchlist 8,483, Low 4,019; Tier 1 191, Tier 2 688, Tier 3 2,739, Tier 4 5,313, Tier 5
 1,940, no tier 2,467) and 3,540 on Verification Required; list page version 14. SENT at 05:22: the coverage workbook (counts
 13,394 qualified, 3,615 to verify, register 113,620, not yet researched 82,592, sources 1,756, miss 41%). The build carries the

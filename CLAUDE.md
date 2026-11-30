@@ -141,6 +141,12 @@ Standing points from it:
   closed 1, not found 153; a second pass with a search per company (`tools/ownq2.py`, `ver_pNN.jsonl`) confirmed only 11 of the
   153, because the owners sit on registries that refuse automated requests: do not spend more on them; they stay marked.
   Build rules since 20:10: a company the verification look found listed, or far below the database figure, comes off.
+  Since 30 Nov 05:33 UTC a figure a researcher worked out themselves (fin `kind` other than "reported" or "estimated", for
+  example "inferred") counts for nothing either (`score.OWN_ESTIMATE`), and a figure read only in a search snippet is re-marked
+  the same way: 14 companies on the 05:18 file move to Verification Required (Wealth Enhancement Group, Mariner, Tilt Renewables,
+  Oleon, Sofgen Pharma, Nova Biomedical, Fujian Nanping Aluminium, Woori Card, CaratLane, National Grid Corporation of the
+  Philippines, Permodalan Nasional Berhad, Apollo Vredestein, Fred. Olsen Cruise Lines, Kylie Cosmetics): SAY SO with the next file.
+  They are in the verification queue (w60, w61); `tools/verq.py` now picks such companies up.
 - Known wobble in a fresh build: Matheson Tri-Gas and Nippon Sanso Matheson share a news entry and swap part of their score from
   one build to the next (45.5/45.4 against 39.3/47.4); they may be one company under two names. Put the pair through the next
   duplicate review and fix the patch matching before the next full build.
