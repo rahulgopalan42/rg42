@@ -1,0 +1,30 @@
+h448_queue (queue mode), 30 Nov 2026. INPUT in_h448.jsonl: 80 lines, all handled (MAIN 12 + WATCH 53 + DUPS 15 = 80).
+WebSearch used: 5 of 6 (Giants valuation, Carver Korea deal, Newlink funding, Big Mama Seafood, Hope Medicine).
+Figures read only in a search summary are NOT used as figures (noted in `outstanding` only).
+
+MAIN (12)
+Route A: San Francisco 49ers (valuation USD 8.5bn, 2025 stake sale), San Francisco Giants (valuation USD 3.8bn, CNBC 2026 / Forbes 2024 estimates),
+San Diego Padres (USD 3.9bn sale, 2026), Lindsell Train (AUM GBP 12.8bn, 2025), Yankee Candle (USD 1.75bn Jarden purchase 2013; Newell subsidiary; figures old),
+Carver Korea (EUR 2.27bn Unilever purchase 2017; AHC brand; figures old), Groupe Lapeyre (revenue EUR 388m 2025; Mutares subsidiary; loss-making, being sold),
+Yeogi Eottae (revenue KRW 249.8bn 2024, profitable; owner not confirmed), Newlink (USD 200m Bain-led round, Mar 2021; total and last round unconfirmed).
+Route C (indicator only, conf low/medium): Vendavo (customer logos + Gartner MQ Leader; no figure), Mundo Chile (1m+ households + 5th mobile operator; DigitalBridge),
+Fashion's Park Chile (100+ stores, 2,400+ staff; family-owned).
+
+DUPS (15): listed: Tower Semiconductor, Idemitsu, African Champion Industries; F1 partner: DHL International; already delivered: CompuCom Systems;
+not a separate company: Alten Sverige (ALTEN), Insur Promocion Integral (Grupo Insur, listed), BSN Medical (redirects to Essity), Hayu (NBCUniversal), Teambition (Alibaba/DingTalk);
+merged away: HeartWare (Medtronic 2016), B-Balloon (Neovasc 2008); single-project vehicle: Coria PKF Investments 28; not a commercial prospect: Caltrain;
+duplicate inside input: Mundo Telecomunicaciones (= Mundo).
+
+WATCH (53): no figure or below threshold after one to three pages each. Route B band figures without supporting strength: Taylor Apartments (AUD 172.7m ATO),
+N. & A. Fruit Distributors (AUD 173.1m ATO), Deposito Principal de Drogas (COP 400bn), Odin Petroil (COP 398bn, in restructuring), S.C.I.M.A (EUR 86m).
+Below Route B: Iconix Entertainment (KRW 100bn+, ~USD 73m), Hope Medicine (USD 56m Series B confirmed). Compliance: Ukrspetsexport (state arms exporter; Myanmar council listing).
+EduMe shows Formula 1 as a customer on its home page (customer_overlap) but no scale figure. Southern Seed is probably listed (Forbes Asia Best Under A Billion) - not confirmed.
+
+no page (written to WATCH with the lead only, `no_page: true`): Jinjiang Qicaihufuzhuangzhizao, Jinjiang Qindong Trading, Baoyuanlaocufang, Kurinji Metro Bazaar,
+BCC High Divide, Hiram Finance (domain parked), Ceramicas Millas (site does not resolve), Fresh Stream Services (503), Taylor Apartments (site does not resolve),
+N. & A. Fruit Distributors (503), Deposito Principal de Drogas, Odin Petroil, S.C.I.M.A, Haag Oil, Dr Jones (503), iGas, Filta.
+
+Refused sites (403, not retried by any other route): ir.towersemi.com, alten.se, alten.com, forbes.com lists, unilever.com, lapeyre.fr, trendstop.levif.be, cspdailynews.com, essity/BSN (404s).
+Other: cef.org.za redirects to an unrelated music site (not followed); hopemedicine.com is a domain for sale; avcj.com answered 429 (not retried).
+Not used: L Catterton Asia's "equity investments of USD 100m+" is a platform target, not a figure for St. Marche or Squared Circles; OTPP's CAD 250m+ stake in Pacifico Sur is the holder's stake.
+Gaps: news pages could not be read for most companies (signals_checked "no" on 7 of 12 MAIN records); owners of Yeogi Eottae and Vendavo not confirmed on a page.

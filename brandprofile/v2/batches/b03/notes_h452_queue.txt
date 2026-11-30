@@ -1,0 +1,34 @@
+h452_queue (queue researcher), 30 Nov 2026. INPUT in_h452.jsonl: 80 lines, all handled.
+WebSearch used: 6 of 6 (ShipBob funding, NanoH2O deal, Novopor deal, Embark Series B, Vianex turnover (no result), Dossche turnover).
+
+RESEARCHED
+MAIN (10): ShipBob (A funding, Series E USD 200M Jun 2021; rounds A-C on press page), LSV Asset Management (A AUM USD 121bn Sept 2026),
+  NanoH2O (A transaction KRW 1.4tn, Glenwood PE + Mubadala carve-out from LG Chem, closed Dec 2025), Dossche Mills (A revenue EUR 382.9M FY2025
+  NV, group EUR 800M), Cabot Credit Management (C: 2,100+ staff, 5 countries; subsidiary of listed Encore Capital), SG Analytics (C: 1,200-1,600
+  staff, 3 office countries; Straive/EQT; Clay revenue unverified), Embark Veterinary (B funding USD 81.1M by rounds), Dinamic 92 Distribution
+  (B revenue RON 397.6M + profitable), Grindley Construction (B revenue AUD 170.7M ATO; modest support), C.I.J Gutierrez (B revenue COP 394.4bn +46%,
+  return to profit; business line unknown).
+WATCH (47): Novopor, Popcore, Wavelynx, Susana Balbo Wines, Autologic, PPC Flex, GoCollective Bus, Holiday Oil, Gafoor Holdings, Tiger Trailers,
+  Vivacy, TradeIndia, Five Star Bath Solutions, Horus Software, Comercial Red Office, Beifangguojian, HugeMed, Cunesoft, Bank Otsar Ha-Hayal,
+  FITYES, Credrails, Aether Biomedical and others with no page (below).
+LEFT OUT (DUPS 23): listed: ICG (LSE), INA (Zagreb), Unisem (Bursa), Loads Limited (PSX); not a separate company: Pinnacle Renewable (Drax),
+  Al Watany Bank (NBK Egypt), Móvil Éxito, HGTV, Hu Kitchen, Hyde Hotels, Highdive, Adani Petronet (Dahej) Port, Consolidated Fire Protection
+  (Minimax 2007), Constructive Media (Sandbox & Co. 2018), New Yorker Spain, Airtime (mmhmm); master: Zhejiang Geely Ming Industrial (Geely Holding);
+  already delivered: Vianex (b03), Shamrock Trading (= Ryan Transportation Service, b03); parsing fragments / finance vehicles: Inc. & 1001028292
+  Ontario, Inc.), BCSF LI, BCSF Project Aberdeen.
+
+NO PAGE (written to WATCH with the lead's data, unverified): DigiKhata (403), Duppla (404), 24 Solution, CA Traiteur & Salaisons, HM Alpha Hotels (503),
+  Binary (unquote 429), la Mision (domain is an unrelated lumber firm), Groupe Bio7 (503), Cargo Trans Vagon (ctv.ro is another business),
+  Jinjiang Runze, Beidouzhilian, Sumifru (503 on .com and .com.ph), Chaparro, Peter Reed (503), Carbridge, La Valeur, CaTe, Affable, 707, Dixio, e3,
+  CREI Mali, Emperra (DNS), Nareru, BioBank. These need a follow-up run; none was shown to qualify.
+
+REFUSED / NOT OPENED (access rule): trendstop.levif.be (403), cspdailynews.com (403), digikhata.pk (403), fibi.co.il (Radware bot check),
+  unquote.com (429). Not retried by any other route. Hosts that did not resolve in this session: dossche-mills.com, dossche.be (correct site
+  dosschemills.com opened), autologicgroup.com, loads.com.pk, emperra.com. Holiday Oil's CSP ranking indicator is the lead's, not re-read.
+Downloaded files read locally (WebFetch saved them): Grant Thornton Lancashire PDF (Gafoor rank 25), Valora Analitik Supersociedades 1000 xlsx
+  (C.I.J Gutierrez row), Vianex 2022 board report PDF (turnover EUR 390.4M; record moved to DUPS as already delivered).
+
+CHECKS: check.py run on every input name, and on website / short / alternative forms of every MAIN and WATCH name. Embark vs Embark Studios and
+  Tiger Trailers vs Tiger Corporation are different companies. CaTe vs CATENO GESTAO different. Search-snippet figures are marked
+  kind "estimated", source "search snippet of <url>" (ShipBob total USD 330.5M and USD 1B valuation; Embark USD 700M valuation).
+Currencies without a fixed brief rate: RON (~0.22), COP (~0.000246); noted in the records.
