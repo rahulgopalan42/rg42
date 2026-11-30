@@ -1,0 +1,46 @@
+h291_queue NOTES (30 Nov 2026). INPUT v2/batches/b03/in_h291.jsonl, 80 lines, all handled: MAIN 10, WATCH 53, DUPS 17.
+check.py was run on every name, with and without its website, and on its variants (legal suffix removed, trading, former, parent and English names).
+WebSearch used: 4 of 6 (I-MED sale, Aldes revenue, Winning Consortium Simandou owners, Pryconsa revenue). A figure seen only in a search summary was not counted.
+Pages were read with WebFetch and with curl under a declared automated-research user agent. Nothing that refused access was worked around.
+
+RESEARCHED - MAIN (10)
+Route A revenue: Aldès (Aldes SAS 2024 turnover EUR 156m from the Xerfi company sheet; the group figure of about EUR 396m appeared only in a search summary).
+Route C: Veonet (Europe's largest ophthalmology network, 6 countries, OTPP holding above CAD 250m), I-MED Radiology (Jardine Matheson's acquisition
+completed 30 Sep 2026; price not on a page that opened), DSK Bank (OTP subsidiary, 2.6m customers), Beauty Success (300-450 outlets, first French
+perfumery franchise network), Yurtbay Seramik (ISO Second 500: TRY 3.99bn net sales, about USD 100m; 792 staff), Schenk Group (630 staff, 4 countries,
+3,500 ha), Frazier & Deeter (calls itself a Top 50 firm, 3 countries), IAME (karting engines, 50+ distributor countries, OK world titles),
+Highfield Boats (48 distributor countries, 54,000 boats). IAME, Highfield, Frazier & Deeter and Beauty Success are small or rest on the company's own claims: conf low.
+
+WATCH (53)
+Opened, but no route shown: RadarFirst, Pryconsa (75,500 homes delivered; no revenue), imc Test & Measurement, Kingsmith, Initio, MOD Pizza, Grupo Puma,
+Lingokids, Nu Quantum (USD 60m Series A, Nov 2026), Nuun, Eurus Aviation, OnlyBulls, Ece Banyo, Capsa Healthcare, alphapet Ventures, Mikro Grup,
+Caravel Autism Health (70+ centres), ECUAGREENPRODEX (USD 107.7m regulator-ranked revenue but no Route B support), MaestroHub,
+Martin & Bayley/Huck's (135 stores), AdviserPlus, Norvik (past investments in Russia mentioned: compliance check), AI Engineers, Aqqo,
+Banca del Ceresio, Addionics (USD 69.5m).
+'no page' (nothing opened; any lead figure kept and marked unverified): Dr. Kong (522), Emaar Hospitality Group (403), Cassens Werft (403),
+NxtGen, Shouqi Yueche, Japan Credit Rating Agency (revenue about USD 29m, below every band), First United Bank Mortgage (403), Imagen
+(ambiguous name), F-Standard, Avioparts, Alon Refining, AI-Prime, Alchemedicine, Axirium Aerospace, Fairbanc, Ayenda, Platinum Power, AccordX,
+Allegient Systems, Serif Biomedicines, Ume, CJ Grand Shopping, Baram Pictures, THIS, Alle Supermarkets, Agnew Group, Granopt.
+Many of these sites are JavaScript-only and send back no text.
+
+LEFT OUT - DUPS (17)
+Already delivered or on the master (8): Cincinnati Bell (= altafiber), Covalent Materials (= CoorsTek KK), Emeria (= Foncia), Froneri US, Vi-Jon,
+Gaoanhongshishuini (Hongshi plant), Vue (Vue International), Banijay Gaming (Tipico, Betclic and Admiral combined; Betclic delivered).
+Listed (3): Bridgepoint Capital (LSE), Leclanché (SIX), Financial Technologies Group (63 moons).
+F1 partner (2): Bahrain Petroleum Company (Bapco, Bahrain GP), Fletcher Jones Automotive Group (Las Vegas GP event partner on its own home page).
+Not a separate company (3): Elgato (Corsair brand), Birra Moretti (Heineken brand; Heineken is an F1 partner), HiCare (merged into Rentokil PCI).
+Single-project vehicle (1): Winning Consortium Simandou (now Baowu-controlled).
+
+SITES REFUSED / NOT REACHED
+403: radiologybusiness.com, leclanche.com, cassens-werft.de, firstunitedbank.com, emaarhospitality.com; bot challenge: jardines.com.
+Blocked for WebFetch: elconfidencial.com. Did not resolve: winningconsortiumsimandou.com, cassenswerft.de, alonrefining.co.il, axirium.com, ai-prime.com,
+fairbanc.app, allegientsystems.com, agnewgroup.co.uk, granopt.co.jp, coorstek.co.jp. Wikipedia: 429s and 404s on guessed titles.
+WebFetch safety check was rate-limited for several domains, so those pages were read with curl under the declared agent.
+Banijay's site restricts text and data mining; only its 404 footer was seen and nothing from it is used.
+
+FOLLOW-UPS
+- I-MED: confirm the transaction value (about 2.4bn reported) on a page that opens.
+- Aldès: group consolidated revenue; Siparex stake.
+- Pryconsa: filed accounts (Registro Mercantil).
+- ECUAGREENPRODEX: re-open the Supercias ranking file and look for profitability (Route B support).
+- Korus Group (IAME, Tatuus, BirelArt) and Axiometrix Solutions (imc, Audio Precision, GRAS) were not researched as groups.

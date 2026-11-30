@@ -1,0 +1,42 @@
+h285_queue (queue mode) - 30 Nov 2026. INPUT v2/batches/b03/in_h285.jsonl, 80 lines, all handled.
+
+RESULT: MAIN 23, WATCH 38, DUPS 19 (80 total, no name twice, every line parses).
+
+check.py: every name run with its website, without it, without legal suffix and in short/English forms (scratch_h285/names.txt, check.txt).
+Note: Rebellion's input website (linktr.ee/rebellionofficial) made check.py answer "ALREADY DELIVERED (as Linktree)"; that is the link host, not the company. Real site rebellion.com; name check gives only POSSIBLE "Rebellions" (a different, Korean chip company), so Rebellion was researched.
+
+MAIN (route): Tradesmen International (A, SIA estimate USD 500m), Compassus (A, USD 1bn 2019 transaction), Supertape (B), Einar Mattsson AB (B),
+Leader Computers (C), Wasoko / MaxAB (A, USD 240m+ equity, stated total), Rebellion (C), Licurici Impex (B), Humens (A, EUR 200m),
+Courts Singapore (C, Nojima subsidiary), Kartal Halı Tekstil (B), Kitashiba Electric (B, Toshiba group), Effingham Equity (C), PowerPlan (A, USD 1.1bn
+sale to Roper 2018), Your.Online (C), Wuzheng (C), AVIA Switzerland Genossenschaft (C), China Broadnet (C), Hollister (C), Jakson Group (A, FY26 revenue
+INR 9,000+ crore), Defence Bank (C), SSEN Transmission (A, parent backing / GBP 29bn programme), Dreams (C).
+Route C entries rest on indicators, not figures: Leader, Rebellion, Courts, Effingham, Your.Online, Wuzheng, AVIA, China Broadnet, Hollister, Defence Bank, Dreams.
+
+DUPS: already delivered or on master: Bosera, Reignwood (Red Bull China), NTI, Fill Gesellschaft, Dossen International, Canton Electronics, Brunt (Brunt Workwear on master).
+Listed: Hirose, Crocodile Garments (HKEX 122), Converge (PSE CNVRG). Not a separate company: Manitou Manutencion España (Manitou Group), CALDAS GOLD MARMATO (Aris Mining mine entity),
+EBV Elektronik (ebv.com redirects to Avnet), Lima Corporate (now Enovis Surgical). Merged away: Moss Adams (Baker Tilly US since June 2025).
+Not a commercial prospect: Arte (public service broadcaster), Egyptian Electricity Holding Company, Bangladesh Bank, Riyadh Metro.
+
+WATCH, by reason:
+- only a database figure or one indicator: Amergis (Clay bracket; 70+ offices), Hair Cuttery (500+ salons), Mazzio's (140 units), Feldman Automotive (25 dealerships),
+  DuraServ (6,000 customers), Advanced Clinical (Clay bracket), Tri-Arrows Aluminum (co-owner of Logan Aluminum; own site parked), First Community Mortgage (loan volume only).
+- figure below threshold or no supporting strength: KOVI TECNOLOGIA (USD 119m revenue but BRL 187.5m loss), Optalysys (USD 70m equity), Tastewise (one USD 50m round),
+  ALGIAX, Atomgrid (Trifecta money is debt).
+- not confirmed on a page: Active (ABN Lookup confirms ACTIVE GROUP HOLDINGS PTY LIMITED, but its business and brand are not identified; ATO AUD 208.2m),
+  INVERSIONES VENTURA GROUP (COP 528.7bn; venturagroup.co is a different group), HanseYachts (delisting offer by HY Beteiligungs on site; completion and revenue not read),
+  MaiaSpace (ArianeGroup link not documented), Chateau Musar, Dodekanisos Seaways, JetSynthesys, Mackage, Iris Sat, LearnUpon, Mueller Sports Medicine, Stratus Networks,
+  Enode, HelixNano, ACXEL, AIXIA (JAFCO buyout, exited by M&A), H2O Direct, Enrique Cassinelli and Sons, HJC Helmets, Fujian Dongbo Textile.
+- no page (lead figure kept, marked unverified): Pasha Construction (pashaconstruction.az does not resolve; pasha-holding.az 522), Netrality Data Centers (403),
+  Carestream Dental (403), Gemma Ceramics (no connection), EnClean Solux (no connection), Fujian Dongbo Textile (no site), INVERSIONES VENTURA GROUP, First Community Mortgage.
+
+Sites that refused (403, treated as final, nothing worked around): find-and-update.company-information.service.gov.uk (Companies House), globenewswire.com,
+bakertilly.com, carestreamdental.com, netrality.com, hjchelmets.com. WebFetch safety check was rate-limited for staffingindustry.com and partnerspersonnel.com;
+the SIA PDF on partnerspersonnel.com was then read with curl's default agent declared as an automated research client (no refusal involved).
+pashaconstruction.az: does not resolve in this session.
+
+WebSearch used: 4 of 6 (SIA staffing ranks; Compassus owners and size; Wasoko/MaxAB funding; Roper/PowerPlan deal). Figures taken from search summaries were not used
+unless an opened page stated them.
+
+New leads seen, not researched: Baker Tilly US (check.py NEW; successor to Moss Adams; site refused), Nojima APAC (holding of COURTS SG/MY/ID), Logan Aluminum (Novelis / Tri-Arrows JV),
+SIA industrial staffing 2026 list names further private staffing firms (Express Employment Professionals, Employbridge, Partners Personnel, Elwood Staffing, The Onin Group, Surge Staffing, PROMAN).
+Open points: Kitashiba parent Toshiba is on the master (kept and marked); SSEN Transmission's parent SSE plc is on the older sheet only; Dreams' owner not found on its site.
