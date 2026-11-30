@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 08:15 UTC, 16,432 qualified and 7,747 to verify (sent 08:16); coverage workbook 08:19 (says 16,542).
+  Latest interim files: 30 Nov 08:55 UTC, 17,224 qualified and 9,027 to verify (sent 09:02); coverage workbook 09:04 (says 17,317).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -198,6 +198,7 @@ Standing points from it:
   held, and a figure citing the two list pages counts for nothing (25 ranked companies of the 07:22 file moved to Verification
   Required; said with the 08:16 file). A figure on a company's own iso500.org.tr page, or in the published first-500 PDF, counts.
   A sweep's notes saying "API", "table service", "GetList" or "feed" are the thing to grep for before its rows are queued.
+  Also missed and added 30 Nov 09:05: the Actis portfolio (v15_africa, 58 rows, a WordPress portfolio feed; the row source said so).
   Also: a figure a researcher saw only in a search-result summary is not read on a page: `tools/snip.py` lists such records after
   each wave; re-mark the figure `kind: estimated`, `source: 'search snippet of <url>'`.
 - Two build mistakes found on 30 Nov 2026, both fixed, both to watch for:
@@ -221,4 +222,7 @@ Standing points from it:
   pair with them (17 rows on 30 Nov 08:15), and a row whose one source is a ranking page drops out once 15 records share that
   page (18 rows). Diff every build against the last file sent (ranked to verification, ranked to gone, with the reason for each)
   and SAY SO: the user must not find rows missing without having been told.
+- Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
+  (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
+  Russian business). They stay off every file until the user says; told on 30 Nov 09:10.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

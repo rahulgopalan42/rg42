@@ -46,6 +46,7 @@ SRC = [  # key, class, discovery files, pattern on the row's source, what was re
     ('vnr500_listing', 'B', ['k25_registries_asia_a'], r'vnr500\.vn', 'VNR500 chart page data listing'),
     ('iso500_list_api', 'B', ['k24_registries_mea'], r'iso500\.org\.tr/\S*yil=', 'İSO 500 and Second 500 tables through the site list API (Default/GetList); found 30 Nov 08:10 after the h330 researcher flagged it'),
     ('iso500_table_service', 'B', ['y03b_ebitda_stated'], r'iso500\.org\.tr/\S*yil=', 'İSO 500 and Second 500 tables through the site table service (the rows cite each company page, which is an ordinary page)'),
+    ('actis_wp_feed', 'B', ['v15_africa'], r'WordPress portfolio feed', 'Actis portfolio through a WordPress portfolio feed (the row source says so); found 30 Nov 09:05 after the h393 researcher flagged it'),
 ]
 ANY = re.compile('|'.join('(?:%s)' % s[3] for s in SRC), re.I)
 OUT = {'C': os.path.join(SF, 'QUARANTINED_feed_rows.jsonl'), 'B': os.path.join(SF, 'HELD_feed_rows.jsonl')}

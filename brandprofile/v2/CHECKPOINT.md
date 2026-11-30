@@ -16,7 +16,49 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 08:22 UTC (newest).** SENT at 08:16 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 09:10 UTC (newest).** SENT at 09:02 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+17,224 qualified (High 11, Medium 924, Watchlist 10,277, Low 6,012; Tier 1 205, Tier 2 749, Tier 3 3,140, Tier 4 5,947,
+Tier 5 3,092, no tier 4,091) and 9,027 on Verification Required; list page version 18; coverage workbook sent 09:05
+(qualified 17,317, verification 9,177, register 110,606, not yet researched 67,154, sources 1,758).
+Against the 08:15 file: 828 new ranked rows; none moved to Verification Required; 36 ranked rows left: 6 merged into another
+row of the same company (Africa Improved Foods Rwanda, Castleton Commodities, Grupo Madero, Hendy, Humanic, Saudi Readymix
+Concrete Company), 1 master repeat (Zaffari = Grupo Zaffari), 1 brand of a delivered company (Kosner / Saltoki), 4 held
+(Citgo, DST Global: the user's decision; Credila, Seaspan: listing not confirmed), 17 that became "read off a ranking only"
+(Albero Forte Composite, Avanta Prevencion Integral, Bell Joyce, Delagro, Empark, Frontier Direct, Fudeal Creation,
+Geriatros, Hashizume Shoji, Healthy Home, Herogra Fertilizantes, Iwate Toyopet, Kawatoku, Maruichi, Pig Livestock Union,
+Stv Gestion, Takaya), and 7 held while a new name-overlap pair is reviewed (EMPACOR, Integral Ad Science, Jorge Cortés y
+Compañía, Motolite, National Aviation Services, PRG Production Resource Group, Stiga RM).
+All 17 rows held out of the 08:15 file are back: seven under a fuller name of the same company (BIGO (Bigo Live), Blip
+(formerly Take), Digital Nasional Berhad, Hokkaido Railway (JR Hokkaido), Rula Health, Vilsa-Brunnen, Çayeli Bakır
+İşletmeleri) and ten merged into the row of the same company (Canyon Capital Advisors, Encalm, Eskayef, Facilicom Group,
+Laboratoires Gilbert, Horizon International, Johnson Financial Group, Maag Grupp, Cervecería Nacional Dominicana (CND),
+Chaudfontaine Loisirs (Star Casino)).
+- Reviews applied: d33 (dec_master_18), d35 (dec_master_19), d34 (dec_within_18, dec_within_19), z10 (decisions_z10.jsonl,
+  ver_z10.jsonl 24 patches). Master repeats avoided: HBF Health, SVEA renewable solar AB (= Svea Solar; the reviewer's
+  judgement), Zaffari. z10 removals: Centrotherm (Frankfurt open market), Krieger Gruppe (= the delivered Höffner),
+  Raiffeisen Bank Aval (PFTS index), Dialog Axiata (Colombo), Kosner.
+- hold_extra.txt [USER DECISION]: SPI Group (Stoli), DST Global, Citgo (owned by sanctioned PDVSA), Khortytsia.
+  Listing not confirmed: Varaha Infra, Credila Financial Services, Senju Metal Industry, Seaspan, Deves Insurance,
+  INDUAUTO, FISA, Ege Carpets, Taiwan Sugar Corporation, Shiraishi Kogyo, VinES Energy Solutions, Taiwan Golden Bee,
+  Togo Seisakusho, VÚB banka, Nexus AG, Viriyah Insurance, Metro AEBE, Millennium bim. Others: Ouro Verde (= Unidas?),
+  Viva Armenia (owner after MTS), plus the earlier names.
+- Same-brand subsidiaries taken off since 08:16: Sony Pictures Networks India, Mahindra Accelo, Nishitetsu Hotels,
+  Mitsubishi Electric Mobility, Shinhan Bank, Docomo Pacific, SMBC Trust Bank, Nisshinbo Micro Devices, Disneyland Paris
+  (and SOMPO Care, Hanwha Life Financial Service, HomeGoods before the 08:15 build).
+- Feed rule: Actis portfolio (v15_africa, 58 rows) had been read through a WordPress portfolio feed: class B, held
+  (feedq.py SRC 'actis_wp_feed'). A scan of every disc file for source wording naming a feed or API found nothing else
+  but the Colombian open-data service (class A).
+- Access notes logged (launch_log.md, 'ACCESS NOTE'): z10 requested credila.com once (403) before reading the notes; h380
+  opened the allabolag.se landing page once; h390 and h392 each fetched one Google search address. Nothing was used.
+  Add to every researcher brief: never fetch a search engine's results page; use the WebSearch tool.
+- For the next fact check (z11): the listing holds above; Halo Service Solutions; porta Möbel (XXXLutz takeover);
+  Palace Resorts / Baglioni owner; QIPCO / Midmac; Euro Ethnic Foods (in DUPS: a company of its own, 60% PAI: re-research);
+  Uniview's parent; Lutronic and Cynosure Lutronic (one company?); Toys R Us Asia (Japan unit in restructuring).
+- Running at 09:10: h398, h400, h402, h404-h420 (20 researchers). pending.txt: h421-h456, clay_i22, clay_i23. Next free
+  h number: 457. Next duplicate reviews: d36 (master pairs -> dec_master_20), d37 (within_20 -> dec_within_20), d38 if
+  the master pairs are split; next fact check z11.
+
+**STATE AT 30 Nov 2026 08:22 UTC.** SENT at 08:16 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 16,432 qualified (High 11, Medium 909, Watchlist 9,898, Low 5,614; Tier 1 206, Tier 2 740, Tier 3 3,067, Tier 4 5,776,
 Tier 5 2,882, no tier 3,761) and 7,747 on Verification Required; list page version 17; coverage workbook sent 08:20
 (qualified 16,542, verification 7,892, register 110,501, not yet researched 69,921, sources 1,757).
