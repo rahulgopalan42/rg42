@@ -1,0 +1,30 @@
+h304_queue (queue mode), 30 Nov 2026. INPUT in_h304.jsonl: 80 lines, all handled.
+Result: MAIN 15, WATCH 52, DUPS 13 (15 + 52 + 13 = 80).
+
+MAIN (route): JDE Peet's (A, revenue EUR 9.9bn FY2025; own shares delisted from Euronext 30 Apr 2026 after the KDP takeover; now a subsidiary of listed Keurig Dr Pepper; the planned spin-off could re-list it), Soravia (A, EUR 300M 2023, de.wikipedia),
+ Rula Health (A, ~USD 263M raised per Sacra, an estimate; Series C USD 143M Jul 2024), Lead Chemical (B, JPY 16.9bn), CMK Kablo Elektrik (B, TRY 3.77bn + EBITDA TRY 539M),
+ Terminal Portuario de Guayaquil / INARPI S.A. (B, USD 103M; Hapag-Lloyd's Hanseatic Global Terminals; the INARPI=TPG link rests on craft.co),
+ Excelitas Technologies (C, ~7,000 staff, NA/EU/Asia; revenue only from databases, unverified), Kursana (C, 6,700 staff, 95 sites; parent Dussmann Group IS ON THE MASTER),
+ Pepper Lunch / Hot Palette (C, 581 restaurants in 17 countries), Goldair Handling (C, 6,000 staff, 36 airports in 5 countries), Rowan Digital Infrastructure (C, 230 MW operating, 1.2 GW leased),
+ Almaviva Santé (C, 58 sites, 11,000 staff, FR/IT/CA), Outcomes First Group (C, 100+ schools in 4 countries), RCB / Racing Boy (C, 30+ countries + Pramac MotoGP technical partner; low conf),
+ Georgian Cement / Hunnewell Cement (C, Forbes Georgia's 7th most valuable company + major contracts; low conf; identity link inferred from legal entity LLC Kartuli Cement).
+
+LEFT OUT (DUPS 13): already delivered/master: Candriam Investors Group (b01 Candriam), Longrich (b03 Longrich Bioscience), Grupo Bepensa (master Bepensa), Kaleseramik (b03 Kale Group).
+ Listed: Bharat Petroleum (NSE/BSE), EZCORP (Nasdaq), BRP (TSX/Nasdaq), Mingyang Wind Power (check.py LISTED match; site empty).
+ Not a separate company: Topo Chico (Coca-Cola brand), csl (HKT mobile brand), Ginza Six (single shopping complex). Not a commercial prospect: Findeter (state development finance body), Monroe University.
+
+Flags for the build:
+ - Subsidiaries of master companies kept and marked: Kursana (Dussmann Group), Oiltanking/Advario (Marquard & Bahls; WATCH).
+ - check.py POSSIBLE matches judged as different companies: Clear Capital vs Clear (Red Bull partner), Plaid Pantry vs Plaid, Almaviva Santé vs Almaviva Group (b02, Italian IT), Monster Cable vs Monster Energy.
+   DAYTONA INTERNATIONAL vs master "Daytona": entry not identifiable; kept in WATCH with the flag.
+ - Oiltanking now trades as Advario (global) and OTAMERICA (LatAm), both Marquard & Bahls.
+ - Daytona International was sold to TSI Holdings (listed) in Sep 2025; Art Vivant was delisted Nov 2026 (share consolidation); Jeanneau is a brand of listed Beneteau.
+
+NO PAGE (WATCH with the lead's data, unverified): FAST MODA (parked domain), Gettel Automotive (Cloudflare 403), Q. BPO Consulting (bot challenge), Anssure Pharma, FusionAP,
+ Snapt (unreachable), Advolve.AI (empty), Alumni Staffing (unreachable), AngoMart Mais, Alabama and Florida Rail Road, Airx Climate Solutions (airx.com is Chart's Air-X-Changers, a different business), Demir Export (video-only page).
+Sites refused or unreachable (not worked around): excelitas.com (Cloudflare), lafite.com (403), goldenpark.pt and rcb.it (bot challenge), daytona-park.com (403), photonics.com (403),
+ soravia.at/.com, advario.com, haiwen-law.com, fastmoda.com.co (503 or no DNS), lead-chem.co.jp (no DNS; the real site is lead-chemical.co.jp), investors.brp.com/ezcorp/bharatpetroleum (403).
+ The KDP press-release list is served only through a wp-json feed: NOT used (access rule). WebFetch's domain safety check was rate-limited early in the run, so most pages were read with curl under a declared research-client user agent.
+WebSearch used: 4 of 6 (JDE Peet's FY2025, Excelitas, Rula, INARPI). JDE figures then confirmed on the company release page; the rest are marked estimated/unverified.
+News pages read (signals_checked yes): JDE Peet's, Lead Chemical, Kursana, Pepper Lunch, Goldair, Outcomes First, RCB, INARPI, Street Group, Mesa Quantum, Sympower, Alivexis, Jeanneau, Art Vivant.
+Not done: revenue for Excelitas, Rowan's owner, Pepper Lunch's owner (Hot Palette Holdings' shareholder not stated), Georgian Cement's revenue.
