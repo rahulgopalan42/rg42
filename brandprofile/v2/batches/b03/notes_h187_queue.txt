@@ -1,0 +1,35 @@
+h187_queue - queue researcher, 30 Nov 2026. INPUT in_h187.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 26 (Route A 10, Route B 3, Route C 13), WATCH 38, DUPS 16.
+MAIN: Rupeek (A funding, Inc42 tracker), Hitachi Systems (A revenue), KB Insurance (A revenue, 2017 figure; K-OTC designated, 100% KB Financial),
+Piramal Realty (A funding 2015), Marvel Fusion (A, EUR 170m private investment per company), Master Gift Import (A EBITDA, elEconomista),
+Bodet (A revenue EUR 152m), Branch Insurance (A, USD 147m Series C at USD 1.05bn, 2022), Ehaf Consulting Engineers (A, ENR CM/PM fees USD 343m),
+SolarSquare (A funding, Inc42 tracker), Delaco Distribution (B), Gordian (B, USD 775m acquisition 2018), Önen Gıda (B, weak support, conf low),
+Gildemeister, Taipei Fubon Bank, AJW Group, Afton Chemical, ClassNK, Arevon, AOC, Malteurop, Kronenbourg, Tata Steel Nederland, Kiğılı,
+Corporación Multi Inversiones, Absorb Software (all C, indicators).
+MARKED for duplicate review: Corporación Multi Inversiones (parent of master brand Pollo Campero); Bitel (WATCH; parent Viettel on master);
+Malteurop (parent VIVESCIA delivered b03). Kronenbourg: beer category blocked by Heineken (F1 partner).
+
+DUPS: listed - Cebu Pacific (PSE CEB), Aitken Spence (CSE SPEN), Brookfield Asset Management (NYSE/TSX), Genting Group (Bursa 3182 etc.),
+Emperor Group (seven HKEX-listed companies), Antec (TPEx 6276). Already delivered - Boskalis, Fozzy Group, Hamelin, Bhatebhateni Supermarket
+(as Bhat-Bhateni), Goodman Global (as Goodman Manufacturing). In master - Intermarché (brand of Les Mousquetaires). Not commercial - Naviair
+(state ANSP), Hospital Universitario San Ignacio (ESAL). Closed - Hungry (hungry.dk redirects to Just Eat). Input duplicate - Docile Alimentos Ltda.
+check.py near matches judged different companies: Branch Insurance vs Branch Group (Virginia contractor); Addison Group vs Addison Lee;
+Constellation vs Constellation Automotive; Kronenbourg vs Krone Group; Hungry vs Hungry Jack's etc.
+
+WATCH (no route met): Attensi, Avive, Rewaa, APMEX, Paradromics (funding rests on database rows / estimates - unverified); Metaprint, Cunningham,
+Fişekçioğlu, Howdy, Docile, Mega Center, Assuran, Gansu Lantian (Route B band, no support); Bansal Group (identity not established);
+Shinchosha, Cleanfuel, Fidelity Bank Ghana, Al Gosaibi (check 2009 default), 2M TV (state broadcaster), Checkers (no Checkers-only figure),
+Expo City Dubai, Whistle Express, ActivTrades, Casinò de la Vallée, Baglietto, Bitel, Tangshan Port Hede (owner may be listed Tangshan Port Group),
+Addison Group, MyEyeDr, Gloria Hotels, AbaQus.
+no page (lead's figure kept, marked unverified): Novo Mix (site unreachable, ABRAS PDF too large), Capem (site unreachable), PACO Metalurgia
+(paco.com.br 403), Constellation (identity unconfirmed: constellation.com = US retailer, .com.br = asset manager), Contabo (contabo.com 403),
+Sumitomo Electric Lightwave (pages 404), Adess (503), APMEX (403).
+
+REFUSED (403, final, not worked around): rupeek.com, paco.com.br, shoprite.co.za, checkers.co.za, contabo.com, classnk.or.jp, apmex.com,
+aftonchemical.com, open.endole.co.uk. Did not resolve: cunninghamcontracting.ie, mastergiftimport.com, constellationoil.com.br,
+taipeifubon.com.tw. 503: myfidelitybank.net, gosaibi.com, novomix.com.br, capem.com.au, adess.de/.com.
+WebSearch used: 5 of 6 (Marvel Fusion, Branch, APMEX, AJW, Paradromics). Search-snippet facts not confirmed on a page are marked as such.
+Currency notes: RON (Delaco) at about 0.221 USD and KZT (Mega) at about 500/USD are not in the fixed table.
+Signals read (news page) for 15 records; signals_checked "no" on the rest (news pages 404, refused, or not reached).
+Two PDFs were read via the WebFetch saved copy (Barclays Hurun release, ENR Top 250) with text extraction; no web pages saved to disk.

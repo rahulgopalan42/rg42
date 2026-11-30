@@ -1,0 +1,34 @@
+h190_queue (queue mode), 30 Nov 2026. INPUT in_h190.jsonl: 80 lines, all handled.
+Result: MAIN 29, WATCH 38, DUPS 13 (29 + 38 + 13 = 80). WebSearch used 3 of 6 (Lawhive, Kakehashi, Albini); each result was confirmed by opening the page cited.
+check.py run on every name with and without website, without legal suffix, and under English / alias / parent forms
+(Royal Ahrend, Oterra, TBC Corporation, Wingify, VWO, Zayo, Cognizant, Ingka, IKEA, Reliance Retail, Hascelik, Axel Springer, Indosuez Wealth Management, MKM ...).
+
+MAIN (route): Ahrend (A rev EUR 273.7m 2024; HAL Trust ~96%, listed parent), Taica (C: 922 staff, 5 countries, RCD Mallorca global main sponsor),
+Crothall (C, Compass subsidiary), Asuransi Astra Buana (A rev IDR 5.05tn 2023; Astra subsidiary), Amica Senior Lifestyle (C, OTPP holding >CAD 250m),
+Hansea (C: 1,350 staff, ~796 buses), Locus (C: 360+ enterprise customers, 30+ countries; now Ingka-owned), Consolidated Property Services (C, IBISWorld
+figures only, site 503), GSM Outdoors (C), 3Cloud (C; parent Cognizant is an Aston Martin partner: established conflict), Gantrex (C), ACTUS (A rev JPY 23.7bn FY11/2025),
+QuNorth (B, EUR 80m from EIFO + Novo Nordisk Foundation), KAST (B, USD 80m Series A Mar 2026), Zacco (C), Halliwell Jones (C), Lipari Foods (C),
+Bom Vizinho (B rev BRL 789m), Wist Last & Buss (B rev NOK 1.48bn, profitable), 3 Brasseurs (C, second indicator inferred), Albini Group (A rev EUR 160m 2024),
+Kakehashi (B: JPY 13.1bn equity to Jan 2023; JPY 14bn 2025 round split not stated), Lawhive (A: USD 40m A + 60m B = 100m, rounds added), PHS Group (C),
+CA Indosuez (Switzerland) SA (C, FINMA category 3; prospect is Indosuez Wealth Management), Prager Metis (B rev USD 133.7m), Bonial Germany (C, recorded as the
+Bonial group), Chowbus (A, USD 209m total capital raised stated by company), Bredenoord (B rev EUR 131.8m, 29% EBITDA margin).
+
+DUPS: Children's Mercy (non-profit hospital, not a commercial prospect), Relay (Lagardere Travel Retail store brand; LTR in master), Big O Tires (TBC brand,
+TBC delivered b03), 7-India Convenience Retail (7-Eleven licensee inside Reliance; Reliance Retail delivered b01), Alexandria Portland Cement (listed EGX),
+20th Animation (Disney division), Natural Colours (= Oterra, delivered b03), Aberlour (Pernod Ricard brand), Menlo Electric (closed), Allstream (combined into
+Zayo, in master), Siemens Energy (listed), MKM Building Supplies (master 'MKM'), Tikkurila Sverige AB (national entity).
+Decided without opening a page: Children's Mercy, 20th Animation, Aberlour, Siemens Energy, Tikkurila Sverige (general knowledge of what they are; no figures used).
+
+WATCH, reasons: no figure found (Concert Golf Partners, 24 Exchange, Avery Weigh-Tronix, Sedgman, Ode with Anthropic, ActiveViam, Adela, Acura, iLAB, Calyxo,
+Muse Capital, Air Guyane Express); below threshold (Nomic USD 59m, Africa Healthcare Network, Riverside, Fossefall, Disprz); unverified database/Failory/blog
+figure only (CompactGTL Beauhurst, GES ZoomInfo, Allystar Hurun, Limble Failory, TaniHub Failory, Claudius Peters blog, AB Tasty Clay); Route B band without
+support (Vincue USD 93m, Coreal TRY 5.8bn, Shaanxi Shilianyuntong RMB 999m, MANACAO USD 145m); debt only (erad); unclear deal (Comin Wash 80bn/800bn KRW);
+capability score not revenue (Bomi Construction).
+Under 'no page' (nothing about the company itself opened; lead figure kept, marked unverified): Adrenaline Shoc (domain parked), iGarden (domain parked),
+B Stock (bstock.com 403/503), inConcert & Convertia (inconcert.global did not resolve; inconcertcc.com 503), GKD (gkd-group.com 403), Hagger Cigarette,
+Aditya Birla Insulators (site 500, Grasim page 404), MANACAO (site 503), Shaanxi Shilianyuntong, Consolidated Property Services (MAIN on lead's IBISWorld list).
+
+Sites refused (403, final, not worked around): asuransiastra.com, bstock.com, gkd-group.com. Other failures were 404/503/500/DNS.
+Corrections to leads: iLAB is Turkish (input said South Korea); Shanxi Shilianyuntong is 陕西世联云通 (Shaanxi, Xi'an list); AB Tasty now redirects to Wingify
+(merged with VWO); 3Cloud now owned by Cognizant; Locus acquired by Ingka Group (Oct 2025); Allstream combined into Zayo; Menlo Electric closed.
+Possible further prospects (not researched): Langley Holdings (parent of Claudius Peters), Demiryaka Holding (parent of Coreal), Wingify (AB Tasty + VWO).
