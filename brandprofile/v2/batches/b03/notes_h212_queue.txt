@@ -1,0 +1,45 @@
+h212_queue (queue mode), 30 Nov 2026. INPUT in_h212.jsonl: 80 lines, all worked.
+Result: MAIN 23 | WATCH 44 | DUPS 12 | held, not researched 1 (28 Corporation).
+
+MAIN by route: A 4 (MNT-Halan valuation; DESMI revenue; Shinhan Life profit; Banco Agrario revenue);
+B 5 (Neptune Medical, onX, NoTraffic, CarbonCure: equity USD 75-100M with stated support; Kostanay Minerals: revenue + profit);
+C 14 (Marabu, CGC, AgroStar, Stephex, James Jones & Sons, Comercial Villa Simpatia, 8am, DreamHost, Fosfa, Andersen Global,
+Medix, Address Hotels + Resorts, Clue, US Renal Care).
+Records flagged "unverified" in exception_note: AgroStar (USD 148M funding total is the lead's Inc42 sum, not opened), Stephex
+(Trends Top turnover page returned 403), C.I. Chevron Export (watch, no page).
+Compliance: Kostanay Minerals mines chrysotile asbestos (banned in many F1 markets) - flagged in `compliance`.
+Andersen Global: outstanding check whether the US member firm's holding company has listed shares; not the same company as
+Andersen Corporation on the master (check.py POSSIBLE).
+Address Hotels: parent Emaar Properties (listed per lead, not opened); Ecover (watch): parent SC Johnson is IN MASTER - kept and marked.
+Shinhan Life: sister companies Shinhan Card and Shinhan Asset Management were delivered in b03; parent Shinhan Financial Group listed.
+
+LEFT OUT (DUPS 12):
+- already delivered: Hector Beverages (= Paper Boat, b02); Cervecería Centroamericana/CBC (b03); ABC Technologies (now TI Automotive,
+  b03); Jungheung Group (= Jungheung Construction, b03).
+- listed: TaskUs (Nasdaq TASK per Wikipedia; no completed take-private on the page), Thaicom (SET), Orange Sky Golden Harvest (HKEX 1132),
+  Asia Cement Korea (KRX 183190), ASUR (BMV/NYSE).
+- not a separate company: MAPFRE VIDA (Brazilian legal entity of MAPFRE).
+- not a commercial prospect: 2gether Support Solutions (subsidiary of East Kent Hospitals University NHS FT).
+- closed: Connector Motorways (receivership 2010; tunnel sold to Transurban).
+
+HELD, NOT RESEARCHED: 28 Corporation (Vietnam). Its lead says the VNR500 data came "via the page's own /Charts/SearchBusiness listing",
+i.e. a page's data feed. Under the access rule (and as done for the k27b KORCHAM and y15 chart-embed rows) it is set aside for the
+user's decision rather than researched.
+
+NO PAGE (written to WATCH with the lead's details, marked unverified / no page): Guangdong Energy Group (Yuedian), Sager Electronics,
+9mobile, Honickman Affiliates, Loteria de Bogota, C.I. Chevron Export; Essel Mining (site 403, Aditya Birla page empty).
+
+SITES REFUSED (403 / bot check; recorded as refused, not retried by other means): avatarin.com, trendstop.levif.be, fiercebiotech.com,
+businesswire.com, massdevice.com, wsgr.com, techcabal.com, esselmining.com, sager.com, connectormotorways.com.au,
+jungheung.co.kr (bot check), loteriadebogota.com, honickman.com (status 445).
+Access note: one WebFetch of allabolag.se (C Forward Group) was made by mistake; allabolag.se is recorded in this project as a
+refusing site, so its content was discarded and not used anywhere.
+Hosts that did not resolve (guessed domains): jeilabrasive.com, cforward.se, airmediterranean.gr, surestese.com, matrad.com.au,
+menara-auto.ma, chevronexport.com, gdyd.com. Rate-limited safety check: ecover.com (later reached via uk.ecover.com).
+
+WebSearch used: 6 of 6 (Neptune Medical, NoTraffic, MNT-Halan, 8am/AffiniPay, Shinhan Life, CarbonCure). Figures were taken only
+from pages then opened, except where a record says otherwise.
+News pages read (signals_checked yes): avatarin, Roche, onX, NoTraffic, Nobe, SBS Bank, Hubtel, AgroStar, Villa Simpatia, 8am,
+DESMI, Fosfa, MNT-Halan (via wamda), Medix, Chicken Salad Chick, CarbonCure, Clue, ABL, Banco Agrario. Others "no".
+Main gaps: revenue for most Route C records; owners of DreamHost, US Renal Care, Polymershapes, Medix; funding totals for Neptune,
+onX, CarbonCure, AgroStar; Chicken Salad Chick system sales (likely qualifies once found).
