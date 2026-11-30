@@ -1,0 +1,33 @@
+h335_queue - queue researcher, 30 Nov 2026. INPUT in_h335.jsonl: 80 lines, all handled.
+check.py run on every name, with website where given, and on suffix-free / English / alias forms (Blum, Integris, Z Energy, Harman International, Manipal Group, Shikun & Binui, etc.).
+
+RESEARCHED - MAIN (20): Canyon Partners (A, AUM USD 29bn), Le Figaro / Groupe Figaro (A, rev EUR 570m 2022), SMTC (C), CSAT Solutions (C),
+Dada Group (C; JD.com took it private June 2025), Orskov Yard (B), Avia Motors (B, profitable, growing), Thrifty White Pharmacy (C),
+Itaipu Binacional (C, state treaty company - fit low), Sumicol (B), Luther (A, rev EUR 260.2m FY2025/26), Mandarin Airlines (C),
+Hudson (C, Avolta subsidiary, 970+ stores), Keio Plaza Hotel (C), Erewhon (C, rev estimate >USD 170m, 2,500 staff), ManipalCigna (C;
+parent Manipal Group is on the master - kept and marked), Pyka (B, equity USD 88m = 11+37+40, last round Sep 2024), Integris Composites (C),
+CoStone Capital (A, AUM USD 11.6bn), Uniben (C; revenue only FY2017).
+RESEARCHED - WATCH (44): see watch_h335_queue.jsonl. Route B-band revenue without support: Guangxi Ziming (correct name 广西子铭再生资源),
+Embach Ehitus, Empark, Hekimoglu Un, Kintetsu Cable Network, Armazem do Grao, Ralph D'Silva. Too small / no figure: AFICINE, P-Mind,
+Hellenic Defence Systems (loss-making state munitions), Channel i, Radio Flyer, Prasco (only 2005 figure), Kriete (Deloitte WI75 rank 59,
+min USD 50m), Jermuk, Donkervoort (25 staff), Meissen (state porcelain, no figure), Waterstone Mortgage, CRC Evans, SchoolStatus,
+Performance Friction, Realta Fusion, Island Auto Group, Robinson Pharma (1m sq ft plants, one indicator), MotoRad, Boards on Fire,
+AudioCure, BOXX Insurance, Irene Forte Skincare, Carman, Kammelna (apparent Al-Ettifaq shirt sponsor, inferred), Prodia+, Xpress Fleet,
+International Medical Group, AppBroadCast, Brunch Republic, 0404 Investments (holding company; trading business not identified).
+LEFT OUT - DUPS (16): listed: Infineon, Keppel, Delhivery, Quantum Computing Inc., Mizukami Printing (now MIC, TSE 300A), Biren (HKEX 6082);
+already delivered: Julius Blum (= Blum Group, b02), Greenfields (= Greenfields Indonesia, b03), Challenge (Z Energy brand, b03);
+not a separate company: D+M Group (in Sound United / Harman, Harman IN MASTER), Solel Boneh (division of TASE-listed Shikun & Binui),
+Atlas Copco Airpower, ArcelorMittal Siderail, Evatis (Djibouti Telecom service), Andromeda Software (Constellation segment);
+not a commercial prospect: Kommunalbanken.
+
+NO PAGE (written to WATCH with lead only, marked unverified): Formula One Autocentres (site 403), Fujian Shangfa Trading, Eupheus Learning
+(eupheus.in 503), ISE Foods (isefoods.com parked; identity unclear), Wallace (identity unclear), AMCP Clean (host not allowed), Roman Ceramics
+(503), Armazem do Grao (site not found).
+Sites refused (403; not worked around): f1autocentres.co.uk, empark.com, luther-lawfirm.com, crcevans.com, kammelna.com; groupefigaro.com
+refused by the fetch tool. Hosts not resolvable in this session: amcpclean.com, ir.imdada.cn, costonecapital.com. 503: uniben.vn,
+uniben.com.vn, kcn.co.jp, kriete.com, solelboneh.co.il, erewhon.com, romanceramic.com, eupheus.in.
+WebSearch used: 5 of 6 (Dada going-private, Luther revenue, Erewhon revenue, Pyka funding, Uniben). Figures from searches were then read
+on the pages themselves (SEC press release, unternehmeredition.de, goldhouse.org, ainonline.com, flyingmag.com, theleader.vn, tuoitre.vn);
+LTO's EUR 249.3m for Luther FY2024/25 was seen in a search summary only (kept as a second, older fin entry).
+Conversions: Uniben VND at about 25,000 per USD (VND is not in the brief's table; my own rate, flagged in exception_note).
+Scratch: scratch_h335/ (helper scripts and name list only).

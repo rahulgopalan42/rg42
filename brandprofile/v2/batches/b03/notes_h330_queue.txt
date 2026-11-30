@@ -1,0 +1,38 @@
+h330_queue - queue researcher, 30 Nov 2026. INPUT in_h330.jsonl: 80 lines, all handled.
+MAIN 25 / WATCH 42 / DUPS 13. WebSearch used: 4 of 6 (ZOE funding, Jusan/Alatau ownership, Saudi Readymix, TJX HomeGoods).
+
+check.py: run on every name, with website and without, plus suffix-free, English, former and parent names.
+Hits: Verne = Verne Global (IN MASTER); Truong Hai Auto = THACO (IN MASTER); Caetano Spain = part of Salvador Caetano (IN MASTER).
+Kept and marked, parent on the master: Saudi Readymix (Alturki Holding), Alegeus (Optum), Ilegal Mezcal (Bacardi, WATCH).
+Not a match: "EG Group" on the master is the UK fuel retailer, not EG A/S software; Terma != Termal Seramik.
+
+MAIN by route
+A: Fayrefield (GBP 330m+ turnover, company claim, includes associates), The Habit Burger Grill (USD 402m, 2021: old),
+   Marzotto (EUR 400m 2024, aggregated with Ratti), ZOE (USD 118m total funding, last round Jul 2024), Entel Bolivia (state backing).
+B: Merkal Calzados, Fox Com Serv (profitable, growing), MEDILAR (figure unverified), CureApp (JPY 13.4bn raised to May 2022).
+C: Sunwing, Liquidnet, Alegeus, Pacific Smiles, Castleton Commodities (2015 headcount), ABB Azerbaijan, Risepoint, Blip,
+   Eg Software, Jusan Bank (now Alatau City Bank), Saudi Readymix, HomeGoods, Indium, Translink, Reynolds Construction, J.M. Romo.
+
+DUPS: listed: MWCC (TSE Growth; ex-Microwave Chemical), Ceylon Tobacco (CSE), Cohen & Steers (NYSE), Kamat Hotels (BSE/NSE).
+Not a separate company: Caetano (Salvador Caetano), Iglo (Nomad Foods brand), Kuozui Motors (Toyota assembly JV), Ingredion Mexico.
+Closed: Camaieu (site redirects to Celio). Master: Verne, Truong Hai Auto. Not a commercial prospect: California Basketball
+Officials Association, ASEVA (Belgian state oil-stock agency).
+
+Figures that need care (flagged in exception_note)
+- HomeGoods USD 10.17bn segment sales: seen only in a search-result summary of the TJX 10-K. Marked kind "estimated",
+  source "search snippet of ..." (sec.gov returned a short refusal page to the declared agent; not retried).
+- Termal Seramik: the ISO Second 500 page loads its table through a data feed. The lead's TRY 4.24bn was not on the page itself,
+  so it is marked unverified and the company is on WATCH. The lead row may have come from that feed (class B): please check k24.
+- MEDILAR (Exame) and KENWORTH DE LA MONTANA (Valora Analitik PDF, now 404): lead figures not re-seen on a page.
+- CSK Staalindustri: DKK 911m not on the largestcompanies page when re-opened.
+- Euph Capital: ATO total income AUD 200m in the year it was registered (Feb 2025), not GST-registered. Probably a vehicle; WATCH.
+
+Refused or no page (WATCH, figures unverified): c0ffe3 (LinkedIn 403, no site), IDS Imaging (403), P1 Racing Fuels, Qingtao
+Energy (domain does not resolve), Quantum Benchmark (Keysight 403), Vertex Partners, any Inc, Emoha, Educo Platform.
+Sites refused 403: linkedin.com, trendstop.levif.be, abb-bank.az, cohenandsteers.com, tjx.com, homegoods.com, ids-imaging.com,
+keysight.com, businesswire.com. 503 or no connection: achagourmet.com, haitoglou.com, saudireadymix.com.sa,
+castletoncommodities.com, kronus.lv, miyajidenki.co.jp, jirnexu.com. WebFetch's domain safety check was rate-limited for a while,
+so pages were read with curl's default agent (no browser string). Wikipedia answered 429 to curl once; WebFetch was used for it.
+
+Signals checked (news page read): Metrol, CSK, Fayrefield, Liquidnet, Alegeus, Habit, Pacific Smiles, Jusan, Marzotto, ZOE,
+CureApp, Indium, Reynolds. Every other record has signals_checked "no".

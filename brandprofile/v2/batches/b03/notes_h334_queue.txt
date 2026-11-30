@@ -1,0 +1,18 @@
+h334_queue - queue researcher, 30 Nov 2026. INPUT in_h334.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 21 (Route A 5, Route B 4, Route C 12), WATCH 45, DUPS 13, not researched 1.
+
+MAIN: Graham's The Family Dairy (A revenue GBP 154.9m), Hokkaido Railway (A revenue JPY 165.6bn), Creditas (A equity USD 746m sum of 3 rounds, last Jan 2022; valuation USD 4.8bn), Knab (A parent backing, BAWAG), Rayzon Solar (A revenue INR 1,275 cr FY24; pre-IPO, not listed), Dolo Trans Olimp (B), Avanta Prevencion Integral (B, weak support), Çayeli Bakır (B; parent Cengiz Holding IS ON THE MASTER - kept and marked), Zafer Tekstil (B, EBITDA margin), Simon Electric, Poltronesofà, Portman Dental Care (PortmanDentex), Kaya Hotels, UPMC Health Plan (nonprofit parent UPMC), Juaneda Hospitales, Zenlayer, Howard Energy Partners, Dealer Tire, Inside Real Estate, Cervecería Nacional Dominicana, United Dairy Farmers (all C).
+
+DUPS: listed - Karmarts (SET), ENKA DE COLOMBIA (BVC); already known - Intersport Austria (Intersport, b03), GreenFeed (GreenFeed Vietnam, b03), Mehr-BB Entertainment (now ATG Entertainment, b02); not a separate company - Certified (EG America / EG Group, on master), Etisalat Afghanistan (e&), Usta Dönerci (brand of TAB Gıda), Casablanca Records (UMG imprint); merged/closed - Luxgen (Foxtron), Quantum Circuits (D-Wave), Innis & Gunn (administration Mar 2026, brand to C&C); compliance - Intercam (FinCEN order Jun 2025, CNBV intervention).
+
+Corrections to leads: Dolo Trans Olimp 2024 turnover is RON 380m (about USD 84m), not EUR 108.3m; JR Hokkaido's JPY 14.8bn lead figure is not consolidated revenue (JPY 165.6bn FY2025); Çayeli is owned by Cengiz Holding, not First Quantum.
+
+No page (site refused / down, nothing else opened) - written to WATCH: Quadpack (403), Aprium (403), Quickway Group (403; ATO figure kept), Rithwik Projects, IXSIR, INEX Microtechnology, BorderPass, International Volunteer HQ, Bizzarro, Equip (stripes.co and equip.health safety checks rate-limited), Mic Glen (SEC filing too large), TUCHOK S.A. (Supercias file 503), TABASCO OIL COMPANY LLC (business unknown), Conquest Asset Management.
+Refused sites (not retried, no workaround): quickway.com.au 403, quadpack.com 403, aprium-pharmacie.fr 403, cspdailynews.com 403. Rate-limited: valoraanalitik.com, equip.health, stripes.co (safety check); icelandia 429.
+
+Not researched: Carl (Ardian portfolio lead) - Ardian's portfolio page does not show the name and the identity is ambiguous (check.py POSSIBLE Carlyle); no line written.
+
+WebSearch used: 6 of 6 (Graham's turnover, Enka listing, Knab/BAWAG, Intercam/FinCEN, CND scale, Rayzon financials). Figures read only in search snippets are marked kind "estimated" with source "search snippet of ..." (Knab price).
+Signals: news or company pages read for 16 records (14 MAIN, 2 WATCH) (signals_checked yes); the rest "no".
+Scratch: scratch_h334/ (names list, helper add.py).
