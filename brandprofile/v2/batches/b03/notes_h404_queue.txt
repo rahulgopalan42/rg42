@@ -1,0 +1,39 @@
+h404_queue (queue mode), 30 Nov 2026. INPUT in_h404.jsonl: 80 lines, all handled.
+Result: MAIN 12, WATCH 51, DUPS 17 (12 + 51 + 17 = 80).
+
+MAIN (route):
+- Vitality Health (A revenue: VitalityHealth GBP 909.0m earned premiums FY to Jun 2026, from Discovery annual results PDF; subsidiary of JSE-listed Discovery)
+- Prime Storage (A AUM: USD 6.5bn gross asset value, goprimegroup.com; footnote says asset-level gross value)
+- iC Consult Group (C: 850+ staff, 12 countries, 450+ customers; Bridgepoint replacing Carlyle, Apr 2026)
+- Oben Group (input OBEN ECUADOR S.A.; C: 18 plants, 17 countries; Ecuador unit USD 77.5m 2025 from lead's regulator ranking)
+- Rohrdorfer (C: 2,100 staff, 160 sites, 5 countries)
+- Norkem (C: 15 countries + Grant Thornton Cheshire rank 23 from lead, not reopened: unverified; conf low)
+- Yaşar Holding (input Yaşar; C: 7,000 staff, 25 factories; some group companies may be listed on Borsa Istanbul: check)
+- SK Ecoengineering (A revenue KRW 604bn 2025 from NICE data on JobKorea = database row, marked unverified; loss-making; parent SK ecoplant already delivered b03)
+- Precitec (C: ~740 staff (ausbildung.de), 31 countries; family-owned; Audi award partner)
+- Praemia REIM (input Primonial REIM; A AUM EUR 32.4bn, 30 Jun 2026)
+- IFGL (C: 570 staff, offices in 7 locations; USD 25bn is assets under ADMINISTRATION, not counted as AUM; Cinven)
+- Safi Çimento (A sponsorship: back-of-shirt sponsor of Beşiktaş and Fatih Karagümrük 2025-26 per Wikipedia kit table; fee unknown)
+
+DUPS (17): El Derecho (sold to Lefebvre 2010); Banque Marocaine du Commerce Extérieur (Bank of Africa, Casablanca-listed); Cleanlab (acquired by Handshake AI);
+Kühnle Kopp & Kausch (now Howden Turbo; Howden delivered b01); Atheon Analytics (site redirects to Crisp); Reliance Logistics (part of listed RIL);
+Grupo Moura (= Baterias Moura, delivered b02); IQVIA India, KPMG Brazil, Keolis Danmark (national entities; KPMG and Keolis IN MASTER);
+Mytilineos (METLEN, Athens/LSE); GTR (Ghandhara Tyre, PSX symbol GTYR); Now Corporation (PSE: NOW); CHU de Liège (public hospital, not a commercial prospect);
+Fas Gas Plus (Parkland trademark); Shriram Group (flagship Shriram Finance listed; holding vehicle; Shriram General Insurance delivered b03); Abnormal (Abnormal AI IN MASTER).
+
+WATCH notable: Edge Early Learning (AUD 182.1m ATO total income, but in voluntary administration, KordaMentha); Bitus Latvia (EUR 70.6m, Route B band, no support);
+Vrio Mobility (EUR 114.3m sales but EBITDA EUR 1.4m: transport-sector services entity); Plus Autotrade (lead's EUR 94.7m contradicts directory RON 223.5m 2024, 9 staff);
+SPH Media Trust (2,500 staff, S$900m state funding, but not-for-profit company limited by guarantee: user to decide if commercial); Rohrman Automotive Group (20 dealerships, one indicator);
+Overland AI (US Army contracts USD 14-25M, sponsors Army-Navy Game; equity total not stated); Gamper Acquireco II (probably acquisition vehicle, lead PDF 404).
+
+no page (WATCH with lead only): Abata Therapeutics (503), Catalpa (catalpa.nl not resolving), Espy (espymfg.com not resolving; dovercorporation.com 403),
+Fresmart (fresmart.co.ao not resolving), Bilal Travels (domain parked), Ascend Partner Services (503), Yanagiya (503), BiteMe (empty page), Jongert (503),
+1596213 B.C (EDGAR index only; operating brand unknown).
+
+Sites refused / unavailable: vitality.co.uk (403 on every page; used Discovery's results PDF instead), dovercorporation.com (403), sphmedia.com.sg (fetch refused; used Wikipedia),
+healthcareandprotection.com and cityam.com (WebFetch safety check rate-limited; not used), safiholding.com (503), genstarcapital.com (503).
+Hosts that did not resolve: catalpa.nl, grupooben.com, kkk.siemens.com, espymfg.com, fresmart.co.ao, vrio.es, skecoeng.com, safiholding.com.tr.
+
+WebSearch used: 5 of 6 (Vitality, SK ecoengineering, Gamper Acquireco, Precitec, Kbro). Figures read only in search summaries were NOT recorded
+(e.g. Vitality UK members, Kbro/Fubon ownership, Precitec subsidiaries list); each figure in the records is from a page opened in this session, except where marked "lead".
+Signals: news pages read for iC Consult, Prenax, Overland AI, Acora, Norkem, Rohrdorfer, Precitec, Praemia REIM, Safi Çimento, Edge Early Learning; Vitality media page 403; Prime news URL 404.
