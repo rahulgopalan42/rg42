@@ -1,0 +1,47 @@
+NOTES h195_queue (queue researcher, 30 Nov 2026)
+INPUT v2/batches/b03/in_h195.jsonl: 80 lines, all worked through.
+Result: MAIN 22, WATCH 43, DUPS 15 (80 total; every input name appears once).
+
+check.py: run on every name with its website and without, plus versions without legal suffix, English/local forms, trading names
+and parents (Global Auto Group, Pacific Consultants Holdings, Lanzhou Hongbin New Energy, BIG Fiber, AMG Event Services, Brana,
+Citic aiBank, Lei Shing Hong not run, Daiwa House LISTED (parent only), AG1 IN MASTER, China Energy Investment ALREADY DELIVERED).
+Switch Mobility: POSSIBLE match to master "Switch" (Funding Talks) judged a different company (Ashok Leyland EV subsidiary); kept in WATCH.
+
+MAIN (route): Halodoc (B funding ~USD 93m added from rounds, last 2021), Kangaroo (C), Orbis Oilfield Services (C), Lead School (A valuation
+USD 1.1bn / ~USD 156m equity, last round Jan 2022), Pacific Consultants (A revenue JPY 76.9bn), Ascend Performance Materials (A: USD 600m+
+new shareholder capital at Chapter 11 exit, Dec 2025), Pionir (C), Motorex (C), Evident (A: JPY 427.6bn Bain acquisition 2023), Ladder
+(A: USD 100m Series D 2021), Stanley Martin Homes (C), FirstLight Fiber (C), Andy Frain Services (C), Auntie Anne's (A revenue USD 500m,
+2020), Banmédica (A revenue USD 1.0bn, 2008 - old; listing status must be confirmed), Antora Energy (A: USD 150m + 550m), aiBank (A: RMB 2bn
+shareholder capital, CITIC Bank parent), Brasserie Nationale d'Haiti (A revenue USD 150m 2016; Heineken 95% - category conflict),
+Dairy Farmers of Ontario (A sponsorship: Toronto Maple Leafs jersey patch), Hansung Motor (A revenue KRW 2.77tn 2025; loss-making,
+Mercedes conflict), CMB Financial Leasing (C: 196 aircraft, USD 8.9bn portfolio, rank 17), Alun (C).
+
+DUPS (15): ICT Group (already delivered), Afirme (= Afirme Grupo Financiero, delivered), Fletcher Jones (F1 Las Vegas GP event partner
+2025, third year), Lotte Chilsung, Media Prima, Nedbank, Baotou Steel (Shanghai-listed operating company), Gotion, China Construction Bank
+(listed; NZ entity is a branch) - listed; China Guodian (merged into China Energy Investment, already delivered); Bangladesh Petroleum
+Corporation and Ethiopian National Lottery Administration (not a commercial prospect: government agencies); Athletic Greens (= AG1, in
+master); American Skier (defunct, renamed Elan Boats 2001); Grupo Karim's / GK Global (compliance: chairman named by US State Dept for
+significant corruption, Dec 2023 - the user may want to decide this one).
+
+WATCH (43): no route shown on pages opened. Route B band revenue without stated support: Oita Toyota, Lanzhou Hongbin(xin), Dioki, Chen
+Güneş, Sanches & Vecchiate, Aniserco, Multilog (would be B with its Exame profit once confirmed), Votre Passion (loss-making), Kce, Grant E
+Ones, GTCOM, Anderson Erickson, Bluetile Games. No figure found: Bavarian Auto Group (now Global Auto Group), Beyer, Switch Mobility, Cafés
+Richard, Al Muntazah, Quanta Cloud Technology, MDM Group (KRW 8.7tn assets not on a page), Softway Medical (FY2022 figure only), All-inkl,
+Airedale (Modine brand), Magniflex, Delvaux (Richemont; 42 stores), Grand Design RV (Winnebago), Aliro Quantum, Phemex, Pyramid Global,
+Edgen Murray (Sumitomo), AirGarage, AMG Servicios (MotoGP tent supplier), AAR Healthcare, Access Self Storage, Bickford's, Bandwidth IG
+(now BIG Fiber), Adelnor, Chipiku, Aïcha, Rack Centre (rackcentre.com parked; rack-centre.com works).
+
+No page (WATCH with the lead's figure marked unverified, nothing confirmed on a page): Chen Güneş Enerjisi Elektrik (chensolar.com 404,
+chensolar.com.tr does not resolve; İSO table empty), Sanches & Vecchiate (ABRAS PDF over size limit), Aniserco (trendstop 403),
+Jindal Aluminium (site rendered title only, no Wikipedia), ARP Automotive Racing Products (arp-bolts.com 403), Ambit (ambit.co 403),
+Chipiku (503).
+
+Sites refused (403, final; not worked around): halodoc.com, qct.io, trendstop.levif.be, site.multilog.com.br, arp-bolts.com, ambit.co,
+banmedica.cl, hansungmotor.com, builderonline.com (Stanley Martin revenue USD 2,389m in a search snippet NOT counted for that reason).
+Did not resolve: almuntazah.com, chensolar.com.tr, votrepassion.com, cmbfl.com.cn. Parked domains: bavarianauto.com, karims.com,
+rackcentre.com, bluetilegames.com. Wikipedia answered normally where articles existed (many 404s for missing articles).
+
+WebSearch used 6 of 6: Evident, FirstLight, Ladder, Stanley Martin, Hansung Motor, Grupo Karim's.
+Signals: news pages read for Pacific Consultants, Ascend, Antora, Softway, Beyer, Grand Design, Magniflex, Stanley Martin, Lead School,
+Hansung (audit-report article), DFO; others signals_checked "no".
+Not researched: none. Gaps: owners of several Route B-band WATCH companies; Banmédica current owner/listing; Hansung ultimate parent listing.
