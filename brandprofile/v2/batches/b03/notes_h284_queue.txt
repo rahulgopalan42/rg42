@@ -1,0 +1,19 @@
+h284_queue (queue mode), 30 Nov 2026. INPUT in_h284.jsonl: 80 lines, 79 distinct companies (Norm Somun appears twice). All checked with check.py (name, name+website, name without suffix / English or trading name).
+
+RESEARCHED
+MAIN (16): Westaflex (C), Dorint (C), Gruppo Cimbali (A revenue EUR 191.7m, newspaper table of filed accounts), Fidelis Care (A transaction USD 3.75bn, 2018, Centene subsidiary), Duco (C), Aven Hospitality (A transaction USD 1.1bn, TPG 2025), Manner Coffee (C: 2,400 stores, 8,000 staff), Panchshil Realty (C, low conf), Eckart Supply (C, one ranking row only: unverified), Transamine (C, low conf), Aures Holdings / AAA AUTO (A revenue EUR 1.4bn 2025), Navikuru (C; Ateam subsidiary; Super Formula entry sponsor), MAC (MACFit) (C, dated Actera figures), Compañía General de Combustibles (A parent backing USD 150m capital increase), Adani Capital (A USD 120m primary equity from Bain, 2023), Lazy Dog Restaurant & Bar (C).
+WATCH (49): no route shown, or below thresholds; see file.
+
+LEFT OUT (DUPS 15)
+Listed: Coretronic (TPEx 5371), Hioki (check.py listed), Zambeef (AIM/LuSE), Enersis (now Enel Américas), Century 21 Real Estate of Japan (8898.T).
+Already delivered: Norm Somun (= Norm Fasteners Somun, Norm Holding), Sovos Compliance (= Sovos).
+Not a separate company: INDRA COLOMBIA (Indra, F1 partner), Remix (Via), Energy Brands (Coca-Cola, glacéau), DBS Bank India (DBS), Morgan Stanley Infrastructure Partners, Aventones (BlaBlaCar 2016), Bandai Namco Forge Digitals.
+Single-project vehicle: CONCESIONARIA SANTO DOMINGO CRSD S.A. (4 employees).
+
+NO PAGE (written to WATCH with lead data only): Fujian Debang Logistics (debang.com 503), Fate (fate.com.ar outside network; es/en Wikipedia 404), Galfar Al Misnad (domain did not resolve), Camion (camion.ai parked; EQT page lists nothing), Express Wash Concepts (domain did not resolve; SEC filing over size limit), EMM (identity unknown), Astranova Mobility (403).
+
+SITES REFUSED (not worked around): bsb.aero 403, coretronic.com 403, hioki.com 403, eckartsupply.com 403, morganstanley.com 403, aaaauto.eu bot challenge (BotStopper), macfit.com 403, astranovamobility.com 403, restaurantbusinessonline.com 403. 503s: normsomun.com, debang.com, westaflex.com, albaron.com. Rate-limited safety check: manner.com.cn.
+
+WEBSEARCH: 6 of 6 used (Cimbali revenue, TPG/Sabre deal, Norm Somun, Manner Coffee, CGC). Search snippets were used only to find pages; figures seen only in snippets were not counted (Manner USD 1.3bn 2021 valuation; CGC H1 2025 revenue USD 469.5m; Cimbali employees).
+
+OPEN: owner of Gruppo Cimbali; HONESTIS AG listing status (Dorint parent); Duco revenue / Nordic Capital deal value; Aven rebrand date; Adani Capital new name; MACFit current owner; Westaflex and Panchshil revenue.
