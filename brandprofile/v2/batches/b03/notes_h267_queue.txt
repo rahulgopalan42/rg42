@@ -1,0 +1,27 @@
+h267_queue - queue researcher, 30 Nov 2026. INPUT in_h267.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 51, DUPS 12. WebSearch used 5 of 6 (Farasis listing, Jing Brand revenue, Drees revenue, Heirloom funding, Agiliti take-private).
+check.py run on every name with and without website / legal suffix / English form (scratch_h267/check1.txt, check2.txt).
+
+MAIN (route): Gamesa Gearbox (A, company-stated EUR 200m; parent inferred Siemens Energy/Omterra from footer - verify), Gemy Automobiles (C),
+Med-serv United (B, RON 525.6m; input said EUR 119.5m), IINDUSTRIAS LA VICTORIA (B, profitable), Multiquip Poultry (B), Kibo (C),
+Riva Acciaio (C, group indicators), Spolchemie (A, 2019 revenue - old), Jing Brand (A, RMB 12.5bn press figure, estimate),
+Drees Homes (C; Builder 100 USD 1,746m seen only in a search snippet - builderonline.com 403, marked inferred),
+Christchurch Airport (A, EBITDAF forecast), CEC Bank (A, state backing), Heirloom (A, USD 150m Series B on its own page),
+Agiliti Health (A, USD 1.17bn 2023 from SEC release; take-private closing seen only in search results), Terem (C), Future Biogas (C), Cumming Group (C).
+
+Left out (DUPS): BNZ, Noon.com (already delivered); Amreli Steels (PSX listed); Rackspace (Nasdaq RXT); Farasis (STAR 688567);
+CR Micro (SSE 688396); RHI Magnesita Turkey (local entity of listed RHI Magnesita); Daimler Truck Financial Services (captive finance arm of listed group);
+ISM University (university); Legend Homes (ceasing operations); Enzyme (acquired by Greenlight Guru); Cover FX (shop closed).
+
+WATCH notable: ID Quantique (now controlled by listed IonQ, no figure), Jack's Family Restaurants (~300 restaurants, only one indicator),
+Super Star Car Wash (115+ sites, one indicator), Corelle Brands (no owner/revenue), Cotripal (BRL 0.59bn supermarket revenue only),
+Shimane Denko (JPY 19.3bn, no support), Direct Mortgage Loans (loan volume only), UBS BB (BRL 690m, no page), Imperial (= Imperial Supplies, IndyCar partner).
+Possible exclusions to confirm: CWGS Group (maybe Camping World's listed group), Ddangyo (maybe a Shinhan Bank service), Moia (maybe a VW unit),
+L&T Cloudfiniti (maybe an L&T business line), AGR (subsidiary of Oslo-listed Aqualis).
+
+No page (written to WATCH with lead data): Sukari Industries (Kenya Times 403; sukari.co.ke not resolvable), Fujiwara Sangyo (site not resolvable / 503),
+Ecosoft (ecosoft.com 403), Evos (evos.eu no answer), CQMS Razer (503), Tata Lockheed Martin Aerostructures (tlmal.com not resolvable),
+UBS BB (503/404), AzMeCo (azmeco.az not resolvable; Wikipedia list only), Baller League (domain parked).
+Refused sites (403, not worked around): thekenyatimes.com, cec.ro, builderonline.com, ir.rackspace.com, imperialsupplies.com, ecosoft.com,
+businesswire.com; bvsc.com.vn bot challenge. Hosts not resolving in this session: sukari.co.ke, azmeco.az, fujiwara-sangyo.co.jp, ismuni.lt, tlmal.com.
+Currency note: RON, COP, CZK, NZD have no fixed rate in the brief; conversions approximate and flagged in exception_note.
