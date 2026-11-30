@@ -1,0 +1,37 @@
+h230_queue (queue mode), 30 Nov 2026. INPUT in_h230.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 25 (Route A 7: Fairstone Bank of Canada, Universal Sompo General Insurance, ADIT, Alltrna, De La Rue, Adastra, aik Immobilien-Investmentgesellschaft;
+Route B 4: DYVENPRO, Neok Bio, Leirvik, Vitex Pharmaceuticals; Route C 14: 7days, Maof Group, US Sports Camps, BeReal., Tuprag, 5aSec, Amorino,
+Accuity Delivery Systems, TOX PRESSOTECHNIK, Appinventiv, Asahi Beverages, Gulf Helicopters, Atlantic Group, Arachas) - see file for exact routes.
+WATCH 35. DUPS 20.
+
+LEFT OUT (DUPS): already delivered / in master: Ampirical Solutions, Al-Futtaim Motors (Al-Futtaim in master), Border States Industries, Radeberger,
+Sinokor, Anjac, Arteris Fernao Dias, Active Aero Group (now Ascent Global Logistics, delivered b03), Baker Tilly ASA India (Baker Tilly International b01).
+Listed: NXP Semiconductors. Not a separate company: Aivo (redirects to Engageware), Adecco Norge AS, First National Bank (division of FirstRand),
+Ao Yun (Moet Hennessy estate; LVMH holds an F1 deal), American Recordings (UMG imprint), Smalley & Company (site redirects to QXO).
+Closed: Air Mekong (2013), Air Bagan (2018). Not a commercial prospect: Airnav Indonesia (state ANSP), Baker (Southern Cross sale-and-leaseback property portfolio).
+
+MARKED SUBSIDIARIES OF DELIVERED / MASTER COMPANIES (kept): BeReal. (parent Voodoo, delivered b02); Arachas (parent The Ardonagh Group, delivered b01);
+Vestmark (WATCH; being acquired by Envestnet, which is IN MASTER); Asahi Beverages (parent Asahi owns F1 partner Peroni).
+
+FIGURES THAT DO NOT COUNT / CAUTIONS:
+- Unverified database/Failory figures: Maof (ZoomInfo), Appinventiv and Asahi Beverages (Clay brackets), BeReal, Todyl, SeaBank (Failory totals). Maof, Appinventiv, Asahi, BeReal rest on page-stated indicators (Route C).
+- Own estimates (kind "inferred"): Tuprag revenue implied from ISO 500 rank; Sewoon Steel implied from a top-1,000 cut-off.
+- ADIT revenue is the company's own "expected 2024 turnover over EUR 480m" (marked estimated).
+- De La Rue: GBP 310.3m (2024) includes the Authentication division sold to Crane NXT in May 2025.
+- Leirvik figure comes from the Norwegian register's open-data accounts service (data.brreg.no), kept pending the user's decision.
+- ACCESS: Bao Bi Viet Hung's lead was read through VNR500's own /Charts/SearchBusiness listing (a page data feed): its ranks are NOT used; WATCH only.
+  DEPOSITO PRINCIPAL DE DROGAS lead came from the datos.gov.co open-data API (government portal); kept in WATCH, flagged for the same review.
+  Manhandwork: revenue/growth/staff not visible on the Sole 24 Ore page opened (only rank, sector, region); the lead's numbers may come from the ranking's data table; WATCH, unverified.
+- Universal Sompo premium read from the company's own public-disclosure PDF (NL-4 premium schedule, INR lakh), fetched with curl default agent.
+- DYVENPRO figures read from the Supercias ranking_2025.xlsx (official regulator file, public download, curl default agent).
+
+SITES REFUSED OR NOT OPENING (no workaround used): hometrust.ca (Radware bot challenge), businesswire.com (403), financialexpress.com and moneycontrol.com and
+nw18.com (fetch tool refused), 9altitudes.com (403), delarue.com (403), starperu.com (403), inc.com (403), cchan.tv (403), arachas.ie (403),
+engageware.com (safety check rate-limited). 404s: fairstone.ca/en/about-us, adastracorp.com/about-us and /news, ril.com subsidiaries page, keka about page (blog only),
+architectus about page, abcash company page, neokbio press page, vestmark n/a, todyl /company, 49ercommunications.com/about, appinventiv about-us, amorino history.
+
+NO PAGE (WATCH with lead's data only): Moneycontrol, EFC Zambia (only AfricInvest listing), C Channel, 49er Communications, Bao Bi Viet Hung, DEPOSITO PRINCIPAL DE DROGAS, Arapian (garbled text).
+
+WebSearch used: 3 of 6 (Fairstone/Laurentian; Chongqing Shangshe ownership, no result; Adastra/Carlyle).
+NOT RESEARCHED: none. Engageware (Aivo's acquirer) is NEW on check.py and was not researched.
