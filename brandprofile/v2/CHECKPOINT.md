@@ -38,7 +38,7 @@ OPEN for the next fact check (z08, not written): Amic Energy and Borusan Cat and
 USER questions added today: ANT1 Group (holds the F1 broadcast rights in Greece: kept, marked), S. Alam Group (left out on
 compliance grounds), non-profit hospital systems (Baylor Scott & White, RWJBarnabas, Banner Health, Memorial Hermann: kept),
 Disney units (Marvel Studios, Lucasfilm: kept and marked).
-Check-in scheduled 06:41 UTC (send_later); re-arm after it fires.
+06:43: nine of eleven Clay searches back (i13-i21; about 2,030 new names in `discovery/clay/`), research files through h252 back, h253-h271 running; newpairs.py run: d28_dedupe_master14 (253 pairs -> dec_master_15.jsonl) and d29_dedupe_within_o (293 pairs, within_15 -> dec_within_15.jsonl) are at the head of `pending.txt`; h272-h284 and clay_i22, clay_i23 follow. Next check-in 07:28 UTC (send_later).
 
 **STATE AT 30 Nov 2026 06:02 UTC.** Nothing sent since 05:22. FEED AUDIT (a03) APPLIED at 05:58 with
 `tools/feedq.py --apply` (details: CLAUDE.md "FEED AUDIT"): 1,575 class C rows quarantined, 3,970 class B rows held, 26 lines
