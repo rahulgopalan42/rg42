@@ -1,0 +1,24 @@
+h492_queue (queue mode), 30 Nov 2026. INPUT in_h492.jsonl: 80 lines, all accounted for.
+
+RESEARCHED
+MAIN (7): Kingdom Services Group (A, revenue GBP 300m on company site, year not stated); Monega KAG (A, AUM about EUR 10bn on home page; About page says EUR 5.0bn, shareholders not found); SilverChef (B, ATO total income AUD 162.1m FY2024-25 from the lead, recurring rental, 4 countries; Next Capital-led take-private); Cupru Min (B, RON 404.6m 2024 turnover, profitable, 100% Ministry of Economy; figures from topfirme.com directory of filed accounts, unverified); ScotPac (C, AUD 27.3bn invoices funded a year, 8,000+ clients, largest SME non-bank lender, Affinity-owned); Koleje Śląskie (C, 20.5m passengers 2025, fleet, voivodeship-funded trains); Cadogan Tate (C, 3 countries, 14 locations, 1.4M sq ft storage; owner after reported TSG deal unconfirmed).
+WATCH (56): every other company not left out; most have no figure reaching a route. Leads worth a separate record (parents or groups that answered NEW in check.py): Authority Brands (USD 2bn+ system sales, parent of Homewatch CareGivers), Radial Entertainment (Oaktree; parent of Shout! Studios), Eurofirms Group (Spain; parent of Eurofirms Chile, 8,751 staff in Chile alone), KSM Corporation (Korea; 1,000+ staff), Jianlong steel group (likely parent of Ningxia Jianlong Special Steel, rank 5 of Ningxia private top 100: revenue above RMB 10bn by inference only), Greenyard (listing status not checked), Iconic Hotels & Resorts.
+
+LEFT OUT (DUPS, 17)
+In master / delivered: Juffali Commercial Vehicles (Juffali), Dachser Denmark (DACHSER), Murco (retail sold to Motor Fuel Group, delivered b02), Masterworks Broadway (Sony Music imprint, delivered b03).
+Listed: Platinum Asset Management (ASX PTM; site now shows L1 Group ASX:L1G).
+Not a separate company: Maggi (Nestlé brand; Nestlé is an F1 partner), Attendo Mi-Care (Attendo AB, listed), Eurofirms Chile, Kingbright North America (sales office), KSM Vacuum Products (US unit), Greenyard Fresh Belgium, The Lygon Arms (single hotel of Iconic Hotels & Resorts).
+Closed / merged: Maverick Records (defunct 2009), Pizza Corner (defunct 2015, Papa John's), PICIC (merged into NIB Bank 2008).
+Not a commercial prospect: FPM SA (DRC microfinance refinancing intermediary), Pakistan Gems and Jewellery Development Company (state development company, PIDC).
+
+NO PAGE (written to WATCH with the lead only, marked unverified): ShieldCo, Citylink (citylink.ie 403), Bridge Growth Partners Seasmoke (SEC file over 10MB), Eléctrica San Serván, Eléctricas Pitarch (eosa.es rate-limited), Graco Distribution (Trends Top 403), Auser Concept 3000 and Auto Elia (elEconomista rate-limited), L. Rowland & Company (Retail), Brownhills Glass (bgf.co.uk rate-limited), Visionary Broadband (503), SDL Leasing, Brightmore Brands, Gesto (domain did not resolve), Linkosemi (503), Lumea (lumeadigital.com rate-limited), Monceau Investment Solutions (site did not resolve), Meyer Oil/Mach 1 (CSP 403), KRD Ltd (site did not resolve; 46 staff per Clay), Magnaflux and Clark Dietz (rate-limited then 404).
+
+SITES THAT REFUSED (left alone afterwards, no other tool tried): ecgmc.com 403; scotpac.com.au 403; citylink.ie 403; shoutfactory.com 403; verdane.com 403; trendstop.levif.be 403; cspdailynews.com 403; data.gov.au 403 (SilverChef's ATO figure is the lead's, not re-read); unquote.com 429 (Cadogan Tate page). A Caia figure read from unquote.com after that 429 (SEC 55m 2019 revenue) was discarded and is not used anywhere.
+Safety check rate-limited (WebFetch only, not retried with any other tool): platinum.com.au (one later attempt worked), eastandpartners.com, streamingmedia.com, jianlong.com, nxjfhg.com, clarkdietz.com, magnaflux.com, ksmusa.com (later worked), lumeadigital.com, ranking-empresas.eleconomista.es, eosa.es, caiacosmetics.com/pages, bgf.co.uk.
+Did not resolve in this session: centurysports.com.co, turnstilebilling.com, gestosaude.com.br, monceau-is.fr, krdcpas.com, pizzabigger.com.
+
+NOTES ON LEADS
+- Several input figures were wrong or weak: Bertus is RON 264.8m (about USD 58m), not EUR 75.5m; Clay brackets of USD 500M-1B for KRD (46 staff), Kingbright USA (29) and KSM USA (10) are not credible and were not used; Infiniplex is Israeli, not US; Cupru Min is a mine, not pharma.
+- Conversions not in the brief's table: RON at about 0.22 USD (Cupru Min, Bertus); COP figure kept as the lead's USD 89m.
+- WebSearch used: 4 of 6 (ScotPac, Shout! Factory, Silver Chef owner, SETAR). Search-result summaries were not used as figures; ScotPac sale process kept only as an inferred signal.
+- News pages read (signals_checked yes): Kingdom, Cupru Min, Koleje Śląskie, ScotPac, Monega (no dated items). Not read: SilverChef, Cadogan Tate.
