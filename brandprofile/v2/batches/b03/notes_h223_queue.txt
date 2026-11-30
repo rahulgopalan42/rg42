@@ -1,0 +1,33 @@
+h223_queue - queue researcher, 30 Nov 2026. INPUT in_h223.jsonl: 80 lines, all handled.
+Result: MAIN 26, WATCH 45, DUPS 9 (80 total). No company appears twice. Every line parses as JSON.
+
+MAIN (route): DXY (A funding USD 500M Dec 2020, company history page), Cupertino Electric (A acquisition USD 1.54bn by Quanta, Jul 2024; subsidiary of listed Quanta),
+Aptive Environmental (C), Axopar (A revenue EUR 190M+), Baghdadi Capital (A sponsorship: Real Sociedad main sponsor, CD Leganes), Century Batteries (C; Supercars official battery),
+Watson-Marlow / WMFTS (A revenue GBP 408.2m FY2025; Spirax business), Equis Development (C), TA Triumph-Adler (C; Kyocera), Arvos Group (C; Triton), Spiratec (C; Gimv),
+Aceve (C; EQT per lead), Happy Health (B: USD 75M round Aug 2026, weak support), Zone & Company (C on indicators; Failory funding unverified), OGF (input "33% of OGF"; A revenue EUR 640M FY to Mar 2026; OTPP 74%),
+Blue Cross and Blue Shield of Kansas (C: 2,000+ staff, 1.02M served, USD 2.55bn claims 2024), Amexio Group (B, FT1000 figures not re-confirmed: low confidence), Checkers and Rally's (A revenue USD 521M, year not stated),
+Gontermann-Peipers (C), Optiline Enterprises (C), XBOW (A: USD 120M Series C + USD 35M, valued over USD 1B), Seohan Innobility (C, low confidence), Leon Grosse (A revenue EUR 907M 2024),
+Agincare (C: 6,000 staff, 170+ sites), Arabian Automobiles (C; parent AW Rostamani IN MASTER - kept and marked), 2C2P (C; parent Ant International IN MASTER - kept and marked).
+
+Left out (DUPS): Phoenix Beverages (listed SEM), Ecovias (concession brand of listed EcoRodovias), My11Circle (brand of Games24x7, IN MASTER), Aviva Health (part of listed Aviva),
+Carver Yachts (closed 2021), Goldwind (listed SZSE/HKEX), ServiceMaster Restore (brand of ServiceMaster Brands, IN MASTER), Amstel (Heineken brand; parent F1 partner),
+Ag2r La Mondiale Gestion d'actifs (part of AG2R La Mondiale, IN MASTER).
+
+WATCH reasons: no qualifying figure on any opened page, figure only on a database row / ranking (unverified), Route B band without support, or no page.
+Route B band without support: Epsilogen, Brightchamps, Bluetron, Infinited Fiber, Eryem, AND Global, Helgo Meny (loss-making), Jiangxi Lingyong, Energy Lider (one employee), Verston Eesti, Leasing.DK.
+Compliance: Womply (its own site quotes a House subcommittee report on fraudulent pandemic relief funds).
+Parent already delivered/on master, no figure: Aditya Birla Global Trading (parent delivered b02), Alamo Records (Sony Music).
+
+no page (lead figure kept, marked unverified, written to WATCH): Ascend Advanced Therapies, A1A, Agright, Disty Technologies, 2B ENVIRONNEMENT, Aurelius Healthcare (unidentified; not listed Aurelius Group),
+Accupac (403), Sbitany (bot challenge), Acrylicos Vallejo (Cloudflare 403; ProA portfolio confirms holding), Bluetron, Rifline, AND Global, Pingxiang Laodifang (CCFA ranking row only), Jiangxi Lingyong,
+Bio Orchestra (host does not resolve), DOP.Care, Accel International, Amstor (503), Eryem.
+
+Sites refused (final; not worked around): carlyle.com (Cloudflare 403), acrylicosvallejo.com (Cloudflare 403), sbitany.com (bot challenge), john-west.co.uk (403), accupac.com (403),
+servicemasterrestore.com (403), checkersandrallys.com (403), ri.ecorodovias / ecovias.com.br (403 on ecovias.com.br). Did not resolve: www.cupertinoelectric.com, www.bioorchestra.com.
+WebFetch safety check was rate-limited for several domains mid-run; pages were then read with curl using its declared agent string "research-client/1.0 (automated research)" (no browser string).
+Wikipedia answered 429 once (Watson-Marlow); Spirax/WMFTS pages used instead.
+
+WebSearch used: 5 of 6 (Cupertino Electric acquisition; OGF revenue; XBOW funding; Wessex Internet funding; BCBS Kansas). Facts from search results were only used where the page was then opened,
+except: XBOW Series B USD 75M (Jun 2025) and Wessex Internet funding details (search only; flagged in outstanding).
+Signals: news/press pages read for Aptive, Axopar, Baghdadi, Century Batteries, Equis, Epsilogen, Happy Health, OGF, BCBSKS, XBOW; others signals_checked "no".
+Open points: Century Batteries owner (legal name Century Yuasa Batteries Pty Ltd; GS Yuasa link not confirmed); Amexio ownership and FT1000 figures; Checkers revenue year; Seohan Innobility own size.

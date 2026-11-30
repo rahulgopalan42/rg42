@@ -1,0 +1,49 @@
+h222_queue (queue researcher), 30 Nov 2026. INPUT v2/batches/b03/in_h222.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 26, WATCH 33, DUPS 20, held back 1 (Azb).
+
+MAIN (route): AEW (A, AUM USD 83.7bn), Kastner Gruppe (A, revenue EUR 300.5M 2024), Saudi Readymix Concrete Company (A, revenue SAR 1.4bn 2010, old),
+Purefert Balkans (A, turnover RON 783M 2024; 7 staff, loss-making, probably a trading-group entity), Threecolts (A, "nearly $200M across 6 rounds",
+equity/debt split not stated), Tessell (B, USD 94M total funding, last round Apr 2025), Amapharm (B, EUR 111M, year not stated), Principia Energy (B,
+EUR 120.8M 2024, Enel/Macquarie JV), C.I FARMACAPSULAS (B, COP 569.5bn, profitable), ChangeGroup, J-B Weld, Alef Group, Applied Research Associates,
+Hexnode, Volta River Authority, Chaldal, Taneya, Cornex, Applause, Almac Group, BPD Ontwikkeling, Bidvest Bank, Bahra Cables, Blaise Alexander Family
+Dealerships, Island Green Power, Columbus Café & Co (all C).
+
+Subsidiaries whose parent is on the master or already delivered (kept and marked in category_conflict / outstanding): AEW (Natixis on master),
+Saudi Readymix (Alturki Holding on master), BPD (Rabobank delivered b01, parent not confirmed on a page), Applause (owner Vista Equity Partners on master).
+ChangeGroup's parent Prosegur, Bidvest Bank's parent Bidvest and Principia's parents Enel/Macquarie are listed.
+
+DUPS (20): already delivered or on master: La Poste, Apm Terminals Barcelona, Mediheal (L&P Cosmetic), ABC Kopi (Kapal Api), European Energy Construction
+Latvia, Boskalis Westminster, Elginkan Group (E.C.A.), Boydak Holding, Topitop (Topy Top delivered b03); listed: Airtel, Aekyung, JS Group, Banco
+Continental Paraguay, Lottotech (share price on site; exchange not named), Baghdad Soft Drinks Co; not a separate company: AlpInvest (Carlyle, F1 partner),
+Infratek Sverige (now VINCI Energies), SCREEN Graphic Solutions (SCREEN Holdings), LINX (TOTVS Linx retail software, not a telecom); not a commercial
+prospect: Centro Escolar University.
+
+HELD BACK, not researched: Azb (Vietnam). Its lead says the VNR500 rank was read "via the page's own /Charts/SearchBusiness listing", i.e. a page's data
+feed, which the access rule puts off limits. No record written; for the caller / user to decide.
+Also for the caller: Emvarias' lead source is datos.gov.co/resource/6cat-2gcs.json (the official open-data API of the Colombian government portal); I did
+not open it, used emvarias.com.co only, and put the company in WATCH. Boyçelik's ISO 500 page loads its table by a data feed: not used.
+
+NO PAGE (WATCH with the lead's figure marked unverified): Boyçelik Metal (site 503), De Haan's Bus & Coach (placeholder site), Amjet Executive (amjet.gr did
+not resolve), Ishifuku Metal (ishifuku.co.jp did not resolve), Dashen Brewery ("Coming Soon" site), Cobb Tuning (403, refused), ACAS Equity (no site),
+Admiral Oil Co. (admiraloil.com is a different Florida firm), Kero (kero.co.ao did not resolve), Alliance Ground International (503), Turgis Gaillard
+(site did not resolve; search snippets only).
+
+OTHER WATCH (no route shown): Bigwave Robotics, Dexterous Endoscopes, innoCare (lead name "ambulanter Pflegedienst"), Petroleum Air Services, Aerotron
+(GT Sussex rank 19, turnover not in the PDF text), Comfort Windows Co. (USD 113.3M, no support), WalterMart (47 branches; one indicator), Varthana (equity
+total not found; most named financings are debt), EMPRESAS VARIAS DE MEDELLIN (COP 0.51tn; EPM group link unconfirmed; EPM delivered b03), ABOUTAsia
+Travel, A4Tech (2,500 staff only), Haptik (Jio Platforms), Goldoni (Keestrack), Ayers Saint Gross, Ceres Robotics, Allied Vision (TKH), Fengcheng Jingke
+(RMB 925M 2023), Poonglim Industrial, P.G.A Group (AUD 217.9M total income), Guardian Alarm (USD 91.3M SDM estimate), Saysettha Security Services,
+Aiveen Daly.
+
+Lead corrections: Fengcheng revenue is RMB 924.98M (92,498 wan yuan), as the lead said (0.92bn); Purefert Balkans' 2024 turnover on topfirme is RON 782.9M,
+higher than the lead's EUR 128.7M; LINX is retail software (TOTVS), not telecom; Admiral Oil's obvious domain is another company.
+
+SITES REFUSED (403, treated as final): bigwaverobotics.com, cobbtuning.com, globenewswire.com (used the natlawreview copy of the same release),
+corporate.ceu.edu.ph. Hosts that did not resolve: principia.energy, infratek.se, amjet.gr, jsgroup.com.pk, turgis-gaillard.com, purefert.com,
+readymix.com.sa, ishifuku.co.jp, kero.co.ao. WebFetch's domain safety check was rate-limited once (farmacapsulas.com, guardianalarm.com); both opened
+on a single later try.
+
+WebSearch used: 6 of 6 (Tessell total funding, Principia owners, Cornex, Baghdad Soft Drinks listing, Island Green Power owner, Turgis Gaillard).
+Signals pages read for: AEW, Tessell, Principia, Alef, Kastner, VRA, Cornex, Applause, BPD, Bidvest Bank, Island Green Power, J-B Weld (news page empty).
+signals_checked "no" for the rest of MAIN.
