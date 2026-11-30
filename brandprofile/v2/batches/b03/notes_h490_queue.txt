@@ -1,0 +1,31 @@
+h490_queue NOTES (30 Nov 2026). INPUT in_h490.jsonl: 80 lines, all handled.
+Result: MAIN 10, WATCH 54, DUPS 16. Every MAIN/WATCH name run through check.py with and without website, without legal suffix and under trading names.
+
+MAIN (route): Metrics Credit Partners (A, AUM AUD 30bn+), Iskraemeco (A, revenue EUR 166.4m 2023, annual report; Elsewedy Electric majority, listed),
+Acturis (C), Home Instead (C; parent Honor Technology is IN MASTER - kept and marked as a separately branded subsidiary), Opticas Devlyn (C, store data 2016),
+Cloudflight (C), Flamingo Egypt B.v. (C; the prospect is Eagle Chemicals, FMO's customer; Flamingo Egypt B.V. is the financing vehicle),
+International Real Estate Partners (IREP) (C, company's own scale claims), WIN SPORTS (B, loss-making), UTD Best (B, business unknown).
+
+DUPS: already delivered/in master - Moravské naftové doly (MND Group), The House of Creed (Creed), Athlon Car Lease Spain (Athlon), PipeLife Sverige (Pipelife),
+İTÜ ETA Vakfı Doğa Koleji (Doğa Koleji), IVRI (ivri.it redirects to Sicuritalia, delivered b03);
+listed - Shenzhen Salubris (SZSE 002294); not separate - FNB Zambia (FirstRand), LVMH Métiers d'Art (LVMH, F1 deal), International México (International Motors / Traton),
+Saudi Telecom Company row (stc Kuwait, stc brand; STC is an F1 partner), Ascender (redirects to Dayforce, in master), Peab Asfalt Norge (Peab unit);
+merged - Ieso Digital Health (now Mindler Ltd since Aug 2025; Mindler is NEW: a lead for a later run); not commercial - CIT du Sud-Ouest; passive vehicle - Senior Direct Lending Program.
+
+Lead figures corrected: Etea Grain - filed turnover RON 66.6m 2024 (RON 333.7m 2023), 10 staff, not EUR 75.8m -> WATCH.
+Ningxia Hengyou: rank 21 implies >= RMB 1bn only by working out the list's bands -> not counted, WATCH.
+Clay brackets (Jadeer USD 500M-1B, IREP) not supported by company pages (Jadeer ~400 staff, 300+ trucks).
+
+no page (WATCH, lead only, marked unverified): GEOMAR, Videm, Eagle Foods, MarVista Entertainment, Beijing Kangjisenzidonghuajishu, Beijing Laijinyuxuanfanzhuang,
+Metori Capital Management, Gold & Wood, Pakistan Chrome Mines, Espacio Bipolar Comunicaciones Limitada, El Watan, AMP PBC, Triax, Broadband Satellite Services,
+JSV, LIH Healthcare, Cowmo, Aroleap, iHOC, Cloverty, C. Hübner, Lpt Aperture Holdings, Electrofil Oeste, Gold and Forex International, Atlantica Saga Ourense,
+Pakistan Electric Power Company (26).
+
+Refused / not reachable (not worked around): stc.com.kw 403; modaes.com 403; trendstop.levif.be 403; elwatan.dz bot check (DZSecurity);
+hosts not resolving in this session: www.marvista.net, www.utdbest.ba, www.citso.ca (stopped guessing domains after the third);
+WebFetch safety check rate-limited (shared limit) for: dbag.com and cloudflight.io (both later opened), sicuritalia.it (later opened), irepartners.com (later opened),
+uploads3.craft.co (later opened), m.winshang.com, www.sawariventures.com, mch.es, www.eaglechemicals.com (not retried with any other tool).
+Not opened: BGF portfolio site map (v05 lead source; a site map feed, left alone); restaurantbusinessonline Top 500 (paywalled per lead).
+WebSearch used: 5 of 6 (Videm - nothing; VUS; Devlyn; Iskraemeco; Pangge Liang). Figures seen only in search summaries were NOT used except where the page was then opened
+(Iskraemeco annual report PDF opened; Devlyn figures taken from the opened Expansión 2016 page, not from the search summary).
+Leads for later runs: Mindler (ex-ieso), Eagle Chemicals (Egypt) own site, Front Burner (Melting Pot affiliate), Honor's other brands.
