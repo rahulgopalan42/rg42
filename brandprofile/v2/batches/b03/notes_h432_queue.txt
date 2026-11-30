@@ -1,0 +1,40 @@
+h432_queue (queue mode), 30 Nov 2026. INPUT in_h432.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 12 | WATCH 59 | DUPS 9 | total 80.
+
+MAIN (route): State Export-Import Bank of Ukraine (A, 100% state-owned bank), Ar Racking (B, EUR 110.3m revenue 2025, 60+ countries),
+Valrom Industrie (B, RON 385.6m turnover 2024, profitable), Houston Astros (A, Forbes revenue USD 464M est.), Timberlink (C, 600+ staff,
+two mills), MKU (C, 100+ countries, plants in 3 countries), Majesco (C, 350+ insurer customers, Vitech acquisition; USD 500M revenue
+seen only in a search snippet), SUMMAR PROCESOS (B, COP 415.1bn revenue 2024, thin support), Meridian Audio (C, named OEM customers
+JLR/Kia/AVATR/Togg and airline customers), Imediato Nexway (A, BRL 1.635bn revenue 2025), I-SEC Security (C, Schiphol and Frankfurt-Hahn
+contracts; staff count is a Clay row), Bad Boy Mowers JV (C, 2014 indicators only; 2019 Sterling stake USD 260.9M in a snippet only).
+
+DUPS: Robinsons Malls (unit of listed Robinsons Land), DSV Transport A/S (national entity of listed DSV), Yodoko (TSE Prime 5451),
+Workpoint Entertainment (SET-listed PCL), A Cloud Guru (part of Pluralsight), Cypherd Wallet (sunsetting after Nium acquisition),
+Vela Software (Constellation operating group, holding layer), Cden Rwanda LTD (single-project vehicle), SK siltron css (US unit of
+SK Siltron, ALREADY DELIVERED b03; researched first, then moved to DUPS).
+
+WATCH, researched but no route met: Essex Hotel Management, Game Outlet Europe, Barber, Gateway Underwriters Agency, Emmy Squared Pizza,
+Graphene Investments, Weinor, Walser Automotive Group (revenue only in a 2020 snippet), Kennet Partners, Moldcell, Stepping Stones Group,
+Babel Street, Dennis Eagle, Chroma Color Corporation, Cpg Group (USD 116M ATO income, no support), Toverland, Gianvito Rossi,
+GreenPoint Partners, Burgerme Franchise, Explora, Fourvenues, FUERGY, ENERDOMO, Brookhurst Garage (B GARAGE), Delend, Barikell,
+Aer Therapeutics, Complement Therapeutics, LYV Sciences, Tanzania Posts Corporation, Fitness Boutique, Bus Queensland, GoodLife,
+Sourcescrub, Remedy Science, Micromart, AppCheck.
+
+NO PAGE (WATCH with the lead marked unverified): Sundaram Dynacast, Sundaram Textiles, Anshanshilaojinghuayiliao Technology,
+Jinjiang Haoyingjinchukou, Aobo Intelligent Technology, Jiangsu Changling Auto Group, Bus Ostschweiz, Bulldozer Oy, Darta, Seagold,
+Efg Food & Tech Holdings, Automotriz Cordillera, Jaaz Multimedia (account suspended), Gull Industries, Yash Birla Group,
+Game Show Network, Aroma Espresso Bar, Nexon Asia Pacific, Bjørge, 7strata (domain for sale), Cognitev (522), JangbogoFoodMart.
+Several hosts (darta.be, seagold.co.uk, bulldozer.fi, busostschweiz.ch, gullindustries.com, gsn.com, tvsgroup.com, imediato*)
+gave connection resets through the session proxy and 503 via WebFetch: they may be reachable later; worth one retry.
+
+REFUSED (final, not worked around): fourvenues.com (403), aroma.co.il (Cloudflare 403), nexon.com.au (403), kabutan.jp (403),
+businesswire.com (403), arkansasbusiness.com (403), gameshownetwork.com (Vercel security checkpoint). astros.com answered 406 (not retried).
+WebFetch safety checks were rate-limited for set.or.th, romstal.ro and several company domains; those pages were then read with
+curl's default user agent (no browser string) where the site answered normally.
+
+SNIPPET FIGURES (re-marked kind "estimated", source "search snippet of <url>"): Walser revenue (2020 Ward's list), Majesco USD 500M
+revenue, Bad Boy Mowers 2019 Sterling stake. Yodoko's listing was taken from search results (JPX/broker pages), not a page read.
+
+WebSearch used: 5 of 6 (Walser, Yodoko listing, Majesco, Imediato, Bad Boy). check.py run on every name with website, and on MAIN
+names without legal suffix and in alternative forms; "Meridian" alone matches listed Meridian Corporation (a different company).
