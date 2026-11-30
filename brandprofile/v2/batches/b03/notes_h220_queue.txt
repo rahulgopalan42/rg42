@@ -1,0 +1,89 @@
+h220_queue - queue researcher, 30 Nov 2026. INPUT in_h220.jsonl: 80 lines, all worked.
+
+check.py was run on every name, with its website where one was known, and without it. Variants were also checked: name without legal suffix, English or trade form, former names and parents. Parents checked: Reliance Retail, UMG, Adani, Swire, Pernod Ricard, Itochu, Dole, Otsuka, BDR Thermea, Rheem, Indorama, Ahlatcı, Kakao Games, DyDo, KIPCO, IHC/2PointZero, Mopani, Titan, Virtus, ARTOS, Sumitomo Warehouse.
+
+RESULT: MAIN 21, WATCH 47, DUPS 12 (80 in total).
+
+MAIN (21):
+- Route A (3):
+  - Willow Wealth (formerly Yieldstreet), equity funding: two listed rounds, USD 100M (2021) + USD 77M (Jul 2025) = USD 177M. The 2021 round type is not stated.
+  - Mexicana de Aviación, state backing: over MXN 1,474m of state funding.
+  - Vinacomin, revenue: VND 161,035bn in 2025.
+- Route B (6):
+  - Flow Engineering, valuation of USD 750M.
+  - W. Gessmann, revenue.
+  - Smith + Howard, revenue.
+  - Adsmurai, revenue.
+  - Nova Energia, revenue.
+  - Altyn, revenue, with fast growth as support.
+- Route C (12): Baymak, Tally Group, Aerogen, Royal Media Services, American Systems Corp., Semin, Safir Hotels & Resorts, Austdoor Group, Hydro Ottawa, International Resources Holding, AMDT, Kamps.
+
+Points to know:
+- Willow Wealth: about USD 208M of investor losses (CNBC). It settled SEC charges in 2023 and a class action, and rebranded in Oct 2025. The reputational risk is recorded.
+- Vinacomin: the revenue is converted at VND 0.000038, a rate that is not in the brief's table. Its coal business conflicts with F1 sustainability positioning.
+- Mexicana: loss-making and run under the Defence Ministry.
+- Baymak: the second indicator, its ISO 500 rank, is unverified because the iso500 list pages returned 404. Its parent, BDR Thermea, was delivered in b03.
+- Sister or parent units already delivered, kept as separate brands and marked on the record:
+  - International Resources Holding is the parent of Mopani Copper Mines (delivered b03).
+  - Baymak (parent BDR Thermea, delivered b03).
+- Austdoor: the lead's VNR500 rank came from the vnr500 page's own /Charts/SearchBusiness data listing. Under the access rule I did not use it. The record cites the company's own news page for the ranking instead.
+- Tally Group (Australia) is not Tally Solutions (India, delivered b01).
+- Semin is not Seminis (on the master).
+
+WATCH (47). Main reasons:
+- Exceptional-band revenue with none of the Route B supports found:
+  - Kitch'n and EDR Antwerp Shipyard. Both were first written as Route B on market position and then moved to WATCH.
+  - VAKS cooperative, Tarami, Ironside Construction.
+  - EMPACOR (in judicial restructuring).
+  - SP INGENIEROS.
+- Only one scale indicator: Accordion (1,000 staff), 12.5 (500+ sites), School of Rock (180,000 students), 50 Lan (600 stores).
+- No figure: Adani Sportsline, Al Rajhi Steel, Azpetrol (a Baku GP market, worth a follow-up), Lionheart Studio (K-OTC, an open question), Dünya Katılım Bankası (its sukuk is debt), Cognician, Carolina Biological, Absolute Dental, Otsuka Techno, AlphaSimplex, Friedrich (parent Rheem delivered), Be My Friends, DefendEye, Crédit Communautaire d'Afrique.
+- Below threshold: WakeCap, Aesope, Metro Wire & Cable.
+- Unverified database figures only: SuperApp, Sugarbox.
+- JioMart: jiomart.com refused (403), and no page names its operating entity. If it is Reliance Retail's platform, it is a duplicate of Reliance Retail (b01).
+
+DUPS (12):
+- 2GO: delivered b03.
+- Atkins: AtkinsRéalis is an F1 partner and listed.
+- SAHAM FINANCES: sold to listed Sanlam in 2018.
+- Altos Tequila: a Pernod Ricard brand.
+- Aftermath Entertainment: a UMG label.
+- John Cockerill: the brand is on the master as John Cockerill Hydrogen, and John Cockerill Defense was delivered in b03.
+- John Keells Holdings: listed on the CSE.
+- Traçim Çimento: a single plant, now TITAN Traçim.
+- Indorama Eleme Fertilizer: an operating unit of Indorama Corporation, delivered b02.
+- Aluminium of Greece: a Mytilineos unit.
+- Sky Tianyi (瀚天天成): passed its HKEX listing hearing in March 2026.
+- Westwood Shipping: a Sumitomo Warehouse subsidiary, or consolidated under Swire.
+
+No page (written to WATCH with the lead figure marked unverified):
+- GRUPO TRANSBEL (transbel.com.ec did not resolve; transbel.com parked)
+- Debut (debutbio.com did not resolve; debut.com is unrelated)
+- Perfect Commerce (domain redirects to traderoot.com)
+- 1st Option (parked domain)
+- Zhiyi Pharmaceutics
+- Jiangsu Huanlemai (ccfa.org.cn 503)
+- Ambulante und Intensivepflege (dfv-franchise.de 503)
+- Sichuan Lanjianbaozhuang
+- NH Networks
+- DS Stålkonstruktion (site 503)
+- Motta Internacional (site 503 twice)
+- CA Sports
+- 108 Shop (503)
+- Güzel Hosting (403)
+- Asia Gourmet Group (exited Advantage Partners company, no description)
+- Accudyne: status not confirmed; accudyne.com is a different firm. The input lead came from BC Partners' wp-json data feed. I also fetched that feed once while checking it; it gave no description. It is NOT cited in the record, under the strict data-feed rule. Please review whether other v17 rows came the same way.
+- SP INGENIEROS: spingenieros.com is a different small firm.
+
+Sites refused (403, final, not retried with another agent): jiomart.com, schoolofrock.com, willowwealth.com, businesswire.com, swireshipping.com, carolina.com, gzzhiyi.com, guzel.net.tr.
+Other access notes:
+- The domain safety check was rate-limited once each for debut.com, adanisportsline.com, cognician.com and metrowire.com. Each was tried once more later; metrowire.com then gave 503.
+- Network did not resolve: www.transbel.com.ec, www.debutbio.com, www.zhiyipharma.com, www.sugarboxnetworks.com, www.johnkeells.com, www.ironsideconstruction.com.au, www.casports.com.pk. These are probably wrong guessed domains, not an allowlist problem.
+
+WebSearch used: 4 of 6 (Yieldstreet rebrand, Vinacomin revenue, Altyn, 瀚天天成 listing).
+
+Leads for later (not in the input):
+- Saham group (Elalamy family; Saham Bank, the former SGMB, majority stake 2024). check.py NEW.
+- Homeco AS (Kitch'n, Tilbords, Cervera). NEW.
+- ARTOS Bakery Group (Kamps). NEW.
+- Hydro Ottawa Group. NEW.

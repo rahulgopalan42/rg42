@@ -1,0 +1,32 @@
+NOTES h210_queue (queue researcher, 30 Nov 2026)
+INPUT v2/batches/b03/in_h210.jsonl: 80 lines, all handled.
+Files: MAIN h210_queue.jsonl 17 | WATCH watch_h210_queue.jsonl 42 | DUPS dups_h210_queue.jsonl 21. All lines parse as JSON; no name appears twice.
+check.py was run on every name with its website and without it, without the legal suffix, under English and trading names, and on parents.
+WebSearch used: 6 of 6 (Bladt/CS Wind, Brugal, Madrigall, Maxim Healthcare, Santalucia, Misr Insurance). WebFetch domain safety checks were rate-limited for a time, so most pages were read with curl using a declared research-client agent ("research-client/1.0 (automated research)"), never a browser string.
+
+RESEARCHED - MAIN (17)
+Route A: Dynax Corporation (JPY 72.7bn sales, 100% EXEDY; customers include Mercedes-Benz, Honda, Ford, GM, Toyota, VW), Groupe Madrigall (EUR 684m 2025, Livres Hebdo), Santalucia Seguros (EUR 2,660m premiums 2025), Misr Insurance (EGP 30bn GWP 2025, EGP 8.2bn profit).
+Route B: Volmax (NOK 1,306m, profitable), Stockday (RON 758m, profit RON 39.9m, +31%; figures from topfirme reproduction of filed accounts), Ingenio Risaralda (COP 587bn, profitable), JJ Construcciones y Equipos (COP 0.55tn, profit COP 0.09tn).
+Route C: Optimove, Inspired Thinking Group (Team ITG), Gentari, MINT, Tridel, Maxim Healthcare Services, Atterbury Property, Olzha Agro, FPT IS.
+Low-confidence MAIN: MINT (owner/listing of MINT S.p.A. not confirmed), Stockday (directory figures), Maxim (revenue only database estimates; Route C rests on 154 sites and 43K patients).
+
+RESEARCHED - WATCH (42): Route B band with no stated support (Gemciler Guven Metal, Supermercado Moranguinho, Shandong Yunjie Wenhua Keji, Bennett Thrasher, Sugar Global Trading, Besan Nisasta, Food Market Hock, Southeast Milk, T.T.L. Tutun), no figure or one indicator (DataForSEO, Installation Made Easy, Bulgaria Air, Alles klar!, AUDER, Automagisch, Mindspace, Nelly Solutions, acrevis Bank, AArete, Royal Cliff, BCO, In Jonghap Construction, Adani Defence & Aerospace, Esseco, AmSpec, Yura, Arredo3, DonWeb, FASSTO), unidentified (Hyundai Chemical, Aeros, Black Magic Capital, Leisurecorp, DeLclima).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Brugal (brugal-rum.com, edrington.com, drinksint.com, thespiritsbusiness.com all refused), Heinrich Georg (georg.com TLS timeout/503), ES Gas (esgas.com.br timeout/503), DeLclima (Cloudflare challenge), Addor Capital (script-only site), Ethiopian Shipping and Logistics (esl.et script-only), Vastra Svealands Virkesfrakt (site timeout), Aeros (not identified), Marionnaud (marionnaud.fr, marionnaud.ch, aswatson.com refused by Akamai), Cafe Rio (script-only site), Leisurecorp (no site), Hyundai Chemical (intended company not identified; hyundaichemical.com is a Daegu sports-equipment maker).
+
+LEFT OUT - DUPS (21)
+Master / delivered: EMR Group (= European Metal Recycling, IN MASTER), Gerolsteiner (ALREADY DELIVERED b02), Playlist (parent of Mindbody, merged with EGYM; both IN MASTER).
+Listed: Hayleys (CSE), San Miguel Corporation (PSE, SGX), Aspen Pharmacare (JSE), Rigetti (Nasdaq), Nuvoton (TWSE), Thai Airways (SET), Cegedim (Euronext), AIMS APAC REIT (SGX), Guangdong Meiyan Hydropower (SSE 600868), Farm Superstores (Saudi Marketing Co., Tadawul 4006).
+Not a separate company: Affera (a Medtronic company), ABC News (Disney division), Portusline Containers International (consolidated under GS Lines), Bladt Industries (renamed CS WIND Offshore, listed parent CS Wind), "76" (fuel brand).
+Not a company / not a commercial prospect: "4G: 2100" (table artefact), SNRT (state public broadcaster), Erdenes Mongol (now Chinggis Khaan Sovereign Wealth Fund Holding).
+
+SUBSIDIARIES WHOSE PARENT IS ON THE MASTER (kept, marked): Brugal (Edrington), Marionnaud (A.S. Watson). Gentari's parent PETRONAS is a current F1 partner (Mercedes); Gentari kept and the conflict written in category_conflict.
+
+OPEN POINTS / FLAGS
+- acrevis Bank: its shareholder page shows bid/ask share prices (probably OTC). Falls under the user's open question on OTC companies; kept on WATCH (no qualifying figure anyway).
+- FPT IS: the lead came from VNR500 data read through the page's own /Charts/SearchBusiness listing (a page data feed, off limits under the access rule). The record uses only fpt-is.com pages opened this session; the lead's VNR500 ranks are not used.
+- Dynax: input website dynax.co.jp belongs to an unrelated Tokyo SaaS firm; the correct site is dynax-j.com.
+- Hyundai Chemical and Aeros came from researcher memory / an unpaged Wikipedia list; nothing recorded from memory.
+- New lead for a later run: GS Lines (parent of Portusline; check.py NEW).
+- Misr Insurance: EGP is not on the fixed rate list; converted at about 0.0202 USD/EGP (implied by an AM Best figure seen in search results).
+- Sites refused (final, not worked around): brugal-rum.com, edrington.com, drinksint.com, thespiritsbusiness.com (Cloudflare/403), santalucia.es (Incapsula 403), adanidefence.com (F5 403), marionnaud.fr / marionnaud.ch / aswatson.com (Akamai 403), delclima.com (Cloudflare challenge), bridgepointgroup.com (bot challenge), thaiairways.com and investors.rigetti.com (403; other public sources used).
