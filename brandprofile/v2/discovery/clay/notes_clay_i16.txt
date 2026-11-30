@@ -1,0 +1,28 @@
+clay_i16 (MODE clay, deeper paging), run 30 Nov 2026. Industries: Transportation, Logistics, Supply Chain and Storage; Maritime Transportation; Freight and Package Transportation; Rail Transportation.
+Query form: select from companies where industry = "<industry>" and company_type in ("Privately Held", "Partnership", "Self Owned") and annual_revenue in (<brackets>)
+Page caps (industry line): P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M). Search only; no enrichment, no rendering, no WebSearch.
+Pages read: 20. Rows saved: 367 (OUT v2/discovery/clay/clay_i16.jsonl). Rows appended after every page.
+
+Where each query stopped:
+- Transportation, Logistics, Supply Chain and Storage | 1B+ : 2 pages (40 rows); hasMore still TRUE (unfinished, cap reached).
+- Transportation, Logistics, Supply Chain and Storage | 500M-1B : 2 pages (40 rows); hasMore still TRUE (unfinished, cap reached).
+- Transportation, Logistics, Supply Chain and Storage | 200M-500M : 1 page (20 rows); hasMore still TRUE (unfinished, cap reached).
+- Maritime Transportation | 1B+ : 2 pages (40 rows); hasMore still TRUE (unfinished).
+- Maritime Transportation | 500M-1B : 2 pages (40 rows); hasMore still TRUE (unfinished).
+- Maritime Transportation | 200M-500M : 1 page (20 rows); hasMore still TRUE (unfinished).
+- Freight and Package Transportation | 1B+ : 2 pages (29 rows); hasMore FALSE (complete).
+- Freight and Package Transportation | 500M-1B : 2 pages (40 rows); hasMore still TRUE (unfinished).
+- Freight and Package Transportation | 200M-500M : 1 page (20 rows); hasMore still TRUE (unfinished).
+- Rail Transportation | 1B+ : 2 pages (22 rows); hasMore FALSE (complete).
+- Rail Transportation | 500M-1B : 2 pages (36 rows); hasMore FALSE (complete).
+- Rail Transportation | 200M-500M : 1 page (20 rows); hasMore still TRUE (unfinished).
+All four industries reached. Unfinished (more pages remain): 9 of 12 query groups, listed above.
+
+disc_check.py counts: NEW 241, ALREADY DELIVERED 57, IN MASTER 36, POSSIBLE 17, LISTED 11, F1 PARTNER 5 (total 367).
+
+Observations for whoever researches these rows (from the Clay rows themselves, not checked):
+- Many rows are national units, divisions or LinkedIn pages of listed or state groups (DHL Express India/Italy, DB Schenker, DB Cargo units, SNCF entities and TER regions, V.Ships/Marlow country offices, FedEx Afghanistan, TNT, Poste Italiane (text says listed on Borsa di Milano), Lineage (text says Nasdaq: LINE), Frontline Management (text says NYSE/Oslo listed), Grupo CCR (text says listed on Novo Mercado), Aramex Australia (text says parent listed), BNSF (Berkshire Hathaway)). Clay's company_type "Privately Held" is not reliable for these.
+- Junk/placeholder rows kept as instructed (filtered later): "Nothing" (Sacramento), "Amazon" (edwards-european-moving), "TIENDA DE ROPA DAMA Y CABALLERO", denizkariyer.net, Yacht Crew Register, Multiport, Rail Freight Forward, APDFA Verde y Blanca, Pôle d'Appui Conduite Traction, Delivengo, ColisFree.
+- Revenue brackets on these rows are Clay estimates and count for nothing as figures (score.unverified_figure).
+- One row name contains "|" ("Azul Cargo Express | Macaé-RJ"), copied exactly.
+No site refused anything; only the Clay search tool was used.
