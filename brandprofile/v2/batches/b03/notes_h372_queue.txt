@@ -1,0 +1,36 @@
+h372_queue - queue researcher, 30 Nov 2026. INPUT in_h372.jsonl: 80 lines, all handled (MAIN 14, WATCH 50, DUPS 16).
+
+RESEARCHED - MAIN (14): CPR Asset Management (A, AUM EUR 102bn), KrAZ (C, dated indicators), Rombeer Cringasu (B), INDUSTRIAS ALIADAS S.A.S. (B, Supersociedades open data),
+South China Morning Post (C), Servus Credit Union (A, wealth assets CAD 10bn), Ultium Cells (A, owner backing ~USD 1bn; parent GM on F1 roster - marked),
+Five Arrows (A, AUM EUR 28bn; parent Rothschild & Co IS IN MASTER - kept and marked; a division brand, separate identity to confirm),
+Onyx Hospitality (C), Gessi (A, revenue EUR 277M 2024), Keyloop (C; revenue only in a search summary, not used), Domo Gasoline (A, CAD 220M revenue but 2018),
+Clarus Networks (C), IDEAL ALAMBREC SA (B).
+WATCH (50): no route shown or no page. Notable near-misses: Berge Maritima (EUR 118.6M, no support found), Provence (AUD 188.7M ATO, business unknown),
+Tokushima Sekiyu (JPY 12.5bn), Pro Vape (2024 revenue EUR 56.8M, below), Löffelhardt (revenue floor ~EUR 280M is MY inference from a ranking threshold, kind "inferred"),
+Kadifeteks (threshold inference, kind "inferred"), Pangea Made (ex GST AutoLeather; global, no figure), Tom Hartley, Walter Knoll, Tabbah.
+
+LEFT OUT - DUPS (16): listed: Dutch Bangla Bank (DSE/CSE), Kimia Farma (Tbk), Mercantil Servicios Financieros (Caracas).
+Not a separate company / merged away: Dark Blue Therapeutics (Amgen), Smartronix (now SMX Group), Del Maguey (Pernod Ricard brand), Peab Anlegg AS (Peab business area),
+NYK RORO PAKISTAN (NYK office), Numonyx (Micron 2010), ForgeRock (redirects to Ping Identity), UNIPHOS COLOMBIA PLANT LTD (plant entity).
+Vehicles / no operating company: Amari Power Transmission (Uganda SPV, debt only), Apple AU Finco (loan borrower), Nuveon The Netherlands (domain for sale).
+Not a commercial prospect: Office of the Government Pawnshop (Thailand).
+IN MASTER: HBF Health ('HBF' on master All New Brands and Domestic; taken as the same company).
+Possible follow-ups not researched (not in my input): SMX Group (Smartronix's new parent), Ping Identity (ForgeRock), Grupo AG (Ideal Alambrec's new owner).
+
+check.py: all 80 names run (with website where known); MAIN names re-run with website, short and English forms. POSSIBLE hits for Milton's, Celes, Provence,
+West Coast University were clearly different companies. 'Domo' IN MASTER is the BI software company, not Domo Gasoline.
+
+NO PAGE (written to WATCH with lead figure, unverified): Delamode (delamode-group.com 403), AquaQ Analytics/Data Intellect (403), Beyers Koffie (beyers.be 503,
+Trends Top 403), JSM Group (DNS), Cross Teks (DNS; TIM PDF too large), André Jordan Group (503), Ricardo Bofill (503), SolidRun (empty/500), bloXroute (empty/404),
+Azit (DNS), Microgrid (portfolio page empty), M2ALL (DNS), B&H Worldwide (403), del Sol y Woolworth (403/503), Abyan Capital (parked domain), Sanyu Rec (maintenance page),
+Mogae Media (503), Toole & Rose (DNS), Nanlite (unrendered).
+Sites refused (403, not retried by other means): delamode-group.com, dataintellect.com, trendstop.levif.be, bhworldwide.com, delsol.com.mx, ultiumcell.com, news.gm.com,
+rothschildandco.com, delmaguey.com. Several hosts did not resolve in this session's network (miltonsbaking.com, tryetting.com, provape.lv, jsmgroup.co.uk,
+bergemaritima.es, industriasaliadas.com, crossteks.com, gph.mi.th, tooleandrose.com, domogas.com, m2all.com). WebFetch safety check was rate-limited
+several times (retried once each).
+
+Figures seen ONLY in search summaries (not used as figures): Keyloop revenue ~USD 136-140M (Preqin/Apollo), Ideal Alambrec 2024 revenue USD 82M and profit,
+Pro Vape EMIS growth, Ultium Lansing plant sale.
+Currency rates not in the brief's table: RON at ~0.22 USD (Rombeer), COP at 0.000245 (lead's rate; Industrias Aliadas). Supersociedades data read from
+datos.gov.co (official open data, class A). Grant Thornton Sussex PDF and Valora Analitik xlsx were read from the downloaded files.
+WebSearch used: 6 of 6 (Pro Vape, HBF, Ultium Cells, Gessi, Keyloop, Ideal Alambrec).

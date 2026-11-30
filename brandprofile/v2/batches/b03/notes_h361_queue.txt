@@ -1,0 +1,17 @@
+h361_queue (queue researcher, 30 Nov 2026). INPUT in_h361.jsonl: 80 lines, all worked.
+check.py run on every name, with website where known, without legal suffix and in English/local forms (e.g. Conpe, Otowa Denki, Humanic, Shoe4You, PSA BDP, Rico Credit, 冠达星, 三国商事). found.py: all 80 were discovery-register only (not researched).
+
+RESULT: MAIN 17, WATCH 48, DUPS 15 (= 80).
+
+MAIN (route): Clube Atlético Mineiro (A, owner equity BRL 916m 2023 + BRL 530m 2026), FOREVERS (B, EUR 78.7m + 100+ shops), PSA BDP (C; input "BDP International", Belgian entity folded into the group; parent PSA International is on the master: kept and marked), Chip Mong Group (C), Leder & Schuh / Humanic (A, EUR 371m FY2024), SIC Europe (B), Data Innovations (C, Roper sub), PVcomBank (C), Fine & Country (C, sub of The Property Franchise Group), ONVZ (C), Green Diamond Resource (C), Production Resource Group (C), MasterGrid (B, >EUR 120m + PE backing), Expedition Therapeutics (A, USD 165m A + 115m B), Aurora Organic Dairy (C), ZainTECH (C, Zain sub), Magentus (C, PEP).
+
+DUPS: Pushpay USA (already delivered as Pushpay); listed: Intrakat (now Aktor, AKTR), DFCC Bank, Powertech Technology, Lumentum, MUI Group, Lasco Jamaica (group companies JSE-listed), Rekah (TASE); not a separate company: Afry Norway Advisory, Jetway USA (ASUS/AAEON), Isuzu Vietnam, Laboratorios Vogue (L'Oréal brand), GOMO (Globe Telecom); not a commercial prospect: Funky Thinkers (hobby game site), Trinity Health (not-for-profit).
+
+WATCH highlights: Brustor (lead turnover EUR 102.6m unverified: trendstop refused), Baykan Denim (USD 98m exports, no Route B support), Western Steel Processors (AUD 192m ATO income, business not identified), Mikuni Shoji, Grupo Altea (gold trading, thin margin), Urban Decay (L'Oréal brand, no figure), Chuhang (round amounts undisclosed), Sunra (possibly brand of listed Xinri 603787: confirm), Cupet (compliance: Cuba), King Ocean (Clay bracket only).
+
+NO PAGE (written to WATCH, lead unverified): Colville Capital Partners France, Alimentación Conpe, EMVest (403 hosting error), Hunt's Foodservice (Cloudflare 403), State Electric Supply (Cloudflare 403), Guandaxing, Martin Management Group (parked domain), Kronoplus, Sportsworld Group (bot challenge), Summit Nanotech (bot challenge), Space Perspective (520), Maev, CSRS (domain now Westwood Professional Services), Coffee Inn, Kitchens@, Camino, Afrinord Hotel Investments, Mobile e Hoken, Cupet.
+
+REFUSED (final, not worked around): sec.gov (403 to curl default agent; Anybill lead filing), jetwaycomputer.com, huntsfoodgroup.co.uk, stateelectric.com, trendstop.levif.be, summitnanotech.com, sportsworld.co.uk, urbandecay.com, thomabravo.com (Vercel checkpoint), ropertech.com, globe.com.ph. ge.globo.com could not be fetched by WebFetch.
+
+WebSearch used 4 of 6 (Atlético Mineiro revenue, Leder & Schuh revenue, Western Steel Processors, Chuhang funding). Figures from search summaries were not used unless the page was then opened.
+Not done: PVcomBank shareholders and listing status (no exchange code found; treated as unlisted); MasterGrid's fund confirmed as Ardian only by the lead; Fine & Country parent listing not read on an exchange page; several MAIN records lack revenue (Route C on indicators).
