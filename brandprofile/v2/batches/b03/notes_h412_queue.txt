@@ -1,0 +1,35 @@
+h412_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h412.jsonl: 80 lines, all worked; each input name appears once across the three files.
+
+RESULT: MAIN 12 (Route A 4, Route B 4, Route C 4), WATCH 55, DUPS 13. Every line parses as JSON.
+check.py run on every name with and without website, and on parents / trading / legal names (Odfjell, Aegean, Barnes Group, Pilot,
+Mahindra, Warner Music, Berkshire, Fender, La Martiniquaise, Cementir, BAE Systems, Federated Hermes, Lider, Upland etc.).
+WebSearch used 6 of 6 (Servco revenue, Revima owner/revenue, Hiper Limitada / Walmart Chile, BAE Systems Arabian Industries, CCB owner,
+FCP AUM). No git run. Scratch in scratch_h412/ (helper scripts only; two PDFs were read for one line each and deleted).
+
+MAIN
+- A: Servco Pacific (USD 4.1bn revenue, Hawaii Business Top 250; majority owner of Fender, which is ALREADY DELIVERED b03: kept, marked),
+  Revima (EUR 280m revenue 2018, old figure; Ardian), Robel Bahnbaumaschinen (169m revenue, year/currency not stated; 970 staff, 70 countries),
+  Himalaya Capital Management (AUM USD 15bn, Mar 2024; 19 staff, low fit).
+- B: Ludo Studio (ATO total income AUD 180.1m; Bluey), VLG RO (RON 413m 2024, profitable), VELVE (EUR 69m 2022, sponsors Latvian sport;
+  old figure, loss-making), Atlanta Hawks (USD 850m purchase 2015 + Clay bracket; a rights holder, low fit).
+- C: Barnes Aerospace (parent Barnes Group IN MASTER: kept and marked; sites in 6 countries, three acquisitions in 2026),
+  Olympic Air (Aegean subsidiary; fleet 18, 28 destinations), Compagnie des Ciments Belges (Cementir subsidiary; plant scale + Trends Top rank;
+  2016 sale price only from a search snippet, marked estimated), BAE Systems Arabian Industries (Clay bracket unverified; contracts + parent backing).
+
+LEFT OUT (DUPS 13): ADEPT4 plc (AIM-quoted), Fazer Records (Warner label), Blekingetrafiken (public transport authority), PAGCOR
+(delivered b03), Rederiet Odfjell AS (operating entity of listed Odfjell; listing from name only), Bardinet (part of La Martiniquaise, master),
+Flying J (part of Pilot, delivered b02), Renesas, Subaru, Tao Kae Noi (all listed), Energia Verde (single CHP plant), Adestra (Upland, listed),
+Administradora de Supermercados Hiper (Walmart Chile's Lider entity; basis is a search, lider.cl refused).
+
+WATCH of note: FERMAGRI (USD 75.5M, no Route B support), Erol Dis Ticaret (USD 76.4M exports, falling), DISTRIBUCIONES AXA (COP 429.9bn
+lead figure, not confirmed: no page), FCP (AUM USD 3.9bn snippet; Federated Hermes subsidiary), Atream (no AUM found; Carac-owned),
+Fechheimer (Berkshire; no figure), Radiant Logic (TA; no figure), Sampo Rosenlew (owner not shown on its pages).
+
+NO PAGE (written to WATCH with the lead only): Rena, Piazza Sempione, Energia & Servizi Srl, Trinethra, SeerTech (parked domain), CORE,
+bbp (lead came from a WordPress portfolio feed, class B), Cadex, Jaya Holdings, Coles Energy/Mickey Mart, GSR supermarket, Astute,
+Siegfried Jacob, DISTRIBUCIONES AXA, Allclear Commercial (domain redirects to an unrelated firm), Berggardh & Sons, Coalbrook Investments.
+
+REFUSED (not retried, no work-around): cspdailynews.com 403; outrightgames.com 403; baesystemsarabianindustries.com (Incapsula / 403);
+sec.gov 403 to the declared research agent; lider.cl bot check; lundhags.com bot checkpoint for curl (WebFetch had opened two of its pages).
+Not reachable: several guessed domains do not resolve; WebFetch domain safety check was rate-limited for a period (lundhags press, jayaholdings,
+endeavor.org.ar, allclearbakersfield retried once).
