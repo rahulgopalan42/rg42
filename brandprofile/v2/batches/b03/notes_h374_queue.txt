@@ -1,0 +1,51 @@
+h374_queue (queue mode), 30 Nov 2026. INPUT in_h374.jsonl: 79 lines, all handled.
+
+RESULT: MAIN 17 | WATCH 44 | DUPS 18 (79 in total).
+
+MAIN (route): Shinhan Bank (A; op. profit KRW 3.59tn / net KRW 2.49tn FY2021, ko.wikipedia; subsidiary of listed Shinhan Financial Group;
+Shinhan Card and Shinhan Asset Management were delivered in b03 as separate subsidiaries), Murgado Automotive Group (A; USD 1.65bn,
+Automotive News Top 150 #86 via VADA - figure found through a search, read on the VADA page), Spring Education Group (C; 200+ schools,
+Primavera-owned), VR Benefícios (C; 4.7M workers served, 12M monthly app accesses - both from its own homepage; owner not found),
+Forgital (C; nine facilities in IT/FR/US; Stonepeak deal value USD 1.5bn only in a Bloomberg headline seen in search results -> kind
+estimated, 'search snippet of'), Ncontracts (C; 5,000+ clients, 350 staff; owner Gryphon per board bios, lead said Hg), Ad-Shield (C;
+11,000+ websites, Yahoo/Reuters/AP customers; weak), SupplyOne (C; 50+ locations US/CA, 2,800+ staff, Wellspring per FreightWaves),
+Club Z! In-Home Tutoring (C; 400+ franchise locations + lead's Franchise Direct rank; weak), Azienda Trasporti Milanesi (A; EUR 903m
+revenue FY2010 - OLD; 9,800 staff; municipal), Shikoku Kakoki (A; JPY 51.2bn sales FY3/2025, ja.wikipedia), BICS (C; Proximus Global
+subsidiary; Trends Top rank from the lead + Airtel Africa 14-market deal), Conectys Serv Telecom (B; RON 341.6m 2024 = ~USD 75.5M,
+18% net margin; the lead's 'EUR 100.1m' does not match the RON figures on the same topfirme page; RON converted at ~0.221 USD,
+RON not in the fixed list), CERC (B; BRL 550m Mubadala-led round Nov 2022 = USD 99M), InfraBuild (C; 150+ Australian sites +
+overseas operations; GFG link only implied), Jamones Duriber (B; EUR 118.5m 2025, +42%, profitable), AE Partner (B; EUR 75.6m 2025
+from the lead's register open data, 600+ staff, growth).
+
+LEFT OUT (DUPS): already delivered 3 (Overseas Chinese Town Enterprises = OCT Group; Manthey Racing; Braum's); alias of delivered 2
+(RappiPay -> Rappi; PCC Metals Group -> Precision Castparts); in master 1 (Para Group Indonesia = CT Corp, renamed 2011);
+F1 partner 2 (Demandware = Salesforce; AMOV Colombia = Claro / América Móvil, per Claro Colombia policy PDF);
+listed 4 (Mitsui & Co. TSE; Krakatau Steel IDX; Eastern Bank - public shareholding; Olam International SGX);
+not a separate company 4 (Medallion Midstream -> site redirects to ONEOK; Mahindra Advanced Technologies -> M&M unit with no identity;
+Kryvorizhstal -> ArcelorMittal plant, in cold shutdown; Jiujiangtiancigao -> Jiujiang unit of SZSE-listed Tinci, by name only);
+merged away 2 (Guardian Financial Services -> sold to Admin Re; Tashkent Aviation PA -> Tashkent Mechanical Plant under Uzbekistan Railways).
+
+WATCH, Route B band but no supporting strength: COMOHOGAR (USD 87M), Iwate Toyota (JPY 12.4bn), Sundfrakt (SEK 1.36bn, no year),
+JIMENEZ CONSTRUCTORES (COP 0.32tn), Verthun (AUD 189.2m total income). Strategic but no figure: Trackhouse Racing (team, rights seller),
+NSN (Never Say Never; co-owns NSN Cycling Team), Gieves & Hawkes (Frasers Group; six UK stores), PrimeLending (USD 8.6bn loan VOLUME,
+not revenue; Hilltop 10-K segment revenue would likely qualify it), Unirac (25 GW supported), Haeyang Energy (owner after Glenwood exit unknown).
+
+NO PAGE (WATCH with the lead's data): Umoja (umoja-bio.com did not resolve; umojabiopharma.com is for sale), CoolBitX (empty pages),
+B.CAVE (bot check = refused), Bakery Chef (503), Keith Group (526), Dias Freres, Ample Parks (not on Actis page; lead from a WordPress
+feed), PCS-CTS (503; Clay bracket only), Iwate Toyota (host did not resolve), Verthun (host did not resolve), Crosstree Real Estate
+Partners (host did not resolve; crosstreecapital.com is a different firm), WuKong Education (503/429; funding only in search summaries).
+
+SITES REFUSED / FAILED: murgadoautomotivegroup.com 403, primelending.com 403, inddist.com 403, bcave.co.kr (human check),
+wukongedu.net 429, trackhouseracing.com 503, bakerychef.com 503, pcs-cts.com 503, comohogar.com 503, duriber.com 503,
+wukongedu.com 503, keithgroup.co.uk 526. Hosts that did not resolve: umoja-bio.com, www.iwate-toyota.co.jp, www.verthun.com.au,
+www.crosstreerealestate.com. Safety-check rate limits hit once on forgital.com, ncontracts.com, umoja-bio.com, cerc.com, act.is,
+bluerock.com.au, cinven.com (all retried once later and opened, except umoja-bio.com).
+Redirects that told something: starhomemach.com -> tomiaglobal.com (TOMIA); medallionmidstream.com -> oneok.com;
+applegateinsulation.com -> greenfiber.com; cerc.inf.br -> cerc.com; motorone.com.au -> motorone.com.
+
+WebSearch used: 5 of 6 (Murgado revenue, Forgital, SupplyOne, AMOV Colombia, WuKong). Figures seen only in search summaries were not
+used as reported figures (Forgital deal value marked estimated/snippet; SupplyOne database revenue estimates and Forgital EUR 410m
+revenue not used; WuKong funding marked estimated/snippet).
+Downloaded files (Valora 1000 xlsx, Claro policy PDF) were read locally only to confirm the AMOV Colombia row and its Claro link.
+News pages: signals_checked "no" for Shinhan Bank (news pages 404/empty), PrimeLending, Shikoku Kakoki, Conectys, Jamones Duriber
+and the no-page records.
