@@ -1,5 +1,51 @@
 # Continuation checkpoint: non-public prospecting
 
+## STATE AT 30 Nov 2026 10:25 UTC (newest; read this first)
+
+Sent 10:16 UTC: `reports/F1-New-Brands-Research-Only.xlsx` (as one .xls card): 18,269 qualified (High 11, Medium 960, Watchlist 10,773,
+Low 6,525; Tier 1 207, Tier 2 768, Tier 3 3,221, Tier 4 6,169, Tier 5 3,380, no tier 4,524), 11,170 on Verification Required.
+List page version 19. Coverage workbook sent 10:21 (register 110,838; not yet researched 62,660).
+
+What that file did to rows of the 09:02 file (tools/diffsent.py, saved in the scratchpad as build/diff_1015.json): no ranked row moved to
+Verification Required; 61 ranked rows are not there under the same name: 13 renamed or merged into another row that is on the list,
+3 removed by a decision (Lutronic, Metro AEBE and Vitality Health, the last two merged into their other row), 25 held (23 for a
+name overlap not yet reviewed, Viva Armenia and VÚB banka for a fact check), 17 dropped to "read off a ranking only", and THREE lost to
+build errors, fixed after the send: Operative (formerly SintecMedia) (merged into The Co-operative Group: the name key of both is
+"operative"), 中乔体育股份有限公司 (shut out with a junk row because every name without Latin letters shared an empty key) and Powdr
+(now POWDR, ranked: the script simply did not match the capitals). THE NEXT FILE MUST BRING THE FIRST TWO BACK: check with diffsent.py.
+
+Build changes of this morning (all in build.py / consolidated.py, committed):
+- two records are no longer merged on a name key alone when their names are written differently and they have different sites in
+  different countries; such pairs go to the duplicate review (un-merged at 10:20: Operative, WOM Group, SJ Group, Iris Software,
+  Andor, Star, Spark Education Group);
+- a name with no Latin letters keeps its own key (`consolidated.nkey`, and the same in build.load for manual_dups): nine such
+  rows that had been hidden inside the 中乔体育 row since the start are in hold_extra.txt until someone looks at them;
+- consolidated.held() no longer fails on a pair line whose second name contains " | ";
+- `tools/diffsent.py <new.xlsx>` gives a reason for every row that left since the last file sent (reports/ copy). Run it before every
+  send. A "?" line is unexplained: find it first.
+- tools/qh.py and every prompt not yet launched now say: a failed or rate-limited WebFetch safety check is not a go-ahead for curl,
+  and an HTTP 429 is a refusal.
+
+Access notes of this morning (all in launch_log.md): h436 read affinity.co with curl after the safety check was rate-limited (re-read
+with WebFetch, same figure, kept); h454 read yarych.com with curl after two 429s (read not used; Yarych Confectionery in
+access_hold.json and hold_extra.txt); h460, h461 and h464 each sent one more request to a site that had refused (nothing obtained).
+Limit notes: h423, h433 and h459 ran 7 web searches against 6.
+
+Duplicate reviews applied: d36 to d42 (dec_master_20 to 23, dec_within_20, 21, 24). To review ALL undecided pairs in one go, not only
+the newest: after tools/newpairs.py write pairs_rest.txt (undecided lines of pairs.txt) and within_rest.txt (undecided lines of the
+within_NN files) as at 10:12 this morning, and copy the d41 / d42 prompts (next: d43 -> dec_master_24.jsonl, d44 -> dec_within_25.jsonl).
+Next fact check: z12, from the listing and owner questions in hold_extra.txt (those not marked [USER DECISION], and not the ones
+z08 to z11 already failed on: do not spend more on those).
+
+Same-brand subsidiaries of listed parents taken off since 09:02: Shinsegae Casa (Casamia), Shinsegae Construction, Fuji Television
+Network, BAE Systems Arabian Industries, Tokyu Resorts & Stays, San Miguel Brewery, SeAH Changwon Integrated Special Steel. Still
+not applied list-wide: the user has not answered.
+New holds for the user to decide: MPT (Myanmar state operator), Ukrtatnafta, Viva Armenia, Snap Finance (left out by a researcher
+over a USD 665M settlement). Sports teams keep arriving (about 15 this morning) and stay on the list under the open question.
+
+Research: files h415 to h479 are in (h480 to h499 running at 10:25); next free h number 517; about 38,000 sourced leads unqueued;
+pending.txt holds h500 to h516, clay_i22, clay_i23. Check-ins: 11:10 UTC, fallback 14:10 UTC, 1 Dec 00:10 UTC.
+
 ## Batch 3 was DELIVERED on 29 Nov 2026 with a cut-off; a continuation is scheduled for 1 Dec 2026 00:10 UTC
 
 Read first: `INSTRUCTION-COVERAGE-AND-PRIORITISATION.md` (the user's third instruction), `brief_b03.md` (working brief),

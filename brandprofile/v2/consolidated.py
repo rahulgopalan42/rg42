@@ -40,13 +40,17 @@ def older_cells(d):
     c[20] = note.strip() + ((' | ' + B.clean(c[20])) if B.clean(c[20]) else '')
     names = [d['_brand'], d['name']]; mk = 'x: template wanted' if d['_x'] else O.marking(names, d['_tab'])
     return c + ['Qualified: figure indicative', 'Your older sheet (tab: ' + O.sheet_tabs(names, d['_tab']) + '), re-scored', mk, TP.note(d['name']) or TP.note(d['_brand'])]
+def nkey(s):
+    """norm(), except that a name with no Latin letters (norm gives '') keeps a key of its own: until 30 Nov 2026 every such name
+    shared the empty key, so a hold or a removal of one of them hit all of them"""
+    return norm(s) or '=' + B.clean(s).lower()
 def held():
     """names in a name-overlap pair that the duplicate review (dedupe_apply.py) has not decided yet: an interim build leaves them
     out, so nothing that might repeat a master name or another row is sent before it is checked"""
     sd = os.path.join(H, 'batches', 'b03', 'scratch_dedupe'); out = set(); dec = set()
     hx = os.path.join(H, 'hold_extra.txt')                # names a researcher flagged for a fact check (listing, owner, F1 link): 'name | what to check', one a line
     for l in (open(hx, encoding='utf-8') if os.path.exists(hx) else []):
-        if l.strip() and not l.startswith('#'): out.add(norm(l.split('|')[0].strip()))
+        if l.strip() and not l.startswith('#'): out.add(nkey(l.split('|')[0].strip()))
     if not os.path.isdir(sd): return out
     for fp in glob.glob(os.path.join(sd, 'dec_*.jsonl')):
         for x in B.read_jsonl(fp):
@@ -54,13 +58,13 @@ def held():
     pp = os.path.join(sd, 'pairs.txt')
     for l in (open(pp, encoding='utf-8') if os.path.exists(pp) else []):
         p = [x.strip() for x in l.split(' | ')]
-        if len(p) >= 6 and (norm(p[0]), norm(p[1])) not in dec: out.add(norm(p[0]))
+        if len(p) >= 6 and (norm(p[0]), norm(p[1])) not in dec: out.add(nkey(p[0]))
     order = lambda w: 9 if w == 'older sheet' else int(w[1:3])
     for fp in glob.glob(os.path.join(sd, 'within_[0-9][0-9]')):
         for l in open(fp, encoding='utf-8'):
             p = [x.strip() for x in l.split(' | ')]
             if len(p) > 7: p = p[:4] + [' | '.join(p[4:-2])] + p[-2:]   # a second name that itself contains the separator
-            if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
+            if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(nkey(p[4]) if order(p[6]) >= order(p[3]) else nkey(p[1]))
     return out
 def main(path, record=False, hold=False, keep_user=False, research_only=False, plain=False):
     D = B.load(None); Q, W, I, tab = B.classify(D['recs'])
@@ -84,7 +88,7 @@ def main(path, record=False, hold=False, keep_user=False, research_only=False, p
     Q, W, I, tab = B.classify(D['recs'])                     # ranks again with the final scores
     if hold:
         HOLD = held(); n0 = len(Q) + len(W) + len(old)
-        Q = [d for d in Q if norm(B.clean(d['name'])) not in HOLD]; W = [d for d in W if norm(B.clean(d['name'])) not in HOLD]
+        Q = [d for d in Q if nkey(B.clean(d['name'])) not in HOLD]; W = [d for d in W if nkey(B.clean(d['name'])) not in HOLD]
         old = [d for d in old if norm(d['name']) not in HOLD and norm(d['_brand']) not in HOLD]
         print('held back until the duplicate review decides:', n0 - len(Q) - len(W) - len(old))
     old_all = list(old); took = []

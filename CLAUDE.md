@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 08:55 UTC, 17,224 qualified and 9,027 to verify (sent 09:02); coverage workbook 09:04 (says 17,317).
+  Latest interim files: 30 Nov 10:15 UTC, 18,269 qualified and 11,170 to verify (sent 10:16); coverage workbook 10:21 (says 18,378).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -222,6 +222,16 @@ Standing points from it:
   pair with them (17 rows on 30 Nov 08:15), and a row whose one source is a ranking page drops out once 15 records share that
   page (18 rows). Diff every build against the last file sent (ranked to verification, ranked to gone, with the reason for each)
   and SAY SO: the user must not find rows missing without having been told.
+- Before every send: `brandprofile/v2/tools/diffsent.py <new.xlsx>` (venv python, -I). It compares the new workbook with the last one
+  sent (the reports/ copy) and gives a reason for every row that left. On 30 Nov 10:15 it showed three rows lost to build errors:
+  a new record named "Operative" pulled a ranked row into The Co-operative Group (both names reduce to the key "operative"), and
+  every name with no Latin letters shared one empty key. Both are fixed (`build.py` merge step, `consolidated.nkey`); the file
+  sent at 10:16 still lacks Operative (formerly SintecMedia) and 中乔体育股份有限公司: the next file must bring them back, and the user
+  was told. A "?" line from diffsent.py is an unexplained loss: find it before sending. `tools/cmp_xls.py` needs the venv python.
+- Never put `rm` inside a `bash -c` string or a background chain: the session's safety check refuses the whole command (10:12 on
+  30 Nov). `to_xls.py` overwrites its output, so no removal is needed. Run long chains with the Bash tool's own background option.
+- Access wording added 30 Nov (qh.py and prompts): a failed or rate-limited WebFetch safety check is not a go-ahead to read the
+  site with curl; an HTTP 429 is a refusal. A read obtained that way is not used (Yarych Confectionery, h454).
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

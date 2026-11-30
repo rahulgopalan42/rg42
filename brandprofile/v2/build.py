@@ -177,10 +177,11 @@ def load(only=None):
     keep = []; excluded = []; manual = {}
     for bd in glob.glob(os.path.join(H, 'batches', '*')):                       # duplicates found by the second pass (fuzzy.py) and confirmed by hand
         mp = os.path.join(bd, 'manual_dups.json')
-        if os.path.exists(mp): manual.update({norm(x[0]): (x[1], x[2] if len(x) > 2 else 'master') for x in json.load(open(mp, encoding='utf-8'))})
+        if os.path.exists(mp): manual.update({(norm(x[0]) or '=' + clean(x[0]).lower()): (x[1], x[2] if len(x) > 2 else 'master') for x in json.load(open(mp, encoding='utf-8'))})   # a name with no Latin letters keeps its own key
     for d in recs:
-        if norm(clean(d['name'])) in manual:
-            why, kind = manual[norm(clean(d['name']))]
+        mk = norm(clean(d['name'])) or '=' + clean(d['name']).lower()
+        if mk in manual:
+            why, kind = manual[mk]
             excluded.append((clean(d['name']), ('Same company entered twice in this batch: ' if kind == 'batch' else 'Same company as another entry on the new list: ' if kind == 'list' else 'Left out at the final check: ' if kind == 'out' else 'Already on the master: ') + why, d['_cluster'])); continue
         nm = clean(d['name']); st, disp, src, hits = C.lookup(nm + (' | ' + clean(d.get('website')) if clean(d.get('website')) else ''), batch=d['_batch'])
         if st in ('dup', 'f1'): excluded.append((nm, ('Already delivered: ' if src.startswith('delivered') else 'Already on the master: ' if st == 'dup' else 'Holds a current F1 deal: ') + src, d['_cluster'])); continue
@@ -212,10 +213,19 @@ def load(only=None):
     def rank(d): return (0 if d['_watchfile'] else 1, {'high': 3, 'medium': 2, 'low': 1}.get(clean(d.get('conf')).lower(), 0), len(d.get('fin') or []) + len(d.get('signals') or []))
     alias = {}
     for d in keep:
-        keys = {norm(d['name']), loose(d['name'])} | ({'@' + dom(d.get('website'))} if dom(d.get('website')) else set())
-        k0 = next((alias[k] for k in keys if k in alias), None)
+        nk = norm(d['name']) or '=' + clean(d['name']).lower(); lk = loose(d['name']) or nk     # a name with no Latin letters has an empty key: it keeps its own
+        dk = '@' + dom(d.get('website')) if dom(d.get('website')) else ''
+        keys = {nk, lk} | ({dk} if dk else set())
+        k0 = next((alias[k] for k in (nk, dk, lk) if k and k in alias), None)
+        if k0 is not None and not (dk and dk in alias) and clean(best[k0]['name']).lower() != clean(d['name']).lower():
+            # matched on the name key alone, and the two names are not written the same. Two companies whose short names collide (Operative
+            # and The Co-operative Group, SJ Group and Sweden's SJ) are not one company: with two different sites in two different countries
+            # they stay apart and the pair review decides
+            o = best[k0]; od = dom(o.get('website')); oc = clean(o.get('hq_country')).lower(); dc = clean(d.get('hq_country')).lower()
+            if dk and od and '@' + od != dk and oc and dc and oc != dc:
+                k0 = None; keys = {dk} | ({nk} if nk not in alias else set()); nk = nk if nk not in alias else nk + '|' + dk
         if k0 is None:
-            k0 = norm(d['name']); best[k0] = d
+            k0 = nk; best[k0] = d
         else:
             old = best[k0]; win, lose = (d, old) if rank(d) > rank(old) else (old, d)
             if clean(lose.get('sector')) and clean(lose.get('sector')) != clean(win.get('sector')): win['_secondary'] = clean(lose.get('sector'))
