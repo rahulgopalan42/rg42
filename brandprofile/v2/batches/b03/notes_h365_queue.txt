@@ -1,0 +1,35 @@
+h365_queue (queue researcher), 30 Nov 2026. INPUT v2/batches/b03/in_h365.jsonl: 79 lines, all handled.
+
+RESULT: MAIN 14 (Route A 3, B 2, C 9), WATCH 47, DUPS 18. check.py run on every name, with website where known, without suffix and in variant/English forms.
+
+MAIN
+- Route A: Raiffeisen Bank Aval (RBI 93.5% acquisition, USD 1.028bn, 2005: old; PFTS listing to verify), Thea Energy (USD 100M Series B May 2026 + extension Aug 2026), König + Neurath (EUR 164.7m revenue 2023; insolvency in self-administration Nov 2025, closed June 2026).
+- Route B: Amefa (EUR 77.5m revenue 2024 + 8.9% average EBITDA margin from the Makers Top 100 lead), Akova Impex (BAM 199m revenue 2023 + BAM 7.1m net profit).
+- Route C: US Anesthesia Partners, Noble House Hotels, Tüyap, Multimarcas Consórcios (Atlético Mineiro front-of-shirt sponsor), Paramount Residential Mortgage Group, Metlifecare, Cobetter (input name Hangzhou Kebaiteguolvqicai; 10,000+ staff, 132 countries), Java Integrated Industrial and Port Estate, Ipeco (ranking from lead, conf low).
+
+LEFT OUT (DUPS)
+- already delivered / on master: Herzog (= Herzog Enterprises, b02), Barrière Hotels & Resorts (Groupe Barrière on master).
+- listed: Fang Holdings (SEC 20-F filer, quoted), Karelia Fine Tobaccos (Athens, KARE), Nation Multimedia Group (SET, NATION).
+- core brand listed / holding: LuLu Group International (LuLu hypermarkets = Lulu Retail Holdings PLC, listed).
+- not a separate company: Dialog Broadband Networks (Dialog Axiata, CSE), ManagedLab Services (division of Flagship Facility Services), Lotte Aluminium (split April 2024 into Lotte Infracell and Lotte Packaging Solutions; holding left).
+- merged away / insolvent: Gala Coral (Ladbrokes Coral 2016), Assicom (Innolva merged into CRIBIS/CRIF Nov 2023), Log9 (NCLT insolvency Nov 2025).
+- not a commercial prospect: University of Perpetual Help System, Felda (statutory body), Royal Yacht (Wikipedia article on a vessel type), Regatta Kilo and APC1 (SEC BDC borrower names), Marco Villa PTC (junk Clay row).
+
+NEW LEADS FOR A LATER RUN (check.py: NEW, not researched here)
+- Lotte Packaging Solutions and Lotte Infracell (Korea; created by the April 2024 Lotte Aluminium split; search-result summaries only).
+- Flagship Facility Services (US integrated facility services; flagshipinc.com).
+
+MARKINGS
+- Blue Earth Diagnostics (WATCH): parent Bracco Imaging; check.py says "Bracco" is POSSIBLE on the master (All New Brands).
+- SVEA renewable solar AB (WATCH): possibly Svea Solar, which check.py reports IN MASTER (48-tab sheet). Treat as duplicate if the same entity.
+- Daniel Roth (WATCH): parent LVMH holds an F1 global partnership.
+- Tatuus (WATCH): supplies F1 Academy chassis (open question whether that is an F1 tie).
+- MCi (WATCH): Clay USD 1B-10B bracket is implausible for a 321-person unit of listed Flex.
+
+NO PAGE (written to WATCH, lead figure marked unverified): Taqbit Labs (host does not resolve), Melanin Haircare (404), Authlete (404), Agrica (Norfund page needs cookies), RF Bio (company page could not be processed), METALKING (supercias 503, own site 403), Cinema West (403), Belgian Scrap Terminal (Trends 403, bst.be 503), Crestani (ABRAS PDF too large), Dexiberica (dexis.es 503; dexiberica.com is another company), Bryant Building Contractors (site does not resolve).
+
+SITES REFUSED / UNREACHABLE (not worked around): fontanaarte.com 403, luluretail.com 403, web.cinemawest.com 403, metalking.com.ec 403, trendstop.levif.be 403. DNS failures: tatuus.it, taqbitlabs.com, lottealuminium.co.kr, lottealumi.co.kr, godacoseafood.com.vn, akova.ba, bryantbuilding.com.au, avonmaterials.co.uk, svea-solar.com. 503: koenig-neurath.de, bst.be, dexis.es, casaangel.es, dongjian.cn. WebFetch safety check rate-limited once each for assicom.com, naviscapital.com (both then opened), postclickmarketing.com, escale.com.br (then opened via escale.ai), dongjian.cn.
+
+WebSearch used: 5 of 6 (USAP ownership; Log9 status; Lotte Aluminium revenue; Superb AI funding; Cobetter scale). Figures read only in search summaries are marked as such (kind "estimated", source "search snippet of ...").
+
+GAPS: revenue for USAP, Noble House, Tüyap, PRMG, Multimarcas, JIIPE owner; most WATCH records in the Route B band (USD 75-150m: Dexiberica, SVEA, Bryant, Inoue, METALKING, Crestani) lack a supporting-strength page. News pages were read (signals_checked yes) for 9 MAIN records; 5 (Noble House, PRMG, JIIPE, Amefa, Akova) have signals_checked no.

@@ -1,0 +1,35 @@
+h373_queue (queue mode), 30 Nov 2026. INPUT in_h373.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 11 | WATCH 53 | DUPS 16 (80 in total).
+MAIN (route): Lakeview Loan Servicing (C; "second largest"/"largest" US mortgage servicer per own site, 2.6M customers; Bayview tie inferred
+from shared address and careers link), Inalecsa (B; USD 87.1M sales 2025 Supercias, 1,278 staff - weak support), Bourbon Hospitalidade (C;
+24 hotels / 4,072 rooms, 3 countries, 3M guests), Mahindra Accelo (C; 19+ facilities, India/Indonesia/UAE; parent stake not stated on page),
+OSM Maritime Group = OSM Thome (C; 31,000 staff, ~1,000 vessels, 20 countries), Rezeknes galas kombinats (B; EUR 75.8M, weak support),
+Hnos Herrero Serrano 2000 (B; EUR 117.9M 2025, +30.6%; cattle trader, near-zero F1 fit), P.P. Distributors Romania (B; RON 490.7M 2024,
+net profit RON 49.3M), Imperial Treasure (C; 25+ restaurants, 7 countries/territories, 8 Michelin stars), Senju Metal Industry (A; JPY 135.9bn
+consolidated revenue on its Mynavi recruiting profile, year not stated; UNLISTED STATUS NOT CONFIRMED on a page - verify), Talal Abu-Ghazaleh
+Organization (C; 100+ offices, 24 country entries).
+
+LEFT OUT (DUPS): listed 3 (Xanadu - Nasdaq/TSX XNDU since Mar 2026, from search summaries; Olam Group SGX VC2; Flow Traders Euronext FLOW);
+part of a master/delivered company 5 (AMEA Aysha Wind One = AMEA Power SPV, in master; Delano = Ennismore brand, delivered; Aguas Nacionales
+= Grupo EPM, delivered; Credit Mutuel AM merged into La Française, Crédit Mutuel in master; Suncorp Group NZ = Suncorp, listed);
+not a separate company 5 (Manulife Forest Management; Delabel label of Warner Music France; Omnicom Management Ltd; Kinh Do -> Mondelez;
+BGL BNP Paribas; Jiangsu Lihuai Steel = mill of Huaigang / listed Shagang); merged or closed 2 (ClauseBase joining LawVu; DYL ceased).
+LEAD FOR A LATER RUN: La Française (Crédit Mutuel Alliance Fédérale asset manager) answered NEW in check.py.
+
+NO PAGE (WATCH, lead figure marked unverified where one existed): Coohua (coohua.cn 503), Azoop (403), Kas (403), Aquitaine Group (no DNS),
+Devland Metro (no DNS), Azienda Trasporti Livornese (503), Just Develop It (domain for sale), Becket Holdings (PDF unreadable), Lühmann (503),
+J. Martins (ABRAS PDF >10MB), Iwate Daihatsu (no DNS), Noug (no DNS; search found no SPL sponsor of that name), Via Consulting (not on member
+pages 1-2), Accuknox (403), Specialty Lending Company and Apple SG Pte (SEC filings >10MB; likely borrowing vehicles), Ekopark, Renaissance
+Industries (data.gov.au 403), Nanoscribe (403), HCN Korea (503; ko.wikipedia rate-limited), E. Hürlimann (403), Wiemann (rate-limited, 503), Athera.
+Other WATCH: below thresholds or no figure (Price Mortgage - loan volume is not revenue; IDSL GBP 51M; Milvus GBP 7.5M; Kryukiv ~USD 63M and
+possibly listed; Tri-North - ranking near USD 50M floor; CleverMatch; tsumug; ANGEL24; Cenit; MyDesignation; TypeSafe; BlueBank; Solynta; Bioro;
+Delicpol; DefenseStorm; Foodsmart; MyUnisoft 350 staff; Khaite; Modibodi (Essity); GPA Global; B-Line; Guardian Childcare; Banco Finandina;
+On-Waves (Clay USD 1B+ bracket unsupported); SSR Group Oy (EUR 117M but identity unclear); Green Street; RMJM; Sitka (Gore ownership only in
+search summaries); Guangdong Hongyu (ranking only)).
+
+SITES REFUSED (403, final): investors.xanadu.ai, azoop.co.jp, accuknox.com, kas.com.tr, tag.global, tagorg.com, nanoscribe.com, avia-huerlimann.ch,
+manulifeim.com, data.gov.au, linkedin.com. Not resolved: noug.com.sa, aquitainegroup.com, devland.com.na, iwate-daihatsu.co.jp, tag.org.
+Safety check rate-limited: ko.wikipedia.org, suncorp.co.nz, ta.com, wiemann-moebel.de.
+WebSearch used 6 of 6 (Xanadu listing, Lihuai parent, Senju revenue, Noug, TAG scale, Sitka owner). Search-summary facts were not used as figures.
+signals_checked: news pages were read for only a few companies (Bourbon, Solynta, Sitka); most MAIN records carry signals_checked "no".
