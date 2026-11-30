@@ -1,0 +1,47 @@
+NOTES h385_queue (queue researcher, 30 Nov 2026). INPUT in_h385.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 12, WATCH 45, DUPS 23 (12 + 45 + 23 = 80; no name twice; every line parses as JSON).
+
+MAIN (12): SCHERDEL (A, revenue EUR 880m 2024), DLP Capital (A, AUM USD 5.5B+ and 2025 revenue USD 699M+ on its own site),
+  Peter Vardy (A, GBP 460.7m revenue, 15 months to Mar 2025, falling), Linsy / 林氏家居 (A, RMB 8.2bn 2024 from a Guangdong chamber
+  ranking cited by press; unlisted, A-share tutoring since 2021), DOGA (A, EUR 150m sales at Nazca's 2022 entry),
+  PLN Icon Plus / ICONNET (A, IDR 3.5tn 2021: older than three years; IDR rate ~0.000063 is not on the brief's list),
+  Route C: Trace One, Shin & Kim, Tire Discounters, Walbec Group, NuFlare Technology (parent Toshiba is on the master: kept and
+  marked `parent_on_master`), Milksha (Jollibee strategic investor).
+WATCH (45): mostly portfolio-logo and list-only leads with no figure, plus figures that do not meet a route:
+  Vixon Gas (the lead's EUR 98.3m is wrong: topfirme shows RON 191.8m for 2024, about USD 42m, 18 staff), Mizota (USD 80m, no
+  Route B support), Comercial Alimentos Ita (USD 77m), ODIN Holding (EUR 73.7m; the lead's website useodin.com is a different,
+  US company), Miledo (AUD 186.6m ATO, business unknown), Tricomnor (USD 84m, 8 staff), 11x (equity USD 74-76m, edge of Route B,
+  last round Nov 2024), Mäc Geiz (EUR 160m but 2019, insolvent since May 2026), Southern Trust Mortgage (loan volume, not revenue),
+  Sanjiang Chemical (probably the operating company of HK-listed China Sanjiang Fine Chemicals 2198: if confirmed move to DUPS).
+DUPS (23): listed: Impro Precision (1286.HK), Olympia Capital (NSE), Manila Bulletin (PSE: MB per Wikipedia), Ten Ren Tea (TWSE 1233);
+  part of a listed group: Disney+, DoDo (Kering), UBank (NAB), Fiix (Rockwell), Retrogenix (Charles River), Securitas UAE
+  (Securitas AMEA; Securitas already delivered b02), Liberty Networks de Colombia (Liberty Latin America), DSV Lead Logistics,
+  Bangkok Mass Transit System (BTS Group, listed brand); closed: Wirsol (2014 insolvency), Cinepapaya (Fandango Latam, exited 2020);
+  already known: Oldendorff Carriers (master), Garda Capital (delivered b03), Armor-IIMAK (ARMOR GROUP delivered b03);
+  other: Global Sport Group (CVC holding platform), Helvetia & Bristol Firenze (single hotel, Starhotels), Concessio Estacions
+  Aeroport L9 (single-project concession), Brussels Regional Investment Company (public body), sakhigroup (domain parked).
+
+check.py: every name run with and without website, without legal suffix and in English form where relevant. Near matches decided:
+  Disney+ ~ Disney Cruise Line (different, but Disney+ is not a company anyway), Naya ~ Nayatel (different), Doga ~ Doğa Koleji
+  (different; DOGA S.A. NEW), Prima ~ Primark etc (Prima Taste NEW), Hema ~ HEMA on master (Hema Exim is a different, Turkish firm),
+  Impro ~ Improbable (different; Impro is listed anyway), Premier Parks ~ Premier Inc. (different), Armor Group = ARMOR-IIMAK (same).
+
+Signals (news page read): DLP Capital, Trace One, Shin & Kim, Tire Discounters, NuFlare, Linsy, Milksha, Peter Vardy, PNOC (WATCH),
+  Mäc Geiz (WATCH). Not read (signals_checked "no"): SCHERDEL (no news section found on its site), Walbec, DOGA, PLN Icon Plus (503).
+
+No page / refused / not reachable (WATCH with lead's figure marked unverified where it had one):
+  refused: petervardy.com 403, cspdailynews.com 403, sifted.eu 403, jobui.com (bot verification screen), unquote.com 429;
+  503: plniconplus.co.id, berardi.it, berardibullonerie.com, maec-geiz.de, hema.com.tr, urdan.co.il, tenren.com.tw, liberty.co,
+  sanjiang.com, wirsol.com, drunkenmonkey.in;
+  do not resolve from this session: miledo.com.au, lindsayblee.co.uk, helvetiaebristol.com;
+  WebFetch safety check rate-limited once for armor-iimak.com and linsy.com (each later opened on one retry);
+  ABRAS PDF too large to fetch; HKEX annual report PDF (China Sanjiang) not readable as text (CJK font), not kept.
+  Companies with no identifying page: AQ Software, Naya, Dappio, Orocorp, CambioML, TRQ Sales, Athena Renewable Energy,
+  Hisense Broadband Multimedia Technologies, Urdan Industries, Lindsay Blee, Brand K Holdings, Miledo.
+Athena Renewable Energy's lead came from an Actis WordPress portfolio feed (see feed audit): kept on WATCH with no figure only.
+
+WebSearch used: 4 of 6 (Tire Discounters size; Peter Vardy turnover; 11x funding; 林氏家居 revenue/listing) plus 1 for Sanjiang
+  Chemical's parent = 5 of 6. Figures seen only in search summaries were not used unless the page was then opened
+  (Tire Discounters 'USD 500m+' aggregator estimate and 11x 'USD 76m' CB Insights total were NOT used).
+Access: WebFetch only, declared agent; no feeds, caches or mirrors. No git. Scratch: v2/batches/b03/scratch_h385/w.py (append helper).
