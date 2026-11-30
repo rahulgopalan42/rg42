@@ -1,0 +1,36 @@
+h402_queue (queue mode, 30 Nov 2026). INPUT in_h402.jsonl: 80 lines, all handled.
+Files: MAIN h402_queue.jsonl 17 | WATCH watch_h402_queue.jsonl 42 | DUPS dups_h402_queue.jsonl 21.
+check.py run on every name with website, without, without legal suffix and English forms (scratch_h402/args.txt, check1.txt).
+
+RESEARCHED - MAIN (17): Korea Gold Exchange (A revenue, KRW 5.05tn H1 2026, sub of listed ITCEN Global), Orisha (A, EUR 350M),
+Guardian Capital Group (A, CAD 1.67bn Desjardins acquisition; parent Desjardins IS ON MASTER - kept and marked), Planar Systems (C),
+Syntec Technology (C; check.py flags a listed namesake - verify), Caseking (A, EUR 239M 2018 - old), Bibby Line Group (A, GBP 255M 2025),
+Q ENERGY (C, Hanwha Solutions division), Vhi (C, state-owned), Daylight Donuts (C, low), Vinge (C), Habib Bank AG Zurich (A, CHF 582.6M income),
+DoiT (A, "over USD 100M" Charlesbank 2019, equity/debt split not stated), Ekart (A, INR 12,115 cr; parent Flipkart delivered b02 - marked),
+RHM Rohstoff-Handelsgesellschaft (A, EUR 481.7M 2021 - old), Avant Tecno (A, EUR 195M 2024), Great Learning (B, INR 1,039 cr + profit + marketing spend).
+
+WATCH (42): no route shown, or the lead figure could not be confirmed on a page.
+DUPS (21): listed: Yulon, Exxon, Portmeirion, Accsys, Singapore Post, Awardit; already delivered / part of delivered or master:
+Uría Menéndez, Saltoki Logistica Zaragoza, Chevron Phillips Chemicals (Belgian entity), Epsens (Malakoff Humanis), Zilveren Kruis (Achmea);
+brand/division of listed group: Jo Malone London, Enjoy Life Foods, Elektra Records, SCK Company (Starbucks Korea licensee - judgment call, see why);
+merged away: Helpful (Shopify), Aeroscout, P2 Energy Solutions (now IFS, F1 partner); not a company: "(in millions)Company";
+not a commercial prospect: Kangsong NET (North Korea, sanctions), DAV Public School.
+
+NO PAGE (WATCH with lead figure marked unverified; company site did not resolve / refused and alternatives failed):
+DENMAR SA, Foodzone, Aerfaliqing, Aryeh Investment, DOCTOR, Baltfarma, Northern Vietnam Helicopter Company, A3d Chile,
+Guangdong Yuanrong New Material, Warwick Farm Automotive, Convertidora Papelfibras, Eti Elektrometalurji, Biorchestra, Banco Terra.
+Figures partly blocked: Hurst Point Group (hurstpointgroup.com 403), Korea Gold Exchange (koreagoldx.co.kr 403; figure via dealsite),
+Caseking (caseking.de 403; figure via de.wikipedia), Great Learning (mygreatlearning.com 403; figure via entrackr).
+
+REFUSED / NOT REACHED (recorded, not worked around): koreagoldx.co.kr 403, hdhyundai.com 403, caseking.de 403, hurstpointgroup.com 403,
+mygreatlearning.com 403, restaurantbusinessonline.com 403, ifs.com 429, ta.com (WebFetch safety check rate-limited), oneadvisory.com 503.
+DNS failures (host not resolving in this session): papelfibras.com, sck.ae, bridgesconsumer.com, bancoterra.co.mz, denmar.com.ec,
+avant-tecno.com, rhm-rohstoff.de, geiger-transilvania.ro, etielektrometalurji.com(.tr), warwickfarmmitsubishi.com.au, yamada-dobby.co.jp,
+networkaviation.co.uk, csh.org.uk, doctor.com.br, re-group.com.au. Several are guessed domains and may simply not exist.
+Two PDFs (Bibby Line Group Annual Review 2025/26, Habib Bank AG Zurich Annual Report 2025) were fetched with curl's default/automated agent,
+text grepped and the files deleted (not kept on disk).
+
+WebSearch used: 6 of 6 (Korea Gold Exchange, PlayCore, Q ENERGY, DoiT, Great Learning, SCK Company).
+Other observations: Re Group lead (Mercury Capital) is Re.Group, a municipal recycler (realised 2022); regroup.com.au is an unrelated mining
+contractor. Cinedot's domain is for sale (chain may be closed). Gordon Murray Group Holdings appears at rank 21 in Grant Thornton's
+Surrey LTD. 2025 list (not checked here; for the discovery queue). Verkehrsbüro (Ruefa's private parent) may qualify on its own: not researched.

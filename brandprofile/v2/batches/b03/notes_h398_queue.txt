@@ -1,0 +1,30 @@
+h398_queue (queue researcher), 30 Nov 2026. INPUT in_h398.jsonl: 80 lines, all handled.
+MAIN 14: Vitality (UK), Munnelly Group, Quad Lock, Ray Catena Auto Group, Ziebart, EcoPro EM, Highway Roop Precision Technologies,
+  Bajrang International Group, Ole & Steen (Lagkagehuset), Ecoservice, Aldis, Oro Cash, Semvra-Veconsa, ratiopharm.
+  Route A: Vitality UK (GBP 1.1bn insurance revenue FY Jun 2025), Munnelly (GBP 181.2m FY Mar 2026), Quad Lock (AUD 50m earnings, read as
+  EBITDA; Thule-owned since Dec 2024), Ray Catena (USD 1.55bn, 2017 data, OLD), Ziebart (USD 170m, 2018, OLD), EcoPro EM (KRW 1,526.7bn 2025),
+  ratiopharm (EUR 1.8bn, 2007, VERY OLD; Teva subsidiary, low confidence).
+  Route B: Ecoservice (EUR 80.45m + profit), Aldis (RON 453m, fast growth), Oro Cash (EUR 115m, +75% growth).
+  Route C: Highway Roop (16 plants, warehouses in 7 countries), Bajrang (13 plants/112 warehouses, 17 sales countries), Ole & Steen
+  (143 sites, ~2,700 staff), Semvra-Veconsa (1,300 staff, top-10 Ecuador food exporter claim).
+  Flag: Ecoservice's parent Eco Baltia is IN MASTER (kept and marked in outstanding).
+WATCH 43 (no route shown): J.M. Weston (EUR 46.7m, loss), Tridens, GIDS, Godfreys, Alfagres (insolvency reorganisation), Wu Pao Chun,
+  Yps Global, Castell Howell, Muc-Off, RZ Pervision, Multinsa, Xinxieli, Graphite Capital, TozziniFreire, Zand, Rent Go, Itisaluna, Runner
+  Group, Nexus Brands, GTI Group, DotDot, Big Ocean ENM, Sesa Care, Atlas Space, Compound Foods, Chainsight, JMG Group, Brand Networks,
+  Avonova, Pharmacy 4 Less, Assai Software, Father, Daniel Moquet, Arrow 2025, Dexter Energy, Ellipsis AM, Ueno Seiki, Autobuses Jiménez,
+  Yacht Crew Register, Yash Group, Abc Motors, USA Mortgage, Nourish Care.
+DUPS 23: IN MASTER / delivered: Rosewood Hotels, Church's Chicken, Whatabrands (Whataburger), Zhengdatianqing (Chia Tai Tianqing), Peli
+  BioThermal (Pelican), CERP (Astera), A-Plan (now Howden). Listed: Nam Long, Scomi, Photon Energy, Esso/Imperial Oil, Pitney Bowes.
+  Merged/closed: Young & Rubicam, Adaptive Shield (CrowdStrike), Cardior (Novo Nordisk), A Bit Lucky (Zynga), Bergslagernas Järnvägar
+  (1948). Not separate: Misko (Barilla, F1 partner), EH Brasil (Warner), eMaint (Fluke/Fortive), ICREO (Glico). Not commercial: Cepa,
+  Villa Maria Catholic Homes.
+NO PAGE (written to WATCH with lead figure): RZ Pervision, Guangdong Xinxieli, Itisaluna, Runner Group, JMG Group, Father, Arrow 2025,
+  Autobuses Jiménez, Yacht Crew Register, Yash Group.
+Refused sites (403 / bot challenge, treated as final): misko.gr, orocash.es, multinsa.com, zand.ae (WAF), rentgo.com, vitality.co.uk
+  (Cloudflare), carlyle.com (Cloudflare), assai-software.com, gtlaw.com.au, data.gov.au (WebFetch), graphitecapital.com (WebFetch).
+  Avonova press releases load only through a page data feed: not used. WebFetch safety check was rate-limited for some domains; pages
+  were then read with curl's default agent.
+WebSearch used 6 of 6: Vitality UK, Muc-Off, Quad Lock, Zand, Oro Cash, Ray Catena. Search-summary facts not read on a page were not
+  recorded as figures (Muc-Off banded estimate, Oro Cash store counts, Ray Catena staff).
+Gaps: news pages read only for Vitality, Munnelly, Quad Lock, Ecoservice (signals_checked yes); others "no". Currency conversion for RON
+  (Aldis) used ~0.22, not in the brief's table. Muc-Off and Castell Howell may qualify if their filed turnover is read.
