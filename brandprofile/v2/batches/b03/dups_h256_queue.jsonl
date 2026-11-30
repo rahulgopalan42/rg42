@@ -2,3 +2,16 @@
 {"name": "APCO", "why": "ALREADY DELIVERED: check.py POSSIBLE - APCO Service Stations [delivered b02]; the input is the Australian fuel retailer APCO (Wikipedia list of automotive fuel retailers), i.e. the same company"}
 {"name": "Delovye Linii", "why": "Russian company (dellin.ru, St Petersburg logistics): excluded by the methodology"}
 {"name": "Hyperstack", "why": "not a separate company: GPU cloud brand of NexGen Cloud, which check.py flags as F1 PARTNER (current F1 partner as NexGen Cloud)"}
+{"name": "Coherent", "why": "listed (NYSE: COHR) - https://en.wikipedia.org/wiki/Coherent_Corp."}
+{"name": "First Solar", "why": "listed (Nasdaq Global Select: FSLR) - https://investor.firstsolar.com/"}
+{"name": "Bank of the Philippine Islands", "why": "listed (Philippine Stock Exchange: BPI) - https://en.wikipedia.org/wiki/Bank_of_the_Philippine_Islands"}
+{"name": "NCBA Group", "why": "listed (Nairobi Securities Exchange: NCBA) - https://www.ncbagroup.com/investor-relations/"}
+{"name": "Bangkok Post", "why": "listed (Stock Exchange of Thailand: POST, Bangkok Post PCL) - https://en.wikipedia.org/wiki/Bangkok_Post ; company site says publicly listed"}
+{"name": "Herzing University", "why": "not a commercial prospect: nonprofit university since 2015 - https://en.wikipedia.org/wiki/Herzing_University"}
+{"name": "Dalian Commodity Exchange", "why": "not a commercial prospect: non-profit, self-regulating membership entity administered by the CSRC - https://en.wikipedia.org/wiki/Dalian_Commodity_Exchange"}
+{"name": "Aisin Europe", "why": "not a separate company: European arm (AISIN Europe SA) of Tokyo-listed AISIN Corporation, regional sales/manufacturing entity - https://www.aisin-europe.com/"}
+{"name": "Adeplast", "why": "not a separate company: part of Sika (Swiss-listed); adeplast.ro now redirects to a Sika Romania product-brand page (https://rou.sika.com/ro/adeplast.html)"}
+{"name": "PROMOTORA DE ENERGIA ELECTRICA DE CARTAGENA Y COMPANIA SOCIEDAD EN COMANDITA POR ACCIONES-EMPRESA DE SERVICIOS PUBLICOS", "why": "single-project vehicle: the Termocandelaria thermal power plant in Cartagena (company site https://www.termocandelaria.com/ describes one plant; no commercial brand)"}
+{"name": "Agriculture Development Bank", "why": "listed (Nepal Stock Exchange: ADBL, 143,055,192 listed shares) - https://www.sharesansar.com/company/adbl"}
+{"name": "Delivengo", "why": "not a separate company: La Poste shipping offer (https://www.laposte.fr/entreprise-collectivites/gammes/delivengo); La Poste Groupe ALREADY DELIVERED b03 (check.py)"}
+{"name": "ColisFree - La Poste Groupe", "why": "not a separate company: a La Poste Groupe service per its own LinkedIn name (no ColisFree page found; colisfree.fr did not resolve); La Poste Groupe ALREADY DELIVERED b03 (check.py)"}
