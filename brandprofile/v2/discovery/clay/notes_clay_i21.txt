@@ -12,3 +12,23 @@ Environmental Services | 1B-10B, 10B-100B, 100B-1T | page 1 | 20 rows | hasMore=
 Environmental Services | 1B-10B, 10B-100B, 100B-1T | page 2 | 20 rows | hasMore=true | taskId mcp-task_0tpay4mYYcdMbxFWKoQ
 Environmental Services | 500M-1B | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpay4zEHvt67RMQQn5
 Environmental Services | 500M-1B | page 2 | 20 rows | hasMore=true | taskId mcp-task_0tpay4zHBorSkeqbH7P
+Environmental Services | 200M-500M | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpay5eTAeH5zSSwnT3
+Education Administration Programs | 1B-10B, 10B-100B, 100B-1T | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpay5lhwqyca5nd5Fh
+Education Administration Programs | 1B-10B, 10B-100B, 100B-1T | page 2 | 20 rows | hasMore=true | taskId mcp-task_0tpay5lPhRMwufvQt9p
+Education Administration Programs | 500M-1B | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpay60qsZT4YJNtqaE
+Education Administration Programs | 500M-1B | page 2 | 20 rows | hasMore=true | taskId mcp-task_0tpay60aSfGaecxvx9z
+Education Administration Programs | 200M-500M | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpay6f4qEwT8AHxse3
+
+SUMMARY clay_i21 (30 Nov 2026). Clay search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch.
+Filter: industry = <industry> and company_type in ("Privately Held","Partnership","Self Owned") and annual_revenue in (<brackets>).
+Page caps from tasks.md (industry line): P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M). All 20 pages read, 20 rows each = 400 rows.
+Where each query stopped: every one of the 12 queries stopped at its page cap with hasMore=true, i.e. ALL 12 are UNFINISHED
+(more pages remain): Facilities Services 1B+ after p2, 500M-1B after p2, 200M-500M after p1; same for Security and Investigations,
+Environmental Services and Education Administration Programs. Next page for each would be p3 / p3 / p2.
+Industries not reached: none.
+disc_check.py: NEW 268, ALREADY DELIVERED 87, IN MASTER 17, POSSIBLE 23, LISTED 3, F1 PARTNER 2.
+By industry NEW: Facilities 72, Security 73, Environmental 46, Education Admin 77.
+Quality notes: many rows are national subsidiaries of multinationals (ISS, Securitas, Veolia, OCS, Convergint, Equans, Ambipar) or listed
+groups (Sodexo, Elis, Securitas, Veolia, Bureau Veritas, GFL tagged "Privately Held" by Clay) - filter later. Education Administration
+Programs 1B+ page 2 is mostly junk (student groups, single schools, job boards with "10,001+" size and 1B-10B revenue brackets); Clay's
+revenue bracket is not reliable there. Revenue figures are Clay brackets only (database rows, not page-stated figures).
