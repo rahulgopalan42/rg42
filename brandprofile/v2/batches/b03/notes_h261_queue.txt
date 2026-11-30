@@ -1,0 +1,46 @@
+h261_queue (queue mode), 30 Nov 2026. INPUT in_h261.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 18, WATCH 44, DUPS 18.
+MAIN Route A (2): Axcel (committed capital EUR 6.9bn across ten funds, used as AUM proxy; axcel.com/about),
+  Saudi Global Ports (PIF / PSA / ABHI partnership = state backing; 4.5m TEU 2025, 3,740 staff; Clay revenue bracket marked unverified).
+MAIN Route B (3): Magnapharm Marketing&Sales Romania (RON 569.6M 2024 turnover, profitable; RON converted at about 4.97/EUR, not on the
+  brief's rate table; owner unknown), Bluechip Infotech (ATO total income AUD 212.6M 2024-25; positive taxable income 2023-24 is thin support),
+  Amplitude Surgical (EUR 111M 2024-25; Zydus Lifesciences took 98.08% in Oct 2025, squeeze-out requested, Euronext trading suspended:
+  CONFIRM DELISTING COMPLETED).
+MAIN Route C (13): Asyaport (MSC / Soyuer JV), Putco (Larimar Group), Aversi (low conf: Forbes ranking + owner wealth only), Rand Refinery,
+  Shurtape Technologies (revenue >USD 500M is a third-party IncFact estimate quoted by Cleveland Magazine: unverified; qualifies on 1,700 staff
+  and 9 countries), InvoiceCloud (owner not confirmed: Vista per lead), DECIEM (Estée Lauder brand), Dünyagöz (low conf, Turkish Wikipedia only),
+  Capfun (260 campsites, 7 countries; owner unknown), Saxdor Yachts, Verathon (Roper), BARBRI (owner not confirmed: Francisco Partners per lead),
+  KaiOS Technologies (low conf).
+
+LEFT OUT (DUPS 18):
+  Listed: Bonia (Bursa), Bank of China (Hong Kong) (SEHK 2388 via BOCHK Holdings), Comet Electronics (SIX: COTN; input site comet.com is another company),
+    Concentra Health Services (check.py LISTED match only; concentra.com 403), Clearwater Paper (NYSE CLW), GCL System Integration (002506.SZ),
+    Horizon Quantum Computing (publishes quarterly results; exchange not confirmed), Corporativo GBM (BMV: GBMO).
+  Merged away / absorbed: ISPT (now IFM Investors, delivered b01), Bremer Bank (site redirects to Old National), Kaia Health (joined Sword Health,
+    IN MASTER), City Farmers (redirects to Petbarn; Greencross IN MASTER), Adents (redirects to Antares Vision Group).
+  Not a separate company: Siemens Colombia (Siemens = F1 partner), Lyft Urban Solutions (Lyft), Corning Life Sciences (Corning; 403),
+    Igneo Infrastructure Partners (First Sentier's infrastructure team; First Sentier delivered b03).
+  Not a commercial prospect: Egyptian Exchange.
+
+WATCH with content (19): Finadorm (no figure), Farias Supermercados (BRL 601.7M, Route B band without support), Foshan Nanhai Hanxin Metal (rank 32
+  Foshan top 100, no figure), Via Sudeste (lead figure only, identity unconfirmed), Sanpachigo Ryutsu (JPY 19.4bn from coki column; company site not
+  found, recruitment page served an empty bot page), Carolina Eastern-Vail, Nexigen Digital (not in ATO data), FEIN (one indicator only), Hans im
+  Glück (90+ sites), J. Lohr, de Jong DUKE, Mitolo Family Farms (OTPP holding), Empirico (GSK licence, not equity), Lumeon (Beauhurst GBP 58M
+  unverified), aemtec, Starplast (ZoomInfo only), OKKI, Box8/EatClub (Clay only), Tata CLiQ (parent Tata Digital delivered b03; kept and marked).
+NO PAGE / UNRESOLVED (WATCH, 25): Profluid, Enics, BBcom, ARCO Southwest, Sarawat, Crain Automotive Team, Deca, Bellavista, InStride (403),
+  G-Power, Dalton Corporación, Heraldo (check.py notes a Mexico City GP partner logo: check before any use), Vicar, AGRIMEDIA, Health Plus
+  Management, Aptuno, Avelis Holdings (avelis.com is an unrelated French modular builder), AMG-net, Cancer Care (403); plus thin pages only:
+  Diversified Search Group, Frankonia, Coches.net, Cocolab, Merrithew, AERT/MoistureShield.
+
+SITES REFUSED OR NOT OPENING (no workaround used): aversi.ge 403, dunyagoz.com 403, shurtape.com 403, concentra.com 403, clearwaterpaper.com 403,
+  corning.com 403, instride.com 403, cancercare.com.au 403, investors.horizonquantum.com 403; northdata.com 429; en.wikipedia.org 429 once
+  (later requests worked); job.career-tasu.jp served an empty bot page (treated as refused); live.euronext.com 202 empty; WebFetch domain
+  safety check rate-limited once (bluechipit.com.au; read with curl default-style declared client instead).
+  Did not resolve: magnapharm.ro, farias.com.br, supermercadosfarias.com.br, viasudeste.com.br, 385 group domains, carolinaeasternvail.com,
+  profluid.com, enics.com, bbcom.bj, sarawat.com.sa, crainautomotive.com, gpower.de, agri-media.co.jp, amplitude-surgical.com, engagesmart.com.
+Fetching: WebFetch plus curl with the declared agent "automated-research-client/1.0" (no browser string). ATO tax transparency xlsx read
+  in memory, not saved. WebSearch used 5 of 6 (Sanpachigo, Via Sudeste, Amplitude delisting, Hanxin Metal, Shurtape); facts used only from
+  pages then opened (Shurtape: Cleveland Magazine and NC State pages; Amplitude: finanznachrichten.de release), except Sanpachigo where
+  the snippet was NOT used.
+check.py run on every name with website, without legal suffix and with alternative/English forms (scratch_h261/check1.txt, check2.txt).
