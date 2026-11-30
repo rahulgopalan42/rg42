@@ -1,0 +1,23 @@
+h329_queue - queue researcher, 30 Nov 2026. INPUT in_h329.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (17): Route A 4 - Quantum Art (USD 140M Series A), PVcase (USD 123M total, last round Jul 2023), ECORBIT (revenue KRW 699.6bn 2023, EBITDA KRW 225bn, IMM buyout KRW 2.07trn), OM Pharma (net sales CHF 192.7M 2024, Optimus Holding).
+  Route B 2 - Hwasung Cosmetics (KRW 110.6bn sales, profitable, Macquarie buyout Sep 2026), Bursa Beton (TRY 3.3bn sales, EBITDA positive; weak support).
+  Route C 11 - CUPA Group, Indexia Group (SFAM), Suvoda, Lewis Silkin, Regenesys Business School (low), iugu (low; funding figure is a Failory row = unverified), Embio, Taster, PaySky, The Leading Hotels of the World (low; both indicators are hotel count), Kaiyuan Hotels (low; 2020-21 data).
+WATCH (52): no route shown, or no page. Includes Freund Corporation (delisted from TSE 27 Jan 2026 after MBO; 476 staff; sales not found), Kinuya (JPY 15.1bn, no support), Caiba (2016 revenue only), Zhejiang Yinshua (SOE, CNY 600m), Pano AI (USD 44M Series B), Sherbet London (GBP 46M, Beauhurst), BridgeInvest (USD 1bn AUM), Blackboard (formerly Anthology; restructured), PayComplete (recapitalised Sep 2026).
+DUPS (11): Coatue (delivered b03), Enecom = Energia Communications (delivered b03), EdgeCore (delivered b03), Pluspetrol Ecuador (Pluspetrol delivered b03), Berkley Brasil (country entity of W. R. Berkley), Casamigos (Diageo brand), Info Edge (listed), Casino/Plesio (listed), ANEK Cargo (part of ANEK Lines / Attica Group), Lloyds Bank (Lloyds Banking Group), Vena Nexus (platform of Vena Group; Vena Energy IN MASTER).
+
+NO PAGE (written to WATCH, lead figure kept where given): Dunnett & Johnston (site does not resolve; ATO AUD 200.4m kept), Inversiones MCN (no site; may be a holding vehicle), K/E Electric Supply (kesupply.com is another firm), Inter Glass, Kuo Yuan Ye, Jeratun, Antway (domains do not resolve), Zava (zavamed.com 403), Huffines, Jio Payments Bank, Bem Mais, Unipal (503), Guide Investimentos (403/503), Capitol Music Group (fetch refused), De Padova (403/503), M Engineering (503), Amalthea (only a BDC loan line), Home Centre (homecentre.com and landmarkgroup.com 403).
+
+REFUSED SITES (not retried, no workaround): homecentre.com, landmarkgroup.com, lhw.com, zavamed.com, depadova.com, guide.com.br, businesswire.com (403); capitolmusic.com (fetch tool refused). hotelsmag.com safety check rate-limited once.
+PAGES PREVIOUSLY HOSTNAME-FAILING: dunnettjohnston.com.au, antway.co.jp, kuoyuanye.com.tw, interglass.az, jeratun.is, yinshua.com (did not resolve; may need allowing in network settings or may not exist).
+
+FOR THE BUILD
+- Home Centre: if it is a Landmark Group concept it is a duplicate (Landmark Group IN MASTER); not confirmed on a page.
+- Raemian: apartment brand; probably belongs in DUPS (no operating company on its site).
+- Vena Nexus was briefly written to WATCH and then removed; it is in DUPS only.
+- OM Pharma figures come from the Optimus Holding 2024 annual report PDF (lobbyregister.bundestag.de), read with curl's default agent and pdftotext; file deleted afterwards. Its partner sales include Russia (CHF 8.6M); the company is Swiss.
+- Hwasung: revenue year 'last year' in a Sep 2026 article, read as FY2025.
+- check.py run on every input name, with website where known, and on English / suffix-free / trading names of MAIN companies.
+
+WebSearch used: 6 of 6 (PVcase funding, ECORBIT deal, Kaiyuan take-private, OM Pharma sale, Hwasung deal, LHW) - six queries in total; limit reached.
