@@ -1,0 +1,50 @@
+h311_queue - queue researcher, 30 Nov 2026. INPUT in_h311.jsonl: 80 lines, all accounted for.
+Result: MAIN 12, WATCH 53, DUPS 15 (80). check.py run on every name with and without website, without legal suffix, and on
+trading / English / parent names (MITER Brands, Aboitiz, Koç, SEFE, Castore, Avianca, McKesson, Benefit Systems, Ecotone, etc.).
+
+RESEARCHED - MAIN (12):
+ Route A: Cardurion Pharmaceuticals (Series B USD 260M Jul 2024 + Bain up to USD 300M 2021, company news page), Pilmico (Aboitiz Foods
+   2025 NIAT USD 90.6M; parent AEV listed), Mars Athletic / MACFit (2024 EBITDA USD 50M, revenue USD 112M, sale to Benefit Systems
+   for USD 420M, press report karar.com; now subsidiary of WSE-listed Benefit Systems).
+ Route B: Compania Azucarera Valdez (USD 102M revenue, Supercias 2025; 1,517 staff; Consorcio Nobis).
+ Route C: MI Windows and Doors (parent MITER Brands 8,000+ staff: indicators are the parent's), Web Summit (events in 5 countries,
+   70k attendees; revenue only a Clay bracket), The US Oncology Network (3,400+ providers, 700+ sites; McKesson inferred owner),
+   Radiance Technologies (1,105 ESOP participants, Independence Bowl sponsor), REATON (517 staff, 3 Baltic countries, EUR 91.8m),
+   Gascade (500+ staff with NGT, ~4,150 km; owned by SEFE / German state - SEFE IS IN MASTER: kept and marked), Constellation
+   Cold Logistics (43 sites, 10 countries), Pipefy (enterprise customers, 100+ countries; funding not confirmed).
+ Signals (news page) read for 7 of 12 MAIN (MI Windows, Cardurion, Pilmico, Radiance, MACFit, Constellation, Pipefy); Gascade signal is the
+   ownership release only, so it and the other four are marked signals_checked "no".
+
+RESEARCHED - WATCH with a page (36): Superpower (~USD 30M), Noodle, Qclairvoyance, Skybox Datacenters, GSI (600 staff only), Continuous
+ (1,600 FI customers), Viação Cometa (JCA group inferred), Rokeron (TRY 3.66bn = USD 91.6M, no Route B support), Meat Center Iberica
+ (EUR 125.8m, no support), Dovecote Park, BLUME2000, Heinrich Fip, Arpico Super Centre (Richard Pieris PLC group), Belstaff (owner
+ Castore = F1 partner Red Bull; loss-making), VillageMD (being broken up by Sycamore; Clay figure only), Nanit, Goodles, Apontis Pharma,
+ Biogran (parent Ecotone IN MASTER; small), Alphaus, EMET Computing, Ben & Frank, Dining Brands Group, REDA Gulf Holding (AlTouq /
+ Investcorp deal Oct 2026), Entek Elektrik (Koç), Grupo SIMSA (Santos Laguna front-of-shirt sponsor; business unknown - candidate for
+ the sponsorship route once identified), ALSACHIM (site redirects to Shimadzu; probably not separate), Axabee, TePe (SEK 1.44bn =
+ USD 137M; no support), Jiangxi Chuangde Boyue (RMB 655.7m, 2023), Ark Biosciences, 360 soluciones, Cole & Son, HydraB (GBP 50M,
+ below band), Agape, Reggora (USD 61.9M Failory), Alliiance (ENR rank 446).
+
+NO PAGE (lead kept, unverified, in WATCH): Grupo RUBA (ruba.mx 503, es.wikipedia rate-limited), Neo Fusion (503 / wiki 404),
+ Animo Health (domain parked), Chqbook (503), Gredu (gredu.co.id did not resolve), Eskja (503), Aldinger (site shows name only),
+ BDK Capital (503), Kanto Seiki (kanto-seiki.co.jp did not resolve), Lixis (lixis.co.jp did not resolve; j-startup rate-limited),
+ Varroc Safety and Mobility (varroc.com 503; may belong to listed Varroc), veta (identity unresolved: veta.dk is another firm),
+ Valencia Agro (AfricInvest lists name only), American Media (placeholder site), Buell Industries (buellind.com did not resolve),
+ Aire Networks (airenetworks.es 404), HydraB (hydrab.com did not resolve).
+
+LEFT OUT - DUPS (15):
+ listed: EastWest Bank (PSE), Ferrexpo (LSE), Searle Pakistan (PSX: SEARL), Viña Santa Rita (Santiago: SANTARITA, per search).
+ not a separate company / holding: Rand Merchant Bank (division of FirstRand Bank), Aon Belgium (Aon national entity; Aon F1 partner),
+   LifeMiles (Avianca's loyalty programme; Avianca delivered b02), Bibojee Group (holding of 7 PSX-listed companies).
+ F1 partner: Blizzard Entertainment (Activision Blizzard / Microsoft).
+ already on master / delivered: Save Mart (FoodMaxx) (= Save Mart Supermarkets), Red Roof (= Red Roof Inn, b03), HMH Education (= HMH, b02).
+ closed: Lotus F1 Team (became Renault 2016), KaiserWerft (insolvent 2008).
+ not a commercial prospect: Inland Empire Health Plan (public entity).
+
+Access: no site was worked around. schd-shimadzu.com showed a bot check (treated as refused). macfit.com 403 (used press instead).
+Hosts that did not resolve in this session: www.bibojee.com, www.grupoclaro.cl, www.grupo-simsa.com, www.gredu.co.id, www.kanto-seiki.co.jp,
+ www.lixis.co.jp, www.buellind.com, hydrab.com. WebFetch safety checks were rate-limited for investcorp.com, alsachim.com (later
+ OK), es.wikipedia.org, entekelektrik.com.tr (later OK), j-startup.go.jp.
+WebSearch used: 5 of 6 (Aboitiz Foods results, VillageMD status, Gascade owners, MACFit sale, Viña Santa Rita listing).
+Open questions: Gascade (parent SEFE on master) and Biogran (parent Ecotone on master) need a parent decision; MI Windows may be better
+ approached as MITER Brands; US Oncology Network ownership by McKesson is inferred from site branding; MACFit closing date unconfirmed.
