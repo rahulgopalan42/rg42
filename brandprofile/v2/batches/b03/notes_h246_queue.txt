@@ -1,0 +1,36 @@
+h246_queue (queue researcher), 30 Nov 2026. INPUT in_h246.jsonl: 80 lines, all worked.
+check.py run on every name with website, without legal suffix, English/alt forms and parent names.
+
+RESEARCHED
+MAIN (18): Thomas Greg & Sons (C), PAINCO (B, profitable), Farmacias Pasteur / Distribuidora Pasteur (B, profitable), Aristotle Capital Management (A AUM ~USD 80bn),
+ wpd (C), Petrochemical Industries Company (A state backing), Compass Lexecon (C; FTI sub), Nomin Holding (C), Barrhead Travel (C; parent Internova already delivered),
+ Current Lighting (A revenue >USD 1bn but 2015 figure), China Gezhouba Group (C; 2014 figures, now inside listed Energy China), ENOWA (A backing; parent NEOM already delivered),
+ Pixar (C; Disney sub, marketing run by Disney), Cheddar's Scratch Kitchen (A revenue USD 751M 2023; Darden sub), HomeEquity Bank (A OTPP backing), Nistec (C),
+ Guotai Liquor (A, 2025 sales ~CNY 4.9bn from Jiemian press), Clove Dental (A funding USD 116M from multiples.vc database: unverified, likely Verification Required).
+WATCH (46): Uematsu Shoji, Get Living, Fuzzy's Taco Shop, ChargeZone, Dadongya (Fujian) Sporting Goods, Jonsson Workwear, Black Toyota (BASW), Atlantic Coast Electric Supply,
+ Alrifai, Dentira, KnownHost, Helium Health, Ascend Media, Delfont Mackintosh Theatres, Capital Blue Cross, Garner Trucking, Hollywood Feed, Canção Alimentos, Suzette,
+ Lindus Health (USD 81M funding, Beauhurst), ActiTrexx, Alimenta Produzioni, ADER ERROR, Wiz Freight, Birch & Waite, Image Specialty Partners, Apryse, Citrine Informatics,
+ ST Engineering iDirect, AT Ghana, PCC Congelados & Frescos (USD 118M, no support), Bettcher Industries, Fortune International, Evocative, RISE Worldwide, Active Hearing Group,
+ Bioscience Nutraceutical Holdings, Akay İnşaat (USD 122M exports; business unidentified), Colorkey, Coeur Mexicana, Exotics Racing, Elyah, AMAIT, Ariceum Therapeutics,
+ Advanced Diabetes Supply, Brook + Whittle.
+
+LEFT OUT (DUPS 16)
+ listed: Broadcom (Nasdaq), Andes Technology (TWSE 6533), I&M Bank Rwanda (RSE).
+ not a separate company: Amoco (BP brand), Bankwest (CBA division), AutoAlliance Thailand (Ford-Mazda plant), Minera Escondida (single-mine JV vehicle, BHP-operated),
+  Central Krankenversicherung (central.de redirects to generali.de), Campbell Global (renamed J.P. Morgan Natural Capital Sep 2026), AltamarCAM (acquired by Marsh Nov 2026, taking Marsh brand),
+  Citic Pharma (acquired by listed Shanghai Pharmaceuticals).
+ duplicates of delivered companies: Mather & Platt (Wilo subsidiaries; Wilo b01), Design Holding (holding of Flos/B&B Italia b02, Louis Poulsen b03), Hong Kong Tramways (RATP Dev b03).
+ F1 partner: BWT water+more (BWT, BWT Alpine).
+ closed / not commercial: Fashion Institute of Design & Merchandising (closed Mar 2025, now within public ASU).
+
+NO PAGE (written to WATCH with the lead's figure, marked unverified)
+ Dadongya Sporting Goods, Jonsson Workwear (jonsson.co.za shows hosting login; jonssonworkwear.com 403), Atlantic Coast Electric Supply (domain parked), KnownHost, Ascend Media (domain parked),
+ Hollywood Feed (403), Canção Alimentos (403), Suzette (DNS), RISE Worldwide (DNS), Bioscience Nutraceutical (403), Akay İnşaat, Colorkey (503), Coeur Mexicana (404), Exotics Racing (403),
+ Elyah (530), AMAIT, Ariceum (503/404), Advanced Diabetes Supply (DNS).
+Sites that refused (403, recorded as refused, not worked around): investors.broadcom.com, imbankgroup.com, bhp.com, jonssonworkwear.com, currentlighting.com, clovedental.in,
+ exoticsracing.com, hollywoodfeed.com, cancaoalimentos.com.br, chip.ca, brookandwhittle.com, biosciencemarketing.com, cpbj.com.
+Hosts that did not resolve in this session's network: uematsu-shoji.co.jp, cggc.ceec.net.cn, suzette-group.co.jp, adsmedicalsupply.com, brandbook.at.com.gh, d265rk1de2fk4v.cloudfront.net, riseworldwide.com (EAI_AGAIN).
+
+WebSearch used: 6 of 6 (Gezhouba delisting, Capital Blue Cross figures, Guotai revenue, AT Ghana ownership, ST Engineering iDirect, Clove Dental funding).
+Figures seen only in search snippets were not counted (Capital Blue Cross staff, AT Ghana subscribers/losses).
+Points for the build: Clove Dental funding rests on multiples.vc (database); Current Lighting and Gezhouba figures are old (2015, 2014); Barrhead Travel, ENOWA keep a parent already delivered (marked in category_conflict).
