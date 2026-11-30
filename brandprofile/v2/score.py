@@ -48,6 +48,7 @@ def unverified_figure(f):
     """True when the figure rests on a database row, a weak aggregator or no page. A company's own LinkedIn page stating its turnover
     is the company's statement (kind "reported"); a LinkedIn address on an estimate is only where a Clay row pointed."""
     src = str(f.get('source') or '').strip(); kind = str(f.get('kind') or 'reported').lower(); orig = str(f.get('value_orig') or '')
+    if OWN_ESTIMATE and kind not in ('reported', 'estimated'): return True      # 'inferred', 'derived' ...: the researcher's own working, not a figure a page states (30 Nov 2026)
     if WEAK_HOST.search(src) or WEAK_WORD.search(src) or (kind != 'reported' and WEAK_WORD.search(orig)): return True
     if not src.lower().startswith('http'): return kind != 'reported' or not src
     return kind != 'reported' and 'linkedin.com' in src.lower()
@@ -59,6 +60,7 @@ def leads(d):
             out.append((str(f['metric']).strip().lower(), num(f['usd_m']), str(f.get('value_orig') or ''), str(f.get('source') or '')))
     return out
 STRICT = True      # False reproduces the scoring of the builds up to 29 Nov 2026 (for comparison only)
+OWN_ESTIMATE = True   # False reproduces the builds up to 30 Nov 05:18 UTC, which counted a researcher's own inference as a page-stated figure
 def metrics(d):
     """the latest usable figure for each metric: {metric: (usd_m, period, kind, source, value_orig, published)}"""
     out = {}

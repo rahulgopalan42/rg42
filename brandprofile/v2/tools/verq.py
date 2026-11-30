@@ -15,7 +15,7 @@ def main(first, nfiles, per=35):
     for fp in glob.glob(os.path.join(BD, 'in_w[0-9]*.jsonl')) + glob.glob(os.path.join(BD, 'ver_w*.jsonl')):
         for x in B.read_jsonl(fp):
             if isinstance(x, dict) and B.clean(x.get('name')): done.add(norm(B.clean(x['name'])))
-    S.STRICT = False; before = {id(d): S.assess(d) for d in recs}; S.STRICT = True
+    S.STRICT = False; S.OWN_ESTIMATE = False; before = {id(d): S.assess(d) for d in recs}; S.STRICT = True; S.OWN_ESTIMATE = True   # also the companies that rested on a researcher's own inferred figure (30 Nov)
     L = []
     for d in recs:
         a = before[id(d)]; b = S.assess(d); ld = S.leads(d)
