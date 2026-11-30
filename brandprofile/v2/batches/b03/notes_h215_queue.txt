@@ -1,0 +1,41 @@
+h215_queue - queue researcher, 30 Nov 2026. INPUT in_h215.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 50, DUPS 13 (80 total). All lines parse as JSON; no name appears twice.
+
+check.py: every name run with and without website, without legal suffix and in English/alias form.
+
+MAIN (route): Scaler Academy (B funding USD 76.5M + operationally profitable), A-LIGN (C), tmax (C), Neara (B valuation AUD 1.1B),
+Fagne (B revenue + profit), Always Best Care (C), Cala Homes (A revenue GBP 1.17bn; EV GBP 1.35bn), Accenta (A equity EUR 112.7M by
+rounds, last Sept 2023), Iute Group (B revenue EUR 124.6M + profit), Refyne India (A equity USD 106M stated total, last round Jan 2022),
+respond.io (C), Groupe Partnaire (C), A-SAFE (C, low conf), ACCO Engineered Systems (C), Lefebvre Dalloz (C), Omrania (C),
+AltynEx (B revenue + 32% net margin; KZT conversion at the lead's implied rate, to recheck).
+
+DUPS: CIVH (holding of delivered Vumatel/Dark Fibre Africa), Odea Bank (delivered b02), ConductorOne (acquired by Workday, completed
+23 Nov 2026), Accelerated Rehabilitation (domain parked; sold 2011), Adventures by Disney (Disney product), Transworld Feeders (part of
+Unifeeder/DP World), Eibach (delivered b03), Hassia (master), KOMIPO (delivered b03), Vinaphone (VNPT brand, master), BCX (delivered b03),
+Banco Caterpillar (captive finance entity of listed Caterpillar), Soluciones Bolívar (probable Grupo Bolívar holding vehicle; Seguros
+Bolívar on master; not confirmed on a company page).
+
+WATCH reasons: Route B revenue band with no stated support (Ova Un, Vepagas, Diniz, KPost, Viljandi Aken ja Uks, Jiangxi Qinglong,
+Grupo Control (5,000 staff), Verdis, Frimpeks, Hema Endüstri, Echigo Seika, Farmington, BFS Europe, Palm Lake Works); funding below
+thresholds or resting on Failory/Dealroom/Clay only (Mitiga: rounds sum USD 55M; H3 Dynamics; Baiying; Milo; Rho; GoCab; Ace Turtle;
+Colossyan); one indicator only (Maaco, Nidec Machine Tool 1,000 staff, ABB Optical, 18 Week Support, Kyungdong); no figure (Blackspoon,
+Advolve, Apelgamo, Adani Digital Labs, AEK Bank, Elfsight, Unionaire, Al-Fatah, Al-Wafi, Abalvchang); distress (Balaan: rehabilitation);
+identity unknown (Comercializadora DIA S.A.S.).
+
+no page (written to WATCH with the lead's data, per brief_b04): Goodness Group Global (DNS), Ecojet (DNS), Grupo Nobis (DNS), HRC Group
+(guessed domain DNS), BFS Europe (DNS), Allatini (522), St. Luke's Medical Center (rate-limited then 503), Rho (429 twice), Babo
+(Hurun list renders only through its data feed, not used).
+
+Refused sites (403, final, not retried by other means): milo.io, mainone.net, equinix.com, simeumw.com (umw.com.my redirects there),
+seasonic.com, 3dcontrols.co.kr, palmlake.com.au. Also housingtoday.co.uk answered 405.
+WebFetch's domain safety check was rate-limited once (stlukes.com.ph, alfatah.pk, mainone.net, accoes.com); one later retry each, no
+workaround.
+
+Access flags for the build: Babo's lead (v09) says its figure was read from Hurun's API ("API num=..."), i.e. a page's data feed;
+Iute's lead (y04) says "currency not labelled in the feed" for Statista rankings (I confirmed the figure independently in a press
+release). A-LIGN's lead (v17) was "read via wp-json" on warburgpincus.com - a page's data API; A-LIGN's record rests on its own site,
+but the owner link (Warburg Pincus) comes only from that lead. Please check these three against the access rule.
+For Comercializadora DIA I opened the datos.gov.co open-data resource URL that the lead cites (public dataset endpoint).
+
+WebSearch used: 4 of 6 (Cala, Accenta, Iute, Refyne).
+Not done: news pages for several WATCH records; revenue for A-SAFE, ACCO, Lefebvre Dalloz, Omrania; owners for Fagne, Iute, A-SAFE.
