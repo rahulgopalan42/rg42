@@ -1,0 +1,41 @@
+h370_queue (queue researcher), 30 Nov 2026. INPUT in_h370.jsonl: 79 lines, all handled.
+check.py was run on every name with and without website, without legal suffix, and on short/English forms; found.py confirmed none had been researched before.
+
+RESEARCHED
+MAIN (8): Appfire (A, equity USD 149m in two rounds, last Mar 2021; revenue ~USD 300m est.), Real Salt Lake (B, USD 600m control deal Apr 2025),
+  Van Raam (B, EUR 76.4m revenue, 18.7% EBITDA margin), SaarLB (A, state backing: Saarland 74.9%), Empresa de Energia del Quindio / EDEQ (B, COP 463.7bn
+  revenue 2024, profitable; parent EPM already delivered in b03), Jungle Scout (C; USD 110m "growth capital" 2021 not stated as equity),
+  Grupo Santillana (A, EUR 295m revenue H1 2026; subsidiary of listed PRISA), FIS Fabbrica Italiana Sintetici (A, ~EUR 700m revenue 2022, Bain Capital).
+WATCH (50): no route shown. Includes several with figures in the Route B band but no stated support (Intaco Ecuador USD 88m, Comware USD 78m,
+  Sansho MEC USD 84m, JJG Auto USD 126m, Chemitex EUR 101m unverified) and likely-large companies with no figure found
+  (Financial Information Technologies / Fintech, Jiangsu Hantong Group, John Cotton Group, Masari Casa de Bolsa, Munich Electrification, SOMO).
+  Clay rows National IT Force, National Youth Film Academy, New England Free Jacks: the USD 1B-10B bracket is not credible (5-53 staff).
+
+LEFT OUT (DUPS, 20)
+  listed: Besi, Murata (Murata Manufacturing), DNO ASA, Voyager Technologies, Sing Tao News Corporation, First City Monument Bank, Viomi,
+          Nibong Tebal Paper Mill (NTPM Holdings Berhad)
+  already delivered: Sedgwick (b02), Kroll Bond Rating Agency (b03 as KBRA)
+  master company / part of one: Covea Finance (Covéa), Halotel (Viettel), One&Only (Kerzner International)
+  not a separate company: Day One Insurance (Amazon captive), Ework Group Norway (listed Ework Group), Lotte On (division of listed Lotte Shopping),
+          Decisive Farming (acquired by Telus 2019)
+  closed: Lilium (insolvent 2024-25)
+  not a company / not a commercial prospect: Darshini (restaurant format), SEIASA (Spanish state irrigation infrastructure company)
+
+NOT RESEARCHED
+  GPX: input has no website, country, sector or list page ("own knowledge" candidate); the name is ambiguous, so no page could be tied to it.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified)
+  Chemitex (Trends Top 403; chemitex.be did not resolve), Bathroom Brands Limited (bathroombrands.com is not this company), JJG Auto (site did not resolve),
+  National IT Force, National Youth Film Academy (sites did not resolve), Solcon-IGEL Group (ffcapital portfolio showed no entries; sites did not resolve),
+  AVCON (503).
+
+SITES REFUSED OR UNAVAILABLE (not worked around)
+  403: dno.no, ir.viomi.com, cspdailynews.com, lotteon.com, somooil.gov.iq, trendstop.levif.be, businesswire.com, financecommunity.it
+  429: appfire.com (twice). 503: aviation-technologies.com, avconinc.com, seiasa.es, tregem.com, fisi.it, deeper.eu, oneandonlyresorts.com, fortissimo.co.il
+  could not fetch: prisa.com, santillana.com. DNS failures: intaco.com.ec, hantonggroup.com, jjgauto.com.au, chemitex.be, solcon-igel.com, igelpower.com,
+  nationalitforce.com, nyfa.org.uk, samjinlnd.co.kr. Safety-check rate limit hit on baike.baidu.com and (once each, then retried) several sites.
+
+SEARCH
+  WebSearch used 6 of 6.
+  (6 calls in total: Lotte ON, Hantong, Appfire, Fintech, Santillana, FIS.) Facts used only from pages opened, except where a record says "per search result".
+  One public data file was downloaded with curl's default agent and deleted after reading (valoraanalitik Base-1000 xlsx, for EDEQ).
