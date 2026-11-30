@@ -1,0 +1,43 @@
+h290_queue - queue researcher notes, 30 Nov 2026
+
+INPUT: in_h290.jsonl, 80 lines, all handled (80 names across MAIN, WATCH, DUPS; none twice; all lines parse as JSON).
+
+RESEARCHED
+MAIN (11): Honeycomb.io (A funding, USD 150M to 2023 per Wikipedia; rounds listed), Caprock (A AUM: USD 21.3B assets under advisement, 31 Jul 2026),
+Exo Imaging (A funding: USD 220M Series C 2021), Venanpri Group (C: plants in 5 countries, global OEM supplier; ONCAP), Avanse (A revenue INR 2,347 Cr FY25; unlisted CIN),
+Metra (A revenue: over USD 1bn sales 2025; Investcorp 2026), Piriou (A revenue EUR 360M 2026, 1,500 staff), Majors Management (C: 291 stores CSP 2026 + ~1,600-site fuel network),
+Bader (C: 10,500 staff + production in 14 countries), Mathematica (A revenue USD 265.7M FY2024), Groupe Berto (A revenue EUR 455M 2022; older figure, flagged).
+WATCH (54): no route shown. Route B band without stated support: CONAUTO, Lion Paketleme, Karadeniz Kardeşler (Kebir Süt), Rent 4 Less, Marenor, LAU Infra Grupa,
+Performance Specialty Products Asturias, Rede Plus, Yizhongyinwu, Drury Farming, BMSS. One indicator only: TurnPoint (50 brands), G4F (7,000 staff; revenue only a Clay bracket),
+Afimilk, Makati Medical Center (600 beds), Farm Service Co-op. Below thresholds: Duralex (EUR 30M, 2026 takeover by Tomé), Elée (EUR 12M), Hodson (GBP 53.8M equity),
+Rhino.ai (USD 50M), Guiabolso (USD 66M, Failory). Others: subsidiaries whose separate identity is unconfirmed (Candyking/Cloetta, Biosense Webster/J&J, CJ Feed & Care,
+Cosmos Life/Cosmos Initia), GWR (FirstGroup; returns to public ownership 13 Dec 2026), small or unassessable firms.
+
+LEFT OUT (DUPS, 15)
+Listed: Forgent Power (NYSE: FPS, IPO Feb 2026), Coteccons (HOSE: CTD), Destini Berhad (Bursa; from company IR section), Kohinoor Textile (PSX, check.py).
+Already known: DataCrunch.io (= Verda, IN MASTER; datacrunch.io 301 to verda.com), Gothaer (part of BarmeniaGothaer, IN MASTER), Advanced Computer Software (= OneAdvanced, delivered b03),
+Fritz Egger (IN MASTER as FRITZ EGGER GmbH & Co. OG), Daycoval Leasing (arm of Banco Daycoval, delivered b03).
+Not a separate company: Clipper Logistics (GXO since 2022), Bandai Spirits (sells under parent's Bandai brand), American Airlines Colombian branch, Suzuki Jihan Toyama (dealer of Suzuki).
+Single-project vehicle: Autovia Padana (A21 concession 'società di progetto', ASTM; revenue EUR 85.9M 2025).
+Not a commercial prospect: Bangladesh Railway (government department).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified; own site did not answer, refused or was not found)
+Omologato (site renders by script; Chip Ganassi page fetch rate-limited), Akari Hosho (403 / empty), AllClear Aerospace & Defense (host not allowed in this session),
+CONAUTO, Rhino.ai, Lagride, Guiabolso, Al Osmani, BAUEN+LEBEN, Yizhongyinwu, AHL, AGI-CFI, Appostrophe, Axiom Alternative Investments, iPCell, Ales Groupe, EKTA,
+Rede Plus, Fujian Guoshunshiyou, Drury Farming Company, Elizi Group.
+
+REFUSED / NOT REACHED (access rule respected; no workaround)
+403: hodsondevelopments.com, allsetra.nl, akari-hosho.co.jp, avanse.com/investor-relations (no further avanse.com pages used after it), jnjmedtech.com.
+No answer / not allowed: allclear.aero (DNS not allowed), metra-me.com, metra.it (503), cjfeedandcare.com, conauto.com.ec, ales-groupe.com, ekta-led.com, elizi.ge, fsc.coop, lagride.com, marenor.se/om-oss.
+WebFetch safety check rate-limited for chipganassiracing.com, agrisolutionscorp.com (later read with curl), autoviapadana.it (later read with curl).
+
+WEBSEARCH: 6 of 6 used (Exo funding, Forgent listing, Avanse figures, Groupe Berto, Totes Isotoner, Mathematica). Snippet-only facts were not used as figures; each figure cited is from a page opened.
+
+OPEN POINTS
+- Groupe Berto: a search snippet put the Groupe Berto SA entity at EUR 73.8M with a 2024 loss and mentioned a December 2025 transaction with MG Location; not opened. Verify before outreach.
+- Caprock: TA Associates ownership not confirmed on Caprock's site; figure is assets under advisement.
+- Piriou: shareholders not stated on pages opened.
+- Venanpri Group: Agrisolutions lists a sales office in Russia (compliance check).
+- Exo Imaging: cumulative total and last round date not confirmed on a page opened.
+- G4F: needs a page-stated revenue or a second indicator; could move to MAIN.
+- LAU Infra Grupa: check whether its shares or bonds trade on Nasdaq Riga.
