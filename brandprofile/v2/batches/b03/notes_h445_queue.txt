@@ -1,0 +1,18 @@
+h445_queue (queue mode), 30 Nov 2026. INPUT in_h445.jsonl: 80 lines, all worked.
+
+RESEARCHED
+MAIN (11): NEOGOV (A, transaction >USD 3bn incl. debt, Reuters sources, EQT/CPP 2025); QSC (A, USD 1.215bn Acuity acquisition 2025; revenue ~USD 535m); Wellington Airport (A, EBITDAF NZD 133.4m FY26 from the annual report; 66% NZ Airports/Infratil, 34% Wellington City Council; NZD converted at 0.59, not on the brief's rate list); Neolith (B, Thesize revenue EUR 125.2m 2023 + CVC backing, 100+ countries); Cpro Group (B, EUR 80m revenue per Egeria page + PE backing; conf low); Career-tasu (B, JPY 17.5bn revenue FY9/2025 + JAFCO buyout); TS Imagine (C, 500+ FI clients, 13 offices, 400 staff; conf low); PrimeVigilance (C, 2,900 staff, 500+ clients, 5 continents; Ergomed owner not confirmed); Ukrhydroenergo (C, 100% state, largest Ukrainian hydro, top-20 taxpayer; fit nil, wartime); Tinno (C, 4 manufacturing centres, 190+ countries; listing not confirmed); Overmarine Group / Mangusta (C, 6th in Global Order Book 2025, 210,000 m2 yards).
+WATCH (58): no route shown; includes Weisse Arena (shares trade on OTC-X: user's open OTC question), Fortrex/PSSI (child-labour compliance issue), Gérald Genta (LVMH maison, parent F1 deal), Huck's Market (136 stores, one indicator), Lincolnshire (AUM USD 1.9bn), Tandem Bank, Munch Holding, Tradhol, Apavital, ABSG (Route B band without support).
+DUPS (11): listed: Weyerhaeuser (NYSE), Artisanal Spirits (AIM), Kohat Cement (PSX), Sido Muncul (IDX), MTN Rwanda (RSE), WHSmith (LSE, exchange name not on page opened); not separate: Holiday Stationstores (Circle K/Couche-Tard), Solid Gold (brand of H&H Group), Shazam (Apple), FachWerk (NORDWEST franchise system), XCB de Colombia (branch).
+
+check.py: all names run with and without site/suffix; all NEW except near-matches judged different companies: Domain Money vs master 'Domain'; CBI Ghana vs delivered 'CB&I'; Desco vs Descon/Descor; Munch Holding vs Munchy's; Tandem vs Tandem Health.
+
+NO PAGE (written to WATCH with what the lead gave): Lightyear Capital (503), MTL Malawi (503), OutThere (domain guess failed), Avantis Team (logo only), Florida Veg Investments (filing not opened), AIM Technologies (name only), Optiom (403; Novacap rate-limited), CBI Ghana (Norfund entry not visible), ALSOK/SOS Indonesia (alsok.co.id 403; Clay bracket only, unverified), Australian Business Solutions Group (503).
+
+REFUSED SITES (not retried by any other route): covalo.com 403, health2sync.com 403, alsok.co.id 403, acuityinc.com 403, neolith.com 403, optiom.com 403, artusair.com 403, infratil.com 403, trendstop.levif.be 403.
+Rate-limited safety checks (not retried in a loop): govtech.com, londonstockexchange.com, novacapcorp.com, integralkk.com, norfund.no (later opened once without the entry).
+Not reachable (DNS): outtherebeauty.com, ad2pro.com, bazooka-brands.com, accrabrewery.com, huckscstores.com.
+
+WebSearch used: 4 of 6 (NEOGOV deal; PSSI/Fortrex rebrand; QSC acquisition; Neolith revenue). No search-engine page fetched.
+Scratch: scratch_h445/ holds args.txt and the writer script w.py only.
+Gaps: revenue for Weisse Arena (annual report PDF over 10MB), Tinno, Overmarine, TS Imagine, PrimeVigilance; owners of PrimeVigilance/Ergomed, Tinno, Overmarine.
