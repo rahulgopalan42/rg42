@@ -1,0 +1,55 @@
+h486_queue NOTES (queue researcher, 30 Nov 2026). INPUT in_h486.jsonl: 80 lines, all worked; each input name appears once across MAIN/WATCH/DUPS.
+
+RESULT: MAIN 11 (Route A 4, Route B 3, Route C 4), WATCH 57, DUPS 12. Every line parses as JSON.
+check.py run on every name with website, without legal suffix, and under trading / parent / English names
+(Clayens, RemeGen, Landry's, Lubrizol, Berkshire Hathaway, G4S, Allied Universal, Apcoa, AS 24, TotalEnergies, Maybourne, Caliente,
+Banco Provincia, Microsoft, ZeniMax, Universal Music Group, Dover, Madhyamam, MDH, Maclean, Tempo, etc.).
+WebSearch used 4 of 6 (Isoclima revenue, PDT Partners AUM, Senqcia owner/revenue, LSPI owner). No git run. Scratch: scratch_h486/ (name list, append helper).
+
+MAIN
+- Route A: Isoclima (EUR ~150m revenue, EBITDA margin 18%, Milano Finanza / glassonweb; bought by Fondo Italiano FICC II and The Equity Club
+  from Stirling Square, Dec 2025; Mercedes-Benz, Audi, Koenigsegg logos as customers); PDT Partners (USD 19.2bn regulatory AUM, Form ADV
+  Mar 2026 via formds.com; 285 staff); SENQCIA (JPY 35.4bn revenue FY3/2025; Noritsu Koki, TSE 7744, buying 100% for ~JPY 69bn, Feb 2026:
+  subsidiary of a listed group, own brand).
+- Route B: Tracc Civil (ATO 2024-25 total income AUD 163.9m, taxable income AUD 11.0m; tracc.com.au now redirects elsewhere: brand unconfirmed);
+  Media Investment Communication (RON 380m 2024, profitable and growing; media representation, may include pass-through);
+  Marelvi Impex (RON 330m 2024, profitable every year; Romanian appliance wholesaler).
+- Route C: Clayens Group (5,000 staff, 27 sites, 9 countries; owner to verify), Grupo Impacto (10,000+ staff, 2,000+ clients; Clay bracket
+  not counted), Titan Containers (50,000+ containers, 40+ countries; DKK 769m revenue, year not stated), MDH Partners (35m sq ft in 33 markets,
+  PERE 200 rank 101; equity AUM USD 2.5bn below the AUM threshold), LiquidPower Specialty Products (Berkshire Hathaway company, customers in
+  40+ countries, 'largest DRA manufacturer'; parent owns Duracell = possible conflict; Lubrizol IN MASTER was its former alignment).
+
+LEFT OUT (DUPS 12)
+- Already delivered / on master: Maybourne (Maybourne Hotel Group b03), The Connaught (Maybourne hotel), G4S Secure Solutions (G4S b03),
+  Apcoa Danmark (APCOA Parking b03), Grupo Océano Haman (website caliente.com; Caliente IN MASTER).
+- Not separate: As 24 Española (national entity of AS 24; AS 24 itself is NEW in check.py and could be researched), Magic Records Poland
+  (UMG label), MachineGames (Bethesda/Microsoft studio; Microsoft F1 partner).
+- Listed: One Bank Limited (DSE; dsebd.org safety check rate-limited, listing read from Wikipedia category and IR items).
+- Closed: Rwandatel (licence revoked 2011, assets sold 2013).
+- Not a commercial prospect: Choletbus (local public transport network).
+- Holding with serious compliance problems: General Mediterranean Holding (Nadhmi Auchi; fraud conviction, 2016 US fraud judgment).
+
+LEAD CORRECTIONS
+- Isoclima: isoclima.com is a different company (pipe insulation, Rezzato); the Fondo Italiano company is Isoclima S.p.A., Este (isoclimagroup.com).
+- Murray Engineering: ATO figure confirmed (AUD 163.9m) but no taxable income and ABN-to-website link unconfirmed: WATCH. Murray and Tracc have
+  different exact figures (163,945,170 and 163,924,039), checked in scratch_k26/ato2425.xlsx (official ATO open data, class A).
+- Mastro's: kept in WATCH: one sales ranking (Technomic 139, paywalled) and 27 restaurants (Landry's, Tilman Fertitta) do not make two indicators.
+- Hawaiian Bros: 88 locations in 15 states, below 100: WATCH.
+- Rosen Food: Unison exited in May 2022 (sold to S-Food).
+- Easy Voyage: Gimv exited in 2015; current owner not found.
+- Qure Medical: only a 2014 3i/Q Holding mention.
+- Ningxia Binhe Yongtai: rank 26 on a list ordered by 2025 revenue where 59 firms exceed RMB 1bn: implies > RMB 1bn (~USD 140M) but that is an
+  inference, so WATCH.
+- Gulf Madhyamam: Clay USD 500M-1B bracket implausible for a Gulf Malayalam daily; parent trust linked to Jamaat-e-Islami (compliance note).
+
+NO PAGE (WATCH with lead only, marked "no page"): Burdinberri (unquote.com 429), QualityHosting (403; financialcontent safety check
+rate-limited), Hello Sugar (429), Dilek Ecza (503), John Roe Group (did not resolve), Empresas Demaria (503), Grupo Emepa (did not resolve),
+Grupo Maclean (503 twice), Grupo BAPRO (503), Drew Marine (503 twice), Fidence (503), Arkadiah (did not resolve), HTMS (aramcoventures.com did
+not resolve), General Robotics and Aptly (safety check rate-limited), Vara (EQT page lists nothing), Bolb (domain parked; SEC filing too large),
+Active Voice, AffirmMax, Tempo AI, Cavos Biotech, Chuan Hang Bus, Beijing Huatianyanjicanting, Beijing Huironghe, MCA Finance, El Cigarral de las
+Mercedes, Asientos de Galicia, CAOBA Inversiones (not reached: WebFetch safety checks were rate-limited for many new domains this run).
+
+ACCESS: no refusal worked around. Sites that refused (403/429) were not read by any other tool: machinegames.com, easyvoyage.com,
+qualityhosting.de (403); unquote.com, hellosugar.salon (429). Hosts that did not resolve: bramblefoods.co.uk, emepa.com.ar, johnroe.co.uk,
+dbk.co.ke, arkadiah.com, aramcoventures.com (may need the session's network settings). Rate-limited safety checks (not retried by other means):
+markets.financialcontent.com, berkshirehathaway.com, dsebd.org, shorooq.com, accel.com, clicissimo.com (one later retry gave a title only).
