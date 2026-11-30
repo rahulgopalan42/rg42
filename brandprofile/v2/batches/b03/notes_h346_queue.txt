@@ -1,0 +1,27 @@
+h346_queue (queue researcher), 30 Nov 2026. INPUT in_h346.jsonl: 80 lines, all handled.
+Result: MAIN 10, WATCH 52, DUPS 18 (total 80). check.py run on every name with and without website, legal suffix, English/local forms and parents.
+
+MAIN (route): ENOTECA (A revenue JPY 34.9bn, Asahi Group; Peroni conflict noted), Scavolini (A revenue EUR 200.6m SpA / EUR 240m group, family),
+KEMET (A acquisition USD 1.8bn by Yageo 2019-20, old), MYbank (A revenue RMB 20.6bn, Ant Group 30% largest holder - Ant is IN MASTER: keep and mark),
+Jardiland (A revenue EUR 442m, InVivo; check.py's InVivo master row looks like a different company), La Mutuelle Generale (A revenue EUR 1.26bn FY2019, old; possible CNP control),
+Yoke's Fresh Market (A revenue USD 202m 2019, old; ESOP), Everon (C: 5,000+ staff, ~100 offices, 300k customer locations; GTCR not confirmed on a page),
+Foxway (C: 1,000+ staff, 10+ countries; Nordic Capital majority - already delivered b01; Clay bracket not used), 2XU (C: 50 countries via distributors + paid sports sponsorships; revenue/owner unconfirmed).
+
+DUPS: listed - TE Connectivity (NYSE), Yum China (NYSE/HKEX), JX Holdings = ENEOS (TSE), Shunfeng Intl Clean Energy (HKEX), Shibaura Electronics (TSE Standard 6957 still shown listed after Yageo TOB);
+already delivered - Cheyne Capital (b01), Armada Supply Chain Solutions (b03 as Armada);
+not separate / closed - Coastal (Coastal Corp defunct, El Paso 2001), FRiENDi mobile (Beyond ONE group = Virgin Mobile ME&A, delivered b03), Kind (Mars family of brands; Mars IN MASTER),
+Kinto (Toyota Financial Services brand; TMCC is an F1 partner), Cinemax (HBO channel; WBD is F1 partner), Semantic Health (domain redirects to AAPC), Fret SNCF (dissolved 31 Dec 2024; SNCF IN MASTER),
+Heracles General Cement (Holcim's Greek company); other - Fplus (Russian), Amortized Cost (accounting column, not a company), Asia Seir Aras (Iranian, sanctions).
+
+WATCH with a figure in the Route B band but no supporting strength: Cogenler Yem (TRY 3.04bn, EBITDA TRY 241m), ESL Shipping (SEK 1.39bn / EUR 79m 2017), TIENDEC (USD 94.4m, 1,739 staff),
+Liuzhou Zhanxu (RMB 546m), Rigas namu parvaldnieks (EUR 82.9m, data.gov.lv class A open data), Saba Aparcamientos (EUR 121m). Others below thresholds or no figure.
+
+no page (WATCH, lead figure unverified): Astro Money (astromoney.co does not resolve), Unsped (unsped.com.tr does not resolve), TIENDEC (supercias 503), B.O.T.S. (Trends Top 403 - refused, not worked around),
+Grainger Motor Group (GT PDF too large, site 503), Senosiain (site 503 twice; pharmacompass 403 - refused), OMEGA II (SEC filing too large), CGE Palea Arsa (not on Ardian page 1 of 83), Electron Exchange (site 503), Groyyo (site placeholder only), Doodles (doodles.app 429).
+Refused sites (recorded, not worked around): stayaka.com 403, trendstop.levif.be 403, pharmacompass.com 403.
+Rate-limited safety checks (WebFetch): ir.yumchina.com, senosiain.com (first try), arcstone.co (first try), esl-shipping.com, 2xu.com. Wikipedia guessed titles often 404.
+
+Figures from search snippets only (marked estimated / unverified): Speechify USD 10m seed (startupintros snippet); Senosiain facts. Scavolini and KEMET figures were re-read on opened pages.
+WebSearch used: 6 of 6 (Scavolini, Speechify, Edwardian, KEMET, Taisei Rotec, Senosiain).
+signals_checked yes: ENOTECA, Everon, Foxway, Scavolini; no for the other MAIN records (news pages not reached in budget).
+Open: Taisei Rotec revenue sits in its 決算公告 PDFs (not opened); Edwardian Hotels Ltd accounts at Companies House (not opened); Lux Collective owner (Lux Island Resorts?) and financial PDFs.
