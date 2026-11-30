@@ -1,0 +1,32 @@
+r64_queue (queue mode), 30 Nov 2026. INPUT in_q64.jsonl, 80 lines, all handled. WebSearch: 0 used (limit 0). WebFetch only, declared agent; no git.
+
+RESEARCHED: MAIN 28, WATCH 23. LEFT OUT (DUPS) 29.
+MAIN, Route A (16): Gołębiewski Holding, Eneris, Dolina Noteci, Kaczmarek Malewo, Solbet, Rekord Hale Namiotowe, Natur Produkt Zdrovit,
+ Strus Development, Egida Holding (Forbes PL Nov 2025 revenue at PLN 0.25), Ola/ANI Technologies (revenue FY23), Perplexity (valuation USD 21.2bn),
+ Poshmark (Naver acquisition USD 1.2bn), Panco (BRL 900M 2023, press figure), Autobinck (>EUR 1bn), Farm Frites (EUR 880M 2025), De Mandemakers Groep (EUR 1.1bn 2021).
+MAIN, Route C (12): Grupa Inwestycyjna Hossa, Biofarm, NET-A-PORTER (low: one indicator is parent context), North Sails, Om Logistics Supply Chain,
+ Podar Education Network, Pearl River Resort, Pif Paf Alimentos, Plasman (low: second indicator a Clay row), Facilicom, ADG Dienstengroep, Nesma United Industries.
+WATCH (23): Nautica (brand of Authentic/Catalyst), Pala Casino, Pro Tork, PROI Worldwide, Power Plant Services, Phillips Pet Food, Nike Communications,
+ NH (NoodleHaus), Ourland, PT Adis Dimension Footwear, PT KMK Global Sports, Olon, Blokker, Fransen Gerrits, Hessing Supervers, Bartenstein Holding,
+ Cosmose AI, Witoplast, Novo Atacarejo, NYX Professional Makeup, Patina Group, Poder Fertilidad, NGR S.A.
+LEFT OUT: already delivered / master 11 (NCS Group, Nirsa, Enza Zaden, Postman, GRAWE, Bejo Zaden, Parle Agro, Heerema Group, DetailResult Groep,
+ ONLY, One&Only); listed 5 (On, Best S.A., Petz, Bank Sinarmas, and NotreDame Intermédica merged into Hapvida); not a separate company 7 (Von Roll ->
+ ALTANA/ELANTAS, Orange Egypt, Omnicom Global Solutions, Nippon Sanso Europe, Piaggio Vehicles, PT Showa Indonesia, OR Esports); closed 1 (Deen);
+ not a commercial prospect 4 (Spitäler Schaffhausen public hospital, Negocios y Emprendimiento, Nenhuma, pedagang on line); Russian link 1 (Phillips).
+
+FOR THE DUPLICATE / FACT REVIEW:
+- Nesma United Industries: possibly part of Nesma Holding (Nesma Group delivered b03); nesma.com does not list it by name. Kept in MAIN, flagged.
+- Heerema Group treated as one prospect with Heerema Marine Contractors (master). DetailResult Groep treated as one with Dirk van den Broek (b02).
+- Phillips (auction house): Wikipedia says owned by Russia's Mercury Group since 2008; no later change on the page. User decides.
+- NotreDame Intermédica: merger into Hapvida not confirmed on a page opened (en/pt Wikipedia 404, hapvida.com.br silent).
+- Patina Group: parent Delaware North is on the master (subsidiary question open with user). Catalyst Brands (owner/operator of Nautica, JCPenney etc.) is NEW
+  and could be researched as its own prospect; Brooks Brothers (one of its brands) was delivered in b03.
+- Pearl River Resort recorded with ownership_type "state-owned" for a tribal government owner.
+
+NO PAGE (kept in WATCH, lead figure marked unverified): PT KMK Global Sports (host did not resolve), Poder Fertilidad (403), Hessing Supervers (503 twice),
+ NGR S.A. (503), Bartenstein Holding (no figures page).
+Sites refused or unavailable (alternatives used): net-a-porter.com 403 (Wikipedia, LuxExperience IR); nyxcosmetics.com 403 (Wikipedia); egida.pl 403
+ (Forbes only); psgdover.com 403; poderfertilidad.com 403; 503 from zdrovit.pl, rekord.pl, kaczmarek-malewo.pl, mandemakersgroep.nl, panco.com.br,
+ ngr.com.pe, hessing.nl, oneandonlyresorts.com, showa.co.id; several Wikipedia articles 404 (not rate limits).
+Signals: signals_checked "no" on 12 MAIN records where no dated news page opened (mostly Polish Forbes names whose sites failed).
+Polish figures: Forbes Polska 100 largest private companies (Nov 2025) table, revenue recorded as kind "reported" (ranking of company figures).
