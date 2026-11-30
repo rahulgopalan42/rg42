@@ -128,7 +128,7 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 07:22 UTC, 15,466 qualified and 6,204 to verify (sent 07:24); coverage workbook 07:25 (says 15,562).
+  Latest interim files: 30 Nov 08:15 UTC, 16,432 qualified and 7,747 to verify (sent 08:16); coverage workbook 08:19 (says 16,542).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -193,6 +193,11 @@ Standing points from it:
   Said with the 06:24 file (30 Nov), in which 121 ranked companies of the 05:18 file are held and 103 moved to Verification
   Required; verification files w74-w84 had already put most feed-figure companies back on a page-stated figure. The user decides: delete or keep the quarantined rows; whether class B feeds may be read
   (then set `score.FEED_HOLD = False` and put the HELD rows back); whether class A stays. Do not loosen any of it yourself.
+  Added 30 Nov 08:10 UTC (the audit had missed it; a researcher flagged it): the Istanbul Chamber of Industry's 500 and Second
+  500 tables (iso500.org.tr) were read through the site's list API by k24_registries_mea and y03b. Class B: 756 discovery rows
+  held, and a figure citing the two list pages counts for nothing (25 ranked companies of the 07:22 file moved to Verification
+  Required; said with the 08:16 file). A figure on a company's own iso500.org.tr page, or in the published first-500 PDF, counts.
+  A sweep's notes saying "API", "table service", "GetList" or "feed" are the thing to grep for before its rows are queued.
   Also: a figure a researcher saw only in a search-result summary is not read on a page: `tools/snip.py` lists such records after
   each wave; re-mark the figure `kind: estimated`, `source: 'search snippet of <url>'`.
 - Two build mistakes found on 30 Nov 2026, both fixed, both to watch for:
@@ -203,4 +208,17 @@ Standing points from it:
   company from the research-only file (five cases: Lalamove, POSCO E&C, Axiom Math, Ambience, Cypress Creek): a researched
   row now always wins. The "master pairs" the reviewers decide include older-sheet names, so a SAME decision there does not
   always mean the company is on the user's master: read `dedupe_decisions.jsonl` before telling the user a repeat was avoided.
+- Same-brand subsidiaries (30 Nov 2026): a company wholly owned by a listed parent and trading under the parent's brand is not a
+  separate non-public prospect and comes off (`manual_dups.json`, kind "out": Chase UK, BNP Paribas Fortis, Starbucks Coffee Japan,
+  DL Construction, then Cognac Rémy Martin, Bandai Namco Filmworks, Nipro Pharma, Hanwha Asset Management, Hanwha Life Financial
+  Service, SOMPO Care, HomeGoods). A subsidiary with a brand of its own stays, with the parent marked. This has NOT been applied
+  across the whole list (Heineken México, Berkshire Hathaway GUARD and the like are still on it): the user was told on 30 Nov and
+  asked whether all such rows should go. Do not run a list-wide removal before they answer.
+- A fact checker does not know which sites refused earlier researchers: on 30 Nov the z09 checker read manutan.com with curl
+  after two researchers had met a bot check there (the read was thrown away). Every fact-check prompt must say: a site that the
+  record's notes name as refused stays off limits.
+- An interim build with `--hold` also takes off rows the user already has when new research creates an unreviewed name-overlap
+  pair with them (17 rows on 30 Nov 08:15), and a row whose one source is a ranking page drops out once 15 records share that
+  page (18 rows). Diff every build against the last file sent (ranked to verification, ranked to gone, with the reason for each)
+  and SAY SO: the user must not find rows missing without having been told.
 - Never invent figures, owners, signals or sources. Say what was and was not completed.

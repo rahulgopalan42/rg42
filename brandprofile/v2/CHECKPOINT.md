@@ -16,7 +16,47 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 07:30 UTC (newest).** SENT at 07:24 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+**STATE AT 30 Nov 2026 08:22 UTC (newest).** SENT at 08:16 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+16,432 qualified (High 11, Medium 909, Watchlist 9,898, Low 5,614; Tier 1 206, Tier 2 740, Tier 3 3,067, Tier 4 5,776,
+Tier 5 2,882, no tier 3,761) and 7,747 on Verification Required; list page version 17; coverage workbook sent 08:20
+(qualified 16,542, verification 7,892, register 110,501, not yet researched 69,921, sources 1,757).
+Against the 07:22 file: 1,039 new ranked rows; 26 ranked rows moved to Verification Required (25 Turkish manufacturers whose
+only figure cited the Istanbul Chamber of Industry list page, see below, and Highland Homes); 47 ranked rows left the file:
+4 removals (AliExpress, BRQ Digital Solutions, Bandai Namco Filmworks, EGGER Group), 6 merges into another row (Argea,
+Cimbali Group, Cologne Bonn Airport, Curia Global, Travelstack Tech, Wasoko / MaxAB), 2 holds (FISA, INDUAUTO), 18 that
+became "read off a ranking only" (their one source is a ranking page now shared by 15 or more records: Ecuador, Latvia,
+Japan), and 17 held while a new name-overlap pair is reviewed (BIGO, Blip, CND, Canyon Partners, Digital Nasional, Encalm
+Hospitality, Eskayef Pharmaceuticals, Facilicom Services, Groupe Gilbert, Horizon, JR Hokkaido, Johnson Wealth, Maag Eesti,
+Rula, Star Casino, Vilsa, Çayeli Bakır): they come back with the next duplicate review.
+- Reviews applied: d30 (dec_master_16), d32 (dec_master_17), d31 (dec_within_16, dec_within_17), z09 (decisions_z09.jsonl,
+  ver_z09.jsonl 36 patches). Master repeats avoided: EGGER Group (= FRITZ EGGER), Khalifa A. Algosaibi Investment.
+- ISO 500 FEED (found 08:10 by the h330 researcher; the a03 audit had missed it): k24_registries_mea read the Istanbul
+  Chamber of Industry's 500 and Second 500 through the site's list API, y03b through its table service. Class B. Done:
+  756 discovery rows to `scratch_final/HELD_feed_rows.jsonl`, 11 lines cut from unlaunched queue files,
+  `score.FEED_HOST` covers the two list-page addresses (a figure citing them counts for nothing). A figure citing a company's
+  own page on iso500.org.tr, or the published first-500 PDF, still counts: the company page states the figures in its text
+  (one page opened to see). A verification file could put the 25 back by reading each company's own ISO page.
+- Same-brand subsidiaries: a company wholly owned by a listed parent and trading under the parent's brand is taken off
+  (precedent: Chase UK, BNP Paribas Fortis, Starbucks Coffee Japan, DL Construction). Applied today to Cognac Rémy Martin,
+  Bandai Namco Filmworks, Nipro Pharma, Hanwha Asset Management, Hanwha Life Financial Service, SOMPO Care, and HomeGoods
+  (a TJX chain). NOT yet applied across the list: rows such as Heineken México or Berkshire Hathaway GUARD are still there,
+  kept and marked. Put to the user as part of the subsidiaries question.
+- Access: the z09 checker read manutan.com with curl after that site had answered two earlier researchers with a bot
+  check; the read was thrown away (the figure was already on file from French Wikipedia). The next fact-check prompt must
+  say that a site the record's notes name as refused stays off limits.
+- hold_extra.txt now also has: Dialog Axiata, TECfusions, CompuGroup Medical, Deves Insurance, INDUAUTO SA, FISA, Ege Carpets,
+  Centrotherm, USU, Echo Marketing, Varaha Infra, DST Global (Russian link), Credila Financial Services, InfiRay.
+- For the next fact check (z10): the hold_extra names above; Halo Service Solutions (McLaren partner since 2023, not on the
+  partners page now); Seaspan (does any ordinary share trade); Naturehike (Hong Kong IPO filing); Vauban (assets stated two
+  ways); Hadera Paper / Infinya (delisting page); Harry The Hirer (Australian Grand Prix supplier); Inter Terminals (part of
+  the delivered Exolum?); Laurentian Bank (now inside Fairstone Bank?); Citgo (owner; sanctions); Kosner (a Saltoki brand?).
+- Running at 08:22: h351 to h370 (20 researchers). pending.txt: h371-h376, clay_i22, clay_i23. Next free h number: 377
+  (`qh.py 377 <n> --tier1`, then check the new in_h files for FEED_HOST sources and re-order pending). Next duplicate
+  reviews: d33 (master pairs -> dec_master_18) and d34 (within_18 -> dec_within_18); next fact check z10.
+- The usage limit is expected to stop the run around 10:00-10:30 UTC; after the reset relaunch the cut-off keys with a note
+  to keep the lines already written.
+
+**STATE AT 30 Nov 2026 07:30 UTC.** SENT at 07:24 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
 15,466 qualified (High 11, Medium 884, Watchlist 9,424, Low 5,147; Tier 1 203, Tier 2 730, Tier 3 2,962, Tier 4 5,561, Tier 5
 2,637, no tier 3,373) and 6,204 on Verification Required (vcons OK; .xls 967,226 cells, 0 differ); list page version 16; SENT
 at 07:27 the coverage workbook (qualified 15,562, verification 6,332, register 110,547, not yet researched 73,276).

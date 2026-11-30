@@ -65,7 +65,7 @@ OWN_ESTIMATE = True   # False reproduces the builds up to 30 Nov 05:18 UTC, whic
 FEED_HOLD = True      # False counts figures whose source is a ranking site that only serves its table through a data feed
 FEED_HOST = re.compile(r'(?i)rankings\.statista\.com|hurun\.net/\S*Rank/HsRankDetails|forbes\.com/(forbesapi|lists/largest-private-companies)|fortuneturkey\.com/fortune500/?(\?|$|[\s)\]])'
                        r'|cardealermagazine\.co\.uk/(car-dealer-top-100|how-much-profit-do-car-dealers-make)|flourish\.studio|flo\.uri\.sh|kkr\.com/invest/portfolio|permira\.com/api/|/wp-json/'
-                       r'|sbinvestment\.co\.jp/data/|vdata\.nikkei\.com|funding\.tech\.eu|vnr500\.vn/Charts|api\.risika\.dk|//(www\.)?inc\.com/(profile|inc5000)|korcham\.net/\S*boardContentsList')
+                       r'|sbinvestment\.co\.jp/data/|vdata\.nikkei\.com|funding\.tech\.eu|vnr500\.vn/Charts|api\.risika\.dk|//(www\.)?inc\.com/(profile|inc5000)|korcham\.net/\S*boardContentsList|iso500\.org\.tr/(ikinci-)?500-buyuk-sanayi-kurulusu|iso500\.org\.tr/\S*GetList')
 # FT / Statista growth rankings: the y04 sweep read the tables from the page's own feed (found 30 Nov 2026). The rest were added after the a03 feed audit of the same day
 # (tools/feedq.py, batches/b03/scratch_final/feed_audit.md): lists whose rows a sweep read from a data feed, or by another route after a refusal.
 def metrics(d):

@@ -44,6 +44,8 @@ SRC = [  # key, class, discovery files, pattern on the row's source, what was re
     ('hurun_json_k10', 'B', ['k10_china_hk_tw'], r'hurun\.net', 'Hurun China 500 JSON list'),
     ('hurun_list_x03', 'B', ['x03_audit_asia_mea'], r'hurun\.net', 'Hurun Global Unicorn Index list endpoint'),
     ('vnr500_listing', 'B', ['k25_registries_asia_a'], r'vnr500\.vn', 'VNR500 chart page data listing'),
+    ('iso500_list_api', 'B', ['k24_registries_mea'], r'iso500\.org\.tr/\S*yil=', 'İSO 500 and Second 500 tables through the site list API (Default/GetList); found 30 Nov 08:10 after the h330 researcher flagged it'),
+    ('iso500_table_service', 'B', ['y03b_ebitda_stated'], r'iso500\.org\.tr/\S*yil=', 'İSO 500 and Second 500 tables through the site table service (the rows cite each company page, which is an ordinary page)'),
 ]
 ANY = re.compile('|'.join('(?:%s)' % s[3] for s in SRC), re.I)
 OUT = {'C': os.path.join(SF, 'QUARANTINED_feed_rows.jsonl'), 'B': os.path.join(SF, 'HELD_feed_rows.jsonl')}
