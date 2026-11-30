@@ -1,0 +1,38 @@
+NOTES h184_queue (queue mode), input v2/batches/b03/in_h184.jsonl, 80 lines. Written 30 Nov 2026.
+Every input line is covered: MAIN 25 + WATCH 45 + DUPS 10 = 80. Every line parses as JSON; no name appears twice across the three files.
+check.py was run on each name with and without its website, plus variants (no suffix, English/Chinese forms, trading names, parents).
+
+RESEARCHED: MAIN 25 (Route A 7, Route B 6, Route C 12)
+ Route A: Camunda (ARR near USD 200M, Aug 2026 company release); Wheel (USD 216M stated total, last round Jan 2022); Arkose Labs
+  (USD 114M stated total, May 2021); Callosum (USD 100M seed Aug 2026 + EUR 8.7M Feb 2026); Red Baron (JPY 88.4bn sales, 307 stores);
+  Sonsio Vehicle Protection (IndyCar Sonsio Grand Prix title + Team Penske); GoodHabitz (PSV back-of-shirt sponsor; Prosus majority 2021).
+ Route B: AKQA (USD 540M WPP deal, 2012); Capital Foods (EV Rs 5,100 cr, Tata Consumer); Julhiet Sterwen (EUR 120M+ 2025, Argos);
+  RayGen (AUD 127M Series D); BAHR (NOK 1,568M revenue, NOK 671M operating profit); Viktor (USD 75M Series A, Accel; Nico Rosberg angel).
+ Route C: Ada Infrastructure, Ainscough Crane Hire, Hampton Lumber, BJC HealthCare (nonprofit health system; user may not want it),
+  Helena Agri-Enterprises, CPB Contractors (parent CIMIC Group ALREADY DELIVERED in b03: kept and marked), Bright (HQ Ireland, not Mexico),
+  PPS (South Africa), Calo, Fingerprint, PAJUNK, Chemelex.
+ WATCH 45: lead figure unverified (Clay bracket, Failory, ZoomInfo, blog) or below threshold or one indicator only. Notable near misses:
+  Truffaut (search snippets say EUR 395M 2024, but no page opened), Airstream (no figure), Frontify (USD 50M verified, USD 80.6M only on a ranking),
+  Robertson Ryan, Dioki, Zhongbang Cable, Shouhang Supermarket (all just under USD 150M with no stated support), Gustavo Gusto, Paul Rigby,
+  BancaStato (FINMA category 3 but no page), RideFlux (KRW 88.2bn, KOSDAQ filing), CredAble (USD 71.9M), Lion Specialty Chemicals
+  (carve-out; Lion Corporation ALREADY DELIVERED), RC Willey (parent Berkshire owns Duracell, an F1 partner).
+
+LEFT OUT (DUPS 10): Classiq (IN MASTER as Classiq Technologies); Fridenson (listed, TASE); EQUATORIAL SA (listed, B3); Accordia Next Golf
+ (same as Accordia Golf, delivered b03); 21c Museum Hotels (Ennismore brand, delivered b03); Dangote Refinery (Dangote Industries delivered
+ b02); Colgate-Palmolive del Ecuador (national entity of a listed multinational); SAI Global (now an Intertek business); 12Tone Music Group
+ (Warner label; site found is an unrelated firm); Abu Dhabi Power Corporation (ADQ state holding of listed TAQA; not a commercial prospect).
+
+INPUT ROWS THAT MIXED COMPANIES: PPS (Qiming entry is PPS Technology, a Chinese video service; website is PPS South Africa: researched the
+ latter, PPS Technology not researched); Calo (lead gave calo.jobs; company site is calo.app); Bright (lead gave Mexico); Viktor (viktor.ai is
+ an unrelated Rotterdam engineering platform; the AI coworker company's site not identified).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): efood (403), Cintra (cintra.es 403; ferrovial.com safety check rate-limited),
+ V.I.P Mortgage (403), Truffaut (405; lsa-conso.fr and cfnews.net 403), Robin AI (robinai.com did not resolve), Gustavo Gusto (gustavogusto.de did
+ not resolve), Channable (429 three times), Scup (403), BancaStato (403), BrightAI (503; Crunchbase News URL 404), ALAFCO (523), Paul Rigby
+ (Car Dealer table did not load), Aosong (503), Vector Foiltec (503).
+Hosts that did not resolve (may need allowing in the session network): www.robinai.com, www.gustavogusto.de.
+Refused sites (final, not worked around): e-food.gr, cintra.es, vipmtginc.com, scup.com, bancastato.ch, lsa-conso.fr, cfnews.net, scworld.com.
+Rate-limited safety checks: ferrovial.com, chambers.com (Red Baron buyout figure stays a lead), 42markets.group and chemelex.com (both opened on retry).
+Access: WebFetch only, plus one curl with its default agent for the FINMA register xlsx (deleted after reading). No browser user agent.
+WebSearch used 6 of 6: Wheel, Arkose Labs, Frontify, GoodHabitz funding; Truffaut; Capital Foods.
+Blue Pool Capital's home page carries an unexpected darknet-market link: possible site compromise, noted in its WATCH record.
