@@ -1,0 +1,37 @@
+h188_queue (queue mode), 30 Nov 2026. INPUT in_h188.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, plus suffix-free / English / trading-name / parent variants.
+
+RESULT: MAIN 27, WATCH 40, DUPS 13.
+
+MAIN by route: A 10 (Athene, Janney Montgomery Scott, Farizon Auto, The Furukawa Battery, Zeller, Character Biosciences, Air Caraibes,
+AAMCO Transmissions, Aledade, CarShield); B 9 (STORES, Decade, KICKS, Centerbox Supermercados, AHT LabTec Holding, Amperesand, Encompass,
+Demeco, SK Rental); C 8 (Fratelli Polli, PlanRadar, Hannaford, ExamWorks, ACA Group, Episode Six, Prewave, Sonatus).
+Records with "unverified" in exception_note (figure rests on a database/ranking row): Character Biosciences (Crunchbase total; the USD 93M
+round itself is reported), PlanRadar (Failory total not used; qualifies on indicators), Episode Six (Failory), Sonatus (Clay range).
+Low-confidence MAIN to re-check first: Farizon Auto (Wikipedia says 100% Geely Holding yet lists USD 900M outside rounds, and a 2024 shift
+away from finished vehicles), AAMCO (owner: Wikipedia's last word is Icahn Enterprises 2017, lead says PE), Hannaford (store count plus a
+1990s staff figure only), ExamWorks (no revenue published), AHT LabTec (product and owner unknown), Athene (preferred shares quoted on NYSE).
+Parents on master / already delivered, kept and marked: KICKS (Axel Johnson, master), Air Caraibes (Groupe Dubreuil, delivered b03).
+
+DUPS (13): already delivered: Adani Electricity Mumbai, Axelar Network; master: AIMS Data Centre (as AIMS), Inseec U (renamed OMNES
+Education); F1 partner / part of Renault: Mobilize; listed: Banque Cantonale du Valais (SIX); not a separate company: ABC Television Network
+(Disney), Catapult Learning (division of FullBloom, delivered), 19 Entertainment (Sony Pictures Television label), BentoBox (now Clover /
+Fiserv); closed: Groupe Brandt (liquidation Dec 2025); merged away: Pachama (site redirects to Carbon Direct, now Relae);
+not a commercial prospect: Empresa de Acueducto (Bogota public utility).
+
+NO PAGE (written to WATCH with lead figure marked unverified): Mobilux (503 twice), Adam Hall (403 refused), Goodheart Animal Health Center,
+ACT-ONE Yamaichi (not on the Advantage Partners portfolio page), Bogalusa Coca Cola Bottling Company (domain did not resolve), 110 Grill
+(own site and Technomic page both 403).
+
+SITES THAT REFUSED (403, final, alternative used): hannaford.com (used Ahold Delhaize page), carshield.com (used Playfly release),
+furukawadenchi.co.jp (used ja.wikipedia), adamhall.com, tienda.farmashop.com.uy (used Linzor portfolio page), restaurantbusinessonline.com,
+110grill.com. Unavailable (503): mobilux.com, aimopark.com, accumed.ae. Did not resolve from this session: farizonauto.com, amperesand.com,
+coca-colabottlingbogalusa.com. WebFetch safety check rate-limited once for keka.com and sonatus.com (each succeeded on one later try).
+WebSearch used 5 of 6 (Zeller funding, ExamWorks deal, Hannaford size, Aledade funding, CarShield sponsorship); every figure used was taken from a
+page then opened with WebFetch, never from a search summary alone.
+
+LEADS FOR LATER RUNS (NEW on check.py, not researched here): Carbon Direct / Relae (relae.co, successor of Pachama), Hexvia (Demeco's
+group), Sigdo Koppers (SK Rental parent; listed), Guidewire (acquirer of hyperexponential; listed), Neocryo (domain now used by SingAuto).
+
+What was not done: no revenue found for Sciex, Cirium, Dole Sunshine (WATCH); news pages not read for Furukawa Battery, Fratelli Polli,
+ACA Group, Episode Six, ExamWorks, Hannaford (signals_checked "no").
