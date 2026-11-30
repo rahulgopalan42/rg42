@@ -1,0 +1,47 @@
+h354_queue - queue researcher, 30 Nov 2026. INPUT in_h354.jsonl: 80 lines, all handled (MAIN 14, WATCH 51, DUPS 15).
+check.py run on every name, with website where given, and on suffix-free / English / parent / alias forms (Hemmersbach, Albert Sabin,
+Hygon / Haiguang, Sofidel, NSF International, CPC Corporation Taiwan, Alloha Fibra, DTCC, Eugin, EDB, KG Chemical, Sony Music, PTT, OCBC, etc.).
+
+RESEARCHED - MAIN (14):
+ Route A: People's Bank Sri Lanka (state bank, documented government capital injections; PAT LKR 40.2bn 2025), Woomi Construction
+ (KRW 1.60tn revenue FY2025, op. profit KRW 220bn; rank 21 in 2025 construction capability ratings), NexBank (USD 150M common equity
+ raise 1 Oct 2026; USD 17.9bn assets), Arun Plus (PTT's wholly owned EV arm; ACE registered capital THB 1.851bn, Horizon Plus JV).
+ Route B: Simonelli Group (EUR 111M turnover, 130+ countries, 95% exported; profit not found).
+ Route C: Hemmersbach (researched as the group; lead was its French entity: 5,000+ staff, 190+ countries), Heatons (2,000 staff,
+ Ireland's largest department store group; both from one Business & Finance entry, conf low), Quartz (Deloitte Wisconsin 75 rank 18,
+ 360,000 customers; low fit), Confluence Technologies (1,000+ clients in 40+ countries, acquisitions), Teaching Strategies (90% of Head
+ Start programmes; 15m children), Impetus Technologies (3,000+ staff, Fortune 500 clients; Kedaara 2024), Inokom (Sime Darby assembler,
+ 200-acre plant, 7 OEM customers; no own brand), Medcare (30 UAE sites incl. ~6 hospitals; owner unconfirmed), Ziylan Group (20,000+
+ staff, 25+ countries; FLO footwear retail).
+RESEARCHED - WATCH (51): Route B band with no support: Toftan (EUR 80.3M), Bebidas Naturales (EUR 119.8M, EBITDA ~1%), Petro Ventures
+ Resources (RON 385.5M, 0-2 staff: likely a concession vehicle), Sanritz (JPY 13.4bn; Toyama display-parts maker, not sanritz.co.jp),
+ Naples Prime (COP 472bn metals trader), Consumer Electronics Group (COP 0.33tn), Link Construct (AUD 193.6M), Empera Halı (TRY 3.98bn),
+ SIGMAEC (USD 92.7M). Below threshold / one indicator: Dymon Asia PE (fund closes ~USD 1.3bn), Avanci (Baillie Gifford stake USD 26.2M;
+ automaker licensees; equity total not found - worth a follow-up), Peavey, EDB, Logalty (owner MCH, not Ardian), GreenSlate, Ashling,
+ Fidelity Building Services Group (acquisitive HVAC roll-up, no size), BetterNight (Failory USD 52.6M), Nucleome (GBP 42.7M), Kuttenkeuler
+ (DDW family-business rank 780; sponsors motorsport teams, unnamed), Sova Solar (6 GW), Prothya, Laserline, Sudair Pharma,
+ AHB (10 hotels), Buinzoo, Baldur-Garten, Kiehl, Maison Berger Paris (L Catterton: realised), Centre Healthcare,
+ Asterminds (seed), Soteris, ClearEstate, Fibest (Integral exited 2015), Ambio Capital, Fujian Yuchen, African Century Infrastructure.
+LEFT OUT - DUPS (15): already delivered / master: Baronie Belgium, Sofidel Sweden (Sofidel delivered), CPC Corporation (IN MASTER), NSF
+ (NSF International delivered), DTCC (b01), Clinica Eugin (b02), Giga+ Fibra (= GIGA+ Alloha Fibra, b03); listed: Viavi (Nasdaq VIAV),
+ Redwire (publicly reporting), HYGON (unit of STAR-listed Hygon); not a separate company: Columbia Records (Sony Music label), OCBC Wing
+ Hang (now OCBC Bank (Hong Kong), OCBC brand, parent SGX-listed), Hospital Israelita Albert Sabin (one Rede D'Or hospital), MBK Center
+ (one mall); not a single company: KG Group (business group of listed companies).
+
+NO PAGE (written to WATCH with lead only, marked in outstanding): Indolakto (indolakto.com, indofoodcbp.com 503), Deepto TV (503/empty),
+ O'zelectroapparat-Electroshield (host does not resolve), Sluban (domain parked), TePe (header-overflow error on tepe.com; tepeusa 404),
+ Kunlun Lubricant (503), Motel 168 (503), Fantini (language-detection page only), Riley Technologies (host does not resolve), Libertad
+ Soluciones de Vida (503), Pibb Member (no operating company identified), Koppiku (403), Artigiano (403), Laserline (403), Link Construct
+ and Empera (hosts do not resolve), IMC Technologies (identity not established; imc-technologies.com is a Senegal firm), Fujian Yuchen,
+ African Century Infrastructure, SIGMAEC, Consumer Electronics Group.
+Sites refused (403 / bot check; not worked around): laserline.com, koppiku.com, artigiano.co.uk, easternherald.com, kggroup.co.kr (bot
+ check). Hosts not resolvable: empera.com.tr, linkconstruct.com.au, mbk-group.co.th, electroshield.uz, rileytech.net. Safety check
+ rate-limited: flo.com.tr, paragon.de, prothya.com (prothya.com later opened).
+WebSearch used: 6 of 6 (Woomi revenue, Avanci/Baillie Gifford - no result, Sova Solar revenue, Prothya revenue, Laserline, Arun Plus).
+ Figures from searches were then read on pages (sankun.com, newsis.com, nationthailand.com, kaohooninternational.com). Seen only in search
+ summaries and NOT used as facts: Sova 58% growth, Prothya sale to Accord Plasma/Intas (Oct 2025) and ~1,000 staff, Laserline ~400 staff,
+ Aionex stake change.
+Conversions not in the brief's table (my own rates, flagged in exception_note): RON ~0.22, COP 0.000245, LKR ~0.0033; THB not converted.
+Lead source notes: Fidelity Building Services came from an onex.com sitemap (not on the feed-audit lists); Logalty's lead was ardian.com
+ (the company page says MCH took it over in 2021). Hospital Albert Sabin and HYGON decisions rest on the lead's LinkedIn page names.
+Scratch: scratch_h354/ (writer helper and name list only).

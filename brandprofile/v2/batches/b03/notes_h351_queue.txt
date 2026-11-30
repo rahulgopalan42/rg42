@@ -1,0 +1,21 @@
+h351_queue - queue researcher, 30 Nov 2026. INPUT in_h351.jsonl: 80 lines, all handled.
+check.py run on every name, with website where known, without legal suffix and under trading/former/parent names; found.py run on all (all only on the discovery register or Clay leads).
+
+RESEARCHED
+MAIN (15): ShopBack (A funding ~USD 355M), Kawasaki Railcar Manufacturing (A revenue JPY 132.4bn, KHI subsidiary), END. (A revenue GBP 212.7M FY3/2024, Apollo-owned), LeDap (C), Pacific Golf Management (A revenue JPY 96.3bn, Heiwa subsidiary), Akaoto / AKA Otomotiv (C; ISO rank from lead, unverified), ATAC SpA (A revenue EUR 838M 2019, city-owned; old figure, weak commercial case), Riga International Airport (B, state-owned), Amart Furniture (C), Trojan Battery (C, Stryten Energy brand), Certinia (B, ~USD 1bn deal incl. debt), Nexia (C, 118 countries), Ducfarm (B, profitable and growing), Navoiyuran (C, state uranium miner, fit nil), Fenix Marine Services (A, USD 2.3bn EV sale to CMA CGM; MARKED: parent CMA CGM is on the master).
+WATCH (53): no route shown, or figure only from the lead / a database row. Route B band but no support found: Sakura Packs, Blenner's Transport, Almendras de la Mancha, Supermercado Fenix, PREMEX.
+DUPS (12): Servientrega Ecuador, Spuerkeess/BCEE, Louis Poulsen, Milteks (already delivered); Clairefontaine (Exacompta Clairefontaine listed, Euronext Growth), OPENLANE (NYSE OPLN), Indocement (IDX INTP), Maxis (Bursa 6012) listed; Bayut (brand of Dubizzle Group, already delivered); KTM (core brand of listed Pierer/Bajaj Mobility, Bajaj Mobility IN MASTER; Red Bull Ring partner); Topps (F1 PARTNER: exclusive F1 trading card licensee since 2020); Ngati Whatua Orakei (not a commercial prospect: hapu trust).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): PREMEX (premex.com.co 503), Piedmont Electrical Distributors (parked domain, ped-inc.com 403), GSATCOM (did not resolve), GuoXinTongMobile (no site), Hunting World (huntingworld.jp did not resolve), Nissin Kogyo (did not resolve), Alwark (parked domain; Unquote 429), Skinney-Thinganes (skinney.is did not resolve), Alliance National (403 / did not resolve), Africado (404), Polyram (company sites did not resolve; only FIMI page).
+
+SITES REFUSED (403, final; no workaround used): investors.sohu.com, riga-airport.com, handpickedhotels.co.uk, amartfurniture.com.au, topps.com, magzter.com, gulfbusiness.com, marinelog.com, businesswire.com, ped-inc.com, alliancenational.co.uk, data.gov.au (ATO dataset page). IBISWorld 405. Unquote 429. Rate-limited fetch safety checks: colgincellars.com, redbullring.com.
+Hosts that did not resolve in this session: polyram-group.com, pgm-golf.jp, skinney.is, sakuranotochu.com, sakura-packs.co.jp, sakanotochu.com, huntingworld.jp, nissinkogyo.co.jp, gsatcom.com, alliance-national.co.uk.
+
+WebSearch used: 6 of 6 (ShopBack funding, END. revenue, Topps F1 licence, Certinia deal, Zid funding, Fenix Marine sale). Each figure used was then read on a page opened (Yahoo Finance, TheIndustry.fashion, formula1.com, Yahoo Finance, Wamda, eqtgroup.com); Zid's USD 2M 2019 pre-Series A was seen only in a search result and is not counted.
+
+OPEN POINTS
+- Kawasaki Railcar, Pacific Golf Management, Changyou, Colgin Cellars, Clear River Games: subsidiaries of listed groups (KHI, Heiwa, Sohu, LVMH, Embracer); Colgin's parent LVMH holds an F1 deal (noted in category_conflict).
+- Fenix Marine Services: kept and marked because its parent CMA CGM is on the master (user's open question on such subsidiaries); closing of the 2021 sale not confirmed on a page.
+- ATAC and Navoiyuran: state-owned operators with qualifying scale but essentially no commercial sponsorship case; whether they count as commercial prospects is for the user.
+- Changyou (Sohu games arm) likely large but no revenue page opened (Sohu IR 403): left in WATCH.
+- Kokolu: L Catterton Asia holding whose identity could not be confirmed.
