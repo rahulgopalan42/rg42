@@ -128,7 +128,12 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 21:58 UTC, 12,099 qualified and 2,744 to verify; coverage workbook 22:01 (counted 22:00, says 12,179).
+  Latest interim files: 30 Nov 04:30 UTC, 12,309 qualified and 2,801 to verify; coverage workbook 04:33 (says 12,346).
+  The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
+  resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
+  told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
+  launch the cut-off keys again with a note to keep the lines already written and do only the rest. Researchers also share a cap
+  of 200 web searches per turn of this session; when it runs out they read pages only.
   A record whose only sources are ranking pages shared by 15 or more records is a lead, not a list row (`build._discovery_only`:
   about 2,080 "read off a ranking only"); the 284 ranking-only rows that ARE on the list (their page is shared by fewer) are
   getting an owner check (`tools/ownq.py`, `tools/owner_prompt.txt`, `ver_oNN.jsonl`), because a researcher found three of six

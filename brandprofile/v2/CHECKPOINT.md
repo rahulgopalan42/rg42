@@ -16,7 +16,22 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 04:26 UTC (newest).** USAGE LIMIT: at about 22:08 UTC on 29 Nov every researcher stopped with "You've hit
+**STATE AT 30 Nov 2026 04:36 UTC (newest).** SENT at 04:31 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+12,309 qualified (High 10, Medium 802, Watchlist 7,894, Low 3,603; Tier 1 187, Tier 2 678, Tier 3 2,624, Tier 4 4,941, Tier 5
+1,713, no tier 2,166) and 2,801 on Verification Required; list page version 12. SENT at 04:34: the coverage workbook (counts
+12,346 qualified, 2,823 to verify, register 113,542, not yet researched 84,659, sources 1,755, miss 41%). The build carries z06,
+the reviews d20 (`dec_master_11.jsonl`) and d21 (`dec_within_11.jsonl`), the owner checks o01-o04 and o08 and part of o05-o07, and
+h175, h177-h179. Next reviewer names: d22 -> dec_master_12.jsonl, d23 -> within_12 / dec_within_12.jsonl (copy d20 / d21).
+RUNNING at 04:36 (twenty): h176, o05, r46-r63. Back since the resume: w56, w58, w59, o06, o07, h174. Pending: r64-r67, g17-g24,
+clay_i13-i23 (23 keys); next free numbers h181, w60, o09. TO DO in the next cycle: (1) Shenzhen Huafuyang Supply Chain: the
+RMB 9.17bn ranking figure looks like trade volume (its revenue is about RMB 220-250M, o06): void the ranking figure with a
+`void_fin` patch after reading its ver_o06 line; (2) a second owner pass, with searches, over the rows the owner checks left
+"owner not found" (about 140 of 284) and over h174's eight rows that carry names of listed groups; (3) re-checks flagged RE-CHECK
+in the log (Xinmai Semiconductor, DeepWay, Wupo Technology, Hangzhou Youyun: Hong Kong or Beijing listings pending); (4) set aside
+at 04:31: five indicators for GIGA+ read on ri.gigamais.com.br, which refused a scripted request
+(`scratch_final/HELD_w56_gigamais.json`): the page-reader-versus-script question for the user. Check-in 05:10 UTC.
+
+**STATE AT 30 Nov 2026 04:26 UTC.** USAGE LIMIT: at about 22:08 UTC on 29 Nov every researcher stopped with "You've hit
 your weekly limit, resets 4am (UTC), out of usage credits" (the second time the run has used up the account's allowance; the
 first was 28 Nov). The worker restarted and the old agents are not addressable (ListAgents shows none), so at 04:22 on 30 Nov the
 cut-off keys were launched again, each told to keep the lines already written and do only the rest. Complete when the limit hit:
