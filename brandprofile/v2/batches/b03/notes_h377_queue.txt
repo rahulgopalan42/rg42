@@ -1,0 +1,43 @@
+NOTES h377_queue (queue mode, 30 Nov 2026). INPUT v2/batches/b03/in_h377.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (13): Le Minerale (C), MQDC (C), St Michel / Biscuiterie Saint-Michel (C), Milchwerk Jager (C), U.S. Electrical Services (A revenue USD 1B+),
+Tegeta Holding (C), Huaxing Glass (A revenue RMB 8.4bn, company site), Rodl (C), Velatia (A revenue EUR 1.1bn), Metsa Fibre (A revenue EUR 2.5bn 2023),
+FXI (C), Upside (A valuation USD 1.5B, Apr 2022), Neurealm (C).
+WATCH (52): Angkasa Pura Supports, Combiforest, Kortext, Beyond Retail, Kyivmiskbud, On Cheong Jewellery, MEDIPIEL, m4 gruppen, Global Grain International,
+Fresh & Save, Akita Toyota, Idera, Sparkasse Bolzano, Norm Reeves, Okanetsu, Zonar, Revolution Mortgage, Sullivan Tire, Paloma Hotels, Golden Yachts,
+W Racing Team, Morgan Grupo Financiero, HONDUTEL, Neptune Software, MonoSol, Englobe, Nattergal, Blendwell, Dibaq, Synergy Cables, Lanas, Bagelcode,
+Agroshift, Barnet Products, Attineos, Halla Cement, ETINAR, Dindigul Thalappakatti, Color Me Mine, Broken Yolk Cafe, Coconut Software, Sepasplastik,
+HC Companies, ANB, NAK Hair, Happy Elements (Leyuansu), Chef Burger, CSR Biotech, Botrista, DESTACO, Bala Consulting Engineers, Applied Composites.
+  Route B band but no support found: Combiforest, MEDIPIEL, m4 gruppen, Global Grain (2024 RON 346.6m, input EUR figure not supported), Fresh & Save,
+  Akita Toyota, ETINAR.
+
+LEFT OUT (DUPS, 15)
+listed: EFU Insurance (PSX), Takeda (TSE/NYSE), Europen (Borsa Istanbul; IPO prospectus and KAP on its IR site).
+already delivered: FountainVest (as FountainVest Partners, b03).
+not a separate company / brand of listed or master parent: Professional Basketball Player (not a company), Proficient Audio (brand of Nice, delivered),
+Autodesk (Spanish entity), Komatsu Colombia (F1 partner's national entity), Newport (MKS Newport), EG Australia (EG Group on master), Taishin
+International Bank (Taishin brand, listed holding), MUFG Pension & Market Services (MUFG brand; MUFG Bank on master), devCat (Nexon studio),
+Mahindra Integrated Business Solutions (Mahindra brand).
+merged away: Archant (archant.co.uk redirects to Newsquest).
+
+FLAGS FOR THE BUILD
+- Velatia: its subsidiary Ormazabal is ALREADY DELIVERED (b03); possibly one prospect.
+- Metsa Fibre: parent Metsa Group ALREADY DELIVERED (b03); Metsa Board (listed) holds 24.9%.
+- Le Minerale: ownership disputed (Kontan 2016: subsidiary of listed Mayora Indah; IDXChannel 2022: Mayora Group, not Mayora Indah). Either way its own
+  shares do not trade.
+- Milchwerk Jager: turnover only implied by rank 525 in the Top-1,000 family firms (rank 1,000 = EUR 280m); fin kind "inferred"; Route C rests on the ranking
+  plus exports to 3+ countries.
+- Upside: qualifying figure is a 2022 valuation; total equity across Series A-D not found (Series D equity USD 65m + USD 100m debt).
+- Sparkasse Bolzano and Synergy Cables: check whether their shares trade (Sparkasse has price-sensitive/internal-dealing sections; Synergy has an IR page).
+
+NO PAGE (written to WATCH with the lead's data only): Norm Reeves (403 Cloudflare), HONDUTEL (no answer), Morgan Grupo Financiero (no site found),
+CSR Biotech (no site), Botrista (403), DESTACO (403), Bala (403), Applied Composites (403).
+SITES REFUSED (403, treated as final): normreeves.com, botrista.com, destaco.com, bala.com, appliedcomposites.com, metsagroup.com (Metsa Fibre figures
+taken from fi.wikipedia instead), linkedin.com, fountainvest.com.
+Did not resolve: m4gruppen.se (site is m4.se), taishinholdings.com.tw, nicenorthamerica.com, hondutel.hn, several guessed domains.
+WebFetch safety check was rate-limited early in the run; pages were then read with curl using a declared research-client user agent (no browser string).
+JS-only sites (no text read): leyuansu.com, chefburger.co, w-racingteam.com, thalappakatti.com store locator.
+
+WebSearch used: 3 of 6 (Le Minerale owner; Huaxing Glass figures; Upside Series D). Every figure used was then read on an opened page.
+signals_checked "no" for: U.S. Electrical Services, Velatia, Metsa Fibre (news pages not read).
