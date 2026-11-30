@@ -2,7 +2,7 @@ h438_queue: queue researcher, 30 Nov 2026. INPUT in_h438.jsonl: 80 lines, all wo
 Output: MAIN 13, WATCH 43, DUPS 24 (13 + 43 + 24 = 80). All lines parse as JSON; no name appears twice.
 check.py was run on every name, with its website where one was known, without its legal suffix and under alternative or
 English names (e.g. Mauritel, Golden Penny / Flour Mills of Nigeria, Electrip, Monbake, NVA, ODDO BHF, Palladium, Brightshore).
-WebSearch: 3 of 6 used (Gastronomia Italiana brands, StarFive funding, Synokem / TA; ASG European Cars ownership). Pages read with
+WebSearch: 4 of 6 used (Gastronomia Italiana brands, StarFive funding, Synokem / TA; ASG European Cars ownership). Pages read with
 WebFetch and with curl using its default agent only (after WebFetch's domain safety check was rate-limited).
 
 MAIN (route): Flour Mills of Nigeria [lead "Golden Penny Foods"; Golden Penny is its consumer unit; delisted Jan 2025] (A revenue),
