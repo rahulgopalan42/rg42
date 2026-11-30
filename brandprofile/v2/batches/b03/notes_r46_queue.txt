@@ -1,0 +1,30 @@
+NOTES r46_queue (queue mode; input in_q46.jsonl, 80 lines). Researched 29-30 Nov 2026 (run continued after a usage-limit cut; the first 13 DUPS lines are from the earlier run and were kept unchanged).
+Every input line is covered exactly once: MAIN 22, WATCH 14, DUPS 44 (80).
+
+RESEARCHED
+MAIN (22): TEG (Ticketek Entertainment Group) [input "Ticketek"], Press Glass, Narita International Airport, Nesco Resource, Florimond Desprez, Nippon Rent-A-Car, Nevada Gold Mines, Denkavit, Omio, Topper, Turkuvaz Media Group [input "Turkuvaz"], Frinsa [input "Frinsa Del Noroeste"], Oliv Oil Group 21, Torraspapel, Nityo Infotech, NLB Services, G&J Pepsi-Cola Bottlers, Phantasialand, Powdr, Hupac, Uhlsport, Air Nostrum [input "Air Nostrum Lineas Aereas Del Mediterraneo"].
+  Route A revenue: Press Glass, Narita (H1 FY2026 JPY 140.5bn), Denkavit (2016 figure, old), Frinsa, Oliv Oil Group 21, Torraspapel, Hupac, Air Nostrum. Route A funding: Omio (rounds listed: USD 230m equity; USD 100m convertible note not counted; last round 2022). Route B: Uhlsport (EUR 76.65m 2018 + sports sponsorship; old figure). Route C: TEG, Nesco Resource, Florimond Desprez, Nippon Rent-A-Car, Nevada Gold Mines, Topper, Turkuvaz, Nityo, NLB Services, G&J Pepsi, Phantasialand, Powdr.
+  Clay revenue brackets (USD 1B-10B) were NOT used as qualifying figures for Nesco, Nevada Gold Mines, Nityo, NLB: they are marked unverified in exception_note and those companies rest on page-stated indicators.
+  Figure differences against the lead: Oliv Oil Group 21 page shows EUR 378.7m (2024) vs lead EUR 628m; Torraspapel EUR 556.1m (2024) vs lead EUR 632m; Frinsa EUR 709.9m vs EUR 626m; Air Nostrum EUR 690.1m vs EUR 622m (page figures used).
+WATCH (14): Third Space, Metrojet (Hong Kong, Kadoorie family; not the defunct Russian airline), Musafir, Ferrarelle, Fentimans, Tixr, Tonal, Fritz-Kola, Matarat Holding, Neo Capital, Trec Nutrition, Galvanina, Northern Marine Group, TXODDS.
+
+NO PAGE (written to WATCH with the lead marked unverified):
+  Tixr - tixr.com 403 / JS challenge (refused; not retried).
+  Matarat Holding - matarat.com.sa 503 four times (WebFetch and curl); en.wikipedia title does not exist.
+  Neo Capital - neogroup.com.cn does not resolve from this session (host would have to be allowed in the session's network settings); not the Indian Neo Group already delivered.
+  Tonal - site opened but no page states funding; Wikipedia title not found. Funding total unverified.
+
+LEFT OUT (DUPS 44)
+  In master / already delivered / F1 partner (earlier run and this run): Felleskjopet Agri, Avaloq Evolution, NBA, Nesma, Nesto Group, Newrest, NGE - BTP, Nidec Global Appliance, Frigol, Novolex, New York Life, NOVOMATIC Africa, International Watch Company (F1 partner), NCH Asia Pacific, Alpiq Energia Espana, Nijhuis Saur Industries France, Ouigo (SNCF), Estavayer Lait (Migros), Jumbo-Markt (Coop; not the Dutch Jumbo).
+  Listed: Titleist (Acushnet, NYSE: GOLF), Neoenergia (B3: NEOE3; IR site shows a tender-offer documents section whose outcome I could not read - re-check if delisted), ForFarmers (Euronext Amsterdam), NMDC Energy (ADX per its IR section; exchange page rate-limited), Orix Rentacar (ORIX).
+  Not a separate company (national, regional, procurement or programme entity): Tesla Spain, Mondelez Espana Commercial, NBCU Academy, NC America, Publicis One Spain, Lg Electronics Espana, Longi Solar Technology Spain, Nexteer Automotive EMEASA, Nihon Kohden America, Vacaciones Edreams, Indorama Ventures Quimica, Lactalis Compras Y Suministros, Font Vella (Danone brand), NLL Academy (part of NLB Services).
+  Not a company / not a commercial prospect: Nil, None at this time, Not Applicaple (Clay placeholders), Neda Ward (webinar sign-up page), New York Power Authority (state public authority), National Football League (sports league and rights holder - FLAG for the user: NFL is commercial; I treated a league as a rights seller, not a sponsor prospect).
+
+FLAGS
+  - NBA (earlier run): check.py answers ALREADY DELIVERED as Los Angeles Lakers - looks like an alias/domain error in check.py.
+  - Parent already known: Turkuvaz Media (parent Kalyon Holding delivered b03); Northern Marine Group (parent Stena AB on master) - kept and marked. G&J Pepsi bottles PepsiCo brands (PepsiCo is a current F1 partner): category blocked, kept with category_conflict "established".
+  - Uhlsport: Wikipedia says listed New Wave Group acquired it in 2026; kept as a subsidiary that trades under its own brand; confirm on a primary page.
+  - Neoenergia and NMDC Energy listing should be confirmed on exchange pages (both rate-limited or unreadable here).
+
+SITES REFUSED (access rule; not retried, other sources used): tixr.com (403/JS challenge), omio.com (403 Cloudflare challenge; used Wikipedia), pressglass.com/news (403; no further pressglass.com pages read after it), forfarmersgroup.eu (403), jumbo.ch (403), coop.ch (403), migros.ch (403). Unavailable (503/DNS): matarat.com.sa, nevadagoldmines.com, elsa.ch, txodds.com, neogroup.com.cn, turkuvazmedya.com.tr. adx.ae: WebFetch safety check rate-limited.
+Scripts used: curl with the declared agent "automated-research-client/1.0" and WebFetch only. No browser user agent, no feeds, no caches. WebSearch: 0 used.

@@ -1,0 +1,28 @@
+r59_queue NOTES (30 Nov 2026). INPUT in_q59.jsonl: 80 lines, all handled (MAIN 24, WATCH 14, DUPS 42).
+
+RESEARCHED - MAIN (24): Coren (input "Gallega De Alimentacion" is Coren's distribution company; EUR 1.5bn 2025), Famadesa, Alimentacion Peninsular (Alipensa),
+Acotral (Ontime group), Grupo Soledad (Neumaticos Soledad), Escribano Mechanical & Engineering, Seidor, Carniques de Juia, Grupo Profand, Novaltia,
+AEW Energie, KIBAG, TopPharm, Rhatische Bahn, Eldora, Cordis (route A transaction value USD 1bn 2021), Cybage (C), Cherokee Nation Entertainment
+(input "Cherokee Casino"; revenue USD 1.02bn is 2017, old), Cache Creek Casino Resort (C), Cafam, CCN Holding (C), Channelplay (C), Crystal S.A.S. (C), DAC Group (C).
+WATCH (14): Biodiesel Bilbao, Grupo Industrial CL, BWI Group, Charlotte Tilbury (Puig subsidiary; brand revenue not on an open page), COFICAB, Chief
+(funding not on any open page), Coral Hipermercados, Combined Fabrics, Colour Republic, Creatives On Call, CxOforum, and three with no page (below).
+
+LEFT OUT (DUPS 42): master/delivered repeats 12 (Burger King x2, IDOM, Carestream Health, Quilmes, Citrosuco, Coco Bambu, Cresol, CCBA, T-Systems, C&A, Cision);
+national entities / holdings / divisions of multinationals 15 (Canon Medical USA, Citi India, Amazon Spain, Cummins Chile, Daikin India, Daimler Truck Asia,
+Com2uS USA, Viatris Spain, Nippon Sanso Euro-Holding, AXA Mediterranean Holding, Fluidra Global Distribution, Nedgia Catalunya, Northgate Espana, Wicor Holding (Weidmann), Viewnext (IBM));
+holding vehicles 2 (Norfin Holder, Santusa Holding); listed 3 (Centauro = Grupo SBF B3; Cobasi = Grupo Petz Cobasi B3 AUAU3; Colombina = check.py LISTED?, confirm);
+merged/closed 4 (Mifroma into Elsa 2023; Chassis Brakes into Hitachi 2019; Collabera Digital now Ascendion, IN MASTER; CMD closed);
+not a commercial prospect 6 (Contoso fictitious, Buswe Institute, Centro de Desarrollo de Talento, Chandigarh University HR, D. Y. Patil Group, Dale Carnegie Tocantins franchise).
+
+NO PAGE (written to WATCH with lead figure marked unverified): Consultorio S/A (consultorio-sa.com.br does not resolve in this session's network),
+DaBank Opportunity Worldwide (empty page), Frimar Panaderos (elEconomista page 410; frimar.es and frimarpanaderos.com 503).
+
+REFUSED SITES (403, treated as final; other public sources used): profand.com, eme-es.com, seidor.com, puig.com. Not reached: cjuia.com content protected;
+biodieselbilbao.com 522; elEconomista returned 429 at the end (stopped using it). No user-agent changes, no feeds or caches.
+
+DISCREPANCIES / OPEN: input row for Gallega gave EUR 373m (older year), page shows EUR 422.1m 2024. Carniques de Juia input EUR 371m vs page EUR 320.2m 2024.
+Swiss rows rest on Handelszeitung/D&B Top 500 2022 (de.wikipedia list), newer figures added where found (AEW CHF 833m 2025, RhB CHF 436m 2022).
+RhB has an ISIN and freely transferable registered shares: check for OTC trading (user's open OTC question). EM&E: possible 2026 sale after the family sold its Indra stake: confirm owner.
+Cherokee Nation Businesses is already on the discovery register: one prospect with the Cherokee Nation Entertainment record. Acotral's parent Ontime is on the discovery register too.
+Cafam is a caja de compensacion familiar (payroll-funded social entity): user may not count it as commercial.
+Many Clay brackets (USD 500M-1B) were not credible for the business (Channelplay, DAC, Creatives On Call, CxOforum, Chief): marked unverified, never used as a qualifying figure.
