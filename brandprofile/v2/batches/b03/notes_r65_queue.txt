@@ -1,0 +1,21 @@
+r65_queue - queue researcher, INPUT in_q65.jsonl (80 lines), 30 Nov 2026. WebFetch only (WebSearch limit 0). No git run.
+
+RESEARCHED
+MAIN (14): Zeeman (A revenue EUR 806m FY2025), Saber Interactive (A revenue USD 161.2m, 2022 - older than 3 yrs; Russian/Belarus studios flagged in compliance),
+ VanDrie Groep (C), QSRP (C), Rebel Foods (C), Ranhill SAJ (C, parent Ranhill Utilities listing not confirmed), Saudi German Health (C; listing of the hospital entity vs Middle East Healthcare Co to verify),
+ Solmax (C; Oct 2026 refinancing), Technische Unie (C; parent Sonepar is on the master - kept and marked), Tenova (C; parent Techint delivered b02 - kept and marked; parent from a Wikipedia redirect),
+ QuintoAndar (C; no funding/valuation figure found), Sapio Group (C), Roldao Atacadista (C), Reliance Brands Limited (C; 2021 store data).
+WATCH (27): Hoogvliet, Vreugdenhil, Remia, Respect Energy (Forbes valuation USD 401m, below floor), Spacelift (Forbes valuation USD 452m; only the 2025 USD 51m round seen), Rowad Modern Engineering,
+ Star (engagestar.com - NOT STAR Group delivered b03), Tarte Cosmetics, TBC (tbc.us - NOT TBC Corporation delivered b03), SuperHi, RELYNX INSIGHTS, Resource Innovations, Southco, plus 'no page' list below.
+LEFT OUT (39 DUPS): in master/delivered 15 (Hoogwegt, VDL, Radiometer, Sofidel, Vebego, Scalpers, SKIMS, Space NK, Sprinter, TCS = TCS Courier, SEBN-MA, Royal Prestige = Hy Cite, SOCAR Turkiye, Sonepar Canada, Stefanini NA);
+ F1 partner brand 4 (Santander Argentina, Santander Mexico, PwC Brasil, Seminole Hard Rock Hollywood); listed 4 (Sarimelati Kencana Tbk, Sudarshan Chemical, Shadowfax, QNB Egypt);
+ not a separate company 13 (Sysmex America, RNTBCI, SocGen GSC, Sony Pictures VR, SHEIN U.S., Saga Falabella, Ripley Peru, Lamb Weston Meijer, Raffles (Accor brand), Sarovar (Louvre Hotels brand), Sobha Constructions (Sobha Realty arm), PW IOI (PhysicsWallah), SonataCX (Sonata Software division));
+ closed 1 (Sonder, Chapter 7 Nov 2025); Russian 1 (Synergy University India branch); not a commercial prospect 1 (Terminal: LinkedIn meme page).
+ Note: the DUPS reasons for Saga Falabella, Ripley Peru, Sysmex America, RNTBCI, SocGen GSC, Sony Pictures VR, SHEIN U.S., Santander x2, PwC Brasil, SOCAR Turkiye rest on check.py and the entity's name/role; no page was opened for them.
+
+NO PAGE (written to WATCH with the lead marked unverified): PALI Group (503), Vroegop Ruhe (503), Ransa (ransa.biz/ransa.net 503, wiki 404), Safexpress (site renders navigation only),
+ Selina (redirect only; listing/administration status must be checked), Senseisan (host does not resolve), SG Leadership NextGen, Sharda Group (shardacorp.in does not resolve; sharda.ac.in 403),
+ Simon International (403), Research Minds (no site), SMP (may be NYSE-listed Standard Motor Products), Spark Education Group (title only), SPORT 24 (403), Surya (403).
+REFUSED SITES (403, not worked around): zeeman.com, respect.energy, southco.com, surya.com, sport24.dk, sharda.ac.in, simon-intl.com, qnb.com.eg, qnb.com. Hosts not resolving: shardacorp.in, www.senseisan.com.
+ Many Wikipedia pages returned 404 (rate limiting suspected), and several company sites returned 503 repeatedly.
+OPEN: master has an unspecified entry 'rebel' - confirm it is not Rebel Foods. Clay brackets of USD 500M-1B were implausible for at least 10 of these leads (one-person and agency pages).
