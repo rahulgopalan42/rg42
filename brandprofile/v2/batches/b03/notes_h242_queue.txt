@@ -1,0 +1,39 @@
+h242_queue (queue mode), 30 Nov 2026. INPUT in_h242.jsonl: 79 lines, all handled.
+
+RESULT: MAIN 23, WATCH 39, DUPS 17.
+MAIN Route A (4): Carrot Fertility (equity USD 115M, press total; last round Aug 2021), Accru Partners (revenue EUR 220M, Axcel page),
+  Ripplr (FY26 revenue INR 1,820 cr), Explorium (equity over USD 127M, company page; last round May 2021), New Forests (AUM A$10.6bn; part of Mitsui & Co and Nomura, both listed).
+MAIN Route B (6): Jaja Finance (GBP 75.2M Beauhurst total - UNVERIFIED database figure), INDUAUTO SA (USD 119.6M, profitable, Supercias), Galaxy Corporation
+  (valuation "above KRW 1 trillion" estimate + H1 2025 profit headline), Princess-gruppen (NOK 1,055M, profitable; data.brreg.no source), Wolf & Company PC (USD 105.3M + fastest organic growth),
+  CIA CANOINHAS (BRL 744M, net margin 12.5%; Exame figures from the lead, not reopened).
+MAIN Route C (13): Great Expressions, Animal Health International (parent Patterson Companies IN MASTER, kept and marked), GAT Assurances, Emway Group (Investcorp IN MASTER),
+  Barony Hotels & Resorts, Linyu Fried Chicken Leg, Aqua-Tots, 3TI PROGETTI, BRQ Digital Solutions (Clay bracket unverified), NORRES (EUR 99M from the lead, unverified),
+  Blachère Illumination, Bounteous (input "Accolite": Accolite merged into Bounteous Feb 2024 and trades as Bounteous; Clay bracket unverified).
+
+LEFT OUT (DUPS 17): Vega Security (vega.io matches 'Vega' on the master), Illovo Sugar (delivered b03 as Illovo Sugar Africa), Alte Leipziger Trust (ALH Gruppe delivered b03),
+  Reliance Digital (Reliance Retail delivered b01). Listed: Attica Bank (now CrediaBank, Athex), Antam (IDX/ASX), Astro Malaysia (Bursa 6399).
+  Not a separate company: Acea Bioscience (Agilent), Adscape Media (Google 2007), Arista France (Sony Music label), BYD Brasil, FedEx Colombia, Xiaomi Colombia, Rubix Iberia.
+  Merged away: First Bank Romania (into Intesa Sanpaolo Bank Romania, 31 Oct 2025). Not a commercial prospect: BCRED Emerald JV (credit-fund holding vehicle), Bane Nor Eiendom (state railway property arm).
+
+CAUTIONS / FIGURES THAT MAY NOT COUNT:
+- Unverified (database rows): Jaja (Beauhurst), BRQ and Bounteous (Clay brackets; both rest on page-stated indicators), NORRES (Weltmarktfuehrerindex figure not visible on page opened), Regard (Failory, WATCH).
+- Galaxy Corporation: valuation is an Innoforest report's wording; H1 2025 revenue/profit from a headline quoted there; own site galaxycorp.co.kr did not resolve.
+- INDUAUTO: Supercias files it under sector "MERCADO DE VALORES" (securities-market issuer): check whether its shares trade. BRQ files ITR quarterly with CVM (debentures): listing status to confirm.
+- GAT Assurances: listing on the Tunis exchange not confirmed on a page.
+- Uti Construction (WATCH): lead said EUR 124.6m for 2024; the filed accounts show RON 285.6M for 2024 (about USD 63M) and RON 548.4M for 2023. Lead figure wrong.
+- Princess-gruppen figure is from data.brreg.no (kept pending the user's decision on that source).
+- Aqua-Tots franchise rank and CIA Canoinhas profit were taken from the lead's sources without reopening them (marked in records).
+- Explorium will discontinue its AgentSource product on 2 Dec 2026 (recorded under distress).
+
+SITES REFUSED OR NOT OPENING (no workaround used): fiercehealthcare.com (403), agrofy.com.ar (403), barrettsteel.com (403), banenor.no (403), rubix.com (403), antam.com (403),
+  mycignal.ph (403), mb.com.ph (403); 503: alephya.com, baronyhotels.com, firstbank.ro, accolite.com, nftport.xyz; 429: unquote.com; WebFetch safety check rate-limited once: norres.com (second try worked).
+  Did not resolve: induauto.com.ec, galaxycorp.co.kr, withregard.com, actiontermite.com, assureweb.co.uk, atticabank.gr, saigols.com, westbourneconstructions.com.au.
+  Parked domain: libertyautos.com. Wrong company: westbourne.com.au (Westbourne Consulting). princess.no redirects to an unrelated finance page.
+
+NO PAGE (WATCH with the lead's data only): AlephYa Education, Agrofy, Regard, Aachener Maschinenbau, Assureweb (only SEC Exhibit 21), Action Termite Control, NFTPort,
+  Liberty Automobiles, Saigol Group, Barrett Steel (only Grant Thornton rank 11), Big Tree Outdoor.
+
+LEADS NOT RESEARCHED: Rubix (group, Advent International; NEW on check.py; site refused) - the prospect behind Rubix Iberia; Patterson Animal Health (NEW) is the wider unit behind Animal Health International.
+
+WebSearch used: 3 of 6 (Carrot funding total; Explorium total; Cignal ownership/subscribers) + 1 (Bounteous/Accolite merger) = 4 of 6.
+Check.py run on every name with and without website, without suffixes and English forms; parents checked (Patterson IN MASTER, Investcorp IN MASTER, Sony Music delivered).
