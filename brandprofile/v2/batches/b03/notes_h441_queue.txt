@@ -1,0 +1,26 @@
+h441_queue (queue mode), 30 Nov 2026. Input: in_h441.jsonl, 80 lines, all handled.
+MAIN 13 | WATCH 48 (27 of them 'no page') | DUPS 19. WebSearch used: 6 of 6.
+
+MAIN (route, qualifying evidence):
+- Macpac (A): FY26 sales AUD 239.5m (Ragtrader, from Super Retail Group results); 103 stores; subsidiary of listed Super Retail Group.
+- Harbor Group International (A): about USD 21bn AUM (company page, 6/30/2026).
+- Voltas Beko / Voltbek Home Appliances (A): FY26 revenue INR 2,509.87 crore; loss INR 273.92 crore; JV of listed Voltas and Arcelik; brand carries both parents' names.
+- DISQO (B): USD 85m Series B, Aug 2021 (company newsroom); total to date not read on a page (third-party totals of about USD 98.5m seen only in a search summary). Last round 2021.
+- Myosotis Farm (B): 2023 turnover RON 383.8m (about EUR 87m), profitable, fast growth; figure from a directory of filed accounts (topfirme).
+- Galway Holdings (C): USD 7bn+ premiums managed, 100+ offices; Harvest Partners majority. NOTE: EPIC Insurance Brokers & Consultants (ALREADY DELIVERED b02) was part of the 2020 Galway combination; current link not stated: check overlap.
+- NASM (C): 1.9m professionals, 100+ countries; part of Ascend Learning (ALREADY DELIVERED b02): subsidiary kept and marked. Revenue only a Clay bracket.
+- Fredon (C): 1,700+ staff, AUD 240m and AUD 134m contracts (Oct-Nov 2026), offices in all mainland states + NZ. ATO figure from the lead not reopened (data.gov.au 403).
+- GCP Hospitality (C): 60+ hotels/serviced apartments in 8 countries; Gaw Capital platform (Gaw Capital Partners is on the master, Clay Leads tab): kept and marked.
+- BayMark Health Services (C): tens of thousands of patients daily, ~34 US states + 3 Canadian provinces; owner not confirmed; fit rated low on purpose.
+- Buslines Group (C): 650 staff, 420 buses, NSW only; narrow.
+- NACEX (C): 300+ franchises, 3,000+ vehicles, 4 countries; listed Logista subsidiary with own brand; revenue only a Clay bracket.
+- Tion Renewables (C): 883 MW / 92 assets in 7 countries; EQT ownership not confirmed on a page.
+
+Left out (DUPS): listed - Jubilee Insurance (PSX JLICL/JGICL), Savimex (HOSE SAV), Village Vanguard (TSE 2769), MKS Instruments (NASDAQ MKSI), Security Bank (PSE SECB); not separate - Delhaize Group (Ahold Delhaize), Hess (Chevron), Teledyne FLIR (Teledyne, parent-branded), greet hotels (Accor brand), Aramark Chile, Stellantis Maroc, EPAM Colombia, Honor Colombia, Dasseti (acquired by Nasdaq), Viria (viria.fi redirects to listed Loihde); already delivered - Carthago, Merieux NutriSciences NA, Kaefer Spain; not a commercial prospect - European Capital UK SME Debt (fund vehicle).
+
+WATCH notable: Movistar Mexico (sale by Telefonica to Melisa Acquisition, USD 450m, approved Oct 2026, not closed; 20m+ users: re-check after closing), Ooedo Onsen / GENSEN HOLDINGS (75 facilities, one indicator only), Cerveceria Chile (576 staff, top SII sales band; Quilmes 88.72%: national arm of a brewer, beer conflict with Heineken), Leeds Equity Partners (USD 1.9bn fund, AUM not shown), Vessel Hotels (35 hotels), BontexGeo (6 sites/6 countries), Star Cargo (280 staff, family), Umo Capital (lead EUR 109m, business not identified), Nuevosur (OTPP > CAD 250m holding), Copytrend, CLS / Contract Land Staff, Autofleet, Gorilla, Agtonomy, Divibank, Accio, Grimfrost, Exklusiv Wohnbau, SugaRich, Karachi Bakery.
+
+'no page' (WATCH with the lead only): Ukraine International Airlines, Ediciones El Pais, Pludis, Field International Group, Jinjiang Junli Technology, Jinjiang Juntaishiyou Chemical, Bairuishuju, TDK-Lambda (likely parent-branded TDK unit), Sincere Watch, Arex, Haosi Biotech, Canly, Compagnie Financiere Africaine CI (likely Cofina national entity), MH (MBK), Topkapi Makine (Yildiz Holding is IN MASTER), Berardi Bullonerie, Leopard Capital (domain now an unrelated gambling page), DeliBarn Belgium, Ukrainian Automobile Corporation, Jugantor, First Technical Recruitment, 98.4 Capital FM, Kim An, Asia MotorWorks, Movitel (Viettel IN MASTER), Hi Tec Oil, Noble Automotive (site returned no content), The Forge Companies (identity not established).
+
+Refused sites (final, not worked around): securitybank.com 403, investor.mks.com 403, village-v.co.jp/company/ir 403, trendstop.levif.be 403, tdk-lambda.com 403, tdk.com 403, sincerewatch.com 403, stellantis.com 403, data.gov.au 403, jugantor.com 403, capitalfm.africa 403; WebFetch could not fetch prisa.com and elpais.com. Safety-check rate limits (not retried in a loop): autofleet.io (later opened), qimingvc.com, canly.co.jp, flyuia.com, sincere.com.hk. Other failures: flyuia.com 522, unquote.com 429, amw.in and field-group.com 445, several guessed domains did not resolve.
+No search-engine result pages were fetched; searching was by WebSearch only. Figures read only in WebSearch summaries were not used as record figures (Macpac, Harbor Group, Galway, Voltbek, DISQO and Movistar figures were each read on the page cited).
