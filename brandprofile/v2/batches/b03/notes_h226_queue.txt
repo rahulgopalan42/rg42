@@ -1,0 +1,47 @@
+h226_queue - queue researcher, 30 Nov 2026. INPUT in_h226.jsonl: 80 lines, all handled.
+check.py run on every name with website and without, plus legal-suffix-free and alternative forms (JNC/Chisso, Stepstone, Christie's Real Estate, Banco de la Nacion, Bird Group, Etihad Airways, NEC Personal Computers, Akbank, Coupang, Metro AG, DealHub, Access Corporation, etc.).
+
+RESEARCHED
+MAIN (11): JNC Corporation (A revenue JPY 137bn), Blue Cross Blue Shield of Arizona (C), BioMed Realty (C), Asceneuron (A funding USD 100M Series C),
+  Monarch Money (B: USD 75M Series B + USD 850M valuation), Antag Therapeutics (B: EUR 80M Series A), TWO MEN AND A TRUCK (C),
+  Lexington Insurance (A: USD 2.4bn surplus lines premiums, 2018, old), Acqua & Sapone (C: 700+ stores, network sales > EUR 1bn),
+  Banco de la Nacion Peru (A: state bank, PEN 1.3bn 2025 profit), Brantas Abipraya (B: IDR 2.4tn revenue 2020, state-owned).
+WATCH (53): HostDime, Bates Smart, Alternative Bank Switzerland, StepStone, Ancorotti Cosmetics, AJ SIM, Khoury Shopping Centre, Bob Moore Auto Group,
+  Coding Giants, ColibrITD, Crux, Echelon Fitness, DartPoints, Aequator, Bailey & Wood, Torqeedo, Auron Therapeutics (USD 60.75M + undisclosed Series B),
+  Beautystat, Data Driven Holdings, Bowman Power, Adam Auto, Bouffalo Lab, aba Inc, CoreEL Technologies, CHO Company, Hattat, Arcotel, Bird Group,
+  Distillerie Bonollo, Conspit, The American Bottling Company, Estrella Blanca, Brig, Basic Electronics, OC Navigator, Carmel Olefins,
+  Metro Cash and Carry India, AYUMI Pharmaceutical, Access CIG, Accumin, 3R, Alloy Entertainment, Ak Yatirim, Lenovo NEC Holdings, Televic, Acteon,
+  Anveshan, EFC Tanzania, AIM Manager, Importador Ferretero Trujillo, Whiteshield, Poliya, Ampath.
+
+LEFT OUT (DUPS 16)
+  On master / F1: DealHub.io (IN MASTER as DealHub), Christie's International Real Estate (Christie's brand on master; licensee owned by Compass),
+    Agip (Eni brand, F1 partner Alpine), Etihad Aviation Group (Etihad Airways F1 partner).
+  Listed: Analog Devices (Nasdaq ADI), Cracker Barrel (Nasdaq CBRL), Butterfly Gandhimathi (BSE; Crompton 75%).
+  Not a separate company: Jinan Steel (part of state Shandong Iron & Steel), Coupang Eats (Coupang service), Albereta (single hotel of Terra Moretti),
+    Chaparral Boats (brand of MasterCraft, Nasdaq MCFT), WPP Media (division of listed WPP).
+  Closed/merged: Britishvolt (liquidation Nov 2024), Acceptto (site redirects to SecureAuth).
+  Not a commercial prospect: Lower Colorado River Authority, Multi-State Lottery Association.
+
+NO PAGE (written to WATCH with lead data marked unverified)
+  AJ SIM (ajsim.co.th did not resolve), Khoury Shopping Centre (ksc.com.lb did not resolve), Arcotel (403), Distillerie Bonollo (empty), The American Bottling
+  Company (Wikipedia 404), Estrella Blanca (503), Basic Electronics (parked domain), OC Navigator (article 404), Carmel Olefins (403; orl.co.il did not resolve),
+  Metro Cash and Carry India (503/404), Access CIG (503, then rate-limited), Acteon (empty; ardian.com 403), Importador Ferretero Trujillo (Supercias 503),
+  Ampath (429), StepStone (thestepstonegroup.com and axelspringer.com refused by fetch tool; only legal entity confirmed).
+
+SITES REFUSED (403 / refusal; not worked around): bn.com.pe, arcotel.com, carmel-olefins.co.il, televic.com, acquaesapone.it, twomenandatruck.com,
+  ardian.com, lenovo.com, thestepstonegroup.com and axelspringer.com (fetch tool refused), brantas-abipraya.co.id (HTTP 468).
+  Several domains hit the fetch tool's safety-check rate limit (hig.com, ardian.com, hattat.com.tr, sec.gov, accesscig.com, whiteshield.ai); one later retry each.
+  Hosts that did not resolve in this session: www.ajsim.co.th, www.ksc.com.lb, www.orl.co.il, www.ferreteriatrujillo.com, www.ayumi-pharma-hd.com, www.3r.ch.
+  Wikipedia (en) returned 404 for most article URLs (rate limiting); id.wikipedia worked for Brantas.
+
+WebSearch used: 6 of 6 (StepStone - returned the unrelated US-listed StepStone Group only; Antag; Monarch; Acteon - database estimates only, not used;
+  Banco de la Nacion; Lexington). Every figure used was confirmed on a fetched page.
+
+Notes and judgement calls
+- Lenovo NEC Holdings kept in WATCH, not DUPS: controlled by Lenovo (F1 partner, same PC category) - category_conflict "established".
+- Christie's International Real Estate put in DUPS because it trades under the Christie's brand that is on the master; it is a separate company owned by
+  Compass (NYSE), so the user may prefer it reinstated.
+- PEN and IDR are not in the brief's rate table: used 0.27 USD/PEN and 0.0000615 USD/IDR (stated in exception_note).
+- Lexington premium figure is 2018; BioMed Realty news dates come from image upload months (signals marked inferred).
+- Bowman Power: input sector "Alcoholic Drinks" was wrong; set to Industrial Machinery. Antag: input "Healthcare Services" set to Pharma & Biotech.
+- Failory total (Antag) and ZoomInfo row (Carmel Olefins) not counted as figures.
