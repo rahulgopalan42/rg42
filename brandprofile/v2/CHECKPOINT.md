@@ -16,7 +16,20 @@ list page from it. Since 15:40 UTC the lead file is also sorted Tier 1 to Tier 5
 `tools/to_xls.py`, `tools/cmp_xls.py`, `tools/list_page.py` and publish.
 
 ## FOURTH INSTRUCTION RUN, started 29 Nov 2026 16:18 UTC (read this first)
-**STATE AT 30 Nov 2026 05:12 UTC (newest).** Nothing sent since 04:59. G files complete (g17-g24: 640 lines, MAIN 176, WATCH 170,
+**STATE AT 30 Nov 2026 05:24 UTC (newest).** SENT at 05:19 UTC, one .xls card: `reports/F1-New-Brands-Research-Only.xlsx` with
+13,338 qualified (High 10, Medium 826, Watchlist 8,483, Low 4,019; Tier 1 191, Tier 2 688, Tier 3 2,739, Tier 4 5,313, Tier 5
+1,940, no tier 2,467) and 3,540 on Verification Required; list page version 14. SENT at 05:22: the coverage workbook (counts
+13,394 qualified, 3,615 to verify, register 113,620, not yet researched 82,592, sources 1,756, miss 41%). The build carries the
+reviews d24 (`dec_master_13.jsonl`) and d25 (`dec_within_13.jsonl`), the g files and h181-h191. Next reviewer names: d26 ->
+dec_master_14.jsonl, d27 -> within_14 / dec_within_14.jsonl (copy d24 / d25). HELD since 05:14: Banque Cantonale de Fribourg
+(the master's bare 'BCF': USER). Re-marked unverified at 05:16: three h191 figures read only in search snippets (Liberty General
+Insurance, Fennia, Grupo Aco Cearense): queue them with the next verification file (w60) so someone opens the pages. RUNNING at
+05:24 (twenty): h193-h212. Pending: h213-h216, clay_i13-i23 (15 keys); next free numbers h217, w60, o09, p05. Check-in 06:01.
+Open with the user: the 05:05 open-data question (data.brreg.no), embedded page data, the quarantined files, over-the-counter
+companies, sports leagues, pension plans, non-profit hospitals (Texas Children's is on the list, Children's Mercy was left out),
+parents of listed companies, the master's 'BCF', and whether to slow the run (it uses a weekly allowance in about six hours).
+
+**STATE AT 30 Nov 2026 05:12 UTC.** Nothing sent since 04:59. G files complete (g17-g24: 640 lines, MAIN 176, WATCH 170,
 DUPS 294). Names with a sourced lead (`qh.py --tier1`) give about 30% MAIN (h182-h185, h188: 121 of 400). RUNNING at 05:12
 (twenty): h181, h186, h187, h189-h205. Pending: h206-h216 (queued 05:08 with `qh.py 205 12 --tier1`), then clay_i13-i23 (22
 keys); next free numbers h217, w60, o09, p05; 64,538 names with a sourced lead still unqueued. Research files finished since the
