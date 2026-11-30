@@ -1,0 +1,18 @@
+r56_queue NOTES (30 Nov 2026). INPUT in_q56.jsonl, 80 lines, all handled.
+Researched: MAIN 13 (Route A 10, Route C 3), WATCH 20. Left out (DUPS 47): already delivered or on the master 10
+(OK Mobility, Clece, Wadi Degla, Wealthsimple, Winsupply, Yapi Merkezi, WALTER GROUP = LKW Walter b01, WSA = WS Audiology, MotoGP = Dorna,
+Sportium); F1 partner entities 2 (AbbVie Spain, Deloitte Advisory); national/regional entities or divisions of multinationals 20 (4 x Volkswagen,
+Walmart Chile, Henkel, Cemex, DHL Supply Chain, BMS, Amgen, Schweppes, Havas Media, Webasto Americas, B. Braun, T-Systems Schweiz, Wurth Italia,
+Warner Bros Interactive, WeTest/Tencent, Wesfarmers Health, World of Tanks/Wargaming); listed or part of a listed group 7 (TSK on BME, Grenergy EPC,
+Acciona Energia (master), Asturiana de Zinc/Glencore, Bachem, YPF, XP Inc); not a commercial prospect or not a company 7 (Kantonsspital Baden,
+Australian Sports Commission careers page, Vivo Dutch, WetGenes, three work-from-home job pages); vonRoll hydro France (national entity).
+Kept and marked (parent on master or delivered, per CLAUDE.md): Zahran FM (Zahran Holding on master), YKK AP (YKK Group on master),
+VIX Logistica (Grupo Aguia Branca delivered b03). Zurich Santander: JV co-owned by F1 partner Santander, marked established conflict.
+No page (WATCH, figure marked unverified): W. R. Grace (TLS failure), Wasla/iSON Xperiences, Xceed, Wind to Market, Campa Iberia (sites unreachable),
+WGNSTAR (403, refused, not retried), Euro Depot Espana (bricodepot.es 403, refused), Ablasa Participaciones, Wordold, World Mode, YAMA GROUP (406), Vitae.
+Sites refused or unreachable: ranking-empresas.eleconomista.es answered 429 and WebFetch's domain check was rate-limited, so Spanish revenue figures are the
+lead's (filed accounts ranking) and were not re-read; investors.xpinc.com 403; www.glencore.es not resolvable in this session (needs allowing); grace.com,
+isonxperiences.com, xceedcc.com, weoneservices.com, asitur.com fail TLS through the proxy (asitur.es and weone.com used instead).
+Signals: news pages read for VIX, ASSTRA, Western International, We One, Xebia, Viyellatex; not found / 404 for Zahran FM, Zurich Santander, others (signals_checked no).
+Leads for a later run: vonRoll hydro (Swiss group, has a sponsoring page); Geepas and Nesto (Western International brands) - check on the master; Sorigue
+group as the prospect behind Acsa; Priceline Pharmacy (Wesfarmers). Wikipedia not used. WebSearch: 0 used.

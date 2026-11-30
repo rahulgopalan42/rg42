@@ -1,0 +1,63 @@
+NOTES h176_queue (queue mode), input v2/batches/b03/in_h176.jsonl, 80 lines. Written 30 Nov 2026.
+The work was done in two runs. The first run (29 Nov) was cut off by a usage limit after 50 input lines: 32 MAIN, 11 WATCH, 7 DUPS.
+Its lines were kept exactly as written. The second run (30 Nov) researched the other 30 lines and appended 14 MAIN, 14 WATCH, 2 DUPS.
+Every input line is now covered: 46 MAIN + 25 WATCH + 9 DUPS = 80. Every line parses as JSON and no name appears twice in the three files.
+Name mapping for input lines written under another name: "RECIPE PLUS" became "Recipe Plus"; "Jang Group (Geo Super)" became
+"Jang Group (Geo TV Network)"; "ALA | ala.com.ar" became "ALA" in DUPS; "Baldo Argentina" became "Baldo"; "Honor Invest" is in DUPS
+and is the same prospect as Kreiss.
+
+RESEARCHED: MAIN 46 (Route A 30, Route C 16), WATCH 25
+First run (input from y15 US private revenue lists, k21 Baltic and Estonian tax-board and registry data, De Makers Top 100):
+ MAIN: American Senior Communities (C); Van Halteren Group, Visscher-Caravelle Group, BOSAL, Auto 100, Latvijas Finieris, MikroTik,
+  Tet, LMT, Dobeles dzirnavnieks, VIADA Baltija, TOLMETS, Kreiss, SENTOR FARM APTIEKAS, Sun Finance Group, Sandmani Grupi, Og Elektra,
+  Viru Keemia Grupp, Marabu Airlines, Flynn Group, Roofing Corp of America, Infinity Home Services (A); ten federal IT contractors on
+  contract-obligation data (C): Minburn, Loyal Source, Thundercat, V3Gate, Four Points, Chenega, Astrion, Scientific Research Corp.,
+  Odyssey Systems, LMI.
+ WATCH: Auto-Bon Baltic; six skilled-nursing operators whose only figure is a database ranking (Rockport, Medical Facilities of America,
+  Portopiccolo, Creative Solutions In Healthcare, Hill Valley, Prestige); Adoration Home Health (figure equals listed parent
+  BrightSpring's); Western Partitions; New Tech Solutions; Countertrade Products.
+Second run (input mostly from y07c_sponsors_federations, plus k21b Portugal and the Latvian registry):
+ MAIN Route A: Sara Assicurazioni (EUR 935.4M premiums 2025, profit EUR 89.7M, 80% owned by ACI); Tokyu Livable (JPY 257.9bn operating
+  revenue FY to Mar 2026, subsidiary of listed Tokyu Fudosan HD); CIN (EUR ~400M, Forbes PT); Colep Consumer Products (EUR 335M,
+  Forbes PT; parent Grupo RAR already delivered in b02, kept and marked); Oxbo (EUR 320.6M, De Makers; owner unverified); Recipe Plus
+  (EUR 305.8M 2025, registry; loss of EUR 2.8M in 2025); Atrápalo (EUR 220M 2024 turnover, trade press; bought by Ávoris/Barceló in
+  Jul 2026: Barceló Group is on the master, kept and marked); Valsir (EUR 209.8M from an aggregator, so unverified; parent Silmar Group
+  EUR 1,466.7M verified); Zanella (top-tier AFA national-team sponsor only; no financials: weak).
+ MAIN Route C: Komoot (45-50M users, La Vuelta sponsor; Bending Spoons since Mar 2025); Apsonic (3 plants, 17 African markets, AFCON
+  2025/27 sponsor); Baldo (500+ staff, AFA regional sponsor); AviaGames (60M downloads, USD 60M funding, AFA regional sponsor; litigation
+  to verify); The Globe and Mail (6M weekly readers, 246k digital subscriptions in 2023).
+ WATCH: Jang Group (Geo TV), picture alliance (parent dpa is the prospect with scale: EUR 161.5M, check.py NEW), Pillitteri, Mt Buller,
+  Schneck, Absolut Sport, Alklima, AlphaTauri (Red Bull group link: established conflict), Ambilamp, Audit Partner Austria, Athletes
+  Eyewear, All4Cycling, ANP, 3B Meteo. Most of the federation-sponsor leads are small companies whose only evidence is an Olympic or
+  federation supplier slot. That is not evidence of scale.
+
+LEFT OUT (DUPS 9)
+ listed: Virsi-A (Nasdaq Riga), Everforth/ECS (NYSE).
+ on the master: WithumSmith+Brown (as Withum), Armanino Advisory (as Armanino).
+ not a separate company: Honor Invest (holding vehicle of Kreiss), Pirmas (Lithuanian-owned unit), Levy UK (Compass Group's Levy brand;
+  Levy Restaurants already delivered in b03), ALA (Unilever brand).
+ not a commercial prospect: Rīgas Austrumu klīniskā universitātes slimnīca (state hospital).
+
+NO PAGE: written to WATCH or MAIN with the lead's figure and marked unverified
+ Sites that did not resolve or answered 503 through this session's network (curl got 000): levyuk.co.uk, tokyu-livable.co.jp, cin.com,
+ valsir.it, schneck.com.uy, absolutsport.com, apsonic.com, recipeplus.lv; earlier, autobon.ee and westernpartitions.com.
+ I did not work around any of them; I used other public sources instead (Forbes PT, livable.co.jp, the Mynavi company profile, China
+ Daily, Lursoft, data.gov.lv, Top Aziende, Hosteltur, CNMC).
+ Refused, final: oxbo.com (403). Not retried; Oxbo rests on the De Makers Top 100 PDF only.
+ Pages that would not render: atrapalo.com (script error), ambilamp.es (redirect loop), Wikipedia (not used: rate-limited).
+ AlphaTauri: the first fetch hit a rate limit on the domain safety check; one later attempt worked.
+
+WEBSEARCH: 5 of 6 used (Tokyu Livable, Apsonic, Valsir/Silmar, Atrápalo, The Globe and Mail).
+
+LEADS FOR LATER RUNS (all check.py NEW; not written as records):
+ dpa Deutsche Presse-Agentur (EUR 161.5M group revenue 2024, 1,362 staff); Silmar Group (EUR 1,466.7M aggregate revenue 2025, parent
+ of Valsir, Fondital, Raffmetal); Ávoris Corporación Empresarial (Barceló travel arm; its parent Barceló is on the master);
+ Sincerity Holding Group (Apsonic's parent; listing status unknown).
+
+STILL OPEN
+ Owners: Oxbo, Zanella, Baldo, Alklima (if it is Mitsubishi Electric's Dutch entity it belongs in DUPS), AlphaTauri.
+ Sara: whether ACI's role in Italian motorsport is a conflict.
+ Tokyu Livable: parent stake (very likely 100%, but no page I opened says so).
+ AviaGames: litigation.
+ Valsir: the company's own filed figure.
+ Komoot: revenue.
