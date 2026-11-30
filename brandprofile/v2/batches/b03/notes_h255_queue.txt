@@ -1,0 +1,50 @@
+h255_queue - queue researcher, 30 Nov 2026. INPUT in_h255.jsonl: 80 lines.
+
+RESULT: MAIN 23, WATCH 38, DUPS 12, not researched 7 (total 80).
+
+MAIN (23): Luckia Gaming Group (A revenue EUR 636.9M 2025), Grup Mediapro (A revenue EUR 1.97bn 2018, old; also C), FOREO (C),
+Edison Chouest Offshore (C), Sky Brasil (A revenue BRL 3.5bn 2015, old), BRT Corriere Espresso (A revenue EUR 1.77bn 2021),
+Beijing Rural Commercial Bank (A revenue RMB 15.3bn 2022, state-owned), China Road and Bridge Corporation (C; subsidiary of listed CCCC),
+Grupo RBS (C, dated 2015 indicators), Teknia (A revenue EUR 408.4M 2025, family-owned), Pet Supplies Plus (A revenue USD 2bn 2021),
+CZ Loko (C), Ciudad Maderas (C incl. Liga MX shirt deals), Scribd (A funding: sum of rounds USD 105.8M, last 2019),
+Eagle Railcar Services (C, EQT), Synamedia (C, Permira), OdontoCompany (C), LGI Healthcare Solutions (C), VCST (A revenue EUR 169M 2015, old; also C),
+MAG Aerospace (A revenue >USD 300M 2018, old), Firesafe (B revenue NOK 997M 2025 + profit, from data.brreg.no open-data accounts),
+ERCO (A revenue EUR 140M 2022 + C), IKOS (C).
+
+Marked subsidiaries of master/delivered companies (kept and marked, per open question): BRT (Geopost IN MASTER), Esmaltec (Grupo Edson Queiroz
+IN MASTER, WATCH), Sky Brasil (Grupo Werthein delivered b03; DirecTV IN MASTER), Synamedia (Permira delivered b01), MAG Aerospace (New Mountain
+delivered b03), Guardian Fire Services (Investcorp IN MASTER, WATCH), Arduino (parent Qualcomm/Snapdragon = F1 partner, WATCH), Eurosport (parent
+group flagged F1 partner, WATCH).
+
+WATCH (38): Petra Engineering Industries, Aurelius Capital Management (AUM USD 0.83bn), Rivoira (Nippon Gases unit; Nippon Gases Europe itself is
+NEW and may be a stronger prospect), Demarest Advogados, Grupo Questro, CEITEC, Esmaltec, Boudl Hotels & Resorts (no page), First Light Fusion,
+Gravitics, JustPark, Fairline Yachts, Cook's Pest Control, RSUI Group (likely qualifies on premiums once a page gives them), Arduino, Matrix DnA,
+Cheddar, Eurosport, Vax, Elong Hotel Technology Group (ranking-only: 2,855 hotels; possibly Tongcheng Travel's, listed), All Alçı (Route B
+revenue band, no support published), Zhongliang Enterprise Management (ranking-only), InsideTracker, Luma Financial Technologies (USD 63M Series C
+confirmed; USD 93-100M total only in databases), Simplesurance (possibly Allianz-controlled), Büyütech, ABL1Touch, Ageless, Anyone AI,
+Grillo's Pickles, SECSA (no page), Alva Energy, Knight Commercial, inTarget, Guardian Fire Services, Certa (no page), BinSentry (Failory total),
+Colmena.
+
+DUPS (12): Dexa Group (already delivered), Red Bull Racing & Red Bull Technology (F1 team), RT-Mart (Taiwan RT-Mart is PX Mart's, delivered b02),
+Neelachal Ispat (Tata Steel plant subsidiary, being amalgamated), Grand Canyon (listed Nasdaq LOPE), Casas Bahia (listed B3 BHIA3), Peak Cluster
+(CCS project consortium, not a commercial prospect), IDsManager (acquired by Alibaba Cloud), Seven Hills Hospital (insolvent single hospital
+becoming a not-for-profit), Avión Tequila (Pernod Ricard brand), Australian Vinyls (Wesfarmers business unit), Audley Private Concierge (inferred
+service of Audley Travel, delivered b03).
+
+NOT RESEARCHED (7, no usable page): Golden Gate Group (identity unclear; goldengategroup.com does not resolve), Hiball (drinkhiball.com safety
+check rate-limited; Wikipedia has no article), Hitec Power Protection (hitec-ups.com answered 522 twice), Valda / Cavaleiro Valda (Stock Car
+pages 404; identity unclear), Atlantic Therapeutics (redirects to ie.myinnovo.com, which answered 403 - refused, final), Brinox (brinox.com.br shows
+only a title), CFCo, LLC (Benefytt) (only an EDGAR directory of Blackstone Private Credit Fund's 10-Q; holding vehicle, no operating page found).
+
+Sites refused or unavailable (not worked around): boudl.com 403; fintechfutures.com 403; ie.myinnovo.com 403; erco.com 429 (x4, used ERCO's
+press site and a careers portal instead); allalci.com.tr 503; rivoiragas.com 503; supercias ranking file 503; getcerta.com 503; hitec-ups.com 522;
+several Wikipedia articles 404; domain safety check rate-limited for drinkhiball.com, grillos.com (later opened), certa.ai, investcorp.com
+(later opened). neelachalispat.com, ceitec.ind.br, goldengategroup.com did not resolve in this session.
+
+WebSearch used: 6 of 6 (Neelachal/Tata Steel, Teknia, Boudl, Luma, SevenHills, ERCO). Facts taken only from search snippets are marked
+unverified (Boudl) or cited to the result page titles (Neelachal DUPS).
+
+Figure notes: several qualifying figures are older than three years (Mediapro 2018, Sky Brasil 2015, VCST 2015, MAG 2018, BRT 2021, Pet Supplies
+Plus 2021) and are flagged in exception_note. Scribd's total is my sum of the rounds listed on Wikipedia (no stated total). Firesafe's figures come
+from data.brreg.no (Norwegian register open-data accounts), which the user has been asked about. HQ cities not confirmed on a page were left blank.
+signals_checked "yes" where a news/press/history page was read.

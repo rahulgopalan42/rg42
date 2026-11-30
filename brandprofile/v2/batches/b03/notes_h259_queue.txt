@@ -1,0 +1,19 @@
+h259_queue - queue researcher, 30 Nov 2026. INPUT in_h259.jsonl: 80 lines, all handled.
+check.py run on every name, with website where given, and on suffix-free / English / parent / trading names (Klick Health, Bovet Fleurier, Joyson Safety Systems, Imtiaz, Dahua Group, Inspired Education Group, Pontiac Land, Columbia Shipmanagement, MIDROC Ethiopia, Shell, Proofpoint all hit).
+
+RESEARCHED
+MAIN (22): Daiwa Lease (A revenue JPY 285bn), Talpa Network (A revenue EUR 419m), Blue Star Ferries (C), Big C (A revenue THB 140bn, 2018), Chukoh Chemical (B), BookMyShow (A total income INR 1,869cr; KKR Sep 2026), ARC Resources (A transaction USD 22bn; now Shell - category conflict established), Capella Hotels (C; sister of delivered Pontiac Land), Liquid Web (input name Nexcess; C), Christie Nordang (B), Archer Lewis (C), MERKS (B, 2022 figure), Marnavi (C; input 'marnavi spa', Clay row wrongly linked to grimaldi-lines.com), Fauché (C, employee-owned), Transmec Ro (B; may be national unit of Italy's Transmec Group - see outstanding), Gautam Solar (A revenue INR 4,406cr FY26), Innovapptive (C), Assetlink (B), Colombiana de Carbones y Coques (A on FY2024 USD 159m; FY2025 fell to ~USD 108m), Spacetoon (C), Colorful (C), Dynacare (C, owner unclear).
+WATCH (40): TMZ, Kirayaka Bank, Tümer Halı, Aytaç, Xi'an Zhongbao, Il Fornaio, Amundsen IM, ATAX, Enventric, Spiderlook, Ortadoğu Rulman, SHOULDER, SEDECAL, Greater Anglia, pro aurum, SHD Composites, Incident IQ, Preet, Askaneli, Texmoda (loss, negative equity), Foshan Huazhou (real name 佛山市华舟铝业), C. N. Robinson, Freisinger, Ganong, Diller Scofidio + Renfro, Inbrew, Baumanière, Action1 (~USD 1bn CrowdStrike interest rejected; self-funded per co-founder), Bewakoof (ABFRL subsidiary, INR 243cr, loss), Courtesy Automotive Group, EDC, Bond International, Schoeller Holdings, Famosa, Baleno, Bait, Moha Soft Drinks, Sana Malawi, Half Million, FireLayers.
+
+LEFT OUT (DUPS 18)
+- in master / delivered: Klick (Klick Health), Bovet (Bovet Fleurier), Key Safety Systems (now Joyson Safety Systems), Imtiaz Developments (Imtiaz), IMOU UK (UK entity of Dahua's Imou), Academic Colleges Group (part of Inspired, delivered b02)
+- listed: Bank Tabungan Negara (IDX), PPC Ltd (JSE), Hönle (Frankfurt), d'Alba (KOSDAQ, check.py match only - site 503)
+- not a separate company: Baci Perugina (Nestlé brand), Jeld-Wen Danmark (NYSE group entity), BMW Bank (BMW captive)
+- merged / closed: Airtel Sri Lanka (Dialog 2024), AXA IM (into BNP Paribas AM 31 Dec 2025), Extra (sold to Circle K, converted 2017-19), Enfield Cables (defunct)
+- compliance: Corporación Venezolana de Guayana (state metals conglomerate; corruption probe 2023)
+
+NO PAGE (written to WATCH with lead data only): Baleno, Bait, Moha Soft Drinks, Sana Malawi, Half Million, FireLayers.
+REFUSED / UNAVAILABLE: yildizholding.com.tr 403, bigc.co.th 403, capellahotels.com 403, nexcess.net 403, action1.com 403, hoenle.com 403, idx.co.id 403, 503 errors (dalbaglobal, chukoh, tumerhali, dynacare, colorful.cn intermittently, baleno, texmoda, firelayers); hosts not resolving: enventric.com, ccdcc.com.co, midroc-ethiopia.com.et (would need network allow-listing). Safety-check rate limits hit for tiendasextra.com.mx, greateranglia.co.uk, largestcompanies.com, spacetoon.com, ganong.com, edc.com.kh (later opened), bait/mibait, dsrny.com, bondinternational.com, labcorp.com. Wikipedia often 404/429.
+No site was retried with altered headers; no feeds used. Two public files read locally after WebFetch saved them: Valora Analitik Supersociedades 1000 xlsx (Texmoda, Colombiana) and Grant Thornton East Yorkshire PDF (Bond International); Widewail PDF (Courtesy).
+WebSearch used: 6 of 6 (BookMyShow, Innovapptive, pro aurum, Gautam Solar, Action1, Bewakoof). Figures seen only in search snippets were not used as figures.
+Currencies not in the brief table: THB at 0.028, COP at 0.000245, RON taken from the lead's EUR conversion.
