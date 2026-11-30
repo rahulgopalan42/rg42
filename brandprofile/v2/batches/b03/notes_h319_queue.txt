@@ -1,0 +1,29 @@
+h319_queue - queue researcher, 30 Nov 2026. INPUT in_h319.jsonl: 80 lines, all handled.
+Every name run through check.py with and without website, and under alternative/legal names (e.g. DN Solutions, Taxwell, TaxAct, Nova, McColl's Transport, 建邦技术集团, 福建利瑶纺织制衣). All NEW except: Alltech (IN MASTER, parent of Alltech Türkiye), DN Solutions (POSSIBLE -> master 'DN Solutions Global'), Rosewood (POSSIBLE -> Rosewood Hotel Group on master).
+
+RESEARCHED
+MAIN (11): Henri Charpentier (C), nTop (A funding ~USD 150M stated by company), SEC Newgate (C), Data Intensity (C), Amerit Fleet Solutions (C), Fidelidade (A revenue: EUR 6.5bn premiums 2025), Bravado (C), Han-Dee Hugo's (C), ITG Communications (C), J. F. Ahern Co. (C), TaxAct / 2nd Story Software (C, low confidence).
+WATCH (55): no route shown, or figure unverified / below threshold. Route B range but no stated support: Oyka Kağıt Ambalaj, Chaide y Chaide, Jianbang Technology Group, Mercador, Delagro, Comercial Praias Belas, Gümüştaş, Friesian (McColl's Transport), Takubo Kogyosho, AUTOAMERI, FDA Energia (Exame shows net profit BRL 164M which would support Route B, but the figure could not be confirmed on an opened page).
+  Nova (formerly Forthnet): major Greek telco owned by United Group, only one sourced indicator; worth a follow-up for revenue.
+
+LEFT OUT (DUPS 15)
+Listed: Columbus McKinnon (Nasdaq CMCO), Kütahya Porselen (BIST KUTPO), Sahaviriya Steel Industries (SET), BSRM (Bangladesh exchanges), Hong Leong Bank (Bursa Malaysia).
+Not a separate company: Health Warrior (PepsiCo), HealthStrong (Medibank's Amplar Health), BW Technologies (Honeywell), All Things Global (brand of Vistatec), ArcelorMittal Logistics Belgium (ArcelorMittal), SAP Norge AS (SAP).
+Master / renamed: Alltech Türkiye (Alltech in master), Doosan Machine Tools (= DN Solutions, master), Rosewood (Rosewood Hotel Group, master), Forthnet (renamed Nova; researched in WATCH).
+
+NO PAGE (written to WATCH with lead figure marked unverified where one existed)
+Greiðslumiðlunin Hringur (hringur.is 503; skatturinn.is rate-limited), Boiling Point (503 / not resolving), MAMORIO (503), Altis Semiconductor (503), EFB Group (domains parked / not resolving), Neopharm (403 - refused, final), Delagro (503; elEconomista rate-limited), Es Teh Indonesia (esteh.id unrelated; esteh.co.id 503), Comercial Praias Belas (not resolving), FDA Energia (not resolving; search found nothing), AUTOAMERI (not resolving), Au Bon Prix (list mention only), Diatech Pharmacogenetics (not resolving), Auto Hauler Exchange (503), Akros Technologies (domain for sale), Baoji Game (kaiheikeji.com 403 - refused, final).
+Refused sites (403, not worked around): kaiheikeji.com, neopharmgroup.com, cspdailynews.com.
+Hosts that did not resolve in this session: suzette-group.com, diatech-pharmacogenetics.com, amgnursingandcare.co.uk, quinio.mx, mercador.lv, arcelormittal-logistics.com, efbgroup.co.uk, hirsch-servo.at, superpraiasbelas.com.br, fdaenergia.com.br, autoameri.com, htyfood.com.tw, boilingpointtw.com.
+
+IDENTITY / DATA ISSUES FOUND
+- Koyo Giken: koyogiken.co.jp is a spot-welding machine maker, not the GNT ratchet-gear company of the lead.
+- Takubo Kogyosho: takubo.co.jp is Takubo Engineering (painting robots), a different company.
+- Gümüştaş: gumustas.com.tr is Muhammet Gümüştaş A.Ş. (ready-mix concrete); the TİM exporter (Gümüştaş Dış Ticaret) may be a different business.
+- GDS Manufacturing Services: lead said EUR 109.8M for 2024; topfirme shows RON 83.6M for 2024 and RON 483.3M for 2023.
+- Jianbang: revenue is RMB 638.5M (63,848 wan), consistent with the lead's USD 89M.
+- Argá Medtech: HQ is Le Mont-Pèlerin, Switzerland (lead said Germany).
+- Mercador: a holding company (5 staff standalone per aggregator); operating businesses unknown.
+- Fidelidade premiums come from a search-result summary of its 2025 management report; the PDF itself was not opened. Luz Saúde (its hospital subsidiary) was already delivered in b03.
+
+WebSearch used: 6 of 6 (Kütahya listing, Fidelidade results, FDA Energia, Autoameri, Friesian, Mercador).

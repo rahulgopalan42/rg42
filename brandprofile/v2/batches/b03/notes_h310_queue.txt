@@ -1,0 +1,16 @@
+h310_queue notes (30 Nov 2026). Input in_h310.jsonl: 80 lines, all handled.
+check.py run on every name with and without website, without suffix and under trading/parent names.
+Results: MAIN 12, WATCH 55, DUPS 13 (80).
+
+MAIN (12): Efla (Iceland) [C], Weststar Group (Malaysia) [C], Trintech [A valuation est. USD 2bn, 2024 sale reports], Okonite [C], United Surgical Partners International [C; Tenet subsidiary], OEG [C], Manscaped [A valuation USD 1bn SPAC 2021, terminated; dated], Richeese Factory [C; parent Nabati ON THE MASTER - kept and marked], Valiant Integrated Services [C], V5 Global [C; FirstMeridian], Linet [A revenue EUR 367m FY24/25, op. profit >EUR 60m], Hampshire Trust Bank [C].
+Signals read (news page) for Efla, Trintech, OEG, Valiant, Linet, HTB; not for Weststar (group site did not resolve), Okonite (no news page), USPI (403), Manscaped (press 403), Richeese, V5.
+
+DUPS (13): American Hardwood Industries (merged into Baillie Lumber 2014), DSC Logistics (CJ Logistics, listed), Bleeding Fingers Music (Sony label), Buchanan's (Diageo brand), GTCR Investors (GTCR delivered), Tokyu Land (core of listed Tokyu Fudosan HD), Nrc Norge AS (NRC Group ASA, OSE), Antwerp Water Works (municipal, not a commercial prospect), The Victoria Carpet Company (Victoria PLC, AIM), Dexco Colombia (national entity of Dexco), IIC Partners (alliance of independent firms), Havas Ground Handling (Havas delivered), Datagroup-Volia (merged with lifecell, delivered b03).
+
+Notable WATCH: Nomagic (Series B USD 44M incl. EIB venture debt; Dealroom USD 76M total unverified; equity >=75M not shown), Sertel Vida Metal (rev USD 68M, EBITDA USD 12M), Farmhispania (rev EUR 125M, Route B band, no support), Kale Kilit (TRY 4.32bn, Route B band; not the delivered Kale Group), Songyu (RMB 664m), Copymax (EUR 92.6m), Supermercado Beltrame (BRL 512m), Yamakataya (JPY 16.2bn, in ADR restructuring), EEASA Ecuador (USD 102M), Air Alliance (EBITDA EUR 8-9m, 2017), Capvis (EUR 3.2bn raised < AUM threshold), Beech-Nut (parent Hero Group ON THE MASTER), Green Island Cement (CKI subsidiary, one indicator).
+Corrections to leads: DINAMIX is Japanese (Kansai restaurants), not Korean; Weststar check.py hit on "(Malaysia)" matched EPF wrongly - Weststar itself is NEW.
+
+no page (WATCH with lead marked unverified): ALCV (sec.gov refused 403), Veda Trading (trendstop 403, no site), Hartl Haus (site 429), Phenikaa (site empty/503, wiki 404/rate-limited), Dormole, Quick Track (CSP 403), Phys (Wamda 404), Cent AI (not visible on loaded portfolio pages), AOVS (domain did not resolve), Alpinstore (403).
+
+Refused / unavailable (recorded, not worked around): baillie.com 403, alpinstore.com 403, cspdailynews.com 403, restaurantbusinessonline.com 403, uspi.com 403, trendstop.levif.be 403, mmh.com 403, manscaped.com press 403, water-link.be 403, data.gov.au 403, sec.gov 403 (scripted request with an automated-client agent), hartlhaus.at 429. Hosts that did not resolve: dinamix.co.jp, weststar-group.com, vedatrading.be, aovs.com.br. WebFetch safety check rate-limited for a while (v5global, onevaliant, linet, minichamps, verrillomotorcar, vi.wikipedia, forbes.com); retried once later where noted.
+WebSearch used: 4 of 6 (Nomagic funding, Weststar Aviation, Okonite, Datagroup-Volia).
