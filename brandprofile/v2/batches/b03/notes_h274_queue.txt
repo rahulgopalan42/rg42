@@ -1,0 +1,23 @@
+h274_queue NOTES (30 Nov 2026). INPUT in_h274.jsonl: 80 lines, all handled.
+Researched: MAIN 20, WATCH 51, DUPS 9 (total 80). check.py run on every name with and without website, without suffix and under alternative/English names.
+
+MAIN (route): Crosscall (B: rev EUR 106.7M FY3/2024 + net profit), Geers (C: ~700 stores, 2,500 staff; Sonova subsidiary), Ed Morse Automotive Group (C: 61 dealerships, 2,800 staff),
+LEAD Group (C: 9,000 schools, 4.1M students; revenue is a Clay bracket, unverified), Unleashed Brands/Urban Air (C: 1,500+ locations; overlapping self-reported indicators, low conf),
+De Wave Group (A: revenue > EUR 450M, 2025), Truckstop (C: 250k users, 80M loads; Clay bracket unverified), Precision Global (C: 1,100 staff, 15 facilities/15 countries),
+Taurus Group (A: EUR 203M revenue FY2018 - old figure, flagged), C Spire (C: 72 stores, 4 data centres, 20,000 fibre miles; revenue only aggregator snippets, unverified),
+Artefact (C: 1,700 staff, 25 countries; listing status to confirm - formerly on Euronext Growth, not checked on a page), Edilians (A: EUR 411M 2023),
+Qive/Arquivei (C: named enterprise customers + 210k CNPJs, self-reported), Flash Beneficios (C: self-reported users/customers), Oguz Tekstil (C: 1,000 staff, 30+ export countries; rev TRY 4.37bn),
+Hydroscand (B: Norwegian entity NOK 804M FY2025 with operating profit NOK 83.6M - from data.brreg.no open-data accounts, which the user has not yet ruled on), MNP (C: 8,676 staff, 128+ offices),
+H&S Energy (C: ~330 stores after Andretti deal), Supermercado Queiroz (A: BRL 1.6bn, Abras 2025), Suntory Beverage & Food GB&I / Lucozade Ribena Suntory (C: 700+ staff, 420M litres/yr factory).
+
+Left out (DUPS): Corendon (= Corendon Airlines, in master); Daiso (= Daiso Industries, in master); Dreyer's (part of Froneri, already delivered); MFS Africa (= Onafriq, in master);
+Lumina CloudInfra (acquired by AirTrunk, in master); ViaMobilidade (concession unit of Motiva/ex-CCR rail); EBX Group (former Batista holding, not an operating company);
+Galim (nonprofit Snunit Association: not a commercial prospect); Nagoya Expressway Public Corporation (public toll-road corporation: not a commercial prospect).
+
+No page (written to WATCH with lead data only): Advanced Infusion Solutions (SEC filing rate-limited; no own site), Gulliver's Sports Travel (no descriptive page), ETNA Coffee Technologies (own site 403).
+Refused sites (403, recorded as refused, not worked around): toolconnection.co.uk, rates.ca, tirabeauty.com, cspdailynews.com, etna-ct.nl, suntory.com, businesswire.com.
+Unresolvable hosts: futonggroup.com, tiendasvega.com.pe/.pe, air-servgroup.com, lumina-cloudinfra.com, queiroz.com.br, burnsandscalo.com, karbonsan.com (EAI_AGAIN).
+WebFetch safety-check rate limiting hit late in the run (active24.cz, sec.gov, nossomeio.com.br, handsenergy.com, homura-hi.com, burnsandscalo.com); one retry each where it mattered.
+WebSearch used: 6 of 6 (C Spire, Futong, Taurus, H&S Energy, Lucozade Ribena Suntory, Supermercado Queiroz). Figures seen only in search snippets are marked unverified and not used to qualify.
+Unverified/weak points to re-check: LEAD Group funding/valuation; Truckstop and MNP revenue (Clay brackets); C Spire revenue; Taurus current revenue; Artefact listing status; Futong Group (which Futong; no figures).
+signals_checked = "no" where no dated news page could be opened.
