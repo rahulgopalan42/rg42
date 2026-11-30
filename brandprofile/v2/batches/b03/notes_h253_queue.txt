@@ -1,0 +1,20 @@
+h253_queue - queue researcher, 30 Nov 2026. INPUT in_h253.jsonl: 80 lines, all handled.
+check.py run on every name with website, without, without legal suffix and under variants (SEAT, Grupo Antolin, Samvardhana Motherson, Billa AG, REWE, Hero Group, RSG Group, Kintetsu World Express, Egis, SuperSport, EMG...).
+
+RESULT: MAIN 26, WATCH 42, DUPS 12.
+
+MAIN (route): Ampelmann (B), Maersk Tankers (A revenue USD 0.3bn, owner page), MultiChoice (A), Procema Rwp (B), Epsilon Systems (C), Billa (C), Brakebush (C), Prevent Senior (A, FY2019 revenue; compliance flag: founders charged 2024), Carsem (C), Multotec (C), Cuatrecasas (A, EUR 447m 2025), VLCC (C), Gold's Gym (C), Listers (C), Rockman Industries (C), JR Hokkaido (A, state-owned, loss-making), TTX Company (C), APL Logistics (A, USD 1.2bn acquisition 2015), CMG Home Loans (C), Miss Group (C), MediBuddy (A, USD 125m Series C 2022), GoGuardian (A valuation, headline only - low conf), Golden Chick (C), Beal Bank (C), Sfakianakis (A, EUR 474.6m 2023), Pauny (C).
+
+Kept and marked (parent on master or delivered): Billa (REWE Group IN MASTER), Gold's Gym (RSG Group IN MASTER), Rockman (Hero Group IN MASTER), APL Logistics (Kintetsu World Express delivered b03), MultiChoice (its SuperSport delivered b03), Omrania (WATCH; Egis delivered b03).
+
+DUPS (12): Antolin and SEAT (IN MASTER); VDL NedCar (plant of VDL Groep); TNT (brand of Smart Communications, IN MASTER); listed: Bangkok Insurance (SET), Walton (DSE/CSE), ASRock (TWSE), Grupo Clarín (BCBA/LSE), Motherson (Samvardhana Motherson), Refah Chain Stores (Tehran exchange); not separate: Bridgestone Americas (regional arm of Bridgestone), China Railway Construction Bridge Engineering Bureau (bureau of listed CRCC).
+
+WATCH with a figure below / outside routes or unconfirmed: IO Interactive (revenue DKK 396m 2025 only in a search snippet - below thresholds), Kitanihon Bussan (JPY 19.5bn, Route B band, no support), Flash D'Or (EUR 129.9m 2024, Route B band, no support), Auldbrass (AUM USD 1.2bn), Melrina (ATO figure not opened), Trader Interactive (deal values only in headline titles), Gaming1, Kenter, Five Iron Golf, Fusion Risk Management, Royce (AUM only in an image), GITAI (listing status unresolved), Gravity Media (owned by EMG SAS since Dec 2023; parent EMG is NEW - worth a lead), others small (Auberge de la Maison, Boomers! Parks, Ararat Cement, GriffinCore Solutions, Chimex, UYP, Coges, Epoch, Mémora, Omrania, Japan Motors Trading, Davies Paints, Health-Ade, Secheron, Foshan Dezhanjinggong).
+
+NO PAGE (WATCH, lead figure marked unverified): Agrobest (site 403; İSO 500 rows load dynamically), RadiciGroup (site 403, forbes.it 403; snippet says EUR 1,069m 2023, ~3,000 staff - HIGH PRIORITY re-check), Asuransi Jasindo (503), Sangeetha Mobiles (403), Cosfibel (503), KAR Group (503; Clay row may be a different company), Total Express (fetch refused), Grupo Lar (503), Grain Management (503), Cmed (DNS), Deurali-Janta (503), PEI-Genesis (empty page), Empresa Colombiana de Cementos (Valora file 404), AUTOVARDI (lead read datos.gov.co JSON resource = a data feed; not used under the access rule).
+
+Sites refused / unavailable: bridgestoneamericas.com 403, gravitymedia.com 403, bangkokinsurance.com 403, agrobestgrup.com 403, sangeethamobiles.com 403, preventsenior.com.br 403, radicigroup.com 403, forbes.it 403, companydata.dk 403, carsales.com.au 403, jpx.co.jp disclosure 403, traderinteractive.com 405; 503: jasindo, cosfibel, grupolar, kar-group, kenter.nu, ardentgroup.be, grainmgmt, deuralijanta, asia.radicigroup; DNS not resolving: flashdor.com, walton.com.bd, kitanihon-bussan.co.jp, epoch.jp, cmedgroup.com; rate-limited safety check: largestcompanies.com, gamespress.com. No workaround used; no browser user agent; no data feeds.
+
+Access note: the lead for AUTOVARDI cites datos.gov.co/resource/...json (a Socrata API feed) - flag for the caller under the access rule.
+Memory guard: hq cities and roles I could not see on a page were blanked before finishing.
+WebSearch used: 5 of 6 (IOI revenue, GITAI listing, MediBuddy funding, RadiciGroup revenue, Sfakianakis).
