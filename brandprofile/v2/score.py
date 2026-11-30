@@ -42,7 +42,7 @@ def num(v):
 # confirmed) or on no page at all (a lead, a candidate list, memory) is UNVERIFIED: it meets no route, sets no tier and earns no
 # points. It is shown in the notes as a lead. A company left with no route goes to Verification Required until a page confirms it.
 # Estimates by a named ranking or trade publication (Hurun, Forbes, IBISWorld, IRN100 ...) are credible estimates and still count.
-WEAK_HOST = re.compile(r'(?i)^https?://([a-z0-9-]+\.)*(failory\.com|zoominfo\.com|growjo\.com|rocketreach\.co|leadiq\.com|datanyze\.com|owler\.com|apollo\.io|clay\.com|signalhire\.com|lusha\.com|kompass\.com)(/|$)')
+WEAK_HOST = re.compile(r'(?i)^https?://([a-z0-9-]+\.)*(failory\.com|zoominfo\.com|growjo\.com|rocketreach\.co|leadiq\.com|datanyze\.com|owler\.com|apollo\.io|clay\.com|signalhire\.com|lusha\.com|kompass\.com|jobkorea\.co\.kr|caplight\.com|multiples\.vc)(/|$)')   # the last three added 30 Nov 2026: researchers flagged their figures as database rows
 WEAK_WORD = re.compile(r'(?i)\bclay (revenue |funding |staff )?(bracket|estimate|row|range|search|company search)|\(clay[ ,)]|\bclay\)|^\s*clay\b|bracket \(clay|\bzoominfo\b|\bgrowjo\b|\bfailory\b')
 def unverified_figure(f):
     """True when the figure rests on a database row, a weak aggregator or no page. A company's own LinkedIn page stating its turnover
