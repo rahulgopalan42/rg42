@@ -1,0 +1,53 @@
+h438_queue: queue researcher, 30 Nov 2026. INPUT in_h438.jsonl: 80 lines, all worked through.
+Output: MAIN 13, WATCH 43, DUPS 24 (13 + 43 + 24 = 80). All lines parse as JSON; no name appears twice.
+check.py was run on every name, with its website where one was known, without its legal suffix and under alternative or
+English names (e.g. Mauritel, Golden Penny / Flour Mills of Nigeria, Electrip, Monbake, NVA, ODDO BHF, Palladium, Brightshore).
+WebSearch: 3 of 6 used (Gastronomia Italiana brands, StarFive funding, Synokem / TA; ASG European Cars ownership). Pages read with
+WebFetch and with curl using its default agent only (after WebFetch's domain safety check was rate-limited).
+
+MAIN (route): Flour Mills of Nigeria [lead "Golden Penny Foods"; Golden Penny is its consumer unit; delisted Jan 2025] (A revenue),
+Textiles Lafayette (B revenue + profit), StarFive (A funding, stated cumulative > CNY 1bn as of 2021), Tecta America (C),
+Union Tank Car (C; parent Marmon Group already delivered in b03: kept and marked), Synokem Pharmaceuticals (B, FY22 press figures),
+Zywave (C; owner not confirmed), Brightshore Capital [lead "GTIS Partners", renamed Sep 2026] (A AUM USD 5.6bn),
+Miami HEAT (A; Forbes value 6.1bn, revenue 414M, EBITDA 97M), Oceania Cruises (C; sister brand Regent Seven Seas is an F1 partner),
+USM Modular Furniture (C), Torque Pharmaceuticals (C), B & E Poultry (B; ATO total income AUD 174.8m, taxable income AUD 6.0m).
+
+Left out (DUPS):
+- listed: Hellenic Petroleum and HelleniQ Energy (one company), Titan Cement, STMicroelectronics, Mulberry, CMGP-CAS (CMGP Group, Casablanca).
+- F1 partner: Miami Dolphins and Hard Rock Stadium.
+- not a separate company / part of another: Zenefits (TriNet), Landmark Partners (Ares), Cencosud Retail (Cencosud S.A.),
+  GoCo.io (Intuit), MedicalDirector (Telstra Health), Thomassen Energy (now Hanwha Power), Vacansoleil (brand of maeva / Pierre et
+  Vacances-Center Parcs after 2023 bankruptcy), H&S Invest (integrated into Dislog Group).
+- duplicates of delivered or master brands: ZES (Electrip Global, b03), Ushuaia Ibiza (Palladium Hotel Group, master), Bellsola
+  (Monbake, b03), Ethos Veterinary Health (NVA, b03), Landolt & Cie (merged into ODDO BHF, b01; defunct 2021).
+- not a commercial prospect / not a company: ELM DebtCo, Bank Debt, Mesa Royalties IV Holdings (holding or loan vehicles),
+  Busan Transportation Corporation (municipal transit corporation).
+
+WATCH, main reasons: no figure or only one indicator (most portfolio leads: Afterhour, Next Matter, Scenthound, Gyenno, CQR,
+Datamaker, Atlantium, abCoffee, Fritta, MedRisk, Mutina, Kai Bo, Blue Sea Hotels [62 hotels, no revenue], Suminter, Canal 13);
+Route B band without stated support (Gastronomia Italiana en Colombia [loss-making], Asg European Cars, Pob Gruppen, Maetel,
+DC Resources); below thresholds (DEUNA, funding USD 38M); database figure only (Midtown Athletic Clubs, Clay bracket USD 500M-1B
+against eight clubs); Cloudy Bay (parent LVMH holds a group-wide F1 deal); Movicel (only revenue figure USD 12.8M, 2019).
+Asg European Cars: renamed from SMG European Cars in Oct 2024 and trades as Brighton / Mornington BMW; if Autosports Group
+(ASX: ASG) is confirmed as owner it should move to DUPS.
+
+no page (WATCH with the lead's data, site refused or did not answer): F.G. Barnes & Sons (fgbarnes.co.uk 403; registry read),
+byus&Co (byus.co.jp no answer), Global Records Romania (bot check), Clearwave Fiber (clearwavefiber.com bot check; Berkshire
+Partners page no answer), Campo Jerez (campojerez.com / .es no answer), Zt Automotive (ztautomotive.com redirects to an unrelated firm).
+
+Sites refused in this run (not retried by any other route): fgbarnes.co.uk (403), aquavista.com (bot challenge), clearwavefiber.com
+(security verification), globalrecords.com (imunify bot check), ranking-empresas.eleconomista.es (captcha, 429),
+trendstop.levif.be (403), scmp.com (403 to WebFetch), businesswire.com (403), investors.st.com (403).
+Did not answer: goldenpennyfoods.com (DNS), fmnplc.com (503), mauritel.mr (503), medrisk.com, asgeuropean.com.au (DNS),
+ushuaiabeachhotel.com (DNS), continentalbakeries.com, spritestore.co.uk, byus.co.jp, campojerez.*.
+Official open data used: ATO corporate tax transparency 2024-25 workbook on data.gov.au (class A, kept), read for two rows only;
+Companies House and the Australian Business Register pages.
+
+Leads for discovery (not in my input; found on pages I opened):
+- Dislog Group (Morocco; distribution and pharmacy): turnover MAD 3.67bn, +35.7% (Infomediaire, Les 500 Global 2026,
+  https://www.infomediaire.net/?p=185647); check.py NEW; listing status not checked.
+- Group De Cloedt (Belgium; marine aggregates, dredging, logistics), parent of DC Resources; check.py NEW.
+- Grupo Seratta (Colombia; restaurant and entertainment group) appeared in a search for Gastronomia Italiana en Colombia; not checked.
+
+Not completed: ownership of Zywave, Ford's Garage, Lafayette, Torque and B & E Poultry not confirmed on a page; FMN's delisting is
+from Wikipedia only (fmnplc.com 503); Synokem figures are FY22 press figures; StarFive total is a 2021 headline.
