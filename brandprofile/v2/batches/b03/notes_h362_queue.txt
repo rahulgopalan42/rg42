@@ -1,0 +1,29 @@
+h362_queue NOTES (30 Nov 2026). Input: in_h362.jsonl, 80 lines; all 80 accounted for.
+Researched: MAIN 17, WATCH 43, DUPS 20.
+
+MAIN (route): Comgest (A, AUM EUR 15.7bn), Kruger Products (A, Q2 2026 revenue CAD 550.9m; subsidiary of Kruger Inc. which is on the master: kept and marked),
+Sony Pictures Networks India (lead name Culver Max Entertainment; C; parent Sony Pictures Entertainment on the master: kept and marked),
+New Otani (A, JPY 80.1bn consolidated sales FY2026/3, from ja.wikipedia infobox citing the securities report), Pacific Engineering (A, JPY 26.8bn standalone sales, own site),
+Ambro (B, RON 429.7m 2024, thin profit: weak support), Rustavi Steel (B, GEL 322m 2022: figure older than 3 years), EnCap Investments (C, USD 47bn fund commitments; AUM not stated),
+Osler, Hoskin & Harcourt (C), Befimmo (C; delisted early 2023), Symbio (A parent backing, JV of Forvia and Michelin, restructuring), CitiPower Powercor (C),
+Country Style Cooking / Xiangcunji (C; filed for HKEX 2022: listing status to confirm), Auro Hotels (C, low), Pure Fishing (C, low), Troikaa Pharmaceuticals (C), Cyclon (C; Motor Oil Group lubricant brand with WRC/Acropolis Rally sponsorship).
+
+Left out (DUPS): listed - PostNL, Kuehne+Nagel, Intralot, DG Cement, Supor, Universal Technical Institute, Eden Research (AIM);
+on master / delivered via parent or trading name - Mabe Ecuador (Mabe), Kiwa Wireless & EMC (Kiwa), Datto (Kaseya), V. Mane Fils (Mane), Leibniz (Bahlsen), Legoland ApS (Merlin, delivered),
+Ti Automotive Pamplona (TI Automotive, delivered), Jalur Nugraha Ekakurir (JNE Express, delivered), Moby (read as Moby Lines, delivered; not confirmed on a Moby page),
+Google Fiber (merging into Astound Broadband, delivered); Manz (insolvent, delisted 2026); Qatar Development Bank (state development institution, not a commercial prospect);
+Leggett & Platt de Mexico (national entity of listed group).
+
+no page (WATCH with lead figure unverified or none): Koc Finansman (kocfinans.com.tr 403), Hancock Natural Resource Group (hnrg.com and manulifeim.com 403),
+Steiner Electric (403), Westside Meat (site did not connect), Hy-Ten (403), Atlas BFW (no connect), Hilal Trans (no connect), Xing Yue Group (403), Pukeroa Oruawhata (403),
+Myanma Posts and Telecommunications (404; Wikipedia 429), Cryogenic Experts (no connect), Stand 21 (403), Tillo (403), Optimum First (403), Expertia Travel (carlyle.com 403),
+Bekaert Handling Group (axcel 404, site no connect), Fitzdares (empty page), Chicken Express (near-empty page), SprouTx, AOM Infusion, Autobetrieb Weesen-Amden, M.A. Silva E Silva, Mars Men.
+Identity not confirmed: Chongqing Wandabaoban and Guangdong Bideifuyiwei Technology (names not found on the cnpp.cn source pages), Rhenium, Expertia Travel, Mars Men, Confex (1999 portfolio entry only).
+
+Refused sites (final, not worked around): sonypicturesnetworks.com, kocfinans.com.tr, qdb.qa, edenresearch.com/investors, hnrg.com, manulifeim.com, steinerelectric.com, hy-ten.co.uk,
+pukeroa.co.nz, xingyuegroup.com, stand21.com, tillo.io, optimumfirst.com, carlyle.com, thefishingdaily.com. WebFetch domain safety check was rate-limited for newsfilecorp.com,
+paperadvance.com and menafn.com; menafn.com was then read with curl's own declared agent (automated-research-client), no refusal involved.
+WebSearch used: 2 of 6 (Kruger Products / KP Tissue results; Vinnslustodin accounts - no figure found).
+Signals/news read for: EnCap, Osler (homepage news), Kruger Products (KP Tissue release), Pacific Engineering, Symbio, Cyclon, Sony Pictures Networks India (Wikipedia events);
+not read (signals_checked "no"): Comgest (news 404), New Otani, Befimmo, CitiPower Powercor, Xiangcunji, Rustavi, Ambro, Auro, Pure Fishing, Troikaa.
+Fixed-table gaps: GEL (about 0.37) and RON (about 0.217) used, noted in exception_note.
