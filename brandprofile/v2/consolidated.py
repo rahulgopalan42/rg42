@@ -59,6 +59,7 @@ def held():
     for fp in glob.glob(os.path.join(sd, 'within_[0-9][0-9]')):
         for l in open(fp, encoding='utf-8'):
             p = [x.strip() for x in l.split(' | ')]
+            if len(p) > 7: p = p[:4] + [' | '.join(p[4:-2])] + p[-2:]   # a second name that itself contains the separator
             if len(p) >= 7 and (norm(p[1]), norm(p[4])) not in dec: out.add(norm(p[4]) if order(p[6]) >= order(p[3]) else norm(p[1]))
     return out
 def main(path, record=False, hold=False, keep_user=False, research_only=False, plain=False):
