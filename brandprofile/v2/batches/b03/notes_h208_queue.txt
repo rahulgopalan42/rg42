@@ -1,0 +1,40 @@
+h208_queue — queue researcher, 30 Nov 2026. INPUT in_h208.jsonl: 80 lines, all worked through.
+Totals: MAIN 23, WATCH 40, DUPS 17 (= 80). Every name was run through check.py with and without website, without legal suffix and under aliases/parents.
+
+MAIN (route): SG Fleet (C), Auxilo (B), Alternicq (C), VIX Logística (B), Ventora (C), Utleiecompagniet (B), Mosanna Therapeutics (B),
+Boliviana de Aviación (C), Black Press (C), SC&H (B), Dentego (C), Wilson James (A revenue GBP 350m), Pelita Air (C), TMC Transportation
+(A revenue est. USD 677M), Fendt (C), Groupe Legendre (A revenue EUR 1bn), Vitall (B), Iberfrasa (B), iM Securities (A revenue; trades on
+K-OTC, open question for the user), Stampede Meat (C), Shin-Line (B), VKC Group (A, ₹2,000 crore per MD, 2024), Dislog Group (A, MAD 3.67bn 2024).
+Marked: SG Fleet (owner PEP already delivered b01), VIX (parent Grupo Águia Branca delivered b03), Pelita Air (parent Pertamina IN MASTER),
+iM Securities (sister iM Bank delivered), Fendt (brand of listed AGCO).
+
+WATCH: no route shown or figure unverified: Lumen, AutoCore, 12 Pharmacy, A10 Capital, Ijssel, ESOL, MYCRANE, Diligent Robotics, i9 Sports,
+Chinese Arts & Crafts, Candela, ProVerum, Shinhan Finance, Lagoa Supermercado, Chuangweishixin Electronics (may be a Skyworth plant),
+ABC da Construção (one indicator: 295 units), Allegra, Daido Electronics, Aromajoin, Acer Finance, Erwin Junker, AlohaCamp, Copy.ai
+(possibly now part of Fullcast), VİG Metal, AAH, ADEPASA, Linio Group, Listo, Miamin Systems, Mara Group, Belo, KOI Technologies, Siera,
+Cemre Marin, Sunar Un ve Yem (sister of delivered Sunar Mısır), Gansu Zhengde, Royston Homes (part of Mirrastone, not researched),
+Fukushima Nissan, Engeform, Baltic World.
+Route B band with no supporting strength (kept on WATCH): Ijssel, Lagoa, VİG Metal, Sunar Un, Gansu Zhengde, Royston Homes, Fukushima Nissan,
+Chuangweishixin.
+
+DUPS: listed: StarHub (SGX), Puregold (PSE), Grameenphone (DSE/CSE), Anglo American Platinum/Valterra (JSE, LSE), Aurionpro (NSE/BSE),
+Britam (NSE Kenya), Hana Tour (KOSPI, Tokyo). Not a separate company: Aero (Nestlé brand), Pacifica Shipping (part of Swire Shipping),
+Vestas Asia Pacific A/S, SoftwareOne Colombia, Abbey Road Studios (business name of Virgin Records / UMG), Hoteles Decameron Colombia
+(Decameron already delivered), ART Fertility Clinics (part of IVI RMA, already delivered). Not a commercial prospect: Aeolian Investment
+Fund, BIP Investment Partners (realised fund vehicle), Dadha Pharma Distribution (Reliance distribution entity, no brand).
+
+no page (written to WATCH with the lead's figure marked unverified): ProVerum, Erwin Junker, Acer Finance, AAH, ADEPASA, Linio Group,
+Cemre Marin, Engeform, Baltic World, Chinese Arts & Crafts.
+
+Sites refused or unreachable (not worked around): swireshipping.com 403; allegramarketingprint.com 403; pelita-air.com 403;
+engeform.com.br 403; medias24.com 403 (Dislog EBRD article); tech.eu Funding Explorer not used (project treats it as refused) for ProVerum.
+503: puregold.com.ph, mycrane.com, blackpress.ca, dislog.ma, adepasa.com, cemremarin.com, gilde.com. DNS not resolving in this session:
+crcrafts.com.hk, esolkorea.com, proverum.ie, acer-finance.fr, linio.com, im-sec.com, vkcpride.com, balticworld.lv, ventora.com.
+Rate-limited safety checks: research.contrary.com (Copy.ai), exame.com and coki.jp (both later opened once). Parked domains: proverum.com,
+maragroup.com, tmctransportation.com (used tmctrans.com), vkc.in.
+Note on access: Utleiecompagniet's figures were read from data.brreg.no/regnskapsregisteret, the Brønnøysund registry's public open-data
+endpoint (the lead's source); flag it if such registry endpoints should be treated like a page's data feed.
+
+WebSearch used: 4 of 6 (ABC da Construção, TMC Transportation, Dislog Group, VKC Group). Search-result summaries were used only to find pages;
+facts come from pages opened (exceptions noted in records: Dislog shareholders not used).
+Currencies outside the fixed table: MAD (~0.10), KZT (lead's conversion), RON (lead's EUR conversion).
