@@ -1,0 +1,22 @@
+h256_queue (queue researcher), 30 Nov 2026. INPUT in_h256.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (18): InXpress (C), Salla (A funding USD 130M), DMCI Homes (A revenue PHP 13.6bn; subsidiary of listed DMCI Holdings), Bryggen Shipping International AS (B revenue + growth), Fitzgerald Auto Mall (C), ASCO Group (C), TRANSPORTES DELLA VOLPE (B revenue + profit), Consolis (C), Crane Payment Innovations (C; subsidiary of listed Crane NXT), Petland (C; input line "Petco Love / Petland": Petco Love not researched), Avenue Capital Group (A AUM ~USD 9bn), Beobank (C; parent Crédit Mutuel IN MASTER: kept and marked), Grupo Sadasi (C), NetArt (C), Hovis (A revenue GBP 446.8m FY Sep 2024; now ABF-owned, listed parent), Bristol Airport (C), Playground Games (C; parent Microsoft is an F1 partner via Mercedes: marked), Golden Krust (C, weak second indicator).
+WATCH (45): LONACI, Empath, 8vance, Aerodata, Lutz, Amserv Auto, Blue Skies, SIA JEFF, Kosaka Smelting, SMI COLOMBIA, Curaden, Baltic Yachts, Hint, Gatekeeper, Excel Sports Management, Executive Ship Management, Denton Corker Marshall, Isokinetic, Schomburg, Salemma, Domidep, Express Küchen (parent Nolte Küchen IN MASTER), Cooper Auto Group, Butler Supply, ArmSwissBank, B-Mobile, Atihau-Whanganui, Haiqu, Formula Fan Tours, Yizhongbaozhuang (颐中(青岛)包装, state-owned, RMB 850.5m), Foshan Geyanjinshu (佛山市格言金属), Industrias Y Promociones Alimenticias, Delta Dore, Open Mineral, Pleuger, Elcab, Ralmana, Boyteks Tekstil, BBS Kinmei (BBS金明, wafer polishing; NOT the F1 wheel supplier BBS Japan), Ampere Gestion, BG Capital, Shanker Group, BKS, Kinney Parking, Corporación Lindley.
+
+LEFT OUT (DUPS, 17)
+- Already delivered / F1 partner: Ferrosur (as Ferromex), APCO (APCO Service Stations b02), Hyperstack (NexGen Cloud, F1 partner).
+- Listed: Coherent (NYSE), First Solar (Nasdaq), Bank of the Philippine Islands (PSE), NCBA Group (NSE Kenya), Bangkok Post (SET: POST), Agriculture Development Bank (NEPSE: ADBL).
+- Not a separate company: Aisin Europe (AISIN regional arm), Adeplast (Sika; site redirects to Sika Romania), Delivengo and ColisFree (La Poste services; La Poste Groupe delivered b03).
+- Single-project vehicle: Promotora de Energia Electrica de Cartagena (Termocandelaria plant).
+- Not a commercial prospect: Herzing University (nonprofit since 2015), Dalian Commodity Exchange (non-profit CSRC-administered).
+- Russian: Delovye Linii.
+
+NO PAGE (written to WATCH with lead figure marked unverified): Kosaka Smelting (domain unresolved; hd.dowa.co.jp safety check rate-limited), SMI COLOMBIA (datos.gov.co rate-limited), Butler Supply (own site 403), ArmSwissBank (522), Pleuger (503), Elcab (503), Ralmana, Ampere Gestion, Shanker Group, BKS (name does not identify a company), Kinney Parking, Formula Fan Tours, Corporación Lindley (503/404).
+
+SITES REFUSED (403 / challenge, treated as final): salla.com, coherent IR, bristolairport.co.uk, butlersupply.com, abf.co.uk (bot challenge), neowin.net; thegrocer.co.uk and bakeryinfo.co.uk returned 405. Alternatives used: Wamda (Salla), Ontario Teachers' release and roadgenius (Bristol), City AM and Wikipedia (Hovis).
+
+WebSearch used: 5 of 6 (Salla, Bristol Airport, Hovis, Playground Games, Delivengo). Figures seen only in search snippets were not used except as noted in "outstanding".
+Conversion assumption not in brief: PHP 0.017 (DMCI Homes).
+Input-data corrections: InXpress HQ is Sandy, Utah (input said Germany: that was the German franchise association listing); Hint sector corrected to Food & Beverage; ASCO site is ascoworld.com (input asco.be did not match).
+Open questions for the build: Hovis, Playground Games, DMCI Homes, Crane Payment Innovations and Beobank are subsidiaries whose parents are listed, on the master or F1 partners: kept and marked per standing rule.
