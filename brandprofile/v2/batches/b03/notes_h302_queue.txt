@@ -1,0 +1,31 @@
+h302_queue (queue researcher), 30 Nov 2026. INPUT in_h302.jsonl: 80 lines, all handled.
+Result: MAIN 17, WATCH 45, DUPS 18 (17+45+18 = 80). All files parse as JSON; no name twice.
+
+MAIN (route): Par Mar Oil Company (C), Logivolt (A backing; parent Caisse des Depots already delivered, kept and marked),
+Alliance Etiquettes (C), Great Northern Corporation (C), Tancrad (B), BoatUS (C; Berkshire subsidiary), De Bijenkorf (A EBITDA:
+operating profit EUR 28m 2024; parent Selfridges Group is on the master, kept and marked), Cucine Lube (C), Sonatype (C),
+Federal Home Loan Bank of New York (C), Camissa Asset Management (A AUM R97bn = USD 5.3bn), Canon Machinery (B), Microtek (C),
+Germain Automotive Group (A revenue USD 639m, 2013 figure: old), Kajima Road (C), Shinsegae Property (C, low conf),
+Laboratoire Native (input "Lierac"; A revenue ~EUR 200m press estimate).
+
+DUPS: master/delivered: Grazer Wechselseitige (=GRAWE), Denso Ten Espana (Denso Ten delivered), Laboratorios Bago del Ecuador
+(Laboratorios Bago on master), Aimbridge (Aimbridge Hospitality on master), Global Village (delivered), Korea Otsuka Pharmaceutical
+(Otsuka Pharmaceutical delivered). Listed: PRISA, Fujikon, GAFISA, Bank of Punjab, Grupo Bancolombia, Go Daddy Operating.
+Not separate: America's Best (National Vision brand), Sandoz Turkey, Exagan (ST since 2020). Merged: Aluminium France Extrusion
+(Aluminium Solutions Group 2022; successor not researched). Not a commercial prospect: bft (fuel-station association),
+Expressway Authority of Thailand.
+
+WATCH, no page (lead figure kept, marked unverified): Clarifeye, Anforama, Arctic Oddi, ARMIN Robotics, Exmet, Delimondo (delimondo.com
+is an unrelated German firm), Nova 16 35 / Beira Rio (ABRAS PDF too large), Tasman Logistics Services, Constructora Ariguani, Geo Sky,
+Miller-Motte, Mundi. Others in WATCH have pages but no qualifying figure, or a Route B-band revenue without the support the route needs
+(ASD Laminat USD 95m, Blue Phoenix Denmark USD 138m, Guangxi Zhenlong USD 97m, Miller Kaplan USD 75m), or only a Clay bracket
+(PrideStaff, Rhino Staging) or Failory total (LAIKA).
+
+Refused / unreachable (not worked around): cspdailynews.com 403, restaurantbusinessonline.com 403, trendstop.levif.be 403, etem.com 403,
+data.gov.au 403, kajima.co.jp IR 403, debijenkorf.nl 403, prisa.com (fetch refused), unquote.com 429, newsroom.st.com 473;
+did not resolve: ecommerce-one.com, canon-machinery.co.jp, constructoraariguani.com, kajimadoro.co.jp, laboratoire-native.com,
+anforama.com.mx, exagan.com; 503: several company sites. fr.wikipedia safety check rate-limited.
+WebSearch used: 6 of 6 (Lube revenue: nothing usable; De Bijenkorf revenue; Germain revenue; Exagan; Laboratoire Native; Matfer).
+Figures read only in a search summary (De Bijenkorf 2025 revenue ~EUR 489m; Lube ~600 staff; Exagan deal from ST filings) are noted
+in exception_note/outstanding or DUPS 'why', not entered as fin figures, except the Exagan DUPS reason.
+Not done: news pages for Tancrad, BoatUS, Canon Machinery, Germain, Laboratoire Native (signals_checked "no").
