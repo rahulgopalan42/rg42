@@ -1,0 +1,46 @@
+h380_queue - queue researcher, 30 Nov 2026. INPUT in_h380.jsonl: 80 lines, all handled.
+
+COUNTS: MAIN 18 (Route A 5, B 3, C 10), WATCH 47, DUPS 15. Every input line is in exactly one file.
+(MMS COMUNICACIONES COLOMBIA and Molpus Woodlands keep their input names; Mashangxiaofeijinrong is written as Mashang Consumer Finance with the input name as alias.)
+
+check.py: all 80 input names NEW. Extra checks: trading/English/parent names (Edelman Financial Engines, Air France, Hughes, TASA,
+HealthHero, LVMH, Sanitas, Engro, Nisshinbo, Strauss, VinFast, Mahindra etc.) led to DUPS where the company is the delivered/master one.
+Sanitas Krankenversicherung (Swiss, sanitas.com) is NOT the delivered Sanitas (sanitas.es, Spain): kept as a separate company.
+
+MAIN: Integral Ad Science (A, USD 1.9bn Novacap take-private, Dec 2025), EKO (C, HELLENiQ ENERGY fuel retail), Guerlain (A, revenue from
+Wikipedia only; parent LVMH is an F1 partner - category_conflict established), Suncoast Credit Union (C, Wikipedia only), Sanitas
+Krankenversicherung (C), Nelipak Healthcare (C), Onodera Group (A, LEOC revenue JPY 118bn from ja.wikipedia), Nisshinbo Micro Devices (C),
+VinES Energy Solutions (A parent backing, low conf: 2023 plan to fold it into VinFast not confirmed), Mashang Consumer Finance (A, registered
+capital RMB 4bn), Toteme AB (B, revenue + growth), Intergame Select (B, revenue + RON 126m profit), Barton Associates (C), GBTEC (C),
+Auren (C, low conf), Niwas Housing Finance (B, USD 210m EQT acquisition + USD 58m growth capital), Colosseo EAS (C), Taiwan Golden Bee
+(C, low conf: listing status not checked).
+
+LEFT OUT (DUPS): listed - Pensonic (Bursa 9997), Engro Polymer (PSX EPCL), Macay Holdings (PSE MACAY); not a separate company - Edelman
+Financial Engines Center, Sociedad Air France, Hughes Communications India, BMW Belgium Luxembourg, Disney Music Group, DoctorLink (now
+HealthHero, IN MASTER), RAIL Magazine (a magazine title); IN MASTER - TASA; closed - Lambrakis Press Group (bankrupt 2019), Nantero
+(ceased 2024); not a commercial prospect - Fremont Group (Bechtel single-family office); not a company - "México".
+
+NO PAGE (written to WATCH with the lead marked unverified): MMS COMUNICACIONES COLOMBIA (would meet Route B on the lead's COP 457.8bn
+revenue + profit once confirmed), De Madencilik Yatirimlari, Apidae Oy, Appriss Health, Chiper, Cure Genetics, Break & Company,
+AlgoDriven, Nivara Home Finance, OGL, Argo Energy (identity unresolved; the Brazilian Argo Energia looks like a different company owned
+by GEB/Redeia per search summaries, not attached), Mahindra Special Services Group (domain for sale), Dool.
+
+WATCH worth a second look: Topaz (Azerbaijan betting, Baku GP market), Langham Industries (motorsport castings), Wiseco (motorsport
+pistons, Race Winning Brands / MiddleGround), Guangdong Jianlibao (sports drink), Boketto Newco (Oxfordshire #4 by turnover; trading brand
+behind the holding company not identified), Molpus Woodlands (USD 8bn combined forestry AUM with Gresham House, not Molpus alone),
+Cf&S Estonia and Wickham Freight Lines (Route B band revenue, no support found), Reach Cooling Group (Clay USD 1-10bn bracket not credible).
+
+SOURCES THAT REFUSED OR FAILED: 403 - investors.integralads.com, paylesscar.com, suncoast.com newsroom, wiseco.com, racewinningbrands.com,
+vingroup.net, businesswire.com, railmagazine.com. Did not resolve (DNS) - onodera-group.jp, nissan-aomori.co.jp, shirudo.co.jp,
+intergame.ro, mmscomunicaciones.com, cure-genetics.com, niwashousing.com, nivarahfc.com, demadencilik.com.tr, bonsenevers.nl,
+algodriven.com (these may be wrong guesses of the domain or hosts outside the session's network). 503 - moevenpick.com, leoc.co.jp,
+apidae.fi. 522 - dolnet.gr. WebFetch safety check rate-limited twice (eko.gr, paylesscar.com, niwashousing.com, nivarahfc.com); retried once
+later as instructed. No user-agent changes, no feeds, caches or mirrors used.
+ACCESS NOTE: I opened the allabolag.se landing page once by mistake (no company data read, nothing used); allabolag.se is on the refused
+list from 29 Nov and was not used for any figure.
+Umran came from y03b_ebitda_stated but its lead is the ISO Second 500 ranking, not icra/crisil; it is not in the quarantine files.
+
+WebSearch used 6 of 6: IAS take-private, Race Winning Brands owner, VinES status, Intergame Select brand, Niwas Housing Finance, Argo
+Energia owner. Search-summary-only facts are marked as such (VinES 2025 MoU signal inferred; Intergame-Ritzo link left in outstanding).
+signals_checked: yes for 8 of 18 MAIN records (IAS, EKO, Sanitas Krankenversicherung, Nelipak, Onodera, Barton, GBTEC, Niwas); "no" for
+the other 10 (news page not found or not opened).
