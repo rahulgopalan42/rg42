@@ -1,0 +1,31 @@
+h462_queue notes (30 Nov 2026). INPUT in_h462.jsonl: 80 lines, all handled.
+Result: MAIN 12, WATCH 49, DUPS 19 (12 + 49 + 19 = 80). Every line parses; no name is in two files.
+
+MAIN (route): Agrati Group (A, revenue; Italian entity EUR 254.6m 2024; group EUR 670m is unverified LinkedIn text), Mayborn Group (C, Tommee Tippee; parent Ping An per Wikipedia),
+J.E. Jaimes Ingenieros (B, COP 389.7bn revenue, profitable), Losberger De Boer (A, EUR 219.1m 2024; filed under the input name "De Boer"; owner Robus Capital since 2024; built structures for F1 Baku),
+BMTS Technology (A, EUR 373m revenue in 2016 only: old figure, flagged; FountainVest-owned), xFusion (A, CNY 58.2bn 2025; ChiNext IPO approved 12 Nov 2026 but not yet listed: drop it once it lists;
+Lenovo conflict; compliance check suggested), MEAG (A, AUM EUR 370bn, subsidiary of listed Munich Re with its own brand), Géosel (B, EUR 97.1m revenue, 33% net margin; JV, few staff, fit near zero),
+Volac International (A on a FY2014 figure of GBP 197m: old, flagged; 2026 Hertfordshire ranking 21), Info-Tech Research Group (C: 1,400 staff, 5 countries, 30,000 members),
+Meghna Group (C: 7,000 staff, largest Bangladeshi bicycle maker; revenue only on an unsourced Wikipedia infobox; distinct from Meghna Group of Industries on the master per the Wikipedia hatnote),
+Align Manpower Services (C: 8,000 deployed workers, 180+ clients; revenue only a Clay bracket).
+
+Left out (DUPS): listed: MCB Bank. Not a separate company / same-brand subsidiary or national arm: Toyota Motor Philippines, Sacyr Agua, Assan (= Hyundai Assan),
+Murugappa Morgan Thermal Ceramics, CDC Northern Territory (ComfortDelGro), Autosports Leichhardt (ASX-listed Autosports Group; identified from the entity name and check.py only, no page
+opened), Xenics (Exosens), Ivory Tower (Ubisoft), Italicus (Pernod Ricard brand), Constructora Salfa (SalfaCorp, listed). Master / delivered: CPI International (master as Communications & Power
+Industries), Ab Servicios Selecta España (Selecta, b02), Paradigm Precision (now Pursuit Aerospace, b03). Closed / merged: MBaer Merchant Bank (in liquidation), JOMO (brand ended 2010),
+29west (bought by Informatica, an F1 partner). Single-project vehicle: Hamnefjell Vinkraft. Not a commercial prospect: NTA (Marshall Islands telecom authority).
+
+WATCH notes: in the Route B revenue band but with no supporting strength: Assetinsure (AUD 167.6m), Rederiet Stenersen (NOK 1.23bn), Laboratorios Biopas (loss-making), Calamity Jane Transport.
+World Comm Trading: filed RON 319m (about USD 70m) for 2024, below the lead's EUR 83m. Radical Sportscars: strong motorsport fit but about GBP 20m revenue and 140 staff.
+PartsSource is now OnSource (filed under OnSource). De Keyser filed as Vleeswaren De Keyser.
+
+No page (in WATCH, lead figure kept and marked unverified): NS Electronics Bangkok, Jinjiang Xingxinfabaozhuangcailiao, Jinjiang Xinhefasujiaoyinshua, Calamity Jane Transport, EPC (Ciney),
+Bed Bath (identity unknown), 21st Services, RazorSight, H. Smith Food Group, Julius Ilmberger, Benefex, Chompy.
+
+Sites refused or not reachable: trendstop.levif.be (403 to WebFetch; refusal final, not retried another way); sec.gov (403 to curl with a declared research agent; not retried); endole.co.uk (403);
+salfacorp.com (403); mcb.com.pk and toyota.com.ph (403; used Wikipedia). These hosts did not resolve in this session (outside the allowed network or nonexistent): hsmithfoodgroup.co.uk/.com,
+radical-cars.com, radicalsportscars.com, xenics.com, 21stservices.com, lombardaustralia.com.au, biopas.com.co. 503: meghnagroup.biz, ilmberger-heizoel.de, benefex.co.uk.
+WebFetch safety check rate-limited: fuddruckers.com (used Wikipedia), sgep.com (succeeded on a later single retry).
+The Valora Analitik Supersociedades xlsx was read with curl (default agent, 200), parsed for two rows, then deleted.
+WebSearch used 6 of 6 (limit reached): Agrati revenue, Losberger De Boer owner, xFusion revenue, MEAG AUM, Volac turnover, SalfaCorp listing.
+Currency: COP at about 0.000244 and RON at about 0.22 are not in the brief's table (my approximations, stated in exception_note).
