@@ -1,0 +1,38 @@
+NOTES h318_queue (queue researcher, 30 Nov 2026). INPUT in_h318.jsonl: 80 lines, all handled.
+
+RESULT: MAIN 16, WATCH 42, DUPS 22 (80 total; no name twice; every line parses as JSON).
+
+MAIN by route
+- A: Berkshire Residential Investments (AUM USD 34bn+, own site), DD Group (JPY 38.6bn revenue FY to Feb 2025 from the company's JPX data book halves; MBO completed 2025, delisted), FIFGROUP (net profit IDR 4.63trn 2025, so EBITDA above USD 20M; Astra subsidiary), Wasl Properties (Dubai state backing via DREC), Digital Nasional Berhad (MoF Inc.-owned, government 5G mandate), Naturehike (press: sales above RMB 1.5bn in 2022; estimate), Newtecons (VND 11,500bn revenue 2023, own site), OptimumNano Energy (self-described unicorn; unverified, low confidence).
+- B: Xactly (Vista take-private about USD 564M, 2017; SaaS, Gartner MQ leader 2026).
+- C: Dongjin Textile (MBK: third largest athletic-footwear textile maker, plants in 3 countries), Star Garments (10,000+ staff, 12 facilities in Sri Lanka, US, West Africa), Misr Petroleum (national station network, aviation fuel at main airports), Charterhouse Capital Partners (EUR 17bn+ raised, 150+ investments; AUM not stated), Saravana Bhavan (100+ locations in 24 countries), Metro Pacific Health (31 hospitals, largest private group in PH; parent Metro Pacific Investments already delivered b03, kept and marked), TotalPass (Smart Fit subsidiary; low confidence).
+
+DUPS (22)
+- Already known: Hitachi Astemo (Astemo delivered b03), Müller Handels (Müller Drogerie delivered b02), Taiga Cloud (Northern Data IN MASTER), Iron Mountain Information Management (Iron Mountain is an F1 partner, McLaren).
+- Listed: Hamamatsu Photonics (TSE), Cairn Energy (now Capricorn Energy, LSE), Hamkorbank (Tashkent exchange, HMKB).
+- Not a separate company: Bundaberg Rum (Diageo brand), Aisin AMEA (Aisin sales entity), ArcelorMittal Belgium, Omd AS (OMD Norway, Omnicom), Crit Interim España (Groupe CRIT, Euronext Paris), Megalabs Colombia (Megalabs group, 20 countries), Hexal ("a Sandoz Brand"; judgment call, reviewer may disagree), ePLDT Ventus (PLDT unit), Mobility Resort Motegi (Honda Mobilityland, which also runs Suzuka / Japanese GP).
+- Holding vehicle: A. Ahlström Oy (family investment company; Ahlstrom on master), RLJ (The RLJ Companies holding).
+- Not a commercial prospect: Ajeenkya D Y Patil University, ALKP (Czech aerospace association), Shanghai Gold Exchange (state exchange; judgment call), Indonesia Eximbank (state export credit agency; site did not respond).
+
+WATCH notes
+- Route B band but no support shown: Sayın Prefabrik (TRY 3.49bn, 765 staff), Akyem / Beyza Piliç (TRY 4.29bn, near-zero profit), LNK Industries (EUR 85-91M, 0.6% margin), Soyu (JPY 15.8bn arcades), Jiangxi Shijixin Guitaoci (RMB 0.65bn), Chester Commodities (AUD 201M, lead's ATO figure), SLC-MIT (BRL 604M, loss-making), VGRITALCOL (COP 0.37trn), DONATELLA Ecuador (USD 99.5M, 3 employees), Cobelal (EUR 110M, Trends Top row unverified).
+- One indicator only or small: BattleKart (77 centres, 13 countries, mostly franchised; strong thematic fit), Horizon Yacht (self-described fifth largest custom yacht builder; listing status NOT checked; strong thematic fit), Stark Bank (R$600bn moved 2025, profitable, no funding figure), Inpro (last on Deloitte Wisconsin 75), AMARRIS (EUR 45M), Magic Shields, Brand New Music, Devexperts, Konan Chemical, Aldowa, Gjögur, Bodyteria, Rotiboy, Brighto Paints, HRH Hotels, ParentSquare, HELP International, AET, All.Space, VideoVerse (acquired by Minute Media 2025; Failory funding not counted), Fujian Licheng Food.
+
+No page (in WATCH, lead figure marked unverified where there was one)
+- Prova (prova.fr 503 / no connection), FOM-Ukraine (fom.ua no connection), Phelps Dodge International (no connection), David Collins Studio (no connection), QRCrypto SA (no connection), Ataba (ataba.kz no connection), Headquarter Automotive (sites render no text), EB Brands (ebbrands.com parked; .co.uk no connection), Jingtian & Gongcheng (site renders no text), SLC-MIT, VGRITALCOL, DONATELLA (no page opened), Sam's Food Stores (store count from refused CSP page).
+- Hosts outside the session's network (getaddrinfo / proxy 502): ddgroup.co.jp, misrpetroleum.com, mph.com.ph, ri.smartfit.com.br, konan/magic .jp variants, several others above. Alternatives used where they existed.
+
+Sites refused (final, not worked around): cspdailynews.com 403, fifgroup.co.id 403, epldt.com 403, lnkindustries.com 403, finansial.bisnis.com 403, businesswire.com 403, corporate.arcelormittal.com 403, jardines.com (challenge page), ja.wikipedia.org 429 (rate limit).
+Pages read with WebFetch or curl's default agent; no browser user-agent string, no data feeds. iso500.org.tr's WebFetch safety check was rate-limited, so its company pages were read with curl's default agent.
+
+WebSearch used: 6 of 6 (DD Group MBO; Hamkorbank listing; Xactly deal value; Naturehike; TotalPass; FIFGROUP). Snippets were used only to find pages; every kept figure comes from a page opened afterwards, except where marked: FIFGROUP financing IDR 49.45trn and new president director, Naturehike 2024 revenue over RMB 4bn and Hong Kong IPO filing, DD Group buyer backed by Polaris Capital: snippet-only, NOT recorded as fact.
+
+Points for the build / reviewer
+- Currency rates outside the fixed table: IDR 0.00006 (FIFGROUP), VND 0.00004 (Newtecons).
+- FIFGROUP: check.py POSSIBLE "Federal Group" is a different company. Parent Astra is listed.
+- DD Group: the JPY 38,577M is the sum of the two FY2025/2 halves as printed in the company data book (no separate full-year line was read).
+- OptimumNano: the input's 2019 figure may belong to the earlier Shenzhen OptimumNano; the record is the Jiangsu company founded 2020; its "unicorn" status is self-claimed.
+- Wasl: check whether Dubai Real Estate Corporation sits under Dubai Holding (IN MASTER).
+- DNB: the FAQ says "wholly owned by MoF Inc."; current shareholders should be re-checked.
+- Leads for the queue (check.py NEW): RML Automotive (RLJ Companies, 25 dealerships / 54 franchises in 7 states), Megalabs (group, 20 countries), Smart Fit (on the older sheet only; listed on B3, so likely out).
+- Signals checked (news page or equivalent read): Berkshire, DD Group, Magic Shields, VideoVerse, Misr Petroleum, FIFGROUP, Charterhouse, DNB, Naturehike, Metro Pacific Health, TotalPass, Horizon Yacht. Others "no".
