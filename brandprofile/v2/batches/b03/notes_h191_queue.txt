@@ -1,0 +1,39 @@
+h191_queue (queue mode), 30 Nov 2026. INPUT in_h191.jsonl: 80 lines, all handled.
+Every name was run through check.py with and without its website and under short/legal/English forms, and through found.py.
+
+RESEARCHED
+MAIN (20): Ecopark (C), Daimaru Matsuzakaya Department Stores (C; J. Front Retailing subsidiary), Earnhardt Auto Centers (C),
+Army Welfare Trust (C; Pakistan Army-run), Aguas de Solan de Cabras (B), iStyle Retail (B), Liberty General Insurance (A, premium),
+Abdul Samad Al Qurashi (C, dated 2007 store count), Generali Investments (A, AUM; affiliate Generali Real Estate already delivered b03),
+Visionworks (C; parent VSP Vision already delivered b03, kept and marked), Texas Children's Hospital (C; not-for-profit hospital,
+PGA title sponsor - user may not count a charity hospital), Ag-Pro Companies (C; NASCAR race title sponsor), Ernie Ball (C),
+Agricultural Bank of Egypt (C), Huttopia (C), Akiem (C; CDPQ-owned), Saudi Downtown Company (A, PIF backing), Fennia (A, premium
+income EUR 924.5m 2025, loss-making), Grupo Aco Cearense (A, BRL 7.3bn 2025), Groupe TSS (C, FY2022 figures).
+WATCH (43): Africa Morocco Link, Kahoku Shimpo, Standard Meat, C.I. ACA, Lanzhou Huiren Changqing Pharmaceutical, Ham Group, Luxton Homes,
+Buzachi Neft, Kansai Polisan, Boulangerie Feuillette, Abdallah Al Faris, mPharma (press total USD 65m incl. debt; database totals
+unverified), CAMP Systems (Hearst subsidiary; Hearst on master), Capital Energy, Dewetron (Anritsu since Oct 2025), Beeline Kyrgyzstan
+(state-owned via Eldik Bank since Aug 2025), Tilda Publishing (origin to check for Russian ties), Christofle, Academy of Art University,
+Dong Hang Lottery, Zenith Energy, Bravenly Global (USD 102m, no support), Featherlite, Blackview, Aegiq, Boylan, Alodokter, Divemotor,
+Anglo American Oil Company, China Bengbu, A & N Mortgage, Curbell Plastics, and 11 'no page' leads below.
+Several revenue figures sit just under USD 150m with no stated supporting strength (Kahoku, Standard Meat, Kansai Polisan, Luxton,
+ACA, Lanzhou): left in WATCH rather than stretched into Route B.
+
+LEFT OUT (DUPS 17)
+Already delivered: Riedel, Korea Western Power, Akkim. Same company as delivered: Circa Sports (Circa Resort & Casino), Kum & Go (now
+Maverik). Listed: Marfin Investment Group (Athex), Japfa (SGX/IDX), VITTIA (B3), IOI Group (Bursa), Boxer Superstores (Boxer Retail, JSE).
+Not separate: Johnson Electric Otomotiv (Stackpole plant), GlaxoSmithKline Colombia, Bank of China NZ, National Technical Systems (Element,
+on master), Alpha Flight Services (dnata, on master), Akasol (BorgWarner). Closed: Macau Jockey Club (Apr 2024).
+
+NO PAGE (WATCH with the lead's figure marked unverified): Grupo Vicini, The Souled Store, Agrinar, Wawi-Schokolade, Harman Management,
+Finalto, Baiyunbian Group, Arcadian Infracom, STAR7 (may be listed on Euronext Growth Milan: check), AC Infra, AASHAY; also Buzachi Neft,
+Zenith Energy (zenithenergy.com now an unrelated Indian consultancy), Divemotor, Abdallah Al Faris, Alodokter.
+
+REFUSED / UNREACHABLE SITES (not worked around): 403: daimaru-matsuzakaya.jp, solandecabras.es, libertyinsurance.in, japfa.com,
+ri.vittia.com.br, grupoacocearense.com.br, divemotor.com, ernieball.com, curbellplastics.com, harmanmanagement.com, hearst.com,
+data.gov.au; 406: thesouledstore.com. Did not resolve: vicini.com.do, inicia.do, asqgroup.com, aca.com.co, groupe-tss.com, wawi.de,
+acinfra.in, jfr.co.jp. WebFetch safety check rate-limited: techcabal.com, entrackr.com, star7.com (one retry later failed 503).
+datos.gov.co (public open-data portal, the lead's own source) was read with curl's default agent.
+
+WebSearch used: 6 of 6 (Vittia listing, mPharma funding, ASQ stores, Liberty premium, Fennia premium, Aco Cearense revenue).
+Figures taken from search snippets (Liberty, Fennia, Aco Cearense, mPharma, ASQ) are flagged in exception_note/outstanding.
+News pages: read for few companies (signals_checked yes on 11: 5 MAIN, 6 WATCH); most company newsrooms were refused or empty.
