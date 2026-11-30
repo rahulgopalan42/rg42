@@ -1,0 +1,42 @@
+g18_queue (queue mode), 30 Nov 2026. INPUT v2/batches/b03/in_g18.jsonl: 80 lines, all worked through.
+Result: MAIN 24 (Route A 23, Route C 1), WATCH 24, DUPS 32 (one of them, Eltaş Transformatör, moved from MAIN after check.py on its full legal name answered ALREADY DELIVERED). 80 = 24 + 24 + 32.
+check.py was run on every name with and without website, without legal suffix, in English / short forms and full Turkish legal forms; found.py on the main candidates.
+
+Researched (MAIN, 24)
+- Turkey (13): KTM Kimyevi Maddeler, Şirikçioğlu Mensucat, Vergo Enerji (Vergo Energy), Akçelik Demir Çelik, Kaanlar Gıda, Akpa Alüminyum, Demir Export, Gap İnşaat (Çalık Holding), Eser Contracting, Doğuş İnşaat (Doğuş Group), ILK Construction, Onur Taahhüt, Polat Yol Yapı.
+- Colombia (8): Acepalma (grower-owned, 150+ shareholders), Distribuidora Toyota (Distoyota), Grupo EDS Autogas, Albateq, Comodín, Team Foods Colombia, GYJ Ferreterías, Cristalería Peldar.
+- Brazil (2): Mili (tissue), Cocal (sugar / biomethane).
+- Argentina (1): GDN Group (Grupo De Narváez), Route C on 18,442 staff and 537 stores; its Ecuador unit TIA was delivered in batch 3.
+Figures used: ISO 500 2025 PDF (iso500.org.tr; also gives the capital split: all ISO firms here 100% private domestic, 0% publicly traded),
+ENR Top 250 International Contractors 2025 PDF (ghella.com), Supersociedades 1000 file 2024 (valoraanalitik.com xlsx), Forbes Agro100 2025 (forbes.com.br).
+Fortune 500 Türkiye (fortuneturkey.com) refused this session (HTTP 403), so KTM and Akçelik rest on the lead's Fortune figure, marked in exception_note, conf low.
+Points to check before use:
+- Cristalería Peldar: ownership not confirmed; if a listed glass group controls it, drop it.
+- Gap İnşaat: has a KAP (public disclosure) page; confirm it is for debt only and that its shares do not trade. Parent Çalık Holding was delivered in batch 3.
+- Doğuş İnşaat: parent Doğuş Group is on the master (Left Out tab); kept and marked as a subsidiary (open question to the user).
+- Polat Yol Yapı: may belong to Polat Holding (delivered in batch 3 as a name only); not confirmed.
+- Distribuidora Toyota: Toyota dealer; possible conflict with Toyota Gazoo Racing (Haas).
+- Low-confidence Supersociedades-only rows (EDS Autogas, Albateq, Comodín, Team Foods, GYJ, Peldar): revenue is from filed accounts, but no company page could be read; owners and listing unverified.
+
+WATCH (24): 18 Clay rows whose USD 1B+ bracket is not credible for what their pages show or with no page (ERI 100%, Eriches, ESH Peru, Estudio Gottifredi,
+ESUN, Exergy, Experis Executive Maroc, Foodpapa, Frespaco, FUSO Kuwait, FuXion, GHIF, Gitchia, Global Agriculture Development Trust, Glocet, GNLD,
+Goldbin Agency, GRH Maroc, Groupe Hyatt Négoce, Groupe RMO), HBK Contracting (Qatar; site shows only '50+ years' and arenas, Clay bracket only),
+and three ranking rows whose pages would not render: Platform Turizm (Fortune Türkiye, refused), Verene Energia (Exame; domain for sale), Holambra co-operative (Exame; site shows title only).
+Experis Executive Maroc may be ManpowerGroup's Moroccan unit (ManpowerGroup is an F1 partner); not confirmed.
+
+Left out (DUPS, 32)
+- Listed (8): EVA Air (TWSE 2618), GlobalWafers (TWSE 6488), Giga-Byte (TWSE 2376), MPI (TPEx), PharmaEssentia (TWSE 6446), Caliway (Investors menu links to TWSE/MOPS; code not confirmed), Boa Safra (B3 SOJA3), Portobello (B3 PTBL3).
+- On the master / already delivered (12): ALP Havacılık, Makyol, Eltaş Transformatör (delivered b03); Mabe Colombia (Mabe); four Forever Living rows (Forever Living Products); Europ Assistance Latam (now Redion; Europ Assistance delivered b02); InterCement (InterCement Brasil, b03); GDM Genética do Brasil (GDM Seeds on master); Ford Alghanim (Alghanim Industries on master).
+- Already researched in batch 3 (1): Egyptian Maintenance Company (h19_queue).
+- National entity / part of another company (9): Goodyear Argentina, GM Colmotores (GM is an F1 partner), LG Electronics Colombia, Zoetis Brazil, Banco BNP Paribas Brasil, Sompo Seguros, Marubeni Grãos Brasil, Marka Mağazacılık (operates Marks & Spencer Türkiye), Fliit by Prosegur.
+- Not a commercial prospect (2): FNCAMO-UMT (trade union), GIPAM (trade association).
+
+No page / refused sites (access rule respected; no workaround tried)
+- Refused: isin.twse.com.tw ('FOR SECURITY REASONS' to curl), fortuneturkey.com (403), evaair.com and gigabyte.com (403 to WebFetch), ri.portobello.com.br (403),
+  cocal.com.br (403 to WebFetch; not then read with curl), mili.com.br (403), statusinvest.com.br (403), autogas.com.co (bot challenge).
+- Would not resolve or connect: experis.ma, fusokuwait.com, boasafra.com.br, polatyol.com.tr (connection reset), onurtaahhut.com.tr, edsautogas.com, glagd.com,
+  goldbinagency.com, gnld.com, comodin.com.co, gyj sites, peldar.com (error page), teamfoods.com (522), redion.com (502 at first, later opened).
+- Script-rendered pages with no readable text: demirexport.com, platformturizm.com, holambra.com.br, fuxion.com, exame.com/mm/maiores (table not rendered), KAP company page.
+- Wikipedia used only for EVA Air, GlobalWafers, Gigabyte and Portobello listing lines.
+WebSearch: 0 used (limit 0).
+Not done: news pages for the Supersociedades-only Colombian rows and for Mili and Cocal (sites refused or not found); signals_checked is "no" on those records.
