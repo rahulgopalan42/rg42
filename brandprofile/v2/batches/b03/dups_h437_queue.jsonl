@@ -1,0 +1,16 @@
+{"name": "Kiko Retail España", "why": "not a separate company: Spanish retail entity of KIKO Milano, which is IN MASTER (check.py: 'Kiko Milano' IN MASTER, All New Brands)"}
+{"name": "Cadena Comercial Oxxo Chile S.A.", "why": "not a separate company: Chilean entity of OXXO (check.py: 'Oxxo' IN MASTER, All New Brands; OXXO belongs to FEMSA, listed)"}
+{"name": "NG Nordic Sweden AB", "why": "regional entity of NG Group (Norsk Gjenvinning), which check.py answers ALREADY DELIVERED (b03, as NG Group); ngsweden.se did not resolve"}
+{"name": "Nippon Sanso Norge AS", "why": "not a separate company: Norwegian entity of Nippon Sanso Holdings (check.py: 'Nippon Sanso' LISTED?, Tokyo); one prospect with Nippon Sanso Matheson already on the list"}
+{"name": "Mead Johnson China", "why": "same brand as Mead Johnson, ALREADY DELIVERED (b03); the Greater China business is a regional unit of the brand (Primavera Capital portfolio page lists it), so one prospect under the brand already sent"}
+{"name": "JAT Holdings", "why": "listed (Colombo Stock Exchange, ticker JAT.N0000; https://www.jatholdings.com/investor-relations/)"}
+{"name": "Javedan", "why": "listed (Pakistan Stock Exchange, ticker JVDC; https://en.wikipedia.org/wiki/Javedan_Corporation)"}
+{"name": "Sandro Maje Claudie Pierlot", "why": "listed: SMCP, Euronext Paris, ticker SMCP (https://www.smcp.com/en/finance/)"}
+{"name": "Theon Sensors", "why": "not a separate company: Greek operating name of THEON International, listed on the Amsterdam exchange since Feb 2024 (https://theon.com/investors/; the page does not name 'Theon Sensors' itself)"}
+{"name": "Moov Africa Togo", "why": "not a separate company: national operator of the Moov Africa brand of Maroc Telecom (listed Casablanca and Euronext Paris, ticker IAM; https://en.wikipedia.org/wiki/Maroc_Telecom); iam.ma refused (403)"}
+{"name": "Hele", "why": "not a separate company: retail fuel brand of Par Pacific (listed NYSE American, PARR; https://www.parpacific.com/ and https://en.wikipedia.org/wiki/Par_Pacific_Holdings); hele.com is a domain for sale"}
+{"name": "Spectra-Physics", "why": "not a separate company: 'a brand within the MKS Photonics Solutions division' of MKS Inc. (NASDAQ: MKSI) per https://www.spectra-physics.com/"}
+{"name": "GM Defense", "why": "same-brand subsidiary of General Motors (listed NYSE; GM's Cadillac is an F1 team entry, check.py F1 PARTNER for General Motors); listed in GM's SEC exhibit 21 (source in input)"}
+{"name": "Car Next Door", "why": "acquired by Uber: carnextdoor.com.au redirects (301) to uber.com/au/en/u/uber-rent/; not a separate brand any more"}
+{"name": "Zipfer", "why": "beer brand of Brauerei Zipf, part of Brau Union Österreich, majority-owned by Heineken (F1 partner, beer category) per https://de.wikipedia.org/wiki/Brauerei_Zipf"}
+{"name": "Busabout Wagga Wagga", "why": "same company as Busabout (input line 1): Busabout's Wagga Wagga operation (busabout.com.au redirects to busaboutwagga.com.au)"}
