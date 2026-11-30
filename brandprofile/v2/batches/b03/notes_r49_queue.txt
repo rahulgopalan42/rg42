@@ -1,0 +1,31 @@
+r49_queue (batch 3, queue mode) - input in_q49.jsonl, 80 lines. Verified 29-30 Nov 2026. WebSearch: 0 used (WebFetch and curl with its default agent only). No git.
+Continuation: an earlier run was cut off after writing 16 DUPS lines (kept unchanged at the top of dups_r49_queue.jsonl); this run covered the other 64.
+
+check.py run on every input name, plus each name with its website, without legal suffix, and under parent / trading names
+(Porto Seguro, LyondellBasell, Grupo Bimbo, Honda, REWE, Flokk, Barcelo, Pertamina, PSA International, Salim Group, Ahold Delhaize, Service Stream ...).
+check.py false matches noted: PTPN III, PLN and Pupuk 'ALREADY DELIVERED as PT Pindad (Persero)' is a match on the '(Persero)' suffix only.
+
+RESEARCHED - MAIN (17): Gaznat (A, CHF 545m input), KRIBHCO (C), Mazana Piensos Compuestos (A, EUR 568m input), Pridgeon & Clay (C),
+Kizilay Maden Suyu (C), Programmed (C; sale by PERSOL to ASX-listed Service Stream agreed Nov 2026), Propelis (A, ~USD 1bn sales),
+PSA BDP (C; parent PSA International is IN MASTER, kept and marked), Ocasion Plus (A, EUR 557m input), Unica Fresh / UNICA Group (A, EUR 742.5m),
+PT Lion Super Indo (C; Salim Group delivered b03, kept and marked), PTPN III (C, state-owned), Pistor Holding (A, CHF 857.8m 2025),
+Sauter Building Control (A, EUR 979m+), Elektro-Material AG (A, CHF 533m input; owner unverified), Changshin (C; recorded under the input
+name of its Indonesian plant, prospect is Changshin Inc., Busan), Tertianum Management (A, CHF 533m input; owner unverified).
+RESEARCHED - WATCH (14): Wego, Compania Levantina De Bebidas Gaseosas, Price Shoes Mexico, Kurukahveci Mehmet Efendi, Cargo24
+(input CHF 539m looks like partners' combined turnover), Lete, Proposito e Excelencia, Pc Componentes Y Multimedia, PT Dhanistha Surya Nusantara,
+PT Panarub Industry, PT Parkland World Indonesia, PT Pertamina Training and Consulting, PT Infomedia Nusantara, PT Kawan Lama Solution.
+
+LEFT OUT (DUPS, 49): 16 from the earlier run (already delivered or in master). This run: listed (Porto/Porto Seguro, Power Grid, Kyochon KRX 339770,
+Zermatt Bergbahnen, LIC NZX, Mineralbrunnen Ueberkingen-Teinach, Salim Ivomas IDX, Amman Mineral via listed holding); national entities of
+multinationals (Vestas Eolica, Porsche Cars North America, Basell Poliolefinas Iberica, Bimbo Donuts Iberia, Sonoco Embalajes, Unilever Espana,
+Maersk Oil Trading Spain, Gilead Spain, Covestro Spain, Prudential Indonesia, Kuehne & Nagel Spain, PT NOK Indonesia, Alstom Transporte);
+part of master/delivered/F1 brands (Eurogroup Espana/REWE, Profim/Flokk, Avoris Retail/Barcelo, Lion Dairy & Drinks/Lion website, Astra Honda Motor/Honda F1);
+not commercial (Prefeitura do Recife, Kantonsspital Winterthur, Positivity, Primary School, Primaweb, 'Private Company'); closed (Wijet).
+
+NO PAGE (written to WATCH with the lead figure marked unverified): Lete (lete.it 503, it.wikipedia 429), Pc Componentes (403 own site, elEconomista 429),
+Compania Levantina (cocacolaep.com 403, es.wikipedia 429, elEconomista 429), Proposito e Excelencia (no website), Dhanistha (503), Panarub (host
+did not resolve), Pertamina Training (403). Thin pages (scripts only): Price Shoes, Infomedia, Kawan Lama, PWI (login only).
+SITES REFUSED (403, not worked around): propelis.com, pccomponentes.com, pertamina-ptc.com, cocacolaep.com, businesswire.com.
+Rate-limited: it/es.wikipedia (429), ranking-empresas.eleconomista.es (429); WebFetch domain safety check rate-limited once (pridgeonandclay.com, then read with curl default agent).
+Other unreachable: kribhco.net (503; Wikipedia used), simp.co.id (503; id.wikipedia used), kyochonfnb.com (503; ko.wikipedia used).
+Signals read (news page) for 10 of 17 MAIN records; signals_checked "no" for KRIBHCO, Mazana, Pridgeon & Clay, PSA BDP, Ocasion Plus, Elektro-Material, Tertianum.

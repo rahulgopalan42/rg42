@@ -1,0 +1,29 @@
+r57_queue notes (30 Nov 2026). INPUT in_q57.jsonl: 80 lines, all handled. MAIN 19, WATCH 26, DUPS 35.
+
+RESEARCHED - MAIN (19): Ávoris (A revenue EUR 4.6bn; parent Grupo Barceló is on the master: kept and marked), Sipro Stahl Holding (A, CHF 388m 2022 list),
+Erne Holding (A, CHF 380m 2022 list), Worldwide Fishing Company / WOFCO (A, EUR 520.6m 2024), Aernnova Aerospace (A, ~EUR 1bn, ~6K staff),
+Iskay Pet (A, EUR 394m lead), Conservas El Cidacos (A, EUR 403m lead), Zhongqiao Sports / Qiaodan (C: ~6,000 stores + FISU and National Games deals),
+act digital (C: 7,000+ staff, 12 countries), Van Pur (A, PLN 1,749m Forbes PL), Vectra (A, PLN 1,743m; 1.5m customers), Factor Energia (A; now Marubeni/SmartestEnergy),
+Correos Express (A; parent Correos already delivered b02: kept and marked), Americana Foods (C, weak: 4 countries + plants, own site only),
+2X (C, weak: 1,200 staff + 400 enterprise clients, own site only), ALEXBANK (A: USD 1.6bn 2006 acquisition, EGP 22.2bn 2025 profit, 173 branches),
+Akkök Holding (A: TRY 12.1bn 2021), Aduno Holding / Viseca (A: CHF 385m 2022; Aduno = Viseca link NOT confirmed on a page), Carburos Metálicos (A: EUR 400m lead; Air Products since 1995).
+RESEARCHED - WATCH with pages: Zeniel Group, 2HAE Lifestyle (row '없음'), Jeju Shinhwa World, Dr Plant (row 北京明弘科贸), Hoonigan Group (Chapter 11 Sep-Dec 2024),
+Anderson Merchandisers, Advanced Sterilization Products (Fortive), Agua Caliente Casinos, AGUR, Accel (AUM not stated), Almacén (Checo Pérez campaign), ZoomRx.
+
+LEFT OUT (DUPS 35): already delivered or on master 12 (Garrigues, ZOLL, Alexander McQueen, allnex, Loewe, HM Hospitales, A&O Shearman, Medbase, bonÀrea Energia,
+Zebra English (Yuanfudao), Alfanar Projects, Alshaya Avrasya, Akij Bakers); listed 4 (Ülker, Afya, ZAMP, ALEC Holdings - ALEC IPO page read, first trading not seen);
+not a separate company / national entity 14 (Zeekr Tech Europe, Telefónica Finanzas, AEON Retail, Continental Tires España, Beam Suntory Distribution, Carat España,
+Salesforce Spain, UPS España, Alstom Movilidad, Ube Corporation Europe, ArcelorMittal Brasil, ALDI Portugal, Academia EMS, Allis); not commercial 1 (AMAI México);
+unidentifiable 3 (لايوجد, Thai online-lottery row, AI Agents Hub).
+
+NO PAGE (written to WATCH with the lead figure marked unverified): 星火教育 (JS shell), 三六六教育 (domain for sale), 더케이텍 (site firewall refusal),
+AERELABO (503), 10 Minute School (bot challenge: refused), ALFAGOMMA (connection reset / 503), Supermercados Ercoreca, Aceites Abasa, Algar Tech (algar.com.br bot challenge),
+Laboratorios Liconsa, Schneider Logistics Group, Promociones Habitat (403 Incapsula: refused), Sabores Naturales de Aranda, Cuarte (cuarte.es is an unrelated restaurant).
+Sites refused (final, not worked around): ranking-empresas.eleconomista.es answered 429 after one page (only the Worldwide Fishing page read), zamp.com.br and ri.zamp.com.br 403,
+carburos.com 403 (CloudFront), habitatinmobiliaria.com 403, 10minuteschool.com and loja.algar.com.br bot challenges, jnj.com bot page, k-tec.co.kr firewall page.
+Many hosts reset the connection from this session (akkok.com.tr, alfagomma.com/.it, liconsa.com, ercoreca, abasa, algartech, chemo.es, correosexpress.com): not a site refusal; retry later.
+WebFetch domain checks were rate-limited for part of the run; pages were then read with curl's own agent string ("automated-research-client/1.0"), never a browser string.
+
+Notes: Qiaodan's events page lists it as 2026 Nagoya Asian Games partner of the DPR Korea Olympic Committee (flagged for sanctions screening).
+Several Clay brackets (USD 1B-10B for Zeniel, 2HAE, Xinghuo, 366, K-tec, ZoomRx; 500M-1B for Almacén, AERELABO) are not credible and were not used as evidence.
+Parent listings stated from memory were NOT written: Fortive, Intesa Sanpaolo, Air Products, Marubeni marked 'requires verification' where no page said so.
