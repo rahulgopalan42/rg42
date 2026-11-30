@@ -232,6 +232,11 @@ def load(only=None):
             for f in ('fin', 'signals', 'sponsorships', 'alt_indicators'):
                 have = {json.dumps(x, sort_keys=True) for x in (win.get(f) or [])}
                 win[f] = (win.get(f) or []) + [x for x in (lose.get(f) or []) if json.dumps(x, sort_keys=True) not in have]
+            # a merge must not lose what the other record knew (30 Nov 2026: El Recreo fell to a ranking-only lead and Topshop to
+            # Verification Required when a thinner new record won): the pages of both are kept, and a field the winner left empty is filled
+            win['sources'] = list(win.get('sources') or []) + [x for x in (lose.get('sources') or []) if x not in (win.get('sources') or [])]
+            for k, v in lose.items():
+                if not k.startswith('_') and k not in ('name', 'sources') and not win.get(k) and v: win[k] = v
             best[k0] = win; xdup.append((clean(lose['name']), lose['_cluster'], win['_cluster']))
         for k in keys: alias[k] = k0
     out = []

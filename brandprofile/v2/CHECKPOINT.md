@@ -1,6 +1,29 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 30 Nov 2026 10:25 UTC (newest; read this first)
+## STATE AT 30 Nov 2026 11:25 UTC (newest; read this first)
+
+RESEARCH IS STOPPED. The account's weekly limit for the Opus model was reached at about 10:42 UTC on 30 Nov ("You've hit your weekly
+limit · resets Dec 7, 4am (UTC) · out of usage credits"): this is the allowance that reset at 04:00 the same morning, so twenty Opus
+researchers used a week's allowance in under seven hours and the next reset is a WEEK away, not a day. Fifteen agents were cut off:
+h500 to h513 and z12_final_checks (what each had written is in launch_log.md; their keys are back at the head of pending.txt).
+A one-word probe at 11:13 showed the Sonnet model still runs. Whether to continue on Sonnet (drawing on the allowance this session
+itself runs on), add credits, or wait for 7 Dec is the USER'S decision: asked at 11:25, not answered. Until they answer: launch nothing.
+Check-ins: 1 Dec 00:10 UTC (Crunchbase as a cross-check only, from this session, no researchers), 7 Dec 04:15 UTC (resume). The
+14:10 fallback of 30 Nov is disabled.
+
+Sent 11:18 UTC: 18,684 qualified (High 11, Medium 969, Watchlist 10,958, Low 6,746; Tier 1 208, Tier 2 779, Tier 3 3,243, Tier 4
+6,252, Tier 5 3,505, no tier 4,697), 12,006 on Verification Required; list page version 20; coverage workbook 11:20. Against the
+10:16 file (tools/diffsent.py): Operative (formerly SintecMedia) and 中乔体育 are back; 24 ranked rows are not there under the same
+name: 6 renamed or merged and still ranked, 3 removed as repeats of a kept row (Clayens NP, Grupo Adium, Pershing Square), 2 held
+(Carso Energy for a name overlap, Dumarey Group for an F1 check), 12 Australian rows dropped to ranking-only leads, and Axéréal now
+"insufficient capacity". 94 rows are held for 54 name-overlap pairs not yet reviewed (pairs_new.txt 26, within_26 28): a review
+needs a subagent, so it waits.
+
+A third merge weakness was fixed at 11:13 (build.py): when two records of one company merge, the pages of both are kept and a field the
+winner left empty is filled from the other. Before that, a thinner new record could win and lose the older record's own page or
+indicators (El Recreo fell to a ranking-only lead, Topshop to Verification Required, in a build that was never sent).
+
+## STATE AT 30 Nov 2026 10:25 UTC
 
 Sent 10:16 UTC: `reports/F1-New-Brands-Research-Only.xlsx` (as one .xls card): 18,269 qualified (High 11, Medium 960, Watchlist 10,773,
 Low 6,525; Tier 1 207, Tier 2 768, Tier 3 3,221, Tier 4 6,169, Tier 5 3,380, no tier 4,524), 11,170 on Verification Required.

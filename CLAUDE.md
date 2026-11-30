@@ -128,7 +128,8 @@ Standing points from it:
   An interim build uses `--hold` (pairs not yet reviewed and `hold_extra.txt` names stay out). The session can stall when every
   researcher finishes at once: the user then has to nudge it, so before ending a turn make sure researchers are running and
   that a check-in is scheduled. State and next steps: top of `brandprofile/v2/CHECKPOINT.md`.
-  Latest interim files: 30 Nov 10:15 UTC, 18,269 qualified and 11,170 to verify (sent 10:16); coverage workbook 10:21 (says 18,378).
+  Latest interim files: 30 Nov 11:17 UTC, 18,684 qualified and 12,006 to verify (sent 11:18, with Operative and 中乔体育 back);
+  coverage workbook 11:20 (same counts; register 110,904, not yet researched 61,381).
   The run stopped at 22:08 UTC on 29 Nov on the account's weekly usage limit ("out of usage credits"; the second time) and
   resumed at 04:22 on 30 Nov after the 04:00 reset: at twenty researchers one allowance lasts about six hours, and the user was
   told so and that the run continues at full speed unless they say otherwise. After a stop the old agents cannot be addressed:
@@ -232,6 +233,17 @@ Standing points from it:
   30 Nov). `to_xls.py` overwrites its output, so no removal is needed. Run long chains with the Bash tool's own background option.
 - Access wording added 30 Nov (qh.py and prompts): a failed or rate-limited WebFetch safety check is not a go-ahead to read the
   site with curl; an HTTP 429 is a refusal. A read obtained that way is not used (Yarych Confectionery, h454).
+- RESEARCH STOPPED on 30 Nov 2026 at about 10:42 UTC: the account's weekly limit for the Opus model ("You've hit your weekly
+  limit · resets Dec 7, 4am (UTC) · out of usage credits"). The allowance that reset at 04:00 that morning lasted under seven hours
+  at twenty Opus researchers, and the next reset is a WEEK away. A one-word probe showed the Sonnet model still runs. Continuing
+  on Sonnet would draw on the allowance this session itself runs on, so it is the user's decision: asked on 30 Nov 11:25 (continue
+  on Sonnet at a lower pace, add credits, or wait for 7 Dec). Until they answer, launch nothing. Cut-off keys h500 to h513 and
+  z12_final_checks are at the head of `batches/b03/pending.txt`; check-ins: 1 Dec 00:10 UTC (Crunchbase cross-check from this session
+  only) and 7 Dec 04:15 UTC (resume). When research resumes, run FIFTEEN at once, not twenty: with twenty the shared page reader's
+  safety check was rate-limited and "no page" rows rose from about 10 to 25-39 a file.
+- A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
+  30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
+  (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.
