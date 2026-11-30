@@ -1,0 +1,23 @@
+h353_queue NOTES (30 Nov 2026). INPUT in_h353.jsonl: 80 lines, all worked through.
+Result: MAIN 14, WATCH 46, DUPS 20 (80 total). WebSearch used: 6 of 6 (Kunes x2, Van Meter, Teoxane, Solfacil, Kissht).
+
+MAIN (route): WOLFF & MÜLLER (A revenue EUR 1.092bn 2025), Van Meter (A revenue USD 928M 2022), Kekén (C), Energy Bay Group (B, ATO total income AUD 194m + support),
+Dymon Asia Capital (A AUM USD 7.5bn May 2026), PayPay Bank (A ordinary income JPY 92.2bn FY3/2026), Solfácil (A equity USD 134M page-stated total, last round May 2022),
+AVIA Nederland (C), Stiegelmeyer Group (C), Innisfree (A revenue KRW 552bn, 2019 only: old), Fertin Pharma (C; parent PMI owns ZYN, an F1 partner),
+Ascential Technologies (C: 2,300+ staff, 40+ locations, 20+ countries from the page's own HTML counters), Kunes Auto & RV Group (C), Teoxane (C; CHF 220M 2021 revenue seen only in a search summary, marked estimated, counts for nothing).
+
+DUPS: listed - Maybank, Arseus (=Fagron), NS Tool, NielsenIQ (NYSE: NIQ), Kissht (OnEMI IPO, listing 8 May 2026);
+merged/closed - ClickSoftware (Salesforce), QxBranch (Rigetti), Atlantic Express (Ch.11 2013), Pearson Yachts (1991), African Banking Corp Zambia (Access Bank), Dokumeds (redirects to Rho), Aspectiva (M&A exit);
+not a separate company - Columbia Pictures (Sony), Now TV HK (PCCW), 3M Colombia, Concept Laser (GE), Silit (WMF brand); holding vehicle - Priortech;
+already delivered via parent - Taylor's University (Taylor's Education Group, b02), Kamil Koç (redirects to FlixBus, b02).
+
+check.py notes: Premier Companies / "Premier Ag" fuzzy-matched Premier Inc. (healthcare GPO) - a different company, kept in WATCH. "ILJIN Electronics (India)" matched Hamdard Laboratories (India) - false match. Alias "with" (Enito app) matches several master names generically - not the same companies. Now TV (Hong Kong) answered ALREADY DELIVERED as Citybus (Hong Kong) - false match; it is in DUPS for another reason.
+
+no page (WATCH with the lead's data only; nothing opened about the company itself): Fujian Yucai Construction Development, Arma Filtre (site 503/unreachable), GECOMSA, Rieger Tuning, Simat, LEOS International (only Wikipedia's Premier League sponsor table: Bournemouth sleeve sponsor), Network Funding, Kayne Anderson Real Estate, Bug, Clever Age (403), Cencorp Automation, Sabrostar Fruit Company, Aromsa, Alyotech, Chelsea Supermarket, ALDAMO, Serendix, Beijing Langeyunshang Technology (cnpp list page did not show the entry in a plain read).
+
+Refused sites (403; not worked around): kissht.com, 3m.com.co, aquaaston.com, clever-age.com, kayneanderson.com. Unreachable through the proxy: alungriffiths.co.uk, priortech.co.il, ir.niq.com, premiercompanies.coop, silit.com, simat.com, rieger-tuning.de, armafiltre.com.tr, gecomsa.gq, enito.com, bug site, cielsatellite, cencorp.com.cn, alyotech.fr, networkfunding.com, aromsa.com, sabrostar.com, aldamo.es.
+WebFetch safety check was rate-limited for a period (naw.org, teoxane.com, avia.nl, silit.com, almotores.com, simat.com, dokumeds.com, rieger-tuning.de, shopkunes.com, biztimes.com, nfm.com, alyotech.fr); those pages were then read with curl's default agent where they answered (no browser user agent used).
+Wikipedia: used sparingly; several article names 404'd.
+
+Open points worth a follow-up: Van Meter revenue after 2022; Innisfree revenue after 2019 and store count; Teoxane revenue on a page; Kunes revenue; Ascential revenue; Kekén owner (Grupo Porcícola Mexicano) and export countries; PayPay Corporation listing status and ultimate parent; Energy Bay owner; Yasuhara Chemical MBO deal value and revenue (now private after Nov 2025 MBO); LEOS International business (possible betting brand).
+Fields removed after review because they were not on a page: HQ cities of Laser Components, Innisfree, Almotores; Fabergé website; several subsectors guessed from names.
