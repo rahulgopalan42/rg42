@@ -1,0 +1,39 @@
+h241_queue (queue mode), 30 Nov 2026. INPUT in_h241.jsonl: 79 lines, all handled (78 written + 1 not researched).
+MAIN 17 | WATCH 35 | DUPS 26 | not researched 1. Every line parses as JSON; no name twice across files.
+
+MAIN: Route A - Western Canada Lottery Corporation (CAD 1.50bn sales F26, annual report), Bank Jakarta (ex Bank DKI; IDR 3.88tn revenue 2025,
+99.98% Jakarta province; rebrand Jun 2025 and IPO roadmap), Arcada Company (RON 1,406m 2024 turnover, RON 371m profit - the lead's EUR 124.7m
+disagrees with the same directory page; check registry), Critical Start (USD 215m+ Vista, Apr 2022), BigTime Software (USD 100m Vista, 2022),
+Diraq (USD 140m+ 'raised', company page; may include grants - flagged), Energy Singularity (about RMB 800m over two rounds 2022-23, PEdaily).
+Route B - Sporty City S.A.S. (COP 564.5bn revenue, 16% net margin; trading brand unknown). Route C - BlueCross BlueShield of Tennessee (6,600 staff,
+3.4m members), Arcapita (USD 30bn+ cumulative transactions, 6 countries; 2012 Chapter 11 noted), Chilli Beans (700 stores, 11 countries),
+Farmer Boys (100+ restaurants, 1,600+ female staff), AGILOX (Carlyle; Siemens/BMW; 3 countries), Greenstone (400k customers 2016; AU/NZ/CA),
+IMS Group Nepal (20+ companies, 1,300 outlets), Chiomenti (470+ professionals, 4 countries), Groupe Roxane (world no. 3 in waters, 3 countries).
+
+DUPS 26: listed 7 (Cebu Pacific, Umicore, I&M Group, Docebo, AsiaSoft/Asphere, Bel Fuse [SEC 10-K filer], Sichuan MinJiang Hydropower = 600131
+renamed 国网信通); master/delivered 8 (Barracuda = Barracuda Networks, Crowe Malaysia = Crowe, Clark Group, Gerber Collision,
+Lovol, Notore, Armada Sunset Holdings = Armada, Americanet = Vero Internet); not separate / national entity 7 (Cboe Europe, Constantia Propak =
+Constantia Flexibles [delivered b02], Daimler Colombia, Petit Forestier España, PAN Financeira (requires verification), AMP Life (Resolution Life),
+Hammerhead (site redirects to SRAM)); closed 1 (CIBanco, in liquidation since Oct 2025); holding vehicle 1 (Manara Minerals; parent Ma'aden is an F1
+partner); not a commercial prospect 1 (Leumit, Israeli health fund); compliance 1 (S. Alam Group: government probe, asset freezes - excluded pending
+the user's decision; it would meet Route C).
+
+WATCH, 'no page' (lead figure kept, marked unverified): Tukuma Piens (EUR 112.7m registry figure; site does not resolve), Sapphire Cattle Company
+(AUD 215.2m ATO figure), Copia Global (site 522 / 'coming soon'), Carslan (503), Cranchi (503), Savers Health & Beauty (savers.co.uk and aswatson.com
+403), Fleetio (403), Atlas Maritime (site does not resolve).
+WATCH, page opened but no route shown: Wooam Construction, Bako Group, Solid Gruppen (NOK 1,527m directory figure, Route B band, no support),
+Chooks-to-Go (1,800 stores; parent Bounty Agro Ventures is the better prospect), David Evans and Associates (1,088 ESOP staff), Appenzeller Bier
+(Tour de Suisse partner), Angkas, Baudelet Environnement, Beilitehuaxue, Nara Kotsu (JPY 20.0bn, Route B band, Kintetsu subsidiary), Alameda
+Electrical, Akkord, Kagoya, Experion Developers, Copperweld (120 staff), Naheed, Castle Automotive Group, Azalai Hotels, Apollo Automobil (45 staff),
+E1 Series (a rights holder), Element Critical, Bianchi Industry, SME Steel, Buzil, Oriental Trading Company (2,000 staff 2016), Heetch (EUR 19.5m
+funding found), Cobi (licensing angle).
+
+Not researched: BRI Group - only page is the 2025 J1 League article (Tokyo Verdy shorts sponsor 'BRI Group'); no company page or website identified.
+
+Leads for a later run: Petit Forestier (French parent, check.py NEW), Bounty Agro Ventures (NEW), Sporty City trading brand, Volunteer State Health Plan.
+WebSearch used: 6 of 6 (Critical Start, Manara Minerals, CIBanco, Sichuan MinJiang, Carslan [no result], Energy Singularity). Each figure used from a
+search was then read on a page, except the Bregal Sagemount USD 40m (2019) and the MinJiang rename (page check rate-limited: cn.investing.com).
+Refused (403, not retried another way): crowe.com, orientaltrading.com, savers.co.uk, aswatson.com, fleetio.com, cibanco.com, bancopan.com.br,
+ir.belfuse.com. Did not resolve: imgroup.co.ke, tukuma-piens.lv, tukumapiens.lv, atlasmaritime.gr, sportycity.com.co, groupe-roxane.com.
+Conversions not on the brief's list: RON (4.97/EUR), COP 0.000245, IDR 0.000062 - stated in exception_note.
+Signals read for 13 records (signals_checked yes); the rest "no" (news page refused or absent).

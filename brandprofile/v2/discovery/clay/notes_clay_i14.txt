@@ -1,0 +1,36 @@
+clay_i14 notes (30 Nov 2026). MODE clay, deeper paging. Industries: Computer Games; Advertising Services; Wellness and Fitness Services; Media Production.
+Industry line page caps: P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M). Search tools only (search-companies, load-more-search-results); no enrichment, no render, no WebSearch.
+Filter on every query: industry = "<industry>" and company_type in ("Privately Held","Partnership","Self Owned") and annual_revenue in (<brackets>).
+OUT: v2/discovery/clay/clay_i14.jsonl (355 rows). 18 pages read in total.
+
+Computer Games
+- 1B-10B,10B-100B,100B-1T: 1 page, 17 rows. hasMore=false (complete).
+- 500M-1B: 1 page, 18 rows. hasMore=false (complete).
+- 200M-500M: 1 page (P3 cap), 20 rows. hasMore=true -> UNFINISHED (page 2+ not read).
+
+Advertising Services
+- 1B+: 2 pages (P1 cap), 40 rows. hasMore=true after page 2 -> UNFINISHED (page 3+ not read).
+- 500M-1B: 2 pages (P2 cap), 40 rows. hasMore=true after page 2 -> UNFINISHED.
+- 200M-500M: 1 page (P3 cap), 20 rows. hasMore=true -> UNFINISHED.
+
+Wellness and Fitness Services
+- 1B+: 2 pages, 40 rows. hasMore=true after page 2 -> UNFINISHED.
+- 500M-1B: 2 pages, 40 rows. hasMore=true after page 2 -> UNFINISHED.
+- 200M-500M: 1 page, 20 rows. hasMore=true -> UNFINISHED.
+
+Media Production
+- 1B+: 2 pages, 40 rows. hasMore=true after page 2 -> UNFINISHED.
+- 500M-1B: 2 pages, 40 rows. hasMore=true after page 2 -> UNFINISHED.
+- 200M-500M: 1 page, 20 rows. hasMore=true -> UNFINISHED.
+
+All four industries reached. Every group except Computer Games 1B+ and 500M-1B stopped at the page cap with more pages remaining.
+
+Data quality: Clay's revenue bracket is unreliable for many rows (fan pages, one-person pages, "Private Company", "None", "Retired",
+LinkedIn job boards, deactivated pages show 1B+). Many rows are country units or agencies of listed groups (dentsu, Publicis, WPP/Ogilvy,
+Omnicom, JCDecaux units, Bupa units, Herbalife India, Sanoma, Banijay/Endemol, Fremantle/RTL, Rovio (SEGA), Mojang (Microsoft),
+Playground Games (Microsoft), Amazing Seasun (Kingsoft, SEHK 3888), WeTest (Tencent), Zawya (LSEG)). Espaçolaser description says it
+completed an IPO on B3 in 2021; Farmashop says it is running a public share offer. Left in for the later filter as the brief says.
+Descriptions copied from Clay only; no facts added.
+
+disc_check.py result: NEW 211, IN MASTER 46, ALREADY DELIVERED 46, POSSIBLE 41, LISTED 8, F1 PARTNER 3 (total 355).
+All lines parse as JSON (disc_check read every line).
