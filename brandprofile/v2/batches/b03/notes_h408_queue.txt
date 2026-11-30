@@ -1,0 +1,37 @@
+NOTES h408_queue (queue researcher, 30 Nov 2026). INPUT in_h408.jsonl: 80 lines, all handled.
+
+COUNTS: MAIN 9 | WATCH 52 | DUPS 19 | total 80.
+check.py run on every name (with website where known) and again on short forms, names without legal suffix, English/legal forms,
+Chinese/Korean names, trading names and parents (Revelyst, Al Mada, Quala, A+E Networks, Associa, Kogan.com, Zynga, Sabanci, HYBE ...).
+WebSearch used: 6 of 6 (Associations=Associa, Bushnell owner, Agent Provocateur owner, Saudi Qaid sponsorships, Hushi listing, Heesung group).
+Pages read with WebFetch, or curl with its default agent (Supersociedades xlsx, Grant Thornton Hertfordshire PDF); no user-agent change.
+
+MAIN (route, basis):
+- SAVE Venezia (A, revenue EUR 199.1m 2017, EBITDA EUR 94.5m; delisted 2017; Agora = DWS 40% / Infravia 40% / Marchi 20%; figures old).
+- Saudi Qaid Transport (A sponsorship: Al-Ahli 3-year sleeve deal Dec 2025 + sleeves of five other Pro League clubs; no company figures; low conf).
+- Eta2u (B, RON 446m 2024 revenue, profitable 2020-24), SEGURIDAD SUPERIOR (B, COP 429.0bn 2024, net COP 8.4bn; checked in the Supersociedades file),
+  Productos Florida (B, EUR 113.2m 2025, net EUR 4.9m, EBITDA EUR 8.8m).
+- Route C: 2U (post-Chapter 11 private; 2,961 staff 2022, 250+ partners, edX; no revenue), Pye-Barker Fire & Safety (about 250 locations in 47 states, #3 SDM 100;
+  Leonard Green), Libri (850 staff, supplies 4,000+ bookshops; owner unconfirmed), Postimees Grupp (550+ staff, EUR 70m tax-board turnover).
+
+WATCH worth a second look: Heesung Group (newly designated FTC public-disclosure group, assets KRW 5tn+; no revenue / affiliates found); Oakfield Food Group
+(rank 14 Hertfordshire private companies by turnover); Stm Trucks & Machinery (AUD 181.9m ATO, B band, no support); Panda Aluminyum (USD 80m exports, B band);
+Aftenposten (NOK 1.3bn directory turnover, Schibsted); La Maison du Chocolat (Savencia); Activos Chile (27,840 workers declared to SII, one indicator);
+Headlands Technologies (quant trading, 5 offices); Agent Provocateur (GBP 18.1m 2018, loss).
+
+LEFT OUT (DUPS): IN MASTER: Skadden, Rugenwalder (Rugenwalder Muhle), SNI (= Al Mada); ALREADY DELIVERED: Quala Ecuador (Quala), A+E Global Media
+(= A+E Networks, renamed 2025), Associations (= Associa); listed: Habib Bank (PSX), Pakuwon Jati (IDX), Supermax (Bursa), Hushi Electronics (SZSE 002463);
+not a separate company: Coca-Cola Europacific Partners Belgium, Fanta, Bushnell (brand of Revelyst, IN MASTER), Kogan Mobile (Kogan.com, ASX),
+Infinity Quick (acquired by Zynga), Sabanci Building Solutions (Sabanci Holding business line); not a commercial prospect: BKK (Budapest transport authority);
+closed: Adarma (administration Jul 2025), BK Tag (bankrupt 2005).
+
+NO PAGE (WATCH with lead data only): Huddle Productions (domain for sale), Teacher Jobs (domain parked), Sam Pack Auto Group (403), Transfera Logistics,
+Penhalonga, Accompany Health (307 loop), Centralpoint (403), CML / Cambridge Mechatronics (403), RoomMe, Althea Medical, ITS Science & Medical,
+Atlas For Men (403; unquote 429), Clark Oil (CSP 403; no site), Oakfield Food Group, Ciceley Limited, Stm Trucks & Machinery, Panda Aluminyum,
+Anhui Huachuang New Material, Anhui Huanxin Group, Qromis, fieten olie, Aston (ARCC borrower, unidentified), Endor Technologies.
+REFUSED SITES (403, not retried): veniceairport.it, agentprovocateur.com, sampack.com, kogan.com, centralpoint.nl, cambridgemechatronics.com, atlasformen.fr,
+cspdailynews.com, cocacolaep.com, catch.co.kr, uk.fashionnetwork.com. 429: unquote.com.
+Did not connect / 503 / not resolvable: onexshipyards.com, qromis.com, fieten.nl, wuspcb.com, huanxin.com, ahhuanxin.com, heesung.co.kr, ethealthcare.com.cn,
+stmtrucks.com.au, stmtrucks.com, oakfieldfoods.co.uk, bktag.se, endortechnology.com, clarkoilco.com, alqaid.com.sa, florida-group.com.
+Signals pages read for: 2U, Pye-Barker, Saudi Qaid (club announcement); all others "signals_checked": "no".
+Figures read only in search-result summaries: Bushnell / Revelyst sale (used only for the DUPS reason), Hushi listing (DUPS reason). No MAIN figure rests on a snippet.
