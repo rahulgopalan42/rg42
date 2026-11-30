@@ -1,0 +1,21 @@
+h489_queue NOTES (30 Nov 2026). INPUT in_h489.jsonl: 80 lines, all handled.
+
+RESEARCHED
+MAIN (16): Pershing Square Capital Management (A, AUM USD 19.7bn), Knights Brown (A, revenue GBP 136m), Insitu (C), Mellow Mushroom (A on an estimated revenue; C also), Unisun New Energy Group [input "Lianshengxin Energy"] (C), Aruna (C), Golf Dondurma (C, low), Inocea Group (C; owns Davie Shipbuilding, Helsinki Shipyard, Gulf Copper), Jacuzzi Brands (C), Louis Motorrad (A, EUR 270m, 2015 figure), Banque Hottinguer [input "Messieurs Hottinguer & Cie - Gestion Privee"] (A, AUM about EUR 5.1bn), Rymel (B, revenue about USD 90m plus high profit), Fellowmind [input "Fellowmind Denmark A/S"; group record] (C, low), Veritas Petroleum Services (C, low), British Engineering Services / BES Group (C), Perseverance Asset Management (A, AUM USD 14bn).
+WATCH (45): no route shown, or Route B band without support, or no page. Includes Hippopotamus (EUR 93.3m, parent Groupe Bertrand IN MASTER), CVS Lane, Falconrest, Proalco, Agrisol, Proleasing Motors, Natur-Energi (Route B band figures), Arta Finance (USD 90m round, Nov 2022, from headline links only), Groucho Club, SheerID, EAG Laboratories (Eurofins unit), CISPDR (ENR rank only), and early-stage start-ups.
+LEFT OUT (DUPS, 19): listed: MOL, Shanghai ANE (HKEX 9956). Not separate / acquired: Actix (Amdocs), Arkin Net (VMware), Airespace (Cisco 2005), Cellwize (Qualcomm 2022), Identiq (Incode, IN MASTER), Amino (redirects to Judi Health), TrackTik (Trackforce Valiant 2022), Marv Music (WMG JV label), Atech Advanced Solutions (Ayesa, IN MASTER), INTEGRA CEE (Clece, ALREADY DELIVERED), The Gritti Palace (single Marriott hotel). F1 partner group: Esmax Distribucion and Esmax Red (100% Aramco since 1 Mar 2024). Closed/not current: Mohawk Oil, ClinPhone. Not a commercial prospect: Pakistan Atomic Energy Commission, Pakistan Aeronautical Complex.
+
+NOT RESEARCHED / NO PAGE (written to WATCH with what the lead gave): GMED Healthcare (trendstop 403; gmed.be does not resolve), SAH (sahpetroleums.com does not resolve), LiangYiHui (site empty), OjajaMore, Beijing Kaixinwei, BR PJK Produce, Sapat Mobile, Salam Mobile (lead had no source).
+
+REFUSED OR BLOCKED SITES (not read by any other route): louis-moto.com 403; tracktik.com 403; businesswire.com 403; trackforce.com 403; counterworks.co.jp 403; trendstop.levif.be 403. WebFetch safety check rate-limited (tried once more later where noted): aramco.com, berkshirehathaway.com, aus.com, revivalanimal.com/about-us (later opened homepage), gimv.com (opened on retry), loqbox.com (opened on retry), hottinguer.com (retry gave 503), rymel.com.co (opened on retry), investindustrial.com (opened on retry), v-p-s.com (opened on retry). Hosts that did not resolve: sahpetroleums.com, gmed.be, atechsolutions.es, cvslane.com (cvslane.com.au used). proalco.com.co redirects to an unrelated site (not followed).
+
+WEBSEARCH used 6 of 6: TrackTik acquirer; Esmax/Aramco; Louis (Berkshire deal figures); Atech owner; Cellwize/Qualcomm; Natur-Energi owner. Figures taken from search summaries were confirmed on a page where one opened (CMS page for Louis, Arab News for Esmax, KFST PDF for Natur-Energi); the Louis deal value (Reuters via Yahoo) is marked estimated.
+
+FLAGS
+- Insitu: Archer (Archer Aviation, IN MASTER) announced in Aug 2026 a plan to buy Insitu from Boeing.
+- Louis Motorrad: Berkshire Hathaway subsidiary with its own brand (open question with the user on such subsidiaries).
+- Rymel: net result COP 98.8bn against revenue COP 367.9bn (2024) is unusually high; check filed accounts.
+- Mellow Mushroom revenue USD 395m is a Wikipedia infobox figure without a stated basis (marked estimated).
+- Hottinguer AUM is from French Wikipedia only (article flagged); just above USD 5bn.
+- Several Clay rows (Inocea, Insitu) carry revenue brackets: marked estimated/unverified; qualification rests on indicators.
+NEW LEADS SEEN (check.py NEW; not researched, outside this input): Trackforce Valiant (owns TrackTik); Judi Health / Capital Rx (absorbed Amino); NRGi a.m.b.a. (Danish co-operative energy group, owner of Natur-Energi since 2018); Davie Shipbuilding, Helsinki Shipyard, Gulf Copper are Inocea group companies (one prospect, not separate).

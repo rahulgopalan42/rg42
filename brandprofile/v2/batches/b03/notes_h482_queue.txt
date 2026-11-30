@@ -1,0 +1,38 @@
+NOTES h482_queue (queue researcher, 30 Nov 2026). INPUT in_h482.jsonl: 80 lines, all worked through.
+Totals: MAIN 15, WATCH 47, DUPS 18 (= 80).
+
+MAIN (route): Logan's Roadhouse (C), FORMULATRIX (C), BlueCat Networks (C; lead name "BlueCat Networks USA"), DISA Global Solutions (C),
+Foyer (A, earned premiums EUR 3.94bn FY2025 and EUR 32bn AUM, groupe.foyer.lu), Side Trading (B, RON 339.8m 2024, about USD 75M, at the
+bottom of the band), James Hargreaves (C), Emaresa (C), Muebles Jamar (B, COP 373.4bn from lead, file not re-opened), France Express (C),
+Aceable (A, company states over USD 100M raised), Safe-Guard Products International (C), Landauer (C, Fortive subsidiary, 9 countries),
+Exim Bank (Tanzania) (C, 4 countries, 30+ branches), Stockyard Group (B, AUD 165m ATO total income).
+Weak MAIN records (conf low, say so): DISA, James Hargreaves, Emaresa, Muebles Jamar, France Express, Exim Bank Tanzania.
+Foyer listing status: Wikipedia still says listed in Luxembourg/Brussels; a WebSearch result (not a page read) says it delisted in 2014.
+Recorded as "requires verification" in outstanding. Safe-Guard's H&F majority (Jul 2024) is from search-result summaries only (marked inferred).
+
+DUPS (18): listed - Meghna Petroleum (DSE/CSE), Ten Lifestyle Group (AIM); closed/merged - Chicago Burlington & Quincy (1970),
+Freedom Communications (2016), Friedman LLP (into Marcum, now CBIZ), Adallom (Microsoft 2015), TIA Technology (Sapiens 2020);
+not a separate company - Allnex Norway (allnex delivered b03), Applus Norcontrol (Applus delivered b02), Bilfinger Sweden (listed parent),
+Focus Media Brasil, Love Is Records (Sony Music Thailand label), Lovoo (ParshipMeet app brand), Ningxia Baichuan New Material
+(production subsidiary of SZSE-listed Baichuan 002455, confirmed in its 2023 annual report), Chiemsee-Bahn (1.9 km heritage line);
+not a commercial prospect - Dakar-Niger Railway; already delivered - Family Bank Kenya (b03), Forrest Group (b03 as Groupe Forrest International).
+
+check.py notes: "DISA" alias collides with delivered Grupo DISA (Spain, fuel) - different company, alias removed from DISA Global Solutions.
+Hello Group vs Hellobike, Exim Bank Tanzania vs Exim Bank of India, Aquila (laser power) vs Aquila Clean Energy, Premier Specialties vs
+Premier Inc., Interchem brands Natura/Aster vs Natura Bissé/Astera: all different companies (Interchem brand aliases removed).
+Lead corrections: "Beijing Hongdou Group" is 北京红都集团有限公司 (Hongdu tailoring), not Wuxi Hongdou (红豆); "Hello" (lead HQ Japan) is
+Hello Group, Centurion, South Africa; FORMULATRIX's own page gives Dubai (Formulatrix Trading FZCO) as HQ.
+
+No page (WATCH, lead figure only, marked unverified): Foldhealth (host did not resolve), Fz Sports (portfolio line only), Qit, Quality First
+(Advantage Partners page renders partly), Boston Energy, Cardio Gard, Freya (portfolio line only), Lawazem (403), Fën Hoteles (503),
+Namdhari's Fresh (host did not resolve), Lodgco (parked domain), Premier Specialties (parked domain), Budget Trading (unquote 429),
+Más Bodega (503), Hesi, Timeless, Fort Knox (verzani.com.br 403), Beijing Hongdu Group.
+
+Refused sites (final, not retried by any other route): budweg.com 403, verzani.com.br 403, lebonmarche.com 403, lawazem.com 403,
+unquote.com 429. Safety-check rate limits (WebFetch): groupe.foyer.lu (succeeded on the one later retry), verzani.com.br (then 403),
+jamar.com (retry gave no company facts), newmountaincapital.com, hf.com, zh.wikipedia.org (one later retry worked for 鸿宾楼),
+autoremarketing.com, lebonmarche.com, landauer.com and aceable.com and eximbank.co.tz (later single retries worked). None was read with curl.
+Hosts that did not resolve in this session (may need allowing): www.sgintl.com, www.tiatechnology.com, www.foldhealth.com,
+www.namdharisfresh.com, www.tia.dk (likely wrong guesses at the domain for some).
+WebSearch used: 5 of 6 (Foyer, Hongdou/红豆 figures, Ningxia Baichuan parent, Safe-Guard owner, TIA Technology owner).
+PDFs read with pdftotext from WebFetch's saved copy: Baichuan 2023 annual report (SZSE), Stockyard FY25 Modern Slavery Statement.
