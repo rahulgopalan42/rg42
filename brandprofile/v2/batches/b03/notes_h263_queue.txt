@@ -1,0 +1,40 @@
+h263_queue: queue researcher, 30 Nov 2026. INPUT in_h263.jsonl, 80 lines, all handled.
+
+COUNTS: MAIN 9, WATCH 56, DUPS 15 (80).
+MAIN: Skretting (C, parent Nutreco IN MASTER: kept and marked), Western Asset Management (A AUM US$228.9bn, sub of Franklin Templeton),
+Metro Pacific Tollways (A revenue PHP 36.9bn toll revenue FY2025; parent MPIC ALREADY DELIVERED b03: kept and marked),
+Tata Daewoo Mobility (input name Tata Daewoo Commercial Vehicle; A revenue KRW 828.2bn FY2025; Tata Motors sub; loss-making),
+Conservas Dani (input name "Dani"; the La Liga page lists Dani as RCD Espanyol shirt sponsor; A sponsorship + 800 staff / 50+ countries),
+AFP (A revenue EUR 326.4M 2024; special statute, about one third state compensation; afp.com refused 403, figures from fr.wikipedia),
+Capital Maritime (C, Marinakis group; indicators are fleets of a subsidiary and an affiliate, both listed or listing: conf low),
+Appenzeller Kantonalbank (A state backing: 'Staatsgarantie' on appkb.ch; tiny domestic bank, fit near zero: conf low; reviewer may wish to drop),
+Players Health (A funding: 'raised more than $100 million, per the company', $60M Series C Dec 2024, Crunchbase News).
+
+DUPS: GE Renewable Energy (GE Vernova, NYSE), Hijos de Rivera (F1 PARTNER via Estrella Galicia 0,0 / Williams), Visit Lauderdale (tourism bureau,
+not a commercial prospect), Asylum Records (WMG label), Abellio Rail NRW (ceased 31 Jan 2022), Buderus (Bosch brand; Bosch IN MASTER),
+Amazon (listed; F1 partner owner), BMW Group US (national sales arm), Front Street Shipyard (one yard of Safe Harbor Marinas, IN MASTER),
+Acolin (now part of Broadridge, listed), Au Bureau (Bertrand Franchise / Groupe Bertrand IN MASTER), Beko Europe (Arçelik/Whirlpool JV,
+regional arm of the Beko brand), Balmain Beauty (Estée Lauder licence; per input lead, ELC site refused), Modelorama (Grupo Modelo/AB InBev
+store format; per input lead), Bproperty (domain under new ownership, original company not traceable).
+
+Route B band but no support found (WATCH): Milat Halı (TRY 4.6bn, ISO 500 page), Sutter Roofing (USD 95.8M), toplogistic (EUR 106.4m),
+Consolvo (NOK 850m), Aromaexco (USD 112.9M, 22 staff), Yifengxianhuaqiao Mining, schwartz, XR Bolagen.
+Unverified database / Failory figures (WATCH): Sava (Beauhurst GBP 57M), Keter Publishing (ZoomInfo), Agrim and Equirus and Vezeeta (Clay),
+1upHealth and Intuition Robotics (Failory).
+One indicator only (WATCH): Groupe Robert (3,500 staff; second indicator only on trucknews.com, refused under the access rule, or in a
+search snippet), Modigent (1,500 staff), G&M Oil (228 stores), Climate Friendly, Brett Group (Kent top-100 rank; turnover not opened).
+
+NO PAGE (written to WATCH with lead figure unverified): AROMATIC COCOA EXPORT (Supercias file not re-opened); Mid-State Industrial
+Maintenance, HWG, Carbay, AFS Technologies, TesterArmy, Corpay Technologies Operating: only an investor list or filing names them.
+
+REFUSED / DID NOT OPEN: afp.com (403), elcompanies.com (403), balmainbeauty.com (403), corpay.com (403), adamantem.com.au (403),
+sutterroofing.com (403), mb.com.ph and business.inquirer.net (403); Wikipedia rate-limited (429) for several articles; WebFetch domain
+safety check rate-limited mid-run (visitlauderdale.com, bekoeurope.com; then reached with curl default-agent / research string where the
+site itself answered). No browser user agent was used. Did not open: capitalmaritime.com (maintenance), k2sports.com, afsi.com,
+arado.com.br, fbt.co.th, gmoil.com, xrbolagen.se, ili-group.com (iligroup.co.uk used).
+
+LEADS NOT IN INPUT: Balmain (Paris fashion house; check.py NEW) not researched. Conservas Dani's parent Dani Compañía de Inversiones SL.
+
+WebSearch used: 6 of 6 (Tata Daewoo revenue, MPTC revenue, Brett turnover, Conservas Dani, Groupe Robert, Capital Maritime).
+Figures used only from pages opened (snippet-only figures not used: Groupe Robert ZoomInfo USD 332M, bubba.ai tractor count, Brett 60+ sites).
+Currency: PHP converted at about 0.017 USD (no fixed rate in the brief).

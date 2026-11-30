@@ -1,0 +1,19 @@
+h264_queue - queue researcher, 30 Nov 2026. INPUT in_h264.jsonl: 80 lines, all handled.
+check.py run on every name, with website where given, without legal suffix and in English/trading forms (Ferralia, MWN, Soybas, Fenglv, ASCO, SinoPac, Bell Mobility, Virgin Plus, Purmo, Air Cambodia, DL Group, Haojue, Toppits, Melitta, Cytek Biosciences, Atlantic Grupa, etc.).
+
+RESEARCHED: MAIN 20, WATCH 49, DUPS 11 (total 80).
+MAIN (route): Armaduras De Acero Ferralia (C), Soybas Demir Celik (B, figure not re-read), Envision Healthcare (A, 2017 revenue, old), Chengdu Airlines (C), Purmo Group = input "Rettig ICC" (C; delisted Jan 2025, Apollo/Rettig), Azerbaijan Caspian Shipping (A, Wikipedia revenue), Central Farm Service (A, agronomy sales), Ecija (C), Jeddah Central (A, PIF backing), Escha (B), Goldi Solar (C), InfraVia (A, AUM), Sky Zone/CircusTrix (A 2019 revenue + C), Advanced Accelerator Applications (A, 2018 Novartis deal), Ermewa (A, EUR 3.2bn sale), UCWeb (C, company claims), GCC (A, EUR 1.207bn 2024), Enough (A, EUR 95m stated total, last round Aug 2023), Western National Property Management (C, incl. Anaheim Ducks jersey patch), Aranda Software (C, weak).
+
+LEFT OUT (DUPS): Baker Brothers (delivered b03 as Baker Brothers Advisors); Cambodia Angkor Air (renamed Air Cambodia, delivered b03); Bidiphar (listed, DBD); Concesion Pacifico Tres (single-project toll-road vehicle); Bank SinoPac (core bank of listed SinoPac Holdings, same brand); Daelim Group (DL Holdings listed); Bell incl. Virgin Plus/Lucky Mobile (BCE/Bell Canada brands); Metrolinx (Ontario Crown agency, not a commercial prospect); Cytek (Nasdaq CTKB); Jamnica (Zagreb listed, Fortenova); Cofresco (Melitta business unit; Melitta delivered b01).
+
+NO PAGE (written to WATCH with lead figure marked unverified): M.W.N. Comercial (ABRAS PDF >10MB, site does not resolve), Mascot Marine (data.gov.au 403, site does not resolve), dmg events (site refused by session fetch check), Avryo Healthcare (GTCR 307 loop, placeholder site), Drom Fragrances (sites do not resolve; mergr/perfumerflavorist 403; figures only in search snippets, counted for nothing), Andberg Vind (Ardian search 403), Simba Supermarkets (site does not resolve), Agencyport (503).
+
+REFUSED SITES (403 or fetch refusal; not worked around): trendstop.levif.be, rovos.com, asco.az, investors.cytekbio.com, triplewhale.com, crosslaketech.com, groupe-sncf.com, ardian.com search, melitta-group.com, mergr.com, perfumerflavorist.com, cfnews.net, data.gov.au, dmgevents.com (session refusal).
+Sites with 503 (temporary): cambodiaangkorair.com, groupe-gcc.com, gcc.fr, sigmatex.com (once), ermewa.com, navisun.com, envisionhealthcare.com, jamnica.hr, enough.com, agencyport.com.
+
+FIGURES NOT CONFIRMED ON AN INDEPENDENT PAGE (lead figures kept, marked): Soybas (ISO 500 table did not render rows), PECCIN (Exame showed top 10 only), HB Trading (Trends Top 403; KBO confirms company is an Antwerp diamond wholesaler), Toyota Corolla Yamagata (coki ranking re-read: JPY 19.47bn confirmed).
+Confirmed on re-read: Ferralia EUR 128,826,964 FY2024 (elEconomista rank 1,836).
+
+NOTES ON DECISIONS: Purmo Group recorded under its current name with input name Rettig ICC as alias. Envision Healthcare kept although check.py POSSIBLE (Envision Group on master is a different, Chinese energy company). Beyond Risk kept (check.py POSSIBLE Beyon is Bahrain telecom). Avenue kept separate from Avenue One. Toyota Corolla Yamagata on WATCH (Toyota franchise; category blocked). Tata Housing on WATCH (INR 140 crore revenue, loss-making). Triple Whale and SG Rocks below Route B floor on database figures.
+WebSearch used: 6 of 6 (Purmo ownership, Sky Zone, Ermewa, Drom, Enough, GCC).
+Scratch files: v2/batches/b03/scratch_h264/ (names.json, add.py, r1-r8.json).

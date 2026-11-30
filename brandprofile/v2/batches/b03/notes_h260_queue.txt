@@ -1,0 +1,33 @@
+h260_queue NOTES (30 Nov 2026). Input: in_h260.jsonl, 80 lines. All 80 accounted for.
+MAIN 22 | WATCH 44 | DUPS 14. WebSearch used: 6 of 6 (Luup funding, AIR, Booths turnover, Maven AGI, Celcoin, CW Enerji listing).
+
+MAIN (route): Luup C; Pössl A (EUR 233m, 2017 - old); Cornerstone Home Lending C; CeX A (GBP 178.7m 2023); Medical Knowledge Group C (low);
+ClearChoice C; Camlin Group B; Clinigen C; PeopleStrong C (Clay revenue bracket only, unverified); Automated Industrial Robotics C;
+Cargus B (RON 508.8m 2023; now owned by Sameday since Aug 2026); Celcoin A (BRL 820m raised, page-stated; incl. some secondary);
+Maven AGI B (USD 78M page-stated); TAGSA B (regulator ranking, lead's file not reopened); Seam B (Norwegian register open-data figure
+from lead; Hanwha Engine owner since late 2025); BINDER GmbH Tuttlingen B (Weltmarktführerindex figure not reopened - unverified; NOT
+the connector maker Franz Binder delivered in b03); Laxevaag Tankers B (year not stated); Booths A (GBP 323m FY2025); Brandt Zwieback A
+(EUR 188m 2021/22); Bharat Forge Kalyani Defence C (arms maker: brand-safety flag); Endeavour Energy C; Metrovias C.
+
+LEFT OUT (DUPS): CohnReznick Advisory (in master), PSA Europe & PSA Americas (part of PSA International, in master), Schulte Group
+(same group as Bernhard Schulte Shipmanagement, delivered b02), Ghost Beverages (GHOST in master), Fattal Hotel Group (delivered b03),
+Musical.ly (merged into TikTok 2018), Hendricks Commercial Properties (subsidiary of Hendricks Holding, delivered b03), Barito Pacific
+(listed IDX, Tbk), Baileys (Diageo brand), Four Winns (Groupe Beneteau brand, listed), Juniper (Eucalyptus brand, in master),
+Multiport Ship Agencies Network (membership network, not a commercial prospect), Unicaja Mediacion (bancassurance operator of listed
+Unicaja Banco), CW Enerji (listed BIST: CWENE).
+
+WATCH notable: Latvijas Loto (EUR 106.5m 2025 from lead's open-data figure; own site 403 and no other page opened - would be Route B);
+USLI (Berkshire unit, A++ carriers, no premium figure); Viam (only USD 30M Series C shown); Iceotope (USD 26M Series B only);
+North.cloud (USD 60M Series B, total unknown); Tufan (Route B revenue band but EBITDA ~0); Brown Edwards (USD 96M, no support);
+Xian Zhongcai Profile (RMB 836m - the lead's "RMB 8.36bn"/"RMB 0.84bn" wording: 83,621万元 = RMB 836m); Grupo Claudino (inferred
+figure only); Power Digital, PeopleStrong-type Clay brackets marked unverified; Academy (ECM; Datapart EUR 170m is a unit figure).
+
+NO PAGE (lead kept, marked unverified, in WATCH): Orshar (orshar.co.il 503 x2), ADT Pizza (SEC filing too large), Adam (myadam.eu 503),
+Cybec Corporation (cybec.co.jp did not resolve), Techlink (techlink.com.sa did not resolve), National Cement Kenya (site did not resolve,
+no Wikipedia page). Latvijas Loto: latloto.lv 403 (refused, not retried).
+
+Sites refused/failed: dcadvisory.com 403; latloto.lv 403; armazemparaiba.com.br 403; businesswire.com 403; clinigengroup.com 503;
+orshar.co.il 503; automatedindustrialrobotics.com 503; lithiumdefrance.earth 503; cwenerji.com 503. Hosts that did not resolve in this
+session: joinjuniper.com.au, cameo.cl, cybec.co.jp, kalyanistrategicsystems.com, nationalcement.co.ke, techlink.com.sa (may need allowing
+in network settings, or may not exist).
+Scratch: scratch_h260/ (helper scripts only). No git run. All lines validated as JSON; no name repeats across files.
