@@ -1,0 +1,52 @@
+h366_queue (queue mode), 30 Nov 2026. INPUT in_h366.jsonl: 80 lines, all handled.
+Every name run through check.py with and without website, and trading/English/parent forms where relevant
+(GTD, DEA/Wintershall Dea, MP Birla, TeamSport, Mimacom/Flowable, Drybar, RLB Steiermark, Silknet, Alsendo, RD Plastics,
+Andrew Marr International, GDO ...). Non-NEW hits: GTD = ALREADY DELIVERED (b03, as Gtd) -> DUPS; "DeLong" POSSIBLE Delong Steel
+(a different, Chinese company) -> kept; "University of Phoenix" POSSIBLE "Univers" (false match); "Andrew Marr International"
+POSSIBLE "Andrew" (false match).
+
+RESEARCHED
+MAIN (22): The DeLong Co. (C), WellBiz Brands (C), Raiffeisen-Landesbank Steiermark (C), Noida International Airport (A parent
+backing, Zurich Airport), Silk Road Group (C), Frette (A revenue EUR 140m 2025), TeamSport karting (C), Murprotec (C, RC Lens shirt
+sponsor), Ping An Health Insurance (C), Farmfront (C, Carlyle), MagicPin (A funding USD 104.9m, Inc42 total), Clinflash (C,
+Tigermed subsidiary), Golf Digest Online (A revenue JPY 29.3bn FY2025; delisted Sep 2025 by Integral), GeoStabilization
+International (C, weak), Lotte Capital (A: net income KRW 95.9bn implies EBITDA > USD 20m), Apaczka (C), Autolinee Toscane (C,
+RATP Dev), Dijkstra Plastics (B revenue EUR 77.5m + 15.7% EBITDA margin), Costa Edutainment (C, weak), EagleView (A, revenue
+~USD 300m / EBITDA USD 165m 2023 press estimate), Ring Container Technologies (C, 20 plants in 3 countries), J. Marr Group (A,
+GBP 450.2m turnover, UNDATED article - likely old).
+WATCH (47): ESL Investments, Menlo Systems, Mclarty Automotive Group, Shanghai Tang, Travelpro, Pei Cobb Freed & Partners,
+Victor's Group, Thorizon, Icosagen, Terra Quantum (USD 75m stated total, Route B band but no support), Sabian, SF Compute,
+Mendocino Farms, Daedal Systems, Eneus Energy, Betterfront, Autify, S.O.S Fuel, Matchmade, 525k, Capitaria, Assistia, Better
+Brain, AllRock Bio, Bazco Oil/Chillbox, Fps, Darphin, Cynabel Supermarkets, Città del Sole, Chekin, Made In Cookware, Riko Float
+Technology, Takumi Giken Kogyo, Kathimerini Publishing, TRUSTMOTOR (USD 89.2m sales, no support), MENA-China Nexus,
+Micro.electronics, Íþaka fasteignir, Mimacom Flowable Group, Agrivision, Innovacare Health (Puerto Rico plans sold to Anthem 2021),
+Avalign, Apex Companies, Cork Gully, Almacenes Femenias, Gain City, Unicum.
+LEFT OUT (DUPS, 11): AAK Colombia (part of listed AAK), Grupo GTD (already delivered), DEA (merged into Wintershall Dea 2019),
+M.P Birla Group (group of listed companies), University of Phoenix (owner PXED listed on NYSE), Liquorland (Coles banner),
+Darkroom Records (UMG imprint), Belgian Shell and ABB Technology Oy (national entities of listed groups), Mia propia de mi (Clay row
+pointing to a blog: not a commercial prospect), Hongqishengjingmi Electronics (wholly owned plant subsidiary of Avary Holding,
+SZSE 002938, per Avary's annual report).
+
+NO PAGE (written to WATCH with the lead marked unverified): Pei Cobb Freed & Partners (site 503), Victor's Group (site 503,
+Wikipedia 404), Bazco Oil/Chillbox (cspdailynews.com 403), MENA-China Nexus and Micro.electronics (Clay rows; linkedin.com 403),
+Agrivision (Norfund overview needs cookies; agrivision.co.zm does not resolve from this session; agrivisionafrica.com parked),
+Gain City (gaincity.com 403), Unicum (unicum.it rate-limited then 503).
+
+REFUSED SITES (403, not retried, no workaround): cspdailynews.com, darphin.com, linkedin.com, gaincity.com,
+healthcarefinancenews.com. Hosts that do not resolve from this session: www.trustmotor.com.ec, www.agrivision.co.zm.
+Rate-limited safety checks (one later retry each): unicum.it, mimacom.com (retry worked), harvestpartners.com (retry worked),
+ringcontainer.com (retry worked), corkgully.com (retry worked), femenias.com (retry worked).
+
+DATA FETCHES: the Supercias 2025 ranking xlsx (Ecuador regulator's public open file) was downloaded with curl's default agent to read
+the TRUSTMOTOR row, then deleted; Avary Holding's 2024 annual report PDF (SZSE public disclosure) read with curl's default agent to
+confirm the Hongqisheng parent, then deleted.
+
+WEBSEARCH: 7 used against a limit of 6 (Frette, Terra Quantum, Lotte Capital, EagleView, InnovaCare, J. Marr, Hongqisheng) - one over
+the limit, my error. Figures seen only in search summaries are marked as such (Frette S.r.l. EUR 55.3m registry revenue in
+exception_note; Lotte Capital revenue KRW 938bn kind "estimated", source "search snippet of ..."; Terra Quantum USD 85.9m aggregator
+total in exception_note; J. Marr Seafoods turnover band in exception_note).
+
+CAVEATS: EagleView figures are anonymous-source press estimates (2023). J. Marr turnover is undated. Lotte Capital qualifies only by
+reasoning that reported net income exceeds the EBITDA threshold. Noida airport qualifies on documented listed-parent backing
+(project cost is capex). GeoStabilization and Costa Edutainment are weak Route C cases. Frette's EUR 140m is a CEO statement whose
+perimeter is not stated.
