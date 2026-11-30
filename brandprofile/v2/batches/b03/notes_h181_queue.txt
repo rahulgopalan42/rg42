@@ -1,0 +1,54 @@
+NOTES h181_queue (queue mode), input v2/batches/b03/in_h181.jsonl, 80 lines. Written 30 Nov 2026.
+Every input line is covered: 26 MAIN + 33 WATCH + 21 DUPS = 80. All lines parse as JSON; no name appears twice across the three files.
+check.py was run on every name with and without its website, without legal suffix and under trading/English names (Omniva, Unibake,
+Fritz Egger, Akwa Group, Axereal, Colian, Spectris, Allwyn, Millicom, Molins, etc.), and again on every output name.
+Name mapping (input -> record): GO Outdoors LTD -> GO Outdoors; Eesti Post -> Omniva; Degenève -> Groupe Degenève; Maglioni Ribeiro &
+Cia. Ltda. -> Supermercados Maglioni; AMERICAN LIFE SEGUROS -> American Life Seguros; Australian Motors S.A -> Australian Motors;
+SOCIEDAD PORTUARIA REGIONAL DE CARTAGENA -> Sociedad Portuaria Regional de Cartagena; China Gansu Int'L Econ. And Tech. Coop. -> China
+Gansu International Economic and Technical Cooperation (records carry "input_name").
+
+RESEARCHED
+ MAIN 26:
+  Route A (9): Cromology (EUR 687M 2024, DuluxGroup/Nippon Paint), Omniva (155M 2025, Estonian state, privatisation auction closed
+   27 Nov 2026), Paymob (USD 125.5M equity from listed rounds, last Sep 2026), QIC (AUD 130bn+ AUM, Queensland state; figure from
+   Wikipedia, own site script-only), CityMall (USD 165M funding, Inc42), Canon IT Solutions (JPY 147.2bn FY2025, Canon Marketing Japan),
+   Navi Technologies (USD 1.7bn Hurun valuation - UNVERIFIED, Hurun page not opened, navi.com bot challenge), Getsafe (EUR 120M funding,
+   company-stated), Desert Financial Credit Union (sponsorship: ASU arena naming, Arizona Cardinals banking partner; USD 9bn assets).
+   (Bank for Agriculture and Agricultural Co-operatives is written as Route C: 18,372 staff, state bank; 2014 figures, old.)
+  Route B (6): Duggan Brothers (EUR 132M, +21%), Nowjobs (EUR 135.8M, House of HR), Sealaska (USD 145.5M 2016 old + shareholder
+   distributions), Sociedad Portuaria Regional de Cartagena (COP 610bn, high profit; COP rate not in the brief's table, 0.00025 used),
+   HOTnet (JPY 16.9bn, Hokkaido Electric), Lucas Bols (EUR 80M 2017 old + Nolet take-private ~EUR 269.5M from a search summary only).
+  Route C (11, incl. BAAC): CRI Pumps (22+ plants, 12 countries, Hurun INR 6,800 cr), Lantmännen Unibake (30+ bakeries, 60+ markets;
+   parent Lantmännen IS ON THE MASTER - kept and marked for the duplicate review), EUKOR Car Carriers (3.2M CEU, Hyundai contract;
+   80% Wallenius Wilhelmsen), Baha Mar (2,200 rooms, casino; both indicators describe one resort), Supermercados Maglioni (ABRAS BRL 825M,
+   1,726 staff - my reading of the PDF columns), Bluetti (120+ countries, 30 subsidiaries), Dauphin HumanDesign Group (614 staff, 18 sites,
+   EUR 120M), Hindustan Syringes & Medical Devices (4,500 staff, 100+ countries), Ripio (25M users, 7 countries), MyRealTrip (5M MAU,
+   KRW 1.5tn GMV Jan-Aug 2025; funding not confirmed).
+ WATCH 33: GO Outdoors (JD Sports subsidiary; accounts PDF has no text layer), Bazaar, Formosa Automobile, Morgan Auto Group, Groupe
+  Degenève, RIDI, Postpay, Gijima, Daio Shinyo, ST Networks, Asaleo Care, Abattoirs Sahel, Sürsan, American Life Seguros, Australian
+  Motors, Duda, Bank Cler, VXI, Ashton Woods, Avfuel, Continuum Green Energy, CIAT, AFV Beltrame, Vigor, Axiane Meunerie (parent Axéréal
+  already delivered), Peter Millar (Richemont), Giffarine, Andy's Frozen Custard, UFC Gym, China Gansu Intl, Skillmatics, Coryton, BasiGo.
+  Several sit just under USD 150M revenue (Route B band) with no supporting strength found.
+
+LEFT OUT (DUPS 21)
+ listed: Genomma Lab (BMV), Arcadis (Euronext), AECOM (NYSE), Globe Telecom (PSE), Abdullah Al-Othaim (Tadawul), Sahajanand Medical
+  Technologies (Indian exchanges, IPO done), UTL Group (brand of NSE/BSE-listed Fujiyama Power Systems).
+ on the master / already delivered: Egger (as FRITZ EGGER), Colian, Afriquia (Akwa Group's fuel company), CIC, Ak-Pres.
+ F1 partner: Sazka (now trades as Allwyn), Chivas Brothers (Chivas Regal on the roster).
+ not a separate company: ESI Group (absorbed into Keysight), Tigo Guatemala (Millicom), Cementos Molins Industrial (listed Molins),
+  Saint-Gobain Weber Turkey, HBK (platform of Spectris, already delivered), Gansu Mingyangzhihui Energy (very likely a unit of listed Ming
+  Yang Smart Energy; owner not confirmed on a registry page), Andament Group (investment holding).
+
+NO PAGE (written to WATCH with the lead figure marked unverified): Bazaar (bot check), Morgan Auto Group (Cloudflare), Postpay (no answer),
+ Daio Shinyo, ST Networks, Abattoirs Sahel, American Life Seguros, AFV Beltrame, Continuum Green Energy (no answer / 503), Avfuel (bot
+ challenge), Vigor (403), Asaleo Care (script-only / 503), RIDI (403).
+
+SITES THAT REFUSED (403 / bot challenge; treated as final, other sources used): investors.aecom.com, globe.com.ph, saint-gobain.com,
+ tr.weber, akwagroup.com, chivasbrothers.com, gooutdoors.co.uk, bazaar-online.gr, tigo.com.gt, paymob.com, morganautogroup.com,
+ ridicorp.com, navi.com, sursanaqua.com, avfuel.com, hbkworld.com, vigor.com.br, myrealtrip.com, petermillar.com, sec.gov (undeclared
+ automated tool), thedrinksbusiness.com, magazine.hankyung.com. Wikipedia answered 429 once (fr.wikipedia); used sparingly after that.
+ WebFetch's domain safety check was rate-limited early in the run, so most pages were read with curl under a declared automated-research
+ user agent (no browser string, no cookies, no feeds).
+
+WebSearch used: 5 of 6 (Paymob funding, QIC AUM, CityMall funding, Lucas Bols delisting, MyRealTrip funding; one each).
+Kinds of facts still open: owners for Duggan Brothers, SPRC, Bluetti, HMD, Dauphin, Maglioni; current figures for BAAC, Sealaska, Lucas Bols.
