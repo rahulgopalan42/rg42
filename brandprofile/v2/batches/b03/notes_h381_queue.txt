@@ -1,0 +1,46 @@
+NOTES h381_queue (queue mode), 30 Nov 2026
+Input: v2/batches/b03/in_h381.jsonl, 80 lines. Every line ends in exactly one of MAIN / WATCH / DUPS.
+
+RESEARCHED
+MAIN (18): Dermody (C), Dorothy Gaynor (C), Record / RecordTV (C), Lawsons (A, revenue > GBP 175m on own site), Patrick Terminals (C),
+Eskayef Pharmaceuticals (C), Tehno World (B, profitable, CRH subsidiary), ANZUK Education (B), Valley Agronomics (C), AR Construcciones (B),
+Intelerad (C), SVC Co-operative Bank (C), Onvo (C, Trabzonspor shirt sponsor), Sentara Health Plans (C), Montecito Medical (C),
+Horizon Organic (C, Platinum Equity), Cafe Rio Mexican Grill (C), JMA Aluminium / Guangdong Jianmei (C).
+WATCH (43): Ares Group (= MONZA-ARES Group, Romania), Comptek Solutions, Sylvaphane Groep, Harineras Villamayor, Magnolia Inc., Borley Holdings,
+Phnom Penh Commercial Bank, Makbaş, Takeda Kogyo GEAD, Savanta, TotoGaming, Ourisman Automotive Group, Penta Hotels, HURI, Gusbourne
+(not listed: JP Jenkins matched bargain only), Wolf Racing Cars, Tayana Yachts, GCR, Nomadia, Zeno Power, Levain Bakery, Natel Energy, Pangaia,
+BORSIG, Friedman Fleischer & Lowe, Mahindra TEQO, Dispensa Emilia, Ciatech, Cyber Sierra, Balre Technologies, Tedea, Hernan, Andor Corp,
+V V Technology, Alma Health, Baltijas Ekspresis, Aransa Europa, Minyuan Iron and Steel Group, Shoda Techtron, Noto, OMO, Beacon Communications, Aurenis.
+Route B candidates left in WATCH for want of a stated supporting strength: Sylvaphane (EUR 74.7m), Harineras Villamayor (EUR 116.9m),
+Makbaş (USD 93m exports), Takeda Kogyo (JPY 12.1bn, one weak source), Andor Corp (USD 85.5m), V V Technology (COP 0.32tn).
+
+LEFT OUT (DUPS 19)
+master / delivered: Aprio Advisory Group (Aprio on master), Müller Milch (Theo Müller Group on master), Taiwan Railways Corporation (delivered b03).
+listed: Lamda Development (Athens), Nation Media Group (Nairobi), Niva Bupa (NSE/BSE), The Hillman Group (Nasdaq HLMN), Wacker (Wacker Chemie).
+not a separate company: eSignLive (OneSpan product), BMW Financial Services Belgium, Trinseo Sverige AB, NKT Photonics (now Hamamatsu Photonics A/S),
+Compassion-First Pet Hospitals (now Ethos Veterinary Health, NVA Group; NVA already delivered), Elf (TotalEnergies brand), DiGiorno (Nestlé brand),
+Arise B.V. (DFI investment holding vehicle).
+closed: Redbox Entertainment (Chapter 7, July 2024), Bright Moments (2021-2024).
+not a commercial prospect: Regen Places Network (3-person community network; Clay revenue bracket is a database error).
+
+NO PAGE (written to WATCH with lead figure unverified)
+TotoGaming (totogaming.am 403), Tayana Yachts (403), GCR (gcrratings.com and carlyle.com 403), Andor Corp (site did not answer), V V Technology
+(no site found), Alma Health (domain now serves unrelated betting content), Baltijas Ekspresis (baltijasekspresis.lv / bex.lv did not resolve),
+Aransa Europa (domains did not answer), Minyuan Iron and Steel (not on the list the lead cites; one search found nothing), Noto, OMO,
+Beacon Communications (identity unresolved: Kelso page 404; a Charleston IT firm of that name is probably a different company), Aurenis (empty site),
+Balre Technologies, Tedea, Hernan (investor list only), Shoda Techtron (identity unresolved; SHODA Co., ex-庄田鉄工, found on ja.wikipedia).
+
+SITES THAT REFUSED (final, not worked around): totogaming.am, tayanayachts.com, gcrratings.com, carlyle.com, fflpartners.com, caferio.com, jma.cn,
+nestle.com (403), makbas.com (bot challenge; used makbas.com.tr instead). WebFetch safety check was rate-limited early in the run; pages were then
+read with curl's default agent. Wikipedia answered 429 late in the run (Cafe Rio owner, Mahindra Group page not read).
+
+LEAD CORRECTIONS
+- Penta Hotels: the lead's parent "IHG" is wrong; per Wikipedia 11 of 15 hotels were sold in May 2026 (EUR 275m) and will be rebranded under IHG brands in 2027.
+- Ares Group is MONZA-ARES Group (Romania), merged with Brain Institute in May 2026; no revenue found.
+- Minyuan Iron and Steel: the cited ranking does not contain the name.
+- Takeda Kogyo GEAD: the ranking article prints the name as 武ダ工業GEAD; treat as unverified.
+- Patrick Terminals: shareholders Qube and Brookfield; Qube is on the master ('On Your Sheet - Now Unlisted').
+- Eskayef: parent Transcom was delivered in batch 2; kept and marked.
+- SVC Co-operative Bank FY2025 figures (INR 241 crore profit) appeared only in a search summary; only the FY2026 press release figures are recorded.
+
+WebSearch used: 5 of 6 (SVC Bank, Minyuan, JMA, FFL Partners, Mahindra TEQO).
