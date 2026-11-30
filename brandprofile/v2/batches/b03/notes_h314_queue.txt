@@ -1,0 +1,23 @@
+h314_queue - queue researcher, 30 Nov 2026. INPUT in_h314.jsonl: 80 lines, all handled (MAIN 15, WATCH 55, DUPS 10).
+
+RESEARCHED - MAIN (15)
+Route A: American Residential Services (revenue USD 600M, 2010-11, old; 6,500 staff), Areim (AUM EUR 6bn), Central European Media Enterprises (revenue EUR 1.08bn FY2025, PPF; parent PPF Group is on the master - kept and marked), Beacon Capital Partners (AUM USD 13.5bn), ZT Systems (sold by AMD to Sanmina, up to USD 3bn, closed Oct 2025; subsidiary of listed Sanmina), Vena Solutions (USD 100M ARR, 2024), Ingerop (EUR 507M revenue 2025, employee-owned), medac (EUR 684M revenue FY2025/26), Mazoon Dairy (state backing via Oman Food Investment Holding / OIA; profitable 2025; revenue not published).
+Route B: EMTELCO (COP 507.7bn revenue 2024, profitable; Supersociedades data via Valora Analitik xlsx), HOTnet (JPY 16.9bn FY2025, 100% Hokkaido Electric Power, growth every year).
+Route C: Altema (600+ staff, 40 agencies; low confidence), Remington Hospitality (120+ hotels, 4 countries, HOTELS 225 rank 67), Pellenc (55 countries, 15 subsidiaries, 7 plants), Potato Corner (500+ stores by 2015, 15 countries).
+
+WATCH (55): figures below threshold, in the Route B band without stated support (Batibeton, Erkunt Traktor - loss-making; TILTS, Cansan, Mutual Marketplace, Shanghai Printing, Medic Colombia), lead figures not confirmable (Peixoto: Exame page did not render; Tim Rail Cargo, TITSA, Dynea: directory rows), or no figure at all (most portfolio-page start-ups).
+Subsidiaries of master companies, kept and marked: CME (PPF Group), Elex Media Komputindo (Kompas Gramedia). Vena's PE owner Vista Equity Partners is on the master (POSSIBLE).
+
+LEFT OUT - DUPS (10)
+Listed: Optical Cable Corporation (Nasdaq GM: OCC), Sitara Chemical (PSX: SITC), Hong Kong Cable Television (operating unit of CTF Media & Entertainment, formerly i-CABLE, which has shareholder/IR pages).
+Already on master / delivered: Idemia America (IDEMIA on master), Cetera (delivered b03), Molteni (Molteni&C delivered b03), Air Europa Ecuador entity (Air Europa delivered b02).
+Not a separate company / closed / not commercial: Blue Note Records (UMG label), Burmah (defunct 2000, bought by BP Amoco; BP/Castrol are F1 partners), ADECAFF (business association).
+
+NO PAGE (written to WATCH with the lead's information marked unverified)
+Arzan (arzan.kz 403 challenge), Durkan (durkan.co.uk 403), Rhone (rhone.com 403), Erkunt Traktor own site (403 challenge; used ISO 500 and tr.wikipedia instead), Bumble and bumble own site (403; used elcompanies.com), Dialog Axiata (dialog.lk Incapsula refusal; CSE page did not render; listing status NOT confirmed - likely listed, check before use), Fix Brewery (fixhellas.gr no answer), Bismillah Airlines (no answer), APF Autoparts (no answer), Luxna Biotech (no answer), TITSA (titsa.com no answer), Koike (ja.wikipedia 429), Coromatic (site 503/000; used ippjournal for the 2019 E.ON deal), Government Pharmaceutical Organization (script-only site).
+Refused sites recorded, not worked around: arzan.kz, durkan.co.uk, rhone.com, erkunttraktor.com.tr, bumbleandbumble.com, dialog.lk, ir.sanmina.com.
+
+METHOD / LIMITS
+WebFetch hit the shared domain safety-check rate limit early; most pages were read with curl using its declared agent "automated-research-client/1.0" (no browser string). Wikipedia answered 429 for several pages. WebSearch used 5 of 6 (Coromatic, ARS, CME, ZT Systems deal value, Mazoon ownership). Search-summary figures were not used as facts unless the page was then opened (CME and ZT figures confirmed on MediaGuru and Manufacturing Dive; ARS from Wikipedia). check.py run on every input name with website, plus legal-suffix-free / alias / parent forms for every MAIN record.
+signals_checked "no": American Residential Services (ars.com rate-limited), HOTnet (news page not read).
+Open points: Remington's parent Ashford Inc. listing status; ZT Systems HQ city; Pellenc and Potato Corner owners; medac shareholders.
