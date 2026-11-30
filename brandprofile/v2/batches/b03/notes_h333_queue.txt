@@ -1,0 +1,23 @@
+NOTES h333_queue (queue researcher, 30 Nov 2026)
+INPUT in_h333.jsonl: 80 lines, all worked through. check.py run on every name with and without website, on names without legal suffix and on trading/English forms, and again on the output names with websites.
+
+RESEARCHED
+MAIN (17): IPG Automotive (C), Dale Underwriting Partners (A, premiums on CVC page), Proxima (B, USD 80M seed Jan 2026), EQS Group (B, figures from search summaries only = unverified), Hot Mobile (input MIRS Communications; B, deal figures from search summaries only = unverified), Intellihub (C), Ellab (C), RINA (input Rina Consulting Spa; C), Savvas Learning Company (C), Kerala Bank (C), Genetix Biotherapeutics (input bluebird bio; A, USD 327M 9M-2026 US net sales, privately held per its own release), Twin Peaks (A on 2019 revenue USD 338M, old; also C: 115 sites, ~5,000 staff; post-Chapter 11), Karisma Hotels & Resorts (C), Hanwha Asset Management (A, AUM USD 70.55bn end-2024), Udenna Corporation (C), Sykes Holiday Cottages (B, GBP 68m 2019 + growth), Brooklyn Fitboxing (C).
+WATCH (46): Platinum Pen, Pupa Milano, Diane de Selliers, Plunkett's, Infratech, attenio, CARGOUNIT, Bioyond Robotics, Entri, Ubisense, Appart'City, Anzu, Raptor Maps, Quantum Brilliance, Medieval Times, JP Financial, LoanPeople, Boost Security, Katsuragawa Electric, Mizuho Corporation (medical; JPY 14.6bn revenue, Route B band without support), Arab Union for Land Transport, Nature Architects, Coyol Free Zone, Smart Shooter, Imou, Winward Racing, Applied Adhesives, El Market, Automekano (USD 96.1M, B band, no support), Artisight (USD 42M Series B), True North Energy, Research and Markets, Beşler Tekstil (TRY 3.23bn = USD 80.7M, no support), AlphaQuest, BIG Supermarket, Klakki, Liuzhou Yuxin Fangsheng Auto Trim (RMB 575M, no support), Ambrosia, AEV Capital Holding, Associated Weavers, Flying Trade Group, Nordec Construction AB (SEK 1.41bn, no support), The Resorts Companies, Pohl-Boskamp (50 countries; one indicator), Anytimes, Bliss (BlissHub; USD 11M).
+
+LEFT OUT (DUPS, 18)
+Listed: Cenovus Energy, Host Hotels, ETB (BVC).
+Not a separate company: Pagid Racing (TMD Friction brand; TMD already delivered), Univera Healthcare (Excellus BCBS regional brand), Imaginarium (site redirects to Juguettos), Cerenovus (redirects to J&J MedTech), Marriott Ownership Resorts (Marriott Vacations Worldwide entity), C-QUADRAT AM France (national entity), Cartoon Network Studios (WBD/Skydance division).
+Duplicates: Crowe Horwath International (= Crowe on master), YTL Data Centers (ALREADY DELIVERED as YTL Data Center; caught only when the website was added).
+Renamed: MIRS Communications (now Hot Mobile, researched under that name in MAIN).
+Compliance: Intercam Casa de Bolsa (FinCEN primary money laundering concern June 2025, CNBV intervention, operations sold to Kapital Bank).
+Not a commercial prospect: ADA Microfinance (NGO), Creane Memorial High School (school; Clay bracket wrong), Bērnu klīniskā universitātes slimnīca (state hospital), Hellenic Broadcasting Corporation (public service broadcaster).
+
+NO PAGE (written to WATCH with the lead only, marked unverified in exception_note): BIG Supermarket (site did not resolve), Klakki (domain for sale), Ambrosia (only an SEC filing row; business not identified), AEV Capital Holding (name on a member list only), Associated Weavers (domain for sale), El Market (site 503; investor list only), Imou (site has no corporate data; CB Insights 403).
+
+REFUSED / UNREACHABLE SITES (not worked around): appartcity.com 403, cspdailynews.com 403, flyingtrade.com 403, cbinsights.com 403; truenorthenergy.com/about 403; en.globes.co.il and timesofisrael.com WebFetch safety check rate-limited; www.cargounit.eu, ir.twinhospitalitygroup.com, www.hanwhaamc.com, www.bigsupermarket.rw did not resolve; many 503s (micys.it, winwardracing.com, nordec.se, hanwhafund.co.kr, etb.com, elmarket.com, daleunderwriting.com).
+
+SEARCH-SNIPPET FIGURES (kind "estimated", source "search snippet of <url>"): EQS Group (EUR 400m takeover; FY2023 revenue guidance EUR 71-74m) and Hot Mobile (NIS 1.22bn cash / ~NIS 1.8bn valuation; USD 594m bid). Both need a page-stated figure before they count.
+
+WebSearch used: 5 of 6 (EQS, Hot Mobile, Intercam, Imou, Hanwha AM).
+Signals: news pages read for Genetix, Savvas, Hanwha AM, Twin Peaks, Karisma, Medieval Times, Hot Mobile, Proxima; not read (pages 404/503 or none) for IPG Automotive, Dale, EQS, Intellihub, Ellab, RINA, Kerala Bank, Udenna, Sykes, Brooklyn Fitboxing.

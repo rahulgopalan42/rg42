@@ -1,0 +1,24 @@
+h339_queue - queue researcher, 30 Nov 2026. INPUT in_h339.jsonl: 80 lines, all handled.
+
+RESEARCHED: MAIN 4, WATCH 56. LEFT OUT (DUPS): 20.
+MAIN:
+- Mjólkursamsalan (MS), Iceland - Route A revenue ISK 45.1bn 2025 (Auðhumla annual report 2025 PDF); owners Auðhumla 80% / Kaupfélag Skagfirðinga 20%; ISK converted at 0.0072 (rate not in the brief's table: check).
+- Ryukakusan, Japan - Route A revenue JPY 27.9bn FY3/2025 (company profile); ownership not stated on a page.
+- Fertipar, Brazil - Route C: 20+ industrial units, 12 group companies, Globo Rural 2026 ranking; founder Feldmann ~85% (clickpetroleoegas, Aug 2025). Revenue BRL 26.4bn (2022) seen only in a search summary of a Statista page (403): marked estimated / search snippet.
+- VGM Group, USA - Route C: 100% ESOP with 1,230 participants (NCEO) + market coverage claims (vgm.com). Domestic, low fit.
+
+LEFT OUT:
+- listed: Wingstop (NASDAQ), Merida (TWSE 9914), Hanoi Beer/Habeco (HOSE BHN), Aptabio (KOSDAQ), Colgate-Palmolive Pakistan (PSX COLG), Inventronics (SZSE 300582), Vissan (UPCoM VSN - same open question as K-OTC), Liberty Bank Georgia (GSE; Basisbank took control and made a tender offer 23 Jul 2026; delisting not confirmed - recheck).
+- not a separate company: Spirent (Keysight), Aspect (Alvaria brand), Aptilo (Enea), Kapsch BusinessCom (CANCOM Austria), Circle K (Couche-Tard), Liv (Emirates NBD), ATMUS Filtration Belgium (Atmus, NYSE), EET Česká Republika (EET Group), Advans Côte d'Ivoire (Advans Group).
+- already delivered: DTDC.
+- not a commercial prospect: Tawazun Council (government entity), Hellenic Railways Organisation (state rail body; no page opened).
+
+WATCH worth a second look (strong but unproven): Yeste Hotels Group (674 hotels / 69,965 rooms, HOTELS 225 rank 35; needs owner and a second indicator), Maples Group (2,500+ staff, 15 offices - search summary only), ExteNet Systems (DigitalBridge/Stonepeak, no figure), Nihon Concept (MBO, delisted Nov 2025; revenue in FY2025 PDF not read), Cheval Blanc (LVMH; parent is an F1 partner).
+Route B revenue band without stated support (WATCH): Bolçi Çikolata, Işık Tarım, TIPTI, Minato Gumi, Dagu, Cras, Bruynzeel, Suomen Sokeri, Airport Motor Group, BEMOVIL, Alliance Risk & Protection, Liuzhou Wuling Xinshiye.
+
+NEW LEADS (parents of left-out names, check.py NEW, not researched): Alvaria (Aspect), Advans Group, EET Group, Basisbank.
+
+NO PAGE (WATCH with lead figure only): CQS (cqs.com and Manulife 403), Suomen Sokeri (sucros.fi empty), Airport Motor Group (site did not resolve; data.gov.au 403), Alliance Risk & Protection, 2M Group (rate-limited), Celsius Online, Fujian Wanxinglong, Liuzhou Wuling Xinshiye, Bonanza Supermercado, American Restoration, MSOF Beacon, Carlton Selection, Murata Yoken, IVF Access, FableStreet, Epselon Global, Sema4.ai (404).
+
+REFUSED / NOT REACHED: 403 at cqs.com, manulifeim.com, eetgroup.com, chevalblanc.com, trendstop.levif.be, data.gov.au, statista.com - not worked around. WebFetch safety-check rate limits on ir.wingstop.com, merida.com.tw, cancom.at, wirelessestimator.com, n-concept.co.jp (company page), rolf-benz.com, arbocsv.com, gapetfood.co.uk, 2m-holdings.com. Several guessed domains did not resolve (yestehotels.com, emdevices.co.jp, gotrain.gr, airportmotorgroup.com.au, kellyautomotivegroup.com, murata-yoken.co.jp, carlton-selection.fr, bonanzasupermercados.com.br).
+WebSearch used: 6 of 6. Wikipedia not used.

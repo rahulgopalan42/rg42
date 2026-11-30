@@ -1,0 +1,32 @@
+h343_queue (queue mode), 30 Nov 2026. INPUT in_h343.jsonl: 80 lines, all handled.
+check.py run on every name with website, without suffix and under parent/trading names (two calls, ~180 strings).
+
+RESEARCHED
+MAIN (12): Rimi Baltic (A revenue; parent Salling Group IN MASTER - kept and marked), Euro Car Parts (A revenue, 2016 figure, LKQ subsidiary),
+Woodman's Markets (A revenue, encyclopaedia estimate), Ssangyong C&E (A revenue FY2023; Hahn & Co take-private 2024, final delisting date not opened),
+Magticom (A, GEL 410m mobile revenue 2024 from regulator; GEL converted at ~0.37, not on rate table), BigTime (A, USD 100m Vista growth investment 2022),
+Nautor's Swan (C), Lucky Air (C), Origo (C; delisted from Nasdaq Iceland 2023), Koufu (C; privatised by founders 2022, delisting completion not opened),
+Yogurtland (C), Aveve/Arvesta (C).
+WATCH (52): 26 with some page opened and no route met (Kenwood Dealer Group, Milleis Banque, Sinclair Pharma, SafelyYou, Irving Consumer Products
+[parent J.D. Irving IN MASTER], Château Galoupet [LVMH; F1 deal at parent], Varaka Kağıt [loss-making], Simon George & Sons, Burgerville, Sanspareils
+Greenlands, Hellenic Shipyards, Kemmler, Classic Tankstellen, Masters Gallery Foods, Mes Yağ, F&P Mfg [F-Tech subsidiary], Fortis Life Sciences,
+Avelios Medical, Botsync, Callia, Duke Street Bio, Kyowa Pharma Chemical [joins DNP 1 Oct 2026], Sanovel, Senec, Ahola, Régilait).
+Route B band without stated support (WATCH): Varaka, Simon George, Mes Yağ, Kyowa, Pro Logistic Services, Stv Gestion, Terra Romania, André Axelsson,
+Nova Queiróz, PQP (en reorganización), Guangxi Kunpingrenliziyuan.
+
+LEFT OUT (DUPS 16): listed - Mistras (NYSE), Sypris (Nasdaq), John Holt (NGX), Orian (TASE), Hanoimilk (HNM); not a separate company - IXYS (Littelfuse),
+Eggplant (Keysight), AXA PPP (Axa Health/AXA), FLOW (Liberty Latin America brand), Expleo Group UK Jobs (careers page; Expleo delivered), Kernel Season's
+(Sauer Brands brand), Crossroads Group (Neuberger Berman); duplicates - Mitre 10 (master), Jetro Cash & Carry (= Restaurant Depot, delivered), Wardah
+(ParagonCorp brand, master); not a commercial prospect - Arunachal Pradesh State Transport Services.
+
+NO PAGE (written to WATCH with the lead's figure unverified): Altix, Cady Supermarchés, Guangxi Kunpingrenliziyuan, Amerivet Partners Management,
+BridgeFund (site 404), Centiva Capital Europe, Nanbu, PRGS&Tech, Pro Logistic Services, Geos Group (domain parked), André Axelsson Friluftsliv,
+Tomer (tomer.co.il is an unrelated firm), Stv Gestion (503), Country Style Foods, Terra Romania (503), 7F Trading, Nova Queiróz, Fujian Xiezhi,
+PRODUCTOS QUÍMICOS PANAMERICANOS, Edward Bulmer Natural Paint, Southern Careers Institute, Race Winning Brands (403/503), Qubitrium,
+Laboratorio Tequis (directory index only), MTS Markets (safety check rate-limited), Ceramika Gres.
+
+Access: no refusal was worked around. 403: littelfuse.com, investors.mistrasgroup.com, racewinningbrands.com. Safety check rate-limited: arvesta.eu,
+senec.com, mtsmarkets.com. Not resolvable in this network: hellenic-shipyards.gr. Many Wikipedia titles 404 (wrong titles), not rate-limited.
+WebSearch used 6 of 6 (SsangYong C&E delisting, Koufu delisting, Orian listing, Origo delisting, Wardah owner, Magticom revenue).
+Leads for later: Sauer Brands (owner of Kernel Season's, NEW); Arvesta revenue; Milleis / Crédit Agricole deal status.
+Signals: news pages read only for Nautor's Swan, Sinclair, Kyowa, Avelios; other news pages 404 or not reached (signals_checked "no").
