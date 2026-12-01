@@ -71,14 +71,13 @@ doc.save(f'{OUT}/Follow-up text (only for the manual way).docx')
 
 # ---------- copy-paste values ----------
 LABEL = {
-    '1': 'Step A3  Clean list  > From', '2': 'Step A3  Clean list  > left box  (right box: true)',
-    '3': 'Step A4  Apply to each  > Select an output from previous steps',
-    '4': 'Step A5  Sent to them  > Search Query', '5': 'Step A6  F1 emails sent  > From',
-    '6': 'Step A6  F1 emails sent  > left box  (right box: true)', '7': 'Step A7  Their emails  > Search Query',
-    '8': 'Step A8  Real replies  > From', '9': 'Step A8  Real replies  > left box  (right box: false)',
-    '10': 'Step A9  OK to send  > left box  (right box: true)', '11': 'Step A10  First name  > Inputs',
-    '12': 'Step A11  Make reply  > URI', '13': 'Step A12  New body  > Inputs', '14': 'Step A13  Fill reply  > URI',
-    '15': 'Step A13  Fill reply  > Body', '16': 'Step A14  Send reply  > URI',
+    '3': 'Step 2  Apply to each  > Select an output from previous steps',
+    '4': 'Step 3  Sent to them  > Search Query', '5': 'Step 4  F1 emails sent  > From',
+    '6': 'Step 4  F1 emails sent  > left box  (right box: true)', '7': 'Step 5  Their emails  > Search Query',
+    '8': 'Step 6  Real replies  > From', '9': 'Step 6  Real replies  > left box  (right box: false)',
+    '10': 'Step 7  OK to send  > left box  (right box: true)', '11': 'Step 8  First name  > Inputs',
+    '12': 'Step 9  Make reply  > URI', '13': 'Step 10  New body  > Inputs', '14': 'Step 11  Fill reply  > URI',
+    '15': 'Step 11  Fill reply  > Body', '16': 'Step 12  Send reply  > URI',
     'B1': 'Plan B  Reply to email (V3)  > Message Id', 'B2': 'Plan B  Reply to email (V3)  > To', 'B3': 'Plan B  Reply to email (V3)  > Body',
 }
 with open(f'{OUT}/00 Copy-paste values for the flow.txt', 'w', newline='\n') as fh:
@@ -139,23 +138,22 @@ P('Two rules for every step:', bold=True, after=2)
 rich([('1. Rename the step first. ', True), ('Click the step, click its title at the top of the side panel, and type the name exactly as written (for example Clean list). The later steps look for these names.', False)], indent=12)
 rich([('2. Grey boxes go in as an expression. ', True), ('Click in the field, click the small fx icon (or type / and choose Insert expression), paste the grey text, then click Add. The same values are in "00 Copy-paste values for the flow.txt" if copying from here is awkward.', False)], indent=12, after=8)
 
-step('A1', [('Click ', False), ('+ Create', True), (' > ', False), ('Instant cloud flow', True), ('. Name it ', False), ('F1 Follow-up', True), (', choose ', False), ('Manually trigger a flow', True), (', click ', False), ('Create', True), ('.', False)])
-step('A2', [('Click the ', False), ('Manually trigger a flow', True), (' box. Click ', False), ('Add an input', True), (' > ', False), ('Text', True), (' and name it ', False), ('Emails', True), ('. Click ', False), ('Add an input', True), (' > ', False), ('Text', True), (' again and name it ', False), ('Test email or NO', True), ('.', False)])
-step('A3', [('Click ', False), ('+', True), (' under the trigger > ', False), ('Add an action', True), (' > search ', False), ('Filter array', True), ('. Rename it ', False), ('Clean list', True), ('. From: paste [1]. In the filter row: left box [2], middle ', False), ('is equal to', True), (', right box: expression ', False), ('true', True), ('.', False)], ['1', '2'])
-step('A4', [('Click ', False), ('+', True), (' > search ', False), ('Apply to each', True), (' (it may be called For each). In "Select an output from previous steps" paste [3]. Then open its ', False), ('Settings', True), (': turn ', False), ('Concurrency control', True), (' On and set ', False), ('Degree of parallelism', True), (' to ', False), ('1', True), (' (one email at a time).', False)], ['3'])
-P('Steps A5 to A9 go INSIDE the Apply to each box (use the + inside it).', bold=True, color='C00000', after=4)
-step('A5', [('Add ', False), ('Get emails (V3)', True), (' (Office 365 Outlook). If it asks you to sign in, use your work email. Rename it ', False), ('Sent to them', True), ('. Folder: ', False), ('Sent Items', True), ('. Open ', False), ('Advanced parameters', True), (' (or Show all): Search Query = [4], Top = ', False), ('25', True), ('.', False)], ['4'])
-step('A6', [('Add ', False), ('Filter array', True), ('. Rename it ', False), ('F1 emails sent', True), ('. From: [5]. Left box [6], ', False), ('is equal to', True), (', right box: expression ', False), ('true', True), ('.', False)], ['5', '6'])
-step('A7', [('Add ', False), ('Get emails (V3)', True), ('. Rename it ', False), ('Their emails', True), ('. Folder: ', False), ('Inbox', True), ('. Search Query = [7], Top = ', False), ('25', True), ('.', False)], ['7'])
-step('A8', [('Add ', False), ('Filter array', True), ('. Rename it ', False), ('Real replies', True), ('. From: [8]. Left box [9], ', False), ('is equal to', True), (', right box: expression ', False), ('false', True), ('.', False)], ['8', '9'])
-step('A9', [('Add ', False), ('Condition', True), ('. Rename it ', False), ('OK to send', True), ('. Left box [10], ', False), ('is equal to', True), (', right box: expression ', False), ('true', True), ('.', False)], ['10'])
-P('Steps A10 to A15 go under TRUE of the OK to send condition. Leave FALSE empty.', bold=True, color='C00000', after=4)
-step('A10', [('Add ', False), ('Compose', True), ('. Rename it ', False), ('First name', True), ('. Inputs: [11].', False)], ['11'])
-step('A11', [('Add ', False), ('Send an HTTP request', True), (': pick the one with the Outlook icon (Office 365 Outlook). Rename it ', False), ('Make reply', True), ('. URI: [12]. Method: ', False), ('POST', True), ('. Body: type ', False), ('{}', True), ('.', False)], ['12'])
-step('A12', [('Add ', False), ('Compose', True), ('. Rename it ', False), ('New body', True), ('. Inputs: [13].', False)], ['13'])
-step('A13', [('Add ', False), ('Send an HTTP request', True), (' (Office 365 Outlook). Rename it ', False), ('Fill reply', True), ('. URI: [14]. Method: ', False), ('PATCH', True), ('. Body: [15].', False)], ['14', '15'])
-step('A14', [('Add ', False), ('Send an HTTP request', True), (' (Office 365 Outlook). Rename it ', False), ('Send reply', True), ('. URI: [16]. Method: ', False), ('POST', True), ('. Body: leave empty.', False)], ['16'])
-step('A15', [('Add ', False), ('Delay', True), ('. Count ', False), ('10', True), (', Unit ', False), ('Second', True), ('. Then click ', False), ('Save', True), (' (top right). If Save complains that a name is not found, check the step names in A3 to A13.', False)])
+step('0.3', [('Click ', False), ('+ Create', True), (' > ', False), ('Instant cloud flow', True), ('. Name it ', False), ('F1 Follow-up', True), (', choose ', False), ('Manually trigger a flow', True), (', click ', False), ('Create', True), ('.', False)])
+step('1', [('Click the ', False), ('Manually trigger a flow', True), (' box. Click ', False), ('Add an input', True), (' > ', False), ('Text', True), (' and name it ', False), ('Emails', True), ('. Click ', False), ('Add an input', True), (' > ', False), ('Text', True), (' again and name it ', False), ('Test email or NO', True), ('.', False)])
+step('2', [('Click ', False), ('+', True), (' under the trigger > search ', False), ('Apply to each', True), (' (it may be called For each). In "Select an output from previous steps" paste [3]. Then open its ', False), ('Settings', True), (': turn ', False), ('Concurrency control', True), (' On and set ', False), ('Degree of parallelism', True), (' to ', False), ('1', True), (' (one email at a time).', False)], ['3'])
+P('Steps 3 to 7 go INSIDE the Apply to each box (use the + inside it).', bold=True, color='C00000', after=4)
+step('3', [('Add ', False), ('Get emails (V3)', True), (' (Office 365 Outlook). If it asks you to sign in, use your work email. Rename it ', False), ('Sent to them', True), ('. Folder: ', False), ('Sent Items', True), ('. Open ', False), ('Advanced parameters', True), (' (or Show all): Search Query = [4], Top = ', False), ('25', True), ('.', False)], ['4'])
+step('4', [('Add ', False), ('Filter array', True), ('. Rename it ', False), ('F1 emails sent', True), ('. From: [5]. Left box [6], ', False), ('is equal to', True), (', right box: expression ', False), ('true', True), ('.', False)], ['5', '6'])
+step('5', [('Add ', False), ('Get emails (V3)', True), ('. Rename it ', False), ('Their emails', True), ('. Folder: ', False), ('Inbox', True), ('. Search Query = [7], Top = ', False), ('25', True), ('.', False)], ['7'])
+step('6', [('Add ', False), ('Filter array', True), ('. Rename it ', False), ('Real replies', True), ('. From: [8]. Left box [9], ', False), ('is equal to', True), (', right box: expression ', False), ('false', True), ('.', False)], ['8', '9'])
+step('7', [('Add ', False), ('Condition', True), ('. Rename it ', False), ('OK to send', True), ('. Left box [10], ', False), ('is equal to', True), (', right box: expression ', False), ('true', True), ('.', False)], ['10'])
+P('Steps 8 to 13 go under TRUE of the OK to send condition. Leave FALSE empty.', bold=True, color='C00000', after=4)
+step('8', [('Add ', False), ('Compose', True), ('. Rename it ', False), ('First name', True), ('. Inputs: [11].', False)], ['11'])
+step('9', [('Add ', False), ('Send an HTTP request', True), (': pick the one with the Outlook icon (Office 365 Outlook). Rename it ', False), ('Make reply', True), ('. URI: [12]. Method: ', False), ('POST', True), ('. Body: type ', False), ('{}', True), ('.', False)], ['12'])
+step('10', [('Add ', False), ('Compose', True), ('. Rename it ', False), ('New body', True), ('. Inputs: [13].', False)], ['13'])
+step('11', [('Add ', False), ('Send an HTTP request', True), (' (Office 365 Outlook). Rename it ', False), ('Fill reply', True), ('. URI: [14]. Method: ', False), ('PATCH', True), ('. Body: [15].', False)], ['14', '15'])
+step('12', [('Add ', False), ('Send an HTTP request', True), (' (Office 365 Outlook). Rename it ', False), ('Send reply', True), ('. URI: [16]. Method: ', False), ('POST', True), ('. Body: leave empty.', False)], ['16'])
+step('13', [('Add ', False), ('Delay', True), ('. Count ', False), ('10', True), (', Unit ', False), ('Second', True), ('. Then click ', False), ('Save', True), (' (top right). If Save complains that a name is not found, check the step names in steps 3 to 11.', False)])
 P(after=4)
 
 P('Part B. Test once, sent only to you (3 minutes)', bold=True, size=13, after=3)

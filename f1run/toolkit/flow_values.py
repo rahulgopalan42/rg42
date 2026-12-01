@@ -28,9 +28,7 @@ NEWBODY = (f"concat(first(split({C}, '<body')), '<body', first(split({R}, '>')),
 GRAPH = 'https://graph.microsoft.com/v1.0/me/messages/'
 
 V = {
-    '1': "split(replace(replace(replace(replace(replace(triggerBody()?['text'], ' ', ';'), ',', ';'), decodeUriComponent('%09'), ';'), decodeUriComponent('%0A'), ';'), decodeUriComponent('%0D'), ';'), ';')",
-    '2': "contains(item(), '@')",
-    '3': "body('Clean_list')",
+    '3': "split(replace(triggerBody()?['text'], ' ', ''), ';')",
     '4': "concat('to:', trim(item()))",
     '5': "body('Sent_to_them')?['value']",
     '6': "contains(toLower(string(item()?['subject'])), 'exploring formula 1 team partnership')",
