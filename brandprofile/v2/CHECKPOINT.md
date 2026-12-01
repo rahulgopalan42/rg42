@@ -14,7 +14,16 @@ researcher per key with `prompts/<key>.txt`; then `prep_check.py <per file> <fil
 Still open: the user has not confirmed the reading; 60 ranked rows below the Top 100 are not independently checked; five companies
 wait on Verification Required (iSpot.tv, Cision, Zenvia, Clari + Salesloft, Adform); pending take-overs to re-check before a
 re-send (Braze and Cresta by Salesforce, Mailchimp by Bending Spoons, Salsify by Cinven, Movable Ink by STG).
-To do on the two earlier sector lists before any re-send: the part-year and deal-value scan described in CLAUDE.md (not run on them).
+The figure scan (`tools/scan_fin.py`, see CLAUDE.md) was then run on the two earlier lists. Networking: corrected copy sent 15:55 UTC
+(AudioCodes, Forcepoint, a reworded note on 12 rows; `sector_net/review.json` key `fin_cut`). Real estate: NOT yet applied; decide
+these at the 17:30 top-up, add `fin_cut` to `build_re.py` as in `build_net.py`, rebuild, diff, re-send and say what changed:
+  part-year figures read as a year: Barwa Real Estate (nine-month revenue), Madinet Masr (net income of one quarter of 2023),
+  MAG Group (sales of the first quarter of 2023);
+  a "transaction value" that is not the developer's own sales: Al Habtoor Group (planned investment in a tower), HALL Group (a
+  master plan; already off the Top 75), Silverstein Properties (one purchase in 2018), Sierra Blanca Estates (a planned project),
+  Crescent Real Estate (cumulative investments at cost), Kushner Companies (transactions in 2025), Vanguard Properties (portfolio
+  size), ROSHN Group (land sale agreements), Diriyah Company (contracts it awarded).
+  Contracted property sales (Emaar, Sobha, OMNIYAT, Azizi, Gurner, SAM L'Anse du Portier) are the developer's own sales and stay.
 
 ## COMPUTER NETWORKING PRODUCTS LIST, 1 Dec 2026 13:55 UTC (a separate task)
 
