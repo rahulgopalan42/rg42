@@ -32,27 +32,57 @@ def keep(br):
     if len(ppl) < len(br[3]): removed.append((br[2] + ' (same email domain)', len(br[3]) - len(ppl)))
     return (br[0], br[1], br[2], ppl) if ppl else None
 days = [[k for k in (keep(br) for br in d) if k] for d in days]
-wb = openpyxl.Workbook(); ws = wb.active; ws.title = 'Daily lines'
-ws.append(['Day', 'People', 'Brands', 'From', 'Copy this cell into "Emails"', 'Date run'])
+import math
+from openpyxl.styles import Border, Side
+from openpyxl.utils import get_column_letter
+THIN = Side(style='thin', color='BFBFBF'); BOX = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
+HEAD_FILL = PatternFill('solid', fgColor='1F3864'); HEAD_FONT = Font(bold=True, color='FFFFFF', size=11)
+BAND = PatternFill('solid', fgColor='F2F2F2'); YELLOW = PatternFill('solid', fgColor='FFF2CC')
+WRAP = Alignment(wrap_text=True, vertical='top'); CENTER = Alignment(wrap_text=True, vertical='top', horizontal='center')
+
+
+def lines(text, width):                       # rough number of wrapped lines in a cell of this column width
+    return max(1, math.ceil(len(str(text or '')) / max(1, width * 1.15)))
+
+
+def table(ws, start_row, headers, widths, rows, centre=(), yellow=None, small=()):
+    for j, (h, w) in enumerate(zip(headers, widths), 1):
+        c = ws.cell(row=start_row, column=j, value=h); c.fill = HEAD_FILL; c.font = HEAD_FONT; c.alignment = CENTER; c.border = BOX
+        ws.column_dimensions[get_column_letter(j)].width = w
+    ws.row_dimensions[start_row].height = 30
+    for i, row in enumerate(rows, 1):
+        r = start_row + i
+        for j, v in enumerate(row, 1):
+            c = ws.cell(row=r, column=j, value=v); c.border = BOX
+            c.alignment = CENTER if j in centre else WRAP
+            if j in small: c.font = Font(size=10)
+            if yellow == j: c.fill = YELLOW
+            elif i % 2 == 0: c.fill = BAND
+        ws.row_dimensions[r].height = max(15.5 * lines(v, widths[j - 1]) if j not in small else 13.5 * lines(v, widths[j - 1] * 1.15) for j, v in enumerate(row, 1)) + 6
+    ws.freeze_panes = ws.cell(row=start_row + 1, column=1)
+    ws.auto_filter.ref = f'A{start_row}:{get_column_letter(len(headers))}{start_row + len(rows)}'
+
+
+wb = openpyxl.Workbook(); ws = wb.active; ws.title = 'Daily send list'
+ws['A1'] = 'F1 Follow-ups: daily send list'; ws['A1'].font = Font(bold=True, size=16, color='1F3864')
+ws.merge_cells('A1:E1')
+steps = ('How to use it each day:  1) Find the next day with no date.  2) Click its yellow cell and press Cmd+C.  '
+         '3) Power Automate: My flows > F1 Follow Up > Run.  4) Emails: Cmd+V.  Test email or NO: type NO.  5) Run flow.  '
+         '6) Type today\'s date in "Date sent".')
+ws['A2'] = steps; ws['A2'].alignment = WRAP; ws['A2'].font = Font(size=11); ws.merge_cells('A2:E2'); ws.row_dimensions[2].height = 36
+rows = []
 for i, day in enumerate(days, 1):
     em = [p[2] for br in day for p in br[3]]
-    src = f"{day[0][0].split(' - ')[0].replace('Public Companies ', '')} {day[0][1]} to {day[-1][0].split(' - ')[0].replace('Public Companies ', '')} {day[-1][1]}"
-    ws.append([f'Day {i:02d}', len(em), ', '.join(br[2] for br in day), src, '; '.join(em), ''])
-for c in ws[1]: c.font = Font(bold=True)
-for col, w in zip('ABCDEF', (8, 8, 60, 30, 90, 12)): ws.column_dimensions[col].width = w
-for r in ws.iter_rows(min_row=2):
-    r[2].alignment = Alignment(wrap_text=True, vertical='top'); r[4].alignment = Alignment(vertical='top'); r[4].fill = PatternFill('solid', fgColor='FFF2CC')
-ws.freeze_panes = 'A2'
-ws3 = wb.create_sheet('Removed brands'); ws3.append(['Brand', 'People removed'])
-for b in removed: ws3.append([b[0], b[1]])
-ws3['A1'].font = ws3['B1'].font = Font(bold=True); ws3.column_dimensions['A'].width = 30
+    rows.append([f'Day {i:02d}', '', len(em), ', '.join(br[2] for br in day), '; '.join(em)])
+table(ws, 4, ['Day', 'Date sent', 'People', 'Companies in this day', 'Emails: copy this yellow cell'], [10, 13, 9, 50, 100], rows, centre=(1, 2, 3), yellow=5, small=(5,))
+ws.sheet_view.zoomScale = 100
+
 ws2 = wb.create_sheet('Who is in each day')
-ws2.append(['Day', 'Brand', 'Name', 'Title', 'Email'])
-for i, day in enumerate(days, 1):
-    for br in day:
-        for p in br[3]: ws2.append([f'Day {i:02d}', br[2], p[0], p[1], p[2]])
-for c in ws2[1]: c.font = Font(bold=True)
-for col, w in zip('ABCDE', (8, 28, 24, 40, 36)): ws2.column_dimensions[col].width = w
+rows2 = [[f'Day {i:02d}', br[2], p[0], p[1], p[2]] for i, day in enumerate(days, 1) for br in day for p in br[3]]
+table(ws2, 1, ['Day', 'Company', 'Name', 'Job title', 'Email'], [10, 30, 24, 42, 38], rows2, centre=(1,))
+
+ws3 = wb.create_sheet('Removed companies')
+table(ws3, 1, ['Company', 'People removed'], [44, 16], [[b[0], b[1]] for b in removed], centre=(2,))
 out = 'F1 Follow-ups - Daily lines (60 a day).xlsx'
 wb.save(out)
-print('removed', removed, sum(r[1] for r in removed)); print('days', len(days), 'people', sum(len(p) for d in days for b in d for p in [b[3]]), 'max', max(sum(len(b[3]) for b in d) for d in days), 'min', min(sum(len(b[3]) for b in d) for d in days))
+print('removed', len(removed), sum(r[1] for r in removed)); print('days', len(days), 'people', sum(len(b[3]) for d in days for b in d))
