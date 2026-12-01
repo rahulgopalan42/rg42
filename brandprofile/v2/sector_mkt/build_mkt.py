@@ -76,6 +76,17 @@ def onsheets(d):
     if d.get('_pub'): out.append('On the public-company workbook (' + d['_pub'] + ')')
     return st, '; '.join(out) or 'No (not on your master, the public workbooks or an earlier delivery)'
 REVIEW = json.load(open(os.path.join(HERE, 'review.json'), encoding='utf-8')); UNREVIEWED = []; WARN = []; SKIPPED = set()
+_UF = S.unverified_figure
+S.unverified_figure = lambda f: False if f.get('_ok') else _UF(f)             # see fin_ok in prep(): this build only, score.py is not changed
+OLD3 = 'The qualifying figure is older than three financial years.'
+def assess(d):
+    """S.assess, with one wording corrected: a recent figure taken from the user's November public-company workbook has no web address, and the scorer then calls it old"""
+    a = S.assess(d)
+    if a['conf_why'] == OLD3:
+        hit = S.std_hits(d, a['M'])
+        if hit and (S.year(a['M'][hit[0]][1]) or S.year(a['M'][hit[0]][5]) or 0) >= 2023:
+            a['conf_why'] = 'The qualifying figure comes from the November 2026 public-company workbook (market data), not from a results page opened in this research.'
+    return a
 def reviewed(d, field):
     """the distress or compliance text as I read it: review.json decides; a note that only says nothing was found is dropped; anything else is kept and listed for review"""
     nm = B.clean(d['name']); v = B.clean(d.get(field))
@@ -96,6 +107,16 @@ def prep(d, key):
     d['mkt_products'] = [e for e in d['mkt_products'] if isinstance(e, dict)] + list((REVIEW.get('products_add') or {}).get(B.clean(d['name']), []))      # product evidence I added from another public page when the company's own site refused
     fd = (REVIEW.get('fin_drop') or {}).get(B.clean(d['name']))                 # a parent's figure is not the company's own: it does not set the tier
     if fd: d['fin'] = [f for f in d['fin'] if not (isinstance(f, dict) and str(f.get('metric')).lower() in fd['metrics'])]; d['outstanding'] = '; '.join(v for v in ('Own figures not on a page: ' + fd['why'], B.clean(d.get('outstanding'))) if v)
+    for fc in (REVIEW.get('fin_cut') or {}).get(B.clean(d['name']), []):       # one figure that is not a year's result or not the company's own size (a quarter, nine months, guidance, the price of a company it bought)
+        n0 = len(d['fin']); d['fin'] = [f for f in d['fin'] if not (isinstance(f, dict) and str(f.get('metric')).lower() == fc['metric'] and fc['has'].lower() in (str(f.get('value_orig')) + ' ' + str(f.get('period'))).lower())]
+        if len(d['fin']) == n0: WARN.append(('FIN_CUT?', B.clean(d['name']), 'nothing matched ' + fc['metric'] + ' / ' + fc['has']))
+        else: d['outstanding'] = '; '.join(v for v in (B.clean(d.get('outstanding')), 'Not counted: ' + fc['why']) if v)
+    for tok, note in ((REVIEW.get('spons_note') or {}).get(B.clean(d['name'])) or {}).items():   # a sponsorship that has ended since the page was written: say so in the cell
+        for sp0 in d['sponsorships']:
+            if isinstance(sp0, dict) and tok.lower() in B.clean(sp0.get('rights_holder')).lower(): sp0['designation'] = B.clean(sp0.get('designation')) + ' (' + note + ')'
+    for m0, src in ((REVIEW.get('fin_ok') or {}).get(B.clean(d['name'])) or {}).items():      # a figure the scorer rejects only because the company's own name is the name of a database (ZoomInfo)
+        for f in d['fin']:
+            if isinstance(f, dict) and str(f.get('metric')).lower() == m0: f['source'] = src; f['_ok'] = True
     if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
     un = REVIEW.get('us_lists_note') or {}                      # China-based companies checked against the official US lists on 1 Dec 2026: what could and could not be read
     if un and any(t in B.clean(d['name']).lower() for t in un.get('tokens', [])) and B.clean(d['name']) not in (REVIEW.get('hold') or {}):
@@ -175,7 +196,7 @@ def main(path):
             prep(d, key); nfile[('', 'researched', 'checked')[deep]] += 1; d['_deep'] = deep
             if deep == 2 and B.clean(d.get('check_summary')): d['_checked'] = '; '.join(v for v in (d.get('_checked'), 'independent check on 1 Dec 2026: ' + B.clean(d['check_summary'])) if v)
             d['_pub'] = next((pubidx[k] for k in ckeys(d['name']) if k in pubidx), '')
-            d['A'] = S.assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
+            d['A'] = assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
             cur = recs.get(k0)
             if cur is None or deep > cur['_deep'] or (deep == cur['_deep'] and d['A']['total'] > cur['A']['total']): recs[k0] = d
             for k in ks: alias[k] = k0
@@ -204,6 +225,7 @@ def main(path):
         d = recs.pop(k0); x = REVIEW['f1_add'][B.clean(d['name'])]; f1.append([B.clean(d['name']), B.clean(d.get('hq_country')), x.get('deal', ''), x.get('since', ''), x.get('source', ''), segment(d)])
     for d in recs.values():
         st, on = onsheets(d)
+        if st == 'f1' and B.clean(d['name']) in (REVIEW.get('not_f1') or {}): on = 'On the November Formula 1 partner roster, but ' + REVIEW['not_f1'][B.clean(d['name'])]
         if st == 'f1' and B.clean(d['name']) not in (REVIEW.get('not_f1') or {}):
             if not any(ckeys(d['name']) & ckeys(x[0]) for x in f1): f1.append([B.clean(d['name']), B.clean(d.get('hq_country')), on, '', '', segment(d)])
             continue
