@@ -3,7 +3,7 @@
 Only the files that changed since the last cycle have their skip-worktree flag lifted, and only for the moment of the commit."""
 import os, subprocess, sys, time
 SP = os.path.dirname(os.path.abspath(__file__)); REPO = '/home/user/rg42'; BR = 'claude/f1-sponsorship-prospects-3esslw'
-PATHS = ['brandprofile/v2/batches/b03', 'brandprofile/v2/discovery/clay', 'brandprofile/v2/discovery/crunchbase', 'brandprofile/v2/sector_re', 'brandprofile/v2/sector_net']      # sector_re: the luxury real estate list of 1 Dec 2026
+PATHS = ['brandprofile/v2/batches/b03', 'brandprofile/v2/discovery/clay', 'brandprofile/v2/discovery/crunchbase', 'brandprofile/v2/sector_re', 'brandprofile/v2/sector_net', 'brandprofile/v2/sector_mkt']      # sector_re: the luxury real estate list of 1 Dec 2026
 MSG = "Batch 3 research snapshot\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01TE8a9ptd2NGPUtY6iZfzkb"
 def git(*a, inp=None): return subprocess.run(['git', '-C', REPO] + list(a), input=inp, capture_output=True, text=True)
 def scan():
