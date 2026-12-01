@@ -1,0 +1,21 @@
+m05_cloud_phone_majors, 1 Dec 2026. 7 companies: 6 in MAIN, 1 in F1 (Genesys), 0 in LEFT.
+WebSearch used: 6 of 6 (Genesys-Ferrari; RingCentral sponsorships; Zoom sponsorships; Talkdesk/8x8/Five9/NICE sponsorships; Five9 acquisition; Genesys/Talkdesk funding).
+
+Refused / blocked (final, not worked around):
+- investors.zoom.us (HTTP 403), investors.five9.com (403), computerweekly.com (403), 8x8.com (429).
+- investors.8x8.com and businesswire.com: WebFetch safety check rate-limited; not retried with curl.
+- ir.ringcentral.com pages load dynamically: no results or news list read. ringcentral.com/about-us.html, nice.com/about, zoom leadership and five9 executive pages returned 404.
+- genesys.com, ferrari.com pages returned title only (content truncated): Genesys-Ferrari deal detail comes from a search-result summary and the page titles.
+
+Pages used: SEC EDGAR statements of operations (R5.htm) for RingCentral, Five9, Zoom, 8x8, NICE; RingCentral, Five9 and 8x8 10-K main documents (first 100k-200k characters only); EDGAR 8-K lists for RingCentral, Five9, Zoom (item numbers only); company about/product pages for RingCentral, Zoom, Five9, Talkdesk, NICE; formula1.com partner page; RingCentral Warriors release; NICE-Spaun release; cxmtoday (Five9 European Tour); techintelpro (8x8 Southampton); sportcal; futurumgroup (Talkdesk 2021 round).
+
+Findings:
+- Genesys: CURRENT F1 deal, Ferrari team partner since Jan 2023, renewed 15 Oct 2025. Not on formula1.com list (that is the championship, not Ferrari). Hence F1 file, no MAIN record. Genesys private equity ownership and USD 21bn valuation (Dec 2021, USD 580M round) not written up.
+- Zoom: Official Partner of Formula 1 announced March 2021 (title seen in search results; investors.zoom.us refused) and Red Bull Racing sponsor per a 2023 Sportcal piece. Neither formula1.com partner page nor f1_team_partners.jsonl (Red Bull Racing) lists Zoom today. Kept in MAIN with the history in motorsport_links; please decide whether the deal has really ended (could not be confirmed).
+- NICE: the existing November record (Nice Group / Nashi) is a Chinese detergent maker, NOT NiCE Ltd; not used. The check text is the same false match.
+- Zoomex (Haas) in Zoom's check is a different company.
+- Five9: Level AI acquisition (USD 325M, announced 5 Nov 2026); 8-K item 2.01 of 24 Nov 2026 suggests completion but no page confirms.
+- Talkdesk: only 2021 funding (USD 498M, valuation above USD 10bn) found; conf low; no revenue, no dated signals.
+- Market values and EBITDA come from the have_public rows (companiesmarketcap, Nov 2026), not re-checked.
+- Not done: leadership titles are role titles inferred from sponsorship-decision functions, only the CEO titles are on pages for some; no CMO named for any company.
+- No page contained instructions to ignore.

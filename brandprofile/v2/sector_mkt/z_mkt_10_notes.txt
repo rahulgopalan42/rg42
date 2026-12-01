@@ -1,0 +1,5 @@
+WebSearch used once (Adyen/Talon.One closing). 
+Refused/unreadable: none refused except Enghouse Interactive events page (403, per record; not re-fetched).
+Not checked: Ferrari/McLaren/Cadillac partner pages (not readable per brief), so Rakuten as a Ferrari partner from 1 Jan 2027 (category_conflict for impact.com, Awin) and Klaviyo/Williams 2027 were not verified. No company of the 13 is on f1_team_partners.jsonl (Infobip/Haas, Salesforce, Adobe, Rokt are only adjacent).
+PubMatic 10-K product text and the sec.gov Intuit page tail (chars 100000+) not read. Sprout 8-K filing itself not opened. Puzzel PDF read locally via pdftotext of the fetched file: ARR 606, revenue 721.2, adj. EBITDA 155.2 NOKm confirmed.
+Market-cap figures (Sprout, Enghouse, PubMatic) accepted as market-data rows. Court Square CallTower status unconfirmed.
