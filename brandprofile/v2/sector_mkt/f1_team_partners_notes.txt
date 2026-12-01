@@ -1,0 +1,15 @@
+Read 1 Dec 2026 with WebFetch only (summaries by the page reader; no search, no curl).
+Formula 1 (formula1.com/en/toolbar/partners.html): opened; 37 unique partners (39 listings).
+McLaren (mclaren.com/racing/partners/): opened but the page has no partner section; only Mastercard, Puma (and Reiss collaboration) named. No technology partner recorded; page not a usable partner list.
+Ferrari (ferrari.com/en-EN/formula1/partners and /formula1): FAILED - page content came back empty (script-rendered). Not read.
+Red Bull Racing: opened; 35 logos (34 distinct). Only Oracle has a title; others carry no tier.
+Mercedes: opened; 30 partners.
+Aston Martin: opened; page summary reported 40 names but grouped most under "AI Cloud Partner (37)"; grouping is doubtful, designations for those are uncertain.
+Alpine: home page gave /partners; https://www.alpinef1.com/partners opened; 47 partners.
+Williams: opened; 26 partners shown only as logos; names are from logo link slugs (e.g. "claude" = presumably Anthropic's Claude, not confirmed on page). Other slugs not clearly technology left out: zoox, kraken, bny, etc.
+Racing Bulls: opened; 28 unique partners.
+Haas: opened; 29 partners, logos with alt-text names only. Left out as unclear: Fix Network, Orion180, UCM, D.Energy.
+Audi (formerly Sauber): audi.com page 404; audif1.com opened, https://www.audif1.com/partners opened; 25 with designations (27 with Glasurit, Sabelt logos). Aleph not classified.
+Cadillac (cadillacf1team.com/partners): REFUSED, HTTP 403. Final; not read.
+Refused/failed: Cadillac (403), Ferrari (empty), McLaren (no list), audi.com (404, replaced by audif1.com).
+Classification of "technology" is my judgement; borderline ones (Clear, Signify, Nasdaq, Stripe, Mous) omitted.
