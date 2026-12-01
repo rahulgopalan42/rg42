@@ -1,6 +1,47 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 30 Nov 2026 11:25 UTC (newest; read this first)
+## STATE AT 1 Dec 2026 00:45 UTC (newest; read this first)
+
+RESEARCH IS STILL STOPPED (weekly Opus limit, reset due 7 Dec 04:00 UTC; the user has not answered the question of 30 Nov 11:25:
+continue on Sonnet, add credits, or wait). No researcher was launched on 1 Dec. The prospect list is unchanged: `tools/diffsent.py`
+on a fresh build shows 18,684 ranked and 12,006 on Verification Required and no row moved, so no new lead file was sent.
+Check-in still set: 7 Dec 04:15 UTC (trig_01TarwHr9CB1YKn9FaVD1Nen).
+
+CRUNCHBASE CROSS-CHECK, 1 Dec 00:10 to 00:45 UTC (the December allowance; calls from this session only; validation, never a
+dependency). 428,610 of 500,000 data tokens used, 71,390 left until 1 Jan 2027: keep them for spot checks.
+Searches (organization.companies, ipo_status private, operating_status active; four fields a row cost about 40 tokens):
+  cb_equity_100m_private_active                  equity_funding_total >= USD 100M, every page                8,323 rows
+  cb_round_75m_since_dec2024_equity_under_100m   last round >= USD 75M since 1 Dec 2024, total under 100M      152 rows
+  cb_valuation_1bn_equity_under_100m             privco_valuation >= USD 1bn, equity under 100M or blank        18 rows
+  cb_revenue_10bn_private_active                 revenue_range USD 10bn+, every page, by CB rank             2,190 rows
+Rows: `discovery/crunchbase/cb_*.jsonl` (committed by `tools/snap.py --once`: the folder is in .git/info/exclude).
+Tools: `tools/cbsave.py` (a saved result page -> rows), `tools/cbcheck.py <file> --write` (where each row stands: master, delivered,
+f1, listed, researched, left out, watch, queued, register, set aside, older sheet, possible, MISS; by name, alias and site),
+`tools/cblead.py --write` (register fields; `cb_guess` from the name for the revenue rows).
+Result, equity USD 100M+: 2,209 of the 8,323 are on the master, delivered, F1 partners or listed. Of the other 6,114 the research's
+own streams had reached 2,229 (36%: researched, watchlist or left out 1,420; found and waiting 809); 2,520 were known ONLY from the
+user's older sheet (that sheet was built from Crunchbase searches at "Total funding USD 150M+", which is why the bands above
+USD 150M show only 4% to 9% in no file); 189 only on leads set aside by the access rule; 1,176 (19%) in no file, 1,022 of them
+between USD 100M and 150M, where 39% of the eligible companies were in no file. Recent rounds: 71 of 143 eligible in no file.
+Valuation: none missed. Revenue USD 10bn+: 1,021 of 1,566 in no file, but NOT a usable miss rate: Crunchbase puts a group's revenue
+on its units (HSBC UK, Prime Video, universities, public bodies); a reading of 90 found about one separate company in ten.
+What it means for discovery (blind spot): the venture route still leans on the older sheet above USD 150M and is half covered
+between USD 100M and 150M. When research resumes, the Crunchbase leads close the names; the funding sweeps (v, y01, x09-x12)
+should still be finished so the route does not depend on Crunchbase.
+Leads: every Crunchbase row is in the register as stream "Crunchbase" (`build.load` reads the folder; `batch2.register`).
+`queue.py` now reads them: cumulative equity of USD 100M+ is a standard lead figure (tier 0), 50M to 100M the exceptional band,
+a revenue estimate alone is only a sourced lead (tier 1), a row guessed to be a unit or an institution waits at the back.
+Streams in the queue: cb_new (in no file or set aside; 1,514 at tier 0; three turns a round) and cb_older (older-sheet names;
+2,509). `qh.py` tells researchers a Crunchbase figure is a database row, not to fetch crunchbase.com, and to write
+discovery_source 'Crunchbase cross-check'. Nothing is queued yet (no in_h file written): run `qh.py 517 <files>` when research resumes.
+Register now 116,846 (was 110,904); not yet researched 66,531; coverage workbook rebuilt 00:33 with a "Crunchbase Cross-Check"
+tab and sent as one .xls. The register count moves by a few rows between runs (set order in `batch2.register`): not a data change.
+NOT done: country and industry were not fetched for the equity rows (the researcher establishes them); the USD 1bn to 10bn revenue
+band (7,267 rows) was not pulled because the revenue filter is that noisy.
+For the user's pending decision on the feed holds: 66 of the 196 companies in feed_hold.json are also in the Crunchbase rows
+(none of the 125 in access_hold.json). They stay held; a Crunchbase row does not release a hold.
+
+## STATE AT 30 Nov 2026 11:25 UTC
 
 RESEARCH IS STOPPED. The account's weekly limit for the Opus model was reached at about 10:42 UTC on 30 Nov ("You've hit your weekly
 limit · resets Dec 7, 4am (UTC) · out of usage credits"): this is the allowance that reset at 04:00 the same morning, so twenty Opus

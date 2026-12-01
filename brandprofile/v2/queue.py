@@ -72,11 +72,19 @@ for k, r in R.items():
     if said and (not fl or said > fl): fl = said
     if fl: size = max(size, fl / 100 if fl >= 100 else 0.99)                              # USD 100M+ of funding in Clay counts as a standard figure; 50-100M as the exceptional band
     if metric in ('sponsorship', 'parent_backing') and B.clean(d.get('figure')): size = max(size, 1)
-    has_src = bool(B.clean(d.get('source'))) or bool(c)
+    cbr = r.get('crunchbase') or {}                                                          # a Crunchbase cross-check row (1 Dec 2026): a lead like a Clay row; its figure is a database row the researcher confirms on a page
+    try: cbf = float(cbr.get('funding_total_usd') or 0) / 1e6
+    except Exception: cbf = 0
+    if cbf >= 100: size = max(size, cbf / 100)                                               # cumulative equity of USD 100M+ in Crunchbase: a standard figure to confirm; 50-100M: the exceptional band
+    elif cbf >= 50: size = max(size, 0.99)
+    if cbf and not metric: metric = 'equity_funding'
+    cbonly = r['cluster'].startswith('cb_')                                                  # no other stream had the name
+    has_src = bool(B.clean(d.get('source'))) or bool(c) or (bool(cbr) and not B.clean(cbr.get('cb_guess')))   # a row on Crunchbase's revenue estimate alone is a sourced lead, never a standard figure; a row guessed to be a unit or an institution (tools/cblead.py) waits at the back
     if usd is not None and metric in THR and usd < THR[metric] * 0.5 and not lo: continue # clearly below every band
-    rows.append((0 if size >= 1 else 1 if has_src else 2, -size, -likelihood(k, d, c), r['name'].lower(), re.sub(r'\d+', '', r['cluster'].split('_')[0]) + r['cluster'] if not r['cluster'].startswith('clay') else 'clay',
+    rows.append((0 if size >= 1 else 1 if has_src else 2, -size, -likelihood(k, d, c), r['name'].lower(),
+                 ('cb_older' if cbr.get('where') == 'older sheet' else 'cb_new') if cbonly else re.sub(r'\d+', '', r['cluster'].split('_')[0]) + r['cluster'] if not r['cluster'].startswith('clay') else 'clay',
                  {'name': r['name'], 'website': r['site'], 'hq_country': r['country'], 'sector': r['sector'], 'subsector': B.clean(d.get('subsector')) or B.clean(c.get('industry')),
-                  'figure': B.clean(d.get('figure')) or r['figure'], 'metric': metric, 'usd_m': usd if usd else lo, 'source': B.clean(d.get('source')) or B.clean(c.get('linkedin')) or 'Clay company search',
+                  'figure': B.clean(d.get('figure')) or r['figure'], 'metric': metric, 'usd_m': usd if usd else lo or (cbf or None), 'source': B.clean(d.get('source')) or B.clean(c.get('linkedin')) or (B.clean(cbr.get('url')) if cbonly else '') or 'Clay company search',
                   'via': r['via'], 'employee_count': c.get('employee_count'), 'clay_revenue': B.clean(c.get('annual_revenue')), 'clay_funding_range': B.clean(c.get('funding_range')), 'desc': B.clean(c.get('desc'))[:300],
                   'figure_date': B.clean(d.get('figure_date')), 'evidence': B.clean(d.get('evidence')), 'ownership_hint': B.clean(d.get('ownership_hint')), 'parent': B.clean(d.get('parent')), 'investors': B.clean(d.get('investors')), 'found_by': r['cluster']}))
 rows.sort(key=lambda t: t[:4])
@@ -92,7 +100,7 @@ from collections import defaultdict, deque
 G = defaultdict(deque)
 for t in rows: G[t[4]].append(t)
 print('by stream:', {k: len(v) for k, v in sorted(G.items())})
-W8 = {'clay': 3, 'cc01_europe': 2, 'cc02_world': 2}          # larger streams get more turns per round
+W8 = {'clay': 3, 'cc01_europe': 2, 'cc02_world': 2, 'cb_new': 3}          # larger streams get more turns per round
 rows = []
 while any(G.values()):
     for k in sorted(G):

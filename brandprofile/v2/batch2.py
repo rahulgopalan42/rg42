@@ -92,13 +92,16 @@ def register(D, Q, W, I, X, batch):
             try: return float(v) / 1e6
             except Exception: return None
         ft, val = _m(d.get('funding_total_usd')), _m(d.get('valuation_usd'))
-        fig = '; '.join(x for x in ((f'Total funding (Crunchbase): USD {ft:,.0f}M' if ft else ''), (f'Valuation (Crunchbase): USD {val:,.0f}M' if val else ''), ('last round ' + B.clean(d.get('last_round')) if B.clean(d.get('last_round')) else '')) if x)
-        r = loose_row(d, 'Crunchbase', d['name'], d.get('domain') or d.get('website'), d.get('country'), clay_sector(d.get('industry')), fig, d.get('permalink'), d.get('_file', 'crunchbase'))
+        fig = '; '.join(x for x in ((f'Total funding (Crunchbase): USD {ft:,.0f}M' if ft else ''), (f'Valuation (Crunchbase): USD {val:,.0f}M' if val else ''), ('last round ' + B.clean(d.get('last_round')) if B.clean(d.get('last_round')) else ''),
+                                    ('Revenue range (Crunchbase estimate, often a group figure): ' + B.clean(d.get('revenue_estimate')) if B.clean(d.get('revenue_estimate')) else '')) if x)
+        r = loose_row(d, 'Crunchbase', d['name'], d.get('domain') or d.get('website'), d.get('country'), clay_sector(d.get('industry')), fig, d.get('url') or d.get('permalink'), d.get('_file', 'crunchbase'))
         r.setdefault('crunchbase', d)
     for nm, why, key, b in D['dups']:
         if not nm: continue
         w = why.upper(); lg = 'Left out: listed company' if 'LISTED' in w else ('Left out by the research: ' + why[:140]) if not any(t in w for t in ('MASTER', 'DELIVERED', 'F1 PARTNER')) else ''
-        loose_row({}, 'Independent web research', nm, '', '', '', '', '', key, lg, why)
+        r = loose_row({}, 'Independent web research', nm, '', '', '', '', '', key, lg, why)
+        if lg and r['stage'] == 'New: not yet researched' and r['cluster'].startswith('cb_'):      # a Crunchbase row came first: the researcher's reason for leaving the company out still stands (1 Dec 2026)
+            r['stage'] = lg; r['check'] = B.clean(why)[:160]
     for nm, why, key in D['excluded']:
         r = get(nm); r['streams'].add('Independent web research')
         if r['stage'] in ('', 'New: not yet researched'): r['stage'] = 'Left out: ' + why.split(':')[0].lower(); r['check'] = why[:140]
@@ -132,7 +135,7 @@ def coverage(R, raw, Q, W, I, X, leads, D):
         c = Counter(r[by] for r in rows if pred(r)); return [c.get(k, 0) for k in cols] + [sum(c.values())]
     disc = [sum(1 for r in rows if s in r['streams']) for s in STREAMS]
     T = [['Companies discovered through the stream (after removing repeats inside the stream)'] + disc + ['', len(rows), 'The last column is the number of different companies in the register. A company found by two streams is counted under each stream here.'],
-         ['Companies found by that stream only'] + cnt(lambda r: True) + ['"Multiple sources" = found by Clay and by independent web research.'],
+         ['Companies found by that stream only'] + cnt(lambda r: True) + ['"Multiple sources" = found by more than one of the streams.'],
          ['Left out: already on your master'] + cnt(lambda r: r['stage'] == 'Left out: already on your master') + ['Checked against every tab of PRIVATE NEW- 27_11 by name, alias and website.'],
          ['Left out: delivered in an earlier batch'] + cnt(lambda r: r['stage'] == 'Left out: delivered in an earlier batch') + ['Batch 1 (ranked and watchlist companies).'],
          ['Left out: holds a current F1 deal'] + cnt(lambda r: r['stage'] == 'Left out: holds a current F1 deal') + ['Championship, team or Grand Prix partner.'],

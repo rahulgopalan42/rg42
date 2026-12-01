@@ -244,6 +244,18 @@ Standing points from it:
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
+- Crunchbase cross-check, 1 Dec 2026 (the trigger I had set; validation only, the fourth instruction stands: nothing depends on it).
+  Four searches, 10,683 rows in `brandprofile/v2/discovery/crunchbase/cb_*.jsonl` (`tools/cbsave.py`, `cbcheck.py`, `cblead.py`);
+  428,610 of the month's 500,000 data tokens used, 71,390 left until 1 Jan 2027 for spot checks. Of 8,323 private, active
+  companies with cumulative equity of USD 100M+: 2,209 on the master, delivered, F1 or listed; of the other 6,114 the research's
+  own streams had reached 2,229 (36%), 2,520 were known only from the user's older sheet (itself built from Crunchbase searches at
+  USD 150M+), 189 only from set-aside leads, 1,176 (19%) were in no file, 1,022 of them between USD 100M and 150M (39% of that
+  band). The revenue search (USD 10bn+, 2,190 rows) is not a usable measure: Crunchbase puts a group's revenue on its units.
+  The rows are leads in the register (stream "Crunchbase") and `queue.py` reads them (streams cb_new and cb_older); none is
+  researched and nothing was queued, because research is stopped. A Crunchbase figure is a database row: it counts for nothing
+  until a page states it; researchers do not fetch crunchbase.com. The prospect list did not change (diffsent: no row moved), so
+  only the coverage workbook was re-sent (register 116,846, not yet researched 66,531, new tab "Crunchbase Cross-Check").
+  66 of the 196 feed-held companies are also in Crunchbase: told to the user; they stay held until the user decides.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

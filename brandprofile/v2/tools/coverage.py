@@ -119,6 +119,9 @@ def main(path):
         exc = bool(u and m in BAND and BAND[m] <= u < THR[m])
         if not lab and fr: lab = ROUTE_OF['equity_funding']; std = std or fr >= 100; exc = exc or fr == 50
         if not lab and lo: lab = ROUTE_OF['revenue']; std = std or lo >= 200; exc = exc or lo == 75
+        cbr = r.get('crunchbase') or {}; cf = (num(cbr.get('funding_total_usd')) or 0) / 1e6          # Crunchbase cross-check row (1 Dec 2026): a lead like a Clay row
+        if not lab and cf: lab = ROUTE_OF['equity_funding']; std = std or cf >= 100; exc = exc or 75 <= cf < 100
+        if not lab and B.clean(cbr.get('revenue_estimate')): lab = ROUTE_OF['revenue']                # Crunchbase's revenue estimate is often a group's figure on a unit: never counted as a lead figure
         return lab or 'No figure yet', std, exc, B.clean(d.get('ownership_hint')), d
     # ------------------------------------------------------------------ matrix
     cell = defaultdict(lambda: {'q': 0, 'w': 0, 'new': 0, 'newfig': 0, 'out': 0, 'own': Counter(), 'route': Counter(), 'fam': Counter(), 'sub': Counter()})
@@ -136,7 +139,7 @@ def main(path):
     for d in W: byown[own(d.get('ownership_type'))]['w'] += 1; byroute['No route met yet (Verification Required)']['w'] += 1
     for k, r in R.items():
         st = r['stage']; stages[st] += 1; sec = r['sector'] if r['sector'] in B.SECTORS else 'Sector not recorded'; mk = market(r['country'])
-        fams = sorted({family(o) for o in r['origins']} | ({'Clay company search'} if 'Clay' in r['streams'] else set()))
+        fams = sorted({family(o) for o in r['origins']} | ({'Clay company search'} if 'Clay' in r['streams'] else set()) | ({'Crunchbase cross-check'} if 'Crunchbase' in r['streams'] else set()))
         c = cell[(sec, mk)]
         for f in fams: c['fam'][f] += 1
         lab = fig = ''
@@ -223,17 +226,54 @@ def main(path):
     pend = [l.strip() for l in open(os.path.join(BD, 'pending.txt')) if l.strip()]
     # ------------------------------------------------------------------ write
     n_new = stages.get('New: not yet researched', 0); n_fig = sum(v['newstd'] for v in byroute.values())
+    # ------------------------------------------------------------------ Crunchbase cross-check (1 Dec 2026): a validation source only. tools/cbcheck.py wrote `where` into each row on the day of the check
+    CBL = [('cb_equity_100m_private_active', 'Cumulative equity funding of USD 100M or more: every private, active company Crunchbase returned'),
+           ('cb_round_75m_since_dec2024_equity_under_100m', 'One equity round of USD 75M or more since 1 Dec 2024 with cumulative equity under USD 100M (exceptional band)'),
+           ('cb_valuation_1bn_equity_under_100m', 'Valuation of USD 1bn or more with equity funding under USD 100M or not stated'),
+           ('cb_revenue_10bn_private_active', 'Estimated revenue of USD 10bn or more: every private, active company Crunchbase returned')]
+    def cbline(label, rows, note=''):
+        c = Counter(d.get('where') or '?' for d in rows); n = len(rows); out_ = c['master'] + c['delivered'] + c['f1'] + c['listed']; el = n - out_
+        own_ = c['researched'] + c['watch'] + c['left out'] + c['register'] + c['queued']; miss = c['MISS'] + c['possible']
+        return [label, n, out_, el, own_, pct(own_, el), c['researched'] + c['watch'] + c['left out'], c['register'] + c['queued'], c['older sheet'], c['set aside'], miss, pct(miss, el), note]
+    CB = []; cbrows = {}
+    for key, lab in CBL:
+        fp = os.path.join(H, 'discovery', 'crunchbase', key + '.jsonl')
+        cbrows[key] = [json.loads(l) for l in open(fp, encoding='utf-8') if l.strip()] if os.path.exists(fp) else []
+    E = cbrows.get('cb_equity_100m_private_active') or []
+    if E:
+        CB.append(cbline(CBL[0][1], E, 'The companies missed sit almost entirely between USD 100M and 150M. Above USD 150M nearly everything not found by the research is on your older sheet, which was itself built from Crunchbase searches at USD 150M and up; so the fair measure of the research is the column "Reached by the research\'s own streams".'))
+        for lab, lo, hi in (('   of which USD 1,000M and above', 1000, 1e9), ('   of which USD 500M to 1,000M', 500, 1000), ('   of which USD 250M to 500M', 250, 500), ('   of which USD 150M to 250M', 150, 250), ('   of which USD 100M to 150M', 100, 150)):
+            ln = cbline(lab, [d for d in E if lo <= (d.get('equity_funding_usd_m') or 0) < hi])
+            if lo == 100: ln[-1] = f"The band your older sheet's searches did not cover, so the clearest test of the research itself: the investor-portfolio and funding sweeps had reached {ln[5]} of it and {ln[11]} was in no file when research stopped."
+            CB.append(ln)
+        for lab, st in (('   of which still operating independently (Crunchbase status)', 'operating'), ('   of which acquired since (Crunchbase status)', 'was_acquired')):
+            CB.append(cbline(lab, [d for d in E if d.get('status') == st]))
+    for key, lab in CBL[1:]:
+        rows_ = cbrows.get(key) or []
+        if not rows_: continue
+        note = ''
+        if 'revenue' in key:
+            g = Counter((d.get('cb_guess') or '').split(':')[0].split(' of ')[0] or 'company' for d in rows_ if d.get('where') in ('MISS', 'possible'))
+            note = (f"NOT a usable miss rate. Crunchbase puts a group's revenue estimate on its units, so the rows it returns are full of country units of listed groups, universities, hospitals and public bodies. "
+                    f"Of the rows in no file, {g.get('unit', 0)} are units of a listed company, an F1 partner or a master name by their name and {g.get('institution', 0)} are institutions by their name; a reading of 90 of the other {g.get('company', 0)} found about one separate company in ten. "
+                    "They are kept as leads at the back of the queue.")
+        CB.append(cbline(lab, rows_, note))
+    cb_all = sum(len(v) for v in cbrows.values()); cbE = cbline('', E) if E else None
+    CB_LINE = ("Crunchbase: not used." if not cbE else
+               f"Crunchbase: used on 1 Dec 2026 as a cross-check only ({cb_all:,} rows from four searches; see Crunchbase Cross-Check). Nothing on the prospect list rests on it and no task depends on it. "
+               f"Of the {cbE[1]:,} private, active companies it lists with cumulative equity funding of USD 100M or more, {cbE[2]:,} are on your master, delivered, F1 partners or listed. Of the other {cbE[3]:,}, the research's own streams had reached {cbE[4]:,} ({cbE[5]}); "
+               f"{cbE[8]:,} were known only from your older sheet, {cbE[9]:,} only from leads set aside by the access rule, and {cbE[10]:,} ({cbE[11]}) were in no file. The names not yet researched are in the register as Crunchbase leads; none is researched yet.")
     pr = Counter(d['A']['priority'] for d in Q)
     text(wb, 'Read Me', [
         ('Formula 1 prospects, non-public companies: research coverage and register',),
         f"Counted from the research files on {now:%d %b %Y, %H:%M} UTC. This workbook supports the prospect workbook (F1-New-Brands-Research-Only); it does not replace it and the prospect format is unchanged.", '',
         ('Where the research stands',),
         f"On the list now: {len(Q):,} qualified companies (High {pr.get('High', 0)}, Medium {pr.get('Medium', 0)}, Watchlist {pr.get('Watchlist', 0)}, Low {pr.get('Low', 0)}) and {len(W):,} on Verification Required.",
-        f"Discovery register: {len(R):,} different companies found by Clay and by independent web research. {n_new:,} of them are new and NOT yet researched; {n_fig:,} of those carry a lead figure at or above a standard threshold.",
+        f"Discovery register: {len(R):,} different companies found by Clay, by independent web research and (since 1 Dec, as a cross-check) by Crunchbase. {n_new:,} of them are new and NOT yet researched; {n_fig:,} of those carry a lead figure at or above a standard threshold.",
         f"Sources opened by researchers and logged with their miss rate: {tot['n']:,}; companies read on them {tot['on']:,}; in no register at the time {tot['nf']:,} ({pct(tot['nf'], tot['on'])}).",
         f"Research tasks finished and logged: {len(TASKS):,}. Tasks waiting to run: {len(pend):,}.",
         "The research is NOT complete. Sources opened today still show many companies in no register (see Sources and Miss Rates), so more remain to be found; and most of what has been found is not yet researched.",
-        "Crunchbase was not used for anything in this workbook (the account's monthly allowance is used up until 1 December 2026). No task depends on it.", '',
+        CB_LINE, '',
         ('The tabs',),
         'Coverage Matrix: one row per sector and geographic market: qualified companies by ownership structure and by financial route, what is on Verification Required, what is found and not yet researched, which kinds of source fed the cell, the coverage achieved and the gap.',
         'Subsectors: the subsectors recorded for the qualified companies in each sector.',
@@ -241,7 +281,8 @@ def main(path):
         'Miss Rate Summary: the same by kind of source.',
         'Sources and Miss Rates: every list, ranking, portfolio or registry a researcher opened, how many companies were on it and how many were in no register. A low miss rate on a new source is the sign of diminishing returns; a high one means the group is still open.',
         'Tasks Run: every task and its result in the researcher\'s own summary. Test Cases: the missing-company audits.',
-        'Clay vs Web: what each discovery stream found and what became of it. A Clay row is a lead only: its revenue or funding bracket qualifies nothing until a page confirms it.',
+        'Clay vs Web: what each discovery stream found and what became of it. A Clay or Crunchbase row is a lead only: its revenue or funding figure qualifies nothing until a page confirms it.',
+        'Crunchbase Cross-Check: the validation run of 1 Dec 2026. For each Crunchbase search, how many of its companies the research already held, how many were known only from your older sheet, and how many were in no file (the miss rate).',
         'Subsidiaries and Parents: every subsidiary or joint venture on the list with its immediate and ultimate parent, whether the parent is listed, already on your master, or holds a Formula 1 deal.',
         'Blind Spots: the audit of every earlier instruction to researchers that narrowed or deferred a group of companies (the cause of the Atera miss), and its status.',
         'Limitations: sources that would not open, queues still open, and questions waiting for your decision.',
@@ -277,7 +318,11 @@ def main(path):
     sheet(wb, 'Tasks Run', ['Research Task', 'Kind of Source', "Result (the researcher's summary as logged)"], TASKS, [32, 34, 200], wrap=(3,))
     sheet(wb, 'Test Cases', ['Audit', 'Test Set', 'Company', 'Country', 'Ownership', 'Figure the Test Page Gave', 'Known When Tested?', 'Check Result When Tested', 'Where It Is Now', 'Test Page'], TC, [26, 8, 30, 16, 20, 60, 16, 22, 30, 50], wrap=(6,))
     T = X2.coverage(R, raw, Q3, W3, I3, X, leads, D)
-    sheet(wb, 'Clay vs Web', ['Batch 3 Register', 'Clay', 'Crunchbase (not used)', 'Independent Web Research', 'Found by Both', 'Total', 'Note'], [list(t) + [''] * (7 - len(t)) for t in T], [70, 12, 12, 14, 12, 12, 110], wrap=(1, 7))
+    if CB:
+        sheet(wb, 'Crunchbase Cross-Check', ['Crunchbase Search (1 Dec 2026)', 'Companies Crunchbase Lists', 'On Your Master, Delivered, F1 Partner or Listed', 'Eligible (the rest)', "Reached by the Research's Own Streams", 'Share of Eligible',
+              'Of Which Researched (ranked, verification, watchlist or left out with a reason)', 'Of Which Found and Waiting for Research', 'Known Only From Your Older Sheet', 'Seen Only on a Lead Set Aside by the Access Rule', 'In No File (missed)', 'Miss Rate Among Eligible', 'Reading'],
+              CB, [70, 12, 14, 11, 13, 10, 16, 13, 13, 14, 11, 11, 110], wrap=(1, 13))
+    sheet(wb, 'Clay vs Web', ['Batch 3 Register', 'Clay', 'Crunchbase (cross-check, 1 Dec)', 'Independent Web Research', 'Found by More Than One', 'Total', 'Note'], [list(t) + [''] * (7 - len(t)) for t in T], [70, 12, 12, 14, 12, 12, 110], wrap=(1, 7))
     sheet(wb, 'Subsidiaries and Parents', ['Company', 'Sector', 'Headquarters Country', 'Ownership Structure', 'Immediate Parent', 'Ultimate Parent', 'Parent Listed or Private', 'Private Equity or Sovereign Owner', 'Parent Already on Your Master?',
           'Parent or Shareholder Holds an F1 Deal?', 'Own Marketing Function', 'Parent or State Backing (evidence)', 'On the List As', 'Priority', 'Priority Score'], SUB, [32, 26, 18, 24, 34, 34, 14, 26, 30, 30, 12, 50, 18, 11, 9], wrap=(12,))
     sheet(wb, 'Blind Spots', ['Part of the Audit', '#', 'Where the Instruction Was', 'Its Words', 'Group of Companies Left Uncovered', 'Covered Elsewhere?', 'Correction and Status'], BS, [34, 5, 30, 50, 60, 60, 70], wrap=(3, 4, 5, 6, 7))
@@ -293,7 +338,7 @@ def main(path):
            f"Found and not yet researched: {n_new:,} companies, {n_fig:,} of them with a lead figure at or above a standard threshold. Until they are researched they are not on the list.",
            f"On Verification Required: {len(W):,} companies with no financial route confirmed on a page.",
            f"Tasks waiting to run: {len(pend):,} ({', '.join(pend[:12])}{' ...' if len(pend) > 12 else ''}).",
-           'Crunchbase: not used. Clay: used for search only; its paid enrichment was not used. Apollo: not used.',
+           CB_LINE + ' Clay: used for search only; its paid enrichment was not used. Apollo: not used.',
            ACCESS_LINE,
            'Company sites in mainland China, several Brazilian and Spanish company sites and a number of trade publications refuse automated reading; those companies were taken from registries, rankings and press instead, or sit on Verification Required.', '',
            ('Sources researchers could not open (from their summaries)',)] + blocked + ['',
