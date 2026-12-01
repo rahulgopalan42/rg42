@@ -3,7 +3,7 @@ Option Explicit
 
 ' F1 FOLLOW-UP IN THE SAME EMAIL THREAD (classic Outlook for Windows)
 '
-' How to use: open ONE batch follow-up list in Excel, then in Outlook press Alt+F8,
+' How to use: open the batch's follow-up merge list(s) in Excel, then in Outlook press Alt+F8,
 ' choose F1_FollowUp_InThread and click Run.
 ' For every person in the list it finds the first email you sent them (subject below),
 ' REPLIES to that email (so it stays in the same thread), adds the follow-up text,
@@ -15,38 +15,30 @@ Private Const MIN_WORKING_DAYS As Long = 4
 Private Const PR_SMTP As String = "http://schemas.microsoft.com/mapi/proptag/0x39FE001E"
 
 Public Sub F1_FollowUp_InThread()
-    Dim xl As Object, wb As Object, ws As Object
-    Dim cFirst As Long, cEmail As Long, cStatus As Long, cDate As Long, lastRow As Long
+    Dim xl As Object, wb As Object, lists As Collection, nContacts As Long, names As String
     Dim ans As VbMsgBoxResult, sendNow As Boolean
 
     On Error Resume Next
     Set xl = GetObject(, "Excel.Application")
     On Error GoTo 0
     If xl Is Nothing Then
-        MsgBox "Please open ONE follow-up list in Excel first (for example 'Batch 01 - Follow-up list (39 contacts).xlsx'), then run this again.", vbExclamation, "F1 follow-up"
+        MsgBox "Please open the batch's follow-up merge list(s) in Excel first (for example 'Batch 01 - Follow-up 1 of 2 - B2B - Merge list (10 contacts).xlsx'), then run this again.", vbExclamation, "F1 follow-up"
         Exit Sub
     End If
-    If xl.Workbooks.Count = 0 Then
-        MsgBox "Please open ONE follow-up list in Excel first, then run this again.", vbExclamation, "F1 follow-up"
-        Exit Sub
-    End If
-    Set wb = xl.ActiveWorkbook
-    Set ws = wb.Worksheets(1)
-    cFirst = FindCol(ws, "First_name")
-    cEmail = FindCol(ws, "Email")
-    cStatus = FindCol(ws, "Follow-up status")
-    cDate = FindCol(ws, "Date done")
-    If cFirst = 0 Or cEmail = 0 Or cStatus = 0 Or cDate = 0 Then
-        MsgBox "The Excel file open now (" & wb.Name & ") is not a follow-up list. Open one of the 'Follow-up list' files from the zip and try again.", vbExclamation, "F1 follow-up"
-        Exit Sub
-    End If
-    lastRow = ws.Cells(ws.Rows.Count, cEmail).End(-4162).Row
-    If lastRow < 2 Then
-        MsgBox "This list has no contacts.", vbExclamation, "F1 follow-up"
+    Set lists = New Collection
+    For Each wb In xl.Workbooks
+        If IsFollowUpList(wb.Worksheets(1)) Then
+            lists.Add wb
+            nContacts = nContacts + LastRowOf(wb.Worksheets(1)) - 1
+            names = names & vbCrLf & "  " & wb.Name
+        End If
+    Next wb
+    If lists.Count = 0 Then
+        MsgBox "No follow-up merge list is open in Excel. Open the batch's 'Follow-up ... Merge list' file(s) from the zip and try again.", vbExclamation, "F1 follow-up"
         Exit Sub
     End If
 
-    ans = MsgBox("List: " & wb.Name & vbCrLf & (lastRow - 1) & " contacts." & vbCrLf & vbCrLf & _
+    ans = MsgBox("Open follow-up lists:" & names & vbCrLf & nContacts & " contacts in total." & vbCrLf & vbCrLf & _
                  "YES = send the follow-ups now" & vbCrLf & _
                  "NO = save them in Drafts so you can check them first" & vbCrLf & _
                  "CANCEL = stop", vbYesNoCancel + vbQuestion, "F1 follow-up")
@@ -55,21 +47,47 @@ Public Sub F1_FollowUp_InThread()
 
     Dim ns As Object
     Set ns = Application.GetNamespace("MAPI")
-
     Dim firstMail As Object, followed As Object, drafts As Object, replied As Object, reports As Collection
     Set firstMail = CreateObject("Scripting.Dictionary"): firstMail.CompareMode = 1
     Set followed = CreateObject("Scripting.Dictionary"): followed.CompareMode = 1
     Set drafts = CreateObject("Scripting.Dictionary"): drafts.CompareMode = 1
     Set replied = CreateObject("Scripting.Dictionary"): replied.CompareMode = 1
     Set reports = New Collection
-
     IndexSent ns.GetDefaultFolder(5), firstMail, followed
     IndexDrafts ns.GetDefaultFolder(16), drafts
     IndexInbox ns.GetDefaultFolder(6), replied, reports
 
+    Dim nDone As Long, nSkip As Long, nMissing As Long, k As Long
+    For k = 1 To lists.Count
+        ProcessList lists(k), sendNow, firstMail, followed, drafts, replied, reports, nDone, nSkip, nMissing
+    Next k
+
+    MsgBox IIf(sendNow, "Follow-ups sent: ", "Follow-ups saved in Drafts: ") & nDone & vbCrLf & _
+           "Skipped (replied, bounced, already done or too early): " & nSkip & vbCrLf & _
+           "First email not found: " & nMissing & vbCrLf & vbCrLf & _
+           "The 'Follow-up status' column in each Excel list shows each person.", vbInformation, "F1 follow-up"
+End Sub
+
+Private Function IsFollowUpList(ByVal ws As Object) As Boolean
+    IsFollowUpList = (FindCol(ws, "First_name") > 0 And FindCol(ws, "Email") > 0 And FindCol(ws, "Follow-up status") > 0 And FindCol(ws, "Date done") > 0)
+End Function
+
+Private Function LastRowOf(ByVal ws As Object) As Long
+    LastRowOf = ws.Cells(ws.Rows.Count, FindCol(ws, "Email")).End(-4162).Row
+End Function
+
+Private Sub ProcessList(ByVal wb As Object, ByVal sendNow As Boolean, ByVal firstMail As Object, ByVal followed As Object, _
+                        ByVal drafts As Object, ByVal replied As Object, ByVal reports As Collection, _
+                        ByRef nDone As Long, ByRef nSkip As Long, ByRef nMissing As Long)
+    Dim ws As Object, cFirst As Long, cEmail As Long, cStatus As Long, cDate As Long, lastRow As Long
     Dim i As Long, addr As String, fname As String, status As String
     Dim orig As Object, rep As Object
-    Dim nDone As Long, nSkip As Long, nMissing As Long
+    Set ws = wb.Worksheets(1)
+    cFirst = FindCol(ws, "First_name")
+    cEmail = FindCol(ws, "Email")
+    cStatus = FindCol(ws, "Follow-up status")
+    cDate = FindCol(ws, "Date done")
+    lastRow = LastRowOf(ws)
 
     For i = 2 To lastRow
         addr = LCase$(Trim$(CStr(ws.Cells(i, cEmail).Value)))
@@ -111,16 +129,12 @@ Public Sub F1_FollowUp_InThread()
                     WriteStatus ws, i, cStatus, cDate, "Draft saved in the same thread (check, then send)"
                 End If
                 nDone = nDone + 1
+                followed(addr) = True
                 DoEvents
             End If
         End If
     Next i
-
     wb.Save
-    MsgBox IIf(sendNow, "Follow-ups sent: ", "Follow-ups saved in Drafts: ") & nDone & vbCrLf & _
-           "Skipped (replied, bounced, already done or too early): " & nSkip & vbCrLf & _
-           "First email not found: " & nMissing & vbCrLf & vbCrLf & _
-           "The 'Follow-up status' column in the Excel list shows each person.", vbInformation, "F1 follow-up"
 End Sub
 
 ' Sends every follow-up draft (subject RE: Exploring Formula 1 Team Partnership Opportunity) waiting in Drafts.
