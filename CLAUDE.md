@@ -313,6 +313,39 @@ Standing points from it:
   report; McLaren, Ferrari and Cadillac partner pages could not be read (the November roster covers them). Not done: sponsorship
   searches for some assignments (the 200-search allowance was spent on research), a check of the 53 ranked rows below the top
   126, the 36 named companies not researched.
+- MARKETING AND CLOUD COMMUNICATIONS, 1 Dec 2026 (a third sector list, same pattern). The user, verbatim, 15:10 UTC: "TOP 100
+  MARKETING RELATED COMPANIES (CLOUD COMM, CPASS, ETC) DONT INCLUDE NAMES FROM THE LAST LIST SHARED". My reading, told to the user
+  and NOT yet confirmed: the 100 best Formula 1 prospects among marketing and customer-communication technology companies (CPaaS
+  and messaging, cloud phone and contact centre, customer engagement and marketing automation, CRM and customer data, ad tech, ad
+  measurement, social and content, conversational AI and customer service, loyalty and reviews, sales engagement, events and
+  video), every ownership; agencies are not in scope; "the last list shared" is the computer networking workbook sent at 13:51
+  (all 274 names on any of its tabs are kept out: `sector_mkt/exclude_names.json`, enforced in `prep_mkt.py` and `build_mkt.py`);
+  companies on their other sheets ARE included, with a column saying so; current F1 partners on their own tab. Everything is in
+  `brandprofile/v2/sector_mkt/` (`launch_log.md` is the record): `tasks.py` (32 assignments of seven names), `brief_mkt.md`,
+  `prep_mkt.py`, `nx.sh`, `prep_check.py`, `prep_correct.py`, `review.json` (MY reading), `build_mkt.py <xlsx>` (venv python, -I).
+  Sent 15:40 UTC as one .xls: `reports/F1-Marketing-and-Cloud-Communications.xlsx`, 190 ranked on 10 type-of-company tabs
+  (public 43, private 131, subsidiaries 16; 81 on none of their sheets), a "Top 100 Prospects" tab (public 37, private 58,
+  subsidiaries 5; only 21 on none of their sheets), Verification Required 5, Current F1 Partners 9 (Infobip with Haas, Tata
+  Communications, Genesys with Ferrari, Freshworks and Medallia with McLaren, Klaviyo with Williams from 2027, SAP with Mercedes,
+  Rokt and its unit mParticle with Red Bull Racing), Looked At - Left Out 23. The run took 35 minutes: 32 Sonnet researchers,
+  three check rounds covering 131 companies and every Top 100 row (about 883 claims, about 680 confirmed), ten correctors.
+  New review keys, to reuse: `fin_cut` (one figure that is not a year's result or not the company's own size: a quarter, nine
+  months, guidance, the price of a company it BOUGHT), `fin_ok` (ZoomInfo: the scorer's database filter matched the company's own
+  name), `spons_note`, and `not_f1` now rewords the on-sheet cell. LESSON: `score.metrics` takes the LATEST figure per metric, so a
+  quarter or a nine-month figure beats the last full year and a purchase the company made beats its own valuation: before every
+  sector build, list part-year figures and deal values among the counted figures (the scan is in `sector_mkt/launch_log.md`,
+  script `mkt_scan.py` in the scratchpad: rewrite it if gone) and decide each in `review.json`. This was NOT done for the real
+  estate and networking lists: check them before any re-send. Also: a figure taken from the user's November public workbook has
+  no web address and the scorer then says "older than three financial years": `build_mkt.assess` corrects that wording.
+  Decisions of mine the user may overturn: Fin (formerly Intercom), Contentful (both Salesforce) and Semrush (Adobe) are left out
+  as units of current F1 partners; Braze and Cresta (Salesforce has signed to buy both, not closed) are ranked but kept off the
+  Top 100, as are Comarch (loyalty is one line of a wider software group), DoubleVerify (Nielsen bought it on 30 Nov 2026), ON24
+  (Cvent) and Adjust (AppLovin); CM.com is ranked as a prospect because its Dutch Grand Prix deal ended with the last race in 2026.
+  Open with the user: whether the reading is right (the other reading of "the last list shared" would be their own sheets: the
+  "Already on Your Sheets?" column filters to the 81); whether a driver deal counts as an F1 partnership (SurveyMonkey sponsors
+  Alex Albon and is ranked); Nielsen's revenue is FY2021 (no later figure on a page). Not done: 60 ranked rows below the Top 100
+  have no independent check; McLaren, Ferrari and Cadillac partner pages could not be read (Rakuten's reported Ferrari deal from
+  2027 is unverified; Rakuten Advertising is left out); a researcher fetched crunchbase.com/robots.txt once (nothing used).
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

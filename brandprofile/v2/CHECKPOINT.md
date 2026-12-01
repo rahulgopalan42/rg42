@@ -1,6 +1,22 @@
 # Continuation checkpoint: non-public prospecting
 
-## COMPUTER NETWORKING PRODUCTS LIST, 1 Dec 2026 13:55 UTC (a separate task; newest)
+## MARKETING AND CLOUD COMMUNICATIONS LIST, 1 Dec 2026 15:45 UTC (a separate task; newest)
+
+Delivered 15:40 UTC as one .xls: `reports/F1-Marketing-and-Cloud-Communications.xlsx` (190 ranked, Top 100 Prospects tab, 10 tabs by
+type of company, Verification Required 5, Current F1 Partners 9, Looked At - Left Out 23, nothing left unresearched). Folder
+`v2/sector_mkt/`; request, reading, decisions and open questions: CLAUDE.md, "MARKETING AND CLOUD COMMUNICATIONS". Every launch:
+`sector_mkt/launch_log.md`. No name from the networking workbook may appear (`exclude_names.json`; the build drops any and prints SKIPPED).
+Rebuild: `cd v2/sector_mkt && <venv python> -I build_mkt.py <out.xlsx>`; read the UNREVIEWED, LISTING? and FIN_CUT? lines it prints
+and decide them in `review.json`; then `tools/to_xls.py`, `tools/cmp_xls.py`, send the single .xls, copy the .xlsx to `reports/`.
+More research: add assignments of seven names to `tasks.py`, `prep_mkt.py <keys>`, keys into `pending.txt`, `./nx.sh`, a Sonnet
+researcher per key with `prompts/<key>.txt`; then `prep_check.py <per file> <files>` (`prompts/z_mkt_NN.txt`) and
+`prep_correct.py <per file>` (`prompts/c_mkt_NN.txt`, no web).
+Still open: the user has not confirmed the reading; 60 ranked rows below the Top 100 are not independently checked; five companies
+wait on Verification Required (iSpot.tv, Cision, Zenvia, Clari + Salesloft, Adform); pending take-overs to re-check before a
+re-send (Braze and Cresta by Salesforce, Mailchimp by Bending Spoons, Salsify by Cinven, Movable Ink by STG).
+To do on the two earlier sector lists before any re-send: the part-year and deal-value scan described in CLAUDE.md (not run on them).
+
+## COMPUTER NETWORKING PRODUCTS LIST, 1 Dec 2026 13:55 UTC (a separate task)
 
 Delivered 13:51 UTC as one .xls: `reports/F1-Computer-Networking-Products.xlsx` (179 ranked, Top 100 Prospects tab, 13 tabs by type
 of company, Verification Required 16, Current F1 Partners 7, Looked At - Left Out 36, Named - Not Yet Researched 36). Folder
