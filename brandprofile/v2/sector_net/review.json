@@ -1,12 +1,210 @@
 {
- "distress": {},
- "compliance": {},
- "unit_of": {},
- "f1_note": {},
+ "distress": {
+  "Applied Optoelectronics": "Net loss and an accumulated deficit of USD 493.1M; funded through share sales and convertible notes (annual report).",
+  "Tejas Networks": "FY2026 revenue down sharply with a net loss of INR 9,089M (market-data page; cause not read).",
+  "Adtran": "",
+  "Aviatrix": "",
+  "Fibocom Wireless": "",
+  "Inseego": "",
+  "Comba Telecom": "",
+  "Venustech Group": "",
+  "Vantiva": "Net debt of EUR 512M with a refinancing under negotiation and a going-concern note (results summary); restructuring announced in February 2025.",
+  "Humax": "Five straight net-loss years and a market value of about USD 15M against USD 284M of revenue (market-data page).",
+  "Airspan Networks": "Prepackaged Chapter 11 in 2024 to complete its take-private (Wikipedia).",
+  "Mavenir": "Recapitalised in June 2025: more than USD 1.3bn of debt removed and USD 300M of new financing, with Siris in control.",
+  "ITI Limited": "Loss-making in each of the last three quarters shown (market-data page).",
+  "Fabrinet": "",
+  "Mitel": "Chapter 11 restructuring completed on 20 June 2025: about USD 1.15bn of debt removed and ownership passed to its lenders.",
+  "Avaya": "Chapter 11 in 2023 (emerged 1 May 2023); a staff exit programme and withdrawal from some regions were reported in 2026.",
+  "Netceed": "Financial recapitalisation completed in February 2026, with ownership transferred to its lenders (Pemberton, Blue Owl, Hayfin)."
+ },
+ "compliance": {
+  "Huawei": "On the US Department of Defense Section 1260H list of Chinese military companies (Federal Register, 7 Jan 2025, read in full); also reported to be on the Commerce Entity List since May 2019 and under an FCC equipment ban since November 2022.",
+  "H3C (New H3C Group)": "",
+  "ZTE": "",
+  "MikroTik (SIA Mikrotīkls)": "",
+  "Lumentum": "",
+  "Source Photonics": "",
+  "Fibocom Wireless": "",
+  "TP-Link Systems": "TP-Link Technologies Co., Ltd. is named on the US Department of Defense Section 1260H list of 10 June 2026 (Federal Register notice 2026-11571, as read through the page reader); TP-Link Systems presents itself as a separate US company. US scrutiny of the brand is also reported (federal investigations, a Texas ban and suit in early 2026).",
+  "Teltonika": "LRT investigation of 22 Jan 2025: Teltonika goods reached Russia through third countries in 2023-24; the company says this happened without its knowledge and that its own Russian sales stopped in 2022; no measure against Teltonika itself is reported. Review before outreach.",
+  "Zhongji InnoLight": "Named on the US Department of Defense Section 1260H list of 10 June 2026 (Federal Register notice 2026-11571, as read through the page reader).",
+  "Quectel Wireless Solutions": "On the US Department of Defense Section 1260H list of Chinese military companies (Federal Register, 7 Jan 2025, read in full); the company disputes the listing and sued in May 2026.",
+  "Baicells Technologies": "On the US Department of Defense Section 1260H list of Chinese military companies (Federal Register, 7 Jan 2025, read in full).",
+  "Suzhou Centec Communications": "On the US Commerce Entity List since 2 March 2023 (Federal Register notice 2023-04558).",
+  "Adtran": "Two material weaknesses in internal control at 31 Dec 2025 and restatements in 2023, 2024 and 2025 (FY2025 annual report)."
+ },
+ "unit_of": {
+  "LANCOM Systems": "Rohde & Schwarz, which is on the list: LANCOM was merged into Rohde & Schwarz Networks and Cybersecurity GmbH (name changed on 1 July 2026)"
+ },
+ "f1_note": {
+  "Belden": "confirmed: Belden's release of 1 July 2026 says it completed the purchase of RUCKUS from Vistance Networks, and the Haas page names RUCKUS Official Networking Partner for 2026",
+  "Amphenol": "confirmed: commscope.com says 'an Amphenol company' and CommScope is on the Haas partners list (no title or season stated)"
+ },
  "f1_add": {},
  "not_f1": {},
- "not_top": {},
+ "not_top": {
+  "Graybar": "networking is a small or unstated part of this group",
+  "Prysmian": "networking is a small or unstated part of this group",
+  "Jabil": "networking is a small or unstated part of this group",
+  "LAPP": "networking is a small or unstated part of this group",
+  "Legrand": "networking is a small or unstated part of this group",
+  "Nexans": "networking is a small or unstated part of this group",
+  "Sumitomo Electric Industries": "networking is a small or unstated part of this group",
+  "Leviton": "networking is a small or unstated part of this group",
+  "Fujitsu (1FINITY network business)": "the figures on the pages are the parent group's, not the network business's own",
+  "Linksys": "wholly owned by Fortinet since January 2025 (Fortinet is on this list) and its own current figures are not published",
+  "Avaya": "its last published revenue is for FY2021 and it has restructured since",
+  "NEC": "networking is a small or unstated part of this group"
+ },
  "drop": {},
- "hold": {},
- "listing_fix": {}
+ "hold": {
+  "Huawei": "a United States government designation (Department of Defense 1260H list; Commerce Entity List and an FCC equipment ban as reported): whether to approach is your decision",
+  "Quectel Wireless Solutions": "a United States government designation (Department of Defense 1260H list of Chinese military companies, Federal Register 7 Jan 2025): whether to approach is your decision",
+  "Suzhou Centec Communications": "a United States government designation (Commerce Entity List since 2 March 2023): whether to approach is your decision",
+  "Zhongji InnoLight": "a United States government designation (Department of Defense 1260H list of 10 June 2026): whether to approach is your decision",
+  "Baicells Technologies": "a United States government designation (Department of Defense 1260H list of Chinese military companies, Federal Register 7 Jan 2025): whether to approach is your decision",
+  "TP-Link Systems": "TP-Link Technologies Co., Ltd. is named on the US Department of Defense 1260H list of 10 June 2026 and the brand is under US scrutiny; TP-Link Systems says it is a separate US company: whether to approach is your decision",
+  "Aria Networks": "its only funding figure was read on a Crunchbase News page, which the research rules do not use: another page is needed"
+ },
+ "listing_fix": {
+  "u-blox": {
+   "status": "private",
+   "ticker": "",
+   "exchange": "",
+   "why": "taken private by Advent in November 2025; the old ticker is not a current listing"
+  },
+  "Presidio": {
+   "pp": "Private (owner not confirmed on a page)",
+   "why": "no page names the owner (checker)"
+  },
+  "WatchGuard Technologies": {
+   "pp": "Private (owner not confirmed on a page)",
+   "why": "owner inferred from board members only (checker)"
+  },
+  "Infinigate": {
+   "pp": "Private (owner not confirmed on a page)",
+   "why": "owner seen in a search snippet only (checker)"
+  },
+  "Alcatel-Lucent Enterprise": {
+   "pp": "Private (owner not confirmed on a page)",
+   "why": "the cited page shows only a partnership with China Huaxin (checker)"
+  },
+  "Tenda (Shenzhen Tenda Technology)": {
+   "pp": "Private (ownership not confirmed on a page)",
+   "why": "the record says ownership requires verification"
+  },
+  "Mitel": {
+   "pp": "Private: owned by its lenders since June 2025",
+   "why": "the record's own restructuring note"
+  },
+  "Avaya": {
+   "pp": "Private: owned by its former lenders",
+   "why": "the record's parent field"
+  },
+  "Netceed": {
+   "pp": "Private: owned by a consortium of credit investors since February 2026",
+   "why": "checker's correction"
+  },
+  "Open Systems": {
+   "pp": "Subsidiary of a state-owned group (Swiss Post)",
+   "why": "owned by Swiss Post, not directly by the state"
+  },
+  "Source Photonics": {
+   "pp": "Private: sale to a listed group (Dongshan Precision) announced in June 2025, completion not confirmed",
+   "why": "checker: the page shows the announcement only"
+  }
+ },
+ "us_lists_note": {
+  "tokens": [
+   "zte",
+   "h3c",
+   "ruijie",
+   "tenda",
+   "sangfor",
+   "fiberhome",
+   "yofc",
+   "hengtong",
+   "zhongtian",
+   "eoptolink",
+   "accelink",
+   "fibocom",
+   "comba",
+   "maipu",
+   "dptech",
+   "raisecom",
+   "topsec",
+   "venustech",
+   "yealink",
+   "source photonics",
+   "gongjin",
+   "foxconn industrial",
+   "espressif",
+   "skyworth"
+  ],
+  "text": "US lists: not on the Department of Defense 1260H list of 7 Jan 2025 (read in full); the Commerce Entity List and the FCC Covered List could not be read on 1 Dec 2026 (the official pages refused automated access): check before outreach"
+ },
+ "fin_drop": {
+  "Edgecore Networks": {
+   "metrics": [
+    "revenue"
+   ],
+   "why": "the figure is the parent Accton group's (2022), not Edgecore's own"
+  },
+  "Fujitsu (1FINITY network business)": {
+   "metrics": [
+    "revenue",
+    "net_income"
+   ],
+   "why": "the figures are Fujitsu group's, not the network business's own"
+  }
+ },
+ "segment": {
+  "Rohde & Schwarz": "Test, Monitoring and Assurance"
+ },
+ "products_add": {
+  "Nokia": [
+   {
+    "evidence": "Wikipedia describes Nokia as the world's third-largest network equipment manufacturer (as of 2018), focused on large-scale telecommunications infrastructure since the 1990s (the company's own site refused automated access)",
+    "source": "https://en.wikipedia.org/wiki/Nokia"
+   }
+  ],
+  "NEC": [
+   {
+    "evidence": "Wikipedia: NEC sells IT and network services and telecommunications equipment and software to enterprises, communications service providers and governments (the company's own site refused automated access)",
+    "source": "https://en.wikipedia.org/wiki/NEC"
+   }
+  ],
+  "Gilat Satellite Networks": [
+   {
+    "evidence": "Wikipedia: provides satellite-based broadband communications technology; products named SkyEdge, SkyEdge II and NetEdge",
+    "source": "https://en.wikipedia.org/wiki/Gilat_Satellite_Networks"
+   }
+  ]
+ },
+ "researched_as": {
+  "CommScope (reported renamed Vistance Networks, owner of Ruckus Networks: confirm)": "Vistance Networks (formerly CommScope Holding Company); the CommScope brand is Amphenol's and Ruckus is Belden's",
+  "Buffalo (Melco Holdings)": "Buffalo Inc."
+ },
+ "fin_cut": {
+  "AudioCodes": [
+   {
+    "metric": "revenue",
+    "has": "nine months",
+    "why": "nine-month 2026 revenue of USD 189.2M; the full year FY2025 (USD 245.6M) is the figure used"
+   },
+   {
+    "metric": "net_income",
+    "has": "nine months",
+    "why": "nine-month 2026 net income of USD 6.1M"
+   }
+  ],
+  "Forcepoint": [
+   {
+    "metric": "transaction_value",
+    "has": "government business",
+    "why": "the USD 2.45bn price of the government business Forcepoint SOLD to TPG in 2023: not a measure of the commercial company that remains"
+   }
+  ]
+ }
 }
