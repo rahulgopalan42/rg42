@@ -58,6 +58,16 @@ def onsheets(d):
     return st, '; '.join(out) or 'No (not on your master, the public workbooks or an earlier delivery)'
 REVIEW = json.load(open(os.path.join(HERE, 'review.json'), encoding='utf-8')); UNREVIEWED = []
 NEG = re.compile(r'(?i)^\s*(state-owned|none|no\b|not\b|nothing|n/a)[^;]*$|\bno (sanction|default|distress|compliance|current|case|issue)[^;]*|none found[^;]*|not found[^;]*')
+FINWARN = []
+OLD3 = 'The qualifying figure is older than three financial years.'
+def assess(d):
+    """S.assess, with one wording corrected (1 Dec): a recent figure taken from the user's November public-company workbook has no web address, and the scorer then calls it old"""
+    a = S.assess(d)
+    if a['conf_why'] == OLD3:
+        hit = S.std_hits(d, a['M'])
+        if hit and (S.year(a['M'][hit[0]][1]) or S.year(a['M'][hit[0]][5]) or 0) >= 2023:
+            a['conf_why'] = 'The qualifying figure comes from the November 2026 public-company workbook (market data), not from a results page opened in this research.'
+    return a
 def reviewed(d, field):
     """the distress or compliance text as I read it: review.json decides; a note that only says nothing was found is dropped; anything else is kept and listed for review"""
     nm = B.clean(d['name']); v = B.clean(d.get(field))
@@ -88,6 +98,24 @@ def prep(d, key):
     d['distress'] = reviewed(d, 'distress'); d['compliance'] = reviewed(d, 'compliance')
     if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
     apply_patch(d)
+    if B.clean(d['name']) in (REVIEW.get('signals_unread') or []): d['signals_checked'] = 'no'      # the page the researcher opened held no news (see review.json): buying intent is not researched, not zero
+    keep = []; snip = []
+    for sp0 in d['sponsorships']:                                   # a sponsorship seen only in a search summary is not read on a page: it does not count
+        if isinstance(sp0, dict) and B.clean(sp0.get('rights_holder')) and not B.clean(sp0.get('source')).lower().startswith('http'): snip.append(B.clean(sp0.get('rights_holder')))
+        else: keep.append(sp0)
+    if snip: d['sponsorships'] = keep; d['outstanding'] = '; '.join(v for v in (B.clean(d.get('outstanding')), 'Sponsorships seen only in a search summary, not counted: ' + ', '.join(snip)) if v)
+    for tok, note in ((REVIEW.get('spons_past') or {}).get(B.clean(d['name'])) or {}).items():      # a deal a page shows but that is reported ended, or whose current status no page confirms
+        mv = [sp0 for sp0 in d['sponsorships'] if isinstance(sp0, dict) and tok.lower() in B.clean(sp0.get('rights_holder')).lower()]
+        if mv:
+            d['sponsorships'] = [sp0 for sp0 in d['sponsorships'] if sp0 not in mv]
+            d['past_sponsorships'] = '; '.join(v for v in (B.clean(d.get('past_sponsorships')) if not NOTHING.match(B.clean(d.get('past_sponsorships'))) else '', '; '.join(B.clean(x.get('rights_holder')) + ' (' + note + ')' for x in mv)) if v)
+    for fu in (REVIEW.get('fin_usd') or {}).get(B.clean(d['name']), []):       # a page-stated figure the researcher left without a USD value, or converted from a search summary: converted at the project's fixed rate
+        for f in d['fin']:
+            if isinstance(f, dict) and str(f.get('metric')).lower() == fu['metric'] and fu['has'].lower() in (str(f.get('value_orig')) + ' ' + str(f.get('period'))).lower(): f['usd_m'] = fu['usd_m']
+    for fc in (REVIEW.get('fin_cut') or {}).get(B.clean(d['name']), []):       # one figure that is not a year's result or not the developer's own size (a part-year figure, a planned investment, a purchase): found with tools/scan_fin.py on 1 Dec
+        n0 = len(d['fin']); d['fin'] = [f for f in d['fin'] if not (isinstance(f, dict) and str(f.get('metric')).lower() == fc['metric'] and fc['has'].lower() in (str(f.get('value_orig')) + ' ' + str(f.get('period'))).lower())]
+        if len(d['fin']) == n0: FINWARN.append(('FIN_CUT?', B.clean(d['name']), 'nothing matched ' + fc['metric'] + ' / ' + fc['has']))
+        else: d['outstanding'] = '; '.join(v for v in (B.clean(d.get('outstanding')), 'Not counted: ' + fc['why']) if v)
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}; d['listing'] = L
     fx = (REVIEW.get('listing_fix') or {}).get(B.clean(d['name']))          # a researcher wrote 'subsidiary of listed group' for a company that is listed itself, or 'state-owned' for a pension fund's company
     if fx:
@@ -145,18 +173,19 @@ def main(path):
         for s in jl(l):
             if isinstance(s.get('have_public'), dict): pubidx[norm(B.clean(s['have_public'].get('Company Name') or s['name']))] = B.clean(s['have_public'].get('_sheet')).split(',')[0]
     recs = {}; alias = {}; f1 = {}; left = {}; later = {}; nfile = collections.Counter(); out_deep = set()
-    files = sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'd_*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'c_re_top_*.jsonl')))
+    files = sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'd_*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'c_re_top_*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 't_d_*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'u_re_*.jsonl')))      # t_: the search top-up of 1 Dec 17:35 UTC; u_: records corrected after the second independent check
     # first pass, then the deep round, then the records corrected after the independent check: each replaces the one before
     orig = {}
     for p in files:
-        key = os.path.basename(p)[:-6]; deep = 2 if key.startswith('c_') else 1 if key.startswith('d_') else 0
+        key = os.path.basename(p)[:-6]; deep = 4 if key.startswith('u_') else 3 if key.startswith('t_') else 2 if key.startswith('c_') else 1 if key.startswith('d_') else 0
         for d in jl(p):
-            if deep == 2: key = orig.get(sorted(ckeys(d['name']))[0], key)          # a checked record keeps the market of the record it corrects
+            if deep >= 2: key = orig.get(sorted(ckeys(d['name']))[0], key[2:] if deep == 3 else key)          # a checked or topped-up record keeps the market of the record it replaces
             else: orig[sorted(ckeys(d['name']))[0]] = key
-            prep(d, key); nfile[('first pass', 'deep', 'checked')[deep]] += 1; d['_deep'] = deep
-            if deep == 2 and B.clean(d.get('check_summary')): d['_checked'] = '; '.join(v for v in (d.get('_checked'), 'independent check on 1 Dec 2026: ' + B.clean(d['check_summary'])) if v)
+            prep(d, key); nfile[('first pass', 'deep', 'checked', 'topped up', 'checked in the second round')[deep]] += 1; d['_deep'] = deep
+            if deep >= 3 and B.clean(d.get('topup_summary')): d['_checked'] = '; '.join(v for v in (d.get('_checked'), 'second pass with web searches on 1 Dec 2026: ' + B.clean(d['topup_summary'])) if v)
+            if deep >= 2 and B.clean(d.get('check_summary')): d['_checked'] = '; '.join(v for v in (d.get('_checked'), 'independent check on 1 Dec 2026: ' + B.clean(d['check_summary'])) if v)
             d['_pub'] = next((pubidx[k] for a in aliases(B.clean(d['name'])) for k in (norm(a),) if k in pubidx), '')
-            d['A'] = S.assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
+            d['A'] = assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
             cur = recs.get(k0)
             if cur is None or deep > cur['_deep'] or (deep == cur['_deep'] and d['A']['total'] > cur['A']['total']): recs[k0] = d
             for k in ks: alias[k] = k0
@@ -249,8 +278,9 @@ def main(path):
     wb.save(path)
     pr = collections.Counter(d['A']['priority'] for mk, d, r in ranked)
     print(path, '| records read', sum(nfile.values()), dict(nfile))
-    print('checked:', sum(1 for mk, d, r in ranked if d['_deep'] == 2), '| deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
+    print('checked:', sum(1 for mk, d, r in ranked if d['_deep'] in (2, 4)), '| deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
     for u in UNREVIEWED: print('  UNREVIEWED', u)
+    for u in sorted(set(FINWARN)): print(' ', u)
     print('ranked', len(ranked), dict(zip(tiers, tsplit(allrows))), '| priority', dict(pr), '| verification', len(verify), '| F1 partners', len(f1), '| left out', len(left))
     print('top 75: lowest score', min(t[1]['A']['total'] for t in top) if top else None, '| public', sum(1 for r in toprows if r[23] == 'Public (listed)'), '| not on any sheet', sum(1 for r in toprows if str(r[26]).startswith('No')),
           '| by market', dict(collections.Counter(mk for mk, d, r in top)))
