@@ -256,6 +256,31 @@ Standing points from it:
   until a page states it; researchers do not fetch crunchbase.com. The prospect list did not change (diffsent: no row moved), so
   only the coverage workbook was re-sent (register 116,846, not yet researched 66,531, new tab "Crunchbase Cross-Check").
   66 of the 196 feed-held companies are also in Crunchbase: told to the user; they stay held until the user decides.
+- LUXURY REAL ESTATE DEVELOPERS, 1 Dec 2026 (a separate sector list, not part of the new-brands run). The user, verbatim: "You can
+  do it after Dubai. Draft at least the top 75 luxury real estate developers, residential and commercial, each uh, across different
+  markets, public and private. Because and yeah, do a very deep research and give me the most qualified prospects that would be a
+  good fit for Formula One based on the parameters that were shared, and of course for real estate." My reading, told to the user and
+  NOT yet confirmed: Dubai and the UAE first, then every other market; at least 75 in total; listed and unlisted, residential and
+  commercial; developers already on their sheets ARE included (sector view) with a column saying so; current F1 partners on their
+  own tab. Everything is in `brandprofile/v2/sector_re/` (`launch_log.md` is the record): `seeds.py` (828 names, leads only),
+  `brief_deep.md`, `prep_deep.py`, `nxd.sh`, `prep_check.py`, `review.json` (MY reading of distress and compliance notes, units,
+  holds, listing corrections, names kept off the Top 75 tab), `build_re.py <xlsx>` (venv python, -I). Sent 12:57 UTC as one .xls:
+  `reports/F1-Luxury-Real-Estate-Developers.xlsx`, 258 ranked on 14 market tabs (public 124, private or state 134; 137 on none of
+  their sheets), a "Top 75 Prospects" tab (the 75 highest scores among records researched in depth), Verification Required 13,
+  Current F1 Partners 4, Looked At - Left Out 95, Named - Not Yet Researched 210. Tabs are tier-first like the lead workbook.
+  Lessons: (1) researchers ran on Sonnet (Opus allowance used up until 7 Dec) and a Sonnet agent stops after three to five
+  minutes: give each SEVEN named companies and an a-to-f checklist, never a whole market; (2) the session's 200 web searches ran
+  out at about 12:50, so the markets researched last have no sponsorship search; (3) an independent check of the top 44 rows
+  found about a third of the claims unsupported on the cited page: check the top rows before every send; (4) "none found" in
+  `distress` or `compliance` is not a finding: `review.json` decides, and the build prints UNREVIEWED lines to read; (5) researchers
+  wrote "subsidiary of listed group" for companies that are listed themselves and "state-owned" for pension-fund owners: compare
+  the Public or Private column with the ticker column before sending (I sent a first card at 12:54 with six such errors and a
+  corrected one three minutes later). Open with the user: whether the reading above is right; Pafilia (sales office in Russia) and
+  The Trump Organization (political exposure, civil fraud judgment as reported) are held for their decision; Witkoff and Kushner are
+  ranked with a political-exposure note; whether Société des Bains de Mer (Monaco GP, through the organiser) and Fontainebleau
+  (Las Vegas GP event partner 2024) count as current F1 partners (not confirmed on a partner page; DAMAC with Red Bull Racing and
+  Aldar with the Abu Dhabi GP are). A top-up pass is scheduled for 13:39 UTC (sponsorship searches for the late markets, the F1
+  check items 3 to 12): re-send only if rows or facts change, and say what changed.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

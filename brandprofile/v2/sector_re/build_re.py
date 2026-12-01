@@ -89,6 +89,11 @@ def prep(d, key):
     if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
     apply_patch(d)
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}; d['listing'] = L
+    fx = (REVIEW.get('listing_fix') or {}).get(B.clean(d['name']))          # a researcher wrote 'subsidiary of listed group' for a company that is listed itself, or 'state-owned' for a pension fund's company
+    if fx:
+        L.update({k: v for k, v in fx.items() if k in ('status', 'ticker', 'exchange')}); d['_pp'] = fx.get('pp', '')
+        if fx.get('ownership_type'): d['ownership_type'] = fx['ownership_type']
+        elif fx.get('status') == 'listed': d['ownership_type'] = 'listed company'
     if listed(d):
         t = B.clean(L.get('ticker')); x = B.clean(L.get('exchange'))
         d['_listing_txt'] = ' / '.join(v for v in (t, x) if v) or 'Listed (ticker not recorded)'
@@ -109,11 +114,12 @@ def cells(d, onsheet):
     c = [relabel(v, listed(d)) for v in c]
     seg = B.clean(d.get('re_segment')).lower(); seg = 'Residential' if seg.startswith('res') else 'Commercial' if seg.startswith('com') else 'Mixed-use' if seg.startswith('mix') else 'Not recorded'
     own = B.clean(d.get('ownership_type')).lower(); st = B.clean(L.get('status')).lower()
-    pp = 'Public (listed)' if listed(d) else 'State-owned' if 'state' in own or 'sovereign' in own or st.startswith('state') else 'Private: subsidiary of a listed group' if 'subsidiary of listed' in own or 'subsidiary of listed' in st else 'Private'
+    pp = d.get('_pp') or 'Public (listed)' if d.get('_pp') or listed(d) else 'Sovereign fund-owned' if 'sovereign' in own else 'State-owned' if 'state' in own or st.startswith('state') else 'Private: subsidiary of a listed group' if 'subsidiary of listed' in own or 'subsidiary of listed' in st else 'Private'
     lux = '; '.join(x for x in (('Flagship: ' + B.clean(d.get('flagship_projects'))) if B.clean(d.get('flagship_projects')) else '', ('Brand partners: ' + B.clean(d.get('branded_partners'))) if B.clean(d.get('branded_partners')) else '',
                                 '; '.join(B.clean(e.get('evidence')) for e in d['re_luxury'] if isinstance(e, dict) and B.clean(e.get('evidence')))[:420]) if x) or 'Not recorded'
+    past = B.clean(d.get('past_sponsorships'))
     sp = '; '.join(B.clean(s.get('rights_holder')) + ' (' + ', '.join(B.clean(s.get(k)) for k in ('sport', 'designation', 'announced') if B.clean(s.get(k))) + ')' for s in d['sponsorships'] if isinstance(s, dict) and B.clean(s.get('rights_holder')))
-    ms = '; '.join(x for x in (('Sponsorships: ' + sp) if sp else '', ('Motorsport or car-brand links: ' + B.clean(d.get('motorsport_links'))) if B.clean(d.get('motorsport_links')) else '') if x) or 'None found'
+    ms = '; '.join(x for x in (('Sponsorships: ' + sp) if sp else '', ('Past sponsorships (ended): ' + past) if past and not NOTHING.match(past) else '', ('Motorsport or car-brand links: ' + B.clean(d.get('motorsport_links'))) if B.clean(d.get('motorsport_links')) else '') if x) or 'None found'
     return c + [seg, pp, lux, ms, onsheet]
 def sheet(wb, title, rows, first=False, cols=None, widths=None, wrap=None):
     cols = cols or COLS; widths = widths or WIDTH; wrap = LONG if wrap is None else wrap
@@ -139,15 +145,20 @@ def main(path):
         for s in jl(l):
             if isinstance(s.get('have_public'), dict): pubidx[norm(B.clean(s['have_public'].get('Company Name') or s['name']))] = B.clean(s['have_public'].get('_sheet')).split(',')[0]
     recs = {}; alias = {}; f1 = {}; left = {}; later = {}; nfile = collections.Counter(); out_deep = set()
-    files = sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'd_*.jsonl')))      # first pass, then the deep round: a deep record replaces a first-pass one
+    files = sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'd_*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'c_re_top_*.jsonl')))
+    # first pass, then the deep round, then the records corrected after the independent check: each replaces the one before
+    orig = {}
     for p in files:
-        key = os.path.basename(p)[:-6]; deep = key.startswith('d_')
+        key = os.path.basename(p)[:-6]; deep = 2 if key.startswith('c_') else 1 if key.startswith('d_') else 0
         for d in jl(p):
-            prep(d, key); nfile['deep' if deep else 'first pass'] += 1; d['_deep'] = deep
+            if deep == 2: key = orig.get(sorted(ckeys(d['name']))[0], key)          # a checked record keeps the market of the record it corrects
+            else: orig[sorted(ckeys(d['name']))[0]] = key
+            prep(d, key); nfile[('first pass', 'deep', 'checked')[deep]] += 1; d['_deep'] = deep
+            if deep == 2 and B.clean(d.get('check_summary')): d['_checked'] = '; '.join(v for v in (d.get('_checked'), 'independent check on 1 Dec 2026: ' + B.clean(d['check_summary'])) if v)
             d['_pub'] = next((pubidx[k] for a in aliases(B.clean(d['name'])) for k in (norm(a),) if k in pubidx), '')
             d['A'] = S.assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
             cur = recs.get(k0)
-            if cur is None or (deep and not cur['_deep']) or (deep == cur['_deep'] and d['A']['total'] > cur['A']['total']): recs[k0] = d
+            if cur is None or deep > cur['_deep'] or (deep == cur['_deep'] and d['A']['total'] > cur['A']['total']): recs[k0] = d
             for k in ks: alias[k] = k0
     def known(n): return any(k in alias for k in ckeys(n))
     for pat, cut in (('f1_re*.jsonl', 3), ('df1_*.jsonl', 4)):
@@ -175,22 +186,27 @@ def main(path):
     ranked = []; verify = []
     for k0 in [k for k, d in recs.items() if B.clean(d['name']) in REVIEW['unit_of']]:
         d = recs.pop(k0); left.append([B.clean(d['name']), B.clean(d.get('hq_country')), 'A unit of ' + REVIEW['unit_of'][B.clean(d['name'])] + ', which is on the list under the same brand', '', KEY2M.get(d['_cluster'], '')])
+    for k0 in [k for k, d in recs.items() if B.clean(d['name']) in (REVIEW.get('drop') or {})]:
+        d = recs.pop(k0); left.append([B.clean(d['name']), B.clean(d.get('hq_country')), REVIEW['drop'][B.clean(d['name'])], '', KEY2M.get(d['_cluster'], '')])
     for d in recs.values():
         st, on = onsheets(d)
         if st == 'f1':
             if not any(ckeys(d['name']) & ckeys(x[0]) for x in f1): f1.append([B.clean(d['name']), B.clean(d.get('hq_country')), on, '', '', KEY2M.get(d['_cluster'], '')])
             continue
         lux = any(isinstance(e, dict) and B.clean(e.get('evidence')) and B.clean(e.get('source')).startswith('http') for e in d['re_luxury'])
-        strain = bool(B.clean(d.get('distress'))) and B.clean(d.get('profitability')).lower().startswith('loss')
+        strain = bool(B.clean(d.get('distress'))) and B.clean(d.get('profitability')).lower().startswith('loss') and d['A']['tier'] in (0, 5)      # a large developer with a loss year stays ranked, with the strain in its notes and score
+        hold = (REVIEW.get('hold') or {}).get(B.clean(d['name']), '')
         row = cells(d, on); mk = KEY2M.get(d['_cluster'], 'Other')
         if not d['_deep']: row[20] = 'First-pass research: its figures and news page have not been read in depth yet. ' + str(row[20])
         if UAE.match(B.clean(d.get('hq_country'))): mk = 'UAE'
-        (ranked if d['A']['route'] != 'none' and lux and not strain else verify).append((mk, d, row))
+        if mk.startswith('Catch-up'): mk = {'japan': 'Japan and South Korea', 'thailand': 'South-East Asia', 'united states': 'United States', 'usa': 'United States'}.get(B.clean(d.get('hq_country')).lower(), mk)
+        d['_hold'] = hold
+        (ranked if d['A']['route'] != 'none' and lux and not strain and not hold else verify).append((mk, d, row))
     order = lambda t: (t[1]['A']['tier'] or 9, -t[1]['A']['total'], B.clean(t[1]['name']).lower())
     ranked.sort(key=order); verify.sort(key=order)
     for mk, d, row in verify:
         row[3] = 'To Verify'
-        why = 'no financial route met on a page yet' if d['A']['route'] == 'none' else 'luxury positioning not shown on a page' if not any(isinstance(e, dict) and B.clean(e.get('source')).startswith('http') for e in d['re_luxury']) else 'loss-making and under strain'
+        why = d['_hold'] if d.get('_hold') else 'no financial route met on a page yet' if d['A']['route'] == 'none' else 'luxury positioning not shown on a page' if not any(isinstance(e, dict) and B.clean(e.get('source')).startswith('http') for e in d['re_luxury']) else 'loss-making and under strain'
         row[20] = 'On this tab because: ' + why + '. ' + str(row[20])
     wb = Workbook(); tiers = ['Tier 1', 'Tier 2', 'Tier 3', 'Tier 4', 'Tier 5', 'Unverified']
     def tsplit(rows): c = collections.Counter(str(r[2]).split(':')[0] for r in rows); return [c.get(t, 0) for t in tiers]
@@ -199,12 +215,17 @@ def main(path):
           ['Tab', 'Developers', 'Tier 1 (USD 20M+)', 'Tier 2 (USD 8M to 20M)', 'Tier 3 (USD 3M to 8M)', 'Tier 4 (USD 1M to 3M)', 'Tier 5 (below USD 1M)', 'No tier yet', 'Public (listed)', 'Private or state-owned', 'Residential', 'Commercial', 'Mixed-use', 'Not on any of your sheets']]
     def line(name, rows):
         return [name, len(rows)] + tsplit(rows) + [sum(1 for r in rows if r[23] == 'Public (listed)'), sum(1 for r in rows if r[23] != 'Public (listed)'), seg(rows, 'Residential'), seg(rows, 'Commercial'), seg(rows, 'Mixed-use'), sum(1 for r in rows if str(r[26]).startswith('No'))]
+    NT = REVIEW.get('not_top') or {}
+    top = sorted([t for t in ranked if t[1]['_deep'] and B.clean(t[1]['name']) not in NT], key=lambda t: (-t[1]['A']['total'], B.clean(t[1]['name']).lower()))[:75]
+    top.sort(key=order); toprows = [r for mk, d, r in top]
     allrows = [r for mk, d, r in ranked]; bym = collections.OrderedDict((m, [r for mk, d, r in ranked if mk == m]) for m in MARKET)
+    S1.append(line('Top 75 Prospects (the 75 highest priority scores)', toprows))
     S1.append(line('All Developers', allrows))
     for m, rows in bym.items():
         if rows: S1.append(line(m, rows))
     S1 += [[], line('Verification Required (not counted above)', [r for mk, d, r in verify]), ['Current F1 Partners (not prospects)', len(f1)], ['Looked At - Left Out', len(left)], ['Named - Not Yet Researched', len(later)], [],
            ['How to read it'],
+           ['Top 75 Prospects: the 75 developers with the highest priority scores among those researched in depth. All Developers and the market tabs hold every developer that qualifies.'],
            ['Every tab is sorted Tier 1 to Tier 5, then the rows with no tier; inside a tier the priority score (0 to 100) decides. The tiers and the score use the same rules as your other lists: financial capacity 35, Formula 1 fit 30, buying intent 25, accessibility 10.'],
            ['A developer is on the ranked tabs only when a page shows its luxury or prime positioning AND a financial route is met on a page. Everything else researched is on Verification Required with the reason.'],
            ['The last five columns are specific to this list: segment, public or private, luxury credentials, sponsorships and motorsport or car-brand links, and whether the company is already on one of your sheets.'],
@@ -217,6 +238,7 @@ def main(path):
     for j in range(1, 15):
         h = ws.cell(3, j); h.font = Font(bold=True, color='FFFFFF'); h.fill = HEAD; h.alignment = Alignment(wrap_text=True, vertical='center')
     ws.row_dimensions[3].height = 44
+    sheet(wb, 'Top 75 Prospects', toprows)
     sheet(wb, 'All Developers', allrows)
     for m, rows in bym.items():
         if rows: sheet(wb, re.sub(r'[\\/*?:\[\]]', ' ', m.split(' (')[0]), rows)
@@ -227,9 +249,11 @@ def main(path):
     wb.save(path)
     pr = collections.Counter(d['A']['priority'] for mk, d, r in ranked)
     print(path, '| records read', sum(nfile.values()), dict(nfile))
-    print('deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
+    print('checked:', sum(1 for mk, d, r in ranked if d['_deep'] == 2), '| deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
     for u in UNREVIEWED: print('  UNREVIEWED', u)
     print('ranked', len(ranked), dict(zip(tiers, tsplit(allrows))), '| priority', dict(pr), '| verification', len(verify), '| F1 partners', len(f1), '| left out', len(left))
+    print('top 75: lowest score', min(t[1]['A']['total'] for t in top) if top else None, '| public', sum(1 for r in toprows if r[23] == 'Public (listed)'), '| not on any sheet', sum(1 for r in toprows if str(r[26]).startswith('No')),
+          '| by market', dict(collections.Counter(mk for mk, d, r in top)))
     print('public', sum(1 for r in allrows if r[23] == 'Public (listed)'), '| private or state', sum(1 for r in allrows if r[23] != 'Public (listed)'), '| not on any sheet', sum(1 for r in allrows if str(r[26]).startswith('No')),
           '| by market', {m: len(v) for m, v in bym.items() if v})
     json.dump([{'name': B.clean(d['name']), 'market': mk, 'tier': d['A']['tier'], 'score': d['A']['total'], 'priority': d['A']['priority'], 'route': d['A']['route'], 'key': d['_cluster'], 'deep': d['_deep'], 'conf': B.clean(d.get('conf'))} for mk, d, r in ranked],

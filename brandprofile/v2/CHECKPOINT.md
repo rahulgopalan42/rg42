@@ -1,5 +1,22 @@
 # Continuation checkpoint: non-public prospecting
 
+## LUXURY REAL ESTATE LIST, 1 Dec 2026 13:00 UTC (a separate task; the state of the wider research is the next section)
+
+Delivered 12:57 UTC as one .xls: `reports/F1-Luxury-Real-Estate-Developers.xlsx` (258 ranked, Top 75 Prospects tab, 14 market tabs,
+Verification Required 13, Current F1 Partners 4, Looked At - Left Out 95, Named - Not Yet Researched 210). Folder `v2/sector_re/`;
+request, reading, lessons and open questions: CLAUDE.md, "LUXURY REAL ESTATE DEVELOPERS". Record of every launch: `sector_re/launch_log.md`.
+Rebuild: `cd v2/sector_re && <venv python> -I build_re.py <out.xlsx>`; read the UNREVIEWED lines it prints and decide them in
+`review.json`; then `tools/to_xls.py`, `tools/cmp_xls.py`, send the single .xls, copy the .xlsx to `reports/`.
+To do when web searches work again (check-in set for 13:39 UTC, trig_01CBWbaYrPRYKVWnhytEhUAb):
+  1. `prompts/z_re_f1.txt` items 3 to 12 (F1 deals of Société des Bains de Mer, Fontainebleau, ROSHN, Qiddiya, NEOM, OMNIYAT / BEYOND ...).
+  2. Sponsorship and news top-ups for the assignments that ran without searches: d_egyaf_b (all low confidence; Marakez empty),
+     d_fix_a, d_latam_c, d_sea_d, d_sea_f, d_jpkr_b, d_china_c, d_turkey_a, d_egyaf_a, d_canada_a, d_anz_b, d_europe_d, d_sea_e.
+  3. The 16 ranked rows that have only a first-pass record, then the 210 names not yet researched (`deep_pending.txt` is empty:
+     write new assignments of seven names in `prep_deep.py`).
+  4. An independent check of the ranked rows below the top 44 (only the top 44 were checked).
+Researchers: Sonnet, seven named developers each, at most fifteen at once. Rebuild, diff against the reports/ copy, and re-send
+only if rows or facts changed; say what changed.
+
 ## STATE AT 1 Dec 2026 00:45 UTC (newest; read this first)
 
 RESEARCH IS STILL STOPPED (weekly Opus limit, reset due 7 Dec 04:00 UTC; the user has not answered the question of 30 Nov 11:25:
