@@ -1,0 +1,24 @@
+{"name": "Ependion (Westermo)", "field": "fin", "claim": "net_income: EBIT SEK 232m (10.4% margin), USD 22m", "verdict": "wrong", "correct": "Page shows EBIT SEK 232m, 10.4% margin, not net income; the figure is operating profit", "source": "https://ependion.com/en/investors/"}
+{"name": "Ependion (Westermo)", "field": "sponsorships", "claim": "VSK Bandy gold partner, announced 2025-02", "verdict": "not on the page", "correct": "Page confirms gold partner but gives no start date, duration or end date; announcement date 2025-02 and that it is running are not shown", "source": "https://www.westermo.com/about-us/our-commitment-to-sustainability/Balancing-elite-sports-and-product-portfolios"}
+{"name": "Huber+Suhner", "field": "sponsorships", "claim": "Student engineering teams at Silverstone (motorsport education)", "verdict": "page would not open", "correct": "Press release page returns a database error; deal, rights holder and dates unverified", "source": "https://www.firmenpresse.de/pressrelease483300/huber-suhner-sponsorship-drives-student-engineering-teams-at-silverstone.html"}
+{"name": "Huber+Suhner", "field": "fin", "claim": "revenue CHF 864.1M FY2025 (de.wikipedia infobox)", "verdict": "page would not open", "correct": "Not opened by me; kind already 'estimated'", "source": ""}
+{"name": "LANCOM Systems", "field": "fin", "claim": "revenue USD 3,476m", "verdict": "wrong", "correct": "EUR 3.16bn FY2024/25 is Rohde & Schwarz group revenue, not LANCOM's; conversion (x1.10) is arithmetically right but the figure must not count for LANCOM", "source": "https://rs-nc.rohde-schwarz.com/en/company"}
+{"name": "LANCOM Systems", "field": "ownership", "claim": "LANCOM merged with R&S Cybersecurity effective 1 July 2026", "verdict": "outdated", "correct": "Page says merged into Rohde & Schwarz Networks and Cybersecurity GmbH, name changed 1 July 2026; page gives no separate merger date. Wholly owned, R&S privately held confirmed", "source": "https://rs-nc.rohde-schwarz.com/en/company"}
+{"name": "Hengtong Optic-Electric", "field": "fin", "claim": "revenue TTM 'to Dec 2026' CNY 81.60bn", "verdict": "wrong", "correct": "TTM period on the page ends 30 Sep 2026 (revenue 81,601m; FY2025 66,855m, net income 2,680m confirmed). Record's USD uses CNY 0.139 not the fixed 0.14: 81.6bn=USD 11,424m, 66,855m=9,360m, 2,680m=375m", "source": "https://stockanalysis.com/quote/sha/600487/financials/"}
+{"name": "Hengtong Optic-Electric", "field": "signals", "claim": "Exhibitor at Africa Tech Festival Cape Town 17-19 Nov 2026 (inferred)", "verdict": "page would not open", "correct": "URL returns 404", "source": "https://africatechfestival.com/sponsors/sponsors/hengtong-optic-electric-coltd/"}
+{"name": "Accelink Technologies", "field": "fin", "claim": "net income CNY 946M = USD 131.5m", "verdict": "outdated", "correct": "Figures confirmed; at fixed CNY 0.14 conversion is USD 132.4m (revenue 11.93bn = USD 1,670m, record 1,658)", "source": "https://finance.eastmoney.com/a/202604223714312794.html"}
+{"name": "Accelink Technologies", "field": "signals", "claim": "Showed 6.4T NPO, 12.8T XPO test and hollow-core OTDR at CIOE and ECOC 2026, dated 2026-09", "verdict": "outdated", "correct": "Page confirms 12.8T XPO liquid-cooling demo (18 Sep) and hollow-core OTDR at CIOE (7 Sep); 6.4T NPO not seen on page", "source": "https://www.accelink.com/"}
+{"name": "Eoptolink Technology", "field": "signals", "claim": "Showed 1.6T DR4, 6.4T NPO, NX200/NX300 at OFC 2026 dated 2026-03; Broadcom DSP dated 2026-09", "verdict": "not on the page", "correct": "Items confirmed as headlines but page shows no dates; Broadcom DSP item has headline only, not tied to September", "source": "https://www.eoptolink.com/"}
+{"name": "NETSCOUT", "field": "fin", "claim": "revenue USD 859.5m FY2026 (year to 31 Mar 2026)", "verdict": "not on the page", "correct": "Figure USD 859.5M confirmed under FY2026; page does not state year-end date", "source": "http://ir.netscout.com/phoenix.zhtml?c=92658&p=irol-irhome"}
+{"name": "NETSCOUT", "field": "done", "checked": 5, "confirmed": 4}
+{"name": "Ependion (Westermo)", "field": "done", "checked": 8, "confirmed": 5}
+{"name": "Huber+Suhner", "field": "done", "checked": 8, "confirmed": 5}
+{"name": "QNAP Systems", "field": "done", "checked": 7, "confirmed": 5}
+{"name": "LANCOM Systems", "field": "done", "checked": 5, "confirmed": 2}
+{"name": "A10 Networks", "field": "done", "checked": 5, "confirmed": 5}
+{"name": "Accelink Technologies", "field": "done", "checked": 7, "confirmed": 4}
+{"name": "Linksys", "field": "done", "checked": 5, "confirmed": 4}
+{"name": "Hengtong Optic-Electric", "field": "done", "checked": 9, "confirmed": 6}
+{"name": "Eoptolink Technology", "field": "done", "checked": 6, "confirmed": 3}
+{"name": "Ubiquiti", "field": "done", "checked": 5, "confirmed": 3}
+{"name": "Ciena", "field": "done", "checked": 5, "confirmed": 4}

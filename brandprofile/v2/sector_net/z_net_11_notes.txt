@@ -1,0 +1,5 @@
+No refusals. No page returned 403/429.
+Not checked: Nordic Semiconductor, Espressif, Semtech market data and WNC market cap (market-data rows accepted by the rules); Nordic/Espressif signals on their news pages not opened; Semtech Active Copper Cable MSA and 8-K list not opened; Sumitomo/WNC/Fujikura sponsorship and motorsport: none claimed, and none of the ten appear in f1_team_partners.jsonl (only CommScope and Ruckus, Haas).
+Aria Networks: the cited page is news.crunchbase.com (Crunchbase's news site, not the database); I opened it before noticing the 'do not fetch crunchbase.com' rule may cover it. Treat that read as questionable; the 125M Series A figure matched.
+Fujikura segment page (envalith.com) confirmed JPY 652,977M. Vantiva market cap EUR 36.92M confirmed (stockanalysis).
+USD conversions all rechecked at the fixed rates: correct.

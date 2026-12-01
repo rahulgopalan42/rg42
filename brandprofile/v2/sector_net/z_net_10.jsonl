@@ -1,0 +1,20 @@
+{"name": "Foxconn Industrial Internet (FII)", "field": "fin", "claim": "revenue CNY 902,887.19M = USD 125,500.2M", "verdict": "wrong", "correct": "Page states RMB 902.89bn; at CNY 0.14 this is USD 126,404M", "source": "https://quartr.com/events/foxconn-industrial-internet-co-ltd-601138-h2-2025_FsK9DPSk"}
+{"name": "Foxconn Industrial Internet (FII)", "field": "fin", "claim": "net income CNY 35,285.56M = USD 4,904.7M", "verdict": "wrong", "correct": "Page states RMB 35.29bn; at CNY 0.14 this is USD 4,940M", "source": "https://quartr.com/events/foxconn-industrial-internet-co-ltd-601138-h2-2025_FsK9DPSk"}
+{"name": "Celestica", "field": "sponsorships", "claim": "Megennis Motorsport (IMSA) sponsor via LinkedIn mirror", "verdict": "not on the page", "correct": "Celestica 10-K has no motorsport mention; mirror not verified, treat as unsupported", "source": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"}
+{"name": "Anritsu", "field": "fin", "claim": "revenue USD 749.0M, period not stated", "verdict": "not on the page", "correct": "Market-data row only; no filing opened (accepted per rules, period unknown)", "source": ""}
+{"name": "AudioCodes", "field": "sponsorships", "claim": "Commsverse headline sponsor 2026-06", "verdict": "not on the page", "correct": "Events page lists Proximus Partner Think NXT (Silver Sponsor, Dec 2026) and British Legal Technology Forum (Standard Sponsor); no Commsverse", "source": "https://www.audiocodes.com/events-webinars/events"}
+{"name": "Avaya", "field": "sponsorships", "claim": "NJ/NY Gotham FC Premier Sponsor 2021", "verdict": "page would not open", "correct": "Cited Avaya press release returns 404; status unconfirmed", "source": "https://www.avaya.com/en/about-avaya/newsroom/pr-us-210408/"}
+{"name": "Avaya", "field": "fin", "claim": "EBITDA margin about 20% (Fitch FY2025)", "verdict": "not on the page", "correct": "Cited page does not state it", "source": "https://www.revenuememo.com/p/who-owns-avaya"}
+{"name": "Avaya", "field": "fin", "claim": "revenue USD 2.97bn FY2021", "verdict": "outdated", "correct": "Page: last widely reported figure, fiscal 2021, when public; Fitch expects high-single-digit decline FY2026", "source": "https://www.revenuememo.com/p/who-owns-avaya"}
+{"name": "Netceed", "field": "ownership", "claim": "ownership transferred to lenders", "verdict": "outdated", "correct": "Page says consortium of institutional investors 'that includes' Pemberton, Blue Owl, Hayfin (not exhaustive)", "source": "https://netceed.com/news/netceed-successfully-completes-financial-recapitalization-and-announces-appointment-of-rajeev-suri-as-new-chair/"}
+{"name": "AudioCodes", "field": "net_products", "claim": "voice-networking category", "verdict": "not on the page", "correct": "Cited page is an events list; no product text", "source": "https://www.audiocodes.com/events-webinars/events"}
+{"name": "Celestica", "field": "done", "checked": 5, "confirmed": 3}
+{"name": "Anritsu", "field": "done", "checked": 6, "confirmed": 5}
+{"name": "VIAVI Solutions", "field": "done", "checked": 6, "confirmed": 5}
+{"name": "Panduit", "field": "done", "checked": 3, "confirmed": 2}
+{"name": "Netceed", "field": "done", "checked": 7, "confirmed": 6}
+{"name": "Foxconn Industrial Internet (FII)", "field": "done", "checked": 4, "confirmed": 2}
+{"name": "Avaya", "field": "done", "checked": 7, "confirmed": 3}
+{"name": "Fabrinet", "field": "done", "checked": 5, "confirmed": 5}
+{"name": "AudioCodes", "field": "done", "checked": 6, "confirmed": 4}
+{"name": "VVDN Technologies", "field": "done", "checked": 5, "confirmed": 4}

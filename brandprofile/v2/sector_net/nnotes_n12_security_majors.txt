@@ -1,0 +1,7 @@
+n12_security_majors notes, 1 Dec 2026
+Searches used: 6 of 6.
+Refused or failed (final, not worked around): investors.paloaltonetworks.com (403), investor.fortinet.com (403), sportbusiness.com (403), radware.com (bot verification page), investors.checkpoint.com and cloudflare.net (WebFetch safety check rate-limited, not read with curl), paloaltonetworks.com press pages (no dated list returned), Fortinet/Cloudflare/PANW leadership and CyberArk URLs (404), zscaler.com first press release URL (500).
+Used: SEC EDGAR R5 income statements (PANW, FTNT, NET, ATEN), Check Point 20-F (zk2634942.htm), company about pages, newsroom pages (Fortinet, Check Point, Cloudflare, A10), Zscaler press release 25 Jun 2026, Aston Martin F1 partners page.
+Zscaler: current F1 deal, moved to F1 file, no MAIN record. Aston Martin partners page lists it as AI Cloud Partner; Zscaler release names it Global Cybersecurity Partner.
+Not confirmed: Radware revenue/products/leadership (market-data row only); PANW acquisitions since Dec 2024 (Idira branding seen on company page only); Check Point operating profit and market values from have_public rows; Red Bull Racing cybersecurity sponsor identity (page refused); sponsorship deals marked 'search result' were seen in search results only.
+Check Point net income and operating income not read from the 20-F excerpt. Page text contained no instructions.

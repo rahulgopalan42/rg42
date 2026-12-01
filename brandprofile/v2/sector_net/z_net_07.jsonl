@@ -1,0 +1,21 @@
+{"name": "Sterlite Technologies (STL)", "field": "fin", "claim": "revenue INR 47,520m = USD 561m (FY2026); FY2025 INR 39,960m = USD 472m", "verdict": "wrong", "correct": "INR figures confirmed; at INR 0.012 the USD values are 570m and 480m (record used 0.0118); operating income 31.6m, net income 6.7m", "source": "https://stockanalysis.com/quote/nse/STLTECH/financials/"}
+{"name": "Jiangsu Zhongtian Technology (ZTT)", "field": "fin", "claim": "revenue CNY 52,500m = USD 7,298m; net income USD 403m; TTM USD 8,753m", "verdict": "wrong", "correct": "CNY figures confirmed; at CNY 0.14: revenue 7,350m, net income 406m, TTM 62.97bn = 8,816m (record used 0.139)", "source": "https://stockanalysis.com/quote/sha/600522/financials/"}
+{"name": "FiberHome Telecommunication Technologies", "field": "fin", "claim": "revenue CNY 24,919m = USD 3,464m (FY2025); CNY 28,549m = USD 3,968m (FY2024)", "verdict": "wrong", "correct": "CNY figures confirmed; at CNY 0.14: 3,489m and 3,997m", "source": "https://stockanalysis.com/quote/sha/600498/financials/"}
+{"name": "Synology", "field": "fin", "claim": "net income about NT$4.2 billion in 2018 (chairman's statement)", "verdict": "not on the page", "correct": "Wikipedia gives no Synology net income; the NT$4.2bn is ASUS's profit in an ambiguous sentence (Chairman said profits were in the same range as ASUS). Revenue above NT$10bn in 2014 is confirmed.", "source": "https://en.wikipedia.org/wiki/Synology"}
+{"name": "Telit Cinterion", "field": "ownership", "claim": "DBAY Advisors (took Telit private 2021)", "verdict": "not on the page", "correct": "Telit history page confirms 'privately held company with DBay Advisors' in 2021 (delisted from AIM); Wikipedia and the press-release page do not name the owner. Ownership today not shown on a page read.", "source": "https://www.telit.com/about/history/"}
+{"name": "u-blox", "field": "fin", "claim": "transaction value about USD 1.3bn", "verdict": "outdated", "correct": "Confirmed on Loyens & Loeff (USD 1.3bn, equity about CHF 1,050m); note CHF 1,050m x 1.15 = USD 1,207m at the fixed rate. Advent's release gives no total value. Acquisition completed 26 Nov 2025; delisting not yet complete on that page.", "source": "https://adventinternational.com/news/advent-completes-acquisition-of-u-blox"}
+{"name": "Calix", "field": "sponsorships", "claim": "reception and lunch sponsor 2026; platinum sponsor 2024", "verdict": "not on the page", "correct": "Page shows Reception Sponsor (CONNECTIONS 2026) and Lunch Sponsor (Smart Spaces 2026), announced 17 Dec 2025; no platinum 2024 sponsorship on the page. Industry events, not sport.", "source": "https://www.parksassociates.com/blogs/broadband-pr/calix-joins-connections-2026-and-smart-spaces-2026-as-a-sponsor"}
+{"name": "Calix", "field": "signals", "claim": "Sponsor of CONNECTIONS 2026 and Smart Spaces 2026, dated 2026-01", "verdict": "wrong", "correct": "Announcement dated 17 December 2025", "source": "https://www.parksassociates.com/blogs/broadband-pr/calix-joins-connections-2026-and-smart-spaces-2026-as-a-sponsor"}
+{"name": "Telit Cinterion", "field": "fin", "claim": "revenue USD 509m FY2023 (estimated)", "verdict": "outdated", "correct": "Confirmed on Wikipedia as 2023 figure; nothing newer read.", "source": "https://en.wikipedia.org/wiki/Telit_Cinterion"}
+{"name": "Sterlite Technologies (STL)", "field": "done", "checked": 8, "confirmed": 7}
+{"name": "Advantech", "field": "done", "checked": 6, "confirmed": 6}
+{"name": "Credo Technology", "field": "done", "checked": 7, "confirmed": 7}
+{"name": "Synology", "field": "done", "checked": 9, "confirmed": 7}
+{"name": "Aviat Networks", "field": "done", "checked": 5, "confirmed": 4}
+{"name": "Jiangsu Zhongtian Technology (ZTT)", "field": "done", "checked": 7, "confirmed": 5}
+{"name": "FiberHome Telecommunication Technologies", "field": "done", "checked": 8, "confirmed": 7}
+{"name": "Telit Cinterion", "field": "done", "checked": 8, "confirmed": 5}
+{"name": "u-blox", "field": "done", "checked": 7, "confirmed": 5}
+{"name": "AFL", "field": "done", "checked": 7, "confirmed": 6}
+{"name": "Calix", "field": "done", "checked": 8, "confirmed": 5}
+{"name": "Astera Labs", "field": "done", "checked": 7, "confirmed": 6}
