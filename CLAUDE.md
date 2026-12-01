@@ -335,7 +335,7 @@ Standing points from it:
   quarter or a nine-month figure beats the last full year and a purchase the company made beats its own valuation: before every
   sector build, list part-year figures and deal values among the counted figures (the scan is in `sector_mkt/launch_log.md`,
   script `brandprofile/v2/tools/scan_fin.py <sector folder> <globs>`) and decide each in `review.json`. Run on the networking list
-  the same hour: a corrected copy went out at 15:55 UTC (AudioCodes: full-year revenue instead of nine months, Tier 5 to 4;
+  the same hour: a corrected copy went out at 15:42 UTC (AudioCodes: full-year revenue instead of nine months, Tier 5 to 4;
   Forcepoint: the price of the government business it SOLD had counted as its size, now no tier; a wrong "older than three
   financial years" note reworded on 12 rows; same 179 companies). Run on the real estate list too but NOT yet applied: about ten
   rows rest on a planned investment, one purchase or a part-year figure (list in CHECKPOINT.md): decide them at the top-up. Also: a figure taken from the user's November public workbook has

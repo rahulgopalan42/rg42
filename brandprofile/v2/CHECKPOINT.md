@@ -14,7 +14,7 @@ researcher per key with `prompts/<key>.txt`; then `prep_check.py <per file> <fil
 Still open: the user has not confirmed the reading; 60 ranked rows below the Top 100 are not independently checked; five companies
 wait on Verification Required (iSpot.tv, Cision, Zenvia, Clari + Salesloft, Adform); pending take-overs to re-check before a
 re-send (Braze and Cresta by Salesforce, Mailchimp by Bending Spoons, Salsify by Cinven, Movable Ink by STG).
-The figure scan (`tools/scan_fin.py`, see CLAUDE.md) was then run on the two earlier lists. Networking: corrected copy sent 15:55 UTC
+The figure scan (`tools/scan_fin.py`, see CLAUDE.md) was then run on the two earlier lists. Networking: corrected copy sent 15:42 UTC
 (AudioCodes, Forcepoint, a reworded note on 12 rows; `sector_net/review.json` key `fin_cut`). Real estate: NOT yet applied; decide
 these at the 17:30 top-up, add `fin_cut` to `build_re.py` as in `build_net.py`, rebuild, diff, re-send and say what changed:
   part-year figures read as a year: Barwa Real Estate (nine-month revenue), Madinet Masr (net income of one quarter of 2023),
