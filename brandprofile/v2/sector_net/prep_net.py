@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.dirname(HERE); sy
 import build as B, check as C, openpyxl
 from register import norm, loose, aliases
 import tasks as TK
-SEARCHES = 6
+SEARCHES = 4
 def keys(n): return [k for a in aliases(str(n)) for k in (norm(a), loose(a)) if len(k) >= 3]
 def main(only):
     D = B.load(None); Q, W, I, tab = B.classify(D['recs'])

@@ -281,6 +281,38 @@ Standing points from it:
   (Las Vegas GP event partner 2024) count as current F1 partners (not confirmed on a partner page; DAMAC with Red Bull Racing and
   Aldar with the Abu Dhabi GP are). A top-up pass is scheduled for 13:39 UTC (sponsorship searches for the late markets, the F1
   check items 3 to 12): re-send only if rows or facts change, and say what changed.
+- COMPUTER NETWORKING PRODUCTS, 1 Dec 2026 (a second sector list, same pattern as the real estate one). The user, verbatim, 13:20
+  UTC: "COMPUTER NETWORKING PRODUCTS TOP 100", then "ACROSS ALL TYPES OF COMPANIES". My reading, told to the user and NOT yet
+  confirmed: the 100 best Formula 1 prospects among companies whose business is networking products, of every kind (equipment,
+  security, chips, optical, cabling, broadband equipment, wireless, software, test, distribution, contract makers) and every
+  ownership (listed, private, state, subsidiaries with their own brand); companies already on their sheets are included with a
+  column saying so; current F1 partners on their own tab. Everything is in `brandprofile/v2/sector_net/` (`launch_log.md` is the
+  record): `tasks.py` (34 assignments of seven named companies), `brief_net.md`, `prep_net.py`, `nx.sh`, `prep_check.py`,
+  `prep_correct.py`, `review.json` (MY reading: distress and compliance notes, holds, units, listing and ownership corrections,
+  parent figures dropped, names kept off the Top 100 tab, product evidence I added), `later.jsonl`, `build_net.py <xlsx>`
+  (venv python, -I). Sent 13:51 UTC as one .xls: `reports/F1-Computer-Networking-Products.xlsx`, 179 ranked on 13 type-of-company
+  tabs (public 103, private 65, subsidiaries 11; 49 on none of their sheets), a "Top 100 Prospects" tab, Verification Required 16,
+  Current F1 Partners 7 (Cisco, HPE with Aruba and Juniper, Extreme, Zscaler, Cato, Belden through Ruckus, Amphenol through
+  CommScope), Looked At - Left Out 36, Named - Not Yet Researched 36. The whole run took 30 minutes: 34 Sonnet researchers (six
+  searches each, fifteen at once), then an independent check of the top 126 rows (about two thirds of claims confirmed) and
+  correctors, with the checkers started while the last researchers were still running.
+  What worked and should be repeated: (1) one agent reads the F1 and team partner pages and the checkers compare against that
+  file (`f1_team_partners.jsonl`), instead of a search per company; (2) one agent checks the official US lists and I hold the
+  named companies for the user's decision; (3) `review.json` keys `fin_drop` (a parent group's figure must not set a subsidiary's
+  tier), `not_top` (a diversified group in which networking is a small or unstated part stays off the Top 100 tab, with a note
+  on its row), `listing_fix` with `pp` (an owner not confirmed on a page is labelled so), `researched_as` (a company renamed since
+  the seed list). Mistakes of mine to avoid: seed hints were out of date for a sector with many deals in 2025-26 (CommScope became
+  Vistance and sold Ruckus to Belden; Spirent, Kentik, Celestial AI, LANCOM were absorbed; Hughes and Cambium went bankrupt): the
+  brief told researchers to confirm name, owner and status first, and that caught them; three attached November records were
+  other companies (STL, ITI, NEC): the prompt says to check it is the same company.
+  Open with the user: whether the reading is right; six companies held for their decision because of a United States government
+  designation (Huawei, Quectel and Baicells on the Defense Department 1260H list of 7 Jan 2025, read in full; TP-Link Technologies
+  and Zhongji InnoLight on the 10 June 2026 version as read through the page reader; Suzhou Centec on the Commerce Entity List per
+  a Federal Register notice); the Entity List and the FCC Covered List themselves REFUSED automated access, so ZTE, FiberHome and
+  the other Chinese companies carry a note that those lists were not read; Teltonika is ranked with a note on a Russia-diversion
+  report; McLaren, Ferrari and Cadillac partner pages could not be read (the November roster covers them). Not done: sponsorship
+  searches for some assignments (the 200-search allowance was spent on research), a check of the 53 ranked rows below the top
+  126, the 36 named companies not researched.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

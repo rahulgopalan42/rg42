@@ -38,6 +38,10 @@ T = {
  'n29_regional': (0, 'VVDN Technologies | India, private; ITI Limited | India, listed, state-owned; Intelbras | Brazil, listed; Datacom | Brazil, private; Netaş | Turkey, listed; Allot | Israel, listed; Ubiquoss | South Korea, listed'),
  'n30_makers': (12, 'Foxconn Industrial Internet (FII) | China, listed; Fabrinet | Thailand, listed; Jabil | US, listed; Celestica | Canada, listed; Quanta Cloud Technology (QCT) | Taiwan, subsidiary of Quanta Computer; Edgecore Networks | Taiwan, subsidiary of Accton; Technetix | UK, private'),
  'n31_voice_europe': (0, 'Mitel | Canada, private; Avaya | US, private; AudioCodes | Israel, listed; Sangoma Technologies | Canada, listed; Infovista | France, private equity; Teldat | Spain, private; Net Insight | Sweden, listed'),
+ # third wave, added 13:50 UTC: names the first list missed (distribution, IoT silicon and connectivity, industrial connectivity, Asia)
+ 'n32_more_dist': (11, 'Wesco International (Anixter) | US, listed; Netceed | private; Graybar | US, employee-owned; Hughes Network Systems (EchoStar) | US, subsidiary of EchoStar; Belkin | US, subsidiary of Foxconn Interconnect Technology; Open Systems | Switzerland, private; Ezurio | US, private equity'),
+ 'n33_more_iot': (3, 'Semtech | US, listed; Espressif Systems | China, listed; Nordic Semiconductor | Norway, listed; Silicon Labs | US, listed (reported being bought by Texas Instruments: confirm); Aeris | US, private; emnify | Germany, private; KORE Wireless | US, listed'),
+ 'n34_more_industrial': (8, 'Kontron | Austria and Germany, listed; Weidmüller | Germany, private; Harting | Germany, private; LAPP | Germany, private; Skyworth Digital | China, listed; Venture Corporation | Singapore, listed; EFM Networks (ipTIME) | South Korea, listed'),
 }
 def parse(t):
     seg, names = T[t]

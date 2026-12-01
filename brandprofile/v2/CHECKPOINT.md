@@ -1,5 +1,20 @@
 # Continuation checkpoint: non-public prospecting
 
+## COMPUTER NETWORKING PRODUCTS LIST, 1 Dec 2026 13:55 UTC (a separate task; newest)
+
+Delivered 13:51 UTC as one .xls: `reports/F1-Computer-Networking-Products.xlsx` (179 ranked, Top 100 Prospects tab, 13 tabs by type
+of company, Verification Required 16, Current F1 Partners 7, Looked At - Left Out 36, Named - Not Yet Researched 36). Folder
+`v2/sector_net/`; request, reading, lessons and open questions: CLAUDE.md, "COMPUTER NETWORKING PRODUCTS". Every launch: `sector_net/launch_log.md`.
+Rebuild: `cd v2/sector_net && <venv python> -I build_net.py <out.xlsx>`; read the UNREVIEWED and LISTING? lines it prints and decide
+them in `review.json`; then `tools/to_xls.py`, `tools/cmp_xls.py`, send the single .xls, copy the .xlsx to `reports/`.
+More research: add assignments of seven names to `tasks.py`, `prep_net.py <keys>`, put the keys in `pending.txt`, `./nx.sh`, launch a
+Sonnet researcher per key with the text of `prompts/<key>.txt`; then `prep_check.py <per file> <files>` (checkers read
+`prompts/z_net_NN.txt`), `prep_correct.py <per file>` (correctors read `prompts/c_net_NN.txt`, no web).
+Still open: the 53 ranked rows below the top 126 are not independently checked; sponsorship searches are missing for n11, n15 and
+parts of others (searches went on figures); the Commerce Entity List and the FCC Covered List refused automated access (not read);
+McLaren, Ferrari and Cadillac partner pages were not readable; 36 names in `later.jsonl` are not researched; 16 companies wait on
+Verification Required (six of them held for the user's decision on United States government designations).
+
 ## LUXURY REAL ESTATE LIST, 1 Dec 2026 13:00 UTC (a separate task; the state of the wider research is the next section)
 
 Delivered 12:57 UTC as one .xls: `reports/F1-Luxury-Real-Estate-Developers.xlsx` (258 ranked, Top 75 Prospects tab, 14 market tabs,

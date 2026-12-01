@@ -44,6 +44,7 @@ def listed(d):
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}
     return str(L.get('status') or '').lower().strip().startswith('listed') or B.clean(d.get('ownership_type')).lower() == 'listed company'
 def segment(d):
+    if B.clean(d['name']) in (REVIEW.get('segment') or {}): return REVIEW['segment'][B.clean(d['name'])]
     v = B.clean(d.get('net_segment')).lower()
     for s in SEGS:
         if v and (v == s.lower() or s.lower().startswith(v[:14]) or v.startswith(s.lower()[:14])): return s
@@ -89,7 +90,13 @@ def prep(d, key):
     for k in ('distress', 'compliance', 'parent_backing', 'pe_swf_owner', 'exception_note', 'customer_overlap', 'motorsport_links', 'expansion_markets', 'net_share', 'key_customers'):
         if NOTHING.match(B.clean(d.get(k))): d[k] = ''                 # "none found on the pages read" is not a strain, a backer or a link
     d['distress'] = reviewed(d, 'distress'); d['compliance'] = reviewed(d, 'compliance')
+    d['net_products'] = [e for e in d['net_products'] if isinstance(e, dict)] + list((REVIEW.get('products_add') or {}).get(B.clean(d['name']), []))      # product evidence I added from another public page when the company's own site refused
+    fd = (REVIEW.get('fin_drop') or {}).get(B.clean(d['name']))                 # a parent's figure is not the company's own: it does not set the tier
+    if fd: d['fin'] = [f for f in d['fin'] if not (isinstance(f, dict) and str(f.get('metric')).lower() in fd['metrics'])]; d['outstanding'] = '; '.join(v for v in ('Own figures not on a page: ' + fd['why'], B.clean(d.get('outstanding'))) if v)
     if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
+    un = REVIEW.get('us_lists_note') or {}                      # China-based companies checked against the official US lists on 1 Dec 2026: what could and could not be read
+    if un and any(t in B.clean(d['name']).lower() for t in un.get('tokens', [])) and B.clean(d['name']) not in (REVIEW.get('hold') or {}):
+        d['outstanding'] = '; '.join(v for v in (un['text'], B.clean(d.get('outstanding'))) if v)
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}; d['listing'] = L
     fx = (REVIEW.get('listing_fix') or {}).get(B.clean(d['name']))          # my correction of a wrong listing or ownership label, with the reason in review.json
     if fx:
@@ -202,7 +209,7 @@ def main(path):
         row = cells(d, on); d['_hold'] = hold; d['_prod'] = prod
         (ranked if d['A']['route'] != 'none' and prod and not strain and not hold else verify).append((segment(d), d, row))
     done = alive | out | set().union(*[ckeys(r[0]) for r in left]) if left else alive | out
-    later = [r for k, r in named.items() if not (ckeys(r[0]) & done) and not any(ckeys(r[0]) & ckeys(x[0]) for x in f1)]
+    later = [r for k, r in named.items() if not (ckeys(r[0]) & done) and not any(ckeys(r[0]) & ckeys(x[0]) for x in f1) and r[0] not in (REVIEW.get('researched_as') or {})]
     order = lambda t: (t[1]['A']['tier'] or 9, -t[1]['A']['total'], B.clean(t[1]['name']).lower())
     ranked.sort(key=order); verify.sort(key=order)
     for sg, d, row in verify:
@@ -217,6 +224,8 @@ def main(path):
     def line(name, rows):
         return [name, len(rows)] + tsplit(rows) + [own(rows, lambda v: v.startswith('Public')), own(rows, lambda v: v.startswith('Private')), own(rows, lambda v: v.startswith(('State', 'Sovereign'))), own(rows, lambda v: v.startswith('Subsidiary')), sum(1 for r in rows if str(r[26]).startswith('No'))]
     NT = REVIEW.get('not_top') or {}
+    for sg, d, row in ranked:
+        if B.clean(d['name']) in NT: row[20] = f'Not on the Top {NTOP} tab: ' + NT[B.clean(d['name'])] + '. ' + str(row[20])
     top = sorted([t for t in ranked if B.clean(t[1]['name']) not in NT], key=lambda t: (-t[1]['A']['total'], B.clean(t[1]['name']).lower()))[:NTOP]
     top.sort(key=order); toprows = [r for sg, d, r in top]
     allrows = [r for sg, d, r in ranked]; bys = collections.OrderedDict((s, [r for sg, d, r in ranked if sg == s]) for s in SEGS)
