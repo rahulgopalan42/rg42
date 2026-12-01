@@ -20,6 +20,11 @@ for br in brands:
     if n + len(br[3]) > 60 and cur: days.append(cur); cur = []; n = 0
     cur.append(br); n += len(br[3])
 if cur: days.append(cur)
+# Brands to leave out (already replied / in talks). Days stay the same; the brand's people are just removed from its day.
+EXF = 'fu/exclude_brands.json'
+EXCL = {b.lower() for b in json.load(open(EXF))} if os.path.exists(EXF) else set()
+removed = [br for d in days for br in d if br[2].lower() in EXCL]
+days = [[br for br in d if br[2].lower() not in EXCL] for d in days]
 wb = openpyxl.Workbook(); ws = wb.active; ws.title = 'Daily lines'
 ws.append(['Day', 'People', 'Brands', 'From', 'Copy this cell into "Emails"', 'Date run'])
 for i, day in enumerate(days, 1):
@@ -31,6 +36,9 @@ for col, w in zip('ABCDEF', (8, 8, 60, 30, 90, 12)): ws.column_dimensions[col].w
 for r in ws.iter_rows(min_row=2):
     r[2].alignment = Alignment(wrap_text=True, vertical='top'); r[4].alignment = Alignment(vertical='top'); r[4].fill = PatternFill('solid', fgColor='FFF2CC')
 ws.freeze_panes = 'A2'
+ws3 = wb.create_sheet('Removed brands'); ws3.append(['Brand', 'People removed'])
+for b in removed: ws3.append([b[2], len(b[3])])
+ws3['A1'].font = ws3['B1'].font = Font(bold=True); ws3.column_dimensions['A'].width = 30
 ws2 = wb.create_sheet('Who is in each day')
 ws2.append(['Day', 'Brand', 'Name', 'Title', 'Email'])
 for i, day in enumerate(days, 1):
@@ -40,4 +48,4 @@ for c in ws2[1]: c.font = Font(bold=True)
 for col, w in zip('ABCDE', (8, 28, 24, 40, 36)): ws2.column_dimensions[col].width = w
 out = 'F1 Follow-ups - Daily lines (60 a day).xlsx'
 wb.save(out)
-print('days', len(days), 'people', sum(len(p) for d in days for b in d for p in [b[3]]), 'max', max(sum(len(b[3]) for b in d) for d in days), 'min', min(sum(len(b[3]) for b in d) for d in days))
+print('removed', [(b[2], len(b[3])) for b in removed]); print('days', len(days), 'people', sum(len(p) for d in days for b in d for p in [b[3]]), 'max', max(sum(len(b[3]) for b in d) for d in days), 'min', min(sum(len(b[3]) for b in d) for d in days))
