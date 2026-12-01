@@ -48,6 +48,7 @@ T = {
  'd_latam_a': ('Latin America and Caribbean', 'Thor Urbana; Be Grand; Grupo Sordo Madaleno; Fibra Danhos; RLH Properties; Grupo Vidanta; Fibra Uno'),
  'd_latam_b': ('Latin America and Caribbean', 'JHSF; Cyrela; Multiplan; Iguatemi; EZTEC; FG Empreendimentos (Senna Tower); Embraed'),
  'd_latam_c': ('Latin America and Caribbean', 'Consultatio; IRSA; Parque Arauco; Grupo Puntacana; Cap Cana; Dart Real Estate (Camana Bay); Empresas Bern'),
+ 'd_fix_a': ('Catch-up (several markets)', 'Mori Building; Siam Piwat; Hines; The Trump Organization; RAK Properties; London Gate; Ohana Development'),      # Mori Building and Siam Piwat were left out for being on the master (wrong: the deep brief did not yet say a master name stays); Hines for want of a luxury page
 }
 def jl(p): return [json.loads(l) for l in open(p, encoding='utf-8') if l.strip().startswith('{')]
 def keys(n): return {k for a in aliases(n) for k in (norm(a), loose(a)) if len(k) >= 3}

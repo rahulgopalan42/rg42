@@ -65,6 +65,18 @@ def reviewed(d, field):
     v2 = '; '.join(x.strip() for x in v.split(';') if x.strip() and not NEG.search(x.strip()))
     if v2: UNREVIEWED.append((field, nm, v2[:160]))
     return v2
+PATCH = collections.defaultdict(list)          # corrections from the independent check of the top rows (patch_re.jsonl, written after reading z_re_top_*.jsonl)
+if os.path.exists(os.path.join(HERE, 'patch_re.jsonl')):
+    for _x in jl(os.path.join(HERE, 'patch_re.jsonl')): PATCH[norm(B.clean(_x['name']))].append(_x)
+def apply_patch(d):
+    for x in PATCH.get(norm(B.clean(d['name'])), []):
+        for k, v in (x.get('set') or {}).items(): d[k] = v
+        for q in x.get('fin_drop') or []:
+            d['fin'] = [f for f in d['fin'] if not (isinstance(f, dict) and str(f.get('metric')).lower() == q.get('metric') and (not q.get('period') or q['period'] in str(f.get('period'))))]
+        d['fin'] += list(x.get('fin_add') or [])
+        if x.get('sponsorships_drop'): d['sponsorships'] = [t for t in d['sponsorships'] if not (isinstance(t, dict) and any(w.lower() in B.clean(t.get('rights_holder')).lower() for w in x['sponsorships_drop']))]
+        d['sponsorships'] += list(x.get('sponsorships_add') or [])
+        if x.get('note'): d['_checked'] = '; '.join(v for v in (d.get('_checked'), x['note']) if v)
 def prep(d, key):
     d['sector'] = 'Real Estate'; d['_batch'] = 're'; d['_cluster'] = key; d['_via'] = 'Independent web research'
     for k in ('fin', 'signals', 'sponsorships', 'alt_indicators', 'sources', 're_luxury'):
@@ -75,6 +87,7 @@ def prep(d, key):
         if NOTHING.match(B.clean(d.get(k))): d[k] = ''                 # "none found on the pages read" is not a strain, a backer or a partner
     d['distress'] = reviewed(d, 'distress'); d['compliance'] = reviewed(d, 'compliance')
     if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
+    apply_patch(d)
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}; d['listing'] = L
     if listed(d):
         t = B.clean(L.get('ticker')); x = B.clean(L.get('exchange'))
@@ -156,6 +169,9 @@ def main(path):
     alive = set().union(*[ckeys(d['name']) for d in recs.values()]) if recs else set()
     left = [r for k, r in left.items() if not (ckeys(r[0]) & alive)]; later = [r for k, r in later.items() if not (ckeys(r[0]) & alive) and not (ckeys(r[0]) & out_deep)]
     f1 = list(f1.values())
+    for r in f1:
+        nt = next((v for k, v in (REVIEW.get('f1_note') or {}).items() if ckeys(k) & ckeys(r[0])), '')
+        if nt: r[2] = r[2] + ' | Checked 1 Dec 2026: ' + nt
     ranked = []; verify = []
     for k0 in [k for k, d in recs.items() if B.clean(d['name']) in REVIEW['unit_of']]:
         d = recs.pop(k0); left.append([B.clean(d['name']), B.clean(d.get('hq_country')), 'A unit of ' + REVIEW['unit_of'][B.clean(d['name'])] + ', which is on the list under the same brand', '', KEY2M.get(d['_cluster'], '')])

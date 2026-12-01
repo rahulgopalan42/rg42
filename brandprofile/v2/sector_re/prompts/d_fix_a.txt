@@ -1,0 +1,9 @@
+KEY: d_fix_a
+MARKET: Catch-up (several markets)
+WebSearch limit: 12 in total (WebFetch is not limited).
+
+Read /home/user/rg42/brandprofile/v2/sector_re/brief_deep.md and do exactly what it says.
+Your input is /home/user/rg42/brandprofile/v2/sector_re/din_d_fix_a.jsonl: 7 named developers (Mori Building; Siam Piwat; Hines; The Trump Organization; RAK Properties; London Gate; Ohana Development).
+Write d_fix_a.jsonl (one deep record per developer), dleft_fix_a.jsonl, df1_fix_a.jsonl and dnotes_fix_a.txt in the same folder.
+Note: Mori Building (Japan) and Siam Piwat (Thailand) are on the user's master and were wrongly left out earlier for that reason: they belong on this list if they qualify. Hines (United States) was left out because no page on its prime positioning could be opened (hines.com refuses automated requests and stays off limits): look for other public pages (news wires, business press, Wikipedia and the sources it cites, city or project pages) on its landmark towers and luxury residential projects.
+Today is 1 December 2026.

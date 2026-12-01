@@ -1,0 +1,41 @@
+KEY: z_re_f1 (fact check: which real estate developers hold a Formula 1 deal today)
+WebSearch limit: 15 in total (WebFetch is not limited). Today is 1 December 2026.
+
+Context: a list of luxury real estate developers is being built as Formula 1 sponsorship prospects for a sponsorship sales agency.
+A developer that holds a CURRENT Formula 1 deal (championship, team or Grand Prix partner) is not a prospect, and every other
+developer needs to know which teams and races already have a real estate partner. Researchers reported the items below, several
+only from search summaries. Check each on a page you open, and sweep the partner pages for others.
+
+A. Sweep. Open the official partner or sponsor page of each Formula 1 team of the 2026 season (McLaren, Ferrari, Red Bull Racing,
+   Mercedes, Aston Martin, Alpine, Williams, Racing Bulls, Audi (formerly Sauber), Haas, Cadillac) and formula1.com's partners
+   page, and the partner pages of the Grands Prix you can reach (Abu Dhabi, Bahrain, Saudi Arabia, Qatar, Miami, Las Vegas, Monaco,
+   Silverstone, Singapore, others if quick). List every real estate, property development, residences or destination-developer
+   partner you see, with the page.
+B. Reported items to confirm or correct, each with its status today (current / ended, with the year / not a Formula 1 deal / not confirmed):
+   1. DAMAC Properties: real estate partner of Oracle Red Bull Racing, announced February 2026.
+   2. Aldar Properties: Official Founding Partner of the Abu Dhabi Grand Prix.
+   3. Miral / Yas Island: partner of the Abu Dhabi Grand Prix or of Formula 1.
+   4. Société des Bains de Mer (Monte-Carlo SBM): partner of the Automobile Club de Monaco / Monaco Grand Prix.
+   5. Fontainebleau Development / Fontainebleau Las Vegas: partner of the Las Vegas Grand Prix (2024; 2025 or 2026?).
+   6. OMNIYAT or its BEYOND Developments brand: "partnered with" the 2025 British Grand Prix. What kind of deal, with whom, still running?
+   7. ROSHN Group: founding partner of the Saudi Arabian Grand Prix from 2021; ended?
+   8. Qiddiya: founding partner of the 2025 Saudi Arabian Grand Prix; and whether the 2026 Saudi Arabian Grand Prix took place.
+   9. NEOM: McLaren (Formula E / Extreme E) and F1 Academy ties; any Formula 1 team deal today?
+   10. Stephen Ross (Related Companies founder) as owner or promoter of the Miami Grand Prix: is Related Companies itself a partner?
+   11. Any deal of Sobha Realty, Binghatti (Mercedes-Benz Places, Bugatti Residences), Dar Global (Aston Martin, Lamborghini, Pagani
+       branded projects), Emaar, Azizi, Danube, Ellington, Arada or Modon with a Formula 1 team or race.
+   12. Landsec: a Williams Racing campaign on the Piccadilly Lights screen in October 2025 (advertising, not a partnership?).
+
+Write /home/user/rg42/brandprofile/v2/sector_re/z_re_f1.jsonl, one JSON line per developer found or checked:
+  {"name": "", "country": "", "deal": "what it is, with whom", "status": "current|ended <year>|not a Formula 1 deal|not confirmed", "since": "", "source": "url you opened", "note": ""}
+and /home/user/rg42/brandprofile/v2/sector_re/z_re_f1_notes.txt (pages opened, pages that refused, what you could not check).
+
+Rules: never write a fact from memory; every status needs a page you opened in this session, otherwise "not confirmed".
+ACCESS (overrides everything): public pages only, with your normal declared user agent. A 403, a bot challenge, a login or pay wall,
+a robots refusal, an HTTP 429 or a refusal by this session's permission check is FINAL for that site: do not change the user agent
+to look like a browser, do not add cookies or headers to pass a check, do not use a private data feed or API the page calls, a cache,
+a mirror or a proxy to reach the same content. A failed or rate-limited WebFetch safety check is not a go-ahead to read the site
+with curl. Never fetch a search engine's results page with WebFetch or curl: searching is done with the WebSearch tool only. Never
+send a browser user-agent string with curl, wget or a script. Record refusals in the notes and use another public source.
+Write only your two files. Do not run git. Final report: under 150 words: the current real estate partners by team and race, and
+the corrections to the reported items.
