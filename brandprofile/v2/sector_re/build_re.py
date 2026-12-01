@@ -5,7 +5,7 @@ workbook in the 22-column format with five columns added at the right. Every tab
 priority score deciding inside a tier; a Summary tab comes first. No colour except the header.
 Tabs: Summary, All Developers, one tab per market, Verification Required, Current F1 Partners, Looked At - Left Out."""
 import collections, glob, json, os, re, sys
-HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.dirname(HERE); sys.path.insert(0, H)
+HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.dirname(HERE); sys.path.insert(0, H); sys.path.insert(0, HERE)
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
@@ -17,14 +17,17 @@ COLS = PF.COLS + EXTRA; WIDTH = PF.WIDTH + [18, 16, 60, 55, 34]
 HEAD = PatternFill('solid', fgColor='1F3864'); WRAP = Alignment(wrap_text=True, vertical='top'); TOP = Alignment(vertical='top')
 LONG = PF.LONG | {25, 26, 27}
 MARKET = collections.OrderedDict([
-    ('UAE', ['re01_dubai']), ('Gulf (Abu Dhabi, Qatar, Kuwait, Bahrain, Oman)', ['re02_abudhabi_gulf']), ('Saudi Arabia', ['re03_saudi']),
+    ('UAE', ['re01_dubai']), ('Gulf (Qatar, Kuwait, Bahrain, Oman)', ['re02_abudhabi_gulf']), ('Saudi Arabia', ['re03_saudi']),
     ('Egypt and Africa', ['re04_egypt_africa']), ('India and South Asia', ['re05_india']), ('China, Hong Kong, Taiwan', ['re06_china_hk_taiwan']),
     ('Japan and South Korea', ['re07_japan_korea']), ('South-East Asia', ['re08a_singapore_malaysia', 're08b_thailand_indonesia', 're08c_philippines_vietnam']),
     ('Australia and New Zealand', ['re09_australia_nz']), ('UK and Ireland', ['re10_uk_ireland']),
     ('Europe and Turkey', ['re11a_monaco_france_swiss_italy', 're11b_iberia_greece_cyprus', 're11c_dach_benelux_cee_turkey']),
     ('United States', ['re12_usa_east', 're13_usa_west_central']), ('Canada', ['re14_canada']), ('Latin America and Caribbean', ['re15a_mexico_caribbean', 're15b_brazil_south_america'])])
 KEY2M = {k: m for m, ks in MARKET.items() for k in ks}
-ABU = re.compile(r'(?i)abu dhabi')
+import prep_deep
+KEY2M.update({k: v[0] for k, v in prep_deep.T.items()})          # round 2 (deep) task -> market
+UAE = re.compile(r'(?i)^(uae|united arab emirates)$')
+def ckeys(n): return {norm(a) for a in aliases(B.clean(n)) if len(norm(a)) >= 3} or {B.clean(n).lower()}
 def jl(p):
     out = []
     for i, l in enumerate(open(p, encoding='utf-8', errors='replace')):
@@ -99,27 +102,48 @@ def main(path):
     for l in glob.glob(os.path.join(HERE, 'in_re*.jsonl')):
         for s in jl(l):
             if isinstance(s.get('have_public'), dict): pubidx[norm(B.clean(s['have_public'].get('Company Name') or s['name']))] = B.clean(s['have_public'].get('_sheet')).split(',')[0]
-    recs = {}; f1 = []; left = []; nfile = collections.Counter()
-    for p in sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))):
-        key = os.path.basename(p)[:-6]
+    recs = {}; alias = {}; f1 = {}; left = {}; later = {}; nfile = collections.Counter(); out_deep = set()
+    files = sorted(glob.glob(os.path.join(HERE, 're*.jsonl'))) + sorted(glob.glob(os.path.join(HERE, 'd_*.jsonl')))      # first pass, then the deep round: a deep record replaces a first-pass one
+    for p in files:
+        key = os.path.basename(p)[:-6]; deep = key.startswith('d_')
         for d in jl(p):
-            prep(d, key); nfile[key] += 1
+            prep(d, key); nfile['deep' if deep else 'first pass'] += 1; d['_deep'] = deep
             d['_pub'] = next((pubidx[k] for a in aliases(B.clean(d['name'])) for k in (norm(a),) if k in pubidx), '')
-            d['A'] = S.assess(d); k = norm(B.clean(d['name'])) or B.clean(d['name']).lower()
-            if k not in recs or d['A']['total'] > recs[k]['A']['total']: recs[k] = d          # a company two market groups both wrote up: the fuller record stays
-    for p in sorted(glob.glob(os.path.join(HERE, 'f1_re*.jsonl'))):
-        for d in jl(p): f1.append([B.clean(d['name']), B.clean(d.get('country')), B.clean(d.get('deal')), B.clean(d.get('since')), B.clean(d.get('source')), KEY2M.get(os.path.basename(p)[3:-6], '')])
-    for p in sorted(glob.glob(os.path.join(HERE, 'left_re*.jsonl'))):
-        for d in jl(p): left.append([B.clean(d['name']), B.clean(d.get('country')), B.clean(d.get('reason')), B.clean(d.get('source')), KEY2M.get(os.path.basename(p)[5:-6], '')])
+            d['A'] = S.assess(d); ks = ckeys(d['name']); k0 = next((alias[k] for k in ks if k in alias), None) or sorted(ks)[0]
+            cur = recs.get(k0)
+            if cur is None or (deep and not cur['_deep']) or (deep == cur['_deep'] and d['A']['total'] > cur['A']['total']): recs[k0] = d
+            for k in ks: alias[k] = k0
+    def known(n): return any(k in alias for k in ckeys(n))
+    for pat, cut in (('f1_re*.jsonl', 3), ('df1_*.jsonl', 4)):
+        for p in sorted(glob.glob(os.path.join(HERE, pat))):
+            key = os.path.basename(p)[cut:-6]; key = key if key in KEY2M else 'd_' + key
+            for d in jl(p):
+                f1[sorted(ckeys(d['name']))[0]] = [B.clean(d['name']), B.clean(d.get('country')), B.clean(d.get('deal')), B.clean(d.get('since')), B.clean(d.get('source')), KEY2M.get(key, '')]
+                if pat.startswith('df1'): out_deep |= ckeys(d['name'])
+    for pat, cut in (('left_re*.jsonl', 5), ('dleft_*.jsonl', 6)):
+        for p in sorted(glob.glob(os.path.join(HERE, pat))):
+            key = os.path.basename(p)[cut:-6]; key = key if key in KEY2M else 'd_' + key
+            for d in jl(p):
+                rs = B.clean(d.get('reason')); row = [B.clean(d['name']), B.clean(d.get('country')), rs, B.clean(d.get('source')), KEY2M.get(key, '')]
+                k = sorted(ckeys(d['name']))[0]
+                if pat.startswith('dleft'): out_deep |= ckeys(d['name']); left[k] = row; later.pop(k, None)
+                elif re.search(r'(?i)not researched|lower priority|later look|not confirmed', rs): later.setdefault(k, row)
+                else: left.setdefault(k, row)
+    for k0 in [k for k, d in recs.items() if not d['_deep'] and ckeys(d['name']) & out_deep]: del recs[k0]      # the deep round took it off (left out, or a current F1 deal)
+    alive = set().union(*[ckeys(d['name']) for d in recs.values()]) if recs else set()
+    left = [r for k, r in left.items() if not (ckeys(r[0]) & alive)]; later = [r for k, r in later.items() if not (ckeys(r[0]) & alive) and not (ckeys(r[0]) & out_deep)]
+    f1 = list(f1.values())
     ranked = []; verify = []
     for d in recs.values():
         st, on = onsheets(d)
         if st == 'f1':
-            f1.append([B.clean(d['name']), B.clean(d.get('hq_country')), on, '', '', KEY2M.get(d['_cluster'], '')]); continue
+            if not any(ckeys(d['name']) & ckeys(x[0]) for x in f1): f1.append([B.clean(d['name']), B.clean(d.get('hq_country')), on, '', '', KEY2M.get(d['_cluster'], '')])
+            continue
         lux = any(isinstance(e, dict) and B.clean(e.get('evidence')) and B.clean(e.get('source')).startswith('http') for e in d['re_luxury'])
         strain = bool(B.clean(d.get('distress'))) and B.clean(d.get('profitability')).lower().startswith('loss')
         row = cells(d, on); mk = KEY2M.get(d['_cluster'], 'Other')
-        if mk == 'Gulf (Abu Dhabi, Qatar, Kuwait, Bahrain, Oman)' and ABU.search(B.clean(d.get('hq_city'))): mk = 'UAE'
+        if not d['_deep']: row[20] = 'First-pass research: its figures and news page have not been read in depth yet. ' + str(row[20])
+        if UAE.match(B.clean(d.get('hq_country'))): mk = 'UAE'
         (ranked if d['A']['route'] != 'none' and lux and not strain else verify).append((mk, d, row))
     order = lambda t: (t[1]['A']['tier'] or 9, -t[1]['A']['total'], B.clean(t[1]['name']).lower())
     ranked.sort(key=order); verify.sort(key=order)
@@ -138,7 +162,7 @@ def main(path):
     S1.append(line('All Developers', allrows))
     for m, rows in bym.items():
         if rows: S1.append(line(m, rows))
-    S1 += [[], line('Verification Required (not counted above)', [r for mk, d, r in verify]), ['Current F1 Partners (not prospects)', len(f1)], ['Looked At - Left Out', len(left)], [],
+    S1 += [[], line('Verification Required (not counted above)', [r for mk, d, r in verify]), ['Current F1 Partners (not prospects)', len(f1)], ['Looked At - Left Out', len(left)], ['Named - Not Yet Researched', len(later)], [],
            ['How to read it'],
            ['Every tab is sorted Tier 1 to Tier 5, then the rows with no tier; inside a tier the priority score (0 to 100) decides. The tiers and the score use the same rules as your other lists: financial capacity 35, Formula 1 fit 30, buying intent 25, accessibility 10.'],
            ['A developer is on the ranked tabs only when a page shows its luxury or prime positioning AND a financial route is met on a page. Everything else researched is on Verification Required with the reason.'],
@@ -158,13 +182,15 @@ def main(path):
     sheet(wb, 'Verification Required', [r for mk, d, r in verify])
     sheet(wb, 'Current F1 Partners', sorted(f1), cols=['Developer', 'Country', 'Formula 1 Deal', 'Since', 'Source', 'Market'], widths=[34, 22, 70, 12, 70, 28], wrap={3, 5})
     sheet(wb, 'Looked At - Left Out', sorted(left, key=lambda r: (r[4], r[0].lower())), cols=['Developer', 'Country', 'Why It Is Not on the List', 'Source', 'Market'], widths=[36, 22, 70, 70, 28], wrap={3, 4})
+    sheet(wb, 'Named - Not Yet Researched', sorted(later, key=lambda r: (r[4], r[0].lower())), cols=['Developer', 'Country', 'Status', 'Source', 'Market'], widths=[36, 22, 70, 70, 28], wrap={3, 4})
     wb.save(path)
     pr = collections.Counter(d['A']['priority'] for mk, d, r in ranked)
     print(path, '| records read', sum(nfile.values()), dict(nfile))
+    print('deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
     print('ranked', len(ranked), dict(zip(tiers, tsplit(allrows))), '| priority', dict(pr), '| verification', len(verify), '| F1 partners', len(f1), '| left out', len(left))
     print('public', sum(1 for r in allrows if r[23] == 'Public (listed)'), '| private or state', sum(1 for r in allrows if r[23] != 'Public (listed)'), '| not on any sheet', sum(1 for r in allrows if str(r[26]).startswith('No')),
           '| by market', {m: len(v) for m, v in bym.items() if v})
-    json.dump([{'name': B.clean(d['name']), 'market': mk, 'tier': d['A']['tier'], 'score': d['A']['total'], 'priority': d['A']['priority'], 'route': d['A']['route'], 'key': d['_cluster']} for mk, d, r in ranked],
+    json.dump([{'name': B.clean(d['name']), 'market': mk, 'tier': d['A']['tier'], 'score': d['A']['total'], 'priority': d['A']['priority'], 'route': d['A']['route'], 'key': d['_cluster'], 'deep': d['_deep'], 'conf': B.clean(d.get('conf'))} for mk, d, r in ranked],
               open(os.path.join(HERE, 'ranked_last.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 if __name__ == '__main__':
     main(sys.argv[1])

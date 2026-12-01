@@ -97,3 +97,28 @@ Rules for the usual fields:
    at a time, so nothing is lost if you are stopped. At the end check that every line of your files parses as JSON and that no
    company is in MAIN twice.
 6. Final report: under 120 words: counts (MAIN, LEFT, F1), the strongest five names, and the main gaps.
+
+## Depth (added 1 Dec 2026, 13:00 UTC, after the first two hand-backs came in after three minutes with 9 and 14 records; it overrides the rest)
+The user asked for VERY DEEP research. There is no time limit and no token limit on this task. A hand-back after a few minutes with
+Wikipedia infobox figures, empty `signals` and unresearched seeds is not acceptable and will be sent back to you.
+Do not hand back until ALL of these are true:
+1. Every seed has been looked at on a page (its own site or another reliable page) and is in MAIN, F1 or LEFT with a real reason.
+   "lower priority than those chosen (not researched)" is allowed only for names that are clearly not luxury or clearly small.
+2. MAIN has at least 16 full records, unless your market group truly has fewer qualifying developers (then say so name by name in NOTES).
+3. For EVERY company in MAIN you have opened, in this session:
+   a. its own site: the about page and the projects or portfolio page (flagship projects, luxury positioning, brand partners);
+   b. the source of its latest financial figure: the results release, annual report, investor page, registry filing or a named
+      business publication. A Wikipedia infobox is a last resort: open the source it cites instead. A figure older than FY2024 must
+      be refreshed or flagged in `outstanding`;
+   c. its news, press or media page (or, failing that, recent coverage found with a search): dated `signals` since December 2024,
+      new markets, launches, brand partnerships, leadership and marketing appointments; then `"signals_checked": "yes"`;
+   d. a look for sponsorships: its own partnership or sponsorship news, or one search "<company> sponsor OR sponsorship OR partner";
+   e. its leadership or management page for the job titles in `access.roles`.
+4. Important private developers with no published accounts are NOT dropped: qualify them on Route C (two independent, sourced
+   indicators of scale: portfolio value or size, completed and pipeline units or square metres, staff, a published ranking, named
+   landmark assets, a sourced sales total) or on a named publication's estimate (kind "estimated"). Only when nothing at all can
+   be sourced does such a company go to LEFT, with what you tried.
+5. Use your WebSearch allowance: it is there for the private companies' figures, owners and sponsorships.
+6. If a page fails (404, empty, refused), try another public source for the same fact (another page of the site if the site itself
+   did not refuse, a news wire, a regulator, a registry, a business publication). A refusal stays final for that site.
+Keep appending to MAIN as you go. Rewrite LEFT at the end so no company is in both files.
