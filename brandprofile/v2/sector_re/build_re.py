@@ -27,6 +27,14 @@ KEY2M = {k: m for m, ks in MARKET.items() for k in ks}
 import prep_deep
 KEY2M.update({k: v[0] for k, v in prep_deep.T.items()})          # round 2 (deep) task -> market
 UAE = re.compile(r'(?i)^(uae|united arab emirates)$')
+NOTHING = re.compile(r'(?i)^\s*(none|no\b|n/a|nil|nothing|not found|not confirmed|unknown|not applicable|not assessed|-+)\s*([,;:.(].*|found.*|confirmed.*|identified.*|on (the )?pages.*|known.*|recorded.*)?$')
+def relabel(v, lst):
+    """wording for a developer: sales and portfolio value are what the pages state, and a listed company's valuation is its market value"""
+    if not isinstance(v, str): return v
+    v = v.replace('Acquisition or transaction value', 'Property sales or transaction value').replace('acquisition or transaction value', 'property sales or transaction value')
+    v = v.replace('Assets under management', 'Assets owned or under management').replace('assets under management', 'assets owned or under management')
+    if lst: v = v.replace('Valuation:', 'Market value:').replace('Reported valuation', 'Market value').replace('valuation of USD', 'market value of USD')
+    return v
 def ckeys(n): return {norm(a) for a in aliases(B.clean(n)) if len(norm(a)) >= 3} or {B.clean(n).lower()}
 def jl(p):
     out = []
@@ -48,12 +56,25 @@ def onsheets(d):
     if st == 'dup': out.append('Delivered to you in the new-brands research (27 to 30 Nov)' if src.startswith('delivered') else 'On your master (' + src.replace('master: ', '')[:50] + ')')
     if d.get('_pub'): out.append('On the public-company workbook (' + d['_pub'] + ')')
     return st, '; '.join(out) or 'No (not on your master, the public workbooks or an earlier delivery)'
+REVIEW = json.load(open(os.path.join(HERE, 'review.json'), encoding='utf-8')); UNREVIEWED = []
+NEG = re.compile(r'(?i)^\s*(state-owned|none|no\b|not\b|nothing|n/a)[^;]*$|\bno (sanction|default|distress|compliance|current|case|issue)[^;]*|none found[^;]*|not found[^;]*')
+def reviewed(d, field):
+    """the distress or compliance text as I read it: review.json decides; a note that only says nothing was found is dropped; anything else is kept and listed for review"""
+    nm = B.clean(d['name']); v = B.clean(d.get(field))
+    if nm in REVIEW[field]: return REVIEW[field][nm]
+    v2 = '; '.join(x.strip() for x in v.split(';') if x.strip() and not NEG.search(x.strip()))
+    if v2: UNREVIEWED.append((field, nm, v2[:160]))
+    return v2
 def prep(d, key):
     d['sector'] = 'Real Estate'; d['_batch'] = 're'; d['_cluster'] = key; d['_via'] = 'Independent web research'
     for k in ('fin', 'signals', 'sponsorships', 'alt_indicators', 'sources', 're_luxury'):
         if not isinstance(d.get(k), list): d[k] = []
     if not isinstance(d.get('fit'), dict): d['fit'] = {}
     if not isinstance(d.get('access'), dict): d['access'] = {}
+    for k in ('distress', 'parent_backing', 'pe_swf_owner', 'exception_note', 'customer_overlap', 'branded_partners', 'motorsport_links', 'expansion_markets'):
+        if NOTHING.match(B.clean(d.get(k))): d[k] = ''                 # "none found on the pages read" is not a strain, a backer or a partner
+    d['distress'] = reviewed(d, 'distress'); d['compliance'] = reviewed(d, 'compliance')
+    if B.clean(d.get('profitability')).lower() not in ('profitable', 'loss-making'): d['profitability'] = 'profitable' if B.clean(d.get('profitability')).lower().startswith('profit') else 'loss-making' if B.clean(d.get('profitability')).lower().startswith('loss') else 'unknown'
     L = d.get('listing') if isinstance(d.get('listing'), dict) else {}; d['listing'] = L
     if listed(d):
         t = B.clean(L.get('ticker')); x = B.clean(L.get('exchange'))
@@ -70,7 +91,9 @@ def cells(d, onsheet):
     c[I['F1 Investment Category']] = a['tier_txt']
     conflict = B.clean(d.get('category_conflict')) or 'not assessed'
     c[I['F1 Sponsorship Verification Source']] = f'Not on the 2025-26 F1 partner roster (checked {TODAY}). Category check: {conflict}'
-    c[I['Verification Notes']] = str(c[I['Verification Notes']]).replace('Reported valuation', 'Market value' if listed(d) else 'Reported valuation').replace('valuation of USD 1B or more', 'market value of USD 1B or more' if listed(d) else 'valuation of USD 1B or more')
+    M = a['M']; per = sorted({v[1] for k, v in M.items() if v[1] and not (k == 'valuation' and listed(d))}, key=lambda q: (S.year(q) or 0, str(q)))
+    if per: c[I['Latest Financial Reporting Period']] = per[-1]
+    c = [relabel(v, listed(d)) for v in c]
     seg = B.clean(d.get('re_segment')).lower(); seg = 'Residential' if seg.startswith('res') else 'Commercial' if seg.startswith('com') else 'Mixed-use' if seg.startswith('mix') else 'Not recorded'
     own = B.clean(d.get('ownership_type')).lower(); st = B.clean(L.get('status')).lower()
     pp = 'Public (listed)' if listed(d) else 'State-owned' if 'state' in own or 'sovereign' in own or st.startswith('state') else 'Private: subsidiary of a listed group' if 'subsidiary of listed' in own or 'subsidiary of listed' in st else 'Private'
@@ -134,6 +157,8 @@ def main(path):
     left = [r for k, r in left.items() if not (ckeys(r[0]) & alive)]; later = [r for k, r in later.items() if not (ckeys(r[0]) & alive) and not (ckeys(r[0]) & out_deep)]
     f1 = list(f1.values())
     ranked = []; verify = []
+    for k0 in [k for k, d in recs.items() if B.clean(d['name']) in REVIEW['unit_of']]:
+        d = recs.pop(k0); left.append([B.clean(d['name']), B.clean(d.get('hq_country')), 'A unit of ' + REVIEW['unit_of'][B.clean(d['name'])] + ', which is on the list under the same brand', '', KEY2M.get(d['_cluster'], '')])
     for d in recs.values():
         st, on = onsheets(d)
         if st == 'f1':
@@ -187,6 +212,7 @@ def main(path):
     pr = collections.Counter(d['A']['priority'] for mk, d, r in ranked)
     print(path, '| records read', sum(nfile.values()), dict(nfile))
     print('deep records among the ranked:', sum(1 for mk, d, r in ranked if d['_deep']), '| first pass only:', sum(1 for mk, d, r in ranked if not d['_deep']), '| not yet researched', len(later))
+    for u in UNREVIEWED: print('  UNREVIEWED', u)
     print('ranked', len(ranked), dict(zip(tiers, tsplit(allrows))), '| priority', dict(pr), '| verification', len(verify), '| F1 partners', len(f1), '| left out', len(left))
     print('public', sum(1 for r in allrows if r[23] == 'Public (listed)'), '| private or state', sum(1 for r in allrows if r[23] != 'Public (listed)'), '| not on any sheet', sum(1 for r in allrows if str(r[26]).startswith('No')),
           '| by market', {m: len(v) for m, v in bym.items() if v})
