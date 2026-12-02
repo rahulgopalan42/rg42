@@ -110,7 +110,7 @@
 >
 > The detail that got the attention was the payment. According to the team, the whole partnership is paid in USDC, the dollar stablecoin, and it was the first time a Formula 1 team had publicly announced a partnership paid fully in a stablecoin. So, the deal itself became a demonstration of the product.
 >
-> Beyond that, it's mostly brand. Coinbase is on the halo, the rear wing and the drivers' race suits, and the two said they'd explore fan engagement onchain.
+> Beyond that, it's mostly brand. Coinbase's branding went onto the halo, the rear wing and the drivers' race suits, and the two said they'd explore fan engagement onchain.
 >
 > They haven't published a commercial return. It's relevant for you because Coinbase also offers borrowing against bitcoin, which is something your own blog compares you against."
 
@@ -208,7 +208,7 @@
 >
 > Aston Martin has Coinbase as its Official Crypto Partner and CoinPayments as a Global Partner. Williams has Kraken as its Official Crypto and Web3 Partner, renewed in January. Red Bull has Gate as its exclusive crypto exchange partner, Haas has Zoomex, and Ferrari has BingX, which joined this year.
 >
-> McLaren has OKX as a primary partner and added Hedera, a blockchain network, this year. OKX's CMO said early last year that their agreement runs to the end of 2026 and that he wanted to extend it. I haven't seen an extension announced, but OKX is still on the team's partner page, so I wouldn't read anything into that.
+> McLaren has OKX as a primary partner and added Hedera, a blockchain network, this year. It was reported early last year that their agreement runs to the end of 2026 and that OKX's CMO wanted to extend it. I haven't seen an extension announced, but OKX is still on the team's partner page, so I wouldn't read anything into that.
 >
 > Then there are four teams where we haven't identified a crypto exchange or digital asset partner on the team's own page: Mercedes, Alpine, Racing Bulls and Cadillac. That doesn't mean the category is available. Alpine has eToro as its exclusive trading and investment partner. Racing Bulls has Visa and Cash App in its team name, and financial services rights at that level can be broad. And Mercedes suspended its FTX partnership in 2022 and, as far as I can see, hasn't had a crypto partner since.
 >
@@ -240,7 +240,7 @@
 >
 > I can't speak for any team, but I'd expect the questions to be about regulation, financial strength and how client assets are handled. And that's where I think you're better prepared than most. You've got an S&P rating on the senior notes of your bond, Proof of Reserves by an independent accounting firm going back around five years, the monthly Open Book Report and SOC 2 certification. Those are documents a team's legal and finance people can read.
 >
-> What I'd avoid is overclaiming. As your own site makes clear, the rating applies to the senior notes of the bond, not to the company or to bitcoin, and a team will read the detail. So, we'd present exactly what's published and nothing more."
+> What I'd avoid is overclaiming. As your own site makes clear, the rating applies to the senior notes of the bond, not to every Ledn product or to bitcoin itself, and a team will read the detail. So, we'd present exactly what's published and nothing more."
 
 ### "We were one of the few lenders still standing after 2022. Does that help?"
 
@@ -298,19 +298,17 @@
 
 ### "Where can we actually advertise? What about regulation?"
 
-> "I should say upfront that I'm not a lawyer, and this is something your legal team and local counsel would need to lead on before anything is agreed. What I can do is tell you what we've seen on the regulators' own pages and what has happened at races.
+> "I should say upfront that I'm not a lawyer, and this is something your legal team and local counsel would need to lead on before anything is agreed. What I can do is share what we've seen on the regulators' own pages and what has happened at races.
 >
 > The basic principle is that the rules follow the audience, not the team. A logo on a car is seen in every country the race is shown in, so it isn't enough to be permitted to advertise where the team is based.
 >
-> In the UK, the regulator says its financial promotions regime has applied since October 2023 to all firms marketing cryptoassets to UK consumers, including firms based overseas, and a promotion has to go through one of four permitted routes. It has also published final rules for a full regime, which includes lending and borrowing, applying from October 2027. Whether an advert for a bitcoin-backed loan falls within all of that is a legal question, not one for me.
+> In the UK, the regulator says its financial promotions regime applies to all firms marketing cryptoassets to UK consumers, including firms based overseas. It has also published rules for a full regime from October 2027, which includes lending and borrowing. Whether an advert for a bitcoin-backed loan falls within that is a legal question, not one for me.
 >
-> In the EU, the transition period under MiCA ended on 1 July this year, so providers need to be authorised to offer crypto-asset services to clients there. Spain used to have its own rules on crypto advertising, but the Spanish regulator repealed them at the end of 2024 once MiCA applied. And the EU is still assessing whether crypto lending and borrowing should be regulated at EU level, so I'd expect the position on your core product to differ from country to country. You have a Spanish entity, so you'll know far better than I do what you can promote there.
+> In the EU, the transition period under MiCA ended on 1 July this year, so providers need to be authorised to offer crypto-asset services to clients there. Spain used to have its own rules on crypto advertising, but the Spanish regulator repealed them at the end of 2024 once MiCA applied. And the EU is still assessing whether crypto lending and borrowing should be regulated at EU level. You have a Spanish entity, so you'll know far better than I do what you can promote there.
 >
-> In Singapore, the central bank's guidelines say crypto service providers shouldn't promote to the general public. At the 2022 race, teams could show their crypto sponsors on the cars and uniforms, but there was no advertising around the track.
+> There are also precedents at the races themselves. In Singapore, the central bank's guidelines say crypto service providers shouldn't promote to the general public, and at the 2022 race, teams could show their crypto sponsors on the cars and uniforms but not around the track. At the French Grand Prix that year, several teams removed or covered their crypto logos, and one said its partners weren't registered with the French regulator.
 >
-> There's also a precedent for branding coming off. At the French Grand Prix in 2022, several teams removed or covered their crypto logos, and one team said its partners weren't registered with the French regulator. There's no French race on the calendar now, but it shows what can happen.
->
-> In the US, your own site says loans are only available in certain jurisdictions, and the federal rule on advertising consumer credit says that if an advert states specific terms, they have to be terms that are actually available. So, any activity around Miami, Austin or Las Vegas would need to be planned around where you can lend. And in the Gulf, Dubai's regulator has its own marketing regulations for virtual assets, and the race is in Abu Dhabi, which that regulator doesn't cover, so that needs local advice.
+> In the US, your own site says loans are only available in certain jurisdictions. So, any activity around Miami, Austin or Las Vegas would need to be planned around where you can lend. And the races in the Gulf would need local advice.
 >
 > The good news is that teams are used to this. Aston Martin's marketing chief said back in 2022 that altering sponsor branding to suit different locations is par for the course in the sport, as it has been with alcohol and tobacco.
 >
@@ -420,7 +418,7 @@
 >
 > The fourth is category conflict. Designations like Official Digital Asset Partner are broad, and a conflict we hadn't seen could stop a deal late in the process.
 >
-> And then, more broadly, I think we need to establish whether Formula 1 is genuinely the most effective platform for the objective. If the sole objective is the lowest possible cost per funded loan among people who already hold bitcoin, your existing channels, search, content and the bitcoin conferences, are probably more efficient.
+> And then, more broadly, I think we need to establish whether Formula 1 is genuinely the most effective platform for the objective. If the sole objective is the lowest possible cost per funded loan among people who already hold bitcoin, your existing channels, search, content and the bitcoin conferences, are probably more efficient. And we work across enough sports to tell you if a different platform would be a better fit.
 >
 > But if you're looking to build trust with a wider group of holders, give your Private Wealth team something distinctive to offer and be seen alongside established financial brands, that's where Formula 1 becomes quite interesting."
 
