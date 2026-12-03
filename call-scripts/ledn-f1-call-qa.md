@@ -183,13 +183,27 @@ The other executives on the team page: Mauricio Di Bartolomeo, Founder & Chief S
 >
 > No results are published. The lesson is the size of it. A consumer finance brand bought rights for the one market where it does business, not for the world."
 
-**Airwallex at McLaren**
+**Hedera at McLaren (our work)**
 
-> "Airwallex is a payments company for businesses, and a McLaren partner. It is a different kind of company from you. But it is one of the very few with a business number in public.
+> "Hedera is one I can speak about more directly, because we helped broker it and we still advise on it. Hedera is a blockchain network. In January it became an Official Partner of the McLaren Formula 1 Team and of McLaren's IndyCar team, on a multi-year deal.
 >
-> Airwallex says its revenue grew 50% year on year in its Europe and Americas regions during its McLaren partnership, and 57% in the UK from new customers.
+> It is built around a use, not a logo. The first project is a series of digital collectibles that fans claim for free on Grand Prix weekends, running on Hedera's network. In March, McLaren also joined the Hedera Council, the group that governs the network.
 >
-> One caveat: the sponsorship alone didn't drive that. But it shows the kind of result a company tracks."
+> It matters for categories too. McLaren already had OKX as a primary partner, and Hedera sits next to it under a different title.
+>
+> No results are published, and it is the first season."
+
+**Airwallex at McLaren (our work)**
+
+> "Airwallex is a partnership we brokered. It is a payments and finance platform for businesses, so a different kind of company from you. But it is one of the very few with a business number in public.
+>
+> It joined McLaren in February 2024, its first global sports partnership. McLaren uses Airwallex for international payments and treasury, and Airwallex says that saves the team about half a day a month.
+>
+> Airwallex says its revenue grew 50% year on year in its Europe and Americas regions during its McLaren partnership, and 57% in the UK from new customers. One caveat: the sponsorship alone didn't drive that. But it shows the kind of result a company tracks.
+>
+> In October the two extended. From next year Airwallex is the team's Official AI Finance Partner, with a logo added to the team kit."
+
+[Rahul: our role in these two deals. Hedera: SPORTFIVE's own release of 23 January 2026 says it "helped broker" the deal between McLaren and Hedera and will "continue to advise on partnership strategy and execution". McLaren's release is dated 22 January 2026 and names Hedera an Official Partner of the McLaren Formula 1 Team and the Arrow McLaren IndyCar Team; Hedera's own post calls it multi-year. McLaren joined the Hedera Council in March 2026. Airwallex: I found nothing public that names SPORTFIVE, so "we brokered" rests on your earlier scripts. Airwallex joined McLaren in February 2024; the extension to Official AI Finance Partner from January 2027, with a sleeve logo, was announced in October 2026; the "half a day a month" figure is Airwallex's own, from December 2024. Both scripts use only what is public. Add anything from the inside that you are free to share, and nothing that is confidential to either client.]
 
 **What that adds up to**
 
@@ -565,6 +579,9 @@ Three things I kept out of the spoken text:
 - Digiday, on OKX and McLaren (30 May 2024): https://digiday.com/marketing/why-crypto-exchange-okx-is-choosing-an-f1-sponsorship-over-a-traditional-media-mix
 - McLaren, Hedera (22 January 2026): https://www.mclaren.com/racing/partners/hedera/mclaren-racing-and-hedera-partner-to-expand-digital-fan-engagement/
 - McLaren, Airwallex partner page: https://www.mclaren.com/racing/partners/airwallex/
+- Airwallex, extension as Official AI Finance Partner from 2027: https://www.airwallex.com/global/newsroom/mclaren-mastercard-formula-1-team-designate-airwallex-as-official-ai-finance-partner-from-2027-in-multi-year-partnership-extension
+- SPORTFIVE, on its role in the McLaren and Hedera deal (23 January 2026): https://sportfive.com/press-media/mclaren-racing-hedera-partner-digital-engagement
+- Hedera, McLaren Racing joins the Hedera Council: https://hedera.com/blog/mclaren-racing-joins-hedera-council-to-accelerate-digital-innovation/
 - Red Bull, Gate (10 February 2025): https://www.redbullracing.com/int-en/partners/gate
 - Haas, Zoomex partner page: https://www.haasf1team.com/partners/zoomex
 - BlackBook Motorsport, Haas and Zoomex (14 March 2025): https://www.blackbookmotorsport.com/news/haas-f1-zoomex-crypto-partner-march-2025/

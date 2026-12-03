@@ -20,6 +20,8 @@
 >
 > A good example is CFI. They initially approached us with an interest in Williams, but once we understood their objectives a little better, we felt Lewis Hamilton was actually a more relevant opportunity, and we ended up brokering that partnership.
 >
+> And closer to your world, we brokered Airwallex's partnership with McLaren, and at the start of this year we helped broker Hedera's partnership with McLaren as well. So, fintech and digital assets are areas we've worked in quite recently.
+>
 > I think what's also worth saying upfront is that a full team partnership isn't necessarily the only way to get your foot in the door. There are opportunities around hospitality, content, individual drivers and more focused commercial arrangements that could potentially make more sense, depending on where Ledn is as a business today.
 >
 > So, rather than coming into this conversation with a particular team or proposition in mind, we'd really like to understand a little more about the business, your priorities and whether there's a role for Formula 1 in supporting those."
@@ -92,7 +94,7 @@
 
 ### "How are other crypto and fintech brands using Formula 1?"
 
-> "There are some quite relevant examples, and what's useful is that they've come in at very different levels. I'll be clear about where results have been published and where they haven't."
+> "There are some quite relevant examples, and what's useful is that they've come in at very different levels. Two of them, Hedera and Airwallex, are partnerships we worked on ourselves. I'll be clear about where results have been published and where they haven't."
 
 **Nexo at Audi**
 
@@ -132,6 +134,16 @@
 >
 > Those are reach numbers, not clients or revenue, and it's a partnership at a scale I wouldn't suggest for Ledn. But it shows what an exchange is buying, which is awareness and positive association."
 
+**Hedera at McLaren**
+
+> "Hedera is one I can speak about a little more directly, because we helped broker it and we continue to advise on it. Hedera is a blockchain network, and in January it became an Official Partner of the McLaren Formula 1 Team and of McLaren's IndyCar team, on a multi-year agreement.
+>
+> What's interesting is that it's built around a specific use rather than around the logo. The first project is a series of digital collectibles that fans can claim for free during Grand Prix weekends, running on Hedera's network. And in March, McLaren went a step further and joined the Hedera Council, the group of organizations that governs the network.
+>
+> It's also relevant from a category perspective. McLaren already had OKX as a primary partner, and Hedera sits alongside it under a different designation.
+>
+> No commercial results have been published, and it's the first season, so I wouldn't want to overstate it. But it's a recent example of a digital asset brand coming into a team with a clearly defined role."
+
 **Crypto.com with Formula 1**
 
 > "Crypto.com is with the sport itself rather than a team. They've been a partner of Formula 1 since 2021, they're the title partner of the Miami Grand Prix, and in December 2024 the partnership was extended through to 2030.
@@ -152,11 +164,13 @@
 
 **Airwallex at McLaren**
 
-> "And then Airwallex, which is a payments platform for businesses and a McLaren partner. It's a different kind of fintech from yours, but it's one of the very few with a published business number.
+> "And then Airwallex, which is a partnership we brokered. They're a payments and financial platform for businesses, so it's a different kind of fintech from yours, but it's one of the very few with a published business number.
 >
-> During its relationship with McLaren, Airwallex reported 50% year-on-year revenue growth across Europe and the Americas, and 57% growth in the UK driven by new customers.
+> They joined McLaren in February 2024, and it was their first global sports partnership. There's a real role behind it. McLaren uses Airwallex for its international payments and treasury, and Airwallex has said that saves the team around half a day a month in processing time.
 >
-> I'm not suggesting that growth was directly attributable to the partnership. But those are the types of business outcomes a company can track alongside its investment in the sport."
+> During the relationship, Airwallex reported 50% year-on-year revenue growth across Europe and the Americas, and 57% growth in the UK driven by new customers. I'm not suggesting that growth was directly attributable to the partnership. But those are the types of business outcomes a company can track alongside its investment in the sport.
+>
+> And in October, the two extended. From next year, Airwallex becomes the team's Official AI Finance Partner, with additional branding on the team kit. So, it started at partner level and has grown from there."
 
 **What that adds up to**
 
@@ -208,7 +222,9 @@
 >
 > Aston Martin has Coinbase as its Official Crypto Partner and CoinPayments as a Global Partner. Williams has Kraken as its Official Crypto and Web3 Partner, renewed in January. Red Bull has Gate as its exclusive crypto exchange partner, Haas has Zoomex, and Ferrari has BingX, which joined this year.
 >
-> McLaren has OKX as a primary partner and added Hedera, a blockchain network, this year. It was reported early last year that their agreement runs to the end of 2026 and that OKX's CMO wanted to extend it. I haven't seen an extension announced, but OKX is still on the team's partner page, so I wouldn't read anything into that.
+> McLaren has OKX as a primary partner and added Hedera, a blockchain network, this year, which is the partnership we helped broker. It was reported early last year that the OKX agreement runs to the end of 2026 and that OKX's CMO wanted to extend it. I haven't seen an extension announced, but OKX is still on the team's partner page, so I wouldn't read anything into that.
+>
+> What McLaren does show is how much the category definition matters, because an exchange and a blockchain network sit at the same team under different designations. That doesn't mean there's room for a lender there, and we'd check it the same way as any other team.
 >
 > Then there are four teams where we haven't identified a crypto exchange or digital asset partner on the team's own page: Mercedes, Alpine, Racing Bulls and Cadillac. That doesn't mean the category is available. Alpine has eToro as its exclusive trading and investment partner. Racing Bulls has Visa and Cash App in its team name, and financial services rights at that level can be broad. And Mercedes suspended its FTX partnership in 2022 and, as far as I can see, hasn't had a crypto partner since.
 >
@@ -238,7 +254,7 @@
 >
 > At the same time, the category has clearly come back. Coinbase, Gate and Zoomex all signed last year, Nexo and BingX this year, Kraken has renewed, and Formula 1 extended with Crypto.com to 2030. So, teams are working with the category again, but I'd expect them to be more careful about who they take on.
 >
-> I can't speak for any team, but I'd expect the questions to be about regulation, financial strength and how client assets are handled. And that's where I think you're better prepared than most. You've got an S&P rating on the senior notes of your bond, Proof of Reserves by an independent accounting firm going back around five years, the monthly Open Book Report and SOC 2 certification. Those are documents a team's legal and finance people can read.
+> We helped broker Hedera's partnership with McLaren at the start of this year, so it's a process we've been through recently with a digital asset brand. I can't speak for any team, but I'd expect the questions to be about regulation, financial strength and how client assets are handled. And that's where I think you're better prepared than most. You've got an S&P rating on the senior notes of your bond, Proof of Reserves by an independent accounting firm going back around five years, the monthly Open Book Report and SOC 2 certification. Those are documents a team's legal and finance people can read.
 >
 > What I'd avoid is overclaiming. As your own site makes clear, the rating applies to the senior notes of the bond, not to every Ledn product or to bitcoin itself, and a team will read the detail. So, we'd present exactly what's published and nothing more."
 
@@ -358,6 +374,8 @@
 >
 > We understand how the teams are commercially positioned, how their rights packages are structured, what the market valuations look like and where there could potentially be better value. So, we can support you with benchmarking, category conflict assessments, evaluating competing offers and ensuring you're paying fair market value for the rights you're acquiring.
 >
+> We've also done this in and around your category. We brokered Airwallex's partnership with McLaren, which has since been extended, and we helped broker Hedera's partnership with McLaren this year and continue to advise them on it. So, we've been through the process with both a fintech and a digital asset brand.
+>
 > In your case, I think two things are particularly valuable. The first is the conflict mapping. Seven teams have a crypto or digital asset partner, the designations are broad, and someone needs to check each team quietly before Ledn is introduced to anyone. The second is that we're not tied to a team, or even to Formula 1. If the right answer is hospitality at three races, a driver or a different sport altogether, we're in a position to say that.
 >
 > And from a commercial perspective, our agency fees are covered by the rights holders, so there's no additional agency fee for Ledn."
@@ -384,7 +402,7 @@
 >
 > And fourthly, trust. Your research with Protocol Theory gives you a baseline, the gap between holders who'd consider borrowing and holders who do. We could track consideration of Ledn specifically among holders in the markets where you're active.
 >
-> Airwallex is quite an interesting example. During its relationship with McLaren, it reported 50% year-on-year revenue growth across Europe and the Americas, and 57% growth in the UK driven by new customers.
+> Airwallex, the partnership we brokered, is quite an interesting example. During its relationship with McLaren, it reported 50% year-on-year revenue growth across Europe and the Americas, and 57% growth in the UK driven by new customers.
 >
 > I'm not suggesting that growth was directly attributable to the partnership, and it's a different kind of business. But those are the types of business outcomes we'd want to track alongside the investment. And if the numbers after a first season don't justify it, we'd tell you that."
 
