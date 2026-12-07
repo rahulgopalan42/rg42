@@ -1,0 +1,95 @@
+NOTES h540_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h540.jsonl: 80 lines, all worked through. Every lead is a Crunchbase cross-check row
+(cb_equity_100m_private_active); none had a country, sector or description.
+MAIN 20, WATCH 50, DUPS 10 (20 + 50 + 10 = 80; every input name appears once; every line parses as JSON). check.py was run on every name with and without its website,
+and on parents, former names and local-language names (scratch_h540/check1.txt holds the first run).
+
+RESEARCHED: MAIN (20)
+ Route A (14): Thumbtack, QX Global Group, Cellares, General Intuition, Aiwyn, Pathos, Better Health Group, Kyulux, Strive Health, BGL Group (Compare the Market),
+   Jane Technologies, Hydnum Steel (state backing), Jio Credit (agreed transaction), Gilgamesh Pharmaceuticals (asset-sale headline value).
+ Route B (1): Omaze.
+ Route C (5): Pophouse Entertainment, Gigaclear, Steel Reef Infrastructure, Bruin Capital (lead name 'Bruin Sports Capital'), Homeking 好慷在家 (lead name 'Home King').
+
+RESEARCHED: WATCH, a page opened but no route shown (35)
+ EndoQuest Robotics, Project Canary, Sunbasket, Strata Oncology, Dedrone (part of Axon), InstaMed (JPMorgan Chase), JD Allianz 京东安联 (lead name 'Allianz China General Insurance'),
+ Orbs, Yaochufa, Jiedaibao, Dyn365Pros (lead 'DYN365'), Cheetah, Readline 瑞德林, Mercy BioAnalytics, iParking (lead 'Parking Cloud'), Cognoa, Elemental Cognition, OrsoBio,
+ VoloAgri Group, Biomason, LOHO Eyewear, Osteal Therapeutics, Miao, Scytl, Careismatic Brands, Oncomatryx, Arts Alliance Media, EdgeQ, Ehsy 西域, Sierra International Network,
+ Orasis Pharmaceuticals, TIPA, Credence MedSystems, EVATMaster 欧税通, Well-Link Tech.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (15; field "no_page": "yes")
+ Site would not open: Coherent Biopharma (404 on home and /en/), Huakong Power (503 three times), Asia Master Trade (503 three times), Mythic Therapeutics (503 three times),
+   Mineplex (521 three times), Hefei Gas (405, treated as a refusal), Mapbar (DNS failure twice; Wikipedia 404).
+ Host did not resolve in this session (not found, or outside the allowed network): JYBD (jybd.cn), Beidian (beidian.com), SEVEN Networks (seven.com).
+ No website in the lead: NGF Holdings, Guizhou Ensure Chain Pharmacy Company.
+ Site opened but carries only a name or one tagline: Yaoyanshe 药研社, Source Foundry, AgotoZ Technology 观脉科技.
+ For these fifteen nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (10)
+ On the master (1): SHINE Fusion = SHINE Technologies (check.py IN MASTER; the lead's Crunchbase id is shine-technologies; no page read states the change of name).
+ Listed (1): FORME, a brand of Interactive Strength Inc. (Nasdaq: TRNR, read on interactivestrength.com).
+ Not a separate company (4): Alsea Europe (European arm of BMV-listed Alsea, same name), Harwich International (one port of Hutchison Ports, already delivered),
+   Joyent (internal organisation of Samsung since 2016, no longer sells), Relationship Science (now a product of Altrata).
+ Merged away (1): N-Trig (pen technology and most staff went to Microsoft in 2015).
+ Not a commercial prospect (1): Nervos Network (open-source blockchain project initiated by a foundation).
+ Holding or joint-venture vehicles (2): T-Mobile Wren House JV, Crucible JV. BOTH are inferred from the name alone: neither has a website and no page was opened.
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Totals I added myself (the task allows it; each round is listed in value_orig and no page-stated total is added on top):
+    - Kyulux USD 108.2M = Series A 13.5 + Series B 31.8 + Series B-prime 34.3 + Series C 28.6 (JPY 4.27bn), all on the company's news page. No single round reaches
+      the threshold; it qualifies only on the sum. A "1.5B yen from a third-party investor" item of Feb 2016 is left out because it may be the Series A.
+    - Sunbasket USD 71.6M = the four clearly-equity rounds on Wikipedia (WATCH; a mixed "Series D and debt" of USD 57.9M is left out).
+    Everything else rests on a single round or a page-stated total: Thumbtack (275 and 150), QX (GBP 100m), Cellares (327; 255), General Intuition ("over $650M in the past year"),
+    Aiwyn (113), Pathos (237; valuation about 3bn), Better Health Group (500 equity; revenue 1.2bn), Strive (300 equity of a 550 round; the 250 debt is recorded as debt),
+    Jane Technologies (130 total stated by TechCrunch).
+ 2. Judgement calls the reviewer may reverse:
+    - Gilgamesh Pharmaceuticals is in MAIN only on the headline value ("up to $1.2 billion") of the sale of ONE drug candidate to AbbVie (Aug 2025, Wikipedia). It is not a price
+      for the company, it includes milestones and the upfront part is unknown; recorded as transaction_value, kind 'estimated'. If asset sales should not count, move it to WATCH.
+    - Jio Credit is a same-brand subsidiary of listed Jio Financial Services. It is in MAIN only because Bank of America agreed (Aug 2026, Wikipedia) to invest INR 18,268 crore
+      for up to 49.9%, so it would no longer be wholly owned. Under the same-brand subsidiary rule it would otherwise go. Completion of the deal was not read.
+    - Hydnum Steel is a pre-construction steel project with no revenue. Proposed Route A on documented state backing (COFIDES / FOCO EUR 150M commitment, instrument not stated;
+      PERTE grant EUR 60M). score.route counts backing only for state-owned companies, subsidiaries and joint ventures, so the scorer returns Route C on its two indicators.
+    - Omaze: Route B on a USD 85M round of Sept 2021 with growth stated in the same article. Its two Route C indicators (prizes awarded, money raised for charity) both follow from
+      the size of its draws and may count as one. Prize draws may fall under gambling advertising rules: not checked. Sector set to 'Diversified & Other'.
+    - Jane Technologies: cannabis retail software; funding is from 2021 and the company site refused (403), so nothing later is known. The category may be unsponsorable.
+    - Pophouse and Bruin Capital: the EUR 1.2bn and USD 1bn are investors' capital in funds or vehicles, recorded as 'aum' (below the AUM threshold), NOT as equity funding.
+      Both are in MAIN on Route C. If such capital should count as equity raised, both would be Route A; I did not treat it so.
+    - BGL Group: revenue is Compare The Market's (GBP 563.7m, year to June 2024) with the group figure for BHL (UK) Holdings (GBP 641.6m) as a second entry, both from City AM's
+      report of filed accounts. The company site did not resolve. How BGL, BHL and Compare The Market sit above one another was not read on a page.
+    - EdgeQ (USD 75M Series B, 2023) and Orasis (USD 78M financing, 2024) are in WATCH: each is inside the exceptional funding band on ONE round, but no supporting strength is
+      stated on a page. score.route gives both Route B from the figure alone. Orasis has an approved product on sale; EdgeQ has named customers. The reviewer decides.
+    - Scytl: the USD 104M raised in 2014 (Wikipedia) went into the company that was declared bankrupt in June 2020; the business was auctioned to Service Point Solutions
+      (now Innovative Solutions Ecosystem, Paragon Group, Spanish-listed per a release cited on Wikipedia). I recorded the text with usd_m null so that it does not count.
+    - Dedrone (Axon) and InstaMed (JPMorgan Chase Bank, wholly owned) are kept in WATCH as subsidiaries with their own brand and marked. J.P. Morgan is a current F1 partner per
+      check.py, so InstaMed carries 'established' in category_conflict; the reviewer may prefer DUPS for it.
+    - JD Allianz: the lead site allianz.cn redirects to jdallianz.com (京东安联财产保险有限公司). Shareholders were not read; if Allianz SE controls it, the same-brand rule may apply.
+    - T-Mobile Wren House JV and Crucible JV went to DUPS on the name alone. If vehicles without a page should instead sit on Verification Required, move them to WATCH.
+    - Relationship Science went to DUPS as a product of Altrata. Altrata and Delinian are NEW in check.py: a possible lead that nobody has researched (no DISC file in queue mode).
+    - Thumbtack rests on its Wikipedia article only (the company page came back empty). Its revenue (USD 400M, FY2024) is Fast Company's figure as cited there: 'estimated'.
+    - Gigaclear's site menu names a "Rural Sports Club Fund". No page about it was read, so NO sponsorship is recorded (a sponsorship entry would lift its tier).
+ 3. Crunchbase rows that look wrong or are not equity: Source Foundry USD 700M (site shows a logo only), Sierra International Network USD 675M (site gives no verifiable detail),
+    DYN365 USD 128M (a small regional Dynamics consultancy), Hydnum Steel USD 692M (close to the planned EUR 600M equity, not raised), Better Health Group USD 675M (= 500 equity
+    + 175 financing of unstated type), Strive Health USD 686M (includes debt), Gigaclear USD 672M and Careismatic USD 676M (type unknown), Nervos, Orbs and Mineplex (token projects),
+    Scytl USD 126M (pre-bankruptcy), Alsea Europe, Jio Credit, Allianz China, Harwich (capital moved inside groups), N-Trig, Joyent, InstaMed, Relationship Science (absorbed).
+ 4. Nothing was read through a data feed, API, cache or mirror. All pages were opened with WebFetch as ordinary pages. No curl, no script requests, no browser user agent.
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused (final): harwich.co.uk 403; iheartjane.com 403; sunbasket.com 403; hfgas.com 405; fiercehealthcare.com 403; mobihealthnews.com 403; axios.com 403.
+ Did not resolve (not found, or outside the session's allowed network; not retried): bglgroup.co.uk, jybd.cn, beidian.com, seven.com, shinetech.com. Temporary DNS failure twice: mapbar.com.
+ Unavailable, retried with WebFetch only and then left: huakongpower.com, asiamastertrade.co.kr, mythictx.com 503 (three times each over about forty minutes); ec.ai 503 (twice);
+   mineplex.io 521 with Retry-After 120 (three times). A 503 or 521 was treated as an outage, not a refusal, and no other tool was used on those sites.
+ Redirects: allianz.cn to jdallianz.com and voloagri.com to axiaseeds.com (followed: the company's own forwarding); dedrone.com/press to axon.com/newsroom (not followed).
+ 404 on guessed addresses: gilgameshpharmaceutical.com/news and /about; pophouse.se/press-room/; coherentbio.com and /en/; dedrone.com/about; instamed.com/about-us/;
+   omaze.co.uk/pages/about-us; orsobio.com/press-releases/; ostealtx.com/news; well-linktech.com/about and /company/about; iparking.co.kr/company;
+   en.wikipedia: Budget_Group_Limited, Elemental_Cognition, Careismatic_Brands, Mapbar; ko.wikipedia 파킹클라우드. en.wikipedia BGL_Group returned the Compare the Market article.
+ Pages that loaded without their content: thumbtack.com/about and bruinsportscapital.com (empty), gilgameshpharmaceutical.com (title, then image data), endoquestrobotics.com/latest-news
+   (empty year headings), mercybio.com newsroom (counts only), careismatic.com/newsroom (cut short), gigaclear.com/news (no dated items), jdallianz.com company profile (products only),
+   strivehealth.com/news (first of 12 pages only). crunchbase.com, LinkedIn and globenewswire.com (which refused another researcher today) were not fetched.
+
+WEBSEARCH: 6 of 6 used: BGL Group, Jane Technologies, Strive Health, EndoQuest Robotics, Elemental Cognition, Omaze. No search-engine page was fetched.
+ Figures seen only in a search summary were NOT used as figures; each company was then read on a page (cityam.com for BGL, techcrunch.com for Jane, medcitynews.com for Strive,
+ natlawreview.com for EndoQuest, cnbc.com for Elemental Cognition, builtin.com for Omaze). Left out because seen in a summary only: BGL's owners (BHL 70%, CPP Investments 30%)
+ and its 2014 to 2018 results; Strive's valuation (USD 1.8bn), total (USD 700M) and earlier rounds; EndoQuest's database totals (USD 73M to 264M) and Series D-1; Omaze's total
+ (USD 127M, on an Axios page that refused) and Series B; Elemental Cognition's Series B investor list; Jane's alternative lead investor.
+
+GAPS: signals_checked is 'yes' for 31 of the 70 MAIN and WATCH records; for the rest no news page could be read. Owners are unconfirmed for Gigaclear, Steel Reef, Pophouse, Bruin,
+ Homeking, Hydnum and most Chinese and Korean leads. Fifteen biotech and medical-device leads have low sponsorship fit whatever their funding.

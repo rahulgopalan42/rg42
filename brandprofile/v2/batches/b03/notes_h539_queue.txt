@@ -1,0 +1,86 @@
+NOTES h539_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h539.jsonl: 80 lines, all worked through.
+All 80 leads are Crunchbase cross-check rows (found_by cb_equity_100m_private_active), in two bands: about USD 129-132M and about USD 700-732M.
+MAIN 24, WATCH 47 (27 with a page, 20 with no page), DUPS 9 (24 + 47 + 9 = 80; every input name appears once; every line parses as JSON).
+WebSearch: 6 of 6 used (Hark, PatPat, Carzone, Inari, Mofang, Ouyeel Industrial Products). No figure was taken from a search summary without being marked as such.
+Nothing was read with curl or a script; no search-engine results page was fetched; crunchbase.com was not fetched.
+
+RESEARCHED: MAIN (24)
+ Route A (12)
+   Funding, total stated on a page: Syfe (USD 132M, company page; AUM USD 10bn per Wikipedia), Mirador Therapeutics (more than USD 650M, company release),
+     Splash Financial (more than USD 135M equity, company release Sept 2025), Inari (more than USD 575M and a USD 1.65bn valuation, AgFunderNews Jan 2024: press, kind 'estimated').
+   Funding, one round stated on a page: Remilk (Series B USD 120M, Jan 2022), Tessera Therapeutics (Series C over USD 300M, Apr 2022, Flagship Pioneering's site),
+     Hark (Series A over USD 700M at USD 6bn, May 2026, Intel Capital's site and TechCrunch).
+   Funding, rounds added by me (each listed in value_orig): 858 Therapeutics (60 + 50 = USD 110M), Corsera Health (50 + 80 = USD 130M, see flags).
+   Assets under management: ASK Asset & Wealth Management Group (lead name 'Ask Group'; INR 85,000 crore+, July 2026 = about USD 10.2bn).
+   Transaction: FourPoint Energy (USD 2bn asset purchase, see flags).
+   Revenue: Mofang Apartment (lead name 'Mofang Gongyu'; CNY 1.471bn in FY2021, see flags).
+ Route B (1): Proscia (bought by Agilent for USD 240M cash plus up to USD 30M; 16 of the top 20 pharma companies as customers).
+ Route C (11): DST 地上铁 (lead 'DST Car'; 224,546 vehicles, 3,246 outlets), USHOPAL Group, OCI Energy, COMPLY (lead 'ComplySci'), inKind, DentalXChange (lead 'Dentalxchange.com'),
+   Fiduciam, Eelpower, SGE (lead 'Synthos Green Energy'), Arize AI, Belfast Harbour.
+
+FLAGS FOR THE BUILD OWNER (decisions of mine that could go the other way)
+ 1. FourPoint Energy: Route A rests on the USD 2bn price of assets the company BOUGHT (Ovintiv's Uinta Basin assets, with Quantum Capital and Kayne Anderson, Nov 2024).
+    It is recorded as transaction_value with that wording. It is not the company's valuation, funding or revenue; if a purchase must not set size, move it to WATCH.
+ 2. Corsera Health: USD 130M is my sum of a USD 50M launch financing (Sept 2025, Endpoints headline on the company's news page) and a USD 80M Series A (company release, Jan 2026).
+    The release does not say whether the Series A includes the launch money. If it does, the total is USD 80M (exceptional band).
+ 3. Mofang Apartment: the only revenue figure is FY2021 (older than three financial years) and China News Service (29 Jan 2026) reports store closures, unpaid rent and a
+    subsidiary on the dishonest judgment debtor list. Written to MAIN with the distress field filled; conf low. A candidate for removal on capacity.
+ 4. Proscia: now part of Agilent (listed). Kept because it still trades under its own brand and site; it may be folded into Agilent.
+ 5. SGE (Synthos Green Energy): check.py POSSIBLE - Synthos [master]. It is a sister company of Synthos inside MS Galleon (ALREADY DELIVERED b03), with its own brand and business
+    (small modular reactors). Kept and marked: the user's open question on subsidiaries of names already on the lists applies.
+ 6. Belfast Harbour: a trust port (statutory body without shareholders, Belfast Harbour Commissioners). Kept because it trades commercially under its own brand; the user may
+    read it as a public body. Its turnover is in PDF annual reports that were not read.
+ 7. inKind: country, owner and headquarters were not stated on the two pages read; they are marked 'requires verification'.
+ 8. Arize AI: only its USD 70M Series C was read on a page (below the funding thresholds); it is in MAIN on Route C (named enterprise customers, Gartner listing).
+ 9. In several leads the Crunchbase 'total funding' is not equity at all: Eelpower (partners' joint venture commitments), OCI Energy (USD 130M project financing, June 2026),
+    Great Lakes Discoveries (Deerfield's research commitment of up to USD 130M), Cricket Valley (one power plant's project finance), Belfast Harbour (no shareholders),
+    and probably inKind, Zelo, Novel Capital, Fiduciam (lending facilities) and Hybar (144A notes and ADFA bonds).
+ 10. Page-stated funding FAR BELOW the database row: Perry Weather (USD 21.25M on its own page against USD 131M), Xingchen New Energy (Series A of over RMB 300M, about USD 42M,
+    against USD 130M), Lumitron (USD 50M read, against USD 129M), Second Dinner (USD 30M read, against USD 130M). All four are in WATCH.
+
+RESEARCHED: WATCH, a page opened but no route shown (27)
+ Kiwimoore, Bardavon Health Innovations, MAXIEYE, Bliss Cake 幸福西饼 (lead 'Bliss Mall'), Perry Weather, Vivun, Jiemian 界面新闻, AtomVie Global Radiopharma, Cavnue, Zelo, Dulo,
+ Enduring Resources, Novel Capital, ORGN (lead 'o.xyz'), Parametrix.ai (tagline only), Second Dinner, Silent Circle, OmniGuide Holdings, MabPlex 迈百瑞, Xingchen New Energy,
+ Lumitron Technologies, FirstElement Fuel, Eureka Therapeutics, Hybar, KAHR Bio (tagline only), PatPat (investor page only), New Carzone / Tmall Auto Care (press page only).
+ Worth a second look:
+   AtomVie: 'has now raised over $90M' (company release, June 2023), currency not stated. If US dollars it is in the exceptional band with supply contracts as support.
+   Lumitron: Hancock Prospecting put in USD 50M in June 2026 with a right to go to USD 100M during 2026.
+   Hybar: investors TPG Rise Climate, Quanta Services, Koch Industries and Global Principal Partners are shown, no amounts; a USD 700M lead.
+   PatPat: USD 510M (2021) seen only in a search summary of an AVCJ article (avcj.com answered 429); General Atlantic's page confirms a 2021 investment without an amount.
+   Cavnue: acquired by Consor Engineers (ALREADY DELIVERED b02); kept as a subsidiary with its own brand, marked.
+   MabPlex: listing status not established (a joint-stock company with an investor-relations contact).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (20; field "no_page": "yes"; fit not rated: zeros, category 3 as in earlier files)
+ Prins Artificial Intelligence (prins.ai is a domain-for-sale listing), Jimubox (site 400; Wikipedia 404 in English and Chinese), Ouyeel Industrial Products (obei.com.cn 412, refused),
+ Etech Systems (empty page), Minghui Pharmaceutical (host does not resolve), Oxagen (host does not resolve), The Consumer Financial (cfn.com 503), Yushi Space (no website),
+ Doublefs (no website), Laredo Energy (domain redirects to an unrelated site, not opened), HIG Holdings (no website), Promise Homes (500 twice), TMGcore (522 twice),
+ Virtue Diagnostics (host does not resolve; www 503), Jumeng (503), Ariisto (503), Loji Logistics (host does not resolve), ICHunt.com (redirect loop),
+ Daily Fresh (page shows only another company's title), Fancy ('Coming Soon' placeholder).
+ Several of these have probably closed (Prins, Oxagen, Laredo Energy, Fancy, Jimubox, Daily Fresh), but no page says so, so they are not in DUPS.
+
+LEFT OUT: DUPS (9)
+ On the master as its owner (1): New England Patriots (Kraft Group, IN MASTER).
+ Already delivered as its successor or owner (2): D&J China (DNE Group, b03), Ganji (run inside 58.com, b03).
+ Listed (1): MicroPort CardioFlow (HKEX 02160).
+ Merged away (2): Breather (joined with Deskpass), Qontigo (qontigo.com redirects to stoxx.com).
+ In liquidation (1): Ice Energy (Chapter 7, December 2019).
+ Single-project vehicle (1): Cricket Valley Energy Center (one 1,100 MW gas plant).
+ Not a commercial prospect (1): Great Lakes Discoveries (Deerfield's research funding vehicle with the University of Michigan).
+
+LEADS FOR A LATER RUN (NEW per check.py, not in my input, not researched): ISS STOXX (successor of Qontigo, Deutsche Boerse Group), Deskpass (now runs Breather).
+
+ACCESS: sites that refused (final; not requested again by any tool)
+ ice-energy.com (403), obei.com.cn (412), stoxx.com (403), seconddinner.com (403 on its news page, after the home page had opened), blackstone.com (403), avcj.com (429).
+ Unavailable (5xx, treated as no page, not read another way): us.patpat.com 503, cfn.com 503, 52mf.com.cn 503, cricketvalley.com 503 (Retry-After 3600), ncarzone.com 503, jumstc.com 503,
+ ariisto.com 503, www.virtuedx.com 503, promisehomescompany.com 500 (twice), tmgcore.com 522 (twice), jimubox.com 400.
+ Hosts that did not resolve in this session (they do not exist any more, or are outside the session's allowed network domains): minghuipharma.com, oxagen.co.uk, virtuedx.com, loji.com, djchina.com.
+ Wikipedia answered 404 for Tessera_Therapeutics, PatPat, Jimubox, Qontigo, Ganji.com and zh 积木盒子 (Ice_Energy, Syfe, Second_Dinner and Cricket_Valley_Energy_Center opened).
+ 404 on guessed addresses: flagshippioneering.com/companies/tessera-therapeutics and /companies/inari (the /companies/tessera page opened), several company /about, /news and /press pages.
+ The Corsera Series A release is a PDF: the page reader saved it in its own tool-results folder and I read its two pages there; I saved no page to disk myself.
+
+NOT DONE / GAPS
+ No sponsorship search was run for any company (the six searches went on funding); sponsorships recorded are those the pages opened showed
+ (Splash Financial with the Cleveland Browns, 2020; Perry Weather as Official Weather Platform of the PGA of America, 2023).
+ Headcount is missing for almost every record; marketing heads were named on one page only (Syfe).
+ For 20 of the 24 MAIN records a news page was read (signals_checked yes); not for ASK Group, inKind, DentalXChange and Fiduciam (no news page opened).
+ Scratch: v2/batches/b03/scratch_h539/ (w.py helper, check.py outputs).

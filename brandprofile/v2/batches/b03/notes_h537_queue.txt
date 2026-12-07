@@ -1,0 +1,94 @@
+NOTES h537_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h537.jsonl: 80 lines, all worked through.
+MAIN 28, WATCH 47, DUPS 5 (28 + 47 + 5 = 80; every input name appears once; every line parses as JSON; the scorer's route agrees with mine on all 75 records).
+Leads: 64 from the Crunchbase cross-check of 1 Dec, 16 from the v01 investor-portfolio sweep with a Crunchbase total attached. Every lead figure is kept as a database row (kind "estimated", source "Crunchbase cross-check (database row, unverified)") and counts for nothing.
+
+RESEARCHED: MAIN (28)
+ Route A (18), all on equity funding or valuation read on a page:
+   page-stated total: Materialize (USD 100M), Descript (100M), Celona (more than 135M), DualEntry (over 100M in 15 months; Series A 90M), Perfect Day (750M in 2021, company;
+     more than 825M, press, Dec 2025), Earendil Labs (787M "in financing rounds", company release Mar 2026), Fora Travel (138.5M and a USD 1bn valuation, trade press only);
+   one announced round: Synnovation Therapeutics (102M launch), Judo Bio (100M launch), Delos Data (over 100M, round type not named), Charm Industrial (100M Series B),
+     Cart.com (180M growth equity, Mar 2026), Atlantic Alumina (150M preferred equity from the US Department of War; release undated);
+   rounds added by me, each listed in value_orig: Cross River Bank (28 + 100 = 128M, Wikipedia; the 2018 round alone is 100M), K36 Therapeutics (30 + 70 = 100M exactly),
+     AtaCor Medical (8.8 + 25 + 28 + 75 = 136.8M), Vital Thin Film Materials (RMB 1.2bn + 4.5bn = USD 798M, press; valuation over RMB 14bn, press);
+   commitment plus parent backing: ZanKore (Ooredoo commits about USD 800M over five years for 49%).
+ Route B (2): NPIXEL (valuation KRW 1 trillion, Aug 2021), PURIS (USD 75M Cargill investment, 2019).
+ Route C (8): The Predictive Index, eSign (e签宝; lead name Tsign), North American Helium, VisionNav Robotics, Singsun (江苏国强兴晟), Equisoft, Logicbroker, Caban Energy (lead name Caban Systems).
+
+RESEARCHED: WATCH, a page opened but no route shown (28)
+ Aerospace Lithium Battery Technology (航天锂电), Avalanche Technology, SilverSky, Trace Neuroscience, Elastic Path, Vial, Jaguar Gene Therapy, RightHand Robotics, A5X,
+ Mechanical Orchard, Sourcepass, Candy Digital, Immune-Onc Therapeutics, Conviva, Rangeland Midstream Canada (lead name Rangeland Energy), Hemanext, ECHINT (成都奕成科技; title only),
+ Fi Money, Klinkenberg, True Footage, BloomTech, Chengshi Auto (lead name CS Smart), ASF Infrastructure, MotherDuck, DIG (Dig Inn), Sciwind Biosciences, Paratus Sciences, Realeve.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (19; field "no_page": "yes"; fit not rated)
+ 503 on every attempt: SFCC (sino-sfcc.com, twice), Guoxiaomei (twice), Cedilla Therapeutics (twice), Nali New Materials (yznanopore.cn), Red Sun Optoelectronics (hnredsolar.com),
+   Tall City Exploration (twice), Health IQ, Shenzhen Youkeshu Technology (twice).
+ Web address does not resolve: Brandi (brandiinc.com), Equity Invest (equity-invest.ch), Zhejiang Tianneng New Material (zjtnxcl.com), Yidao Yongche (yongche.biz).
+ Refused (403): Provident Housing (providenthousing.com; puravankara.com refused too).
+ No web address in the lead: Weidu Technology, Gurugram Connectivty, PT Chandra Asri Alkali (chandra-asri.com answered 503).
+ Address now another site: Promethera Biosciences (promethera.com is a Vietnamese sports news site).
+ Title only: Drug Farm, AllinMD (title "唯医骨科").
+ Several of these may have closed (Brandi, Guoxiaomei, Cedilla, Health IQ, Yidao Yongche, Promethera): I did not state that as fact, because no page says so.
+
+LEFT OUT: DUPS (5)
+ On the master: Bilt (= Bilt Rewards).
+ Not a separate company: LONGi Hydrogen Energy (a product section of longi.com under the parent's brand).
+ Compliance: New Horizon Health (SEHK 6606: trading halted 28 Mar 2024, listing cancelled 27 Oct 2025, HKEX announcement).
+ Vehicles, inferred from the name alone, no page opened: Danantara JBS JV, Sea Lion JV.
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding follows rule 3 of brief_b04: a page-stated total is used as it stands; where I added rounds, ONE fin entry carries the sum and value_orig lists each round with
+    date, amount and type. Nothing is added on top of a stated total. Records that pass only because rounds are added: K36 (exactly 100M), AtaCor (the 75M of Oct 2025 is
+    called a "financing", type not stated: without it the total is 61.8M), Cross River (the 100M round alone meets the threshold), Vital Thin Film.
+ 2. Exactly at, or "over", the USD 100M line: Materialize, Descript, Judo Bio, K36, Charm Industrial, Delos Data, DualEntry.
+ 3. Press, not company, figures (kind "estimated"): Fora Travel (travelweek.ca; its own site answered 429 and was not read), Cross River (Wikipedia), Vital Thin Film
+    (Pedaily and cls.cn), ZanKore (Baker McKenzie newsroom and The Next Web), Perfect Day's 825M (AgFunderNews).
+ 4. ZanKore's USD 800M is a five-year COMMITMENT by its 49% shareholder, entered as equity_funding with that wording; the pages do not use the word equity. Its first data
+    centre is not built. If a commitment should not count as equity, it still qualifies on documented parent backing (ownership "joint venture").
+ 5. Just under a threshold at the fixed rates, both worth one more look: A5X (Série D R$ 360M = USD 64.8M; valuation R$ 2.7bn = USD 486M; earlier rounds not on a page) and
+    Mechanical Orchard (24 + 50 = USD 74M).
+ 6. Judgement calls a reviewer may reverse:
+    - Vital Thin Film Materials (先导电科): LISTING STATUS IS NOT KNOWN after 18 Feb 2024, when it registered for IPO tutoring. Check before it goes on a list.
+    - Listing status also not established: eSign and Singsun (both joint-stock companies), Vial (its site has an unfinished "Stock Information" section that returns 404),
+      VisionNav (its English site gives Atlanta as headquarters; founding country and owner are not on the pages opened), Sciwind.
+    - LONGi Hydrogen is in DUPS as a product line under the parent's brand, although the Crunchbase row implies outside investors in a subsidiary. LONGi's own listing was not
+      read on a page.
+    - New Horizon Health is in DUPS on compliance grounds; its shares no longer trade, so it is formally non-public.
+    - Danantara JBS JV and Sea Lion JV are in DUPS on their names alone. PT Chandra Asri Alkali and Gurugram Connectivty look like the same kind of entity but are kept in
+      WATCH (no page) because their names do not say so.
+    - PURIS (Route B): the 2019 Cargill USD 75M is called an "investment ... to build a plant"; whether it was equity is not stated. Headquarters taken as the first listed site.
+    - NPIXEL (Route B): the valuation is from August 2021; the support is its September 2026 game launch.
+    - Route C records rest on company-stated indicators only (no third-party figure): Logicbroker and Caban Energy are the thinnest (customer logos plus one count).
+    - Sourcepass, ASF Infrastructure, Conviva, Chengshi Auto, Candy Digital and Sciwind each show ONE indicator and are in WATCH.
+    - Earendil Labs: investor DST Global is on the user's compliance-hold list (as an investor firm, not this company); operations appear to be partly in China (not read
+      on a page).
+    - Perfect Day: no permanent CEO, a stayed marketing lawsuit and an expected need for new funding (distress field).
+ 7. Names chosen to avoid wrong merges: "Fora Travel" (not Fora AB, Sweden, already in batch 3); Cross River carries no alias "CRB Group" (the master's CRB is crbgroup.com,
+    another company); short aliases (PI, NAH, Candy, ASF Group, Entry Inc) were left off.
+    POSSIBLE answers from check.py that are different companies: Avalanche Technology / Avalanche (Ava Labs); Elastic Path / Elastic; Delos Data / Delos; Perfect Day /
+    Perfect Corp.; North American Helium / North; Brandi / Brandix.
+ 8. Crunchbase rows that the pages do not support or that look like something else: Klinkenberg (USD 137M for a small Dutch conveyor builder), Fi Money (its page states a
+    USD 13.2M seed only), Avalanche Technology (page: over USD 33M in 2019), Realeve (the row is filed under Autonomic Technologies), Rangeland and Tall City (USD 800M each,
+    possibly sponsor commitments), Equity Invest (USD 815M, no page), Candy Digital (the site now names SugarFree Alternative Investments LLC), CS Smart (matched to
+    橙仕汽车 by web address only), BloomTech (site dormant since 2023), Promethera (address reused by another site).
+ 9. Dates: several newsrooms show no dates. Where a date was read from an image or link path it is marked "inferred"; where none could be read the date is left empty
+    (Atlantic Alumina's USD 450M release, A5X's Série D, Equisoft's and SilverSky's undated releases). Atlantic Alumina's qualifying figure therefore has no period.
+10. Everything was read with WebFetch as ordinary pages, which returns a summary of the page, not its text: figures were taken only where the summary quoted them.
+    No curl, no script requests, no data feed, API, cache or mirror, no browser user agent, no crunchbase.com page.
+
+WEBSEARCH: 6 of 6 used (Fora Travel, ZanKore, Vital Thin Film Materials, New Horizon Health, Perfect Day, Earendil Labs). No figure was taken from a search summary: each was
+ read on a page opened afterwards (travelweek.ca, thenextweb.com, bakermckenzie.com, cls.cn, news.pedaily.cn, hkex.com.hk, perfectday.com, agfundernews.com, technode.global).
+ Mentioned as "search results, not opened" and NOT recorded as figures: ZanKore's loan facility, New Horizon Health's provisional liquidators, Earendil's Beijing offices.
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused: foratravel.com (HTTP 429), providenthousing.com (403), puravankara.com (403).
+ 503: sino-sfcc.com, guoxiaomei.com, cedillatx.com, vitaltfm.com (three times), yznanopore.cn, hnredsolar.com, tallcityexploration.com, healthiq.com, youkeshu.com,
+   chandra-asri.com, esign.cn/site/about (the home and news pages opened), drug-farm.com and allinmd.cn (503, then title only).
+ Did not resolve: brandiinc.com, equity-invest.ch, zjtnxcl.com, yongche.biz.
+ 404 on single pages (other pages of the site opened): crossriver.com/about, predictiveindex.com/newsroom, silversky.com/about, traceneuro.com/news and /our-team,
+   avalanche-technology.com/news, sourcepass.com/about, atalco.com/news, logicbroker.com/about, vial.com stock page, en.wikipedia.org/wiki/Puravankara, one a16z address.
+ Wikipedia: one article read (Cross River Bank).
+
+GAPS
+ Sponsorships: none found for any company (no search was spent on them). Profitability: not stated on any page opened. Marketing head named: Cart.com only.
+ No dated news could be read for Descript, PURIS, Logicbroker, Fora Travel, Vital Thin Film and most WATCH records (signals_checked "no").

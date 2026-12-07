@@ -1,0 +1,71 @@
+NOTES h534_queue (queue researcher, 7 Dec 2026). Input: in_h534.jsonl, 80 lines. Every line has an outcome: MAIN 23, WATCH 43, DUPS 14.
+
+Method: check.py on every name with and without its website, then on short forms, English or Chinese forms, former names and parents
+(scratch_h534/check1.txt to check5.txt). Company site first, then Wikipedia, then an investor or press page. WebSearch: 6 of 6 used
+(Lyra Health, MNT-Halan, ALKU, Wisetack, Stampli, Super Coffee); a figure seen only in a search summary was NOT recorded: only the pages
+opened afterwards are cited. No crunchbase.com page was fetched. Category conflicts name partners from the roster paragraph of brief_check.md.
+Coordinator's correction applied: where no page states a total, the equity rounds a page lists are summed, each round is named in
+value_orig and the entry says it is my sum (Dyno Therapeutics, Farmers Business Network, Halan). Stated totals were never added to rounds.
+Every Crunchbase and Clay lead figure is kept as a fin entry of kind "estimated" with a non-page source, so the scorer does not count it
+(checked with score.metrics / score.leads: only page-stated figures count in my records).
+
+RESEARCHED - MAIN (23)
+Route A, figure on a page: Piaggio Aerospace (revenue EUR 152M FY2021, old, flagged; owner Baykar is on the master), Dyno Therapeutics
+(Series A USD 100M), Skillshare (USD 108M total, Wikipedia), Reducto (USD 108M total, company), Farmers Business Network (Series D USD 110M
++ USD 50M), StarTech.com (CAD 300M revenue 2018, old, flagged), Lyra Health (Series F USD 200M, valuation USD 4.6B, June 2021), Halan /
+MNT-Halan (valuation USD 1.4B June 2026; equity USD 260M Jan 2023), Stampli (USD 148M total), Super Coffee (Series C USD 106M, Aug 2021),
+Litmus Music (USD 500M funding commitment from Carlyle Global Credit: recorded as backing, not equity), ALKU (revenue close to USD 600M, May 2023).
+Route C, two sourced indicators, no figure: Patriot Rail, pSemi, R-Store, RBSL, Sarsilmaz, seca, SPINNER Group, Tarmac Aerosave, Acewill,
+Premise Data, Singleron. Weakest of these (own statements only, or related indicators): Tarmac Aerosave, Acewill, Premise Data, Singleron, RBSL.
+
+RESEARCHED - WATCH (43), no route shown
+Page read, lead figure not confirmed: Ozelle, Wisetack (page-stated total USD 64M only), Box Zhixing, Vori Health, Pengxi Semiconductor,
+Zentry, Portables, PSC Biotech, Ostara, PT Yutaka Manufacturing Indonesia, Bishop Fox, Innatis Group, letgo (the funding belongs to the
+pre-2020 company; today a Turkish business bought by Hedef Filo in Sept 2023), Sciton, Mezmo, Aijia Home, Si-Vision, Sierra Circuits,
+Arycs Technologies (USD 24M only), SK Plasma, Grin, Click Therapeutics, Sigma Defense, Skywise, Volley (now Weekend; USD 55M round only),
+London Square (subsidiary of Aldar Properties, an F1 partner per check.py), Solomon Page, dcbel, KappaSignal, Zus Health (USD 33M Series B
+only), Stoneridge Brasil (PST / Positron), Sion Power, Solutions by Text (now SBT).
+NO PAGE (written to WATCH with the lead figure marked unverified, as brief_b04 says): Z Truck (site shows only a name), DMAI (503; other
+address shows only a name), TakeOff (503 three times), Chongqing Saidou Technology (the lead's only address is a Taobao shop that could not be
+fetched), Placester (own site refused; only NEA's portfolio line read), Trilliant (own site refused), Xinruili (host did not resolve),
+8Trip (own site refused), MINO (site under construction), Beidou Jishipan (503 twice).
+Doubtful leads to look at before any use: Chongqing Saidou (USD 986M against a Taobao shop), KappaSignal (USD 145M against a one-page
+'project' in Jersey), Click Therapeutics (USD 975M), Innatis Group (apple grower; the amount may be a financing), Si-Vision (Clay bracket of
+USD 200M to 500M against a Cairo design-services firm).
+
+LEFT OUT - DUPS (14)
+Listed: Zhenkunxing (ZKH Group, NYSE: ZKH), Helios Towers Africa (Helios Towers, LSE: HTWS; name link not confirmed on a page).
+In master / delivered / merged into such a name: Galaxy Bot (Galbot, master), Sany Heavy Truck (SANY Truck, b03), Spark Wireless (joined GP
+Mobile, b03), Synack ('NetSPI & Synack Are Now One'; NetSPI is on the master).
+Not a separate company: Paramount International (Paramount; Paramount+ is an F1 partner), Porsche Cars GB, Raytheon Australia (Raytheon on the
+master), Sealand (Maersk), SEDA Manaus (Samsung plant), Sunwoda Electronic India, SnapAV (Snap One, now inside ADI Global Distribution, which
+check.py flags as listed and as a Silverstone partner).
+Sanctions / compliance: STREIT Group (sanctioned by the EU, Switzerland, Canada and Ukraine per Wikipedia; US export fine 2015).
+
+SITES THAT REFUSED (final for the site; nothing was read by another tool or address)
+403: placester.com, rbsl.com, trilliant.com, alku.com, 888ly.cn, fiercehealthcare.com, fintechfutures.com. Bot-check script: zkh.com (reached
+by redirect from zkh360.com; ir pages of the same company were not tried). Page reader unable to fetch: markets.businessinsider.com,
+black163.taobao.com.
+NOT REFUSALS, BUT NO CONTENT: 503 from dm-ai.cn (twice), takeoff.com (three times), bidostar.com (twice), mysparkwireless.com,
+heliostowersafrica.com; si-vision.com answered 503 twice and opened on a third try some time later; protoexpress.com answered 503 with
+'Retry-After: 600' once and opened normally when tried again well after that interval. www.cnsorl.com did not resolve (it would have to be
+allowed in the session's network settings, or does not exist). maersk.com/sealand failed with a parse error. Wikipedia answered normally;
+404 for the titles tried for Takeoff Technologies, MNT-Halan, Lyra Health, Trilliant, Click Therapeutics, Sion Power, Tarmac Aerosave,
+Super Coffee, SK Plasma (the title 'Bishop Fox' leads to an unrelated article).
+
+POINTS FOR THE COORDINATOR
+1. Solutions by Text now trades as SBT; the master has an 'SBT' (Capacity To Confirm) with no website in the register, so check.py cannot say
+   whether it is this company. It is on WATCH; decide before it is used.
+2. SK Plasma trades under the SK name; no page read states its shareholders. If a listed SK company controls it, the same-brand rule applies.
+3. London Square and Skywise are own-brand subsidiaries (Aldar Properties; Airbus). Neither parent's listing was read on a page.
+4. PT Yutaka: check.py answers ALREADY DELIVERED only because the lead's name carries '(Astra Group)'; the company itself is NEW. It is a
+   single-plant joint venture: whether it counts as a separate company is open.
+5. Sarsilmaz (firearms) and RBSL (armoured vehicles) qualify on indicators but are weapons makers: category rules apply.
+6. Litmus Music: the USD 500M is a 'funding commitment' from Carlyle's credit arm; I did not record it as equity. Carlyle is an F1 partner.
+7. pSemi's fin holds the 2014 purchase price (USD 465M net) as transaction_value: twelve years old, the scorer counts it.
+8. Old figures flagged: Piaggio (FY2021), StarTech.com (2018), Lyra and Super Coffee rounds (2021), Skillshare (2020), ALKU (May 2023).
+
+NOT DONE
+Signals not read (signals_checked 'no'): R-Store, Super Coffee, ALKU among MAIN; 24 of the 43 WATCH records (no news page, or no page at all).
+Head office not found on a page: Reducto, Premise Data, Singleron, Super Coffee, Mezmo, Grin, Bishop Fox, dcbel, Ostara, Zentry, Volley, SBT.
+Scratch: scratch_h534/ (check outputs, the record helper w.py). No whole web pages were saved. No git command was run.
