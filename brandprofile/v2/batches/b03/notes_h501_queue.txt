@@ -1,0 +1,85 @@
+NOTES h501_queue (queue mode, INPUT in_h501.jsonl, 80 lines)
+
+Two runs. The first (30 Nov 2026) was cut off by the usage limit after 44 lines and left no notes file. The second
+(7 Dec 2026) kept every earlier line, researched the 36 input lines that had none and appended. Records of the second
+run carry "verified": "2026-12-07". Every input line now has one line in MAIN, WATCH or DUPS (80 = 16 + 44 + 20).
+Six input names sit under another record name through an alias: Brown-Forman Finland Oy (Finlandia), C.I. TROPICAL,
+Sunsho Pharmaceutical Co., Ltd., Green Resources AS, By Light Professional IT Services (Vincir), Career Partner Group (IU Group).
+
+RESEARCHED
+MAIN, first run (10): MobilityWorks (C); Noble Investment Group (A); Nidwaldner Kantonalbank (A); IU Group (C); Groupe Gruau (A);
+  Filip (B); Kepler Computing (A); C.I. Tropical (B); Green Resources (C); Vincir (A).
+MAIN, second run (6):
+  McMullen & Sons (C)  - the lead's "Mac's": rank 43 in Grant Thornton Hertfordshire Ltd. 2026 is printed as
+    "MCMULLEN & SONS, LIMITED (McMullen's (Mac's))". Family-owned Hertford brewer, 130+ freehold pubs. No turnover on a page.
+  CareChoice (C)  - Irish nursing homes (the lead said United Kingdom): 14 homes, 1,300+ beds, about 1,600 staff. No revenue.
+  Total PowerGen Solutions (C)  - the lead's "Total Power" (Mississauga): Audax Private Equity since Sept 2024, 450+ staff,
+    17 facilities, 11,000 service contracts. No revenue; both buyout announcements say terms undisclosed.
+  Lagarrigue (A, revenue)  - Toulouse orthopaedic appliances: "près de 160 M€" in an adviser's press release of 13 Dec 2021
+    (old, marked estimated), 1,300+ staff, 88 practices in four countries. Owner not confirmed on a page.
+  XyloCor Therapeutics (A, equity funding)  - rounds added by me: Series A USD 41.9M in total (stated March 2021) plus
+    Series B USD 67.5M (January 2025) = USD 109.4M. Pre-revenue biotech: qualifies on the rule, weak prospect.
+  Ike's Love & Sandwiches (C)  - 100+ locations in 6 states, average unit volume USD 1.2M (franchise site); the Technomic
+    rank is the lead's (the ranking site refused, see below).
+WATCH, first run (18): Infinity Constructions Group; Finlandia (Brown-Forman Finland Oy); Baraja; EnTrans International;
+  WorldWinner; Entregado Group; Capital Economics; Vitters Shipyard; Meguiar's; Redpoint Ventures; My Place Hotels of America;
+  Kanu AI; Comptoir Rhodanien; Siangpack; Sunsho Pharmaceutical; Curigin; Multicinema; Ministry of Sound.
+WATCH, second run (26): Aurm; BaoKim; HST Tarım; Grupalia; Idrauligo; MEDFAR Clinical Solutions; FINCA Uganda; Somafone;
+  Duyichu (Beijing Qianmendouyichucanyin); Beijing Puwufang Food; Exclusivas Zabaleta; Ningxia Linglong Construction Group;
+  Aurva; Hyperbee AI; Ankyra Therapeutics; Safeway Supermarkets (The Gambia); Green Create; Alternative Bio; Colu; MedMotion;
+  Grupo Air; Mintrocket; San Diego (supermarkets, Venezuela); MedMe Health; Excohe; Nachhilfeunterricht.
+  Most are early-stage start-ups or small local firms that the portfolio and association sweeps listed with no figure.
+
+LEFT OUT (DUPS 20)
+  on the master or already delivered: Nammo Raufoss AS; Groupe Mediaco; MSKA & Associates (BDO member firm since 2013 per the
+    NFRA inspection report: 47 partners, 960 staff; the Clay bracket of USD 500M-1B is not its revenue).
+  listed: Noreco; Pan Asia Bank; Curocell.
+  not a separate company: Comptel Oy; Motorola España; Medicrea; Computerlinks; EnShape; Aercompliance;
+    Forestal Arauco S.A. (see judgement calls); Mídia Banco24Horas (media unit of Banco24Horas, TecBan, already delivered).
+  single site or project vehicle, holding vehicle: SIAV; TPG IX Cardiff CI I; C Block Development;
+    Bahia De Bizkaia Electricidad (one gas power plant in the Port of Bilbao, Centalion 75%, EVE 25%).
+  closed: Compagnie des Chemins de Fer de Port; Compagnie Nationale.
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 asks)
+  Beijing Puwufang Food  - only its row on the China Time-honoured Brand list; zh.wikipedia has no article, Baidu Baike gave a header only.
+  Safeway Supermarkets (The Gambia)  - uncited Wikipedia list entry whose link points to the British Safeway.
+  San Diego (supermarkets, Venezuela)  - uncited red link on a Wikipedia list.
+  Green Create  - www.greencreate.com did not resolve; two guessed Norfund detail addresses gave 404; Norfund's overview page
+    shows its table only after cookies are accepted (not done).
+  Colu  - colu.com refused (403); only Aleph's one-line entry ("Acquired by HBSS Connect") was read.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (403; left, not read by any other route)
+  colu.com; businesswire.com; cfnews.net; business-standard.com; empresascopec.cl; restaurantbusinessonline.com.
+SITES THAT ANSWERED 503 (tried again later, then left): lagarrigue.com (three tries); lejournaldesentreprises.com;
+  midiabanco24horas.com.br; somafone.com; emera-group.com. medmotion.cn answered 503 once and opened on the second try.
+HOSTS THAT DID NOT RESOLVE: www.greencreate.com; in-www.bdo.global (either they do not exist or they are outside the
+  session's allowed network domains).
+
+HOW PAGES WERE READ
+  WebFetch for everything, except the Grant Thornton Hertfordshire Ltd. 2026 report: WebFetch stopped on its 10 MB size limit
+  (17.8 MB PDF, not a refusal), so it was read once with curl under a declared automated-client agent (HTTP 200), piped
+  straight into pdftotext, nothing saved. Two PDFs that WebFetch fetched but could not turn into text (the Access Finance
+  press release on Lagarrigue and BDO India's corporate presentation) were read with pdftotext from the copy the tool saved.
+  Wikipedia opened normally today (eight articles; zh.wikipedia has none for 浦五房).
+WEBSEARCH: 6 of 6 used (CareChoice owner; XyloCor rounds, twice; Lagarrigue; Total Power owner; MSKA and BDO).
+  Nothing seen only in a search summary is recorded as a fact. Three such items are named in `outstanding` as unread:
+  Emera holding 70% of CareChoice since 2020 with EUR 18.6M of losses; XyloCor's own total of USD 107.5M;
+  Naxicap Partners and management owning 80% of Lagarrigue since 2021.
+
+JUDGEMENT CALLS TO REVIEW
+  Forestal Arauco S.A. is in DUPS as the forestry entity of Arauco on the strength of its name and Arauco's own site; no page
+    read names it as the subsidiary. Arauco itself is on the discovery register (disc_k06_latam) and not yet researched.
+  Mintrocket (Nexon subsidiary, Dave the Diver, 10 million copies) is in WATCH: one scale indicator, no studio figures.
+  BaoKim is in WATCH: its monthly payment volume (VND 5,000bn) and rankings are its own claims and volume is not revenue.
+  XyloCor's funding total is a sum of two page-stated amounts, not a page-stated total.
+  Lagarrigue's revenue is five years old; staff and practice counts carry the case if the figure is set aside.
+  Total PowerGen Solutions has 450 staff (below 500); it rests on 17 facilities, the contract base and the rental fleet.
+LEAD CORRECTIONS
+  Grupalia operates in Mexico (the lead said Chile, where its investor is). Carechoice is Irish. Ningxia Linglong is printed
+  宁夏灵隆建设集团有限责任公司 (灵隆). Forestal Arauco S.A. is at rank 242 on the Portal Chile list, not 236.
+  Idrauligo has one outlet and no franchisees. MedMotion is 复动肌骨 (PhysioMotion), four clinics in Shanghai.
+  "ABio" on the master (energy storage tab) is not Alternative Bio (Singapore oncology); the alias was left off the record.
+NOT DONE
+  News pages for Lagarrigue and Ike's (none opened: signals_checked "no"). Revenue for every second-run MAIN record except
+  Lagarrigue. Owners of Ike's, Lagarrigue (current), BaoKim, Bianyifang group (Duyichu's parent), Puwufang.
