@@ -104,10 +104,9 @@ Pages that returned no readable text (script-built sites): stipple.bio, kanalabs
 No search-engine results page was fetched; no browser user agent, cache or feed was used; no curl.
 
 NOT DONE
-News pages not opened for 19 of the 36 MAIN records' worth of smaller companies where no news page exists or the budget went to
-identity and figures (signals_checked 'no' on: OLIVER, Republic Media Network, Sequoia Financial Group, Winter Properties, PayIt,
-Securiguard, Myralis, Enverus, Qingdian, Forbes, Naaptol, Paragon Security). Headquarters could not be read for VITURE,
-Positron, NUVACORE, HOVER, Jnana, Forbes, Slingshot AI, ElevateBio, energyRe, PayIt (left blank rather than filled from memory).
+No news page was read for 12 of the 36 MAIN records (signals_checked "no"): OLIVER, Republic Media Network, Sequoia Financial Group, Winter Properties, PayIt, Securiguard, Myralis, Enverus, Qingdian Photovoltaic Technology, Forbes, Naaptol, Paragon Security. For these either no news page exists on the
+site or the fetches went to identity and figures.
+Headquarters city could not be read on a page for 20 MAIN records and was left blank rather than filled from memory: VITURE, Slingshot AI, OLIVER, ElectroMobility Poland, Republic Media Network, Positron, NUVACORE, Sequoia Financial Group, PayIt, SEMP TCL, Enverus, McKesson Medical-Surgical, Jnana Therapeutics, Qingdian Photovoltaic Technology, Forbes, energyRe, HOVER, Naaptol, R/GA, ElevateBio.
 ElevateBio press archive pages 2, 5 and 6 were not read (a later round may be there).
 
 SCRATCH: v2/batches/b03/scratch_h529/ (w.py record writer, check1.txt, check2.txt). No web page was saved to disk.
