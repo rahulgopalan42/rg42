@@ -1,0 +1,109 @@
+NOTES h520_queue (queue mode). Input: in_h520.jsonl, 80 lines. One run, 7 Dec 2026.
+
+RESULT: MAIN 27, WATCH 38, DUPS 15 = 80. Every input line has a line in one of the three files (a record written under another
+name carries "input_name").
+
+MAIN (27)
+Route A on equity funding stated on a page (10):
+- ClickHouse: USD 1,050M, rounds added from its own history page (50 + 250 + 350 + 400; Series D 2026); Fulham FC front-of-shirt
+  sponsor since July 2026; AWS agreement of USD 1.5bn+ (Nov 2026). The strongest prospect in this file.
+- Treeline Biosciences: USD 1.1bn total, company press release of 3 Sep 2025 (read on BioSpace). Clinical-stage biotech: fit is nil.
+- Ottimo Pharma: Series A of "over $140 million" (company news, 19 Dec 2024). Clinical-stage: fit is nil.
+- Unseenlabs: EUR 112.5M "raised to date" on its own page (7.5 + 20 + 85).
+- ZyG: "$118M in seed and A rounds" on its own page; equity/credit split not stated.
+- Permutive: "$105 million to date" on its own page.
+- ForwardX Robotics: "total to over $100 Million" after its C round (own timeline).
+- Sortera Technologies: USD 129.9M, my addition of four rounds named in headlines on its own news page; equity/debt not confirmed.
+  NOT the Swedish Sortera that check.py answers ALREADY DELIVERED for (same name, different company). The lead's sector
+  (Pharma) and investor (RA Capital) are wrong for it.
+- IVX Health: USD 100M growth investment from Great Hill (investor page, Sept 2021): exactly at the threshold; since acquired
+  by Linden Capital Partners. Own site refused (403).
+- AtoB: USD 112M equity (Banking Dive, 6 Feb 2024; press figure, kind "estimated"). The Sept 2024 Series C (USD 130M equity
+  and debt) was seen only in search results and is not counted.
+Route A, other:
+- Hive Box (Fengchao): revenue CNY 3.8bn in 2023 (Yicai, from the HK prospectus). NOT listed: prospectus lapsed Feb 2025, IPO
+  stalled, investor lawsuit (Yicai, 22 Oct 2025); a search on 7 Dec found no listing since. Listing status after Oct 2025 open.
+- BUX: parent backing; wholly owned by ABN AMRO since July 2024, own brand, eight countries. AFM fine of EUR 1.6M (March 2025).
+- Equatys: parent backing; up to USD 1bn equity COMMITTED by Space42 and Viasat (Khaleej Times, 14 Sep 2026). Pre-operational,
+  formation subject to closing conditions, own site refused (403): confidence low.
+Route B (2): Logz.io (USD 99M by its own timeline, last round 2019; support: 1,400+ SaaS customers); Positive (EUR 70M revenue
+  2025 on its own page; 400+ staff, independent, French Tech 120).
+Route C on indicators (12): Peregrine Energy Solutions (52 projects, 9,600+ MW; the Crunchbase "USD 1.2bn" is debt and
+  financings, not equity), TEC Equipment (28+ dealerships, family-owned), Aras (Airbus, Microsoft, GE, Nissan; Gartner Leader;
+  owner not on its site), YER (24 offices; Inflexion per the lead), Onecom (650+ staff, 70,000 business customers, LDC),
+  Shippeo (Renault, Coca-Cola HBC; Gartner Leader; 200+ staff), Tesca Group (6,000+ staff, 38 sites, 17 countries), The Erb
+  Group (1,500+ staff, 800+ power units), Weishardt (430 staff, 4 plants, 85% export: a weak Route C case, confidence low),
+  Shields Health Solutions (nearly 80 health systems; now standalone under Sycamore Partners), project44 (1.5bn shipments,
+  69 named customers incl. Ford, Toyota, Pirelli, Lenovo; funding figure not on a page), TheSoul Group (see below).
+
+FOR THE LEAD TO DECIDE
+- TheSoul Group (MAIN, Route C): Cyprus head office, but the founders are Russian nationals and the group grew out of AdMe in
+  Kazan (Wikipedia). The pages opened do not say whether Russian operations or ownership links remain. Marked in `compliance`.
+- Serapha Bio (WATCH): merger agreement with Boundless Bio plus a USD 230M private placement announced 23 June 2026. If the
+  merger closed, its shares trade and it must be left out. Closing not confirmed.
+- Felix Pago (DUPS): matched to "Felix" on the master's Neobanks & Payments tab on name and sector only (no website on that row).
+- SSG.COM (WATCH): inside the listed Shinsegae / E-Mart group and "SSG" is the group's own abbreviation: separate prospect or not?
+- Tepe Servis ve Yönetim (WATCH): subsidiary of Bilkent Holding, which is already delivered.
+- Tesca Group: Lada (AvtoVAZ) is among the client logos on its site.
+- Teknopark İstanbul (DUPS, "not a commercial prospect"): decided on the lead's own description; its site refused (403).
+
+WATCH (38)
+With a page but no route shown (the Crunchbase or Clay figure is marked unverified in each):
+Soul Machines, Remodel Health (200+ staff, 6,000 organisations; Hercules loan per the lead), SSG.COM, Tenglong Holding Group
+(2019 claim of a contract value "of up to" CNY 26bn, unconfirmed by Morgan Stanley; site not answering), Bizay, Víssimo Group
+(input 'Evino': Evino is a brand of the group), Oshi Health, Loam Bio, WM Motor (bankruptcy 2023, new restructuring investor
+Sept 2025), Tepe Servis ve Yönetim, Autograph, Mediafly (USD 80M raise in a headline, undated), Numa (USD 59M in 2023 on the
+investor's page), Statespace (Aimlabs), Skedulo, UnitX, Shenzhen Rural Commercial Bank (site read, no financials on it: very
+likely qualifies once an annual report is read), Wandelbots, Serapha Bio, NomuPay (investor page: Dublin, about 200 staff),
+Variantyx, Lightbits Labs, Kinéis, UJET, Goldbelly, Tera, Precirix (EUR 80M Series B 2022; Gimv exited 2025; site did not
+resolve), INSHUR, Dominion Dynamics (CAD 17M navy contract, Dec 2026), LiveMe (USD 50M Series B 2017 on its site).
+NO PAGE (written to WATCH with the lead's figure marked unverified, as brief_b04 asks):
+- SODA Inc. (soda-inc.jp returned only the company name; /company 404)
+- Theta Labs (thetatoken.org returned only its title line)
+- Qogita (qogita.com 403, refused; no other page)
+- Divarian Propiedad Joint Venture (divarian.com 503 twice; may be an asset-holding vehicle)
+- PipeBox (no website in the lead; a web search found no such company)
+- Gold Tree Studios (goldtreestudios.com 503)
+- HyperVault AI Data Center (no website in the lead; may be a single project)
+- CNEX Labs (cnexlabs.com 503 three times)
+
+DUPS (15)
+- check.py hits: Yinwang Smart Technology (ALREADY DELIVERED as Yinwang), Miaoshou Doctor (alias of Yuanxin Technology, ALREADY
+  DELIVERED), Felix Pago (IN MASTER as Felix), TikTok USDS Joint Venture (TikTok is a current F1 partner).
+- Not a separate company: TECNO MOBILE NIGERIA (country page of a Transsion brand; Transsion is listed, SSE 688036), TER
+  Centre-Val de Loire (SNCF Voyageurs; SNCF IN MASTER), Times Passion Trails (Times of India initiative), The Hot Plate (a unit
+  of Tag; site refused), Terumo Aortic (Terumo group company under the parent's brand; Terumo LISTED?), Peak ("now part of UiPath").
+- Not a commercial prospect: Teach India (CSR initiative of The Times of India), Teknopark İstanbul (state-sponsored technology
+  park), Park Properties Housing Association (regulated housing association), Starwood Real Estate Income Trust-Apollo JV
+  (holding vehicle by its name), Round-the-Clock renewable energy project (single project by its name). The last two were
+  decided on the name alone: no website in the lead and nothing opened.
+Listed companies found: none among the 80 themselves.
+
+check.py: run on all 80 names with and without website, then on names without legal suffix, English and local-language forms,
+former names, brands and parents (about 250 names in all). Notable answers: Felix / Félix IN MASTER; Yinwang ALREADY DELIVERED;
+Yuanxin Technology ALREADY DELIVERED; Sortera ALREADY DELIVERED (the Swedish company, not this one); "The Soul Group" ALREADY
+DELIVERED as Soul (the Shanghai social app, a different company from TheSoul Group); Bilkent Holding and Walgreens ALREADY
+DELIVERED (parent of Tepe; former owner of Shields); Huawei, SNCF IN MASTER; Terumo, ABN AMRO, E-Mart, Shinsegae LISTED?;
+"Tamron Holding Group" LISTED? is the Japanese lens maker, not Tenglong; TikTok F1 PARTNER. POSSIBLE answers for Aras, SODA,
+Numa, Positive, Peak and Tera were near names of other companies.
+
+ACCESS. WebFetch and WebSearch only; no curl, no script, no search-engine page, no crunchbase.com page.
+Refused and left (final): teknoparkistanbul.com.tr 403; thpcreates.com 403; equatys.com 403 (www answered 503 first);
+ivxhealth.com 403; qogita.com 403; nomupay.com 403; numastays.com 429; fintechfutures.com 403.
+Not answering, not a refusal: tenglonghd.com 503 (three tries), cnexlabs.com 503 (three), fcbox.com 503 (two), wm-motor.com 503,
+divarian.com 503 (two), goldtreestudios.com 503, precirix.com did not resolve. kineis.com/en redirects to an unfamiliar host
+(naju3124.odns.fr): not followed; the French home page was read instead.
+Wikipedia opened for Transsion, Weltmeister (marque) and TheSoul Publishing; five other article titles returned 404.
+WebSearch: 6 of 6 used (AtoB, Treeline, Hive Box, Tenglong, PipeBox, Equatys). Nothing seen only in a search result was written
+as a figure: the AtoB Series C, Equatys "formally established" and Tenglong's Beijing base are named as unread in the records.
+
+WHAT WAS NOT DONE
+- Signals page not read (signals_checked "no") for MAIN: YER, ZyG, Tesca, Positive, Weishardt, IVX Health, TheSoul Group,
+  Equatys (no news page found, or the site refused).
+- Head office not found on a page for ForwardX, Aras, Ottimo, ZyG, project44, Equatys (left empty); Unseenlabs "France" rests
+  on its French state investors; Soul Machines, Skedulo, UnitX, Lightbits, LiveMe, SODA, Theta carry the lead's country.
+- Year-only signal dates (for example "2026") are as the page gives them.
+- The Crunchbase figures of the 30 WATCH companies with a page were not found on any page in two to three fetches each; an
+  investor press release or a funding article would settle most of them (UJET, Autograph, Skedulo, Goldbelly, Oshi Health,
+  Lightbits, Kinéis, Wandelbots, Loam Bio, NomuPay, INSHUR, Dominion Dynamics, Variantyx first).
+Scratch: scratch_h520/ (w.py record helper, args.json). No web page was saved to disk.
