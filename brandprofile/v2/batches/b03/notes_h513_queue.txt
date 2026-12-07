@@ -1,0 +1,50 @@
+h513_queue - queue researcher, 7 Dec 2026 (the 30 Nov run of this key left no MAIN, WATCH or DUPS lines, so all 80 input lines were worked from the start).
+INPUT in_h513.jsonl: 80 lines, all worked: MAIN 14, WATCH 42, DUPS 24.
+check.py (name, name with website, without legal suffix, English form, parents): every input name NEW except POSSIBLE for Carrera (Carrera Toys, b02: a different business),
+Humani (Humanis Saglik: different), Dat A/S (DataStax etc.: different), Albert Invent ('Albert' on the master's Domestic / All New Brands tabs: a different entry, flagged in the record).
+Parents: Ennismore ALREADY DELIVERED (Mondrian), Grupo Calvo IN MASTER, SNCF IN MASTER (SFERIS kept, own brand), Power International Holding IN MASTER (Tele2 Kazakhstan kept, own brands),
+Transdev ALREADY DELIVERED (Corolis), Bain Capital ALREADY DELIVERED (Tingstad kept), Neuhaus ALREADY DELIVERED (sister of Jeff de Bruges), HP and Warner Bros. Discovery F1 PARTNER,
+LISTED?: Serco Group, John Wood Group, Skylark Holdings, Sigdo Koppers S.A., New Hope Dairy.
+
+RESEARCHED
+MAIN (14)
+ A: Lilac Solutions (equity USD 315.8M, rounds listed on its own page, last 2024); Jeff de Bruges (EUR 141m 2025, profitable; Bois Sauvage, listed, completed its acquisition Apr 2026);
+    Tele2 Kazakhstan / Altel (sold to Power International Holding for USD 1.1bn, Wikipedia; operator's own page still names Kazakhtelecom); Tingstad (SEK 3.8bn, year not stated; Bain Capital majority);
+    SFERIS (EUR 142.1m 2023, fr.wikipedia; 100% SNCF Reseau); Ningxia Xiajin Dairy (about RMB 1.5bn, reported May 2020 = old; 2026 ranking shows RMB 1bn+; New Hope Dairy subsidiary).
+ B: Sukesan (JPY 15.2bn FY Aug 2024 + Skylark's JPY 24bn purchase and funded roll-out); Nutrivet Serv (RON 408m 2024, net profit RON 10.4m: thin support, said in the record).
+ C: OUTRIGGER (31 hotels / 5,600 rooms, 5 countries, KSL-owned); Exterior Plus (15,000 panels, airport and shopping-centre contracts; the lead's 'US home improvement' label was wrong: it is the Spanish outdoor advertising firm);
+    DAT (24 aircraft, 4 countries, DKK 732m list turnover); Maria Mallaband Care Group = Mmcg Topco Holdings (70+ care homes, rank 22 West Yorkshire); Ingenieria Civil Vicente (2,000+ workers, Portal Chile rank; the two overlap in part, said);
+    Masterlease (47,000 cars; now PKO Masterlease S.A., being integrated into listed PKO Bank Polski: may stop being a separate brand).
+WATCH (42): Cotelac (EUR 21m, loss-making), Network 10 (losses, owner weighing sale or closure; parent owns Paramount+), myTomorrows, Finnoleum, Luc Pauwels (EUR 72.9m, lead figure), Ningxia Wanxi Construction,
+ Peaco Foods (AUD 157m, ATO), CET UK (HomeServe since 2021), Shoppers Supermarkets (7 stores), Carrera (borrower not identified), Otoktone 3i (AUM EUR 2.06bn), Zolotas, Aranya, Albert Invent (USD 55M Series B Oct 2026; total not stated),
+ Applied Carbon (USD 21.5M), ChargePoint Technology, EverReal, NextDrive (IPO guidance approved Oct 2026: check listing), Deeping Source, Basis Theory, Blue Whale Energy, KAIO, HelpSaude, LinqAlpha, EZ Texting (230,000 customers, 'profitable'),
+ Cotemp Sensing (about EUR 20m), Sulbing (600+ stores but franchisor revenue KRW 12.8bn in 2020), CKSource, Pacifica Hotels, CETA Insurance, Shrijees, Jefferson's Restaurant, Beijing Silian, Native Digital (NATIVEBS), Palatine AM,
+ FinnSonic, Shalfa, Shenzhen Horn Audio, First Rent A Car Norway (Hertz licensee, NOK 1.14bn), Codestone = Morris Topco Limited (FPE Capital; 250 staff), Hunca Cosmetics (60+ export countries), Australian Tool Corp (AUD 155m, business not identified).
+
+LEFT OUT (DUPS 24)
+ listed: Ovintiv (NYSE: OVV); Secuoya Content Group (BME Growth: SEC; price panel did not load, so current trading not re-confirmed); Beijing Shuidi Technology Group (group entity of Waterdrop Inc., NYSE: WDH; entity link from a people-profile page, not a registry).
+ not a separate company: Chatmeter (part of Alchemer since 2025), Mondrian Hotels (Ennismore brand), Serco Space Services - Europe Careers (careers page), Sewells MSXI (arm of MSX International), Calvo Distribucion Alimentaria (Grupo Calvo),
+  HP Indigo (HP division), Wood Engineering and Consultancy Colombia (national entity of Wood), New Line Cinema (Warner Bros. unit), Monkey 47 (Pernod Ricard brand), Hydro Extrusion Lichtervelde (Norsk Hydro plant),
+  Campodulce Curados (Grupo Jorge entity, shown as dissolved), Ingenieria y Construccion Sigdo Koppers (same-brand arm of listed Sigdo Koppers; figures kept in the DUPS note in case the rule changes).
+ not a commercial prospect: Humani (hospital network), Rajshahi Krishi Unnayan Bank (state agricultural credit bank), Corolis (public bus network run by Transdev), Iafpef JJ Limited (investment vehicle), Carrying (a 'Carrying Value' column heading, not a company).
+ closed or acquired: Cornships (all ships sold, past tense), Segantii (fund closed May 2024), CyberMDX (marked 'Acquired'), RanksTel (assets sold end 2023; 'appears closed').
+
+NO PAGE (written to WATCH with the lead's data, marked unverified): Carrera (SEC filing not reopened; name does not identify a company), Shrijees Supermarkets (shrijees.com does not resolve), Shalfa (empty page; shalfa.com parked),
+ Blue Whale Energy (investor page has no description), Ningxia Wanxi Construction and Beijing Silian (list entries only), Australian Tool Corp (ABN record only).
+NOT RESEARCHED: none.
+
+REFUSED OR FAILED SITES (none retried by another route): trendstop.levif.be 403; msxi.com 403; woodgroup.com 403; zolotas.gr 403; bbtnews.com.cn 403; expressandstar.com 403;
+ 503: cet-uk.com (twice), sewells-msxi.com, rakub.org.bd; did not resolve: cornships.com, cybermdx.com, skic.cl, rankstel.net, shrijees.com, firstrentacar.no;
+ 404 on guessed addresses (lilacsolutions.com/company, outrigger.com/newsroom, kslcapital.com/portfolio, jeff-de-bruges.com/fr/qui-sommes-nous, mytomorrows.com news pages, basistheory.com/about, codestone.com/about-us,
+ hunca.com.tr about, hertz.no/p/om-hertz, kincrome.com.au/about-us, sferis.fr/actualites, palatine-am.com/qui-sommes-nous, en.wikipedia Monkey_47, MSX_International, Altel, zh.wikipedia 水滴公司);
+ empty or script-only pages: waterdrop-inc.com, shuidi-inc.com, baike.baidu.com, shalfaintl.com.sa, hertz.no home, sulbing.com. SEC and LinkedIn were not fetched. Wikipedia opened normally today.
+WebSearch used: 6 of 6 (Beijing Shuidi twice, Horn Audio, Xiajin Dairy, Segantii, CET UK). Figures seen only in a search summary were not used as figures: Xiajin and CET were then read on a page (cnfin.com, thebusinessdesk.com);
+ Segantii's July 2024 capital-return detail and CET's '300+ staff' stayed out of the fin fields. No search-engine page fetched. No git. No Apollo, Clay or Crunchbase calls.
+
+LEADS SEEN WHILE RESEARCHING (not in any file per found.py; queue mode has no DISC file): Alchemer (KKR majority since 2022; bought Apptentive 2023 and Chatmeter 2025), Banque Populaire Grand Ouest, Huanmei Dairy,
+ CallFire Inc. (EZ Texting's entity), Correge (Cotemp Sensing's brand). Already on the register as their own leads: MSX International, HomeServe, Codestone, Grupo Jorge, J&J Africa, Forescout, Rangs Group, Banque Palatine.
+
+POINTS FOR THE BUILD
+ - Same-brand rule: Masterlease (renamed PKO Masterlease in Feb 2026) is in MAIN with the parent marked; ICSK went to DUPS under the rule. Both are judgement calls.
+ - Feed / access: nothing was read through a data feed. Companies House search and company pages, the ABN lookup page and largestcompanies.com pages were opened as ordinary pages with WebFetch.
+ - Old figures flagged in the records: Xiajin (2020 report), Sulbing (2020), Masterlease market value (2014), Tele2 subscribers (2018).
