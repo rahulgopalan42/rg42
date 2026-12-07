@@ -1,0 +1,88 @@
+h518_queue (queue researcher), 7 Dec 2026. INPUT in_h518.jsonl: 80 lines, all processed (MAIN 31, WATCH 37, DUPS 12).
+WebSearch: 6 of 6 used (Musicow, Imperative Care, Standard Robots, Playtomic, Atlas HXM, Justworks). A figure seen only in a search
+result is marked kind "estimated", source "search snippet of <url>" (Playtomic's 2021 Series C; Justworks revenue). No crunchbase.com page
+was fetched. No git. Scratch: scratch_h518/ (add.py, lib.py).
+
+RESEARCHED
+MAIN (31)
+Route A on a page-stated figure (11): Betterment (AUM USD 70bn+ at 10 May 2026; written under the "Makara by Betterment" line),
+Impossible Foods (USD 1.3bn over 12 rounds per Wikipedia, last round Aug 2020; own site refused), Rogo (USD 160M Series D, Apr 2026,
+headline in its own newsroom), Musicow (KRW 214bn cumulative = USD 156M, Korea Economic Daily 23 May 2023), Imperative Care (USD 150M
+Series E, Sidley page of 7 Aug 2024), Tonik ("over US$150M" raised, own About page; no rounds or dates), Manticore Games (USD 145M:
+three rounds added from Wikipedia, last Mar 2021), Justworks (USD 143M total at Jan 2020, release copy on trainingindustry.com; own site
+refused), Fosun United Health Insurance (REGISTERED CAPITAL RMB 1.01bn = USD 141.5M on its disclosure page: decide whether paid-in
+capital counts as equity funding), Talon.One (USD 135M round, Sifted headline on its press page; Adyen agreed to buy it for EUR 750M in
+Apr 2026), Zephyr AI (USD 111M Series A, Mar 2024, own news page).
+Route B (1): ecobee (USD 770M purchase by Generac 2021 per Wikipedia; support = parent backing; no own revenue published).
+Route C on indicators (19): ViiV Healthcare (1,600 staff, 15 medicines; GSK 78.3%), Oui Care (20,000 staff, ~700 agencies; revenue
+EUR 450M 2024 on French Wikipedia, flagged unsourced there, marked estimated), Belstar Microfinance (1,312 branches, 11.5K staff, loan
+book INR 8,222 crore; fit is nil), THG Ingenuity (195 markets, 1,500+ robots, blue-chip clients; owner not on the page), Playtomic
+(6,000 clubs, 66 countries, 4.7M players; equity on pages USD 66M), Tala (14M customers, USD 8bn lent, 7 countries; USD 150M is debt),
+Vidio (40M users 2020, largest Indonesian VOD 2022, Premier League rights; SCM/Emtek subsidiary), Atlas HXM (entities in 160+ countries,
+"largest direct EOR"; Sixth Street equity is "up to" USD 200M, not counted; own site failed to load), Servion (1,000+ staff, Costco,
+Citibank, AT&T), Cymulate (1,000+ customers in 50 countries, 8 offices), Clear / ClearTax (700,000+ businesses, "India's largest
+e-filing site"), GIPHY (1bn+ daily reach; Shutterstock paid USD 53M in 2023), Ridecell (500K+ assets, 14+ countries), XYZ Robotics
+(offices in 6 countries; BAUHAUS, NITORI), Vanguard Renewables (GIP/BlackRock; "largest food waste-to-RNG platform"; IKEA, CMA CGM),
+Shanghai Media Group (state broadcaster; channel network; no figures), Chaitin Tech (5,000+ customers, IDC WAF share 14.4%; owner not
+stated), Cuemath (200,000 students in 80+ countries, 4,000 tutors), Varjo (weak: 180 staff, 120+ defence programmes, 3 office countries).
+WATCH (37): no route shown on a page. Funding is only a Crunchbase row (unverified) for: Variational, v2food, Webuy (Jingling), Roland
+Foods, johnnie-O, PaySimple, Paragraf, UroMems, Crescendo Biologics, PrognomIQ, Patra Corporation, Oatside, XMOV, Teachmint,
+Telexistence (strong signals: FamilyMart national rollout Jan 2027, Seven-Eleven Japan), Erebor Bank, ConnexPay, Ori Biotech (USD 120M
+ten-year contract, Sep 2026), Rhino (now trading as Greenlight Rent), Totango (now "Odie"), Faraday Pharmaceuticals, Nexteam Group,
+Crux AI (USD 5,000M row looks like a commitment), Coinone, Una Brands (own page says "over US$100M in funding", equity/debt not split,
+so not counted), United Rugby Championship (ex Guinness Pro14; a rights holder that sells sponsorship), BAI Communications (Australia).
+Part figures on a page but below the routes: Eye Security (EUR 60M Series C Jul 2026 = USD 66M; earlier rounds not read), Standard
+Robots (revenue RMB 301.5M 2025 = USD 42M; loss-making; third Hong Kong listing application Jul 2026, NOT listed), VEO Oy (EUR 69.1M
+turnover from the lead's list = USD 76M, no support stated), Ioxus (one USD 21M round in 2014; site does not resolve).
+BDC borrowers with no company figure: L&S Mechanical, Zilliant, Pendulum Therapeutics. Clay bracket only: NRT, Odeko, Extend.
+
+LEFT OUT (DUPS 12)
+Master: Chelsea Football Club (IN MASTER as Chelsea F.C.), ASI (IN MASTER as Air Space Intelligence), Aligned (IN MASTER as Aligned Data
+Centers), Galvanize (Sofinnova's "Galvanize" = Galvanize Therapeutics on the master; see below).
+Already delivered or researched: Intersect Power (delivered b01 as Intersect; intersectpower.com redirects to intersect.com),
+JD Digits (= JD Technology, researched by k10_china_hk_tw; the lead's site shows only 京东金融).
+Listed: China CITIC Financial Asset Management (SEHK: 2799, ex China Huarong).
+Not a separate company: AEP Transmission (American Electric Power's transmission business), American Tower Corporation Europe (regional
+business of American Tower; its site refused), Enbridge - Westcoast pipeline JV (asset-level vehicle; Westcoast Energy is an Enbridge
+subsidiary), Hopin ("Hopin is now RingCentral Events").
+Closed or merged away: Powin (powin.com redirects to flexgen.com; FlexGen's page does not mention Powin).
+
+NO PAGE (kept on WATCH with the lead's figure marked unverified, per brief_b04)
+PrognomIQ (news page returned no text), Faraday Pharmaceuticals (404 on both addresses), Erebor Bank (site shows only its name),
+Odeko (pages returned only titles), Coinone (403), Webuy (lead's site 503; only the Qiming portfolio line was read), Ioxus (host does not
+resolve; IFC disclosure page read). Not researched at all: none.
+
+SITES THAT REFUSED (403; not read by any other route): playtomic.com, justworks.com, impossiblefoods.com, coinone.co.kr,
+americantower.com, www.standard-robots.com, massdevice.com, eu-startups.com, citybiz.co. For these companies I used other public
+sources (a press-release copy, a law firm's deal note, Wikipedia, trade press) or wrote "no page".
+To check: en.standard-robots.com was read first and opened normally; www.standard-robots.com then answered 403, after which I read
+neither. If the earlier read should not count, the product list, the customer industries and the "400+ customers" line in that WATCH
+record are what came from it (the EqualOcean article also states the 400+ customers; revenue, loss and listing status are from EqualOcean).
+Server or technical failures (not refusals): shuaibaoshop.com and jdt.com.cn 503; chaitin.cn/en/about 503 once, then the home page
+opened normally on a later try (say if a 503 should be treated as a refusal: the Chaitin record rests on that home page);
+atlashxm.com "header overflow" on three addresses; ouicare.com redirect loop; musicow.com 301 with no target; ioxus.com and
+archive.ridecell.com do not resolve; several guessed About/News addresses 404.
+
+FOR THE MAIN SESSION TO DECIDE OR KNOW
+1. Fosun United Health Insurance qualifies only if registered capital counts as equity funding (flagged in its exception_note).
+2. BAI Communications (Australia) calls Boldyn Networks (delivered, b03) its "sister organisation" under CPP Investments: one prospect
+   or two? It is on WATCH either way; the USD 1,946M Crunchbase row belongs to the old group name.
+3. Betterment is written under the Makara line. found.py shows Betterment also as an unresearched Crunchbase lead: avoid a second copy.
+4. Galvanize: the lead mixed two companies. The Sofinnova entry is the med-tech company on the master (DUPS). The website and USD 145M
+   row belong to galvanize.com, a tech-training firm (Hack Reactor; "300,000+ technologists upskilled", "3,000+ organizations"), not
+   researched: owner not read on a page.
+5. PATRA: the Global Brain (Japan) portfolio name was matched to the US firm Patra Corporation (insurance back office); the Japanese
+   company was not identified.
+6. FlexGen (flexgen.com: 25+ GWh, 200+ projects, 10+ countries) is where powin.com now points; check.py says NEW, found.py says an
+   unresearched Crunchbase lead.
+7. Talon.One: Adyen agreed to buy it (Apr 2026); completion not read. Intersect: Google "paid USD 4.75bn" per a podcast title on its site.
+8. Clear (ClearTax): check.py flags "Clear" as a Red Bull Racing partner; the pages read show a different company, not confirmed.
+9. Lead errors corrected: VEO Oy's site is veo.fi (veoride.com is another company); NRT is Chengdu NRT Medtech, China (the Clay row said
+   United States); Servion's site says US-headquartered (lead: India); Tala's HQ is not on its site (lead: Kenya).
+10. On about ten lines the lead's usd_m does not match its figure text (Ioxus 159.2 against "IFC USD 5M", Fosun 113.9, Belstar 111.4,
+   L&S 140.8, Zilliant 127.4, Pendulum 120.9, ASI 359, Makara 335, NRT 330.6, Odeko 322): the number looks like a Crunchbase total
+   attached to another source's row. I kept it only as an unverified lead figure.
+11. Parent listings not read on a page: GSK (ViiV), Muthoot Finance (Belstar), Adyen (Talon.One), BlackRock (Vanguard Renewables).
+   Shutterstock (GIPHY), Generac (ecobee) and EverCommerce (PaySimple) are "listed" only on check.py's listed-company list.
+12. News page not opened (signals_checked "no"): Musicow, Atlas HXM, Justworks, Tonik, Cuemath, Servion, Clear, Ridecell, THG Ingenuity,
+   Chaitin (left at the default).
