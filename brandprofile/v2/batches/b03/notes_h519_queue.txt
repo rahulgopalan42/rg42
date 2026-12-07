@@ -1,0 +1,125 @@
+NOTES h519_queue (queue mode). Input: in_h519.jsonl, 80 lines. One run, 7 Dec 2026. No earlier output existed for this key.
+
+RESULT: MAIN 39, WATCH 33, DUPS 8 = 80. Every input line has exactly one line in one of the three files (field input_name).
+Routes in MAIN: A 16, B 3, C 20. My route and the scorer's recomputation (score.route) agree on all 72 records.
+
+MAIN (39)
+Route A (16), figure read on a page:
+- SkyDrive: cumulative funding over JPY 43bn after a JPY 8.3bn pre-Series D (press release of 4 July 2025 on verticalmag.com).
+- ClassPass: USD 1bn valuation of January 2020 (Wikipedia; old, before Mindbody bought it in Oct 2021). Subsidiary of Mindbody / Playlist;
+  Mindbody is IN MASTER, so the parent is marked. Rounds on Wikipedia add to about USD 524M (sum made by the page reader: kind estimated).
+- DexCare: 'Over $146M invested' (company page, a stated total, no round dates).
+- Anyfin: USD 112M, rounds added by me from headlines on the Northzone page (equity vs debt not confirmed; last round Jan 2023).
+- VisionPower Semiconductor Manufacturing (VSMC): parent backing; VIS USD 2.4bn (60%) and NXP USD 1.6bn (40%) of equity (NXP release, June 2024).
+- Neurophos: USD 117.2M, Series A USD 110M (Jan 2026) + seed USD 7.2M (Dec 2023), added by me from its news page.
+- Flink: about USD 750M of funding and a USD 2.1bn valuation at end 2021 (Wikipedia; old). Distress noted (French unit bankrupt 2024).
+- Ramp Network: '$134M funds raised' (home page); About page: total over USD 130M after the Nov 2022 Series B.
+- Sereact: USD 143.5M, USD 116M Series B (site banner, undated) + EUR 25M Series A (Jan 2025), added by me. Mercedes-Benz, BMW and DHL
+  logos; Nico Rosberg among Series A backers (headline on its news page).
+- Zesty: '$116M in funding' (company About page, a stated total).
+- Instinct (Spear Street Technology Inc.): USD 1bn Series C at USD 10bn (28 Sept 2026) + USD 250M a month earlier (SiliconANGLE). Press, kind estimated.
+- BrainCo: about USD 300M from the rounds Wikipedia lists (last: about CNY 2bn in Jan 2026). Filed confidentially for a Hong Kong IPO in
+  Jan 2026: unlisted when read; leaves the list if it lists.
+- Genesis Global: USD 250.7M, four rounds on the company page added by me (last: USD 200M Series C, 2022).
+- Moneybox: over GBP 23bn of customer assets, about GBP 800m valuation (secondary sale, July 2026), revenue over GBP 115m in 2025, third
+  year of profit (The Next Web citing the FT). Its own site refused (403).
+- Hex: 'a $100m fundraise' (company blog, 27 Oct 2026); over 2,000 customers.
+- Alpian: CHF 106.2M, three rounds on the company page added by me; majority owned by Fideuram - Intesa Sanpaolo Private Banking (parent marked).
+Route B (3):
+- Mode Mobile (input 'MODE Inc', website mode.inc): USD 95.5M 'invested to date' from about 64,569 retail investors (Reg CF/A/D). Self-reported
+  claims; the USD 999M 'valuation' is the company's own offering price and is not counted. conf low, compliance note written.
+- Storyblok: USD 80M round (Bloomberg headline of June 2024 on its press page); enterprise customers incl. adidas and Renault.
+- HighLife Medical: 'USD 90+ Million' raise (22 Sept 2026) with two CE Marks in 2026.
+Route C (20): WSC Sports, ZEDEDA, 360Energy, Greenhouse, Cognism, Aerospacelab, DispatchTrack, Proxymity, UpGuard, Transportadora de Gas
+del Perú (TGP), Skello, Ayla Networks, Sanity, Descartes Underwriting, Snappy, PatientPoint, and, on the letter of the rule with conf low,
+Healthy.io, Lightyear, HYPR and ChipAgents.
+
+JUDGEMENT CALLS THE BUILD OWNER SHOULD KNOW (Route C)
+- For software companies I counted a customer count and named enterprise customers as two indicators (Cognism, Greenhouse, Snappy, Sanity,
+  UpGuard, Skello, ZEDEDA). If that is read as one fact stated twice, Cognism, Greenhouse, Sanity and ZEDEDA fall back to WATCH; the others
+  have a further indicator of a different kind (countries, volume).
+- Healthy.io, Lightyear, HYPR and ChipAgents were first written to WATCH and then moved to MAIN because their pages show two indicators
+  of the kinds the brief lists (operations in 3+ countries, users or assets, named enterprise partners). They are small or young: conf low.
+- Proxymity: 'Broadridge has acquired Proxymity' (company post, 1 Dec 2026; price not given). Kept as its own brand with the listed parent
+  marked; if it is folded into Broadridge it is no longer a separate prospect.
+- PatientPoint: the New Orleans Saints partnership (Jan 2025) is recorded as a signal, not as a sponsorship: the page does not say that
+  PatientPoint pays for rights. (As a sponsorship the scorer would have given Route A on 'substantial sponsorship'; not supported.)
+
+WATCH (33)
+With a page, no route shown: Prolific Machines, Pitch, Inspirna, Entact Bio, Pika, E.care, Linework (now Booooooh), CMC Capital, Petal, Jüsto,
+Hydrolix, PCG Power, Vanqua Bio, Tantan, Quid, Edeniq, NHN Cloud, Verana Health, minuteKEY, Enigma, Healx, Inworld AI, Lakefield Veterinary
+Group, TalbotFORCE, Percepto, Evozyne, WeTravel, Mesh Payments, Daily Harvest, Fuse.
+For most the only financial lead is a Crunchbase total (a database row): it is kept as an unverified fin entry (kind estimated, source
+'Crunchbase row (database; not read on a page)') and counts for nothing. Clay brackets likewise.
+NO PAGE (written to WATCH with the lead's figure marked unverified, as brief_b04 asks):
+- Shenzhou Automotive Technology: no website in the lead; one search under the English name found no such company.
+- Ramcharan: ramcharanco.com answered 403; no other source read. The lead's USD 4,132M is implausible for an unlisted trading company.
+- MOON-X: moon-x.com and /company returned only their titles (content loaded by script); nothing else read.
+
+DUPS (8)
+- IN MASTER: LayerZero (as LayerZero Labs); Mitti by SafetyCulture (SafetyCulture under a new name, same Surry Hills address).
+- Not a separate company: Xpansiv Managed Solutions (product line of Xpansiv, IN MASTER); RIVIGO (part of Mahindra Logistics, per the
+  lead's own text; the Mahindra page did not name it); PowerCo JV (not identifiable; PowerCo IN MASTER); Greystar CPP U.S. Build-for-Rent
+  JV (investment vehicle by its name; Greystar ALREADY DELIVERED; no page read).
+- Not a company: EOSIO (blockchain protocol of Block.one, IN MASTER; the USD 4bn was an ICO token sale).
+- Listed: Talbros (Talbros Automotive Components Limited; SEBI LODR disclosures and a Stock Price section; exchange codes not on the pages read).
+- Public body, charity or university: none in this input.
+
+TWO COMPANIES BEHIND ONE LEAD (the register merged a name from one source with a website or figure from another)
+- MODE Inc: website mode.inc is Mode Mobile (Chicago, researched); the Global Brain portfolio company 'MODE, Inc.' may be another firm (not checked).
+- E.care: the lead source describes the Belgian E.care of Turnhout (bought by Emeram in 2017, record written); ecare.nl is the Dutch Ecare of Enschede.
+- Lightyear: record is the investment platform (lightyear.com); lightyear.one is a Dutch solar-vehicle technology company (opened once, no figures).
+- Quid: record is quid.com (consumer and market intelligence); the lead source is about the Italian Quid Informatica (unquote.com answered 429; not researched).
+- Fuse: record is f.energy (fusion energy); the lead source (Golden Gate Ventures) lists a South-East Asian insurtech (fuse.co.id returned only a redirect; not researched).
+- CMC: record is CMC Capital (cmccap.com, investment firm); the database row is filed under CMC Inc., and the page does not state the relation.
+- Tantan: listed under a Korean investor with HQ South Korea; the app site names no operator. Not confirmed whether it is the Chinese app.
+
+LEAD FIGURES A PAGE CONTRADICTS OR DOES NOT SUPPORT
+TalbotFORCE (Clay USD 500M-1B; company page: revenue about INR 120 crore in 2023); Genesis Global (Clay funding USD 10M-25M; company page:
+rounds of about USD 250M); BrainCo (lead USD 1,247M; rounds on Wikipedia about USD 300M); VSMC (lead USD 1,600M = NXP's share only);
+Flink (lead USD 1,498M; Wikipedia about USD 750M); Linework (lead USD 1,579M; nothing on its site supports it); 360Energy (lead about
+USD 100M; the IDB Invest page shows a USD 50M loan); Petal and Skello carried unlabelled figures (310.8, 283.1) that no page explains.
+
+check.py: run on all 80 names with and without website, then on names without legal suffix, English forms, former and trading names,
+new names found (Ectro, Booooooh, Mode Mobile, Spear Street Technology) and parents. Notable answers: Prolific Machines POSSIBLE
+(Prolific, a different company); Pitch POSSIBLE (PitchBook, different); Quid POSSIBLE (Quiddity Engineering, different); Entact ALREADY
+DELIVERED is a different company from Entact Bio; Mindbody IN MASTER (parent of ClassPass); Sonatrach IN MASTER, EIG ALREADY DELIVERED and
+Enagás LISTED? (owners of TGP, not TGP); Advent International IN MASTER (buyer of PatientPoint); Chobani ALREADY DELIVERED (no page
+read links it to Daily Harvest); NHN LISTED? (parent of NHN Cloud); Vanguard International Semiconductor LISTED? (parent of VSMC);
+Momo ALREADY DELIVERED is MoMo, another company. Several names are on the older 48-tab sheet (allowed).
+
+ACCESS
+Refused and left (final for that site): skydrive2020.com 403 (so skydrive.co.jp, the same company's other address, was not tried);
+classpass.com 403; goflink.com 403; moneyboxapp.com 403 (its support.moneyboxapp.com pages, which carry the shareholder updates, were not
+read: same company); wetravel.com 403; ramcharanco.com 403; fiercepharma.com 403; ir.hellogroup.com 403; unquote.com HTTP 429 on the
+second request (the first, the E.care article, had opened; the Quid article was not read by any other route).
+Not answering, not a refusal: eos.io did not resolve; pages that returned only a title or no text: brainco.tech, moon-x.com,
+entactbio.com (home), hydrolix.io/news, fuse.co.id; several guessed About or news addresses returned 404.
+Redirects followed to the company's own new address: aerospacelab.com -> ectro.space, linework.online -> linework.app, ramp.network ->
+rampnetwork.com, percepto.co -> percepto.com, 360energy.com.ar -> 360energy.solar, tantanapp.com -> thetantanapp.com.
+Tools: WebFetch and WebSearch only. No curl, no script fetch, no search-engine results page, no crunchbase.com page, no data feed.
+Wikipedia opened for ClassPass, SkyDrive, Flink, EOS.IO and BrainCo (404 for WSC Sports, Moneybox, Aerospacelab and Tantan).
+
+WebSearch: 6 of 6 used: PowerCo JV, SkyDrive, VSMC, Shenzhou Automotive Technology, Moneybox, Instinct.
+Seen only in search results and NOT used as facts: SkyDrive's JPY 12.4bn government grant and an August 2026 share allotment; Moneybox's
+2024 round (GBP 70m at GBP 550m) and aggregator funding totals; Instinct's earlier USD 100M round, San Francisco base and founding year;
+VSMC's later capacity figure and risk-production status (EDB release). The PowerCo JV line in DUPS rests on what one search did and did
+not find (PowerCo's joint ventures with Gotion and Umicore), not on a page.
+
+Sums made by me (rounds added, each round listed in the fin entry): Anyfin, Neurophos, Sereact, Genesis Global, Alpian, Instinct, BrainCo.
+Page-stated totals: SkyDrive, DexCare, Ramp Network, Zesty, Mode Mobile, Flink (Wikipedia).
+
+Signals: a news, press, blog or history page was read for 38 of the 39 MAIN records (signals_checked 'yes'); 'no' for HYPR (its news
+address returned 404). For Anyfin, ZEDEDA, UpGuard, Flink, Skello, Zesty and Cognism the page read showed no dated company event since
+December 2024, so their signals lists are empty. For some the 'news page' was the nearest thing available: Wikipedia's history section
+(ClassPass, Flink, BrainCo), an investor page's headlines (Anyfin), the investor-offering site (Mode Mobile), a lender's project page
+(360Energy), one press article (SkyDrive, Instinct, Moneybox).
+
+GAPS
+- HQ city or country not on a page for: WSC Sports, DexCare, ZEDEDA, Greenhouse, Aerospacelab, DispatchTrack, Proxymity, Cognism, Sanity,
+  Zesty, Hex, PatientPoint, Instinct, HighLife Medical, Ayla Networks, Genesis Global, Moneybox, Ramp Network, Lightyear (country taken from the
+  lead or from the entities named, and said so in 'outstanding').
+- Funding totals for the venture-backed WATCH companies: company sites rarely state them and the search allowance was six.
+- Not researched: the second company behind the Quid, Fuse and MODE Inc leads; Daily Harvest's current owner; who operates Tantan.
+- Marketing head named on a page only for UpGuard, Storyblok, Zesty, PatientPoint and Alpian (MAIN) and Percepto (WATCH).
+- Scratch files (helper scripts only, no web pages saved): v2/batches/b03/scratch_h519/.
