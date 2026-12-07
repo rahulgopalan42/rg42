@@ -1,0 +1,131 @@
+h544_queue (queue mode, 7 Dec 2026). INPUT in_h544.jsonl: 80 lines, all handled. Every lead is a Crunchbase cross-check row
+(found_by cb_equity_100m_private_active): the Crunchbase figure is kept in every record as an UNVERIFIED database row
+(kind "estimated", source "Crunchbase cross-check (database row, unverified)") and counts for nothing; crunchbase.com was not fetched.
+
+RESULT: MAIN 27, WATCH 43, DUPS 10 (27 + 43 + 10 = 80). Routes in MAIN: A 17, B 2, C 8.
+
+check.py was run on every name with and without its website, and on aliases, former names, parents and local-language names
+(Faze / FanCraze, Tides, Nuvemshop / Tiendanube, Kakao Page, Tsuneishi, Li Auto / Chehejia / 车和家, Momentis, Vero Fiber, 21 Invest /
+21 Tages, Marquee Brands, 国科离子, 凹凸租车, 首汽租车, 易捷行云, 快看漫画, 海普诺凯1897 and others). found.py was run on all 80.
+
+MAIN (route; what qualifies; where the figure was read)
+ A  Trase: USD 117.5M = 10.5M pre-seed (Nov 2025) + 107M seed (Jun 2026), rounds added, company newsroom.
+ A  FanCraze (lead name "Faze"): "Raised $100M+" stated on its own site; no round dates on the page (old funding possible).
+ A  BrainChild Bio: USD 116M Series A (8 Sept 2026), company press page.
+ A  Lassen Therapeutics: 31M Series A (2020) + 85M Series B (Dec 2023) = 116M, rounds added, company news; no news since Dec 2023.
+ A  Therme Group: joint venture with CVC "valued at over EUR 1 billion" (CVC release, 17 Jun 2025). OVERLAP with h511's "Therme Horizon".
+ A  Gameto: proposed acquisition by Ferring, deal value "up to $1.3825 billion" incl. milestones, not closed (company release, 27 Oct 2026).
+ A  Guoke Ion (国科离子): first equity round RMB 800M (8亿元) = USD 112M (company news, 2 Feb 2026).
+ A  Enerkem: C$280M (2018), $76.3M (2019), $255M (2022) financing rounds (company headlines; equity/debt split not given);
+    FINANCIAL RESTRUCTURING in 2025 (headline only): owners may have changed. Low confidence.
+ A  Author Health: USD 115M financing led by General Atlantic (press items on the company's press page, 2023).
+ A  Inquis Medical: 40M Series B (Aug 2024) + 75M Series C (about Jan 2026, release undated) = 115M, rounds added, company release.
+ A  United Solar (United Solar Polysilicon, Oman): equity pieces named by the company: OIA 260M + IFC 50M = 310M; the
+    "approximately $1.6 billion raised" is not split into equity and debt and is not counted.
+ A  Nectero Therapeutics (lead: Nectero Medical): 19.5M Series C (2021) + 96M Series D (Apr 2024) = 115.5M, company news.
+ A  Atzuche (凹凸租车): rounds on its own milestone page add to about USD 122M (RMB 300M + over 100M + nearly 400M + a USD 10M+ A round);
+    last amount-bearing round 2017, last round 2022; site looks quiet since April 2024. Low confidence.
+ A  GrubMarket: USD 4.5bn pre-money valuation at the Series H (company release reprinted by Perishable News, Feb 2026).
+ A  Kuaikan Manhua (快看漫画): 36M + 177M + 125M + 240M = USD 578M (rounds listed by Global Venturing, Aug 2021); valuation 1.25bn (press source).
+ A  CuspAI: 30M seed + 100M Series A (Fortune, Sept 2025) + 450M Series B (eWeek, Jul 2026) = USD 580M; valuation about 2.6bn (eWeek).
+ A  Electra.aero: USD 115M Series B (company release, 21 Apr 2025); 2,200+ pre-orders "valued at over $10 billion".
+ B  The Mom Project: USD 80M round (Oct 2021 headline on its press page) + growth of membership 1.3M -> 2M; nothing after Dec 2023 on the press page.
+ B  Vero Fiber (lead: Vero Networks): USD 80M preferred equity (Sept 2024) + 20 states / 230 markets and two acquisitions in 2025.
+ C  PrimeRevenue: USD 300bn+ payments a year, 30,000 companies, offices in 3 countries, named clients (Heineken, Michelin, Volvo);
+    also an USD 80M raise in 2015 (the scorer reads this as Route B).
+ C  Florence Healthcare: 88,000+ research sites in 90+ countries, 600+ sponsors, Pfizer case study.
+ C  21 Next (21 Invest + 21 Tages): "+€5 bn capital raised" (cumulative, not AUM), 100+ professionals in 4 countries, 11 funds.
+ C  Shouqi Car Rental (首汽租车): 60,000+ vehicles, 200+ branch companies, state-controlled under BTG / Shouqi Group (the scorer reads
+    this as Route A, state backing). A different company from Shouqi Limousine & Chauffeur / 首汽约车 (h40, watch_h291).
+ C  EasyStack (易捷行云): 2,000+ enterprise customers (State Grid, PBoC, China Mobile named); member company of China Electronics (CEC).
+ C  Graphiant: head offices in San Jose, London and Riyadh; "Trusted by" AT&T, Verizon, Sony, stc, NTT, Vodafone; USD 62M round (2023).
+ C  Stance: 42 countries, 1,100+ US wholesale accounts, NBA partner and official sock of MLB (the scorer reads the league deals
+    as Route A, substantial sponsorship). Bought by Marquee Brands (Nov 2025); run by licensee ULAC.
+ C  AI Medical Service (Japan): about 100 staff, subsidiaries in Singapore and the US, SoftBank Vision Fund 2 among investors. THIN.
+
+WATCH with a page read (no route shown): Powerlattice (25M Series A only), Coreshell (30M Series B + a 50M government grant),
+Avnos ("more than $100 million in funding" on its site, but only the 36M Series A is shown to be equity), NDR Warehousing (55M led
+by Investcorp; 20M sq ft), Juicebox, harva ("$113M ... combination of debt and equity", no split), Delshah Capital (1.2bn portfolio),
+Haipunuokai 1897 (parent not confirmed), TaoCheChe (operator and parent not named), Momentis Surgical (formerly Memic; site
+dormant since 2022), Freda Biotechnology (wholly owned by listed Lushang Development, 600223; no figure), InnoMedia, Northern
+Lithium, Optimus SBR (350+ consultants), PetDesk (12,000+ practices), UPSIDE Foods, Capsule, ShineOn (易美芯光), Tremeau, Tiandun
+Data (placeholder page), Boba Network, ID Planet (no legal entity on its site), InterContinental Energy (GIC and Hy24 as
+investors; amount only in a PDF that could not be read), Surround Care (Navvis + Esse Health merger), JIC Leasing (中建投租赁; state
+link not confirmed), Nexus Private Capital, Nusano, Asto CT, Portal to Bitcoin (redirects to Tides.Network), NeoCura.
+
+NO PAGE (written to WATCH with the lead figure marked unverified):
+ Maxx for Beauty (maxxforbeauty.com 503 three times), New Outlook (newoutlook.com redirects to a domain-for-sale page; company
+ not identifiable), TTH Networks Corp (503 twice), Zmeng Network Technology (www.zmeng.cc does not resolve), HJIMI (503 twice),
+ Swell Energy (www.swellenergy.com does not resolve), Haoyiku (503, then 426), Beyond Shared Mobility (beyondmc.mx shows only a title
+ and "Loading..."), Luminous Computing (lmns.com 404), Oriental Qiyin (www.dfqy.com 468: refused), Baidu Literature
+ (log.book.baidu.com does not resolve), Altitude Infra (altitudeinfra.fr 503 three times), TaTaTu Enterprises (tatatu.com 503 twice).
+ Altitude Infra (lead: USD 592M) and TaTaTu (lead: USD 575M; listing status NOT checked) deserve a second look when their sites answer.
+
+DUPS (10)
+ already researched in batch 3: Indriya jewellery (h66_queue "Indriya"; the lead's website indriyaco.com is an unrelated small
+   jewellery shop), Xiaozhu.com (watch_h14_queue "XiaoZhu"; site 405 today);
+ already delivered under another name: Linked Store Cayman (corporate name behind Tiendanube, b03), Podotree (became Kakao Page,
+   merged into Kakao Entertainment, b03);
+ unit of a master company: Zhoushan Tsuneishi Shipbuilding (China base of Tsuneishi Shipbuilding, IN MASTER);
+ listed: CHJ Automotive (former name of Li Auto: Nasdaq LI, HKEX 2015);
+ absorbed or closed: Twill (integrated into listed DarioHealth, Nasdaq DRIO), ShopRunner (FedEx discontinued it, shut 31 Jan 2026),
+   rent24 (rent24.com redirects to mindspace.me: inferred from the redirect only, not read on a page);
+ holding of a listed bank brand: Coris Holding (same decision as dups_h449_queue).
+
+JUDGEMENT CALLS FOR THE MAIN SESSION
+ 1. Electra.aero: check.py says POSSIBLE "Electra" (master, tab NEW EVs & New Mobility). The older 48-tab data (data/brands.json.gz)
+    has "Electra" twice: the French EV-charging operator in Paris (Automotive & Mobility) and the Boulder clean-iron company; the
+    master tab name fits the French one. Electra.aero (hybrid-electric aircraft, Manassas) is a different company, so it is in MAIN.
+    The x09 audit had left it out as "very probably the same" (dups_x09_audit_funding_us): that should be reversed. Please confirm
+    against the master row itself.
+ 2. Therme Group (MAIN here) and Therme Horizon (MAIN in h511_queue, same website thermegroup.com): one is the brand owner, the other
+    its 50/50 venture with CVC. Keep one row at the duplicate review (the group is the natural prospect).
+ 3. Coris Holding: left out as h449 did; its own shares are not shown to trade, so if holdings of listed banks are to be kept
+    it would qualify on indicators (12 countries, 3,170+ staff, 360+ branches).
+ 4. Gameto: the USD 1.38bn is an "up to" value with milestones and the deal is not closed; after closing it is a unit of
+    Ferring (already delivered b02).
+ 5. Stance: now a brand of Marquee Brands run by a licensee; kept as a brand with its own identity and league deals.
+ 6. AI Medical Service: Route C on about 100 staff + 3 countries. Its capital of JPY 13.8bn incl. reserves (about USD 92M) is
+    registered capital and is NOT counted as equity funding. If that is too thin, move it to WATCH.
+ 7. Registered capital not counted: AI Medical Service; JIC Leasing subsidiaries (RMB 2bn, 1bn); Coris Holding (FCFA 26bn).
+ 8. Enerkem: qualifies on old rounds but went through a financial restructuring in 2025 whose terms I did not read.
+ 9. rent24: DUPS on the strength of a redirect only.
+
+CRUNCHBASE ROWS AGAINST PAGES
+ Matched by pages (within a few per cent): Trase 117.5 (row 117.5), BrainChild 116 (116), Lassen 116 (116), Nectero 115.5 (115.5),
+ Inquis 115 (115), Author Health 115 (115), Electra.aero 115 (115), CuspAI 580 (580), Guoke Ion 112 (115.2), Kuaikan 578 (594).
+ Row looks like something other than equity: harva (debt + equity), Avnos (partnership and project money), Coreshell (includes a
+ grant?), Vero (592 vs 80M equity read: debt likely), Therme (593: includes a EUR 320M loan?), United Solar (572 vs 310 equity named),
+ 21 Next (580: fund capital), Delshah and Nexus (fund or property capital), Indriya (597: Aditya Birla's investment budget),
+ Shouqi Car Rental (579: not found), Northern Lithium and Asto CT (115: implausible for their size).
+
+SITES THAT REFUSED (final for the site; not read by another route):
+ ir.lixiang.com (403), ausnutria.com.hk (403), businesswire.com (403), www.dfqy.com (468), xiaozhu.com (405), haoyiku.com.cn (426
+ after a 503).
+Unavailable or missing (not refusals): 503 from maxxforbeauty.com, tthnetworks.com, podotree.com, altitudeinfra.fr, hjimi.com,
+ tatatu.com; hosts that do not resolve: www.zmeng.cc, www.swellenergy.com, log.book.baidu.com; 404 from lmns.com, from a guessed
+ shareholder page on jicleasing.cn and from Wikipedia titles tried (GrubMarket, Kuaikan_Manhua, Ausnutria, TaTaTu,
+ fr: Altitude_Infrastructure). Redirects followed: rent24.com -> mindspace.me; portaltobitcoin.com -> tides.network;
+ memicmed.com -> momentissurgical.com; necteromedical.com -> necterotherapeutics.com; tremeaurx.com -> tremeau.com;
+ tsuneishi-zs.com -> tsuneishi.co.jp/tzs/chinese/. Not followed: newoutlook.com -> forsale.godaddy.com.
+PDFs: capsule.com/press and the 2024 Hy24/GIC release on intercontinentalenergy.com are PDF files that the page reader returned as
+ unreadable binary; nothing from them was used. The page reader itself kept a copy of each in the session's tool-results folder
+ (outside the project); I saved no web page anywhere.
+
+NEW LEADS (not in the input; found.py: NOT FOUND ANYWHERE; check.py: NEW)
+ Marquee Brands (New York brand owner: Martha Stewart, Laura Ashley, Sur La Table, BCBG, Ben Sherman, Body Glove, Dakine, Stance;
+   "total retail sales" of USD 4.5bn across the platform, per FashionUnited): worth a research line of its own.
+ United Legwear & Apparel Co. (ULAC), Stance's core global licensee. 21 Invest / 21 Tages are covered by the 21 Next record.
+ Esse Health (St. Louis value-based primary care; part of Surround Care).
+
+WebSearch used: 6 of 6 (GrubMarket; Linked Store Cayman; Kuaikan Manhua; Electra.aero; Stance; CuspAI). Every figure taken from
+a search was then read on a page (Perishable News, tiendanube.com, Global Venturing, electra.aero, FashionUnited, eWeek, Fortune);
+figures seen only in a search summary (GrubMarket revenue estimates, Stance peak sales, a USD 400M variant of CuspAI's 2026 round)
+are not recorded as figures.
+
+NOT DONE / GAPS
+ News page not read (signals_checked "no") for: FanCraze (blog dates have no year), 21 Next, Shouqi Car Rental (news did not load),
+ Kuaikan (no news page), and most WATCH records without a newsroom. Owners not confirmed for PrimeRevenue, Florence, 21 Next,
+ Guoke Ion, Enerkem (after restructuring), Capsule, PetDesk. Head office not on a page for FanCraze, Therme Group, 21 Next,
+ Gameto, BrainChild Bio (country assumed United States for the last two, said in each record).
+Scratch files: scratch_h544/ (w.py, fix.py, fix2.py: helpers that write my own four files only).
