@@ -1151,3 +1151,4 @@ launched: h510_queue | finished: relaunch on 7 Dec after the weekly limit reset 
 launched: h511_queue | finished: relaunch on 7 Dec after the weekly limit reset (cut off on 30 Nov; keep the lines written, do only the rest)
 launched: h512_queue | finished: relaunch on 7 Dec after the weekly limit reset (cut off on 30 Nov; keep the lines written, do only the rest)
 launched: h513_queue | finished: relaunch on 7 Dec after the weekly limit reset (cut off on 30 Nov; keep the lines written, do only the rest)
+launched: z12_final_checks | finished: relaunch on 7 Dec after the weekly limit reset (cut off on 30 Nov; keep the lines written, do only the rest)
