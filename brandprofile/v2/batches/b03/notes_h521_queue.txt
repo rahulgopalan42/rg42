@@ -1,0 +1,71 @@
+NOTES h521_queue (queue mode; run of 7 December 2026)
+INPUT v2/batches/b03/in_h521.jsonl: 80 leads (15 Clay, 13 Crunchbase cross-check, 52 investor-portfolio and programme leads carrying a Crunchbase figure). All 80 are accounted for.
+
+RESULT
+MAIN 34 | WATCH 30 | DUPS 16.
+
+MAIN by route
+Route A, figure stated on a company or investor page (kind "reported"): Cloudsmith (USD 124M total, own Series C page), Neural Concept (USD 136.1M, rounds added from its press releases), Evinced (USD 112M total, Insight Partners release), Deliveree (USD 103M, rounds added from its about page; last round 2022), Oxide Computer (USD 645M, two rounds from its blog; profitable), Inigo (bought by Radian for USD 1.7bn, premium USD 1,340M in 2024, USD 800M raised at launch), Tutor Intelligence (USD 109M, two rounds from its newsroom), Didomi (USD 124.7M, rounds added from its about page), UMBRAGROUP (revenue EUR 245.3M and EBITDA EUR 35.8M in FY2025, consolidated accounts), Wifirst (EUR 150M group revenue, year not stated), Rocketlane (USD 105M, rounds added from its press page), Mews (USD 2.5bn valuation, January 2026 press release), Matera (USD 100M Warburg Pincus investment, see below).
+Route A, figure from press, Wikipedia or a research profile (kind "estimated"): LTSE (about USD 119M, Wikipedia), Artsy ("about $100 million", Wikipedia), Palta (USD 100M Series B, TechCrunch 2021), Bolt.new / StackBlitz (USD 135M, Sacra profile), Trony (1.2 billion in 2018, Italian Wikipedia), Fivetran (USD 565M round of 2021, TechTarget), Inferact (USD 150M seed, TechCrunch).
+Route B: InDebted (about USD 81M of equity on the cautious reading, operating profit since February 2024, 110% growth rate).
+Route C (indicators only; the lead's figure is unverified in every case): TransX, Dreamscape Companies, 5C, Qwilt, Shipper, Zelos Technology, MidOcean Energy, Tsakos Group, Orca AI, Aria Systems, United Facilities Management, Check, G7.
+
+THINGS THE MAIN SESSION SHOULD KNOW BEFORE A BUILD
+1. Threshold cases, each exactly on the USD 100M line: Artsy (Wikipedia says "about $100 million", last round named 2017, artsy.net refused), Palta (one USD 100M round in 2021, no total found), Matera (the company page calls the USD 100M a "growth investment" and does not say whether it was new equity or a purchase of existing shares; it also gives revenue of USD 77M in 2023 and "strongly profitable", which would be Route B, and 1,100+ staff and 280+ clients, Route C). The scorer reads all three as Route A. Decide whether they stay.
+2. Palta and Flo: TechCrunch lists Flo as a Palta product; Flo Health is IN MASTER as its own row. Palta is kept as the group behind Simple, Zing and Lensa, with the question in `outstanding`.
+3. RigUp: the delivered b03 row "Workrise" has gone back to the name RigUp (rigup.com banner "WORKRISE IS NOW RIGUP"; workrise.com redirects there). The delivered name is out of date.
+4. Fivetran and dbt Labs completed an all-stock merger on 1 June 2026 and trade as "Fivetran + dbt Labs". Both names are on the older 48-tab sheet: they are one company now (alias recorded). A combined ARR of about USD 600M appeared only in search-result summaries and was NOT recorded as a figure.
+5. Leads that turned out to be a product or unit of another company, with the owner as a possible new lead: Lever (Employ Inc.: 26,000+ customers, 600+ staff, owner not stated), Truline (evo Group: Banner, VOW, Complete, Staples UK brands; over 2,000 staff), Turkuvaz Akademi (Turkuvaz Medya). None of the three owners is in any input I saw; check.py answers NEW for evo Group and Turkuvaz Medya.
+6. Sold since the lead's funding was raised: MATRIXX Software (matrixx.com redirects to an Amdocs product page), MOBILion Systems (now part of Waters, 2026), Avvo (Internet Brands since 2018), Inigo (Radian Group since 2 February 2026: kept in MAIN as a subsidiary with its own brand).
+7. Listing of parents was not read on a page for CN (TransX), Radian Group (Inigo), Waters (MOBILion), Lithium Americas and Trina Solar: `parent_listed` says "requires verification" where it matters.
+8. NOT A HOTEL is now NOTA Inc. Paid-in capital including reserves is JPY 11.1bn (USD 74.4M at the fixed rate), just under the USD 75M floor of Route B, and no sales figure was on the pages read. It is in WATCH with a strong fit note (luxury holiday homes, a car-collector club, a jet on sale). A sales or revenue figure would decide it.
+9. InDebted: the company page gives the rounds before 2024 with a bare "$" and only the Series C as "A$". Recorded on the cautious reading (all Australian dollars: USD 80.9M, Route B). If the early rounds are US dollars the total is about USD 102M (Route A).
+10. Trony: the only figures are from 2018-2019 (Wikipedia); trony.it answered 503 twice. Kept on Route A with the age flagged; several member retailers failed in 2017-2019.
+11. Leads with the wrong company attached to the name: Katana (website is Katana Inc. of Japan, the lead came from Northzone, whose Katana is Estonian software), ChAI (website is Chai Corporation of Seoul, the lead came from MMC Ventures' ChAI), Belong (website is the US rental manager, the lead text describes an Indian banking app). All three are in WATCH with the mix-up described; the Crunchbase rows cannot be assigned.
+12. Sector corrections to the lead: Rocketlane (software, not aerospace), Tutor Intelligence (robots, not utilities), UMBRAGROUP (aerospace components, not airlines), Dreamscape (real estate and gaming), Wifirst (telecommunications), UFM (business services), Trony (retail).
+
+DUPS (16)
+On the master or already delivered: Lido Finance (IN MASTER as Lido), Huolala (delivered as Lalamove), RigUp (delivered as Workrise), Trenitalia Tper (regional company of Trenitalia, on the master), Ukrainian Railways Cargo Poland (unit of Ukrzaliznytsia, delivered), Avvo (part of Internet Brands, delivered).
+Listed: TVS - Sundaram Brake Linings (NSE and BSE; real revenue about USD 41M against a Clay bracket of USD 500M-1B), Migros Virtual Market (online service of Migros Ticaret, Borsa Istanbul).
+Not a separate company: Trina Solar Manufacturing Module 1 (a plant), Matrixx Software (Amdocs), Lever (Employ Inc.), Truline (evo Group), Turkuvaz Akademi (training academy), MOBILion Systems (Waters), Lithium Americas & GM joint venture (single-project vehicle).
+Not a commercial prospect: Energent (a private family office since 2019).
+
+WATCH (30)
+No route shown, a page was read: Transline International, Sundae, ChAI / Chai Corporation, Katana Inc., StreamElements, OZiva, Trumax, Split Pay, EasyHealth, Tourlane, Evaneos, Innoviti, Luxvisions Innovation, Dreamlines, SparingVision, NeuroBlade, Belong, Video Rebirth, Urmet, Ordergroove, Nocion Therapeutics, NOTA / NOT A HOTEL, Myriota, USS Networks.
+No page (lead figure kept, marked unverified): see the next section.
+Distress or caution noted in the record: NeuroBlade (its own site carries the headline that Amazon acquired its engineering team), Katana Inc. (Immersive Fort Tokyo closing, results corrected), Evaneos (no longer sells trips to US travellers), Trony (member failures), UMBRAGROUP (German plant closed, EBITDA down 21%).
+
+NO PAGE
+- COFCO Fortune: cofco-fortune.com did not resolve (the page reader says a host fails this way when it is outside the session's allowed network domains or does not exist). Not tried again.
+- Miaopai: www.miaopai.com did not resolve, same message. Not tried again.
+- Canadian Industrial Joint Venture: the lead has no website; nothing to open.
+- Samsara Eco: three addresses on samsaraeco.com returned only the page title.
+- Baichuan Intelligence: baichuan-ai.com returned only the page title.
+- Prismic Life Reinsurance: two addresses on prismiclife.com returned only the page title.
+All six are in WATCH with the Crunchbase row marked unverified. If the two hosts that did not resolve matter, they have to be allowed in the session's network settings.
+
+ACCESS (what refused, and what I did)
+Refused and left alone, by any tool: artsy.net (403; Wikipedia used instead), amdocs.com (403; only the redirect from matrixx.com is used), dreamlines.com (403; the former investor's page used), businesswire.com (403; a trade-press article used for Fivetran), cn.ca (429; nothing else read about CN).
+Server errors (503), not refusals: trenitaliatper.it (one try), trony.it (two addresses, both 503; Wikipedia used), g7.com.cn. For G7 the bare address http://g7.com.cn answered 503 and https://www.g7.com.cn/ then opened normally. I read the www address: say so if a 503 should be treated as final for the whole site, and the G7 record (Route C from that page) should then be set aside.
+Not found (404), then the right address of the same site opened: evinced.com, cloudsmith.com, sundae.com, belonghome.com, tutorintelligence.com, ariasystems.com, umbragroup.com, urmet.com, orca-ai.io, lalamove.com (two addresses 404; Wikipedia used).
+Redirects followed once: lever.co to employinc.com, workrise.com to rigup.com, targetglobal.vc to onetarget.vc. Not followed further: matrixx.com to amdocs.com (403).
+No search-engine result page was fetched. No curl. No browser user agent. crunchbase.com was not fetched.
+The page reader saved UmbraGroup's public accounts (a 3 MB PDF) in its own tool-results folder outside the project when it could not read the text; I read pages 1 to 12 of it there. Nothing was saved in the project.
+Wikipedia: five articles read (Artsy, Long-Term Stock Exchange, Lalamove, Migros Türk, Italian Trony); no rate limit met. "Fivetran" has no English article (404).
+
+WEB SEARCH: 6 of 6 used (Fivetran, Bolt.new, Mews, Inferact, Evinced, Cloudsmith). Every figure taken from them was then read on a page (Mews press release, TechCrunch and a16z for Inferact, Insight Partners for Evinced, Cloudsmith's Series C page, TechTarget for Fivetran, Sacra for Bolt.new).
+
+LEAD FIGURES
+Every lead figure is kept in `fin` as kind "estimated" with a source that is not a web address (Crunchbase) or the Clay row's LinkedIn address, so the scorer does not count it (checked with score.unverified_figure and score.assess: all 64 records load, and the routes the scorer reads match the routes written).
+Crunchbase rows confirmed on a page: Cloudsmith (124 vs 124), Neural Concept (136.1 vs 136.2), Evinced (112 vs 112.5), Deliveree (103 vs 108.8), Rocketlane (105 vs 105), Inferact (150 vs 150), Palta (one round of 100 vs 128.6), Bolt.new (135 per Sacra vs 113.4), LTSE (119 per Wikipedia vs 169.4), Artsy (about 100 vs 132.3), Oxide (645 in two rounds vs 839), Mews (375 in two rounds vs 717), Inigo (800 vs 800), Fivetran (565 in one round vs 728).
+Not confirmed: every other Crunchbase row, and all 15 Clay revenue brackets. Where a real figure was found the Clay bracket was wrong: Sundaram Brake Linings (about USD 41M), UMBRAGROUP (USD 270M), Wifirst (USD 165M).
+
+NEWS PAGE NOT READ (signals_checked "no") among MAIN: TransX, Palta, Evinced, Trony, Shipper (newsroom opened empty), MidOcean Energy (news page came back empty), Tsakos Group, Check.
+
+NOT DONE
+- A second source for the thirteen Route C records.
+- Headquarters is still blank for MidOcean Energy, Inferact and Mews (founded in Prague, release datelined New York), and uncertain for Rocketlane (Delaware registered address) and Zelos (Singapore entity).
+- Owner not established: Dreamscape, 5C (how it relates to Hypertec today), Zelos, Tsakos Group (and how much of its fleet is the listed Tsakos Energy Navigation's), G7, UFM, Urmet, Luxvisions, OZiva.
+- Compliance: no sanctions or designation lists were read for any company in this file.
+
+Scratch: v2/batches/b03/scratch_h521/ (w.py helper, check.py arguments and output). No web page saved in the project.
