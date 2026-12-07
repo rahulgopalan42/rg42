@@ -1,0 +1,115 @@
+NOTES h531_queue (queue mode). Input v2/batches/b03/in_h531.jsonl, 80 lines. Run of 7 Dec 2026.
+Result: MAIN 19, WATCH 39, DUPS 22 = 80 input lines, every line accounted for. All lines parse as JSON; no name appears twice.
+check.py was run on every name with and without its website, and on the name without its legal suffix, in English and under parent and
+former names (scratch_h531/check1.txt, check2.txt). found.py was run on the researched names.
+
+NAME DIFFERENCES between the input and my records (each record carries "lead_name"):
+Tripod Preclinical Research Laboratories -> MAIN "TriApex Laboratories" (its site redirects to tri-apex.com); GUODONG GROUP -> "Guodong Group";
+ComAp Group -> "ComAp"; Bowtie Life Insurance Company -> "Bowtie"; Budbee -> "Instabee" (Budbee is one brand of the group; budbee.com says
+"Part of Instabee"; Instabee is also on the discovery register, disc_v06: one prospect); Bruno Euronics -> "Bruno";
+Emirates National Facilities Management LLC -> same without LLC; terminus -> "Terminus"; TasteMade -> "Tastemade";
+Wildcat Discovery Technologies -> MAIN "HOLYVOLT" (Holyvolt bought Wildcat in March 2026; wildcatdiscovery.com redirects to holyvolt.com);
+Zeromatter Technologies -> WATCH "Zeromatter"; c2c Railway Limited -> "c2c"; Octant Bio -> "Octant"; Cosmos Manpower Pvt. Ltd. - India ->
+"Cosmos Group"; Gotham Football Club -> "Gotham FC"; Whip Media Group -> "Whip Media". Olsam Group keeps its name (now trading as
+Avenir Collective; olsamgroup.com redirects to avenircollective.com).
+
+FOR THE COORDINATOR (read before the build)
+1. COMPLIANCE, user's decision: Baicells Technologies (MAIN, Route C on 800+ staff, 80+ countries, 1,400+ customers). The project already
+   holds Baicells on the networking list for the US Defense Department 1260H list. In this run a search summary of the Federal Register
+   notice of 10 June 2026 names it again; the notice answered with an unblock page and was NOT read. Add it to the hold list.
+2. Funding totals (coordinator's correction of 7 Dec applied): Tastemade carries ONE sum line (USD 115.3M, my sum of the five rounds that
+   Wikipedia lists, each named in value_orig) and no separate round lines. Three records were written before the correction with separate
+   round lines and are left as they are: Bowtie (B1 USD 22.6M Oct 2021, B2 USD 34.9M Sep 2023, C "up to" USD 70M Jul 2025: 127.5 if summed;
+   it qualifies on ARR of USD 100M anyway); HOLYVOLT (Wildcat Series C "more than" USD 20M Oct 2019 and Series D "more than" USD 90M Jul 2022:
+   more than 110 if summed; the third line, SEK 200M of Oct 2024, is the acquirer Holyvolt's own A-round: decide whether it belongs in the
+   sum); ShiraTronics (WATCH: USD 66M Series B Oct 2024 and USD 5M Series A extension Aug 2023 = 71, below every threshold; the original
+   Series A amount is not on its page).
+3. Two MAIN records rest on funding of a company that was later sold, so they are low confidence: Tastemade (sold to Wonder for USD 90M in
+   March 2025, less than the equity it had raised; WONDER IS ON THE MASTER, the record says so) and HOLYVOLT (Wildcat bought at a price not
+   given). Rule 3 says old funding does not remove eligibility; if you read a later sale as ending it, move both to WATCH.
+4. Bruno (MAIN, Route A on revenue EUR 371.7M, 2024 accounts per money.it): the article gives the figure for "Bruno S.p.A." of Catania but
+   describes it as a fuel distributor. The amount matches the company's own LinkedIn text in the lead (about EUR 370M, 38 stores) and a
+   registry summary seen in a search (the registry page refused). Its own site answered 503 three times. Confidence low: verify first.
+5. TriApex Laboratories (MAIN, Route B): it applied twice for a Hong Kong main-board listing (31 Oct 2025 and 15 June 2026). A search on
+   7 Dec found no listing yet; if its H shares now trade, it must come off. Figures are from a news report of the prospectus (hstong.com).
+6. Parent possibly on the master, NOT confirmed on a page: Brandt Algérie (WATCH) may belong to Cevital (check.py: Cevital Group IN MASTER);
+   its site names no owner and groupebrandt.com did not resolve.
+7. Crunchbase rows that are wrong or not equity (all recorded as unverified, kind "estimated"): EXUS and FSTC carry the identical USD 1,050.8M
+   (EXUS is a debt-collection software firm; the amount may belong to Exus Renewables, which is on the master; FSTC is a pilot-training
+   company with nine simulators); rPlus Energies USD 1,060M and Abound USD 1,055M match debt, tax-equity and loan-book financings on their
+   own pages; Suniva USD 1,060M, G&B Tech USD 1,050M, Meichuang USD 1,035.7M, Duke Energy Indiana and the Healthpeak-Brookfield vehicle
+   USD 1,025M each, LeSee USD 1,080M and the one-attorney Boddie law firm USD 160M are not credible as venture equity. Every lead above
+   USD 1bn in this file failed on a page: treat that band of the cross-check with suspicion.
+8. Worth a verification pass (strong fit, no figure on a page): Edmunds (CarMax subsidiary; site refused), Corin Group (Permira; no size on
+   any page), Gotham FC (a rights seller rather than a buyer), TerraFirma (did site work at Circuit of The Americas).
+9. Not researched: AUKEY, the parent of the AUKEY MEA lead (regional entity, in DUPS). aukey.com gives 1,500+ employees and 60+ countries
+   but names no owner; whether its parent's shares trade is not confirmed. A later run should take AUKEY itself.
+
+SITES THAT REFUSED (final; none was read by any other tool or route)
+403: suniva.com, tastemade.com, duke-energy.com, gnbtech.net, edmunds.com, brightside.com, phocuswire.com, businesswire.com,
+datacenterdynamics.com, registroaziende.it. Bot check: federalregister.gov redirected to an "unblock" page, which was not followed.
+Session page reader refused: bfmtv.com ("unable to fetch"). No curl, wget or script request was made in this run: every page was read
+with WebFetch, and crunchbase.com was not fetched.
+
+SERVER ERRORS, EMPTY PAGES AND HOSTS THAT DID NOT RESOLVE (not refusals; retried with WebFetch only, then left)
+503 on three tries: chelsio.com, en.allinkbio.com, glb-auto.com, bruno.it. 503 on www.emiratesnfm.ae (home and about page); the bare
+domain emiratesnfm.ae then opened once. Pages that returned no text: betxchange.com, cwg.com (two pages), seluxdx.com (two pages),
+amec-inc.com, the La Sicilia article on Bruno; aplum.com returned only its title. Did not resolve in this session: bj-klws.com,
+groupebrandt.com. Wikipedia opened for LeSee, AMEC, Edmunds, Tastemade, Suniva, Gotham FC and c2c; it has no article (404) under the
+titles tried for RVshare, Berge Bulk, Corin Group, Luminus Devices, Baicells and Danaos Corporation. Many guessed about/news addresses
+gave 404 and the next address was tried.
+
+WEBSEARCH: 6 of 6 used (RVshare funding; Brightside Health funding; Baicells and the 1260H list; Bruno revenue; Eve Series B;
+TriApex listing status). A figure seen only in a search summary is marked kind "estimated", source "search snippet of ..." and carries no
+route: RVshare's USD 150M total (PhocusWire refused), Bruno's 2025 revenue (registry page refused). Eve's Series A (USD 47M, Jan 2025) was
+seen only in a summary and is not recorded as a figure.
+
+MAIN (19)
+Route A, funding: Attio (USD 116M total stated by the company, Aug 2025; GV-led Series B of USD 52M; 200+ staff); Eve (USD 164M total per
+  Artificial Lawyer, Series B of USD 103M at over USD 1B on 30 Sep 2025; also on its own site); RVshare (one round of USD 100M+ in Oct 2020
+  led by KKR, on Tritium Partners' page; old funding, medium confidence); Brightside Health ("over USD 100M in total funding" in its
+  Series C release of March 2024 as republished; own site refused, so news not read); Tastemade and HOLYVOLT (see points 2 and 3).
+Route A, ARR: Bowtie (ARR passed USD 100M, July 2026, headline on its own news page; Series C up to USD 70M led by Sun Life, July 2025;
+  plans two South-East Asian markets within three years; expects to break even next year).
+Route A, revenue: Bruno (see point 4).
+Route B: TriApex Laboratories (revenue about CNY 750M in 2025, net profit CNY 80M, 1,000+ staff; see point 5).
+Route C: Berge Bulk (100+ ships, 15m dwt, about 2,700 staff; owner not on a page); Baicells Technologies (see point 1); Guodong Group
+  (55,000 telecom towers, sixth in the world by its own count, 32 country offices; expanding in Malaysia, Kazakhstan, Kenya); ComAp
+  (revenue EUR 108.7M in 2025 on its own page, 600+ staff, 18 subsidiaries, family-owned; new brand promise Nov 2026; the scorer reads it
+  as Route B on the revenue); NavVis (400+ staff, offices in four countries, customers BMW Group, Mercedes-Benz, Siemens; Series D in 2026
+  led by The Jordan Company, amount not stated); Abound (GBP 1.5bn of loans originated, GBP 2.2bn of bank lending capacity; equity not
+  stated); Instabee (1,000+ FTE, six markets, 10m+ users); Emirates National Facilities Management (4,400+ staff, 1,000+ sites, UAE
+  government clients; owner not on a page; not the airline); rPlus Energies (800 MW Green River and other projects, over USD 2bn of
+  debt and tax-equity financings, Meta quoted as a customer and Meta is an F1 partner per check.py; Sandbrook's "up to USD 460M" is of
+  unstated type and not counted as equity); Terminus (weak: two indicators, both its own statements on one page).
+
+WATCH (39), no route shown on a page
+Funding known only from the database row; company page read but silent on money: Egenera, Olsam Group, Luminus Devices, UniX AI,
+  Chronograph, Zeromatter, Octant, Rgenta Therapeutics, TerraFirma, Whip Media, Lassie, Syncromune, Advantia Health (22 locations, 125+
+  providers), Well (site dated 2022), Pharmaceutics International ("Now a part of Jabil"), Gotham FC, Meichuang Technology, FSTC, EXUS.
+Stated rounds below the thresholds: ShiraTronics (USD 71M in two rounds), Vico Therapeutics (USD 60M Series B, Jan 2024).
+Clay bracket only (unverified), page read: Axle, Brandt Algérie, c2c (state-owned since 20 July 2025; due to be folded into Great British
+  Railways; no financial backing stated on a page, so no route claimed), Corin Group, Cosmos Group, EDUCACIÓN 3.0, Celestia TST (its
+  group states about EUR 35M of revenue and 200+ people, which contradicts the bracket), Edmunds (Wikipedia only).
+Not prospects on what the pages show, kept so the lead is accounted for: The Law Firm of Boddie & Associates (one attorney),
+  EDUCACIÓN 3.0 (teachers' magazine), Cosmos Group (regional guarding contractor).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, as brief_b04 asks; nothing about the company was read)
+Chelsio Communications, Allink Biotherapeutics, Global Technology (glb-auto.com): 503 three times each. G&B Tech: 403. SeLux Diagnostics,
+CWG, BetXchange.com: empty pages. Plum (aplum.com): title only. Suniva and Edmunds: own sites refused, Wikipedia read instead.
+
+DUPS (22)
+Already on the master or delivered (check.py): The Data Foundation (= Story Protocol, delivered b03), BFM Business (RMC BFM, master; its
+  site could not be opened), Bosch Sensortec (Bosch, master), BSM Cruise Services (Bernhard Schulte Shipmanagement, delivered b02),
+  CreedRoomz (SoftConstruct brand; BetConstruct delivered b02), Doğuş Yayın Grubu (Doğuş Group, master), Dussmann-Ajlan & Bros (both
+  parents on the master), Athelas (Commure, delivered b03), EFS Facilities Services India (EFS, delivered b03), Euro Information
+  Services (Crédit Mutuel, master).
+Already researched in batch 3: CANiK (h69_queue).
+Listed: Advanced Micro-Fabrication Equipment (SSE STAR 688012), Beijing Health Guard Biotechnology (Beijing Stock Exchange 833575, Sina
+  quote page; name partly garbled in reading), Danaos Shipping Co. Ltd (manager of NYSE: DAC Danaos Corporation, same brand).
+Merged away: BK Medical (site redirects to GE HealthCare), Dialog Semiconductor (site redirects to Renesas).
+Regional or national sales entity: AUKEY MEA, DLink Sudamericana, Epson UK & I, Duke Energy Indiana (utility unit under the parent's name;
+  site refused).
+Closed or not an operating company: LeSee (LeEco's car unit, past tense on Wikipedia), Healthpeak & Brookfield - JV (vehicle, no page).
+
+Scratch: v2/batches/b03/scratch_h531/ (check outputs, the small scripts that wrote the records). No web page was saved to disk. No git.

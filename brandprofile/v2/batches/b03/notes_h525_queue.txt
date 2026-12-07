@@ -1,0 +1,143 @@
+h525_queue notes (7 Dec 2026). INPUT in_h525.jsonl, 80 lines, all worked through.
+
+Result: MAIN 37, WATCH 29, DUPS 14 = 80 input lines, none twice; every line of the three files parses as JSON.
+Each record carries "input_name" = the lead's name (twelve records are written under another name, below).
+Routes in MAIN: A 20, B 1, C 16.
+  A: depthfirst, Owner.com, GLG, Pinecone, Angitia Biopharmaceuticals, Advanta Seeds, RelationalAI, Beep, South Wind Exploration &
+     Production, Joulent, GitGuardian, Helix, LoanPro, iECURE, KingMakers, Roofstock, Netcraft, Arsenal Football Club, Exa, QurAlis
+  B: BillingPlatform
+  C: Lumeris, Origis Energy, JOOR, 24 Seven, LegalPlace, OMS Group, AET, AJEX, The Knot Worldwide, TowerCo, Aliança Navegação e
+     Logística, Anjun Express, Planity, impact.com, Brands For Less, Antal International
+The scorer's own route (score.metrics / score.route) agrees on every MAIN and WATCH record except two:
+  The Knot Worldwide: I claim C on current indicators; the scorer reads B from the USD 933M merger of 2018 (old figure, kept in fin).
+  CorWave (WATCH): I claim no route; the scorer reads B from the summed funding of USD 84.2M. See "for the coordinator".
+
+COORDINATOR'S CORRECTION (received mid-run): the launch sentence about self-added totals was withdrawn; rule 3 of brief_b04 stands.
+Nothing had been written to the output files when it arrived, so the records follow rule 3 directly: where no page states a total,
+ONE equity_funding entry holds my sum, with every round (date, amount, type) listed in value_orig and the words "researcher's sum".
+No separate round lines are left for the coordinator to add up. Records with a summed entry:
+  depthfirst USD 120M (A 40 + B 80; dates not shown on the blog index)
+  iECURE USD 115M (50 Sept 2021 + 65 Nov 2022)
+  QurAlis USD 130M (A 42 May 2020 + B 88 Mar 2023; seed amount not stated)
+  Roofstock USD 140.3M (five rounds on Wikipedia, kind "estimated"; 125.3 if the Series C was 35 as one cited title says)
+  Angitia USD 250M (C 120 Dec 2024 + D 130 Feb 2026; each alone qualifies; A and B not on the page)
+  Exa USD 352M (A 17 + B 85 + C 250; the Series C alone qualifies, as does the stated USD 2.2B valuation)
+  Owner.com USD 47.2M (three rounds on its press page; incomplete; it qualifies on the USD 1B valuation headline instead)
+  CorWave USD 84.2M (Series B USD 17.1M 2016 + Series C EUR 61M after second closing 2023; WATCH)
+A stated total was never added on top of its rounds: GitGuardian (USD 106M on its About page, equal to the three rounds listed
+there), RelationalAI ("We have raised $150M"), Beep ("total capital raised approximately $130 million").
+Single rounds entered as the page gives them: Pinecone (Series B 100), LoanPro (Series A 100), Netcraft ("over $100M"),
+BillingPlatform (90), Helix (200, 2018), KingMakers (100 primary, 2021), Advanta (100 primary of a USD 350M deal), South Wind
+(equity commitments over USD 1B), Joulent (USD 1.75bn), Jiko (29), Clerk (50), Neurent (EUR 62.5M), Step Pharma (EUR 38M),
+SafeHeal (EUR 35M).
+
+check.py: run on every lead name with and without its website, on legal, trading, former and parent names found during research
+(scratch_h525/check1.txt), and again on every final record name with its website (scratch_h525/check_final.txt: all 66 NEW).
+- Zhiji Auto = IM Motors, IN MASTER -> DUPS. ABP Network = ABP Group, IN MASTER (Capacity To Confirm) -> DUPS.
+  Neot e-motion = a platform of NEoT Capital, IN MASTER -> DUPS. Forethought is "now part of Zendesk" (IN MASTER) -> DUPS.
+- Kept and marked although a parent is on the master or was delivered: AJEX (Ajlan & Bros Holding is IN MASTER, Capacity To
+  Confirm; DHL eCommerce is the other owner and DHL is an F1 partner); Arsenal (owner Kroenke Sports & Entertainment delivered in
+  b03; other football clubs are on the master, so it is written with an honest low fit rather than left out).
+- Different companies despite a POSSIBLE answer: Essence Group Holdings / Essence Group vs EssenceMediacom; Africa (the São
+  Paulo agency) vs Africa Data Centres and others; Antal vs Antalis; Aliança vs Aliança Energia; Aisin vs AIS Insurance.
+
+Written under another name than the lead's:
+  Owner -> Owner.com; 24 Seven Talent -> 24 Seven; Billingplatform -> BillingPlatform; Loanpro -> LoanPro; Twin Med -> TwinMed;
+  Brands for Less -> Brands For Less; Africa -> Africa Creative; Aeroportos Brasil Viracopos SA -> Aeroportos Brasil Viracopos;
+  Essence Group Holdings -> Lumeris (see below); WeddingWire -> The Knot Worldwide (merged with XO Group 2018-19; WeddingWire is
+  one of its brands); Seven Bridges -> Velsera ("Seven Bridges is now Velsera" on its own site); VertexOne India -> VertexOne
+  (the Clay row is the Indian entity, which the company's site does not mention).
+
+FOR THE COORDINATOR / BUILD OWNER (judgement calls of mine)
+1. KingMakers (MAIN, A): the USD 100M of new equity (TechCentral, June 2021) is reported for BetKing. That KingMakers is BetKing's
+   group rests on search-result titles and on ITWeb's remark that BetKing's agents are called Kingmakers; no page read says so
+   outright. A 2023 write-down by MultiChoice appeared in search results only (techcabal.com refused). Confidence low.
+2. Lumeris (MAIN, C): the lead's own site eghc.com does not resolve; that Essence Group Holdings is the group behind Lumeris and
+   Essence Healthcare is my reading of lumeris.com's history page, not a statement on a page. Confidence low.
+3. CorWave (WATCH): summed equity USD 84.2M is in the exceptional band, but the company is pre-revenue and no page states the
+   operating strength Route B asks for; backing is the EIC Fund and public grants. I did not claim Route B. Yours to decide.
+4. Tomago Aluminium (DUPS): a tolling joint-venture smelter of Rio Tinto, CSR and Hydro (590,000 t a year, 1,000+ staff, AUD 2.2bn
+   a year contributed to the economy per its site); "The product is supplied back to the owners who then take it to market". Left
+   out as not a separate commercial company. If large joint ventures are wanted, it would be Route C.
+5. Origis Energy (MAIN, C): the Brookfield / Antin capital is worded "could exceed $1 billion total" with no form stated, so it is
+   an indicator and is NOT in fin (in fin the scorer would have read Route A from it). USD 900M credit facility entered as debt.
+6. Zhiyun Health (DUPS, listed): an HKEX page for ClouDr Group Limited (09955) was read; that Zhiyun Health is ClouDr rests on
+   check.py's listed-company match and search results (zyhealth.com returned 503).
+7. Aeroportos Brasil Viracopos (WATCH): 2019 traffic (10.6M passengers, 177,285 t cargo) and a judicial recovery filed in May 2018
+   whose outcome no page read reports; its own site returned 503. Indicators are in the note, not in alt_indicators, so no route
+   is computed from stale figures.
+8. Helix (MAIN, A): the only funding figure on a page is a 2018 headline cited by Wikipedia (USD 200M), kind "estimated". Low.
+9. AET: parent "MISC Group" per its site; whether MISC's shares trade was not read on a page, so ownership_type and parent_listed
+   say "requires verification". Aliança's parent Maersk is marked listed on check.py's listed-company match.
+10. Clay rows: a Clay employee count is never used as an indicator; Route C rests on page-read indicators only. Hence JOOR,
+   24 Seven, AJEX, AET, Aliança, Anjun and Antal are C on their own sites' figures, and Africa Creative, Alfa Transportes,
+   Aisin Automotive, Amyris and Viracopos are WATCH. Antal is a franchise network: the Clay bracket is not credible for it.
+11. Nucleus RadioPharma: "USD 50 million financing from OrbiMed" (Apr 2026) is not entered in fin because the page does not say
+   whether it is equity or credit.
+
+LEFT OUT (DUPS, 14)
+  on the master / part of a master brand: Zhiji Auto (IM Motors), ABP Network (ABP Group), Neot e-motion (NEoT Capital),
+    Forethought (Zendesk).
+  listed: Aequs Limited (BSE and NSE since 10 Dec 2025, read on Inc42), LY.com (Tongcheng Travel, HKEX 0780, Chinese Wikipedia
+    and the group's investor site), Zhiyun Health (ClouDr Group, HKEX 9955).
+  merged away / not a separate company: Emotive (bought by Privy, July 2025), Simon AI (bought by Monetate, post of 30 July 2026),
+    Ansaldo STS (renamed Hitachi Rail STS in 2019; Hitachi Rail delivered in b03), Amgen India (Amgen Inc.'s Indian site),
+    Tomago Aluminium (tolling joint venture).
+  not a commercial prospect: ENN Energy Research Institute (research arm of ENN Group).
+  Russian: Ivi (ООО «Иви.ру»).
+  Not researched as companies in their own right although NEW on check.py: Monetate, Privy, ENN Group, ZeroToOne.AI.
+
+NO PAGE (kept on WATCH with the lead's figure marked unverified, per brief_b04), 11:
+  Vineti (vineti.com does not resolve), Belawan New Container Terminal (no website; www.bnct.co.id does not resolve),
+  Preston Hollow Community Capital (phcllc.com 503 twice), SmartLabs (smartlabs.com 503 twice), Aisin Automotive (no website;
+  the Aisin group page tried was a 404), Alfa Transportes (www.alfatransportes.com.br does not resolve), Serious Energy
+  (seriousenergy.com 503 twice; no Wikipedia article), Weiyuan Synthetic Biotechnology (microcyto.cn 504 twice), Qiyuan Core
+  Power Technology (spicqyxdl.com 503 twice), Zion Pharma (zionpharma.com returns only its title), Architecture & Design (a
+  LinkedIn page with no website or country: not identifiable).
+  Read only on a third-party page because the own site would not open: Skeepers (Maddyness), New Leshi Smart Home (Wikipedia's
+  LeEco article), Arsenal (Wikipedia), Aeroportos Brasil Viracopos (Portuguese Wikipedia).
+
+ACCESS (nothing was read by another tool or agent string after a refusal; curl was not used at all)
+  Refused, 403: skeepers.io, frenchweb.fr, business-standard.com, techcabal.com, nationalgrid.com. Left alone after the refusal.
+  Page reader could not fetch (its own check, twice): abpnetwork.com. Left alone; ABP read on Wikipedia.
+  Server errors, not retried beyond a second attempt: phcllc.com, smartlabs.com, viracopos.com, spicqyxdl.com, seriousenergy.com
+  (503); zyhealth.com, arsenal.com (503, once); microcyto.cn (504).
+  Names that do not resolve from this session: bnct.co.id, alfatransportes.com.br, ansaldo-sts.com, vineti.com, eghc.com.
+  crunchbase.com was not fetched. No search engine results page was fetched. No whole page was saved to disk.
+  Wikipedia answered normally today (ten articles read: Arsenal, Gerson Lehrman Group, Hitachi Rail STS, ABP Group, Helix,
+  LeEco, Roofstock, The Knot Worldwide, pt: Viracopos, zh: 同程旅行).
+
+WebSearch: 6 of 6 used (Skeepers; Aequs listing; KingMakers; Advanta / Alpha Wave; ClouDr listing; Joulent). Every figure taken
+from a search was then read on a page before it went into a record: Aequs (Inc42), KingMakers / BetKing (TechCentral, ITWeb),
+Advanta (Indian Chemical News), Joulent (Kirkland & Ellis release; National Grid's own page refused). Not read on a page and
+therefore NOT recorded as figures: Advanta's USD 2.85B valuation, National Grid's 35% stake in Joulent, Skeepers' EUR 32M PSG
+round, MultiChoice's 2023 write-down.
+
+FIGURES CONFIRMED ON A PAGE (source in each record)
+  company pages: RelationalAI USD 150M raised; GitGuardian USD 106M; Beep about USD 130M total capital; Pinecone Series B USD 100M
+  at a USD 750M valuation (Apr 2023); Exa USD 250M Series C at USD 2.2B (May 2026); Angitia Series C 120 and D 130; South Wind
+  equity commitments over USD 1B (Jan 2026); OMS Group USD 1.0315bn of loan facilities (debt, Nov 2026; read on its home page,
+  the release itself was not opened); Owner.com's USD 1B valuation (a Forbes headline on its press page).
+  investor pages: BillingPlatform USD 90M growth equity (FTV, Jan 2024); LoanPro USD 100M Series A (FTV, Jul 2021); Netcraft
+  "over $100M" (Spectrum Equity); Neurent EUR 62.5M Series C and EUR 25M debt (Sofinnova).
+  adviser / press: Joulent USD 1.75bn from National Grid (Kirkland & Ellis, Jul 2026); Advanta USD 100M primary + USD 250M
+  secondary from Alpha Wave (Nov 2024); KingMakers / BetKing USD 100M new equity (Jun 2021).
+  Wikipedia: Arsenal GBP 616.6M revenue 2023-24; GLG USD 650M revenue 2021 (estimate, older than three years); The Knot
+  Worldwide 1,700 employees and the USD 933M deal of 2018; Roofstock's rounds; Helix USD 200M (2018 headline).
+  French Tech programme page (2026 class): LegalPlace is Next40; CorWave, GitGuardian, Step Pharma and Planity are French Tech
+  120; Skeepers is not on the 2026 list. The page does not say which criterion each met.
+Lead figures NOT confirmed (kept as fin entries of kind "estimated", which the scorer does not count): every Crunchbase total
+and every Clay bracket. Where a page-read figure and the Crunchbase row differ widely: Owner (422 vs 47.2 listed), Origis (1,823,
+probably with debt), TowerCo (1,748, nothing on a page), Brands For Less (360: if it is the price of TJX's 35% stake it is a
+share purchase, not funding; the amount is not on the company's page), Joulent (1,750: confirmed as National Grid's investment).
+
+HQ country left blank because no page read states it: depthfirst, Owner.com, Angitia, Advanta, RelationalAI, OMS Group, iECURE,
+impact.com, Exa, QurAlis, Neurent, Fly.io, Clerk (and Architecture & Design, which could not be identified). Country taken from the lead (a database row) and said so in the record: JOOR, Velsera,
+Amyris, and the no-page records.
+
+Signals: the news or press page was read for 24 of the 37 MAIN records (signals_checked "yes"); for the other 13 the company
+has no news page that opened or only a Wikipedia article was readable (signals_checked "no"): GLG, Advanta, JOOR, 24 Seven,
+LegalPlace, GitGuardian (newsroom page is an empty template), Aliança, LoanPro, KingMakers, Anjun, Netcraft, Planity, Arsenal.
+
+Scratch: v2/batches/b03/scratch_h525/ (findings.txt = running notes; common.py, r1-r4.py, assemble.py = the scripts that wrote
+the three files; check1.txt, check_final.txt = check.py output). Nothing was written outside my four files and that folder.
