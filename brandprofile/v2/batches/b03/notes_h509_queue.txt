@@ -1,0 +1,90 @@
+NOTES h509_queue (queue mode), run of 7 December 2026 (continuation of the key cut off on 30 November)
+Input: v2/batches/b03/in_h509.jsonl, 80 lines. No MAIN, WATCH or DUPS line existed from the earlier run (the three files were absent and
+scratch_h509/ was empty), so all 80 were researched in this run. Every input line has exactly one line in one of the three files.
+Counts: MAIN 20, WATCH 42, DUPS 18.
+
+RESEARCHED - MAIN (20)
+Route A (5): Saba Capital Management (AUM USD 7B, company site, 1 Dec 2026); Space Value Holdings (revenue JPY 75,749M, FY to March 2026,
+  company profile page); Monument Bank (about GBP 135M raised, press); Angitia Bio (USD 250M from two rounds on its news page);
+  Carbon Health (USD 508M added from rounds on Wikipedia; left Chapter 11 in May 2026: see below).
+Route B (3): DISICO and Expertos Seguridad (each about USD 86M revenue 2024, Supersociedades 1000 table, both profitable and up about
+  20%); KeyPlants (SEK 1,145M turnover, Largestcompanies list, up SEK 272M).
+Route C (12): HPW (input "HPW Fresh & Dry Ghana": the Ghana company is a production subsidiary of Swiss HPW AG; one prospect);
+  SOYOKAZE (10,933 staff, 369 locations); Het Poetsbureau (10,000+ household helps, 75 offices); Shasa (110+ stores, 1,500 staff);
+  Olís (67 stations, 400+ staff, handball federation sponsor; part of listed Hagar); CIMC Raffles (input "Yantai Raffles"); Esko (1,600
+  staff, 140+ countries; a Veralto company); R. J. Corman Railroad Group (19 short lines, 70+ field offices); Raicam (8 plants in 5
+  countries, Aston Martin and Ford); Railserve (80+ locations, 175+ locomotives; Marmon / Berkshire Hathaway); iyzico (110,000+
+  merchants, 1M+ transactions a day; PayU); Shanxi Dongrui Group (rank 42 of the dealer chamber's top 100, 20 dealerships).
+
+RESEARCHED - WATCH (42), no route shown
+Olco; Agilence; Corephotonics; Lãberit (EUR 63M sales, just under the exceptional band); DataMesh; Olympia Capital Management; Beijing
+Shengxifu Hat Company; Constantin Grup; Islands Fine Burgers & Drinks; Core Développement; AnyRoad; Cellhire; Mobix (Pcone); Bachatt;
+Datafree (formerly biNu); iyris; Guichê Virtual; Lang-8; EverDriven; W.S. Connelly & Co.; Cell Care; Festum Oy; CTE Trailers; MDM Timber;
+Ilop; Ningxia Taifu Energy; Clinical Genomics; Yard-O-Led; Apex.AI (USD 74M raised to 2021, just under the exceptional band); Agility
+Recovery; Anode; Cellular Origins; ESy-Labs; Maced; moodytiger; Day7; Badho; Biofield Solutions; Guros; LEADOPTIK; Evergreen Tank
+Solutions; Oldham Goodwin.
+
+LEFT OUT - DUPS (18)
+Listed (3): Taiwan Mobile (TWSE 3045); Pubali Bank (Dhaka Stock Exchange); SBI Mutual Fund / SBI Funds Management (IPO July 2026, NSE and BSE).
+Already delivered (1): Oetker Hotels = Oetker Collection (batch 2).
+Not a separate company (8): Taiwan Fixed Network (Taiwan Mobile); Tessara (merged into AgroFresh); Naughty Dog (Sony Interactive
+  Entertainment, on the master); Caetano Barcelona Premium (Salvador Caetano, on the master); The Bountiful Company (Nestlé Health Science,
+  on the master); Milkybar (Nestlé product brand, F1 partner); Minute Maid (Coca-Cola product brand); NBC Sports (division of NBCUniversal).
+Merged away (5): Covver (now Snappy); CorrOcean (became Roxar, bought by Emerson in 2009, defunct); Weener Plastic Packaging (site
+  redirects to Silgan Dispensing); Cellier (merged into Orthoway in 2017); HTN Towers (Helios links it to ihstowers.com; the sale itself
+  was not read on a page).
+Closed (1): GN Bank (licence revoked 2019; a court reinstated it in May 2026 but it had not reopened).
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 requires)
+AnyRoad (own site refused; investor page too long to reach the entry); Ilop (own site 503 three times); Clinical Genomics (own site 503
+three times; the ATO income figure is the lead's, not reopened); Anode (investor portfolio pages returned no text); Guros (own site
+refused). Only an investor or former-owner page could be read for: Guichê Virtual, Day7, Biofield Solutions, Evergreen Tank Solutions,
+Agility Recovery, Core Développement, ESy-Labs, Maced.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (final for this run; nothing was read by another route, no curl was used at all)
+anyroad.com 403; buson.com.br 403 (guichevirtual.com.br redirects there); oetkercollection.com 429; pubalibangla.com 403;
+nestlehealthscience.us 403 (bountifulcompany.com redirects there); agilityrecovery.com 403; guros.com 403; genomeweb.com 403.
+SITES THAT DID NOT OPEN (server error or no such host, not a refusal; not retried beyond what is shown)
+tfn.net.tw 503; ilop.cl 503 (x3); clinicalgenomics.com 503 (x3); evergreentank.com 503; weenerplastics.com 503; sxdrjt.com 503;
+olco.ca and expertosseguridad.com.co do not resolve (expertosseguridad.com opened); dsebd.org 410; eclipse.capital portfolio empty;
+a16z.com/portfolio and advantagepartners.com/en/portfolio truncated before the entry; mbkpartners.com portfolio is paged (Soyokaze not
+on the two pages read); several guessed About or News addresses returned 404.
+
+WEBSEARCH: 6 of 6 used (Monument Bank funding; Apex.AI funding; iyris funding; Pubali Bank listing; Clinical Genomics; Shanxi Dongrui).
+Every figure taken from a search was then read on the page itself (The Paypers and Private Banker International for Monument, TechCrunch
+for Apex.AI, KAUST for iyris, stockanalysis.com for Pubali, cnpp.cn for Dongrui). The Clinical Genomics search gave only summaries
+(investors, offices): they are mentioned in "outstanding" as not read on a page and are not used as facts.
+
+POINTS FOR THE BUILD AND THE REVIEWER
+1. Space Value Holdings: ja.wikipedia names Polaris Capital Group (PTCJ-2 Holdings, tender offer January 2022, delisted 29 March 2022) as
+   the owner; the lead came from Advantage Partners' portfolio list. Current owner needs a check. Revenue is from the company's own page.
+2. Carbon Health: Chapter 11 in February 2026, emerged 29 May 2026 under new owners with USD 33M of new capital. The USD 508M is my
+   addition of four rounds listed on Wikipedia (kind "estimated") and that equity was wiped out. conf low; "distress" is filled in.
+3. Monument Bank: both funding totals are press figures (kind "estimated"); GBP 135M (Feb 2025) includes the earlier GBP 100M+.
+4. Clay revenue brackets are kept as "estimated" and marked unverified in exception_note: R. J. Corman, Raicam, Railserve (all "USD 500M
+   to 1B", which looks too high for Raicam and Railserve), EverDriven ("25M-75M"). The three MAIN records rest on indicators read on
+   the company sites, not on the bracket.
+5. Shanxi Dongrui: RMB 2.3bn sales comes from one brand-directory page with no year (unverified); the company site did not open.
+6. CTE Trailers: the page read (topfirme.com) shows 2024 turnover of RON 214.9M (about USD 47M), not the EUR 73.4M of the lead; 2023
+   was RON 323.0M. Below every route either way.
+7. Ningxia Taifu Energy: the revenue range is my inference from its rank (kind "inferred"), so it counts for nothing; WATCH.
+8. Subsidiaries kept and marked: Railserve (parent Marmon Group was delivered in batch 3; ultimate parent Berkshire Hathaway owns
+   Duracell, an F1 partner); iyzico (parent PayU is on the master); CIMC Raffles (name includes the listed parent's: the same-brand
+   subsidiary question applies); Esko (Veralto); Olís (Hagar); Corephotonics (Samsung Electronics, WATCH); Mobix (KuoBrothers, WATCH).
+9. Mobix (Pcone): zh.wikipedia says its emerging-board trading ended on 29 April 2021 and nothing after; own listing status needs a check.
+10. check.py answers that were not NEW and why they were kept: Esko "POSSIBLE Eskom" (a different company); Constantin Grup "POSSIBLE
+    Constant (Vultr)" (different); alias RedSea "POSSIBLE Red Sea Gateway Terminal / Red Sea Global" (different); "Masco Group" (KeyPlants'
+    parent) "LISTED? Masco" is the US building-products company, not the Italian engineering group named on keyplants.com (the Italian
+    group's ownership was not read on a page).
+11. Currencies outside the fixed-rate table: COP (the lead's USD 86M kept), ISK (about 0.0072), RON (about 0.22). Each is said in the record.
+12. Parent listing not read on a page in this run (written as "listed" from the check register or general knowledge and flagged in
+    "outstanding"): Veralto (Esko), Samsung Electronics (Corephotonics), Berkshire Hathaway (Railserve), KuoBrothers (Mobix: the investor
+    page calls it TPEx-listed).
+13. Signals: the news page was read for 18 of the 20 MAIN records (signals_checked "yes"); "no" for Railserve (news page 404) and Shanxi
+    Dongrui (site 503). Esko's news page shows nothing dated after November 2024.
+
+FILES
+MAIN v2/batches/b03/h509_queue.jsonl; WATCH watch_h509_queue.jsonl; DUPS dups_h509_queue.jsonl; scratch_h509/w.py (helper) and
+scratch_h509/input_map.json (input name -> file and written name). The page reader saved the Supersociedades spreadsheet in its own
+tool-results folder (outside the project); the two Colombian rows were read from it. No web page was saved in the project.
