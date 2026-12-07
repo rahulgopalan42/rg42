@@ -78,7 +78,7 @@ def main(path, record=False, hold=False, keep_user=False, research_only=False, p
         if k in OD or norm(d['_brand']) in OD: skip['left out: the same company as another entry on the list (duplicate review)'] += 1; continue
         if k in keys or loose(d['name']) in keys: skip['also in the new research (kept there)'] += 1; continue
         if k in gone: skip['left out: the new research found it listed, closed, absorbed or an F1 partner'] += 1; continue
-        for x in PT.get(k, []): B.apply_patch(d, x)
+        for x in PT.get(B.pkey(d['name']), []): B.apply_patch(d, x)
         if B.clean(d.get('f1_deal')): skip['left out: holds a current F1 deal'] += 1; continue
         if d.get('_own_listing'): skip['left out: its shares now trade on an exchange'] += 1; continue
         old.append(d)

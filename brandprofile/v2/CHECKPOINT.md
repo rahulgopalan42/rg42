@@ -1,6 +1,25 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 7 Dec 2026 04:30 UTC: RESEARCH RESUMED (newest; read this first)
+## STATE AT 7 Dec 2026 05:50 UTC: INTERIM FILE SENT, RESEARCH RUNNING (newest; read this first)
+
+Sent 05:38: `reports/F1-New-Brands-Research-Only.xlsx` as one .xls, 19,641 qualified, 12,828 to verify; coverage workbook 05:44;
+list page republished. Running: fifteen researchers (h538, h544, h545, h514 to h516, clay_i22, clay_i23, h547 to h553) and two
+fact checkers (z14, z15). `batches/b03/pending.txt` holds h554 to h566; when it runs low: `tools/qh.py 567 <n>` (venv python;
+1,027 tier-0 names were left in the queue at 05:39; after that `--tier1` or new discovery).
+Next file, in this order: log each finished researcher with `tools/nx.sh "<note>"` and launch the key it prints; apply
+`scratch_final/decisions_z14.jsonl` and `decisions_z15.jsonl` (patches `ver_z14.jsonl` / `ver_z15.jsonl`: a void on one line, the
+figure on a later line; removals into `manual_dups.json`; holds in `hold_extra.txt`, and take out the five holds that wait on z15);
+`tools/sumrounds.py 522 535`; `tools/feedq.py --apply`; `tools/snip.py` (look at the h5NN lines only); `tools/newpairs.py`, then
+reviewer prompts d49 (master pairs, `scratch_dedupe/pairs_new.txt`) and d50 (within, the newest `within_NN`), `dedupe_apply.py b03`;
+`user_removed.py report`; `consolidated.py <dir>/raw.xlsx --research-only --plain --hold`; `tools/tier_sort.py raw.xlsx
+<dir>/F1-New-Brands-Research-Only.xlsx`; `tools/vcons.py`; `tools/diffsent.py` (no '?' line may stay unexplained); `tools/to_xls.py`
+into a folder holding only that file; `tools/cmp_xls.py` (cells that differ 0); ONE .xls card; copy the .xlsx to `reports/`;
+`tools/list_page.py` and publish to the same Artifact url (read the published brands.json first); `tools/coverage.py`, its .xls, its card.
+Flags of the files that finish after 05:47 (h538, h544, h545, h514 on) are not in z14 / z15: collect them from `launch_log.md`
+("To check" / "To decide" in each finished line) into z16.
+If the limit is hit again: log the cut-off keys at the head of pending.txt, tell the user, set a check-in for the next reset.
+
+## STATE AT 7 Dec 2026 04:30 UTC: RESEARCH RESUMED
 
 The weekly limit reset on 7 Dec 04:00 UTC (two one-word probes ran at 04:21). The user never answered the question of 30 Nov
 (continue on Sonnet, add credits, or wait), so the plan they were given stands: resume after the reset, fifteen researchers at once

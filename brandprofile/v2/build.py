@@ -105,11 +105,16 @@ def apply_patch(d, p):
     if fd and re.search(r'(?i)not a sponsorship|media rights|broadcast', fd): d['_f1_note'] = fd      # buys F1's broadcast rights: a customer of F1, not a sponsor; kept, and says so
     elif fd: d['f1_deal'] = fd
     have = set(d.get('sources') or []); d['sources'] = list(d.get('sources') or []) + [u for u in (p.get('sources') or []) if isinstance(u, str) and u not in have]
+def pkey(name):
+    """the key a patch is filed under: the normalised name, or, for a name with no Latin letters (all of which normalise to
+    nothing), the name itself. Until 7 Dec 2026 a patch for one such name was applied to every such record: a 'drop' written for
+    an Arabic-named company took 中乔体育 off the list."""
+    return norm(clean(name)) or '=' + clean(name).lower()
 def patches():
     P = {}
     for p in sorted(glob.glob(os.path.join(H, 'batches', '*', 'sig_*.jsonl')) + glob.glob(os.path.join(H, 'batches', '*', 'ver_*.jsonl'))):
         for x in read_jsonl(p):
-            if clean(x.get('name')): P.setdefault(norm(clean(x['name'])), []).append(x)
+            if clean(x.get('name')): P.setdefault(pkey(x['name']), []).append(x)
     return P
 def via(d):
     v = clean(d.get('discovered_via')).lower()
@@ -172,7 +177,7 @@ def load(only=None):
         for p in sorted(glob.glob(os.path.join(bd, 'notes_*.txt'))): notes[os.path.basename(p)[6:-4]] = open(p, encoding='utf-8', errors='replace').read()
     raw = len(recs); PT = patches()
     for d in recs:
-        for x in PT.get(norm(clean(d['name'])), []): apply_patch(d, x)
+        for x in PT.get(pkey(d['name']), []): apply_patch(d, x)
     # eligibility and the duplicate check, run again on every line whatever the research did
     keep = []; excluded = []; manual = {}
     for bd in glob.glob(os.path.join(H, 'batches', '*')):                       # duplicates found by the second pass (fuzzy.py) and confirmed by hand

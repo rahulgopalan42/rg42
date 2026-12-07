@@ -1,0 +1,1059 @@
+#1 NAME
+ A: Ramp [United States] b03:t28_brokers_crypto
+   REC b02/disc_c01_europe.jsonl | web= | None, Poland | Financial Services & Payments / fintech crypto | None | own=None parent=None / None | al=None
+   REC b03/dups_r42_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_q42.jsonl | web=ramp.com | None, Poland | Financial Services & Payments / fintech crypto | Ramp is an all-in-one financial operations platform designed to save businesses time and money. Combining corporate cards, expense management, bill payments, accounting automation, procurement, travel | own=None parent=None / None | al=None
+   REC b03/in_s14.jsonl | web= | None, United States | Financial Services & Payments / None | Provides corporate cards, expense management, bill payments and accounting automation software to US businesses. | own=None parent=None / None | al=None
+   REC b03/sig_s14.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/t28_brokers_crypto.jsonl | web=ramp.com | New York, United States | Financial Services & Payments / corporate cards and spend management | New York fintech providing corporate cards, expense management, bill pay and procurement software that automate finance operations for businesses. | own=venture-backed parent= /  | al=[]
+   OLD Software, Internet & AI | United States | web=None | Ramp is a US corporate spend management platform offering corporate cards, expense management, bill payments and accounting automation, with AI-driven savings features, to businesses from startups to enterprises. Revenue run-rate 
+ B: Ramp Network [United Kingdom] b03:h519_queue
+   REC b03/h519_queue.jsonl | web=rampnetwork.com | , United Kingdom | Financial Services & Payments / crypto on- and off-ramp payments | Founded in Warsaw in 2017, it lets people buy, sell and swap crypto inside partner wallets and apps in more than 150 countries. | own=venture-backed parent= /  | al=['Ramp Swaps Ltd', 'Ramp Swaps LLC', 'Ramp Swaps (Ireland) Ltd']
+   REC b03/in_h519.jsonl | web=ramp.network | None,  | Financial Services & Payments /  |  | own=None parent=None / None | al=None
+#2 NAME
+ A: Fivetran (Fivetran + dbt Labs) [United States] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=fivetran.com | Oakland, California, United States | Software, Internet & AI / data integration and transformation software | Data-integration software company with a 700+ connector ecosystem that merged with dbt Labs in an all-stock deal completed on 1 June 2026. | own=venture-backed parent= /  | al=['Fivetran', 'Fivetran + dbt Labs', 'dbt Labs']
+ B: Fivetran [United States] older sheet
+   REC b03/in_h521.jsonl | web=https://fivetran.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/in_s13.jsonl | web= | None, United States | Software, Internet & AI / None | Sells automated data integration software that moves data from business applications and databases into cloud data warehouses. | own=None parent=None / None | al=None
+   REC b03/sig_s13.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Software, Internet & AI | United States | web=None | Fivetran, based in Oakland, California, sells automated data integration software that moves data from business applications and databases into cloud warehouses such as Snowflake, BigQuery and Databricks. Customers are enterprises
+#3 NAME
+ A: Beep [United States] b03:h525_queue
+   REC b03/h525_queue.jsonl | web=ridebeep.com | Orlando, Florida, United States | Automotive & Mobility / autonomous shuttle and microtransit operator | Plans and operates autonomous shuttle networks and Freebee on-demand microtransit for communities, campuses, airports and public transit agencies in the United States. | own=venture-backed parent= /  | al=['Beep, Inc.']
+   REC b03/in_h525.jsonl | web=https://ridebeep.com | None,  | Semiconductors & Electronics /  |  | own=None parent=None / None | al=None
+ B: Beep Saúde [Brazil] b03:h372_queue
+   REC b03/in_h372.jsonl | web=beepsaude.com.br | None, Brazil | Healthcare Services / Healthcare | A Beep Saúde é uma empresa carioca que nasceu em 2016. Somos a maior empresa de saúde domiciliar do país, 100% digital | own=None parent=None / None | al=None
+   REC b03/watch_h372_queue.jsonl | web=beepsaude.com.br | Rio de Janeiro, Brazil | Healthcare Services / home lab tests and vaccination | Brazilian home-health company (Beep Serviços Médicos) offering lab tests, vaccines and immunobiologicals at home in Rio, São Paulo and Brasília. | own=venture-backed parent= /  | al=[]
+#4 NAME
+ A: Global Relay [Canada] b03:h66_queue
+   REC b03/h66_queue.jsonl | web=globalrelay.com | , Canada | Software, Internet & AI / compliant communications archiving | Founder-led, self-funded provider of compliant communications archiving, surveillance and messaging for financial firms, serving more than 20,000 customers. | own=founder-owned parent= /  | al=[]
+   REC b03/in_h66.jsonl | web=globalrelay.com | None, Canada | Software, Internet & AI / Software Development | Recordkeeping and compliant communications for financial sector; founded 1999 | own=None parent=None / None | al=None
+ B: Mondial Relay [France] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=mondialrelay.fr | , France | Logistics & Transportation / parcel pick-up points and lockers | French out-of-home parcel delivery network of pick-up points and lockers serving e-commerce shoppers, owned by Poland's InPost since 2021. | own=subsidiary of private group parent=InPost (bought it from Otto Group in 2021) / consortium of Advent, FedEx, A&R and PPF (completed its acquisition of InPost on 20 Nov 2026, per inpost.eu) | al=['Mondial Relay by InPost']
+   REC b03/in_h528.jsonl | web=mondialrelay.fr | None, France | Logistics & Transportation / Truck Transportation | Bienvenue chez Mondial Relay, filiale du groupe InPost, leader européen de la livraison hors-domicile. Partenaire Officiel du Tour de France | own=None parent=None / None | al=None
+#5 NAME
+ A: Helix Digital Infrastructure [United States] b03:h533_queue
+   REC b03/h533_queue.jsonl | web=helixdi.com | , United States | Real Estate / AI data centres, power and connectivity | AI infrastructure company created by KKR in 2026 to invest in, deliver and manage hyperscale data centres with integrated power and fibre. | own=private equity-backed parent=KKR (creator and anchor investor) /  | al=['Helix']
+   REC b03/in_h533.jsonl | web=https://www.helixdi.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Financial Services & Payments | United States | web=None | Helix Digital Infrastructure is a US financial services company designed to finance digital infrastructure, particularly data centers and related assets. The input shows reported funding of about $1 billion and classifies it under
+ B: Helix [United States] b03:h525_queue
+   REC b03/h525_queue.jsonl | web=helix.com | San Mateo, California, United States | Healthcare Services / population genomics | Population genomics company that runs DNA sequencing programmes with health systems and supplies genomic data and tools to life sciences companies. | own=venture-backed parent= /  | al=['Helix OpCo']
+   REC b03/in_h525.jsonl | web=http://www.helix.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Pharma & Biotech | United States | web=None | California population genomics and health company that sequences customers' exomes through health systems, employers and research programmes and operates a genomic data marketplace for partners such as pharma and research institut
+#6 NAME
+ A: Helix Digital Infrastructure [United States] b03:h533_queue
+   REC b03/h533_queue.jsonl | web=helixdi.com | , United States | Real Estate / AI data centres, power and connectivity | AI infrastructure company created by KKR in 2026 to invest in, deliver and manage hyperscale data centres with integrated power and fibre. | own=private equity-backed parent=KKR (creator and anchor investor) /  | al=['Helix']
+   REC b03/in_h533.jsonl | web=https://www.helixdi.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Financial Services & Payments | United States | web=None | Helix Digital Infrastructure is a US financial services company designed to finance digital infrastructure, particularly data centers and related assets. The input shows reported funding of about $1 billion and classifies it under
+ B: Helix Health [Iceland] b03:h324_queue
+   REC b03/in_h324.jsonl | web= | None, Iceland | Software, Internet & AI / health software |  | own=None parent=None / None | al=None
+   REC b03/watch_h324_queue.jsonl | web=helix.is | , Iceland | Software, Internet & AI / healthcare software | Icelandic healthcare software company (Helix Health ehf.) that files IFRS accounts with the Icelandic register. | own=requires verification parent= /  | al=['Helix Health ehf.']
+#7 NAME
+ A: Ryan, LLC [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=ryan.com | Dallas, Texas, United States | Professional & Business Services / corporate tax services and software | Dallas tax services and software firm founded in 1991, providing tax recovery, consulting, compliance and advocacy to corporate clients in over 60 countries. | own=private equity-backed parent= /  | al=['Ryan']
+ B: Ryan Companies [United States] b01:d13_services_construction
+   REC b01/d13_services_construction.jsonl | web=ryancompanies.com | Minneapolis, United States | Construction & Engineering / design-build development and construction | Minneapolis-based private real-estate developer, designer and builder founded in 1938, with 17 offices and 1,800+ employees across the US. | own=privately held group parent= /  | al=['Ryan Cos. US']
+   REC b03/dups_k12_us_canada.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#8 NAME
+ A: Ryan, LLC [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=ryan.com | Dallas, Texas, United States | Professional & Business Services / corporate tax services and software | Dallas tax services and software firm founded in 1991, providing tax recovery, consulting, compliance and advocacy to corporate clients in over 60 countries. | own=private equity-backed parent= /  | al=['Ryan']
+ B: Ryan Transportation Service [United States] b03:e04_queue
+   REC b03/e04_queue.jsonl | web=ryantrans.com | Overland Park, Kansas, United States | Logistics & Transportation / freight brokerage and 3PL | US freight brokerage founded 1986 by Bill Ryan, moving all modes with specialisms in agriculture, food and beverage and construction. | own=requires verification parent= /  | al=['Ryan Transportation']
+   REC b03/in_e04.jsonl | web= | None, North America (list does not state) | Logistics & Transportation / freight brokerage and 3PL |  | own=None parent=None / None | al=None
+#9 NAME
+ A: Ryan, LLC [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=ryan.com | Dallas, Texas, United States | Professional & Business Services / corporate tax services and software | Dallas tax services and software firm founded in 1991, providing tax recovery, consulting, compliance and advocacy to corporate clients in over 60 countries. | own=private equity-backed parent= /  | al=['Ryan']
+ B: Robertson Ryan Insurance [United States] b03:h184_queue
+   REC b03/in_h184.jsonl | web= | None, United States | Insurance / retail insurance agency/broker |  | own=None parent=None / None | al=None
+   REC b03/watch_h184_queue.jsonl | web=robertsonryan.com | Milwaukee, WI, United States | Insurance / independent insurance agency | Milwaukee independent insurance agency founded in 1960, ranked 39th among US property-casualty agencies by Insurance Journal. | own=requires verification parent= /  | al=[]
+#10 NAME
+ A: Ryan, LLC [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=ryan.com | Dallas, Texas, United States | Professional & Business Services / corporate tax services and software | Dallas tax services and software firm founded in 1991, providing tax recovery, consulting, compliance and advocacy to corporate clients in over 60 countries. | own=private equity-backed parent= /  | al=['Ryan']
+ B: Ryan International Group of Institutions [India] b03:r16_queue
+   REC b03/r16_queue.jsonl | web= | Mumbai, India | Education & Training / private K-12 school chain | Pinto family-run group of more than 135 private schools in India and the UAE, headquartered in Mumbai. | own=family-owned parent= /  | al=['Ryan International']
+#11 NAME
+ A: Ryan, LLC [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=ryan.com | Dallas, Texas, United States | Professional & Business Services / corporate tax services and software | Dallas tax services and software firm founded in 1991, providing tax recovery, consulting, compliance and advocacy to corporate clients in over 60 countries. | own=private equity-backed parent= /  | al=['Ryan']
+ B: Ryan [United States] older sheet
+   REC b03/in_h526.jsonl | web=http://ryan.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/in_s16.jsonl | web= | None, United States | Professional & Business Services / None | Tax services, software and technology firm providing property, sales and use, and income tax advice and compliance to businesses. | own=None parent=None / None | al=None
+   REC b03/sig_s16.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | Ryan, formerly Ryan LLC, is a Dallas-based global tax services, software and technology firm helping businesses with property tax, sales and use tax, income tax and compliance, employing thousands of people worldwide. Founded in 1
+#12 NAME
+ A: Sortera Technologies [United States] b03:h520_queue
+   REC b03/h520_queue.jsonl | web=sorteratechnologies.com | , United States | Mining & Metals / AI-sorted recycled aluminium alloys | US recycler using AI-guided sorting to turn automotive shredder scrap into aluminium alloys and other metals, with plants in Indiana and Tennessee. | own=venture-backed parent= /  | al=['Sortera Alloys (name used 2020-2023)']
+   REC b03/in_h520.jsonl | web=https://www.sorteratechnologies.com | None,  | Pharma & Biotech /  |  | own=None parent=None / None | al=None
+ B: Sortera [Sweden] b03:r29_queue
+   REC b02/disc_s04_environment.jsonl | web= | None,  | Environmental & Waste Services /  | None | own=None parent=None / None | al=None
+   REC b03/in_q29.jsonl | web= | None,  | Environmental & Waste Services /  |  | own=None parent=None / None | al=None
+   REC b03/r29_queue.jsonl | web= | Stockholm, Sweden | Environmental & Waste Services / construction waste and recycling | Stockholm-founded recycling and waste-collection company for construction and business waste in Sweden, Finland and the UK, built through 20+ acquisitions. | own=requires verification parent= /  | al=['BIG BAG', 'Envytech']
+#13 NAME
+ A: Artera [United States] b03:h524_queue
+   REC b03/h524_queue.jsonl | web=artera.io | Santa Barbara, United States | Software, Internet & AI / patient communications software | Healthcare software company, formerly WELL Health, whose AI agents handle patient scheduling, intake, referrals and messaging for health systems. | own=venture-backed parent= /  | al=['WELL Health (former name)']
+   REC b03/in_h524.jsonl | web=https://artera.io | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Artera Services [United States] b03:h275_queue
+   REC b03/in_h275.jsonl | web= | None,  | Industrial Machinery & Equipment /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h275_queue.jsonl | web=arteraservices.com | , United States | Construction & Engineering / industrials and business services (CD&R label) | North American industrial and business services company held by Clayton, Dubilier & Rice since 2018; its own site returned 503. | own=private equity-backed parent= /  | al=[]
+#14 NAME
+ A: Moon Active [Israel] b02:q16_assess
+   REC b02/disc_s02_videogames.jsonl | web= | None,  | Video Games & Esports /  | None | own=None parent=None / None | al=None
+   REC b02/q16_assess.jsonl | web=moonactive.com | Tel Aviv, Israel | Video Games & Esports / mobile casual games | Private Tel Aviv mobile games developer behind Coin Master, which reached USD 6bn lifetime revenue by August 2024. | own=founder-owned parent= /  | al=['Coin Master']
+   REC b02/s02_videogames.jsonl | web=moonactive.com | Tel Aviv, Israel | Video Games & Esports / mobile casual game developer | Israeli private mobile game developer of Coin Master and Travel Town, with development centres in Israel and Europe. | own=venture-backed parent= /  | al=[]
+   REC b03/dups_k05_turkey_gulf.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/dups_k29_levant_central_asia.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_s02.jsonl | web=moonactive.com | None, Israel | Video Games & Esports / None | Private Tel Aviv mobile games developer behind Coin Master, which reached USD 6bn lifetime revenue by August 2024. | own=None parent=None / None | al=None
+   REC b03/sig_s02.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Video Games & Esports | Israel | web=None | Moon Active is a Tel Aviv mobile games developer and publisher, best known for Coin Master, one of the highest-grossing mobile games, and Board Kings. Revenue comes from in-app purchases and advertising, with players worldwide and
+ B: MOON-X [Japan] b03:h519_queue
+   REC b03/in_h519.jsonl | web=https://www.moon-x.com | None, Japan | Diversified & Other / not classified (portfolio list gives no sector) |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=moon-x.com | , Japan | Consumer Products / not confirmed on a page (brand company) | Japanese company whose site title describes it as a launch pad for brands and people; the page text could not be read. | own=venture-backed parent= /  | al=['MOON-X株式会社']
+#15 NAME
+ A: Insight Investment [United Kingdom] b01:d01_asset_wealth
+   REC b01/d01_asset_wealth.jsonl | web=insightinvestment.com | London, United Kingdom | Investment & Capital Markets / fixed income and liability-driven investment | London-based investment manager owned by BNY, leading in liability-driven investment and fixed income for pension funds and institutions. | own=subsidiary of listed group parent=BNY / BNY | al=['Insight']
+   REC b03/dups_t04_investment.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_s10.jsonl | web=insightinvestment.com | None, United Kingdom | Investment & Capital Markets / None | London-based investment manager owned by BNY, leading in liability-driven investment and fixed income for pension funds and institutions. | own=None parent=None / None | al=None
+   REC b03/sig_s10.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+ B: WS Insight [Mauritius] b03:h522_queue
+   REC b03/in_h522.jsonl | web=insightsecure.com | None, Mauritius | Security Services / Security and Investigations | Insight is a business that mitigates risk and protects people, assets, and investments. We make a difference by creating a safe environment in which people and businesses can thrive. Insight is chang | own=None parent=None / None | al=None
+   REC b03/watch_h522_queue.jsonl | web=insightsecure.com | , Mauritius | Security Services / security and risk services in Africa | Security and risk-mitigation company protecting people, assets and investments across Africa, with a technical centre in Kenya and a consulting sister business. | own=requires verification parent= /  | al=['Insight Secure', 'Insight']
+#16 NAME
+ A: Insight Partners [United States] b01:d02_private_equity
+   REC b01/d02_private_equity.jsonl | web=insightpartners.com | New York, United States | Investment & Capital Markets / software venture and growth | Venture capital and growth equity firm investing in high-growth software and internet companies, managing about USD 90 billion. | own=requires verification parent= /  | al=[]
+   REC b03/dups_t04_investment.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_s11.jsonl | web=insightpartners.com | None, United States | Investment & Capital Markets / None | Venture capital and growth equity firm investing in high-growth software and internet companies, managing about USD 90 billion. | own=None parent=None / None | al=None
+   REC b03/sig_s11.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+ B: WS Insight [Mauritius] b03:h522_queue
+   REC b03/in_h522.jsonl | web=insightsecure.com | None, Mauritius | Security Services / Security and Investigations | Insight is a business that mitigates risk and protects people, assets, and investments. We make a difference by creating a safe environment in which people and businesses can thrive. Insight is chang | own=None parent=None / None | al=None
+   REC b03/watch_h522_queue.jsonl | web=insightsecure.com | , Mauritius | Security Services / security and risk services in Africa | Security and risk-mitigation company protecting people, assets and investments across Africa, with a technical centre in Kenya and a consulting sister business. | own=requires verification parent= /  | al=['Insight Secure', 'Insight']
+#17 NAME
+ A: Zelos Technology (Zelostech) [Singapore] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=zelostech.ai | Singapore (address of Zelos Technology (Global) Pte. Ltd.; the group's home base is not stated), Singapore | Automotive & Mobility / autonomous delivery vehicles | Autonomous logistics vehicle maker, founded in 2021, with more than 35,000 driverless delivery vans and trucks in operation for couriers and retailers. | own=requires verification parent= /  | al=['Zelostech', 'Zelos', 'Zelos Technology (Global) Pte. Ltd.']
+ B: Zelostech (Zelos Technology) [Singapore] older sheet
+   REC b03/in_s15.jsonl | web= | None, Singapore | Automotive & Mobility / None | Makes and operates driverless electric delivery vans for logistics customers such as DHL and Singapore Post. | own=None parent=None / None | al=None
+   REC b03/sig_s15.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#18 NAME
+ A: Paradigm Health [United States] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=paradigmhealth.ai | Columbus, Ohio, United States | Healthcare Services / clinical trial platform | AI-based clinical trial platform that combines technology and services with health provider organisations to widen patient access to trials. | own=venture-backed parent= /  | al=['Paradigm']
+ B: Paradigm Operations [United States] b03:h96_queue
+   REC b03/h96_queue.jsonl | web=paradigm.xyz | San Francisco, United States | Investment & Capital Markets / crypto and frontier tech venture capital | San Francisco investment firm founded in 2018 that builds and invests in crypto, AI and robotics companies from the earliest stages. | own=partnership parent= /  | al=['Paradigm']
+   REC b03/in_h96.jsonl | web=paradigm.xyz | None, United States | Investment & Capital Markets / hedge fund manager |  | own=None parent=None / None | al=None
+#19 NAME
+ A: Paradigm Health [United States] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=paradigmhealth.ai | Columbus, Ohio, United States | Healthcare Services / clinical trial platform | AI-based clinical trial platform that combines technology and services with health provider organisations to widen patient access to trials. | own=venture-backed parent= /  | al=['Paradigm']
+ B: Paradigm Infrastructure [United Kingdom] b03:h284_queue
+   REC b03/in_h284.jsonl | web= | None,  | Telecommunications / shared wireless infrastructure |  | own=None parent=None / None | al=None
+   REC b03/watch_h284_queue.jsonl | web=paradigm-infra.com | Northampton, United Kingdom | Telecommunications / shared wireless infrastructure | UK-registered builder of shared wireless towers in growth markets, in Convergence Partners' portfolio. | own=private equity-backed parent= /  | al=[]
+#20 NAME
+ A: Paradigm Health [United States] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=paradigmhealth.ai | Columbus, Ohio, United States | Healthcare Services / clinical trial platform | AI-based clinical trial platform that combines technology and services with health provider organisations to widen patient access to trials. | own=venture-backed parent= /  | al=['Paradigm']
+ B: Paradigm Talent Agency [United States] b03:r43_queue
+   REC b03/watch_r43_queue.jsonl | web= | Beverly Hills, United States | Media, Entertainment & Publishing / talent agency | Beverly Hills entertainment agency with 200+ agents and offices in the US, London and Toronto; sold its UK live music business to Wasserman in 2022. | own=requires verification parent= /  | al=[]
+#21 NAME
+ A: Jump [] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=jump.ai | ,  | Software, Internet & AI / AI assistant for financial advisers | AI platform for financial advisers that handles meeting notes, preparation and follow-up, client onboarding and account opening. | own=venture-backed parent= /  | al=['Jump AI']
+   REC b03/in_h523.jsonl | web=https://jump.ai | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Jump Trading [United States] b01:d02_private_equity
+   REC b01/watch_d02_private_equity.jsonl | web=jumptrading.com | Chicago, United States | Investment & Capital Markets / proprietary and high-frequency trading | Chicago proprietary trading firm using research and technology to trade global financial markets and crypto, with over 2,000 staff. | own=requires verification parent= /  | al=[]
+   REC b03/dups_t04_investment.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/dups_t28_brokers_crypto.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/dups_t49_gapfinder_a.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/dups_t54_gap_finance_health.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#22 NAME
+ A: Jump [] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=jump.ai | ,  | Software, Internet & AI / AI assistant for financial advisers | AI platform for financial advisers that handles meeting notes, preparation and follow-up, client onboarding and account opening. | own=venture-backed parent= /  | al=['Jump AI']
+   REC b03/in_h523.jsonl | web=https://jump.ai | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Jump Financial [United States] b03:h321_queue
+   REC b03/in_h321.jsonl | web= | None,  | Diversified & Other / Capital Markets |  | own=None parent=None / None | al=None
+   REC b03/watch_h321_queue.jsonl | web= | , United States | Investment & Capital Markets / capital markets | Borrower named in Blackstone Private Credit Fund's holdings; one third-party profile calls Jump Financial LLC an affiliate of Jump Trading (already delivered); not confirmed. | own=requires verification parent= /  | al=[]
+#23 NAME
+ A: Symphony [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=symphony.com | New York, United States | Software, Internet & AI / financial markets messaging and voice | Secure messaging, trader voice, directory and analytics platform for financial institutions, founded in 2014 by a consortium of Wall Street firms. | own=privately held group parent= /  | al=['Symphony Communication Services']
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Utilities & Renewable Energy | Australia | web=None | Australian renewable energy business based in Sydney, described by Crunchbase as helping to speed Australia's transition to renewable energy, tagged under energy and renewable energy. Total funding of about A$488 million is shown,
+ B: Symphony Group [United Kingdom] b03:h59_queue
+   REC b03/h59_queue.jsonl | web=symphony-group.co.uk | Barnsley, United Kingdom | Home & Furniture / fitted kitchen and bedroom manufacturing | UK's largest privately owned manufacturer of fitted kitchens and bedrooms, founded in 1971 and selling through retailers and trade. | own=privately held group parent= /  | al=['The Symphony Group PLC']
+   REC b03/in_w15.jsonl | web=symphony-group.co.uk | None, United Kingdom | Home & Furniture / None | UK's largest privately owned manufacturer of fitted kitchens and bedrooms, founded in 1971 and selling through retailers and trade. | own=privately held group parent= / None | al=None
+   REC b03/ver_w15.jsonl | web=None | None, None | None / None | None | own=privately owned (unlisted PLC) parent= /  | al=None
+#24 NAME
+ A: Symphony [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=symphony.com | New York, United States | Software, Internet & AI / financial markets messaging and voice | Secure messaging, trader voice, directory and analytics platform for financial institutions, founded in 2014 by a consortium of Wall Street firms. | own=privately held group parent= /  | al=['Symphony Communication Services']
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Utilities & Renewable Energy | Australia | web=None | Australian renewable energy business based in Sydney, described by Crunchbase as helping to speed Australia's transition to renewable energy, tagged under energy and renewable energy. Total funding of about A$488 million is shown,
+ B: Symphony Infrastructure Partners [Australia] b03:h164_queue
+   REC b03/h164_queue.jsonl | web= | Sydney, Australia | Utilities & Renewable Energy / grid connection infrastructure services | Sydney platform founded in 2022 that develops, owns and operates high-voltage grid-connection and energy transition infrastructure services in Australia. | own=private equity-backed parent= /  | al=['Symphony']
+   REC b03/in_h164.jsonl | web= | None, Australia | Diversified & Other /  |  | own=None parent=None / None | al=None
+#25 NAME
+ A: Symphony [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=symphony.com | New York, United States | Software, Internet & AI / financial markets messaging and voice | Secure messaging, trader voice, directory and analytics platform for financial institutions, founded in 2014 by a consortium of Wall Street firms. | own=privately held group parent= /  | al=['Symphony Communication Services']
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Utilities & Renewable Energy | Australia | web=None | Australian renewable energy business based in Sydney, described by Crunchbase as helping to speed Australia's transition to renewable energy, tagged under energy and renewable energy. Total funding of about A$488 million is shown,
+ B: Symphony Communication Services [United States] older sheet
+   REC b03/in_h523.jsonl | web=http://www.symphony.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/in_s16.jsonl | web= | None, United States | Software, Internet & AI / None | Secure collaboration and messaging platform for financial services, launched in 2014 by a consortium of large banks. | own=None parent=None / None | al=None
+   REC b03/sig_s16.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#26 NAME
+ A: WE Soda [United Kingdom] b03:h69_queue
+   REC b03/h69_queue.jsonl | web=wesoda.com | London, United Kingdom | Chemicals & Materials / soda ash and sodium bicarbonate | Largest soda ash producer outside China, with solution-mining plants in Turkey (Eti, Kazan) and Wyoming, serving customers in 80+ countries. | own=privately held group parent= / Turgay Ciner (Ciner Group) | al=['Eti Soda', 'Kazan Soda', 'WE Soda Ltd']
+ B: SODA Inc. [Japan] b03:h520_queue
+   REC b03/watch_h520_queue.jsonl | web=soda-inc.jp | , Japan | Retail & E-commerce / not confirmed (lead: JAFCO portfolio) | Japanese venture-backed company listed in JAFCO's portfolio; its website returned only the company name, so its business was not confirmed. | own=venture-backed parent= /  | al=[]
+#27 NAME
+ A: Swap [United Kingdom] b03:h517_queue
+   REC b03/h517_queue.jsonl | web=swap-commerce.com | , United Kingdom | Software, Internet & AI / e-commerce operations software | E-commerce software company offering cross-border duties and tax, shipping, returns and AI shopping agents to more than 1,000 brands. | own=venture-backed parent= /  | al=['SWAP', 'Swap Commerce']
+   REC b03/in_h517.jsonl | web=swap-commerce.com | None, China | Software, Internet & AI / Technology | Swap built the first agentic Storefront that replaces your traditional static website with an immersive agent-led commerce experience. Trusted by 700+ brands. | own=None parent=None / None | al=None
+ B: Venice Swap [Lithuania] b03:h15_queue
+   REC b03/in_h15.jsonl | web= | None, Lithuania | Financial Services & Payments / Crypto |  | own=None parent=None / None | al=None
+   REC b03/in_w12.jsonl | web=veniceswap.com | None, Lithuania | Financial Services & Payments / None | Digital-asset execution and liquidity infrastructure for on-chain trading; the site gives no company, location or funding details. | own=requires verification parent= / None | al=None
+   REC b03/ver_w12.jsonl | web=None | None, None | None / None | None | own= parent= /  | al=None
+   REC b03/watch_h15_queue.jsonl | web=veniceswap.com | , Lithuania | Financial Services & Payments / crypto trading infrastructure | Digital-asset execution and liquidity infrastructure for on-chain trading; the site gives no company, location or funding details. | own=requires verification parent= /  | al=['VeniceSwap']
+#28 NAME
+ A: Fuse Energy [United Kingdom] b03:h110_queue
+   REC b03/h110_queue.jsonl | web=getfuse.com | London, United Kingdom | Utilities & Renewable Energy / household energy supply and renewables | London energy supplier founded by former Revolut executives, supplying over 300,000 British households and developing renewable projects, expanding to Ireland, Spain and the US. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h110.jsonl | web=getfuse.com | None, United Kingdom | Software, Internet & AI / Technology, Information and Internet | Full stack energy company || raised $210m from top tier investors | own=None parent=None / None | al=None
+   OLD Utilities & Renewable Energy | United Kingdom | web=None | Fuse Energy is a London-based energy company that supplies renewable electricity and gas, and offers solar panels, batteries and EV charging, to households and businesses in the UK, using an app to simplify energy buying. Founded 
+ B: Fuse [United States] b03:h519_queue
+   REC b03/in_h519.jsonl | web=http://www.f.energy | None, United States | Insurance / insurtech |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=f.energy | , United States | Utilities & Renewable Energy / fusion energy and pulsed-power systems | Fusion energy company pursuing magnetized-liner inertial fusion, building pulsed-power machines and selling nuclear-effects testing to US national security customers. | own=venture-backed parent= /  | al=['Fuse Energy Technologies']
+#29 NAME
+ A: WeWork [United States] b03:t13_real_estate
+   REC b03/dups_f25_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_f25.jsonl | web=wework.com | None, United States | Real Estate / Real Estate | Whether you’re an established enterprise or a growing startup, discover flexible spaces and solutions to move your business forward with WeWork. | own=None parent=None / None | al=None
+   REC b03/t13_real_estate.jsonl | web=wework.com | New York, United States | Real Estate / flexible workspace and co-working | New York-based flexible workspace operator with 600+ locations in 120+ cities across 34 countries, majority-owned by a Yardi Systems affiliate since 2024. | own=privately held group parent=Cupar Grimmond (affiliate of Yardi Systems), 60% / Yardi Systems (private); SoftBank affiliates 20% | al=['WeWork Inc.']
+   OLD Real Estate | United States | web=None | WeWork is a New York flexible workspace company that rents shared office space, private offices and memberships to freelancers, startups and corporates, with locations in cities around the world. Founded in 2010 by Adam Neumann, i
+ B: WeWork China [China] b03:h529_queue
+   REC b03/in_h529.jsonl | web=https://wework.cn | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h529_queue.jsonl | web=wework.cn | Shanghai, China | Real Estate / flexible office space | Operator of WeWork flexible office communities in mainland China, Hong Kong and Taiwan, with new sites opened in Shanghai and Hong Kong in 2026. | own=requires verification parent= /  | al=['威幄克商务服务（上海）有限公司']
+   OLD Real Estate | China | web=None | WeWork China is the Chinese operation of the flexible office and coworking provider WeWork, based in Shanghai, running shared offices and membership workspaces for startups and enterprises in cities such as Shanghai, Beijing, Shen
+#30 NAME
+ A: Oyster HR [United States] b03:h517_queue
+   REC b03/h517_queue.jsonl | web=oysterhr.com | , United States | Staffing & HR / employer of record and global employment | Global employment platform offering employer-of-record, contractor and advisory services for hiring in more than 180 countries, valued at USD 1.2 billion in 2024. | own=venture-backed parent= /  | al=['Oyster']
+   REC b03/in_h517.jsonl | web=oysterhr.com | None, United States | Staffing & HR / EOR |  | own=None parent=None / None | al=None
+ B: Oyster [United States] older sheet
+   OLD Software, Internet & AI | United States | web=None | Oyster is a distributed-work HR platform founded in 2019 by Tony Jamous, which acts as an employer of record so companies can hire, pay and manage remote employees and contractors in over 180 countries. It is headquartered in San 
+#31 NAME
+ A: Bruno [Italy] b03:h531_queue
+   REC b03/h531_queue.jsonl | web=bruno.it | Catania, Italy | Retail & E-commerce / consumer electronics retail chain | Catania-based consumer electronics and appliance retailer trading under the Euronics banner, with about 40 directly run stores in Sicily and other Italian regions. | own=requires verification parent= /  | al=['Bruno Euronics', 'Bruno S.p.A.', 'Euronics Bruno']
+ B: Bruno Fritsch [Chile] b03:h436_queue
+   REC b03/h436_queue.jsonl | web=brunofritsch.cl | Santiago, Chile | Automotive & Mobility / multi-brand car dealer group | Chilean car dealer group selling 16 new-car brands and used cars through 62 sales points, with more than 20 service workshops. | own=requires verification parent= /  | al=['Bruno Fritsch S.A.']
+#32 NAME
+ A: Arsenal Football Club [United Kingdom] b03:h525_queue
+   REC b03/h525_queue.jsonl | web=arsenal.com | London, United Kingdom | Sports, Fitness & Events / professional football club | English professional football club playing at the Emirates Stadium in London, owned by Kroenke Sports & Entertainment. | own=subsidiary of private group parent=Kroenke Sports & Entertainment / Kroenke Sports & Entertainment | al=['Arsenal', 'Arsenal FC', 'Arsenal F.C.']
+   REC b03/in_h525.jsonl | web=arsenal.com | None, United Kingdom | Sports, Fitness & Events / Spectator Sports | Arsenal Football Club exists to make our fans proud, wherever they are in the world. | own=None parent=None / None | al=None
+ B: Arsenal Capital Partners [United States] b03:h101_queue
+   REC b03/h101_queue.jsonl | web=arsenalcapital.com | New York, United States | Investment & Capital Markets / private equity (industrial growth, healthcare) | New York private equity firm building industrial growth and healthcare companies, with more than USD 10 billion of institutional funds raised. | own=founder-owned parent= / Terrence M. Mullen Revocable Trust via Arsenal Capital Group LLC (Form ADV Schedule B) | al=['Arsenal Capital Management LP']
+#33 NAME
+ A: Oliver Wyman [United States] b03:u02_us_subs
+   REC b03/u02_us_subs.jsonl | web=oliverwyman.com | New York, United States | IT Services & Consulting / management consulting | Global management consulting firm with more than 60 offices across Europe, North America, the Middle East and Asia-Pacific, owned by Marsh McLennan. | own=subsidiary of listed group parent=Marsh McLennan (Oliver Wyman Group) / Marsh McLennan Companies, Inc. | al=[]
+ B: OLIVER [United Kingdom] b03:h529_queue
+   REC b03/dups_h464_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/h529_queue.jsonl | web=oliverinside.ai | , United Kingdom | Marketing, Advertising & PR / in-house marketing agencies | Agency that designs, builds and runs AI-powered in-house marketing teams inside large advertisers, operating across more than 50 markets. | own=subsidiary of private group parent=The Brandtech Group / The Brandtech Group | al=['OLIVER Agency', 'Oliver Marketing']
+   REC b03/in_h464.jsonl | web=oliverinc.co.jp | None, Japan | Home & Furniture / contract furniture |  | own=None parent=None / None | al=None
+#34 NAME
+ A: Greenlight [United States] b03:h52_queue
+   REC b03/h52_queue.jsonl | web=greenlight.com | Atlanta, United States | Financial Services & Payments / family banking and kids debit card | Family fintech offering a debit card and money app for kids and teens, plus a Family Hub, sold direct and through 200+ banks and employers. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h52.jsonl | web=greenlight.com | None, United States | Software, Internet & AI / Technology, Information and Internet | Greenlight started in 2017 as the debit card and money app for kids. || Backed by Drive Capital, JP Morgan Chase, Wells Fargo, TTV Capital, NEA, Amazon, Ally Financial | own=None parent=None / None | al=None
+   REC b03/in_w28.jsonl | web=greenlight.com | None, United States | Financial Services & Payments / None | Family fintech offering a debit card and money app for kids and teens, plus a Family Hub, sold direct and through 200+ banks and employers. | own=venture-backed parent= / None | al=None
+   REC b03/ver_w28.jsonl | web=None | None, None | None / None | None | own=venture-backed parent= /  | al=None
+   OLD Banking & Lending | Georgia | web=None | Greenlight is an Atlanta-based fintech that provides a debit card and money app for families, allowing parents to give children cards, allowances, chores, savings and investing, plus a Greenlight Max plan with identity protection 
+ B: Rhino (Greenlight Rent) [United States] b03:h518_queue
+   REC b03/watch_h518_queue.jsonl | web=greenlightrent.com | , United States | Insurance / security deposit alternatives for renters | Provider of security-deposit alternative cover and deposit management for landlords and renters; Rhino New York LLC now trades as Greenlight Rent. | own=venture-backed parent= /  | al=['Rhino', 'Rhino New York LLC', 'Greenlight Rent', 'sayrhino.com']
+#35 NAME
+ A: Greenlight [United States] b03:h52_queue
+   REC b03/h52_queue.jsonl | web=greenlight.com | Atlanta, United States | Financial Services & Payments / family banking and kids debit card | Family fintech offering a debit card and money app for kids and teens, plus a Family Hub, sold direct and through 200+ banks and employers. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h52.jsonl | web=greenlight.com | None, United States | Software, Internet & AI / Technology, Information and Internet | Greenlight started in 2017 as the debit card and money app for kids. || Backed by Drive Capital, JP Morgan Chase, Wells Fargo, TTV Capital, NEA, Amazon, Ally Financial | own=None parent=None / None | al=None
+   REC b03/in_w28.jsonl | web=greenlight.com | None, United States | Financial Services & Payments / None | Family fintech offering a debit card and money app for kids and teens, plus a Family Hub, sold direct and through 200+ banks and employers. | own=venture-backed parent= / None | al=None
+   REC b03/ver_w28.jsonl | web=None | None, None | None / None | None | own=venture-backed parent= /  | al=None
+   OLD Banking & Lending | Georgia | web=None | Greenlight is an Atlanta-based fintech that provides a debit card and money app for families, allowing parents to give children cards, allowances, chores, savings and investing, plus a Greenlight Max plan with identity protection 
+ B: Greenlight Guru [] b03:h522_queue
+   REC b03/in_h522.jsonl | web=http://www.greenlight.guru/ | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h522_queue.jsonl | web=greenlight.guru | ,  | Software, Internet & AI / medical device quality management software | Quality management, product development and clinical evidence software for medical device makers, used by more than 1,000 companies. | own=private equity-backed parent= /  | al=[]
+#36 NAME
+ A: Cineworld [United Kingdom] b03:h250_queue
+   REC b03/h250_queue.jsonl | web=regalcineworld.com | London, United Kingdom | Media, Entertainment & Publishing / cinema operator | Second-largest cinema operator in the world by screens, running Cineworld, Regal and Cinema City sites in ten countries. | own=privately held group parent=Cineworld Parent Limited / lender-owned after 2023 restructuring (owners not named on page) | al=['Regal Cineworld Group', 'Regal Global Entertainment', 'Cineworld Parent Limited', 'Regal Cinemas']
+   REC b03/in_h250.jsonl | web= | None, United Kingdom | Media, Entertainment & Publishing / cinema operator |  | own=None parent=None / None | al=None
+ B: Regal Global Entertainment (formerly Cineworld) [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web= | London, United Kingdom | Media, Entertainment & Publishing / cinema chains | Cinema operator behind Regal in the US, Cineworld and Picturehouse in the UK and Cinema City in central Europe; private since 2023. | own=privately held group parent=Cineworld Parent Limited / former lenders (owners not named on the page read) | al=['Cineworld Parent Limited', 'Cineworld', 'Regal Cineworld Group', 'Regal Cinemas', 'Cinema City', 'Picturehouse']
+#37 NAME
+ A: Regal Global Entertainment (formerly Cineworld) [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web= | London, United Kingdom | Media, Entertainment & Publishing / cinema chains | Cinema operator behind Regal in the US, Cineworld and Picturehouse in the UK and Cinema City in central Europe; private since 2023. | own=privately held group parent=Cineworld Parent Limited / former lenders (owners not named on the page read) | al=['Cineworld Parent Limited', 'Cineworld', 'Regal Cineworld Group', 'Regal Cinemas', 'Cinema City', 'Picturehouse']
+ B: Regal [United States] b03:h66_queue
+   REC b03/h66_queue.jsonl | web=regmovies.com | Knoxville, United States | Media, Entertainment & Publishing / cinema chain | Second-largest US cinema circuit, operating 393 theatres with 5,370 screens including IMAX, 4DX and ScreenX formats. | own=subsidiary of private group parent=Regal Global Entertainment (formerly Cineworld Parent Limited) / Regal Global Entertainment | al=['Regal Cinemas', 'Regal Entertainment Group']
+   REC b03/in_h66.jsonl | web=regmovies.com | None, United States | Media, Entertainment & Publishing / Entertainment Providers | Regal operates one of the largest theatre circuits in the United States, 5,565 screens in 409 theatres in 41 states (April 2025). | own=None parent=None / None | al=None
+   OLD Media, Entertainment & Publishi | United States | web=None | US movie theatre chain with several hundred cinemas across the country, owned by Cineworld, the UK cinema group which went through Chapter 11 bankruptcy in 2022 to 2023. Based in Knoxville, Tennessee. Earns ticket, concession and 
+#38 NAME
+ A: Regal Global Entertainment (formerly Cineworld) [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web= | London, United Kingdom | Media, Entertainment & Publishing / cinema chains | Cinema operator behind Regal in the US, Cineworld and Picturehouse in the UK and Cinema City in central Europe; private since 2023. | own=privately held group parent=Cineworld Parent Limited / former lenders (owners not named on the page read) | al=['Cineworld Parent Limited', 'Cineworld', 'Regal Cineworld Group', 'Regal Cinemas', 'Cinema City', 'Picturehouse']
+ B: Regal Entertainment [Philippines] b03:h430_queue
+   REC b03/in_h430.jsonl | web= | None, Philippines |  /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h430_queue.jsonl | web= | , Philippines | Media, Entertainment & Publishing / film production |  | own=family-owned parent= /  | al=['Regal Films']
+#39 NAME
+ A: Regal Global Entertainment (formerly Cineworld) [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web= | London, United Kingdom | Media, Entertainment & Publishing / cinema chains | Cinema operator behind Regal in the US, Cineworld and Picturehouse in the UK and Cinema City in central Europe; private since 2023. | own=privately held group parent=Cineworld Parent Limited / former lenders (owners not named on the page read) | al=['Cineworld Parent Limited', 'Cineworld', 'Regal Cineworld Group', 'Regal Cinemas', 'Cinema City', 'Picturehouse']
+ B: Cineworld Group [United Kingdom] older sheet
+   REC b03/in_s27.jsonl | web= | None, United Kingdom | Media, Entertainment & Publishing / None | Cinema operator running Cineworld, Picturehouse and Regal cinemas in the United Kingdom, United States and other countries. | own=None parent=None / None | al=None
+   REC b03/sig_s27.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#40 NAME
+ A: Positive Development [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=positivedevelopment.com | McLean, Virginia, United States | Healthcare Services / autism developmental therapy | Provider of family-centred, play-based developmental therapy for autistic children, operating in nine US states with payer contracts. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h523.jsonl | web=https://www.positivedevelopment.com/ | None,  | Pharma & Biotech /  |  | own=None parent=None / None | al=None
+ B: Positive [France] b03:h520_queue
+   REC b03/h520_queue.jsonl | web=positivegroup.com | Hem (Lille area), France | Software, Internet & AI / marketing and sales SaaS tools | Independent French software group selling email, marketing, social media and sales tools to 45,000 customers in France, Germany, Italy, Spain and Poland. | own=founder-owned parent= / not named; the company says it is "still independent" (President: Mathieu Tarnus) | al=['Groupe Positive SAS', 'Positive Group']
+   REC b03/in_h520.jsonl | web=https://www.positivegroup.com/ | None, France | Software, Internet & AI / Optimises marketing and sales with SaaS tools. |  | own=None parent=None / None | al=None
+#41 NAME
+ A: Westport Fuel Systems Italia [Italy] b03:h522_queue
+   REC b03/h522_queue.jsonl | web=wfsinc.com | Cherasco (Cuneo), Italy | Automotive & Mobility / LPG, CNG and hydrogen fuel systems | Italian maker of LPG, CNG, LNG and hydrogen fuel systems and components for car makers and the aftermarket under ten brands including BRC, Prins and OMVL. | own=private equity-backed parent=investment vehicle of Heliaca Investments Coöperatief / Heliaca Investments Coöperatief, backed by Ramphastos Investments Management (Netherlands) | al=['Westport Fuel Systems Italia S.r.l.', 'BRC Gas Equipment']
+   REC b03/in_h522.jsonl | web=wfsinc.com | None, Italy | Automotive & Mobility / Motor Vehicle Parts Manufacturing | Our global team develops and supplies advanced LPG, CNG, LNG and H2 systems and components for OEM, DOEM, and AM sectors worldwide. | own=None parent=None / None | al=None
+ B: Westport Capital Partners [United States] b03:h102_queue
+   REC b03/h102_queue.jsonl | web=westportcp.com | Darien, United States | Investment & Capital Markets / real estate investment manager | Private real estate investment firm founded in 2005 in Darien, Connecticut, managing about USD 9.0bn for US and foreign institutions. | own=requires verification parent= /  | al=[]
+   REC b03/in_h102.jsonl | web=westportcp.com | None, United States | Investment & Capital Markets / hedge fund manager |  | own=None parent=None / None | al=None
+#42 NAME
+ A: CHAI AI [United States] b03:h36_queue
+   REC b03/h36_queue.jsonl | web=chai-research.com | , United States | Software, Internet & AI / consumer AI chatbot platform | Consumer AI platform where users create and chat with AI characters, running hundreds of in-house language models on its own GPU cluster. | own=venture-backed parent= /  | al=['CHAI', 'Chai Research']
+   REC b03/in_h36.jsonl | web=chai-research.com | None, United States | Software, Internet & AI / consumer AI chat app (subscription) |  | own=None parent=None / None | al=None
+ B: Chai Corporation (chai.finance) [South Korea] b03:h521_queue
+   REC b03/watch_h521_queue.jsonl | web=chai.finance | Seoul, South Korea | Financial Services & Payments / payments (per the site's terms; product not described) | The lead's website belongs to Chai Corporation of Seoul, which links to electronic financial transaction terms; the lead itself came from MMC Ventures' portfolio, which lists another ChAI. | own=requires verification parent= /  | al=['ChAI', 'CHAI', '차이코퍼레이션']
+#43 NAME
+ A: Soul [China] b03:h01_queue
+   REC b03/h01_queue.jsonl | web=soulapp.cn | Shanghai, China | Media, Entertainment & Publishing / AI avatar social app | Shanghai AI-driven immersive social app where users interact as avatars matched by interest graphs, operated by Shanghai Renyimen Technology. | own=venture-backed parent= /  | al=['Soul App', '上海任意门科技有限公司', 'Soulgate']
+   REC b03/in_h01.jsonl | web= | None, China | Media, Entertainment & Publishing / Media & Entertainment | None | own=None parent=None / None | al=None
+   REC b03/in_w77.jsonl | web=soulapp.cn | None, China | Media, Entertainment & Publishing / None | Shanghai AI-driven immersive social app where users interact as avatars matched by interest graphs, operated by Shanghai Renyimen Technology. | own=venture-backed parent= / None | al=None
+   REC b03/ver_w77.jsonl | web=None | None, None | None / None | None | own=venture-backed (Tencent largest shareholder) parent= / Tencent holds 49.9% | al=None
+   REC b03/ver_z08.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+ B: Soul Machines [New Zealand] b03:h520_queue
+   REC b03/in_h520.jsonl | web=soulmachines.com | None, New Zealand | Software, Internet & AI / digital humans AI |  | own=None parent=None / None | al=None
+   REC b03/watch_h520_queue.jsonl | web=soulmachines.com | , New Zealand | Software, Internet & AI / AI digital workers and avatars | AI company founded in 2016 that builds human-like digital workers and assistants for customer service, learning and engagement, partnering with Salesforce. | own=requires verification parent= /  | al=[]
+#44 NAME
+ A: Aria Networks [United States] b03:h42_queue
+   REC b03/h42_queue.jsonl | web=arianetworks.com | Palo Alto, United States | Semiconductors & Electronics / AI data-centre networking | Palo Alto developer of AI-driven data-centre networking: Aria Switch 800G and 1600T hardware with an intelligence layer and agents for network performance. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h42.jsonl | web= | None, United States | Software, Internet & AI / AI infrastructure |  | own=None parent=None / None | al=None
+ B: Aria Systems [United States] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=ariasystems.com | San Francisco, California (first-listed office), United States | Software, Internet & AI / cloud billing and monetisation software | Cloud billing software company whose Aria Billing Cloud runs subscription and usage-based billing for telecom, media and enterprise customers. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h521.jsonl | web=https://www.ariasystems.com | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+#45 NAME
+ A: Eleva Capital SAS [France] b03:h396_queue
+   REC b03/h396_queue.jsonl | web=elevacapital.com | Paris, France | Investment & Capital Markets / independent asset manager (equities, absolute return) | Independent Paris asset manager founded in 2014 by Eric Bendahan, managing European equity and absolute-return funds, regulated by the AMF. | own=founder-owned parent= /  | al=['Eleva Capital']
+   REC b03/in_h396.jsonl | web= | None, France | Investment & Capital Markets / asset management company (société de gestion) |  | own=None parent=None / None | al=None
+ B: Escola Eleva [Brazil] b03:h527_queue
+   REC b03/in_h527.jsonl | web=escolaeleva.com.br | None, Brazil | Education & Training / Education Administration Programs | Somos a Escola Eleva, a escola do cidadão brasileiro global, com grandes janelas abertas para a vida e unidades localizadas no Rio de Janeiro (Botafogo, Urca e Barra da Tijuca), Brasília, Recife E São | own=None parent=None / None | al=None
+   REC b03/watch_h527_queue.jsonl | web=escolaeleva.com.br | , Brazil | Education & Training / premium bilingual schools | Brazilian bilingual full-time school founded in 2017 for ages 2 to 18, with six campuses in Rio de Janeiro, Brasília, Recife and São Paulo. | own=subsidiary of private group parent=Inspired Education Group / Inspired Education Group | al=[]
+#46 NAME
+ A: Grupo Pellas [Nicaragua] b03:r23_queue
+   REC b02/disc_s07_diversified.jsonl | web= | None,  | Diversified & Other /  | None | own=None parent=None / None | al=None
+   REC b03/dups_t34_conglomerates2.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_q23.jsonl | web= | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/r23_queue.jsonl | web=grupopellas.com | Managua, Nicaragua | Diversified & Other / sugar, rum and diversified group | Nicaraguan family conglomerate controlled by Carlos Pellas, owner of Flor de Caña rum and sugar mills in four Central American countries. | own=family-owned parent= /  | al=['Pellas Group', 'Compañía Licorera de Nicaragua', 'Flor de Caña']
+ B: Casa Pellas [Nicaragua] b03:h527_queue
+   REC b03/watch_h527_queue.jsonl | web=casapellas.com | Managua, Nicaragua | Automotive & Mobility / vehicle distribution and dealerships | Nicaraguan business group distributing Toyota, Hino, Suzuki, Yamaha and Lexus vehicles, with after-sales, car rental, insurance and industrial equipment lines. | own=requires verification parent=not stated on its site; the discovery register links it to Grupo Pellas (ALREADY DELIVERED, b03): to verify /  | al=['Grupo Casa Pellas', 'Casa Pellas S.A.']
+#47 NAME
+ A: Kelso & Company [United States] b03:t04_investment
+   REC b03/watch_t04_investment.jsonl | web=kelso.com | New York, United States | Investment & Capital Markets / private equity | New York private equity firm with US$11.2bn AUM per Wikipedia infobox. | own=requires verification parent= /  | al=[]
+ B: Kelso Industries [United States] b03:h523_queue
+   REC b03/in_h523.jsonl | web=https://kelso-industries.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=kelso-industries.com | Draper, Utah, United States | Construction & Engineering / mechanical, electrical and plumbing services | Platform of mechanical, HVAC, plumbing, electrical, controls and refrigeration service companies across the United States, with engineering and energy services. | own=requires verification parent= /  | al=[]
+#48 NAME
+ A: Long-Term Stock Exchange (LTSE) [United States] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=ltse.com | New York (San Francisco also listed), United States | Financial Services & Payments / national securities exchange | US stock exchange founded by Eric Ries whose listing standards are built to reward long-term value creation; Asana and ThredUp are dual-listed on it. | own=venture-backed parent= /  | al=['LTSE Services, Inc.', 'LTSE Group', 'LTSE']
+ B: Long-Term Stock Exchange [United States] older sheet
+   OLD Investment & Capital Markets | United States | web=None | US securities exchange approved by the SEC in 2019 and designed to encourage long-term thinking in listed companies, with listing standards that require long-term policies and shareholder-aligned governance. Founded by Eric Ries, 
+#49 NAME
+ A: Brightside Windows [United States] b03:h39_queue
+   REC b03/h39_queue.jsonl | web=brightsidewindows.com | Portland, Oregon, United States | Building Products & Materials / replacement windows and doors | Pacific Northwest seller and installer of replacement windows and exterior doors with 13 locations in Oregon, Washington and Idaho. | own=requires verification parent= /  | al=[]
+   REC b03/in_h39.jsonl | web= | None, United States | Building Products & Materials / window replacement |  | own=None parent=None / None | al=None
+ B: Brightside Health [United States] b03:h531_queue
+   REC b03/h531_queue.jsonl | web=brightside.com | , United States | Healthcare Services / telemental health | United States virtual mental-health provider offering psychiatry and therapy for depression and anxiety to insured and cash-pay patients in all 50 states. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h531.jsonl | web=https://www.brightside.com | None,  | Financial Services & Payments / Brightside created Financial Care, a new category in employee benefits. We’re pa |  | own=None parent=None / None | al=None
+#50 NAME
+ A: Bowtie [Hong Kong] b03:h531_queue
+   REC b03/h531_queue.jsonl | web=bowtie.com.hk | Hong Kong, Hong Kong | Insurance / online life and health insurer | Hong Kong virtual insurer selling medical, term life, critical illness and accident cover directly online, backed by Sun Life and Mitsui. | own=venture-backed parent= /  | al=['Bowtie Life Insurance Company', 'Bowtie Life Insurance Company Limited', '保泰人壽']
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+ B: Bowtie Life Insurance Company [Hong Kong] older sheet
+   REC b03/in_h531.jsonl | web=https://www.bowtie.com.hk | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+#51 NAME
+ A: Igloo [Singapore] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=iglooinsure.com | Singapore, Singapore | Insurance / insurance technology | Singapore insurtech founded in 2016 as Axinan, offering insurance products and distribution technology with 100+ partners across six Asian markets. | own=venture-backed parent= /  | al=['igloo', 'Igloo Insure', 'Axinan']
+   REC b03/in_h526.jsonl | web=iglooinsure.com | None, Singapore | Financial Services & Payments / Enabling full-stack insurance accessible for all |  | own=None parent=None / None | al=None
+ B: Igloo Products [United States] b03:t21_consumer_durables
+   REC b03/t21_consumer_durables.jsonl | web=igloocoolers.com | Katy, Texas, United States | Consumer Products / coolers and drink containers | Texas maker of ice chests, drink containers and accessories founded in 1947, bought by Sweden's Dometic Group in 2021 for USD 677m. | own=subsidiary of listed group parent=Dometic Group / Dometic Group | al=['Igloo']
+#52 NAME
+ A: Brandt Group of Companies [Canada] b03:f10_queue
+   REC b03/f10_queue.jsonl | web=brandt.ca | Regina, Saskatchewan, Canada | Industrial Machinery & Equipment / equipment dealership and manufacturing | Regina-based group running John Deere construction and agriculture dealerships, Peterbilt and material-handling outlets, plus manufacturing divisions. | own=requires verification parent= /  | al=['Brandt']
+   REC b03/in_f10.jsonl | web=brandt.ca | None, Canada | Industrial Machinery & Equipment / Machinery Manufacturing | The Brandt Group of Companies is a privately owned manufacturing and distribution company || one of Canada's largest privately owned companies | own=None parent=None / None | al=None
+   REC b03/in_w25.jsonl | web=brandt.ca | None, Canada | Industrial Machinery & Equipment / None | Regina-based group running John Deere construction and agriculture dealerships, Peterbilt and material-handling outlets, plus manufacturing divisions. | own=requires verification parent= / None | al=None
+   REC b03/ver_w25.jsonl | web=None | None, None | None / None | None | own=family-owned parent= / privately owned and family run | al=None
+ B: Brandt Algérie [Algeria] b03:h531_queue
+   REC b03/in_h531.jsonl | web=brandt.dz | None, Algeria | Consumer Products / Consumer Electronics | Nous représentons une marque historique généraliste: Télévision, Climatisation, Froid, Lavage, Cuisson, et Petit Electroménager. | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=brandt.dz | , Algeria | Consumer Products / household appliances and televisions | Algerian arm of the Brandt appliance brand, selling televisions, air conditioners, refrigerators, washing machines, cookers and small appliances. | own=requires verification parent= /  | al=[]
+#53 NAME
+ A: Aras [] b03:h520_queue
+   REC b03/h520_queue.jsonl | web=aras.com | ,  | Software, Internet & AI / product lifecycle management software | Software company selling the Aras Innovator platform for product lifecycle management and digital thread applications to automotive, aerospace and industrial manufacturers. | own=requires verification parent= /  | al=['Aras Corporation']
+   REC b03/in_h520.jsonl | web=http://www.aras.com | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Aras Elektrik Dağitim [Turkey] b03:h130_queue
+   REC b03/h130_queue.jsonl | web=arasedas.com | Erzurum, Turkey | Utilities & Renewable Energy / electricity distribution | Regulated electricity distribution company serving the Aras region of eastern Türkiye from Erzurum. | own=requires verification parent= /  | al=['Aras EDAŞ']
+   REC b03/in_h130.jsonl | web= | None, Turkey | Utilities & Renewable Energy / Enerji |  | own=None parent=None / None | al=None
+#54 NAME
+ A: Aras [] b03:h520_queue
+   REC b03/h520_queue.jsonl | web=aras.com | ,  | Software, Internet & AI / product lifecycle management software | Software company selling the Aras Innovator platform for product lifecycle management and digital thread applications to automotive, aerospace and industrial manufacturers. | own=requires verification parent= /  | al=['Aras Corporation']
+   REC b03/in_h520.jsonl | web=http://www.aras.com | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Aras Kargo [Turkey] b03:r66_queue
+   REC b03/in_q66.jsonl | web=araskargo.com.tr | None, Turkey | Logistics & Transportation / Transportation, Logistics, Supply Chain and Storage | Her gün Türkiye'nin dört bir yanında milyonlarca kapı çalınıyor. Ama o kapıların arkasında her zaman bir hikâye var. || %80 hissedarımız Avusturya Post Grubu'nun uluslararası gücüyle Türkiye'de kurduğumuz bu başarıyı sınırların öt | own=None parent=None / None | al=None
+   REC b03/r66_queue.jsonl | web=araskargo.com.tr | Istanbul, Turkey | Logistics & Transportation / parcel and express delivery | Turkish parcel delivery company with about 14,000 staff, nearly 1,000 branches and a 3,000-vehicle fleet, reaching over a million doors a day. | own=requires verification parent= /  | al=[]
+#55 NAME
+ A: Roland DG [Japan] b03:h418_queue
+   REC b03/h418_queue.jsonl | web=rolanddg.com | Hamamatsu, Japan | Semiconductors & Electronics / wide-format and UV printers, dental milling | Japanese maker of wide-format inkjet, UV and direct-to-film printers, cutters and DGSHAPE dental milling and 3D printing equipment. | own=private equity-backed parent=XYZ K.K. (MBO vehicle, merged into Roland DG) / Taiyo Pacific Partners (sponsor of XYZ) and management, per imagemagazine.co.nz | al=['Roland DG Corporation', 'DGSHAPE']
+   REC b03/in_h418.jsonl | web=rolanddg.com | None,  | Semiconductors & Electronics /  |  | own=None parent=None / None | al=None
+ B: Roland Foods [United States] b03:h518_queue
+   REC b03/in_h518.jsonl | web=https://www.rolandfoods.com/ | None, United States | Food & Beverage / specialty foods |  | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=rolandfoods.com | , United States | Food & Beverage / specialty food importer and distributor | Importer and distributor of 1,200+ specialty food ingredients from suppliers in over 40 countries, founded in France in 1934 and US-based since 1940. | own=private equity-backed parent= /  | al=['Roland Foods, LLC']
+#56 NAME
+ A: Sterling Capital Management [United States] b03:h70_queue
+   REC b03/h70_queue.jsonl | web=sterlingcapital.com | Charlotte, United States | Investment & Capital Markets / fixed-income and equity asset manager | Charlotte-based asset manager with USD 74bn in AUM and AUA, wholly owned by Desjardins Global Asset Management. | own=subsidiary of private group parent=Desjardins Global Asset Management Inc. / Desjardins Group | al=[]
+   REC b03/in_h70.jsonl | web=sterlingcapital.com | None, United States | Investment & Capital Markets / investment adviser / asset manager |  | own=None parent=None / None | al=None
+ B: The Sterling Group [United States] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=sterling-group.com | Houston, Texas, United States | Investment & Capital Markets / middle-market private equity | Houston private equity firm founded in 1982 that buys manufacturing, distribution and industrial services companies and works on their operations. | own=partnership parent= /  | al=[]
+   REC b03/in_h528.jsonl | web=http://sterling-group.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | The Sterling Group is a Houston private equity firm that invests in industrial and energy-related companies, with a long history of acquiring and growing businesses in chemicals, building products, manufacturing and services. Foun
+#57 NAME
+ A: Ximalaya [China] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=ximalaya.com | , China | Media, Entertainment & Publishing / online audio and podcast platform | Chinese online audio platform for podcasts, audiobooks and audio entertainment, a wholly owned subsidiary of Tencent Music Entertainment since May 2026. | own=subsidiary of listed group parent=Tencent Music Entertainment Group (wholly owned since 18 May 2026) / Tencent Music Entertainment Group | al=['Ximalaya FM']
+ B: Ximalaya FM [China] older sheet
+   REC b03/in_h523.jsonl | web=http://ximalaya.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Software, Internet & AI | China | web=None | Ximalaya FM is a Shanghai-based Chinese online audio platform with podcasts, audiobooks, paid knowledge courses and radio, claiming hundreds of millions of users. Founded 2012. Revenue comes from subscriptions, content sales and a
+#58 NAME
+ A: Pramerica Fosun Life Insurance [China] b03:h465_queue
+   REC b03/h465_queue.jsonl | web= | , China | Insurance / life insurance joint venture | Chinese life insurer, a 50:50 joint venture of Fosun International and Prudential Financial, with 2025 insurance revenue of RMB 12.6bn. | own=joint venture parent=Fosun International (50%) and Prudential Financial (50%, per lead) / Fosun International; Prudential Financial | al=['复星保德信人寿', 'Fosun Pramerica Life']
+   REC b03/in_h465.jsonl | web= | None, China | Insurance / life insurance (JV with Prudential Financial) |  | own=None parent=None / None | al=None
+ B: Fosun United Health Insurance [China] b03:h518_queue
+   REC b03/h518_queue.jsonl | web=fosun-uhi.com | Guangzhou, China | Insurance / health insurance | Guangzhou-based health insurer founded in 2017 selling medical, critical-illness, disability, nursing-care and accident cover in six Chinese provinces and cities. | own=requires verification parent= /  | al=['复星联合健康保险股份有限公司', 'Fosun United Health Insurance Co., Ltd.', 'Fosun Health']
+#59 NAME
+ A: Oliver Bonas [United Kingdom] b03:k02_uk_ireland
+   REC b03/k02_uk_ireland.jsonl | web=oliverbonas.com | Chessington, United Kingdom | Retail & E-commerce / lifestyle, fashion and homeware retail | London-based lifestyle retailer founded by Oliver Tress, selling fashion, jewellery, homeware and gifts through 83 shops in the UK and Ireland. | own=founder-owned parent= /  | al=[]
+ B: OLIVER [United Kingdom] b03:h529_queue
+   REC b03/dups_h464_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/h529_queue.jsonl | web=oliverinside.ai | , United Kingdom | Marketing, Advertising & PR / in-house marketing agencies | Agency that designs, builds and runs AI-powered in-house marketing teams inside large advertisers, operating across more than 50 markets. | own=subsidiary of private group parent=The Brandtech Group / The Brandtech Group | al=['OLIVER Agency', 'Oliver Marketing']
+   REC b03/in_h464.jsonl | web=oliverinc.co.jp | None, Japan | Home & Furniture / contract furniture |  | own=None parent=None / None | al=None
+#60 NAME
+ A: Grasshopper Bank [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=grasshopper.bank | New York, United States | Banking & Lending / digital business bank | New York digital bank offering business banking, lending, cards and banking-as-a-service to small businesses, start-ups and fintechs. | own=requires verification parent=Enova International agreed in December 2025 to acquire Grasshopper (closing expected in the second half of 2026; completion not confirmed on the pages opened) / Enova International (if the deal has closed) | al=['Grasshopper']
+   REC b03/in_h523.jsonl | web=grasshopper.bank | None, United States | Banking & Lending / Banking | Client-first digital bank for small businesses, startups and investors || Privately owned and headquartered in New York City | own=None parent=None / None | al=None
+ B: Grasshopper [United States] b03:h192_queue
+   REC b03/in_h192.jsonl | web=grasshopper.com | None,  | Software, Internet & AI / bootstrapped software |  | own=None parent=None / None | al=None
+   REC b03/watch_h192_queue.jsonl | web=grasshopper.com | , United States | Software, Internet & AI / virtual phone system for small businesses | Virtual phone system for small businesses claiming 150,000+ small-business customers; site assets hosted under GoTo. | own=requires verification parent=probably GoTo (not confirmed on a page) /  | al=[]
+#61 NAME
+ A: Axle Logistics [United States] b03:r09_queue
+   REC b02/disc_s19_energy_logistics.jsonl | web=axlelogistics.com | None, United States | Logistics & Transportation / freight brokerage | None | own=None parent=None / None | al=None
+   REC b03/in_q09.jsonl | web=axlelogistics.com | None, United States | Logistics & Transportation / freight brokerage |  | own=None parent=None / None | al=None
+   REC b03/r09_queue.jsonl | web=axlelogistics.com | Knoxville, TN, United States | Logistics & Transportation / freight brokerage | Non-asset-based US third-party logistics company in Knoxville, ranked 57th among US logistics firms with USD 1.0bn gross revenue. | own=requires verification parent= /  | al=[]
+ B: Axle [United States] b03:h531_queue
+   REC b03/in_h531.jsonl | web=axleinfo.com | None, United States | Pharma & Biotech / Biotechnology Research | At Axle, we are driven by the mission to accelerate discovery and enhance organizational outcomes | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=axleinfo.com | , United States | IT Services & Consulting / biomedical research and informatics services | Research, technology and healthcare services contractor, legally Axle Informatics, whose job postings support the National Institutes of Health. | own=requires verification parent= /  | al=['Axle Informatics']
+#62 NAME
+ A: The Sterling Group [United States] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=sterling-group.com | Houston, Texas, United States | Investment & Capital Markets / middle-market private equity | Houston private equity firm founded in 1982 that buys manufacturing, distribution and industrial services companies and works on their operations. | own=partnership parent= /  | al=[]
+   REC b03/in_h528.jsonl | web=http://sterling-group.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | The Sterling Group is a Houston private equity firm that invests in industrial and energy-related companies, with a long history of acquiring and growing businesses in chemicals, building products, manufacturing and services. Foun
+ B: Marshall & Sterling Enterprises [United States] b02:a01_assess
+   REC b01/watch_d11_financial_insurance.jsonl | web=marshallsterling.com | , United States | Insurance / commercial insurance brokerage | US insurance brokerage ranked No. 47 among the 100 largest brokers of US business by 2025 brokerage revenue in Business Insurance's survey. | own=requires verification parent= /  | al=['Marshall & Sterling']
+   REC b02/a01_assess.jsonl | web=marshallsterling.com | , United States | Insurance / commercial insurance brokerage | New York-headquartered, 100% employee-owned independent insurance agency with 570+ staff offering business, personal, equine and benefits insurance and wealth management. | own=privately held group parent= /  | al=['Marshall & Sterling']
+   REC b02/in_a01.jsonl | web=marshallsterling.com | , United States | Insurance / commercial insurance brokerage | US insurance brokerage ranked No. 47 among the 100 largest brokers of US business by 2025 brokerage revenue in Business Insurance's survey. | own=requires verification parent= /  | al=['Marshall & Sterling']
+#63 NAME
+ A: The Sterling Group [United States] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=sterling-group.com | Houston, Texas, United States | Investment & Capital Markets / middle-market private equity | Houston private equity firm founded in 1982 that buys manufacturing, distribution and industrial services companies and works on their operations. | own=partnership parent= /  | al=[]
+   REC b03/in_h528.jsonl | web=http://sterling-group.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | The Sterling Group is a Houston private equity firm that invests in industrial and energy-related companies, with a long history of acquiring and growing businesses in chemicals, building products, manufacturing and services. Foun
+ B: Sterling Seacrest Pritchard [United States] b02:a01_assess
+   REC b01/watch_d11_financial_insurance.jsonl | web=sspins.com | , United States | Insurance / commercial insurance brokerage | US insurance brokerage ranked No. 49 among the 100 largest brokers of US business by 2025 brokerage revenue in Business Insurance's survey. | own=requires verification parent= /  | al=[]
+   REC b02/a01_assess.jsonl | web=sspins.com | , United States | Insurance / commercial insurance brokerage | Employee-owned US risk management and insurance brokerage offering insurance, employee benefits, risk management and surety and bonding. | own=privately held group parent= /  | al=[]
+   REC b02/in_a01.jsonl | web=sspins.com | , United States | Insurance / commercial insurance brokerage | US insurance brokerage ranked No. 49 among the 100 largest brokers of US business by 2025 brokerage revenue in Business Insurance's survey. | own=requires verification parent= /  | al=[]
+#64 NAME
+ A: The Sterling Group [United States] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=sterling-group.com | Houston, Texas, United States | Investment & Capital Markets / middle-market private equity | Houston private equity firm founded in 1982 that buys manufacturing, distribution and industrial services companies and works on their operations. | own=partnership parent= /  | al=[]
+   REC b03/in_h528.jsonl | web=http://sterling-group.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | The Sterling Group is a Houston private equity firm that invests in industrial and energy-related companies, with a long history of acquiring and growing businesses in chemicals, building products, manufacturing and services. Foun
+ B: Sterling Computers Corp. [United States] b03:h178_queue
+   REC b03/h178_queue.jsonl | web=sterling.com | North Sioux City, South Dakota, United States | IT Services & Consulting / public-sector IT solutions integrator | US solutions integrator supplying AI, infrastructure, cloud, networking, security and configuration-integration-distribution services to public sector and enterprises. | own=requires verification parent= /  | al=['Sterling']
+   REC b03/in_h178.jsonl | web= | None, United States | IT Services & Consulting / US federal government contractor |  | own=None parent=None / None | al=None
+#65 NAME
+ A: The Sterling Group [United States] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=sterling-group.com | Houston, Texas, United States | Investment & Capital Markets / middle-market private equity | Houston private equity firm founded in 1982 that buys manufacturing, distribution and industrial services companies and works on their operations. | own=partnership parent= /  | al=[]
+   REC b03/in_h528.jsonl | web=http://sterling-group.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Professional & Business Service | United States | web=None | The Sterling Group is a Houston private equity firm that invests in industrial and energy-related companies, with a long history of acquiring and growing businesses in chemicals, building products, manufacturing and services. Foun
+ B: Sterling Abrasives [India] b03:h428_queue
+   REC b03/in_h428.jsonl | web= | None, India | Industrial Machinery & Equipment / abrasives |  | own=None parent=None / None | al=None
+   REC b03/watch_h428_queue.jsonl | web=sterlingabrasives.com | Sabarkantha, Gujarat, India | Industrial Machinery & Equipment / grinding wheels | Indian maker of vitrified and resin-bonded grinding wheels for automotive, steel, railways and aerospace, delivering to more than 50 countries. | own=subsidiary of listed group parent=Carborundum Universal (per lead) / Murugappa Group (per lead) | al=[]
+#66 NAME
+ A: Welcome Break [United Kingdom] b03:r39_queue
+   REC b02/disc_s13_food_agri.jsonl | web= | None, United Kingdom | Food & Beverage / motorway services | None | own=None parent=None / None | al=None
+   REC b03/in_q39.jsonl | web= | None, United Kingdom | Food & Beverage / motorway services |  | own=None parent=None / None | al=None
+   REC b03/r39_queue.jsonl | web=welcomebreak.co.uk | Newport Pagnell, United Kingdom | Retail & E-commerce / motorway service areas | Operator of 35 UK motorway service stations with hotels, majority-owned by Applegreen, employing about 4,500 people. | own=subsidiary of private group parent=Applegreen / Applegreen | al=[]
+   OLD Travel, Hotels & Leisure | United Kingdom | web=None | Welcome Break is a UK motorway service area operator, based in Newport Pagnell, Buckinghamshire, running about 40 sites with fuel stations, Starbucks, KFC, Burger King, M&S Food and Greggs outlets, plus Days Inn hotels. Roughly 50
+ B: Welcome Group [United States] b03:h517_queue
+   REC b03/watch_h517_queue.jsonl | web=welcomegroup.com | , United States | Real Estate / industrial property owner and developer | US developer, owner and manager of industrial property holding more than 9 million square feet across 115 properties in 10 markets in the south-east and Texas. | own=requires verification parent= /  | al=['Welcome']
+#67 NAME
+ A: Generate Capital [United States] b03:h517_queue
+   REC b03/h517_queue.jsonl | web=generatecapital.com | , United States | Utilities & Renewable Energy / sustainable infrastructure owner and financier | US sustainable infrastructure company that develops, builds, owns, operates and finances energy-transition assets such as community solar and fleet electrification. | own=requires verification parent= /  | al=['Generate']
+   REC b03/in_h517.jsonl | web=https://generatecapital.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Utilities & Renewable Energy | United States | web=None | Generate Capital is a San Francisco-based infrastructure investment and operating company founded in 2014 by Scott Jacobs, financing and owning sustainable infrastructure such as solar, battery storage, EV charging, waste-to-energ
+ B: Generate Biomedicines [United States] older sheet
+   OLD Software, Internet & AI | United States | web=None | Generate Biomedicines is a US biotechnology company in Somerville, Massachusetts that uses generative AI to design protein therapeutics, such as antibodies for asthma and COVID-19, founded in 2018 by Flagship Pioneering. It has ra
+#68 NAME
+ A: Yarra Capital Management [Australia] b03:h454_queue
+   REC b03/h454_queue.jsonl | web=yarracm.com | , Australia | Investment & Capital Markets / active fund management | Australian active asset manager running equities and fixed-income funds for institutions and retail investors, with about $18bn under management. | own=private equity-backed parent= /  | al=[]
+   REC b03/in_h454.jsonl | web= | None,  | Financial Services & Payments /  |  | own=None parent=None / None | al=None
+ B: Yarra Trams [Australia] b03:h530_queue
+   REC b03/h530_queue.jsonl | web=yarratrams.com.au | Melbourne, Australia | Logistics & Transportation / tram network operator | Operator brand of Melbourne's tram network, run since 1 December 2024 by Yarra Journey Makers, a joint venture of Transdev (51%) and John Holland (49%). | own=joint venture parent=Yarra Journey Makers (Transdev 51%, John Holland 49%) / Transdev; John Holland (both already delivered in batch 3 per check.py) | al=['Yarra Journey Makers']
+   REC b03/in_h530.jsonl | web=yarratrams.com.au | None, Australia | Logistics & Transportation / Rail Transportation | Melbourne's Yarra Trams is the largest operating tram network in the world. Yarra Trams is proudly operated by Yarra Journey Makers, a joint venture between Transdev Australia and John Holland. | own=None parent=None / None | al=None
+#69 NAME
+ A: Willow Wealth (formerly Yieldstreet) [United States] b03:h220_queue
+   REC b03/h220_queue.jsonl | web=willowwealth.com | New York, United States | Financial Services & Payments / private-markets investment platform | US online platform giving individual investors access to private-market and alternative investments such as real estate, credit and art. | own=venture-backed parent= /  | al=['Yieldstreet', 'Yieldstreet Inc.']
+ B: Willow [United States] b03:h523_queue
+   REC b03/in_h523.jsonl | web=https://onewillow.com/ | None,  | Software, Internet & AI / The first all-in-one, mobile, wireless, and hands-free wearable breast pump. |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=onewillow.com | , United States | Consumer Products / wearable breast pumps and feeding products | US maker of wearable breast pumps (Willow Go, 360, Sync, Wave) and feeding accessories, inventor of the first wearable pump in 2017. | own=venture-backed parent= /  | al=[]
+#70 NAME
+ A: Asana Partners [United States] b03:h523_queue
+   REC b03/h523_queue.jsonl | web=asanapartners.com | Charlotte (first office listed), United States | Real Estate / retail real estate investment management | Vertically integrated retail real estate investment firm that buys and manages neighbourhood retail properties in US growth markets. | own=requires verification parent= /  | al=['Asana Partners Strategic Partners']
+ B: Asana Rebel [Germany] b03:h328_queue
+   REC b03/in_h328.jsonl | web= | None, Germany | Healthcare Services / Digital Tech;ConsumerTech;Digital Therapeutics;Productivity Tools;Berlin |  | own=None parent=None / None | al=None
+   REC b03/watch_h328_queue.jsonl | web=asanarebel.com | Berlin, Germany | Sports, Fitness & Events / yoga-inspired fitness app | Berlin health and fitness app offering yoga-inspired workout programmes in six languages, a High-Tech Gründerfonds portfolio company. | own=venture-backed parent= /  | al=[]
+#71 NAME
+ A: Duly Health and Care [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=dulyhealthandcare.com | Downers Grove, Illinois, United States | Healthcare Services / multi-specialty physician group | Chicago-area multi-specialty physician group, formerly DuPage Medical Group, with 1,000+ providers; relaunched under the Duly name in September 2021. | own=private equity-backed parent= /  | al=['DuPage Medical Group', 'DMG']
+ B: Duly Health and Care (formerly DuPage Medical Group) [United States] older sheet
+   (no record found)
+#72 NAME
+ A: Fabric [United States] b03:h04_queue
+   REC b03/h04_queue.jsonl | web=getfabric.com | New York, United States | Logistics & Transportation / Transportation & Logistics | Automated micro-fulfilment company combining robotics hardware and AI software for retailers' e-commerce and grocery orders. | own=venture-backed parent= /  | al=['CommonSense Robotics', 'Get Fabric']
+   OLD Logistics & Transportation | United States | web=None | Fabric is a New York commerce technology company, formerly known as Fabric Technologies, with an e-commerce software and micro-fulfilment platform. It built automated micro-fulfillment centers to let grocers and retailers offer sa
+ B: Smart Fabric [China] b03:h523_queue
+   REC b03/in_h523.jsonl | web=https://www.sfabric.com/index.en.html | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=sfabric.com | Shenzhen, China | Fashion, Apparel & Footwear / textile supply-chain platform | Chinese textile supply-chain platform established in November 2014 linking fabric buyers, weaving and dyeing factories and garment makers. | own=venture-backed parent= /  | al=['智布互联', 'Smart Fabric Technology Service Limited']
+   OLD Fashion, Apparel & Footwear | China | web=None | Shenzhen company providing internet-enabled solutions for the textile industry, with software and enterprise tags in the input. Customers are presumably textile makers using SaaS tools. No scale or ownership is stated. (Limited pu
+#73 NAME
+ A: Cosmos Co-operative Bank [India] b03:h277_queue
+   REC b03/h277_queue.jsonl | web=cosmos.bank.in | Pune, India | Banking & Lending / urban co-operative bank | Indian multi-state urban co-operative bank based in Pune with 196 branches in 49 cities across seven states. | own=co-operative or mutual parent= /  | al=['The Cosmos Co-operative Bank Ltd.', 'Cosmos Bank']
+   REC b03/in_h277.jsonl | web= | None, India | Banking & Lending / urban co-operative bank |  | own=None parent=None / None | al=None
+ B: Cosmos Group [India] b03:h531_queue
+   REC b03/watch_h531_queue.jsonl | web=cosmosgroup.in | Gandhinagar, Gujarat, India | Security Services / security, manpower and facility services | Gujarat services group founded in 1985 offering guarding, investigation, CCTV, recruitment, payroll and facility management, run by the founder's son. | own=family-owned parent= /  | al=['Cosmos Manpower Pvt. Ltd.']
+#74 NAME
+ A: Qingju (Didi Bike) [China] b03:h527_queue
+   REC b03/h527_queue.jsonl | web= | , China | Automotive & Mobility / bike and e-bike sharing | Bike-sharing arm of Didi Chuxing, launched in Sichuan in 2018 and available in more than 200 Chinese cities by 2021. | own=subsidiary of private group parent=Didi Chuxing / Didi | al=['青桔', 'Qingju Bike', 'Didi Bike']
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+ B: Qingju [China] older sheet
+   REC b03/in_h527.jsonl | web= | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Automotive & Mobility | China | web=None | Qingju is a bike-sharing platform based in Chengdu, Sichuan, China, listed under electric vehicle and product industries. The input describes it as a company providing bike-sharing platforms; it reports about $2 billion in funding
+#75 NAME
+ A: Velocity Vehicle Group [United States] b03:h522_queue
+   REC b03/h522_queue.jsonl | web=velocityvehiclegroup.com | , United States | Automotive & Mobility / commercial truck and bus dealerships | Group of affiliated commercial vehicle dealerships selling, servicing and financing trucks, buses, RVs and fire apparatus in the United States, Mexico and Australia. | own=requires verification parent= /  | al=['VVG', 'Velocity Truck Centers']
+   REC b03/in_h522.jsonl | web=velocityvehiclegroup.com | None, United States | Logistics & Transportation / Truck Transportation | Velocity Vehicle Group (VVG) is a privately-owned group of companies that are experts in the commercial vehicle industry across the USA. VVG employs over 2500+ people, has revenues of $1billion+ | own=None parent=None / None | al=None
+ B: Velocity Financial Group [United States] b03:h62_queue
+   REC b03/in_h62.jsonl | web=velocityfg.com | None, United States | Investment & Capital Markets / Venture Capital and Private Equity Principals | Our mission at Velocity Financial Group is to provide cost effective and value added financing solutions to emerging growth companies. | own=None parent=None / None | al=None
+   REC b03/watch_h62_queue.jsonl | web=velocityfg.com | , United States | Financial Services & Payments / financial services | US financial services firm (4 staff on LinkedIn); own site returned 503. | own=requires verification parent= /  | al=[]
+#76 NAME
+ A: UNIX Autó [Hungary] b03:h387_queue
+   REC b03/h387_queue.jsonl | web=unixauto.ro | group: Hungary (requires verification); Romanian entity Cluj-Napoca, Hungary | Automotive & Mobility / auto parts distribution | Car parts distributor with 170 branches and an online shop in Hungary, Romania and Slovakia, stocking about 2 million aftermarket part types. | own=requires verification parent= /  | al=['Unix Auto SRL', 'UNIX Auto']
+ B: UniX AI [China] b03:h531_queue
+   REC b03/in_h531.jsonl | web=https://www.unix-group.ai | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=unix-group.ai | Suzhou Industrial Park (Hengtai Ideal Innovation Building, No. 69 Jiu Zhang Road, SIP), China | Industrial Machinery & Equipment / humanoid and service robots | Chinese maker of wheeled and bipedal humanoid robots and grippers for hotels, retail, security, elderly care and research, under the slogan "Robots for all". | own=venture-backed parent= /  | al=[]
+#77 NAME
+ A: Data Axle [United States] b03:h472_queue
+   REC b03/h472_queue.jsonl | web=data-axle.com | Dallas, United States | Marketing, Advertising & PR / B2B and consumer data and marketing services | US provider of business and consumer data, data management and marketing services, formerly Infogroup, serving more than 40,000 companies. | own=private equity-backed parent=Court Square Capital Partners / Court Square Capital Partners | al=['Infogroup', 'infoUSA']
+   REC b03/in_h472.jsonl | web= | None, United States | Marketing, Advertising & PR / data and marketing services |  | own=None parent=None / None | al=None
+ B: Axle [United States] b03:h531_queue
+   REC b03/in_h531.jsonl | web=axleinfo.com | None, United States | Pharma & Biotech / Biotechnology Research | At Axle, we are driven by the mission to accelerate discovery and enhance organizational outcomes | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=axleinfo.com | , United States | IT Services & Consulting / biomedical research and informatics services | Research, technology and healthcare services contractor, legally Axle Informatics, whose job postings support the National Institutes of Health. | own=requires verification parent= /  | al=['Axle Informatics']
+#78 NAME
+ A: Oasis Management [Hong Kong] b03:h477_queue
+   REC b03/h477_queue.jsonl | web=oasiscm.com | Hong Kong, Hong Kong | Investment & Capital Markets / hedge fund / activist investor | Hong Kong-based hedge fund manager founded in 2002, investing and running shareholder engagement campaigns mainly in Japanese and Asian listed companies. | own=founder-owned parent= /  | al=['Oasis Management Company', 'DKR Oasis Management']
+   REC b03/in_h477.jsonl | web= | None,  | Investment & Capital Markets /  |  | own=None parent=None / None | al=None
+ B: OASIS Holding Company [] b03:h523_queue
+   REC b03/in_h523.jsonl | web=http://www.oasiskwt.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=oasiskwt.com | ,  | Diversified & Other /  | Company named on a Crunchbase lead; its website address is parked for sale and no page about it could be opened. | own=requires verification parent= /  | al=[]
+   OLD Financial Services & Payments | Kuwait | web=None | OASIS Holding Company is a Kuwaiti investment company, described as incorporated in 2008 and active in financial services and venture investing, based in Fahaheel, Kuwait. It invests in a range of businesses through direct holding
+#79 NAME
+ A: OLIVER [United Kingdom] b03:h529_queue
+   REC b03/dups_h464_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/h529_queue.jsonl | web=oliverinside.ai | , United Kingdom | Marketing, Advertising & PR / in-house marketing agencies | Agency that designs, builds and runs AI-powered in-house marketing teams inside large advertisers, operating across more than 50 markets. | own=subsidiary of private group parent=The Brandtech Group / The Brandtech Group | al=['OLIVER Agency', 'Oliver Marketing']
+   REC b03/in_h464.jsonl | web=oliverinc.co.jp | None, Japan | Home & Furniture / contract furniture |  | own=None parent=None / None | al=None
+ B: Beck Mack + Oliver [United States] b03:h113_queue
+   REC b03/h113_queue.jsonl | web=beckmack.com | New York, United States | Investment & Capital Markets / independent investment management | Independent, partner-owned New York investment manager founded in 1931, managing about USD 6.1bn in concentrated equity, fixed-income and endowment portfolios. | own=partnership parent= /  | al=['Beck, Mack & Oliver LLC']
+#80 NAME
+ A: Grupo DIFARE [Ecuador] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=grupodifare.com | , Ecuador | Retail & E-commerce / pharmaceutical distribution and pharmacy chains | Ecuadorian group of nine companies in pharmaceutical distribution, pharmacy retail, product representation, medical supplies, diagnostics, logistics and manufacturing. | own=privately held group parent= /  | al=['DIFARE S.A.', 'Difare']
+   REC b03/in_h527.jsonl | web=grupodifare.com | None, Ecuador | Pharma & Biotech / Pharmaceutical Manufacturing | Somos un grupo empresarial de capital 100% ecuatoriano que desde 1984, maneja su operación de forma ética. Distribución Farmacéutica, Desarrollo de Farmacias y Representaciones de productos | own=None parent=None / None | al=None
+ B: DISTRIBUIDORA FARMACEUTICA ECUATORIANA (DIFARE) S.A. [Ecuador] b03:h05_queue
+   REC b03/h05_queue.jsonl | web=difare.com.ec | Guayaquil, Ecuador | Healthcare Services / pharma distribution and pharmacy retail | Ecuador's pharmaceutical distributor and pharmacy retailer, running the Cruz Azul, Pharmacys and Farmacias Comunitarias networks with 1,930+ points of sale. | own=requires verification parent= /  | al=['Grupo DIFARE', 'Difare', 'Cruz Azul', 'Pharmacys', 'Farmacias Comunitarias']
+   REC b03/in_h05.jsonl | web= | None, Ecuador |  / venta al por mayor de productos farmacéuticos, in | None | own=None parent=None / None | al=None
+#81 NAME
+ A: Everyone TV [United Kingdom] b03:h42_queue
+   REC b03/h42_queue.jsonl | web=everyonetv.co.uk | London, United Kingdom | Media, Entertainment & Publishing / free TV platforms | Organisation owned by the UK public service broadcasters that runs the Freeview, Freely and Freesat free TV platforms. | own=joint venture parent=BBC, ITV, Channel 4, Channel 5 / UK public service broadcasters | al=['Freeview', 'Freely', 'Freesat', 'Digital UK']
+   REC b03/in_h42.jsonl | web=https://www.everyonetv.co.uk/ | None, United Kingdom | Media, Entertainment & Publishing / Everyone TV provides television channels, products and the Freeview TV platform. |  | own=None parent=None / None | al=None
+ B: Freeview (Everyone TV) [United Kingdom] b03:h530_queue
+   REC b03/watch_h530_queue.jsonl | web=freeview.co.uk | , United Kingdom | Media, Entertainment & Publishing / free-to-air television platform | The United Kingdom's free digital terrestrial television platform, operated by Everyone TV and DTV Services, a joint venture of the BBC, ITV, Channel 4, 5 and Sky. | own=joint venture parent=Everyone TV / DTV Services Ltd / BBC, ITV, Channel 4, 5 and Sky (joint venture) | al=['Freeview', 'DTV Services Ltd', 'Everyone TV']
+#82 NAME
+ A: Suning Holdings Group [China] b02:q01_assess
+   REC b02/disc_c02_world.jsonl | web=suning.com | None, China | Retail & E-commerce / electronics retail holding | None | own=None parent=None / None | al=None
+   REC b02/disc_s09_retail.jsonl | web= | None, China | Retail & E-commerce / consumer electronics retail | None | own=None parent=None / None | al=None
+   REC b02/in_q01.jsonl | web=suning.com | None, China | Retail & E-commerce / electronics retail holding |  | own=None parent=None / None | al=None
+   REC b02/watch_q01_assess.jsonl | web=suning.com | Nanjing, China | Retail & E-commerce / electronics retail holding | Unlisted holding of founder Zhang Jindong's Suning Group, holding stakes in listed retailer Suning.com and formerly Inter Milan. | own=founder-owned parent= / Zhang Jindong | al=[]
+ B: Xingtu Finance (formerly Suning Finance) [China] b03:h524_queue
+   REC b03/watch_h524_queue.jsonl | web=jinrong.suning.com | , China | Financial Services & Payments / consumer finance and payments | Chinese consumer fintech platform, now branded Xingtu Finance, offering wealth products, consumer credit, insurance and bill payments to Suning shoppers. | own=requires verification parent=requires verification (the site footer names Shenzhen Yunwang Wandian E-commerce Co., a Suning e-commerce entity) /  | al=['Suning Finance', '星图金融', '苏宁金融']
+#83 NAME
+ A: Arsenal Capital Partners [United States] b03:h101_queue
+   REC b03/h101_queue.jsonl | web=arsenalcapital.com | New York, United States | Investment & Capital Markets / private equity (industrial growth, healthcare) | New York private equity firm building industrial growth and healthcare companies, with more than USD 10 billion of institutional funds raised. | own=founder-owned parent= / Terrence M. Mullen Revocable Trust via Arsenal Capital Group LLC (Form ADV Schedule B) | al=['Arsenal Capital Management LP']
+ B: Arsenal Biosciences [United States] b03:h517_queue
+   REC b03/h517_queue.jsonl | web=arsenalbio.com | , United States | Pharma & Biotech / cell therapy for solid tumours | Clinical-stage US cell therapy company developing programmable T cell therapies for solid tumours, which raised USD 325 million in September 2024. | own=venture-backed parent= /  | al=['ArsenalBio', 'Arsenal Biosciences, Inc.']
+#84 NAME
+ A: We Are Social [requires verification] b03:h530_queue
+   REC b03/h530_queue.jsonl | web=wearesocial.com | , requires verification | Marketing, Advertising & PR / socially-led creative agency | Global socially-led creative agency with more than 1,200 people, publisher of the annual Digital reports, with a sport division, We Are Social Sport. | own=subsidiary of private group parent=Plus Company (per the lead's LinkedIn description 'We Are Social is part of Plus Company'; the site footer links pluscompany.com without saying so) / requires verification | al=[]
+   REC b03/in_h530.jsonl | web=wearesocial.com | None, United Kingdom | Marketing, Advertising & PR / Advertising Services | We are a global socially-led creative agency, with unrivaled social media expertise. We Are Social is part of Plus Company. | own=None parent=None / None | al=None
+ B: Social Capital [United States] b03:f23_queue
+   REC b03/in_f23.jsonl | web=socialcapital.com | None, United States | Investment & Capital Markets / Venture Capital and Private Equity Principals | At Social Capital, we make big bets on transformational ideas, technology, and people. Social Capital invests from a balance sheet of permanent capital | own=None parent=None / None | al=None
+   REC b03/in_w12.jsonl | web=socialcapital.com | None, United States | Investment & Capital Markets / None | US technology investment firm that says it invests from a balance sheet of permanent capital, with limited-partner and EVP login portals. | own=requires verification parent= / None | al=None
+   REC b03/ver_w12.jsonl | web=None | None, None | None / None | None | own=private partnership / founder-controlled parent= / Chamath Palihapitiya (founder; sole remaining investing partner as of March 2024 per PitchBook cited on Wikipedia) | al=None
+   REC b03/watch_f23_queue.jsonl | web=socialcapital.com | , United States | Investment & Capital Markets / technology investment firm | US technology investment firm that says it invests from a balance sheet of permanent capital, with limited-partner and EVP login portals. | own=requires verification parent= /  | al=[]
+#85 NAME
+ A: Hetao101 (Walnut Coding) [China] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=hetao101.com | Beijing, China | Education & Training / children's coding education | Online children's programming school teaching graphical programming, Python and C++, with more than 10 million students by its own count. | own=requires verification parent= /  | al=['核桃编程', 'Hetao Programming', '北京聪明核桃教育科技有限公司']
+ B: Walnut Coding [Singapore] older sheet
+   OLD Education & Training | Singapore | web=None | Walnut Coding is an online coding education company for children, with Singapore listed as its base and a presence in several countries, including China and the US. It teaches programming, such as Scratch and Python, through live 
+#86 NAME
+ A: Hetao101 (Walnut Coding) [China] b03:h527_queue
+   REC b03/h527_queue.jsonl | web=hetao101.com | Beijing, China | Education & Training / children's coding education | Online children's programming school teaching graphical programming, Python and C++, with more than 10 million students by its own count. | own=requires verification parent= /  | al=['核桃编程', 'Hetao Programming', '北京聪明核桃教育科技有限公司']
+ B: Hetao101 [China] older sheet
+   REC b03/in_h527.jsonl | web=https://www.hetao101.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Education & Training | China | web=None | Hetao101 is a Chinese online education company in Beijing offering programming and computer science courses for children, such as Scratch, Python and competition-style coding, delivered through live online classes with tutors. Par
+#87 NAME
+ A: Check (Check Technologies) [United States] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=checkhq.com | New York and San Francisco hubs (a distributed company; no headquarters named), United States | Software, Internet & AI / embedded payroll infrastructure | Embedded payroll infrastructure provider whose API lets software platforms offer payroll; it says it processes over USD 15 billion of payroll a year. | own=venture-backed parent= /  | al=['Check', 'Check Technologies, Inc.']
+ B: CHECK Hospitality Management [Taiwan] b03:h392_queue
+   REC b03/h392_queue.jsonl | web=checkinn.com.tw | , Taiwan | Travel, Hotels & Leisure / budget and midscale hotel chain | Taiwanese hotel operator running CHECK inn, CHECKinn Express and CHECK inn SELECT hotels across eight Taiwanese cities. | own=requires verification parent= /  | al=['CHECK inn', '雀客國際', 'CHECKinn Express']
+   REC b03/in_h392.jsonl | web= | None, Taiwan | Travel, Hotels & Leisure / hotel group |  | own=None parent=None / None | al=None
+#88 NAME
+ A: Clever Care Health Plan [United States] b03:h524_queue
+   REC b03/h524_queue.jsonl | web=clevercarehealthplan.com | Huntington Beach, United States | Insurance / Medicare Advantage health plan | Southern California Medicare Advantage health plan that blends Western and Eastern medicine and serves members in five languages. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h524.jsonl | web=https://clevercarehealthplan.com/ | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Clever [United States] b02:q08_assess
+   REC b02/disc_s06_education.jsonl | web= | None, United States | Education & Training / edtech | None | own=None parent=None / None | al=None
+   REC b02/in_q08.jsonl | web= | None, United States | Education & Training / edtech |  | own=None parent=None / None | al=None
+   REC b02/q08_assess.jsonl | web=clever.com | San Francisco, United States | Education & Training / K-12 edtech login and data platform | San Francisco K-12 single sign-on and rostering platform founded in 2012, used by about 65% of US school districts, owned by Kahoot! since 2021. | own=subsidiary of private group parent=Kahoot! / Kahoot! | al=[]
+#89 NAME
+ A: Oasis Fertility [India] b03:h382_queue
+   REC b03/h382_queue.jsonl | web=oasisindia.in | Hyderabad, India | Healthcare Services / IVF and fertility clinics | Indian fertility-only clinic chain offering IVF, IUI and male infertility treatment at 40+ clinics in 25+ cities, backed by Kedaara Capital. | own=private equity-backed parent= /  | al=['Sadguru Healthcare Services Pvt Ltd']
+   REC b03/in_h382.jsonl | web= | None, India | Diversified & Other /  |  | own=None parent=None / None | al=None
+ B: OASIS Holding Company [] b03:h523_queue
+   REC b03/in_h523.jsonl | web=http://www.oasiskwt.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=oasiskwt.com | ,  | Diversified & Other /  | Company named on a Crunchbase lead; its website address is parked for sale and no page about it could be opened. | own=requires verification parent= /  | al=[]
+   OLD Financial Services & Payments | Kuwait | web=None | OASIS Holding Company is a Kuwaiti investment company, described as incorporated in 2008 and active in financial services and venture investing, based in Fahaheel, Kuwait. It invests in a range of businesses through direct holding
+#90 NAME
+ A: Parallax Volatility Advisers [United States] b03:h115_queue
+   REC b03/h115_queue.jsonl | web=parallaxfund.com | San Francisco, California, United States | Investment & Capital Markets / options and volatility trading manager | San Francisco investment adviser running volatility and options trading strategies from 101 Montgomery Street. | own=partnership parent= /  | al=[]
+   REC b03/in_h115.jsonl | web=parallaxfund.com | None, United States | Investment & Capital Markets / hedge fund manager |  | own=None parent=None / None | al=None
+ B: Parallax [requires verification] b03:h530_queue
+   REC b03/in_h530.jsonl | web=https://parallax.ai | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h530_queue.jsonl | web=parallax.ai | , requires verification | Utilities & Renewable Energy / AI energy company (as self-described) | Company whose site says only 'The AI Energy Company' and invites applicants; no product, location or team is described. | own=venture-backed parent= /  | al=[]
+#91 NAME
+ A: Aliança Energia [Brazil] b03:e07_queue
+   REC b03/e07_queue.jsonl | web=aliancaenergia.com.br | Belo Horizonte, Brazil | Utilities & Renewable Energy / hydro, wind and solar generation | Brazilian power generator with 2,382 MW of proportional capacity across hydro plants, wind complexes and the Sol do Cerrado solar plant. | own=joint venture parent= /  | al=[]
+ B: Aliança Navegação e Logística [Brazil] b03:h525_queue
+   REC b03/h525_queue.jsonl | web=alianca.com.br | , Brazil | Shipping, Maritime & Shipbuilding / coastal shipping and integrated logistics | Brazilian coastal shipping and integrated logistics company linking ship, truck, rail and warehouse, trading as 'Aliança, a Maersk Company'. | own=subsidiary of listed group parent=Maersk / A.P. Moller - Maersk | al=['Aliança', 'Alianca Navegacao e Logistica', 'Aliança - A Maersk Company']
+   REC b03/in_h525.jsonl | web=alianca.com.br | None, Brazil | Logistics & Transportation / Transportation, Logistics, Supply Chain and Storage | Integrated logistics, cabotage and storage company in Brazil. | own=None parent=None / None | al=None
+#92 NAME
+ A: Owner.com [] b03:h525_queue
+   REC b03/h525_queue.jsonl | web=owner.com | ,  | Software, Internet & AI / restaurant marketing and ordering software | Software company offering independent restaurants websites, online ordering, marketing, branded apps, loyalty and point of sale to grow direct sales. | own=venture-backed parent= /  | al=['Owner']
+ B: Owner [United States] older sheet
+   REC b03/in_h525.jsonl | web=https://owner.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Software, Internet & AI | United States | web=None | Owner (Owner.com) is a San Francisco software company that offers independent restaurants an all-in-one platform for online ordering, websites, marketing and loyalty, competing with DoorDash and Uber Eats by letting restaurants ke
+#93 NAME
+ A: Oasis Investment Strategies [United States] b03:h119_queue
+   REC b03/h119_queue.jsonl | web=rjoasis.com | Chicago, Illinois, United States | Investment & Capital Markets / alternative investment / managed futures platform | Chicago alternative-investment services firm giving clients access to managed futures, CTA programmes and pooled investments, part of the RJO group. | own=subsidiary of private group parent=R.J. O'Brien (RJO) group (site lists RJO Global Sites) / R.J. O'Brien & Associates | al=[]
+   REC b03/in_h119.jsonl | web=rjoasis.com | None, United States | Investment & Capital Markets / investment adviser / asset manager |  | own=None parent=None / None | al=None
+ B: OASIS Holding Company [] b03:h523_queue
+   REC b03/in_h523.jsonl | web=http://www.oasiskwt.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=oasiskwt.com | ,  | Diversified & Other /  | Company named on a Crunchbase lead; its website address is parked for sale and no page about it could be opened. | own=requires verification parent= /  | al=[]
+   OLD Financial Services & Payments | Kuwait | web=None | OASIS Holding Company is a Kuwaiti investment company, described as incorporated in 2008 and active in financial services and venture investing, based in Fahaheel, Kuwait. It invests in a range of businesses through direct holding
+#94 NAME
+ A: Aria Systems [United States] b03:h521_queue
+   REC b03/h521_queue.jsonl | web=ariasystems.com | San Francisco, California (first-listed office), United States | Software, Internet & AI / cloud billing and monetisation software | Cloud billing software company whose Aria Billing Cloud runs subscription and usage-based billing for telecom, media and enterprise customers. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h521.jsonl | web=https://www.ariasystems.com | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+ B: Aria [France] older sheet
+   OLD Financial Services & Payments | France | web=None | Aria is a Paris-based financial technology company that, according to its Crunchbase listing, develops payment-related products. Customers, ownership, products and scale are not confirmed from the input. Several companies share th
+#95 NAME
+ A: First Women Bank [Pakistan] b03:h388_queue
+   REC b03/in_h388.jsonl | web= | None, Pakistan |  / Financial bank, owned by International Holding Company (UAE) |  | own=None parent=None / None | al=None
+   REC b03/watch_h388_queue.jsonl | web=fwbl.com.pk | Karachi, Pakistan | Banking & Lending / women-focused commercial bank | Pakistani commercial bank focused on women customers and entrepreneurs, privatised to the UAE's International Holding Company in 2025. | own=subsidiary of listed group parent=International Holding Company (100% per Wikipedia infobox; 82.64% state stake sold Oct 2025) / International Holding Company | al=['First Women Bank Limited']
+ B: WNBA (Women's National Basketball Association) [United States] b03:h522_queue
+   REC b03/h522_queue.jsonl | web=wnba.com | New York City, United States | Sports, Fitness & Events / women's professional basketball league | Women's professional basketball league with 15 teams in the United States and Canada, growing to 18 by 2030, with an 11-year, USD 2.2bn media rights deal. | own=requires verification parent= / league formerly owned collectively by the NBA; investors hold 16% of equity since February 2022 (the NBA's current share is not on the page read) | al=['WNBA', "Women's National Basketball Association"]
+   REC b03/in_h522.jsonl | web=wnba.com | None, United States | Sports, Fitness & Events / Spectator Sports | The Women's National Basketball Association (WNBA) was established in 1996 and has become the premier women's basketball league globally. | own=None parent=None / None | al=None
+#96 NAME
+ A: Quid Capital Group Holdings [United States] b03:h103_queue
+   REC b03/h103_queue.jsonl | web=troycapitalpartners.com | Santa Monica, United States | Investment & Capital Markets / venture capital and pre-IPO equity financing | Santa Monica multi-stage venture firm (Troy Capital Partners) whose affiliate Quid lends cash to holders of pre-IPO shares without them selling. | own=requires verification parent= /  | al=['Troy Capital Partners', 'Troy Capital Group', 'Quid']
+   REC b03/in_h103.jsonl | web=troycapitalpartners.com | None, United States | Investment & Capital Markets / investment adviser / asset manager |  | own=None parent=None / None | al=None
+ B: Quid [United States] b03:h519_queue
+   REC b03/in_h519.jsonl | web=https://quid.com | None, Southern Europe | Diversified & Other / sector not determined from the name; verify |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=quid.com | , United States | Software, Internet & AI / AI consumer and market intelligence | AI-powered consumer and market intelligence platform that analyses social, news and market data for brand and strategy teams. | own=requires verification parent= /  | al=['NetBase Quid (NETBASE appears beside the logo in the footer)']
+#97 NAME
+ A: Moon Valley Nurseries [United States] b03:h469_queue
+   REC b03/h469_queue.jsonl | web=moonvalleynurseries.com | Phoenix, United States | Retail & E-commerce / tree and plant nurseries (grower and retailer) | Phoenix-founded grower and retailer of box trees and palms with 19 farms, 48 retail nurseries and 5,000+ acres across seven US states. | own=requires verification parent= /  | al=['Moon Valley Nursery of Arizona Retail', 'Moon Valley Nursery']
+ B: MOON-X [Japan] b03:h519_queue
+   REC b03/in_h519.jsonl | web=https://www.moon-x.com | None, Japan | Diversified & Other / not classified (portfolio list gives no sector) |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=moon-x.com | , Japan | Consumer Products / not confirmed on a page (brand company) | Japanese company whose site title describes it as a launch pad for brands and people; the page text could not be read. | own=venture-backed parent= /  | al=['MOON-X株式会社']
+#98 NAME
+ A: Mother [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=motherfamily.com | London, United Kingdom | Marketing, Advertising & PR / independent creative agency | Independent creative advertising company founded in London in 1996, with agencies in New York, Los Angeles, Shanghai and Berlin. | own=partnership parent= /  | al=['Mother London', 'Mother Family', 'Mother New York']
+   REC b03/in_h528.jsonl | web=motherfamily.com | None, United Kingdom | Marketing, Advertising & PR / Advertising Services | Mother is one of the world's most respected, independent creative companies. | own=None parent=None / None | al=None
+ B: Mother's Market & Kitchen [United States] b03:h33_queue
+   REC b03/in_h33.jsonl | web=mothersmarket.com | None, United States | Retail & E-commerce / Retail Groceries | Mother's Market was founded in 1978 by a passionate group of yogis who believed: health begins with what you eat. 11 locations across Southern California | own=None parent=None / None | al=None
+   REC b03/in_w16.jsonl | web=mothersmarket.com | None, United States | Retail & E-commerce / None | Southern California natural-foods supermarket chain founded in 1978, with 11 stores, owned by Mill Road Capital since 2016. | own=private equity-backed parent= / None | al=None
+   REC b03/ver_w16.jsonl | web=None | None, None | None / None | None | own=private equity-backed parent=Mill Road Capital (acquired 2016) /  | al=None
+   REC b03/watch_h33_queue.jsonl | web=mothersmarket.com | Costa Mesa, United States | Retail & E-commerce / natural food supermarkets | Southern California natural-foods supermarket chain founded in 1978, with 11 stores, owned by Mill Road Capital since 2016. | own=private equity-backed parent= /  | al=[]
+#99 NAME
+ A: Kazan Soda [Turkey] b03:f14_queue
+   REC b03/f14_queue.jsonl | web=kazansoda.com | Sincan, Ankara, Turkey | Chemicals & Materials / natural soda ash and sodium bicarbonate | Turkish producer of soda ash and sodium bicarbonate from natural trona by solution mining, one of WE Soda's plants, shipping worldwide. | own=subsidiary of private group parent=WE Soda / requires verification (Ciner Group reported; Ciner Group is on the master as Capacity To Confirm) | al=['Kazan Soda Elektrik Üretim A.Ş.']
+ B: SODA Inc. [Japan] b03:h520_queue
+   REC b03/watch_h520_queue.jsonl | web=soda-inc.jp | , Japan | Retail & E-commerce / not confirmed (lead: JAFCO portfolio) | Japanese venture-backed company listed in JAFCO's portfolio; its website returned only the company name, so its business was not confirmed. | own=venture-backed parent= /  | al=[]
+#100 NAME
+ A: Willow Bridge Property Company [United States] b03:f25_queue
+   REC b03/f25_queue.jsonl | web=willowbridgepc.com | , United States | Real Estate / multifamily property management | US multifamily property manager, formerly Lincoln Property Company's residential team, ranked third-largest multifamily manager in the 2026 NMHC Top 50. | own=requires verification parent= /  | al=['Willow Bridge']
+   REC b03/in_f25.jsonl | web=willowbridgepc.com | None, United States | Real Estate / Real Estate | We are Willow Bridge. Full-service residential real estate company. || As the residential team at Lincoln Property Company | own=None parent=None / None | al=None
+   REC b03/in_w46.jsonl | web=willowbridgepc.com | None, United States | Real Estate / None | US multifamily property manager, formerly Lincoln Property Company's residential team, ranked third-largest multifamily manager in the 2026 NMHC Top 50. | own=requires verification parent= / None | al=None
+   REC b03/ver_w46.jsonl | web=None | None, None | None / None | None | own=private (former Lincoln Property Company residential team) parent= /  | al=None
+ B: Willow [United States] b03:h523_queue
+   REC b03/in_h523.jsonl | web=https://onewillow.com/ | None,  | Software, Internet & AI / The first all-in-one, mobile, wireless, and hands-free wearable breast pump. |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=onewillow.com | , United States | Consumer Products / wearable breast pumps and feeding products | US maker of wearable breast pumps (Willow Go, 360, Sync, Wave) and feeding accessories, inventor of the first wearable pump in 2017. | own=venture-backed parent= /  | al=[]
+#101 NAME
+ A: Fosun United Health Insurance [China] b03:h518_queue
+   REC b03/h518_queue.jsonl | web=fosun-uhi.com | Guangzhou, China | Insurance / health insurance | Guangzhou-based health insurer founded in 2017 selling medical, critical-illness, disability, nursing-care and accident cover in six Chinese provinces and cities. | own=requires verification parent= /  | al=['复星联合健康保险股份有限公司', 'Fosun United Health Insurance Co., Ltd.', 'Fosun Health']
+ B: Fosun Tourism Group (FOLIDAY) [China] older sheet
+   REC b03/in_s14.jsonl | web= | None, China | Travel, Hotels & Leisure / None | Chinese leisure group owning Club Med resorts, Atlantis Sanya and the Thomas Cook brand, selling holidays and resort stays. | own=None parent=None / None | al=None
+   REC b03/sig_s14.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#102 NAME
+ A: Luminus [Belgium] b03:f09_queue
+   REC b03/dups_t10_utilities.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/f09_queue.jsonl | web=luminus.be | Brussels, Belgium | Utilities & Renewable Energy / electricity generation and energy supply | Belgian electricity producer and energy supplier, part of the EDF Group, and Belgium's largest onshore wind and hydropower producer serving households and businesses. | own=subsidiary of listed group parent=EDF Group / EDF Group | al=['EDF Luminus']
+   REC b03/in_f09.jsonl | web=luminus.be | None, Belgium | Utilities & Renewable Energy / Electricity and gas, production, trade and transport | Luminus, key player in the energy transition in Belgium; No 1 in onshore wind and hydropower; 3,000 employees; leans on the expertise of the EDF Group. | own=None parent=None / None | al=None
+ B: Luminus Devices [United States] b03:h531_queue
+   REC b03/in_h531.jsonl | web=http://www.luminus.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=luminus.com | , United States | Semiconductors & Electronics / LEDs, lasers and SiC power semiconductors | Maker of specialty LEDs, lasers, COB arrays and silicon-carbide power semiconductors for lighting, medical, stage and automotive uses. | own=requires verification parent= /  | al=['Luminus, Inc.']
+#103 NAME
+ A: Cambium Learning Group [United States] b03:h217_queue
+   REC b03/h217_queue.jsonl | web=cambiumlearning.com | Dallas, United States | Education & Training / K-12 education technology | Cambium Learning Group, owned by Veritas Capital, runs K-12 learning brands Lexia, ExploreK12, Voyager Sopris, Time4Learning, Kurzweil and Cambium Assessment. | own=private equity-backed parent= /  | al=[]
+   REC b03/in_h217.jsonl | web= | None,  | Education & Training / edtech and education services |  | own=None parent=None / None | al=None
+ B: Cambium [United States] b03:h523_queue
+   REC b03/in_h523.jsonl | web=https://cambiumglobal.com | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=cambiumglobal.com | El Segundo, California, United States | Chemicals & Materials / advanced composites and thermal materials | Advanced materials company founded in 2019 making composite prepregs, thermal protection materials and laser-protection products for defence, space and motorsport. | own=venture-backed parent= /  | al=['Cambium Biomaterials Inc.', 'SHD Composites']
+#104 NAME
+ A: Securiguard [Canada] b03:h529_queue
+   REC b03/h529_queue.jsonl | web=securiguard.com | Burnaby, British Columbia, Canada | Security Services / guarding and K9 screening | Canadian security company founded in 1974 with over 4,000 security and safety professionals serving corporate, aviation, marine, industrial and government clients. | own=requires verification parent= /  | al=['Securiguard Services Limited']
+ B: Securiguard Middle East LLC [United Arab Emirates] b03:h303_queue
+   REC b03/in_h303.jsonl | web=securiguard.ae | None, United Arab Emirates | Security Services / Security and Investigations | Welcome to Securiguard Middle East, Your answer for an Integrated Safety and Security Solutions in the UAE At Securiguard Middle East, we are driven by a commitment to make a positive impact on our c | own=None parent=None / None | al=None
+   REC b03/watch_h303_queue.jsonl | web=securiguard.ae | , United Arab Emirates | Security Services / manned guarding | UAE security-guarding company; its site gives no figures, owner or history. | own=requires verification parent= /  | al=['SecuriGuard']
+#105 NAME
+ A: Volcano Energy [El Salvador] b03:h528_queue
+   REC b03/in_h528.jsonl | web=https://volcano.energy/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h528_queue.jsonl | web=volcano.energy | , El Salvador | Utilities & Renewable Energy / renewable power for bitcoin mining | El Salvador renewable energy company planning solar, wind and geothermal generation, partly to power bitcoin mining, with Tether as an investor. | own=requires verification parent= /  | al=[]
+ B: Volcano Engine [China] b03:t02_ai_cloud_cyber
+   REC b03/watch_t02_ai_cloud_cyber.jsonl | web=volcengine.com | , China | Software, Internet & AI / cloud and AI models platform | ByteDance's cloud service platform selling infrastructure, AI and growth tools to external businesses; BytePlus is the international brand. | own=subsidiary of private group parent=ByteDance / ByteDance | al=['火山引擎', 'BytePlus (international)']
+#106 NAME
+ A: Workforce Group [Nigeria] b03:g14_queue
+   REC b03/g14_queue.jsonl | web=workforcegroup.com | Lagos, Nigeria | Staffing & HR / HR outsourcing, recruitment and training | Lagos HR group providing staff outsourcing, payroll, executive search, training and HR advisory to 250+ clients across Africa. | own=requires verification parent= /  | al=['Workforce Group Nigeria', 'Workforce Africa']
+   REC b03/in_g14.jsonl | web=workforcegroup.com | None, Nigeria | Staffing & HR / HR consulting and outsourcing | Consultants: Strategy, Learning & Development, Talent Sourcing, Assessment, Talent Outsourcing. Founded in 2004 | own=None parent=None / None | al=None
+   REC b03/in_w54.jsonl | web=workforcegroup.com | None, Nigeria | Staffing & HR / None | Lagos HR group providing staff outsourcing, payroll, executive search, training and HR advisory to 250+ clients across Africa. | own=requires verification parent= / None | al=None
+   REC b03/ver_w54.jsonl | web=None | None, None | None / None | None | own=founder-led (Founder & Executive Chairman Bolaji Olagunju); ownership not stated parent= /  | al=None
+ B: Workforce Saudia [Saudi Arabia] b03:h522_queue
+   REC b03/watch_h522_queue.jsonl | web=workforcesaudia.com | , Saudi Arabia | Staffing & HR / manpower supply and recruitment | Saudi staffing company supplying executive, professional, technical, support and household workers to sectors from oil and gas to retail. | own=requires verification parent= /  | al=['Workforce Saudia Istiqdam', 'القوات العاملة السعودية']
+#107 NAME
+ A: Paragon Security [Canada] b03:h529_queue
+   REC b03/h529_queue.jsonl | web=paragonsecurity.ca | Toronto, Canada | Security Services / guard services | Security guard company founded in 1976 that calls itself Ontario's largest privately owned security firm, serving condominium, retail, commercial, education and logistics sites. | own=privately held group parent= /  | al=[]
+   REC b03/in_h529.jsonl | web=paragonsecurity.ca | None, Canada | Security Services / Security and Investigations | Founded in 1976, Paragon Security is Ontario’s largest privately owned security company. We offer Security Guard Services, Training, and Consulting. Serving offices, condos, healthcare, retail, educa | own=None parent=None / None | al=None
+ B: Paragon Systems Inc [United States] b03:h301_queue
+   REC b03/in_h301.jsonl | web=parasys.com | None, United States | Security Services / Security and Investigations | Paragon Systems employs over 10,500 professionals in specialized operations providing security, fire, investigations, inspections, cybersecurity, risk management, and mission support services to the U | own=None parent=None / None | al=None
+   REC b03/watch_h301_queue.jsonl | web=parasys.com | Herndon, Virginia, United States | Security Services / federal protective security | US private security and investigation firm providing guard services for federal government facilities, a subsidiary of Securitas. | own=subsidiary of listed group parent=Securitas / Securitas AB | al=[]
+#108 NAME
+ A: Premiership Rugby (PREM Rugby) [United Kingdom] b03:h528_queue
+   REC b03/h528_queue.jsonl | web=premrugby.com | London (not stated on the pages read), United Kingdom | Sports, Fitness & Events / professional rugby union league | Company that runs England's top professional rugby union league of ten clubs and sells its broadcast, title and commercial rights. | own=private equity-backed parent= /  | al=['Premiership Rugby Limited', 'PREM Rugby', 'Gallagher PREM']
+ B: Premiership Rugby [United Kingdom] older sheet
+   REC b03/in_h528.jsonl | web=http://www.premiershiprugby.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Sports, Fitness & Events | United Kingdom | web=None | Premiership Rugby is the organising body of England's top-level rugby union competition, the Gallagher Premiership, owned by its member clubs including Bath, Leicester Tigers, Saracens, Harlequins, Northampton and Sale. It sells m
+#109 NAME
+ A: Freeview (Everyone TV) [United Kingdom] b03:h530_queue
+   REC b03/watch_h530_queue.jsonl | web=freeview.co.uk | , United Kingdom | Media, Entertainment & Publishing / free-to-air television platform | The United Kingdom's free digital terrestrial television platform, operated by Everyone TV and DTV Services, a joint venture of the BBC, ITV, Channel 4, 5 and Sky. | own=joint venture parent=Everyone TV / DTV Services Ltd / BBC, ITV, Channel 4, 5 and Sky (joint venture) | al=['Freeview', 'DTV Services Ltd', 'Everyone TV']
+ B: Freeview [United Kingdom] older sheet
+   REC b03/in_h530.jsonl | web=https://www.freeview.co.uk/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Media, Entertainment & Publishi | United Kingdom | web=None | The UK's free digital terrestrial TV platform, reaching about 18 million households through an aerial and a set-top box or smart TV, and providing the BBC, ITV, Channel 4 and Channel 5 channels as well as many free services. The p
+#110 NAME
+ A: Courier Express [United States] b03:h526_queue
+   REC b03/h526_queue.jsonl | web=courierexpress.net | Marietta, Georgia, United States | Logistics & Transportation / same-day courier and regional logistics | Family-owned courier and logistics company founded in Atlanta in 1985, running same-day delivery, freight and warehousing across the US Southeast. | own=family-owned parent= / Messerly family (Bill Messerly acquired ownership in July 1990, with sons Jack and Jim) | al=[]
+   REC b03/in_h526.jsonl | web=courierexpress.net | None, United States | Logistics & Transportation / Freight and Package Transportation | Courier Express has hinged its success on two primary areas: people and technology. | own=None parent=None / None | al=None
+ B: Courier Health [United States] b03:h284_queue
+   REC b03/in_h284.jsonl | web= | None, United States | Healthcare Services / health tech |  | own=None parent=None / None | al=None
+   REC b03/watch_h284_queue.jsonl | web=courierhealth.com | New York, United States | Healthcare Services / biopharma patient engagement software | New York software company for biopharma patient support, backed by Oak HC/FT, with Madrigal and SetPoint Medical as customers. | own=venture-backed parent= /  | al=[]
+#111 NAME
+ A: Shubham Housing Development Finance Company [India] b03:h517_queue
+   REC b03/h517_queue.jsonl | web=shubham.co | Gurgaon, India | Banking & Lending / affordable housing finance | Indian housing finance company lending to households with informal incomes through 230 branches in 13 states, with over INR 17,000 crore disbursed. | own=requires verification parent= /  | al=['Shubham Housing Development Finance Company Limited', 'Shubham Housing Finance']
+ B: Shubham Housing Development Finance [India] older sheet
+   (no record found)
+#112 NAME
+ A: Fashion Step Group [Bangladesh] b03:r60_queue
+   REC b03/in_q60.jsonl | web=fashionstep.net | None, Bangladesh | Fashion, Apparel & Footwear / Apparel and Fashion | Founded in 2013, Fashion Step Group is a leading export-oriented garments manufacturer in Bangladesh | own=None parent=None / None | al=None
+   REC b03/in_w83.jsonl | web=fashionstepbd.com | None, Bangladesh | Fashion, Apparel & Footwear / None | Bangladeshi export-oriented garment manufacturer with three units supplying European and US retailers and fashion brands. | own=requires verification parent= / None | al=None
+   REC b03/r60_queue.jsonl | web=fashionstepbd.com | Tongi, Gazipur, Bangladesh | Fashion, Apparel & Footwear / export garment manufacturing | Bangladeshi export-oriented garment manufacturer with three units supplying European and US retailers and fashion brands. | own=requires verification parent= /  | al=['Fashion Step Ltd', 'Fashion Pulse Ltd', 'Billah Resources Ltd']
+   REC b03/ver_w83.jsonl | web=None | None, None | None / None | None | own=private parent= /  | al=None
+ B: Step Pharma [France] b03:h525_queue
+   REC b03/in_h525.jsonl | web=http://www.step-ph.com/ | None, France | Software, Internet & AI / Develops a targeted oral cancer therapy. |  | own=None parent=None / None | al=None
+   REC b03/watch_h525_queue.jsonl | web=step-ph.com | Saint-Genis-Pouilly, France | Pharma & Biotech / clinical-stage oncology and haematology biotech | French clinical-stage biotech developing dencatistat, a CTPS1 inhibitor, for essential thrombocythaemia and CTPS2-null solid tumours. | own=venture-backed parent= /  | al=[]
+#113 NAME
+ A: Dominion Financial [United States] b03:h100_queue
+   REC b03/in_h100.jsonl | web=dominionfinancialservices.com | None, United States | Financial Services & Payments / Financial Services | Dominion Financial is a national, privately owned and operated lender (bridge loans and rental financing for real estate investors), closing over $100 million in loan originations each month. | own=None parent=None / None | al=None
+   REC b03/in_w41.jsonl | web=dominionfinancialservices.com | None, United States | Financial Services & Payments / None | Baltimore-area private direct lender making DSCR rental, fix-and-flip, construction and bridge loans to real estate investors in 49 states. | own=requires verification parent= / None | al=None
+   REC b03/ver_w41.jsonl | web=None | None, None | None / None | None | own=subsidiary of private group parent=The Dominion Group of Companies (Baltimore real estate investment firm; owners not named) / The Dominion Group of Companies | al=None
+   REC b03/watch_h100_queue.jsonl | web=dominionfinancialservices.com | , United States | Financial Services & Payments / real estate investor lending | Baltimore-area private direct lender making DSCR rental, fix-and-flip, construction and bridge loans to real estate investors in 49 states. | own=requires verification parent= /  | al=[]
+ B: Dominion Dynamics [Canada] b03:h520_queue
+   REC b03/in_h520.jsonl | web=https://www.dominion-dynamics.com | None, unknown (BVP global list) | Aerospace, Defence & Space / Deep Tech & Defense, AI (BVP status: active) |  | own=None parent=None / None | al=None
+   REC b03/watch_h520_queue.jsonl | web=defendthedominion.com | , Canada | Aerospace, Defence & Space / defence autonomy and sensing systems | Canadian defence technology company building autonomy, sensing, communications and command systems for Arctic defence, with an initial contract from Canada's navy. | own=venture-backed parent= /  | al=['Defend the Dominion', 'dominion-dynamics.com']
+#114 NAME
+ A: Chai Point [India] b03:h88_queue
+   REC b03/h88_queue.jsonl | web=chaipoint.com | Bengaluru, India | Food & Beverage / tea retail and workplace beverages | Indian chai chain with 150+ stores and 8,100+ workplace brewing bots, serving 900,000 cups a day across 70+ cities. | own=venture-backed parent= /  | al=[]
+   REC b03/in_h88.jsonl | web=chaipoint.com | None, India | Food & Beverage / Food & Beverages | Chai-led beverage platform, 180 stores || backed by Eight Roads, Saama, DSG, Paragon; raised over $50 million to date | own=None parent=None / None | al=None
+   REC b03/in_w54.jsonl | web=chaipoint.com | None, India | Food & Beverage / None | Indian chai chain with 150+ stores and 8,100+ workplace brewing bots, serving 900,000 cups a day across 70+ cities. | own=venture-backed parent= / None | al=None
+   REC b03/ver_w54.jsonl | web=None | None, None | None / None | None | own=venture-backed parent= /  | al=None
+ B: Chai Corporation (chai.finance) [South Korea] b03:h521_queue
+   REC b03/watch_h521_queue.jsonl | web=chai.finance | Seoul, South Korea | Financial Services & Payments / payments (per the site's terms; product not described) | The lead's website belongs to Chai Corporation of Seoul, which links to electronic financial transaction terms; the lead itself came from MMC Ventures' portfolio, which lists another ChAI. | own=requires verification parent= /  | al=['ChAI', 'CHAI', '차이코퍼레이션']
+#115 NAME
+ A: Creative Group [India] b03:f13_queue
+   REC b03/f13_queue.jsonl | web=creativegroup.in | Mumbai, India | Fashion, Apparel & Footwear / vertical textile and apparel manufacturing | Indian vertical textile group making garments, home textiles, outdoor products and polyester yarn in India and Bangladesh for global retailers. | own=requires verification parent= /  | al=['Vastrado', 'Mystere Paris']
+   REC b03/in_f13.jsonl | web=creativegroup.in | None, India | Fashion, Apparel & Footwear / Textile Manufacturing | With over 4 decades of experience, the Creative Group is one of the largest textile players in India. 20+ plants in Home Textile, Apparel, Outdoor Products and Polyester Yarn. | own=None parent=None / None | al=None
+   REC b03/in_w47.jsonl | web=creativegroup.in | None, India | Fashion, Apparel & Footwear / None | Indian vertical textile group making garments, home textiles, outdoor products and polyester yarn in India and Bangladesh for global retailers. | own=requires verification parent= / None | al=None
+   REC b03/ver_w47.jsonl | web=None | None, None | None / None | None | own=private (owner not stated) parent= /  | al=None
+ B: Africa Creative [Brazil] b03:h525_queue
+   REC b03/watch_h525_queue.jsonl | web=africacreative.com.br | São Paulo, Brazil | Marketing, Advertising & PR / advertising agency | São Paulo advertising agency that presents itself as the agency of Brazil's most desired, admired and valuable brands. | own=requires verification parent= /  | al=['Africa']
+#116 NAME
+ A: Malta Inc. [] b03:h522_queue
+   REC b03/watch_h522_queue.jsonl | web=maltainc.com | ,  | Utilities & Renewable Energy / long-duration energy storage and industrial heat pumps | Developer of pumped-heat long-duration energy storage and industrial heat pump systems for utilities and industry, with a Spanish affiliate, Malta Iberia. | own=venture-backed parent= /  | al=['Malta']
+ B: KM Malta Airlines [Malta] b03:r29_queue
+   REC b02/disc_s15_travel.jsonl | web= | None,  | Airlines & Air Travel / state-owned or flag carrier | None | own=None parent=None / None | al=None
+   REC b03/in_q29.jsonl | web= | None,  | Airlines & Air Travel / state-owned or flag carrier |  | own=None parent=None / None | al=None
+   REC b03/watch_r29_queue.jsonl | web= | Luqa, Malta | Airlines & Air Travel / state-owned flag carrier | Government-owned Maltese flag carrier launched 2024 operating eight Airbus A320neo aircraft from Malta to about 20 European cities. | own=state-owned parent=Government of Malta / Government of Malta | al=['Air Malta brand (rented)']
+#117 NAME
+ A: Malta Inc. [] b03:h522_queue
+   REC b03/watch_h522_queue.jsonl | web=maltainc.com | ,  | Utilities & Renewable Energy / long-duration energy storage and industrial heat pumps | Developer of pumped-heat long-duration energy storage and industrial heat pump systems for utilities and industry, with a Spanish affiliate, Malta Iberia. | own=venture-backed parent= /  | al=['Malta']
+ B: Visit Malta [Malta] b03:r48_queue
+   REC b02/disc_s15_travel.jsonl | web= | None,  | Travel, Hotels & Leisure / national tourism board (seed) | None | own=None parent=None / None | al=None
+   REC b03/in_q48.jsonl | web= | None,  | Travel, Hotels & Leisure / national tourism board (seed) |  | own=None parent=None / None | al=None
+   REC b03/watch_r48_queue.jsonl | web=visitmalta.com | , Malta | Travel, Hotels & Leisure / destination marketing | Official destination website and brand for Malta, promoting leisure travel and meetings and incentives business. | own=requires verification parent= /  | al=['Malta Tourism Authority']
+#118 NAME
+ A: CAOA Chery [Brazil] b03:h526_queue
+   REC b03/in_h526.jsonl | web=caoachery.com.br | None, Brazil | Automotive & Mobility / Automotive | A CAOA Chery nasceu em novembro de 2017 como fruto de uma parceria entre as empresas, após a CAOA adquirir 50% da Chery Brasil. | own=None parent=None / None | al=None
+   REC b03/watch_h526_queue.jsonl | web=caoachery.com.br | , Brazil | Automotive & Mobility / car maker and distributor | Brazilian car brand created in November 2017 when CAOA bought 50% of Chery Brasil, according to the lead's own description. | own=joint venture parent=CAOA and Chery (50% each at formation, per the lead; not read on a page) / Grupo CAOA; Chery | al=[]
+ B: Chery Holding Group [China] older sheet
+   REC b03/in_s13.jsonl | web= | None, China | Automotive & Mobility / None | Chinese state-controlled automotive group whose Chery Automobile makes Chery, Exeed, Jetour, Omoda and Jaecoo vehicles. | own=None parent=None / None | al=None
+   REC b03/sig_s13.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+#119 NAME
+ A: Jüsto [Mexico] b03:h519_queue
+   REC b03/in_h519.jsonl | web=justo.mx | None, Mexico | Software, Internet & AI / Technology, Information and Internet | Online-only supermarket, founded 2019 by CEO Ricardo Weder, Mexico and Brazil | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=justo.mx | Mexico City, Mexico | Retail & E-commerce / online supermarket | Online-only supermarket in Mexico that delivers groceries to homes from its own fulfilment operation, starting in Mexico City. | own=venture-backed parent= /  | al=['Justo']
+ B: DESTILERIAS XORIGUER MIGUEL PONS JUSTO S.A. [Spain] b03:h474_queue
+   REC b03/in_h474.jsonl | web=xoriguer.es | None, Spain | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h474_queue.jsonl | web=xoriguer.es | Mahón, Menorca, Spain | Alcoholic Drinks / gin distillery | Family distillery in Menorca founded in 1945 by Miguel Pons Justo, making Xoriguer Gin de Mahón and other spirits. | own=family-owned parent= /  | al=['Xoriguer', 'Gin Xoriguer']
+#120 NAME
+ A: Jüsto [Mexico] b03:h519_queue
+   REC b03/in_h519.jsonl | web=justo.mx | None, Mexico | Software, Internet & AI / Technology, Information and Internet | Online-only supermarket, founded 2019 by CEO Ricardo Weder, Mexico and Brazil | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=justo.mx | Mexico City, Mexico | Retail & E-commerce / online supermarket | Online-only supermarket in Mexico that delivers groceries to homes from its own fulfilment operation, starting in Mexico City. | own=venture-backed parent= /  | al=['Justo']
+ B: Construcciones Justo Pino [Spain] b03:h466_queue
+   REC b03/watch_h466_queue.jsonl | web=construccionesjustopino.com | Villanueva de la Serena, Spain | Construction & Engineering / building contractor and developer | Family construction and property development company founded in 1973 in Villanueva de la Serena, building homes, retail parks and industrial units. | own=family-owned parent= /  | al=['Construcción Justo Pino Torres']
+#121 NAME
+ A: johnnie-O [United States] b03:h518_queue
+   REC b03/in_h518.jsonl | web=http://www.johnnie-o.com | None,  | Fashion, Apparel & Footwear /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=johnnie-o.com | , United States | Fashion, Apparel & Footwear / golf and lifestyle apparel | US apparel brand started in 2005 by a former UCLA golfer, blending East Coast tradition and West Coast casual, known for polos and golf wear. | own=requires verification parent= /  | al=['Johnnie-O']
+ B: Johnnie Walker [United Kingdom] older sheet
+   REC b03/dups_h529_queue.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_h529.jsonl | web=http://www.johnniewalker.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/in_s16.jsonl | web= | None, United Kingdom | Alcoholic Drinks / None | Scotch whisky brand owned by Diageo, with Red, Black, Double Black, Green, Gold and Blue Label expressions sold worldwide. | own=None parent=None / None | al=None
+   REC b03/sig_s16.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   OLD Alcoholic Drinks |  | web=None | Johnnie Walker is the world's best-selling Scotch whisky brand, owned by Diageo and tied to Kilmarnock, East Ayrshire, in Scotland, where it was founded in 1820. Its range includes Red Label, Black Label, Double Black, Green Label
+#122 NAME
+ A: Edmunds [United States] b03:h531_queue
+   REC b03/in_h531.jsonl | web=edmunds.com | None, United States | Automotive & Mobility / Automotive | With over 50 years of experience, Edmunds is the trusted guide in car shopping. | own=None parent=None / None | al=None
+   REC b03/watch_h531_queue.jsonl | web=edmunds.com | Santa Monica, California, United States | Automotive & Mobility / car-shopping information website | Car-shopping guide founded in 1966 that publishes reviews, pricing and inventory for buyers and sells services to dealers; a wholly owned subsidiary of CarMax since 2021. | own=subsidiary of listed group parent=CarMax / CarMax | al=['Edmunds.com']
+ B: Edmunds GovTech [United States] b03:h367_queue
+   REC b03/in_h367.jsonl | web= | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h367_queue.jsonl | web=edmundsgovtech.com | , United States | Software, Internet & AI / local government ERP software | US provider of ERP, financial, tax and utility billing software for local governments, with 2,300+ customers. | own=private equity-backed parent= /  | al=[]
+#123 NAME
+ A: Mesh Payments [United States] b03:h519_queue
+   REC b03/watch_h519_queue.jsonl | web=meshpayments.com | New York, United States | Financial Services & Payments / corporate spend and travel expense management | Spend management company offering corporate cards, accounts payable, expense and travel control for global enterprises. | own=venture-backed parent= /  | al=['Meshpayments', 'Mesh']
+ B: Mesh [United States] older sheet
+   OLD Software, Internet & AI | United States | web=None | San Francisco-based global crypto payments network, founded 2020, connecting wallets, exchanges and payment firms so users can pay from crypto balances. Backed by Paradigm, Dragonfly and others, with around $200 million raised. Mo
+#124 NAME
+ A: Guanyun (观云) [China] b03:h527_queue
+   REC b03/watch_h527_queue.jsonl | web=guanyun.cn | Beijing, China | Alcoholic Drinks / baijiu | Chinese baijiu brand from Shuanggou, Jiangsu, that aims to modernise baijiu through technology and design. | own=requires verification parent= /  | al=['观云白酒', '北京观云科技有限公司', '观云酒厂（江苏）有限公司']
+ B: Guanyun Liquor [China] older sheet
+   REC b03/in_h527.jsonl | web=https://guanyun.cn/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Alcoholic Drinks | China | web=None | Beijing-based Chinese baijiu liquor company, Guanyun Liquor, brewing and selling spirits. Funding shown is CN¥10 billion. Consumer alcohol brand in China. (Limited public information - check before outreach.)
+#125 NAME
+ A: Extend [United States] b03:h518_queue
+   REC b03/in_h518.jsonl | web=extend.com | None, United States | Software, Internet & AI / Software Development | Product protection, delivery and returns for merchants; backed by SoftBank, PayPal, AMEX, Nationwide at a valuation exceeding $1.5 billion. | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=extend.com | , United States | Software, Internet & AI / product protection and post-purchase software | Post-purchase platform offering product protection plans, shipping protection and returns management to merchants such as Sonos, Peloton and Michaels. | own=venture-backed parent= /  | al=[]
+ B: Extend, Inc. [United States] older sheet
+   OLD Software, Internet & AI | United States | web=None | Extend is a US company, based in San Francisco, offering embedded product protection plans and warranty services to merchants, with an AI-powered commerce platform for protection, claims and post-purchase services. Customers are r
+#126 NAME
+ A: Crux AI [requires verification] b03:h518_queue
+   REC b03/in_h518.jsonl | web=https://crux.ai | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=crux.ai | , requires verification | Software, Internet & AI / AI data-centre infrastructure | AI infrastructure company planning to build, own and operate integrated AI data-centre sites, with a 2 GW-a-year capacity ramp from the second half of 2027. | own=requires verification parent= /  | al=['Crux']
+   OLD Construction & Engineering | United States | web=None | Crux AI is a Palo Alto, California company in the AI infrastructure sector; the Crunchbase description says it provides integrated AI services. Crunchbase shows very large total funding of about $27 billion, with the latest round 
+ B: Crux [United States] b03:h226_queue
+   REC b03/in_h226.jsonl | web= | None,  | Utilities & Renewable Energy / cleantech start-ups (Global Cleantech 100 2025) |  | own=None parent=None / None | al=None
+   REC b03/watch_h226_queue.jsonl | web=crux.com | , United States | Financial Services & Payments / clean energy tax credit marketplace | Platform and advisory firm that arranges tax equity, tax credit transfers and capital for clean and critical infrastructure projects. | own=venture-backed parent= /  | al=[]
+   OLD Utilities & Renewable Energy | United States | web=None | Crux is a New York based financial technology firm that runs a capital markets platform helping developers of clean energy projects to sell or monetise tax credits under the US Inflation Reduction Act, matching them with buyers an
+#127 NAME
+ A: Fuse Games [Türkiye] b03:h276_queue
+   REC b03/in_h276.jsonl | web= | None, Türkiye |  /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h276_queue.jsonl | web=fusegames.com | , Türkiye | Video Games & Esports / racing game developer | Game studio whose debut title STAR WARS: Galactic Racer is a racing game set in the Outer Rim. | own=venture-backed parent= /  | al=[]
+ B: Fuse [United States] b03:h519_queue
+   REC b03/in_h519.jsonl | web=http://www.f.energy | None, United States | Insurance / insurtech |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=f.energy | , United States | Utilities & Renewable Energy / fusion energy and pulsed-power systems | Fusion energy company pursuing magnetized-liner inertial fusion, building pulsed-power machines and selling nuclear-effects testing to US national security customers. | own=venture-backed parent= /  | al=['Fuse Energy Technologies']
+#128 NAME
+ A: Roland Foods [United States] b03:h518_queue
+   REC b03/in_h518.jsonl | web=https://www.rolandfoods.com/ | None, United States | Food & Beverage / specialty foods |  | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=rolandfoods.com | , United States | Food & Beverage / specialty food importer and distributor | Importer and distributor of 1,200+ specialty food ingredients from suppliers in over 40 countries, founded in France in 1934 and US-based since 1940. | own=private equity-backed parent= /  | al=['Roland Foods, LLC']
+ B: Aéroport de La Réunion-Roland-Garros [France] b03:h115_queue
+   REC b03/in_h115.jsonl | web=reunion.aeroport.fr | None, France | Airlines & Air Travel / airport operator |  | own=None parent=None / None | al=None
+   REC b03/watch_h115_queue.jsonl | web=reunion.aeroport.fr | , France | Airlines & Air Travel / regional airport operator | Operator of La Réunion airport, a French regional airport company in the State shareholding (APE) portfolio. | own=state-owned parent= / French State (APE) with local public shareholders (not confirmed) | al=[]
+#129 NAME
+ A: Lakefield Veterinary Group [United States] b03:h519_queue
+   REC b03/in_h519.jsonl | web=https://lakefieldvet.com | None,  | Healthcare Services /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h519_queue.jsonl | web=lakefieldvet.com | , United States | Healthcare Services / veterinary hospital group | Family-owned group that acquires and supports veterinary practices, describing itself as a community of like-minded veterinarians. | own=family-owned parent= /  | al=[]
+ B: American Veterinary Group [United States] b03:h227_queue
+   REC b03/in_h227.jsonl | web= | None, United States | Healthcare Services / veterinary hospital group |  | own=None parent=None / None | al=None
+   REC b03/watch_h227_queue.jsonl | web=americanveterinarygroup.com | , United States | Healthcare Services / veterinary hospital group | US veterinary hospital group founded by veterinarians in 2015 that buys and partners with independent practices. | own=requires verification parent= /  | al=[]
+#130 NAME
+ A: Mojo [United Kingdom] b03:h524_queue
+   REC b03/in_h524.jsonl | web=https://www.mojo.com | None, United Kingdom | Financial Services & Payments / Mojo is a company born from the desire to change how erectile dysfunction is treated, citing psychol |  | own=None parent=None / None | al=None
+   REC b03/watch_h524_queue.jsonl | web=mojo.so | London, United Kingdom | Healthcare Services / men's sexual health app | London digital-health company treating erectile dysfunction with a psychology-led programme delivered through an app. | own=venture-backed parent= /  | al=[]
+ B: Mojo Concerts [Netherlands] b03:r40_queue
+   REC b02/disc_s14_media_sports.jsonl | web= | None,  | Sports, Fitness & Events /  | None | own=None parent=None / None | al=None
+   REC b03/in_q40.jsonl | web= | None,  | Sports, Fitness & Events /  |  | own=None parent=None / None | al=None
+   REC b03/watch_r40_queue.jsonl | web=mojo.nl | , Netherlands | Sports, Fitness & Events / concert and festival promoter | Dutch concert and festival promoter, part of Live Nation, running Pinkpop, Dauwpop, Down The Rabbit Hole and NN North Sea Jazz. | own=subsidiary of listed group parent=Live Nation / Live Nation Entertainment | al=['MOJO']
+#131 NAME
+ A: Origin [United States] b03:h328_queue
+   REC b03/in_h328.jsonl | web=useorigin.com | None, United States | Financial Services & Payments / Money management platform for the modern workforce |  | own=None parent=None / None | al=None
+   REC b03/watch_h328_queue.jsonl | web=useorigin.com | , United States | Financial Services & Payments / AI personal finance platform | US personal finance app (Blend Financial Inc. DBA Origin Financial) for budgeting, investing, estate planning and AI-led financial advice. | own=venture-backed parent= /  | al=['Origin Financial', 'Blend Financial Inc.']
+ B: Green Energy Origin (GEO) [Germany] b03:h523_queue
+   REC b03/watch_h523_queue.jsonl | web=geosi.com | Weinheim (EU headquarters; holding company in Luxembourg), Germany | Chemicals & Materials / battery electrolyte manufacturing | Maker of battery raw materials and specialty chemicals, including electrolytes, building a localised supply chain for Europe and North America since 2023. | own=venture-backed parent= /  | al=['Green E Origin', 'GEO', 'Green-e Origin', 'Green Energy Origin Germany GmbH']
+#132 NAME
+ A: Track (Synq) [requires verification] b03:h530_queue
+   REC b03/watch_h530_queue.jsonl | web=trackhospitality.com | , requires verification | Software, Internet & AI / hospitality property management software | Property management software for vacation rental, hotel and resort operators, sold as the TrackSuite (PMS, distribution, booking, payments, CRM and an AI assistant). | own=requires verification parent= /  | al=['Synq', 'Track Hospitality Software', 'TrackSuite']
+ B: American Track [United States] older sheet
+   REC b03/in_h541.jsonl | web=https://americantrack.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Construction & Engineering | United States | web=None | American Track is a Fort Worth, Texas railroad construction and consulting company that builds and maintains track, yards, sidings and rail infrastructure for freight railroads, industrial shippers and transit agencies. It earns m
+#133 NAME
+ A: VGS (Very Good Security) [United States] b03:h527_queue
+   REC b03/ver_s01.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/watch_h527_queue.jsonl | web=verygoodsecurity.com | San Francisco, United States | Financial Services & Payments / payment tokenization | Payment tokenization and data security platform connecting consumers, merchants and payment service providers; investors shown include Visa and Andreessen Horowitz. | own=venture-backed parent= /  | al=['Very Good Security']
+ B: The Very Group [United Kingdom] older sheet
+   OLD Retail & E-commerce | United Kingdom | web=None | The Very Group is a Liverpool-based digital retailer and financial services company running the Very online store and the Littlewoods brand, selling fashion, homewares, electronics and toys on interest-bearing buy-now-pay-later cr
+#134 NAME
+ A: Greenlight Capital [United States] b03:h399_queue
+   REC b03/in_h399.jsonl | web= | None,  | Investment & Capital Markets /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h399_queue.jsonl | web=greenlightcapital.com | New York, United States | Investment & Capital Markets / hedge fund manager | New York hedge fund manager founded in 1996 by David Einhorn, who still manages it; founder of reinsurer Greenlight Re. | own=founder-owned parent= /  | al=[]
+ B: Rhino (Greenlight Rent) [United States] b03:h518_queue
+   REC b03/watch_h518_queue.jsonl | web=greenlightrent.com | , United States | Insurance / security deposit alternatives for renters | Provider of security-deposit alternative cover and deposit management for landlords and renters; Rhino New York LLC now trades as Greenlight Rent. | own=venture-backed parent= /  | al=['Rhino', 'Rhino New York LLC', 'Greenlight Rent', 'sayrhino.com']
+#135 NAME
+ A: Greenlight Capital [United States] b03:h399_queue
+   REC b03/in_h399.jsonl | web= | None,  | Investment & Capital Markets /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h399_queue.jsonl | web=greenlightcapital.com | New York, United States | Investment & Capital Markets / hedge fund manager | New York hedge fund manager founded in 1996 by David Einhorn, who still manages it; founder of reinsurer Greenlight Re. | own=founder-owned parent= /  | al=[]
+ B: Greenlight Guru [] b03:h522_queue
+   REC b03/in_h522.jsonl | web=http://www.greenlight.guru/ | None,  | Software, Internet & AI /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h522_queue.jsonl | web=greenlight.guru | ,  | Software, Internet & AI / medical device quality management software | Quality management, product development and clinical evidence software for medical device makers, used by more than 1,000 companies. | own=private equity-backed parent= /  | al=[]
+#136 NAME
+ A: Hopscotch [India] b03:h282_queue
+   REC b03/in_h282.jsonl | web= | None, India |  /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h282_queue.jsonl | web=hopscotch.in | , India | Retail & E-commerce / kidswear e-commerce | Indian online kidswear store selling clothing, footwear and accessories since 2011. | own=requires verification parent= /  | al=[]
+ B: Hopscotch Primary Care [United States] b03:h522_queue
+   REC b03/in_h522.jsonl | web=https://www.hellohopscotch.com/ | None,  | Pharma & Biotech /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h522_queue.jsonl | web=hellohopscotch.com | , United States | Healthcare Services / senior primary care clinics | Senior-focused primary care provider for Medicare patients with 12 clinics and over 30 providers in Western North Carolina. | own=venture-backed parent= /  | al=['Hopscotch Health']
+#137 NAME
+ A: Oasis Market [South Korea] b03:h182_queue
+   REC b03/in_h182.jsonl | web= | None, South Korea | Retail & E-commerce / online grocery (오아시스) |  | own=None parent=None / None | al=None
+   REC b03/watch_h182_queue.jsonl | web=oasis.co.kr | Seongnam, South Korea | Retail & E-commerce / online organic grocery | Korean online and offline organic grocery retailer (OASIS Corp.) with dawn delivery in Seoul and Gyeonggi areas. | own=requires verification parent= /  | al=['오아시스마켓', '주식회사 오아시스 (OASIS Corp.)']
+ B: OASIS Holding Company [] b03:h523_queue
+   REC b03/in_h523.jsonl | web=http://www.oasiskwt.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=oasiskwt.com | ,  | Diversified & Other /  | Company named on a Crunchbase lead; its website address is parked for sale and no page about it could be opened. | own=requires verification parent= /  | al=[]
+   OLD Financial Services & Payments | Kuwait | web=None | OASIS Holding Company is a Kuwaiti investment company, described as incorporated in 2008 and active in financial services and venture investing, based in Fahaheel, Kuwait. It invests in a range of businesses through direct holding
+#138 NAME
+ A: Erebor Bank [requires verification] b03:h518_queue
+   REC b03/in_h518.jsonl | web=erebor.bank | None,  | Financial Services & Payments / Erebor Bank provides deposit accounts and lending for technology businesses, inc |  | own=None parent=None / None | al=None
+   REC b03/watch_h518_queue.jsonl | web=erebor.bank | , requires verification | Banking & Lending / bank for technology businesses | Bank for technology businesses listed in Andreessen Horowitz's portfolio; its own site showed only its name in this session. | own=venture-backed parent= /  | al=['Erebor']
+ B: Erebor [United States] older sheet
+   OLD Software, Internet & AI | United States | web=None | Erebor is a US bank focused on technology, defence and crypto-related companies, offering commercial banking and digital asset services. Founded in 2025 by Palmer Luckey, Joe Lonsdale and others, it received a conditional US natio
+#139 NAME
+ A: Step Pharma [France] b03:h525_queue
+   REC b03/in_h525.jsonl | web=http://www.step-ph.com/ | None, France | Software, Internet & AI / Develops a targeted oral cancer therapy. |  | own=None parent=None / None | al=None
+   REC b03/watch_h525_queue.jsonl | web=step-ph.com | Saint-Genis-Pouilly, France | Pharma & Biotech / clinical-stage oncology and haematology biotech | French clinical-stage biotech developing dencatistat, a CTPS1 inhibitor, for essential thrombocythaemia and CTPS2-null solid tumours. | own=venture-backed parent= /  | al=[]
+ B: Step [United States] older sheet
+   OLD Financial Services & Payments | United States | web=None | Step is a Palo Alto, California fintech offering a mobile banking app and Visa card aimed at teens and young adults, helping them build credit and save, founded in 2018 with celebrity investors. Crunchbase shows about $491 million
+#140 NAME
+ A: Welcome Group [United States] b03:h517_queue
+   REC b03/watch_h517_queue.jsonl | web=welcomegroup.com | , United States | Real Estate / industrial property owner and developer | US developer, owner and manager of industrial property holding more than 9 million square feet across 115 properties in 10 markets in the south-east and Texas. | own=requires verification parent= /  | al=['Welcome']
+ B: Welcome Tech [United States] b03:h247_queue
+   REC b03/in_h247.jsonl | web= | None, United States | Financial Services & Payments / Fintech, Los Angeles |  | own=None parent=None / None | al=None
+   REC b03/watch_h247_queue.jsonl | web=welcome.tech | , United States | Financial Services & Payments / services platform for immigrant households | US platform giving immigrant households guidance, financial tools, health services, jobs support and a Welcome+ discount membership. | own=venture-backed parent= /  | al=['WelcomeTech', 'Welcome+']
+#141 NAME
+ A: Tejon Treating & Carbon Solutions [United States] b03:h527_queue
+   REC b03/watch_h527_queue.jsonl | web=tejontreating.com | Denver, Colorado, United States | Oil, Gas & Fuels / sour gas treating and carbon sequestration | Midstream company formed in 2023 providing sour gas gathering, treatment and carbon sequestration in the Midland Basin. | own=requires verification parent= /  | al=[]
+ B: Tejon Treating and Carbon Solutions [United States] older sheet
+   REC b03/in_h527.jsonl | web=https://www.tejontreating.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+#142 NAME
+ A: Cosmos Group [India] b03:h531_queue
+   REC b03/watch_h531_queue.jsonl | web=cosmosgroup.in | Gandhinagar, Gujarat, India | Security Services / security, manpower and facility services | Gujarat services group founded in 1985 offering guarding, investigation, CCTV, recruitment, payroll and facility management, run by the founder's son. | own=family-owned parent= /  | al=['Cosmos Manpower Pvt. Ltd.']
+ B: PT Star Cosmos [Indonesia] b03:h529_queue
+   REC b03/in_h529.jsonl | web=cosmos.id | None, Indonesia | Consumer Products / Consumer Electronics | PT Star Cosmos was founded in 1976 ... one of the leading players in Indonesia's electronic appliances industry. | own=None parent=None / None | al=None
+   REC b03/watch_h529_queue.jsonl | web=cosmos.id | , Indonesia | Consumer Products / small home appliances | Indonesian maker of Cosmos kitchen and home appliances such as rice cookers, fans, blenders and stoves, founded in Tangerang in 1976. | own=requires verification parent= /  | al=['Cosmos']
+#143 NAME
+ A: Cosmos Group [India] b03:h531_queue
+   REC b03/watch_h531_queue.jsonl | web=cosmosgroup.in | Gandhinagar, Gujarat, India | Security Services / security, manpower and facility services | Gujarat services group founded in 1985 offering guarding, investigation, CCTV, recruitment, payroll and facility management, run by the founder's son. | own=family-owned parent= /  | al=['Cosmos Manpower Pvt. Ltd.']
+ B: AAC Cosmos [] b03:h233_queue
+   REC b03/in_h233.jsonl | web= | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h233_queue.jsonl | web= | ,  | IT Services & Consulting / ICT services | ICT services provider listed by Bencis as a portfolio case with a 'since 2000-2005' date; current status unknown. | own=requires verification parent= /  | al=[]
+#144 NAME
+ A: Momenta Farmacêutica [Brazil] b03:h528_queue
+   REC b03/in_h528.jsonl | web=momentafarma.com.br | None, Brazil | Pharma & Biotech / Pharmaceutical Manufacturing | A Momenta é uma indústria farmacêutica nacional, que atua comercializando produtos de diversas classes farmacêuticas. | own=None parent=None / None | al=None
+   REC b03/watch_h528_queue.jsonl | web=momentafarma.com.br | , Brazil | Pharma & Biotech / branded prescription medicines | Brazilian pharmaceutical company listed among the subsidiaries of the Eurofarma group; by the lead's text it sells medicines of several therapeutic classes. | own=subsidiary of private group parent=Eurofarma / Eurofarma (pt.wikipedia: a sociedade anônima with '100% national capital'; owners not named) | al=['Momenta']
+ B: Momenta Finance [United Kingdom] older sheet
+   OLD Financial Services & Payments | United Kingdom | web=None | Momenta Finance is a London based UK specialist finance provider for high-growth companies, as described in Crunchbase, with funding shown at about 375 million pounds. The input gives no detail on the types of products, the client
+#145 NAME
+ A: VNR Seeds [India] b03:h530_queue
+   REC b03/watch_h530_queue.jsonl | web=vnrseeds.com | Raipur, India | Agriculture & Agribusiness / vegetable and cereal seeds | Indian seed company founded by farmer Dr. Narayan Chawda, breeding and selling vegetable, cereal and fruit seeds across India. | own=founder-owned parent= /  | al=['VNR Seeds Private Limited']
+ B: National Seeds Corporation [India] b03:h134_queue
+   REC b03/watch_h134_queue.jsonl | web=indiaseeds.com | New Delhi, India | Agriculture & Agribusiness / seed production and sales | Indian central public sector seed producer under the Ministry of Agriculture; turnover not confirmed on a page. | own=state-owned parent=Ministry of Agriculture, Government of India /  | al=['NSC']
+#146 NAME
+ A: COUR Pharmaceuticals [United States] b03:h530_queue
+   REC b03/watch_h530_queue.jsonl | web=courpharma.com | Evanston, Illinois, United States | Pharma & Biotech / autoimmune disease therapies | Clinical-stage biotech developing nanoparticle therapies for autoimmune diseases such as primary biliary cholangitis, type 1 diabetes and myasthenia gravis. | own=venture-backed parent= /  | al=['COUR Pharma', 'Cour Pharmaceuticals Development Company']
+ B: Cour Pharmaceuticals Development Company [United States] older sheet
+   (no record found)
+#147 NAME
+ A: Xingtu Finance (formerly Suning Finance) [China] b03:h524_queue
+   REC b03/watch_h524_queue.jsonl | web=jinrong.suning.com | , China | Financial Services & Payments / consumer finance and payments | Chinese consumer fintech platform, now branded Xingtu Finance, offering wealth products, consumer credit, insurance and bill payments to Suning shoppers. | own=requires verification parent=requires verification (the site footer names Shenzhen Yunwang Wandian E-commerce Co., a Suning e-commerce entity) /  | al=['Suning Finance', '星图金融', '苏宁金融']
+ B: Suning Finance [China] older sheet
+   REC b03/in_h524.jsonl | web=https://jinrong.suning.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Financial Services & Payments | China | web=None | Suning Finance is the financial technology arm of Suning, the Chinese retail group, headquartered in Shanghai. It has offered consumer finance, payments, supply chain finance, insurance distribution and wealth products to Suning's
+#148 NAME
+ A: Xingtu Finance (formerly Suning Finance) [China] b03:h524_queue
+   REC b03/watch_h524_queue.jsonl | web=jinrong.suning.com | , China | Financial Services & Payments / consumer finance and payments | Chinese consumer fintech platform, now branded Xingtu Finance, offering wealth products, consumer credit, insurance and bill payments to Suning shoppers. | own=requires verification parent=requires verification (the site footer names Shenzhen Yunwang Wandian E-commerce Co., a Suning e-commerce entity) /  | al=['Suning Finance', '星图金融', '苏宁金融']
+ B: Suning Sports [China] older sheet
+   REC b03/in_h543.jsonl | web=http://www.suningholdings.com | None, China | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Sports, Fitness & Events | China | web=None | Suning Sports is the sports business arm of Suning Holdings Group, based in Nanjing, Jiangsu, which owned Inter Milan football club (through Suning Holdings, until 2024), Jiangsu FC (which closed in 2021) and sports media business
+#149 NAME
+ A: OASIS International [United States] b03:h252_queue
+   REC b03/in_h252.jsonl | web= | None,  | Industrial Machinery & Equipment / HVAC |  | own=None parent=None / None | al=None
+   REC b03/watch_h252_queue.jsonl | web=oasiscoolers.com | Columbus, Ohio, United States | Industrial Machinery & Equipment / water coolers and fountains | Columbus maker of drinking-water coolers, fountains and bottled-water dispensers selling in 80 countries, now part of Culligan. | own=subsidiary of private group parent=Culligan / Culligan | al=[]
+ B: OASIS Holding Company [] b03:h523_queue
+   REC b03/in_h523.jsonl | web=http://www.oasiskwt.com/ | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   REC b03/watch_h523_queue.jsonl | web=oasiskwt.com | ,  | Diversified & Other /  | Company named on a Crunchbase lead; its website address is parked for sale and no page about it could be opened. | own=requires verification parent= /  | al=[]
+   OLD Financial Services & Payments | Kuwait | web=None | OASIS Holding Company is a Kuwaiti investment company, described as incorporated in 2008 and active in financial services and venture investing, based in Fahaheel, Kuwait. It invests in a range of businesses through direct holding
+#150 NAME
+ A: Clarify Health [United States] b03:h526_queue
+   REC b03/watch_h526_queue.jsonl | web=clarifyhealth.com | San Francisco, United States | Software, Internet & AI / healthcare analytics | San Francisco healthcare analytics company whose Clarify Meridian platform serves 60+ health systems on clinical, access and financial outcomes. | own=requires verification parent= /  | al=['Clarify Health Solutions']
+ B: Clarify Health Solutions [United States] older sheet
+   REC b03/dups_u06_pe_portfolio.jsonl | web=None | None, None | None / None | None | own=None parent=None / None | al=None
+   REC b03/in_h526.jsonl | web=http://www.clarifyhealth.com | None,  | Diversified & Other /  |  | own=None parent=None / None | al=None
+   OLD Healthcare Services | United States | web=None | Clarify Health Solutions is a US healthcare analytics company, based in San Francisco, that provides a cloud platform using claims data and AI to analyse patient outcomes, costs and care patterns, helping health plans, provider gr

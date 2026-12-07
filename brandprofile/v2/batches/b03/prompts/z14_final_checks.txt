@@ -1,0 +1,48 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z14_final_checks. Work in /home/user/rg42/brandprofile. Today is 7 December 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 6, only where no page opens.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+SITES ALREADY REFUSED: before you open a company's own site, read the notes in its record (grep the name): if a researcher wrote that a site refused (403, bot check, challenge page), that site stays off limits for you too, by any tool; use another public page.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check; "h5NN" is the research file v2/batches/b03/h5NN_queue.jsonl, WATCH means watch_h5NN_queue.jsonl, DUPS means dups_h5NN_queue.jsonl):
+1. XREAL | h524: a Hong Kong listing was filed in April 2026: do its shares trade yet
+2. Changxin Xinqiao | h524: is it a unit inside listed CXMT with no management of its own, or a separate company (who owns it)
+3. SJ Semi | h526: do its own shares trade on an exchange
+4. TheSoul Group | h520: who owns it and where is it run from; does a page state Russian ownership or a Russian head office
+5. Fosun United Health Insurance | h518: a premium or revenue figure for a finished year on a page (registered capital alone does not qualify)
+6. Betterment | h518 (recorded from the lead 'Makara'): does the record describe Betterment, the company that bought Makara, and which page states its total equity raised
+7. Felix Pago | DUPS h520: what the company is (country, business, own site), so that it can be compared with another company called Felix
+8. Serapha Bio | h520: has the merger with Boundless Bio closed, and do the merged company's shares trade
+9. Proxymity | h519: has the purchase by listed Broadridge (announced 1 Dec 2026) closed, and does Proxymity keep a brand and management of its own
+10. Room00 Group | h524: is the EUR 400M equity in the company, or capital committed for buying property
+11. Times Network | DUPS h530 (left out as part of Times Group): is Times Network a company separate from Bennett Coleman (Times Group), and who owns it
+12. Yixin Capital | DUPS h530 (left out as listed, no page given): do its shares trade, on which exchange and under which code
+13. Cloudbreak | DUPS h530 (left out as listed, no page given): do its shares trade, on which exchange and under which code
+14. EIPICO | DUPS h527 (left out as listed, not proven): do its shares trade, on which exchange
+15. Fivetran (Fivetran + dbt Labs) | h521: has the merger with dbt Labs closed; is it one company today and under which name
+16. McKesson Medical-Surgical | h529: has its planned IPO happened (under which name), and do its shares trade
+17. yfood | h528: has Nestlé's purchase of all of yfood closed, and does yfood keep a brand and management of its own
+18. FAW Bestune | h528: is it a company with its own management (legal entity, owner), or a brand of FAW with none; note what a page says on exports to Russia
+19. JD Property | h528: what share JD.com holds, and whether it is run as a company with outside investors
+20. KingMakers | h525: does a page state that KingMakers owns BetKing
+21. Lumeris | h525: does a page state its relation to Essence Group Holdings
+22. TriApex Laboratories | h531: a Hong Kong listing is pending: do its shares trade yet
+23. Bruno | h531 (head office Catania, Italy): what the company is (its record's source is said to misdescribe the business)
+24. Ximalaya | h523: has Tencent Music's purchase closed; and does Tencent Music itself hold a current Formula 1 SPONSORSHIP (a media-rights deal is not one)
+25. HouseCanary | h523: its reorganization: is it still trading, and under which owner
+26. Grasshopper Bank | h523: has the sale to listed Enova closed, and does it keep a brand of its own
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z14.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

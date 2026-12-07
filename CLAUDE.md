@@ -245,6 +245,22 @@ Standing points from it:
   to them was to resume after the reset; they were told at once and can say stop). Fifteen at once; state and the cycle to follow:
   top of `brandprofile/v2/CHECKPOINT.md`. The session had slept from 1 Dec 17:46 to 7 Dec 04:15 with a finished real estate file
   unsent: a check-in delivered five days late is possible, so never leave a built file unsent at the end of a step.
+- INTERIM FILE OF 7 Dec 2026, sent 05:38 UTC as one .xls (the first since 30 Nov): 19,641 qualified (Tier 1 209, Tier 2 799,
+  Tier 3 3,338, Tier 4 6,608, Tier 5 3,650, no tier 5,037), Verification Required 12,828; coverage workbook 05:44 (register
+  117,045, not yet researched 64,266; it read four more finished files than the list, and the user was told); list page
+  republished (the Artifact tool wants the published `brands.json` READ first: `action read`, `path brands.json`, then publish).
+  Changes made that day, all in `batches/b03/launch_log.md`: (1) `score.metrics` takes the LARGEST page-stated equity figure
+  (cumulative funding), other metrics still the latest; (2) `tools/sumrounds.py 522 535` before every build (my launch text for
+  those files had wrongly told researchers not to add rounds; rule 3 of `brief_b04.md` says add them); (3) `build.pkey`: a patch
+  for a name with no Latin letters is filed under the name itself (before, one such patch hit every such record and a 'drop'
+  for an Arabic-named company took 中乔体育 off a build; caught by diffsent, never sent); (4) fact checks z12 and z13 applied,
+  duplicate reviews d45 to d48 applied. About 45 rows of that file carry a researcher's question not yet checked (fact checks
+  z14 and z15 running: apply `scratch_final/decisions_z14.jsonl` and `decisions_z15.jsonl` as `ver_z14.jsonl` / `ver_z15.jsonl`,
+  `manual_dups.json` and `hold_extra.txt` before the next file). New compliance holds for the user's decision: OLA Energy,
+  Movilnet, Juul Labs, StepFun, Baicells, Mellow.io (origin unconfirmed), Maadiran Group (Iran-based per the researcher; it was
+  on the Verification Required tab of the 05:38 file). Launch wording for researchers: the one in `launch_log.md` ("Funding
+  follows rule 3 of v2/brief_b04.md ... Registered capital is not equity funding"). A researcher who writes that hosts "must be
+  allowed in the network settings" is reporting, not asking: never change settings for that.
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
