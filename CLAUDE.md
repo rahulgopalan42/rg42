@@ -279,8 +279,21 @@ Standing points from it:
   The Trump Organization (political exposure, civil fraud judgment as reported) are held for their decision; Witkoff and Kushner are
   ranked with a political-exposure note; whether Société des Bains de Mer (Monaco GP, through the organiser) and Fontainebleau
   (Las Vegas GP event partner 2024) count as current F1 partners (not confirmed on a partner page; DAMAC with Red Bull Racing and
-  Aldar with the Abu Dhabi GP are). A top-up pass is scheduled for 13:39 UTC (sponsorship searches for the late markets, the F1
-  check items 3 to 12): re-send only if rows or facts change, and say what changed.
+  Aldar with the Abu Dhabi GP are).
+  TOP-UP, started 1 Dec 17:30 UTC, sent 7 Dec 04:25 UTC (the session went idle for five days with the file built and unsent: when
+  a file is ready, SEND it before any further polishing). Corrected copy, same file name in `reports/`: 259 ranked, Verification
+  Required 12, Top 75 with seven names changed (out: Crescent Real Estate, Prestige Estates, Crown Resorts, Azizi, Lamda, Al Habtoor,
+  Keystone / Rustomjee; in: Sekisui House, Dubai Holding Real Estate, SM Prime, Grupo Puntacana, Scentre Group, BIM Group,
+  Consultatio). What was done: a search pass for 13 assignments (`brief_topup.md`, `prep_topup.py`, records `t_d_*.jsonl`), a second
+  F1 partner check (`z_re_f1b.jsonl`: DAMAC and Aldar current; SBM only an institutional partner of the Monaco organiser; nothing
+  for Fontainebleau after 2024; ROSHN, NEOM, Related, Landsec not current F1 deals), a second independent check of 41 top rows
+  (`prep_check2.py`, `prep_correct2.py`, records `u_re_*.jsonl`; 72 of the Top 75 are now checked), and my review keys `fin_cut`,
+  `fin_usd`, `fin_src`, `signals_unread`, `spons_past`, `spons_minor` (see `review.json` `_about`). Build rules added: a sponsorship
+  whose only source is a search summary does not count; `spons_minor` stops one word (title, Olympic, World Cup) making a small deal
+  "top-tier"; later record files win (t_ over c_, u_ over t_). Open with the user: Crown Resorts is off the Top 75 because two
+  searches call Crown Melbourne an Event Supporter of the 2026 Australian Grand Prix and neither page would open (404): if they
+  confirm it, it moves to the F1 partner tab. Still not done: the 210 named developers not researched, the 16 first-pass rows, a
+  check of the ranked rows below the top 80, the `spons_minor` review of the networking and marketing lists (not run there).
 - COMPUTER NETWORKING PRODUCTS, 1 Dec 2026 (a second sector list, same pattern as the real estate one). The user, verbatim, 13:20
   UTC: "COMPUTER NETWORKING PRODUCTS TOP 100", then "ACROSS ALL TYPES OF COMPANIES". My reading, told to the user and NOT yet
   confirmed: the 100 best Formula 1 prospects among companies whose business is networking products, of every kind (equipment,
@@ -337,8 +350,8 @@ Standing points from it:
   script `brandprofile/v2/tools/scan_fin.py <sector folder> <globs>`) and decide each in `review.json`. Run on the networking list
   the same hour: a corrected copy went out at 15:42 UTC (AudioCodes: full-year revenue instead of nine months, Tier 5 to 4;
   Forcepoint: the price of the government business it SOLD had counted as its size, now no tier; a wrong "older than three
-  financial years" note reworded on 12 rows; same 179 companies). Run on the real estate list too but NOT yet applied: about ten
-  rows rest on a planned investment, one purchase or a part-year figure (list in CHECKPOINT.md): decide them at the top-up. Also: a figure taken from the user's November public workbook has
+  financial years" note reworded on 12 rows; same 179 companies). Run on the real estate list and applied in the corrected copy of 7 Dec (nine rows: a planned investment, one purchase,
+  cumulative investments, contracts awarded or one quarter had counted as the developer's size). Also: a figure taken from the user's November public workbook has
   no web address and the scorer then says "older than three financial years": `build_mkt.assess` corrects that wording.
   Decisions of mine the user may overturn: Fin (formerly Intercom), Contentful (both Salesforce) and Semrush (Adobe) are left out
   as units of current F1 partners; Braze and Cresta (Salesforce has signed to buy both, not closed) are ranked but kept off the

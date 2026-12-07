@@ -59,6 +59,9 @@ def onsheets(d):
 REVIEW = json.load(open(os.path.join(HERE, 'review.json'), encoding='utf-8')); UNREVIEWED = []
 NEG = re.compile(r'(?i)^\s*(state-owned|none|no\b|not\b|nothing|n/a)[^;]*$|\bno (sanction|default|distress|compliance|current|case|issue)[^;]*|none found[^;]*|not found[^;]*')
 FINWARN = []
+S.top_sponsor = lambda d: any(S.TOP_SPONSOR.search(' '.join(str(v) for v in s.values())) for s in (d.get('sponsorships') or []) if isinstance(s, dict) and not s.get('_minor'))
+# the scorer reads a sponsorship as top-tier from one word (title, Olympic, World Cup ...). review.json `spons_minor` names the deals where the word
+# misleads (an athlete "towards the Olympics", a schools event's "title partner"): they still count as a paid sponsorship, not as a top-tier one. This build only.
 OLD3 = 'The qualifying figure is older than three financial years.'
 def assess(d):
     """S.assess, with one wording corrected (1 Dec): a recent figure taken from the user's November public-company workbook has no web address, and the scorer then calls it old"""
@@ -109,6 +112,12 @@ def prep(d, key):
         if mv:
             d['sponsorships'] = [sp0 for sp0 in d['sponsorships'] if sp0 not in mv]
             d['past_sponsorships'] = '; '.join(v for v in (B.clean(d.get('past_sponsorships')) if not NOTHING.match(B.clean(d.get('past_sponsorships'))) else '', '; '.join(B.clean(x.get('rights_holder')) + ' (' + note + ')' for x in mv)) if v)
+    for tok in (REVIEW.get('spons_minor') or {}).get(B.clean(d['name']), []):
+        for sp0 in d['sponsorships']:
+            if isinstance(sp0, dict) and tok.lower() in B.clean(sp0.get('rights_holder')).lower(): sp0['_minor'] = 1
+    for fs in (REVIEW.get('fin_src') or {}).get(B.clean(d['name']), []):       # a figure from an official register that the corrector re-marked as a search summary only because the register refused the checker
+        for f in d['fin']:
+            if isinstance(f, dict) and str(f.get('metric')).lower() == fs['metric'] and fs['has'].lower() in (str(f.get('value_orig')) + ' ' + str(f.get('period'))).lower(): f['kind'] = fs['kind']; f['source'] = fs['source']
     for fu in (REVIEW.get('fin_usd') or {}).get(B.clean(d['name']), []):       # a page-stated figure the researcher left without a USD value, or converted from a search summary: converted at the project's fixed rate
         for f in d['fin']:
             if isinstance(f, dict) and str(f.get('metric')).lower() == fu['metric'] and fu['has'].lower() in (str(f.get('value_orig')) + ' ' + str(f.get('period'))).lower(): f['usd_m'] = fu['usd_m']

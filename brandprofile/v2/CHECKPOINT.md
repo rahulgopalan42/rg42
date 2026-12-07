@@ -1,6 +1,14 @@
 # Continuation checkpoint: non-public prospecting
 
-## MARKETING AND CLOUD COMMUNICATIONS LIST, 1 Dec 2026 15:45 UTC (a separate task; newest)
+## REAL ESTATE LIST: CORRECTED COPY SENT 7 Dec 2026 04:25 UTC (newest)
+
+The top-up of 1 Dec 17:30 UTC is done and sent (the session was idle from 1 Dec 17:46 to 7 Dec 04:15 with the file built and unsent).
+`reports/F1-Luxury-Real-Estate-Developers.xlsx` is the corrected copy: 259 ranked, Verification Required 12, F1 partners 4, left out
+95, not yet researched 210. Details and what stays open: CLAUDE.md, "LUXURY REAL ESTATE DEVELOPERS", paragraph "TOP-UP"; every step:
+`sector_re/launch_log.md`. The figure items listed further down under the marketing section are decided (`sector_re/review.json`).
+Rebuild: `cd v2/sector_re && <venv python> -I build_re.py <out.xlsx>` (reads re*, d_*, c_re_top_*, t_d_*, u_re_* in that order).
+
+## MARKETING AND CLOUD COMMUNICATIONS LIST, 1 Dec 2026 15:45 UTC (a separate task)
 
 Delivered 15:40 UTC as one .xls: `reports/F1-Marketing-and-Cloud-Communications.xlsx` (190 ranked, Top 100 Prospects tab, 10 tabs by
 type of company, Verification Required 5, Current F1 Partners 9, Looked At - Left Out 23, nothing left unresearched). Folder
