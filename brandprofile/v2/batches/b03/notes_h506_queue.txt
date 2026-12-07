@@ -1,0 +1,71 @@
+NOTES h506_queue (queue mode). Input: in_h506.jsonl, 80 lines.
+Two runs: 30 Nov 2026 (cut off by the usage limit after 24 lines: 6 WATCH, 18 DUPS; it left no notes file) and
+7 Dec 2026 (the other 56 lines). Every line of the first run was kept. One change to a first-run line: Grupo ZAP had no
+discovered_via / discovery_source (its name is spelled 'Grupo Zap' in the input); the two fields were filled from the input.
+
+RESULT: MAIN 7, WATCH 44, DUPS 29 = 80. Every input line has a line in one of the three files.
+
+MAIN (7)
+- TEAM Services Group: Route A, transaction value about USD 3bn incl. debt (press report citing Bloomberg, April 2026; an estimate,
+  the parties did not comment); 100,000 caregivers and household staff, 50 states (teamsvc.com). New owner General Atlantic.
+- Cooper Parry: Route A on revenue GBP 125m, but the figure is a company statement of Sept 2023 (run-rate, over three years old);
+  1,150 people; Waterland Private Equity. A current revenue figure is the main thing to verify.
+- Pinchin: Route C (1,000+ staff, 60+ offices in Canada and the US). The Clay bracket of USD 500M-1B is not credible; marked unverified.
+- Noble House Hotels & Resorts: Route C (5,000+ team members, 30 hotels and resorts, ten US states and Mexico). Owner not named on its site.
+- Ninety Nine Restaurant & Pub: Route C (4,000+ team members, 90+ restaurants, Boston Red Sox partnership). Subsidiary of Cannae Holdings
+  (Wikipedia; Cannae is on check.py's listed-company table). Trades under its own brand, so kept with the parent marked.
+- Linkforce (input 'Linkforce Procurement'): Route C (3,500 workforce, BHP and Rio Tinto multi-year agreements); ATO total income
+  AUD 157.6m is for one entity. Owner not stated.
+- Global Cash & Cary (Romania): Route B on RON 446.2m turnover 2024 with net profit RON 27.2m and fast growth, from one directory of
+  filed accounts (topfirme.com). 44 staff, owner unknown, no website: qualifies on the letter of Route B, F1 fit is nil, confidence low.
+  The lead's EUR 73.8m does not match the RON figure on the page.
+
+WATCH (44; 6 from the first run)
+First run: Equine Care Group, Betterdata, Grupo ZAP, Handyman's Lime Limited, Kokozi, Controlauto.
+This run, with a page: Wilson Audio, Massey Feeds, Greenvic, INJOY, COBAB (revenue in the Route B band, no supporting strength found),
+SNCC (Congo Railway), CFCO (Congo-Ocean Railway), Micropoint Bio, Intelmatix, MPandC, CBE Group, Mizzox, Moasure, Famigro Oy,
+Ghana Rubber Estates, Ningxia Qianyang (宁夏乾洋循环化新材料有限公司), Canadian Orthodontic Partners, Anthro Energy, Affinity Hospice,
+Catalog, Erium, CopilotKit, dairii, Grão, HB Aesthetics, Software Combined, Charles Cameron & Associates (input 'CC&A'),
+MHA Long Term Care Network, Innovetive Petcare, Beijing Quansuzhai Food, Beijing Renhe Liquor, Joyerías Cuevas Moreno
+(input 'Familia Moreno Cuevas, S.L.').
+NO PAGE (written to WATCH with the lead's data marked unverified, as brief_b04 asks): Los Ausines (not on the first page of Ardian's
+83-page portfolio search; may be a single asset), BGM (Five V's logo links to an unrelated UK video firm), CAP-KSI (lender's filing is
+over 10 MB and would not load; a search found nothing), Seng Cheong and Segyero Mart (a one-word Wikipedia list entry each),
+Acción del Cauca (input 'ACCION DEL CAU'; only the Supersociedades figure from the lead; AccionPlus has a similar name but its site
+does not name this company).
+
+DUPS (29; 18 from the first run)
+Listed: Piotech (SSE STAR 688072), Intercity Fleet Rental (Ekim Turizm, Borsa Istanbul EKIM, trading since 9 July 2026),
+SLD Entertainment (TSE Standard 3223); first run: Power Grid Company of Bangladesh.
+Not a separate company: MTV (Skydance), Amply Power (acquired by BP), Biogen Spain, PHD Costa Rica (Omnicom);
+first run: Logifrío, ConvertMedia, Daily Hotel, Avere Systems, AVI Networks, Eruptr, Verity IQ, Sudani.
+Merged away or closed: VIA-GTI (became Keolis, IN MASTER), Escalate Media (acquired by VIX in 2018), Kotoba Technologies (joining
+ElevenLabs, a current F1 partner, per its own site on 16 Nov 2026), Migo (apparent closure: previous portfolio, domain for sale; not
+confirmed by a notice); first run: Oil Search, October Factory.
+check.py hits: first run: Haas Automation Europe, Planzer Paket, Polpharma Biologics, AKIJ Resource, ODDO BHF Asset Management,
+MGM Studios, Rothschild Bank (Zurich).
+Public body, charity or university: none in this input (the two Congo railways are state-owned commercial operators: WATCH).
+
+check.py: run on all 56 names of this run with and without website, without legal suffix, in English and local-language forms, and on
+parents. Notable answers: Cannae Holdings LISTED?; Sega Sammy LISTED?; SIFCA ALREADY DELIVERED (b03; parent group of Ghana Rubber
+Estates, kept as a WATCH line with the parent marked); 'MHA' LISTED? is MHA plc, a different company; Corus Orthodontists is on the
+older sheet (possible new name of Canadian Orthodontic Partners, not confirmed).
+
+ACCESS (this run). Refused and left (final): cannaeholdings.com 403; ropertech.com 403; hotelinvestmenttoday.com 403;
+businesswire.com 403; unquote.com HTTP 429 on the second page (the first page, CBE Group, had opened; the CC&A page was not read by
+any other route). Not answering, not a refusal: teamservicesgroup.com 503 (teamsvc.com opened), siph.com 503, famigro.fi 503,
+phdnetwork.co.cr 503, micropointbio.com.cn 503, corusorthodontists.com 503, cbe-group.com timeout, intercity.com.tr and amplypower.com
+and massey-feeds.co.uk did not resolve, sec.gov filing over the reader's 10 MB limit. No curl, no script, no search-engine page was
+used: WebFetch and WebSearch only. grelgh.com (in no lead, my own guess) is an unrelated site; the right one is grelghana.com.
+WebSearch: SEVEN calls were sent against a limit of six: one over, my miscount (Cooper Parry, TEAM Services Group, CAP-KSI,
+Intercity, then Global Cash & Cary, Noble House and Innovetive Petcare together in one turn when only two remained). Nothing from
+the seventh search (Innovetive Petcare) is used anywhere: its record rests on the company's own two pages only, and the two pages
+that search pointed to were not read (businesswire.com answered 403).
+Figures seen only in search results and NOT used as facts: TEAM Services revenue of about USD 2.4bn (aggregator); Cooper Parry
+investor Lee Equity; Noble House founder and CEO names and a '29-hotel portfolio'.
+
+Signals: news or press pages read for TEAM Services (deal article), Cooper Parry, Pinchin, Noble House, Linkforce, Anthro Energy,
+CopilotKit, Innovetive Petcare. signals_checked 'no' where no such page opened.
+
+Gaps: no figure on a page for most WATCH lines; owners unknown for Linkforce, Noble House, Global Cash & Cary, COBAB;
+Cooper Parry's current revenue; TEAM Services' revenue and EBITDA.

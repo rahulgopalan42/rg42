@@ -1,0 +1,49 @@
+NOTES h500_queue (queue mode, INPUT in_h500.jsonl, 80 lines)
+Two runs: 30 Nov 2026 (cut off by the usage limit after 58 lines; it left no notes file) and 7 Dec 2026 (the other 22 lines).
+Every input line now has exactly one line in MAIN, WATCH or DUPS: MAIN 19, WATCH 40, DUPS 21. Not researched: none.
+
+== RESEARCHED ==
+MAIN, 30 Nov run (12): Micro Turners Group (C); Groupe Deret (A); Rahn+Bodmer Co. (A); Adium (C); NORDOEL (C); Cape.io (C); MediLink Therapeutics (A); Shinoken Group (A); Enseo (C); Tiugo Technologies (C); Niam (A); Mitchell Plastics (C)
+MAIN, 7 Dec run (7): Nobel Energy (A); StellaGroup (A); MPB Structures (C); Shelford Constructions (B); Expressway Spares (B); Flores Comercial S.A. (C); Advyzon (C)
+WATCH, 30 Nov run (33): Million Minds Management Services Ltd.; Utleiecompagniet AS; Pakola; Smile Telecoms Holdings; Andrenam; Advisory Research Investment Management; Alpheus Medical; Zero Acre Farms; Matwings; Curaco; Aura Smart; Azura Ophthalmics; HotelRunner; Goldenlay; KAERU; WireCo WorldGroup; Component Software; Star Vision; GroupRaise; Milestone S.r.l.; Care Fertility; Multi-Site Management LLC; SafeWay Food Stores; Iconacasa; Beijing PINS Medical; MDalgorithms; Exclusivas Dyexco; 7 Steel Service Norway AS; PakWheels; Evodis; Finance Trust Bank; Villa d'Este; Villa Feltrinelli
+WATCH, 7 Dec run (7): Light Bros; Forestal Anchile; Ningxia Ketong New Material Technology; Ningxia Kunlun Gaoke Silicon Products; ZeroTek; Laboratorios Almond; Coltac Therapeutics
+
+== LEFT OUT (DUPS) ==
+30 Nov run (13): Merkle Indonesia; Businessolver.com; Smile Telecom; Enhanced Drilling; Laboratoires Anios; Maxibon; Compagnie des Chemins de Fer de la Plaine du Cul; Mineja Cloud Mining Bitcoin; MiTAC Europe; Groupe GBH; Badalona Serveis Assistencials; AUNA COLOMBIA; Record Currency Management
+7 Dec run (8):
+  already researched under another name: Babel Sistemas De Informacion (= Babel, h68_queue)
+  not a separate company: FBN Bank Ghana (FirstBank Ghana, 100% First Bank of Nigeria / First HoldCo); Enscape (a Chaos product; Chaos already delivered)
+  merged away: Alpine Data (TIBCO Software); Capitaine Train (Trainline, LSE)
+  single-project vehicle: Neo Legia (Rives Ardentes consortium, Liege)
+  closing / no operating company: Angle (stablecoin protocol winding down, redemption deadline 1 March 2027); Collactive (domain for sale)
+
+== 7 DEC RUN: POINTS FOR WHOEVER BUILDS ==
+1. Nobel Energy (MAIN, A): revenue USD 799.0M for 2025 and about 5,000 workforce are from its Sustainability Report 2025 (consolidated, Nobel Energy Group). Its parent NEQSOL Holding is ALREADY DELIVERED in batch 3: the subsidiary is kept and marked, decide whether it stands as its own row.
+2. StellaGroup (MAIN, A): EUR 556M revenue 2025, 2,300 staff (VKR Holding press release of 6 Nov 2026). VKR Holding, which has signed to buy it (not completed), is IN MASTER as 'VKR Group': kept and marked.
+3. MPB Structures (MAIN, C): the only turnover figure is the company's FORECAST of GBP 145m+ for the current year. It is in fin with kind 'estimated' and the word FORECAST; it is not a year's result and should not set a tier. Route C rests on 1,000+ staff, HS2 contracts and the crane fleet.
+4. Expressway Spares (MAIN, B, conf low): the ATO row (AUD 159.3m) belongs to Expressway Holdings Pty Ltd. That this is the holding company of Expressway Spares is INFERRED (name; NSW 2446 on ABN Lookup and a Wauchope head office; ABN active 1 Jul 2021 and a 2021 family buy-out). No page states it. If that is not good enough, move the row to WATCH.
+5. Shelford Constructions (MAIN, B) and Expressway (MAIN, B): Route B support is profitability, read from the ATO workbook the k26 sweep kept (scratch_k26/ato2425.xlsx: taxable income AUD 9.73m and 10.48m). data.gov.au was not fetched in this run.
+6. Flores Comercial S.A. (MAIN, C, conf low): 893 workers, 106 registered locations and the top sales bracket, all from the Chilean tax register as shown by Portal Chile. The trading brand and website are not confirmed.
+7. Advyzon (MAIN, C): no revenue or funding figure; about 200 staff. Route C on 2,700+ client firms, the Citi Wealth contract and survey rankings. If that is thought too thin for a 200-person company, it belongs in WATCH.
+8. Ningxia Kunlun Gaoke Silicon Products (WATCH): fin holds a figure of kind 'inferred' (about RMB 1bn from its rank). It counts for nothing until a page states a figure.
+9. Babel (already researched in h68_queue as 'Babel', employees 2,200): this run read on babelgroup.com that Babel will have 'over 4,000 professionals' after buying the consulting division of Bosonit (about 240 Data and AI specialists; announced 1 Jul 2026), a new International Operations Director (15 Sep 2026), a new Sevilla office (7 Jul 2026) and ISO/IEC 42001 certification (24 Nov 2026). The elEconomista page shows the SL as a single-shareholder company, rank 19 by sales in CNAE 6220. None of this is in a record of mine: add it to the h68 record with a verification patch if wanted.
+10. Lead corrections: Shelford Constructions is a builder (lead said Automotive); Angle is a crypto protocol (lead said Pharma); Expressway is a mining-parts business (lead said Logistics); 'Nobel Oil Group' is taken as the group now trading as Nobel Energy.
+
+== ACCESS, 7 DEC RUN ==
+Refused, not read by any other route: trendstop.levif.be (403; Neo Legia's lead page); shelford.com.au (403); modaes.com (403; article on a Chilean chain 'Flores'); businessnews.com.au (subscription gateway: only the teaser was shown).
+For the caller to judge: after shelford.com.au answered 403 I opened shelfordconstructions.com.au, a different address that the company's Seek profile gives as its website. It answered WebFetch normally. If that counts as the same site, drop what came from it (desc, clients, leadership titles) and keep the ATO figure and the Seek profile.
+Server errors and missing pages (not refusals): boursedirect.fr 503; 404 on guessed addresses at wikipedia.org (FBNBank_Ghana, Daio_Paper), nobelenergy.com, mpb.co.uk, paipartners.com, advyzon.com, anchile.cl, mbawa.com.
+Addresses that did not resolve (my guesses, probably not real): www.firstbankghana.com.gh, www.stella-group.eu, www.expresswayspares.com.au.
+baike.baidu.com returned an empty page (title only) for both Ningxia companies.
+Two PDFs could not be read by the page reader as text (Nobel Energy Sustainability Report 2025; VKR Holding press release of 6 Nov 2026). The reader saved them in its own tool-results folder and I read the text there with pdftotext. Nothing was saved in the project.
+No curl, no search-engine pages, no browser user agent. Wikipedia opened normally this time (two pages).
+
+== WEB SEARCH ==
+7 Dec run: 6 searches (Expressway, Shelford, Neo Legia, Flores Comercial, StellaGroup, Ningxia Kunlun). The limit for the key is 6 and I do not know how many the 30 Nov run used, so the key as a whole may be over its limit. Facts seen only in search summaries were not used (IBISWorld and ZoomInfo rows, CFNews's EUR 560M for StellaGroup, an IP Australia record).
+
+== NO PAGE (7 Dec run) ==
+Ningxia Ketong New Material Technology and Ningxia Kunlun Gaoke Silicon Products: only the ranking page (cnpp.cn) opened; both are in WATCH with the ranking as the only evidence.
+Flores Comercial S.A. and Expressway Spares: no company site found; written from registry and press pages.
+
+== 30 NOV RUN ==
+No notes were left. From its records: groupe-deret.com returned 503 (Groupe Deret written from deret.fr); mio.com answered 403 (MiTAC Europe, DUPS); anios.com redirects to ecolab.com; mineja.com redirects to a domain-sale page. Its WATCH records for Multi-Site Management LLC, Exclusivas Dyexco, Component Software, WireCo WorldGroup, Pakola, Evodis and Villa Feltrinelli say that most facts are still to be found.
