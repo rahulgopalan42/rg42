@@ -1,0 +1,103 @@
+NOTES h546_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h546.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 16, WATCH 54, DUPS 10 (16 + 54 + 10 = 80; every input name appears once; every line parses as JSON).
+
+RESEARCHED: MAIN (16)
+ Route A (9): Ritzey Therapeutics, AMPIN Energy Transition, Skyryse, Lunar Energy, Aspen Power, Nassau Financial Group, Amp Energy (lead name 'Amp Solar Group'),
+   Misfits Market, Core Automation.
+ Route B (1): Aphea.Bio.
+ Route C (6): Westcore (lead name 'Westcore Properties'), VideoAmp, Volante Technologies, eVisit, Wizeline, Dynatect (lead name 'Dynatect Manufacturing').
+
+RESEARCHED: WATCH, a page opened but no route shown (32)
+ Transcendent Brands, Procyrion, Solera Health, AIVC, FitOn, Miasia Group, BlueWind Medical, LIVEKINDLY Collective, Vertero Therapeutics, On Target Laboratories,
+ HNI Healthcare, CinRx Pharma, Nuritas, Qween, Atia Vision (investor page only), ApiJect, CoverHound, Spiceworks (Wikipedia only), iBoxPay, Oyika, Homebound,
+ ValorC3 Data Centers, Formation Bio, Deem, Aurory, Ancolia Holding, Starwest Botanicals, SyMap Medical, Allonnia, Atom Tickets, Axbio, NewLink (lead name 'Newlinks Technology').
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (22; field "no_page")
+ Line Games (line.games 403; Wikipedia has only the LINE app article), Semisic (503 twice), CardioKinetix (domain parked for sale), Common Resources (host does not resolve),
+ Zhongning Silicon (503; Baidu Baike empty; possible parent's site silent), Visa Power (the lead's website is an unrelated site), Xindi Digital Engineering System (502 twice),
+ Ecowatt Energy (host does not resolve), Inversago Pharma (503 twice; Wikipedia 404), That's No Moon (title only; /about 500), Tilson (503 twice),
+ Ule (503, then title and slogan only), Huali Juneng ('Redirecting...' only), Keda New Energy (503 twice), Active Implants (host does not resolve), Ever/Body (host does not resolve),
+ Enchannel (503), i-KINGTEC (503 twice), ALLYRNA Pharmaceuticals (no website in the lead), BIGWORDS.com (403; Wikipedia 404), Canpages (403; Wikipedia 404),
+ Clinton Group (503 twice; Wikipedia article of that name is a rock formation).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (10)
+ On the master (1): Higgsfield (IN MASTER as Higgsfield AI).
+ Part of a master or F1-partner company (2): Tegus ('now part of AlphaSense', which is IN MASTER), ThousandEyes (Cisco, F1 partner; acquired Aug 2020).
+ Listed (3): Naphtha Israel Petroleum (TASE: NFTA), Maib (Moldovan Stock Exchange, per its own investor page), JD Industry = JINGDONG Industrials (SEHK 7618 since 11 Dec 2025).
+ Not a separate company (3): Handy ('powered by Angi'; bookings moved to Angi), LINE Plus Corporation (LINE / LY Corporation, same brand), MGEX Holdings (mgex.com redirects to MIAX).
+ Russian (1): Yandex.Market (from the lead's country and .ru address; no page opened).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Rounds are recorded ONE BY ONE as each page gives them; no total I added myself is written as a figure anywhere.
+    Qualify on a single page-stated round, valuation, AUM or stated total without any adding: Ritzey (112.5 Series A, 23 Nov 2026), AMPIN (250 in 2023; also 100 in 2021 and 100 in 2026),
+    Skyryse (valuation 1,150; Series C over 300, Feb 2026), Lunar Energy (Series D 102 and Series C 130, both disclosed 4 Feb 2026; the release's '232' is their sum and is NOT a third figure),
+    Aspen Power (350 from Carlyle), Nassau (AUM 24,000; equity 200), Amp Energy (145 for Amp Japan), Misfits Market (press-stated total of nearly 530).
+    If the scorer takes only the latest dated figure per metric: AMPIN's latest is the 2026 Norfund round (100), Lunar's Series C has no period (it was 'previously unannounced').
+ 2. Press-reported, not company-confirmed, recorded as 'estimated':
+    - Misfits Market: 'raised nearly USD 530M since 2018' and 'valuation over USD 1bn at the 2021 Series C' (TechCrunch, 7 Sept 2022). Old: the last named round is 2021.
+    - Core Automation: USD 100M round at a USD 1bn valuation, from ONE secondary page (Silicon Report, 7 May 2026) citing The Information. Its own site states no funding. conf low.
+      If one secondary press page is not enough, move it to Verification Required. The Crunchbase USD 532M matches no page opened (press says it was SEEKING 300 to 500).
+ 3. Judgement calls the reviewer may reverse:
+    - Aspen Power: the USD 350M is a headline on its Investors & Partners page ('$350 Million Investment from Carlyle'), undated, and the page does not say equity; I recorded it as
+      equity_funding because Carlyle is the majority owner. The USD 200M 'capital raise provided by Deutsche Bank' is recorded as debt. Carlyle is a current F1 partner (Red Bull Racing):
+      the company stays in with the conflict marked, as the brief says for a parent or sister company.
+    - Nassau Financial Group: figures come from its law firm's announcement (Sidley, 4 June 2024), not from Nassau: nfg.com and businesswire.com answered 403. Headquarters not read on a page.
+    - Amp Energy: the USD 145M equity round is for its Japanese business (Amp Japan), not the group. AMPIN Energy Transition (also MAIN) was incubated by Amp Energy in 2016 and is a
+      separate company today; its alias 'Amp Energy India' must not merge the two records.
+    - Aphea.Bio: Route B on one EUR 70M round (USD 77M) with support = Bayer research partnership (Aug 2026), Flemish grants, first product on sale. Earlier rounds are not on its pages.
+    - eVisit: Route C on indicators that all come from its own home page (named hospital customers, Best in KLAS 2025, 12M+ encounters); probably a small company. conf low.
+    - Westcore: Route C on its own figures (1,750+ buildings / 150M+ sq ft; USD 14bn+ of transactions). The page does not say whether the portfolio figure is current or cumulative.
+    - VideoAmp: Route C (named network and agency customers; JIC national TV currency status). No funding figure on its pages. Fit note: it publishes a monthly F1 viewership report and
+      names General Motors, Duracell and Paramount (all on the F1 roster) as customers.
+    - Transcendent Brands (WATCH): calls itself the parent and support hub for 7 Brew and Reign Car Wash. 7 Brew Coffee is IN MASTER. The site does not say whether it owns the brand or is
+      a franchisee: if it is the brand owner it is a duplicate of the master entry.
+    - CoverHound (Brown & Brown, NYSE: BRO, stated on its site), Spiceworks (Ziff Davis since 2019 per Wikipedia) and Deem ('part of' Juniper Travel / Vela Software Group / Constellation)
+      are subsidiaries with their own brand: kept in WATCH with the parent named, no figure of their own.
+    - Formation Bio (WATCH): a16z confirms it led a financing in June 2024 without an amount; the company announced a 'USD 600M Drug Development Accelerator Fund' on 28 Oct 2026 (a fund,
+      not company equity). One page with the round size would probably move it to Route A.
+    - Ancolia Holding (WATCH): its only source is a press release (CHF 480M 'capital commitments') that PR Newswire has since removed, with a 'disregard release' notice of 16 Apr 2026.
+      No website, no named officer. Treat as doubtful.
+    - Maib went to DUPS as listed on the Moldovan Stock Exchange (its investor page says so and that it has applied to re-list on the Moldova International Exchange). If a thinly traded
+      domestic listing does not count as listed for this purpose, it is a strong Route A candidate (total assets MDL 74.7bn at Q3 2026, same page).
+    - Yandex.Market: left out as Russian without opening a page.
+    - LINE Plus Corporation: the parent's listing was not read on a page (lycorp.co.jp 403); check.py matches LY Corporation as listed.
+    - MGEX Holdings: the MIAX page does not spell out that MIAX Futures is the former Minneapolis Grain Exchange; the redirect and the '/mgex/' paths show it.
+ 4. check.py POSSIBLE answers decided as different companies: Lunar Energy (not the neobank Lunar), Solera Health (not Solera, the Mercedes partner).
+    check.py 'Higgsfield' alone answered POSSIBLE with an 'allowed' note; 'Higgsfield AI' answers IN MASTER: treated as IN MASTER.
+ 5. Crunchbase rows that look wrong as equity totals: Westcore USD 538M and Common Resources USD 538M (fund or deal capital), Deem USD 527M (pre-acquisition money of an earlier era),
+    Ancolia USD 527M (the withdrawn release's CHF 480M of commitments), Dynatect USD 110M and Starwest Botanicals USD 110M (no venture history visible), Maib USD 112M and
+    Naphtha USD 113M (both listed), MGEX USD 110M, LINE Plus USD 111M, Core Automation USD 532M, Qween USD 111M (a jewellery start-up with one store), Miasia Group USD 112M.
+ 6. Probably closed or absorbed, NOT confirmed on a page (all in WATCH, no_page): CardioKinetix (domain for sale), Ever/Body, Active Implants, Ecowatt Energy, Common Resources (hosts do not
+    resolve), Inversago Pharma, Canpages, BIGWORDS.com. Check each before any use.
+ 7. Listing status to check before use (not read on a page): SyMap Medical (joint-stock company), Axbio, NewLink (group or its EV charging subsidiary), Keda New Energy and Zhongning Silicon
+    (possible subsidiaries of listed groups), Line Games.
+ 8. Figures seen ONLY in search-result summaries and therefore NOT recorded as figures: Nassau AUM USD 25.6bn (Jan 2026) and earlier minority investors; Misfits Market's USD 225M
+    Series C-1 at USD 2bn (Sept 2021); Core Automation's investors.
+
+WEBSEARCH: 6 of 6 used (JINGDONG Industrials listing; Nassau Financial Group; Naphtha Israel Petroleum; Ancolia Holding AG; Core Automation; Misfits Market). Each fact used was then
+ read on a page opened with WebFetch, except where the note above says it was not.
+
+ACCESS
+ Everything was read with WebFetch as an ordinary page. No curl, no script requests, no browser user agent, no data feed, API, cache or mirror. No search engine results page was fetched.
+ REFUSED (final; not requested again by any tool, and no second address of the same company was used):
+   nfg.com (403), spiceworks.com (the session's permission check refused it), lycorp.co.jp (403), line.games (403), thousandeyes.com (403), bigwords.com (403), canpages.ca (403),
+   hartfordbusiness.com (403), businesswire.com (403: two different release addresses were requested in the same parallel batch, before the first answer was known; none after).
+   For Nassau, Spiceworks, Line Games and ThousandEyes a different public source was used (law firm announcement, Wikipedia).
+ SERVER ERRORS (503/502/500, not refusals; retried once with WebFetch some hours later, nothing else): semisic.cn, en.cn-silicon.com.cn, iboxpay.com (opened on the retry),
+   ule.com (title only on the retry), newdimchina.com, inversago.com, tilsontech.com, en.kedanm.com, enchannel.com (one attempt), ikingtec.com, clinton.com, thatsnomoon.co/about.
+ HOSTS THAT DID NOT RESOLVE (the tool says this can mean the host no longer exists OR is outside this session's allowed network domains): www.common-resources.com, ecowatt.io,
+   everbody.com, www.activeimplants.com, www.czb365.com. Not retried. If they are simply blocked by the session's network settings, they would need to be allowed before a retry.
+ 404: videoamp.com/press/ and /about/, aspenpower.com/story-hub/, transcendentbrandsco.com/about, misfitsmarket.com/about, fitonapp.com/press/, encapinvestments.com/portfolio,
+   prnewswire.com (the Ancolia release), en.wikipedia.org pages for Nassau Financial Group, Canpages, Bigwords.com, Inversago Pharma.
+ Empty or script-only pages: baike.baidu.com, tomgroup.com, atiavision.com, thatsnomoon.co, whuali.com, formation.bio blog post body.
+
+GAPS
+ 54 of 80 leads are in WATCH: 22 because no page opened, 32 because the company's own pages state no funding, revenue or scale figure (most are venture-backed companies whose
+ rounds are announced on newswires that refuse automated requests or cannot be found without searching; the search limit was 6). The WATCH leads most likely to qualify with one more
+ source: Formation Bio, Homebound, Solera Health, FitOn, Procyrion (one round of 57.7 on its page), Nuritas, BlueWind Medical, On Target Laboratories, Allonnia, Tilson, NewLink.
+ A news page was opened for 15 of the 16 MAIN records (not Nassau: its own site refused); dated items were found for 12: the news lists of Aspen Power, Wizeline and Dynatect
+ show no dates, so their signals are marked 'inferred' and dated by the year of reading only.
+ Scratch: v2/batches/b03/scratch_h546/ (check.py outputs and the helper scripts that wrote the records). No web page was saved to disk.
