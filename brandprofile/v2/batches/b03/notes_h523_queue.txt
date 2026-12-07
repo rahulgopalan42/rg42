@@ -1,0 +1,116 @@
+h523_queue (queue researcher), 7 Dec 2026. INPUT in_h523.jsonl: 80 lines, all processed.
+MAIN 35 (Route A 26, Route B 2, Route C 7), WATCH 30, DUPS 15. Every line of the three files parses as JSON; no company appears twice.
+WebSearch: 6 of 6 used (Sound Physicians, Ximalaya / Tencent Music, Runpeng Semiconductor, Bunge Chevron Ag Renewables, Foxconn's Indian
+unit, Infinigence). A fact seen only in a search summary was not used; each record says so where a summary offered more than the page.
+
+RESEARCHED
+MAIN (35)
+Route A, page-stated total or single round of USD 100M+:
+  Augment (own site: USD 210M total, USD 100M Series B Dec 2026; the lead's Crunchbase row said 110), HouseCanary (USD 130M total after
+  the 2020 Series C; in a court-supervised reorganization since Sept 2026: see distress), Fingercheck (USD 115M growth investment led
+  by Edison Partners, Oct 2024; primary / secondary split not stated), Shopmonkey ('$110m' invested, last round Jul 2021), NestAI
+  (EUR 100M from Tesi and Nokia, Nov 2025; defence AI), mylight150 (EUR 100M raised in 2023, own page; equity share not stated),
+  Positive Development ('total funding to over $100 million', Aug 2025), Harness ('$570M raised', own about page; no news page found),
+  Infinigence AI (CNY 4.3bn cumulative after a CNY 2.3bn Series C, press report of 12 Oct 2026; own site 503), Axonic Insurance
+  (USD 210M preferred equity from LuminArx and Deutsche Bank, Oct 2025), NAVER Z / ZEPETO (KRW 200bn, Dec 2021: old), Jump ('$105M in
+  total funding', own about page), Symphony (USD 100M Series B 2015 and USD 165M Series E 2019, own timeline), Everest Infrastructure
+  Partners (USD 500M new equity commitments from TPG Peppertree, Feb 2026), Baseten (USD 3bn Series G at a USD 30bn valuation, own post
+  of 3 Dec 2026), Embroker ('Over $150 million'; nothing on its site since Nov 2024), Forto (USD 240M Apr 2021 at a USD 1.2bn
+  valuation, USD 250M Mar 2022: own press headlines).
+Route A, other metrics: CDN77 (revenue USD 218M in 2025, own about page; legal entity DataCamp Limited, London), Kuvare ('nearly $50
+  billion in assets', own statement of Feb 2026, entered under aum), Asana Partners (AUM USD 9bn+ at 1 Dec 2026; the lead was its
+  fund vehicle 'Asana Partners Strategic Partners'), Ki (gross managed premium USD 1.11bn and profit after tax USD 110.4M for 2025;
+  standalone within the Fairfax Group since 1 Jan 2025; premium entered under revenue), Sound Physicians (USD 2.2bn buyout by Summit
+  Partners and OptumHealth, Healthcare Dive, June 2018: old, and a price paid, not equity raised), Ximalaya (USD 2.4bn acquisition by
+  Tencent Music Entertainment completed 18 May 2026: now a wholly owned subsidiary of a current F1 partner; kept and marked).
+Route A by adding page-stated rounds (brief_b04 rule 3; see ROUND LINES below): iOmx Therapeutics, Mecka AI, AttoTude.
+Route B: ServiceTrade (USD 85M led by JMI Equity, Dec 2021; support is thin: customers 800 to 1,300+, a 'fastest growing' listing,
+  three acquisitions), Grasshopper Bank (sale to Enova International for about USD 369M announced Dec 2025; 2025 total assets
+  USD 1.59bn, revenue USD 60.64M, net income USD 37.10M; whether the sale has closed was not read).
+Route C: TEN / Transportation Equipment Network (86,000+ trailers, 49 locations, 1,000 employees; only debt on its pages: USD 700M
+  notes), Achieve ('$14 Billion+' loans, '2 Million+' members), Employ (lead was Jobvite, now a brand of Employ Inc.: 600+ staff,
+  26,000+ customer companies), C2FO (5.5M+ in-network businesses, 14 languages, 50 currencies; headquarters Kansas City), Nabla (130+
+  health organizations, 85,000+ clinicians; one page-stated round, USD 70M Series C, June 2025), PowerField (300+ MWp operating, about
+  1 GWp developed, 1,700 charging points), Vertice (400+ staff, offices in six countries, 1,000+ customers).
+
+WATCH (30)
+Crunchbase or investor-sweep funding figure that no page states (figure kept as unverified): Quali, Impartner (Kennet Partners
+  majority owner since 2015), Chronext (about 65 staff), Leadspace, Willow (its press list includes the combination with Elvie, which is
+  on the master), Firstup (customers Boeing and Iron Mountain, both F1 partners), Cambium (composites maker serving motorsport; six
+  sites in three countries; bought SHD Composites Dec 2025), Kyash, Orbem, Smart Fabric, Sphero, LucidLink, Rylo, TrueML (TrueAccord,
+  Sentry Credit: debt collection), ComplyAdvantage, Green Energy Origin / GEO (Sofina 23.37%; plants in three countries), Skan AI,
+  Kelso Industries (36 operating companies; one USD 50M investment of unstated type).
+One small page-stated round only: Neo Medical (USD 20.6M, Feb 2022), Pi-Cardia (USD 27M, Apr 2020; Medtronic strategic investment
+  Sept 2026, no amount), Modern Animal (USD 46M Series D, Sept 2025; site banner 'We've joined Chewy').
+Subsidiaries with their own brand, no own figure: MANTL (Alkami Technology, Nasdaq: ALKT per its investor page), Click / ClickDimensions
+  (Volaris Group).
+Clay bracket only, below every threshold: Banksalad, Landis, OurCrowd, Elligo Health Research.
+No figure in the lead: BioSerenity (French Tech 120 selection only).
+No page: OASIS Holding Company, Anrok (see below).
+
+LEFT OUT (DUPS 15)
+On the master or already delivered (4): Wisk (Wisk Aero), Re:Build (Re:Build Manufacturing), Abril (Grupo Abril, delivered b03),
+  Dyna (dyna.co is Dyna Robotics Inc., on the master).
+Not a separate company (8): Aerospike Israel (office entity of Aerospike, on the master), Veev ('Veev by Lennar'), Spark Therapeutics
+  ('fully integrated into the Roche Group'), Searchmetrics (site redirects to conductor.com; Conductor is its own lead), Evernote
+  (about page redirects to bendingspoons.com; Bending Spoons is on the discovery register), Medsynergies (acquired by Optum in 2014,
+  per FTV Capital), Foxconn Hon Hai Technology India Mega Development (Indian unit of Hon Hai), Bunge Chevron Ag Renewables (joint
+  venture plants of Bunge and Chevron).
+Vehicles (2): Runpeng Semiconductor (project company for China Resources Microelectronics' Shenzhen 12-inch line), Redwood Trust
+  CPP - JV (funding vehicle; only site is Redwood Trust's).
+Closed (1): Thrasio (own site: 'is no longer operating').
+
+NOT RESEARCHED: none.
+
+NO PAGE
+OASIS Holding Company: www.oasiskwt.com redirects to a domain-for-sale page; nothing about the company was read (WATCH, lead figure
+  unverified, all fit ratings zero for lack of information).
+Anrok: anrok.com answered 403; Index Ventures' company page gives only the founders and a post title (WATCH, lead figure unverified).
+Infinigence AI: infinigence-ai.com answered 503 twice; the record rests on one press article (ifeng / IT之家, 12 Oct 2026).
+
+ACCESS
+Refused, left alone (no second route to the same site): anrok.com (403), bunge.com (403), businesswire.com (403).
+Unavailable: infinigence-ai.com (503, two tries), medsynergies.com (503), donews.com (503). tenleasing.com/about/ gave no data for 30
+  seconds once (a time-out, not a refusal); the site's other pages opened normally.
+Not found (404) and dropped: quali.com/company, kuvare.com/about, forto.com/en/press, impartner.com/resources/press-releases,
+  three harness.io news addresses, shopmonkey.io/about, onewillow.com/pages/about-us, grasshopper.bank/about, firstup.io/about,
+  nabla.com/about and /blog/series-c, modernanimal.com/about, en.wikipedia.org/wiki/Zepeto, alkami.com/mantl,
+  ftvcapital.com/company/medsynergies, lucidlink.com/contact, baseten.co/privacy, jump.ai/privacy.
+Wrong address opened once and discarded: pi-cardia.com is a parked domain unrelated to Pi-Cardia (its site is pi-cardia.net).
+No crunchbase.com page was fetched. No search-engine results page was fetched. curl was not used. Wikipedia: one Korean page read.
+
+ROUND LINES (for the coordinator, who adds the sums before the build)
+iOmx Therapeutics: EUR 40M Series A (Sept 2016) + EUR 65M (Oct 2021) = EUR 105M, about USD 115.5M (both on Sofinnova's page).
+Mecka AI: USD 25M Series A + USD 35M follow-on (Fortune, 1 June 2026: USD 60M raised to that date) + USD 60M Series B (own post,
+  7 Oct 2026) = USD 120M.
+AttoTude: USD 91M is a page-stated total after the Series B (16 Sept 2026: seed 11, Series A 29-30, Series B 50); the USD 52M Series C
+  (29 Oct 2026) comes on top = USD 143M. Do not add the earlier rounds again.
+Forto: USD 20M (Dec 2017) + over USD 50M (Nov 2020) + USD 240M (Apr 2021) + USD 250M (Mar 2022) = USD 560M or more; the EUR 20M from
+  the European Investment Bank (June 2020) is recorded as debt and is not in the sum.
+Symphony: only two rounds are on its timeline (USD 100M 2015, USD 165M 2019 = USD 265M); other rounds exist but are not on the page,
+  so the sum understates.
+Records with one line that is already a page-stated total: Augment, HouseCanary, Shopmonkey, Positive Development, Harness, Jump,
+  Embroker, Infinigence AI.
+
+WHERE THE LEAD AND THE PAGES DIFFER
+Sound Physicians: the Crunchbase 'funding' of USD 2,150M is the 2018 sale price. TEN: Crunchbase USD 600M; its pages show only USD 700M
+of second lien notes (debt). CDN77: Crunchbase USD 570M of funding, no page mentions any funding; revenue USD 218M. Kelso Industries:
+Crunchbase USD 560M; one USD 50M investment on its media page. Baseten: Crunchbase USD 2,090M predates the USD 3bn Series G. Asana
+Partners Strategic Partners: a fund vehicle, USD 500M is the fund's size. Achieve: the Clay bracket '500K-1M' is plainly wrong.
+Mecka AI: the lead's sector (Retail & E-commerce) is wrong: robotics training data. Crunchbase leads filed under 'Diversified &
+Other' were given their real sector.
+
+FOR THE COORDINATOR / USER TO DECIDE
+- Ximalaya: wholly owned by Tencent Music Entertainment (current F1 partner) since May 2026; kept and marked.
+- HouseCanary: qualifies on 2020 funding but is in reorganization proceedings.
+- Grasshopper Bank: becomes a subsidiary of Enova International (check.py: listed) if the announced sale has closed.
+- Employ (for Jobvite) and Asana Partners (for its fund vehicle) are recorded under the operating company's name; input_name keeps the lead.
+- Subsidiaries kept with the parent marked: Ki (Fairfax; Brit was delivered in batch 1), NAVER Z (Naver, via Snow), Axonic Insurance
+  (Axonic Capital, a separate lead on the register), Modern Animal (Chewy), MANTL (Alkami), Click (Volaris).
+- Defence suppliers: NestAI, Cambium. Debt collection: TrueML. Debt relief: Achieve.
+- Headquarters country left empty where no page states it: Jump, Baseten (MAIN); Firstup, Anrok, OASIS, Sphero, LucidLink, MANTL, Rylo (WATCH).
+- Parent listing taken from earlier batch 3 records, not from a page read today: Fairfax Financial Holdings (Ki), Constellation
+  Software behind Volaris (Click).
+
+Scratch: v2/batches/b03/scratch_h523/ (args.txt, w.py, fix1.py to fix4.py). No web page was saved to disk except one image that the
+page reader stored by itself in the session's tool-results folder when complyadvantage.com/about/ answered with a PNG (not used).
