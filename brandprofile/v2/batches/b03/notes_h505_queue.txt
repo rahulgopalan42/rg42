@@ -1,0 +1,85 @@
+NOTES h505_queue (queue mode). INPUT in_h505.jsonl: 80 lines. Two runs: 30 Nov 2026 (cut off by the usage limit after 24 lines, no notes
+written) and 7 Dec 2026 (the other 56). Every input line now has one line in MAIN, WATCH or DUPS. Lines of 30 Nov were kept unchanged.
+
+TOTALS (both runs): MAIN 16, WATCH 44, DUPS 20.
+  30 Nov run: MAIN 4 (Taxwell, 8am, Banafrut, Elektroprenos BiH), WATCH 9, DUPS 11.
+  7 Dec run:  MAIN 12, WATCH 35, DUPS 9.
+
+MAIN, 7 Dec (route):
+  STNet (A revenue: JPY 48,849M, year to Mar 2026, own statutory public notice; 100% Shikoku Electric Power, listed)
+  Community Network Center / CNCI Group (A revenue: JPY 62,724.9M consolidated, Mar 2026). The lead was Starcat, one of the group's ten
+    cable operators (235 staff, no revenue published). Recorded under the group, Starcat as alias, because the page-stated figures are
+    the group's. If the build wants Starcat as its own row it has no route by itself.
+  Obwaldner Kantonalbank (A state backing: statutory guarantee, canton holds 79%; same treatment as Nidwaldner KB in h501)
+  CFR SA (A state backing; no revenue, subsidy amount or headcount read: confidence low)
+  Simple Online Healthcare (B revenue GBP 66M to Feb 2025, tripled in a year). The lead name was "miva" (Deloitte Fast 500 label);
+    the miva name was not confirmed on any page.
+  Norlandia Hotel Group (B revenue NOK 1,163M, year not stated, with parent Hospitality Invest as backing: confidence low)
+  Dhollandia (C: 75,000+ units a year, plants in 6 countries, subsidiaries in 30+; the EUR 74.1M is the lead's Belgian-entity figure, not re-read)
+  Tarrytown Expocare Pharmacy (C: about 30,000 individuals in 31 states; Carlyle bought it in Nov 2025, terms undisclosed)
+  Comess Group (C: 350+ establishments, 40 in 9 countries). The lead was its brand Lizarrán (sold by Nazca to Comess in 2007).
+  Guylian (C: sold in 100+ countries, 75 t a day; owned by Lotte since 2008, listed parent)
+  Nexa BPO (C: 7,500+ staff, 16+ sites). The lead was its legal name Ventas y Servicios S.A.
+  Paket Taxi (C on the company's own statements: 7,000 couriers, 5,000 customers, about 7M deliveries a month; Clay bracket unverified: confidence low)
+
+WATCH, 7 Dec (35): IndiFit Personal Training, Factor Nova Oy, EPIX Sports, Bellish, Koala Tech, Riverside Partners, Amplifier Therapeutics,
+  Inestasy, Newport Hospitality Group, Ghana Railway Corporation, Ghana Post, Calera XXVIII, Bet Solar, Marshall-Tufflex, Ningxia Ningchuang
+  High-Precision Aluminium, Ningxia Ningyuan New Material Technology, Henning Harders, Micromedia Technology, Daily Beer, Avataar, Grupo SOHIN,
+  Sky Gourmet, CBA Slovakia, Scarlett Supermarket, Baikui Laohao Restaurant (Beijing), Canadian Hospital Specialties, Famparc Empresa
+  Constructora, PCMI Services, Pedrote Marketing, Beta Conkret, Masca Holding, Kyvalley Dairy Group, The RLJ Companies, Oest Gruppe (lead:
+  OEST Energies), Wilderness Reserve.
+  Worth a second look (a figure is close but not page-stated or lacks support):
+  - Henning Harders (AUD 157.0M) and Kyvalley Dairy Group (AUD 157.6M): ATO total income in the Route B band, but no supporting
+    strength found on a page, and data.gov.au refused (403), so the ATO figure is the lead's and profit could not be read.
+  - Ningxia Ningyuan New Material Technology: rank 49 of the Ningxia private top 100 implies revenue of RMB 1bn to 5bn; implied, not stated.
+  - Masca Holding: rank 39 of Essex Ltd 2026 implies turnover of GBP 58.5M or more; the trading business behind the holding is unknown.
+  - Avataar: USD 55M+ raised (own site), below the USD 75M floor.
+  - Canadian Hospital Specialties: Flexpoint Ford-backed since 2021, no figure anywhere.
+
+DUPS, 7 Dec (9):
+  on the master: Beijing Qingwei Intelligent Technology (= Tsing Micro, IN MASTER as TsingMicro)
+  merged away: Antenna Software (Pegasystems, 2013), Amphora Medical (Hologic), Convergin (status "Acquired" on Pitango's page),
+    Castleton Technology (MRI Software, already delivered)
+  not a separate company: Affableai (now a Bazaarvoice product), Parsec, LLC (inside Universal Logistics Holdings, listed)
+  closed: Gestiones Globales de Outsourcing S.A. (dissolved Jan 2026), Gestion Total de Outsourcing de Recursos Humanos S.A. (ceased 2022)
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 says):
+  Calera XXVIII (no page at all; one search found nothing), Micromedia Technology (one line on the Qiming page; cutt.com 503),
+  Sky Gourmet (past investment on the Navis page; skygourmet.com 503 three times), CBA Slovakia (cba.sk 403, Unquote 429),
+  PCMI Services (pcmiservices.com 503 three times; only a testimonial on willsub.com),
+  Baikui Laohao Restaurant (the time-honoured brand list only).
+NOT RESEARCHED: none.
+
+ACCESS. Pages were read with WebFetch only; no curl, no script fetched a page, no search-engine page was fetched.
+  Refused, and left: trendstop.levif.be (403), cba.sk (403), simpleonlinepharmacy.co.uk (403), data.gov.au (403), businesswire.com (403),
+    scotsman.com (403), unquote.com (429).
+  HTTP 503 on every try (retried with WebFetch later, then left; not read any other way): riversidepartners.com, henningharders.com.au,
+    henningharders.com, expocare.com, skygourmet.com, norlandiahotelgroup.no, pcmiservices.com, cutt.com, www.betsolar.es (betsolar.es opened).
+  Did not resolve (guessed addresses, probably wrong): www.scarlett.com.sg, www.famparc.com, www.miva.co.uk.
+  Opened but empty (script-built pages): lizarran.es, ghanapost.com.gh, wildernessreserve.com, the Houlihan Lokey transaction page, STNet's news page.
+  Three PDFs came back from WebFetch as binary, and the tool itself stored them in the session's tool-results folder (outside the
+    repository): STNet's statutory public notice (kessan2025.pdf) and Grant Thornton's Essex Ltd 2026 and Sussex Limited 2025 reports.
+    I read those stored copies with pdftotext. Nothing had refused them. The STNet revenue (JPY 48,849M) and its 100% parent come from
+    that PDF. If reading a stored copy this way is not wanted, STNet falls back to Route C (745 employees) and the two ranking notes drop.
+  Wikipedia answered normally today (en, de); two guessed article addresses returned 404.
+  The 30 Nov run left no notes, so the sites it met as refused are not known to me.
+
+WEBSEARCH: 6 of 6 used (Calera XXVIII; Tarrytown Expocare; Henning Harders; Canadian Hospital Specialties; Simple Online Healthcare / miva;
+  PCMI). No figure was taken from a search summary: where a summary gave one (Simple Online Healthcare "about GBP 155M", Sydney for Henning
+  Harders, sole shareholders) the record says so under outstanding or exception_note.
+
+LEAD FIGURES NOT RE-READ (kept as the lead's fin entry, with the reason in exception_note): Dhollandia EUR 74.1M (Trends Top, 403),
+  Nexa BPO COP 353.3bn (Supersociedades table), Henning Harders and Kyvalley (ATO, data.gov.au 403), Clay brackets for Paket Taxi, PCMI
+  Services and Pedrote Marketing (database rows: estimated, unverified).
+
+MAIN records without a news page read (signals_checked "no"): STNet (news page empty), Paket Taxi (site has none), Norlandia Hotel Group
+  (site 503), Dhollandia and Comess Group (guessed news addresses returned 404).
+
+OPEN POINTS FOR THE BUILD
+  - Obwaldner Kantonalbank: 21% is not held by the canton; whether participation certificates trade over the counter was not stated on
+    the pages read (same open question as K-OTC).
+  - Tarrytown Expocare's owner Carlyle and CNCI's shareholder Toyota are on the F1 roster themselves; noted in category_conflict.
+  - Scarlett Supermarket: food-labelling breaches recorded under compliance.
+  - Marshall-Tufflex: its site still lists a Russia page; not checked whether it trades there.
+
+Scratch: scratch_h505/ holds helper scripts only (rec.py, rec2.py, w.py, fix.py, fix2.py, fix3.py); no web page was saved there.
