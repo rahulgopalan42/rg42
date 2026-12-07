@@ -1,0 +1,150 @@
+h526_queue notes (7 Dec 2026). INPUT v2/batches/b03/in_h526.jsonl, 80 lines, all worked through today.
+
+Result: MAIN 33, WATCH 34, DUPS 13 = 80 input lines, none twice; every line of the three files parses as JSON.
+Each record carries "input_name" = the lead's name (several are written under another name, below).
+Routes in MAIN: A 22, B 1 (Aster DM Healthcare GCC), C 10. The scorer (score.route) gives the same route for all 33 MAIN records
+and "none" for all 34 WATCH records (compared after writing).
+WebSearch: 6 of 6 used (Orange / Morrison JV, JSW JFE Kalinga, Yunnan National Titanium, Duly, FloQast, Evolution Data Centres).
+Every figure taken from a search was then read on a page, except where the record says "search summary, not read on a page":
+those figures are NOT in `fin` as reported figures (Evolution's USD 325M is kind "estimated", source "search snippet of ...").
+
+FUNDING SUMS (coordinator's correction received during the run: rule 3 of brief_b04.md stands, sums of listed rounds are allowed).
+All records were already written when it arrived, so, as instructed, they are left as they are:
+- PubNub (WATCH): five separate equity_funding lines as Wikipedia lists them (Series A USD 4.5M Mar 2012, B 11M Sep 2013, C 20M
+  Jul 2015, venture 6M Sep 2016, D 23M Apr 2019). Their sum is USD 64.5M; it is NOT entered. The coordinator adds it before the build.
+  It stays below the Route B band either way; a later round with The Raine Group exists (named on the company page) but no page gives its size.
+- Calendly: one line, the January 2021 investment of USD 350M; the USD 0.55M seed of 2013 is named in the text, not added.
+- JSW JFE Kalinga Steel: tranche 1 (INR 7,875 crore) and the article's own stated total (INR 15,750 crore) are two lines; the
+  total already contains the tranche: do not add them.
+- Stated totals used as the page gives them: Igloo (USD 100M), Gorgias (USD 100M), Gradium (USD 100M), Chariot Re (over USD 2bn).
+
+THE LEAD'S OWN FIGURE (Crunchbase total or Clay bracket) is kept on every MAIN and WATCH record as a `fin` line of kind
+"estimated" whose source is not a web address ("Crunchbase cross-check (database row ...)") or is the Clay LinkedIn address, so
+that score.unverified_figure treats it as a lead and it counts for nothing. Checked: no such line counts in the scorer.
+(A Crunchbase line with an http source WOULD count as an estimate: score.WEAK_WORD does not know the word Crunchbase. Worth a
+look by the build owner for other researchers' files.) Not added on Calendly, Parkway and nexfibre (written before the helper
+did this); nexfibre's Crunchbase USD 1,700M is therefore only mentioned here: it is not confirmed (the page says GBP 4.5bn of
+equity AND debt, recorded as debt_funding and not counted).
+
+check.py: run on every name with and without website, on names without legal suffix, English / Chinese forms, trading, former
+and parent names (four calls; outputs not kept).
+- IN MASTER -> DUPS: D1 Stores (= Tiendas D1), Qingwei Intelligent Technology (= TsingMicro, site tsingmicro.com), Beijing Weilan
+  New Energy Technology (= WeLion New Energy; match by name, its site returned an empty page), BDO Brazil (member firm of BDO).
+- ALREADY DELIVERED -> DUPS: Diffusely (= Meero, b03; same Crunchbase address), Dekra France (national organisation of DEKRA, b01).
+- LISTED -> DUPS: Elroy Air (Nasdaq: ELRY from 3 Dec 2026, its own news page), CD PROJEKT RED (studio of listed CD Projekt), SJ Semi
+  (check.py: SJ Semiconductor Corporation; sjsemi.com has an investor-relations section, no stock code on the page read: CONFIRM).
+- NAME COLLISIONS, different companies, kept: "Odyssey" answers ALREADY DELIVERED because of Odyssey Group (OdysseyRe); the lead
+  is the AI lab at odyssey.ml / odyssey.systems, written as "Odyssey ML". "CBC" answers ALREADY DELIVERED (CBC Co); the lead is
+  the Brazilian ammunition group, written as "CBC Global Ammunition". Igloo (insurtech) vs Igloo Products; Ryan, LLC vs Ryan
+  Companies; Crowell & Moring vs Crowe; Claranet vs Clara; Found vs Founder Group / Foundever; Field vs Fieldfisher etc.; Incor
+  vs Incora. THE BUILD OWNER SHOULD SEE Odyssey ML and CBC Global Ammunition (the name key may merge them with the delivered rows).
+- Parents that are on the master or delivered; the company is kept and marked in category_conflict: Brasil Terminal Portuário
+  (TIL on the master, APM Terminals b02), Crisis24 (GardaWorld b01; WATCH), SOTIO Biotech (PPF Group on the master; WATCH), CAOA
+  Chery (Grupo CAOA on the master; WATCH, no page), CAMCO (RATP Dev b03; WATCH, no page), JSW JFE Kalinga Steel (JFE Steel b03),
+  Big Brand Tire & Service (it BOUGHT Belle Tire in July 2026, and Belle Tire was delivered in b02 as its own row: one group now).
+- Danzas AEI Emirates (WATCH, no page): by the lead's own description a joint venture of Al Tayer Group (master) and DHL Global
+  Forwarding; DHL is a Formula 1 global partner. If that ownership is right it should come off as part of an F1 partner.
+
+Written under another name than the lead's:
+  Aster Hospitals UAE -> Aster DM Healthcare (GCC) (the hospitals are part of the GCC group; the India-listed company is separate);
+  JingXi ZhiXing -> BWI Group (bwigroup.cn uses 京西智行); Odyssey -> Odyssey ML; CBC - Companhia Brasileira de Cartuchos -> CBC Global
+  Ammunition; Ryan -> Ryan, LLC; DuPage Medical Group -> Duly Health and Care; DER SPIEGEL -> SPIEGEL-Gruppe; JSW JFE Kalinga ->
+  JSW JFE Kalinga Steel; Chariot Reinsurance -> Chariot Re; igloo -> Igloo; Nexfibre -> nexfibre; CAME Spa -> CAME; Aicox -> Aicox
+  Soluciones; Sotio -> SOTIO Biotech; Danzas -> Danzas AEI Emirates; Duckbill -> Duckbill (鸭嘴兽); CAMCO ... -> CAMCO (Capital Metro
+  Company); Clarify Health Solutions -> Clarify Health; Rezera keeps its new name (nodthera.com redirects to rezera.com).
+LEADS THAT JOIN TWO COMPANIES: Duckbill (General Catalyst's Duckbill is probably a US company; the Crunchbase row and website
+  are the Chinese haulage platform); Braintrust (the lead's site usebraintrust.com is a talent network; the Greylock company with
+  the description 'Ship quality AI at scale' is braintrust.dev, which is what was researched); SJ Semi (the lead's site
+  e-sjsemi.com is a Korean used-equipment dealer; the Crunchbase figure is 盛合晶微's).
+  Lead sectors corrected: Philo (media, not medical devices), Argyle and Snapsheet (not pharma), Found (healthcare).
+
+LEFT OUT (DUPS, 13): listed 3 (Elroy Air, CD PROJEKT RED, SJ Semi); master or delivered 6 (BDO Brazil, D1 Stores, Qingwei,
+  Beijing Weilan, Diffusely, Dekra France); not a separate company 2 (Parsable: parsable.com redirects to a CAI Software product
+  page; DDB Mudra Group: Omnicom agency arm by the lead's own description, nothing read on a page); closed or merged away 1 (Fab:
+  fab.com is now Epic Games' asset marketplace); not a company yet 1 (Orange and Morrison - JV: a planned French data-centre
+  venture reported in July 2026, no name or brand; look again when it has one).
+
+FIGURES CONFIRMED ON A PAGE (MAIN)
+- Equity funding: Parkway Bank (nearly USD 350M private placement of common stock, 1 Oct 2026, company release PDF), Chariot Re
+  (total funding over USD 2bn, Sep 2026, own news page), Odyssey ML (USD 310M Series B at USD 1.45bn, own post), Navigator Medicines
+  (USD 100M Series A, Aug 2024), Igloo, Gorgias, Gradium (each USD 100M stated total: exactly at the threshold), ELIIY Power
+  (paid-in capital JPY 50,150.40M at 30 Nov 2023, own outline page), JSW JFE Kalinga Steel (JFE's INR 15,750 crore, two Indian
+  news sites), FloQast (USD 100M Series E at USD 1.6bn, USD 100M ARR, own release of Apr 2024), Calendly (USD 350M at USD 3bn,
+  Jan 2021, Wikipedia), CleanPeak Energy (KKR funds' A$500M commitment, own news list).
+- Revenue: Claranet (EUR 600M, own page, year not given), CAME (EUR 151M 2023, Italian Wikipedia), Crowell & Moring (USD 517.6M
+  2021, Wikipedia), Ryan, LLC (about USD 715M 2021, Wikipedia), SPIEGEL-Gruppe (EUR 246M 2023, German Wikipedia), Big Brand Tire &
+  Service (over USD 1.5bn for the platform after buying Belle Tire, own page).
+- AUM: DRA Advisors (USD 13.6bn at 30 Sep 2026, own page). Transactions: Duly (USD 1.45bn with Ares, Aug 2017, own release),
+  Aster DM Healthcare GCC (USD 907.6M received for 65%, 2024, Wikipedia).
+- Backing: nexfibre (GBP 4.5bn of equity and debt from its three shareholders), Brasil Terminal Portuário (initial USD 800M).
+CAVEATS THE BUILD OWNER SHOULD READ
+- Parkway Bank: most of the USD 350M paid for a tender offer buying out existing holders; the capital that stayed is not stated.
+- CleanPeak: the page read (headline and summary on the news list; the article itself was not opened) says KKR funds "will
+  commit" A$500M; it does not say equity. Entered as equity_funding with that warning; qualifying_metric is parent_backing.
+- Chariot Re: "total funding since launch", instruments not split.
+- ELIIY Power: paid-in capital is cumulative since 2006; the company has 356 employees.
+- Older than three financial years: Calendly (2021), Crowell & Moring (2021), Ryan (2021 revenue, 2018 valuation), Duly (2017).
+- CAME: EUR 151M seems to be the parent company (425 employees on the same page); the group's EUR 341M for 2024 is only in the
+  LinkedIn text carried by the Clay row and is not entered.
+- Aster: the INR 4,138 crore revenue on Wikipedia belongs to the India-listed company and is left out.
+- Navigator Medicines and Odyssey ML: country written as "United States (not confirmed on a page)". Gorgias is written as France
+  because its page says only "founded in Paris"; a US head office is possible.
+- CBC Global Ammunition qualifies on indicators but is an arms and ammunition maker (category marked 0, compliance note).
+- Route C records resting only on the company's own pages: Ativa Logística, Cinpal, DataFlow Group, DB Diagnósticos, Brivo,
+  Courier Express, BMA Advogados, Thousand Oaks (the "unicorn" title has no stated valuation). LinkedIn headcounts from the Clay
+  rows were taken OUT of alt_indicators and written in `outstanding` as lead data not counted.
+- Fixed rates used; RMB at 0.14, INR at 0.012, JPY at 0.0067, AUD at 0.66, EUR at 1.10, GBP at 1.30.
+
+WATCH (34): no route shown on a page. Worth a second look because the company is evidently larger than the evidence read:
+  BWI Group (plants in five countries; its Chinese site brands the group 立讯智行 and links to luxshare-ict.com, so Luxshare, a
+  listed company, may now own it: NOT confirmed), Control Risks (41 offices; revenue not found), Evolution Data Centres (Warburg
+  Pincus and ADQ's Zero Two co-control it; no amount on a page, USD 325M only in a search summary; first written to MAIN on
+  backing, moved here because the amount is unconfirmed and the scorer gives no route), Philo (over a million subscribers),
+  Fourthline (merged with Veridas on 3 Nov 2026; combined 2026 revenue projected above EUR 50M, both EBITDA-positive),
+  Yunnan National Titanium Metal (subsidiary of listed LB Group; RMB 2.272bn from 11 investors in May 2023 read on a page, but a
+  search summary of a 30 Dec 2024 announcement says the parent was buying those shares back: not entered as equity),
+  Fabric8Labs (USD 50M round Nov 2025; its press page carries the headline "to be Acquired by TDK Corporation", undated),
+  Rezera (ex NodThera; its news page lists IPO filing headlines of 27 Oct 2026: CHECK whether it has listed since),
+  ARTEB (its site footer links to a "Recuperação Judicial" notice: distress).
+  Doubtful Crunchbase totals: Aicox (USD 336M for a Madrid integrator), Incor Infrastructure (USD 1,650M; its own site shows
+  INR 522,154,400 invested), Big Brand Tire (USD 1,625M, probably debt), Duly (USD 1,700M is a transaction, not funding).
+
+NO PAGE (WATCH with the lead marked unverified, `sources` empty or the one page that answered):
+  Fintiv (fintivtech.com 503; fintiv.com does not resolve), CAMCO (camco.com.sa 503 twice), CAOA Chery (site 403; no Wikipedia
+  article under that title in pt or en), CenterPoint Broadband Technologies (www.cptbt.com does not resolve), Danzas AEI Emirates
+  (www.danzas.ae does not resolve), Duckbill (yazuishou.com returned only its title, m.yazuishou.com a notice).
+  Hosts that would have to be allowed in the session's network settings before they can be read: www.cptbt.com, www.danzas.ae, fintiv.com.
+
+SITES THAT REFUSED OR FAILED (left alone; no other tool or agent string used on any of them; curl was not used at all)
+  403: caoachery.com.br, crowell.com (Crowell & Moring is written from Wikipedia only).
+  bot or cookie check: orange.com (press release).  session could not fetch: gruppe.spiegel.de (SPIEGEL is from German Wikipedia).
+  503: fintivtech.com, camco.com.sa (twice), paper.cnstock.com.
+  empty or script-only page: yazuishou.com, m.yazuishou.com, solidstatelion.com, ddbmudragroup.com.
+  404 on guessed addresses (company still researched from another page): Wikipedia titles Arteb (pt), CAOA Chery (pt, en), Duly
+  Health and Care, DuPage Medical Group, DDB Mudra, Ryan,_LLC (found under Ryan_LLC); fourthline.com/about, parkwaybank.com/about,
+  arteb.com.br/quem-somos, ativalog.com.br/noticias, pubnub.com/company/press, bwigroup.com/about /locations /customers,
+  brivo.com/about and /about-us, claranet.com/news, dulyhealthandcare.com/about, cbc.com.br/institucional, fabric8labs.com/news,
+  bigbrandtire.com/about, reibus.com/about, snapsheetclaims.com/about, floqast.com/company/about-us, ushur.ai/company,
+  eliiypower.co.jp/english/company/outline.html.
+  The Parkway Bank release is a PDF: the page reader could not read its text and kept its own copy outside the project
+  (tool-results folder of the session); I read that copy. Nothing was saved in the project by me.
+  No crunchbase.com page was fetched.
+
+NEWS PAGE (brief_b03 point 10): signals_checked = "yes" on 20 of 33 MAIN and 19 of 34 WATCH records. "no" in MAIN for Ativa
+  Logística, Claranet, Brivo, CAME, DRA Advisors, Cinpal, Gorgias, Crowell & Moring, Ryan, DataFlow Group, SPIEGEL-Gruppe, FloQast
+  and Duly (news page missing, undated, refused, or not reached).
+  Sponsorships found on a page: Ryan, LLC ("Official Tax Partner" of the Dallas Cowboys and of Conference USA, Wikipedia, undated:
+  the strongest sports signal in this file); CAME (owns the Came Dosson futsal club; its site has a "supporting sports excellence"
+  section, names not read); CBC (own shooting team); Aicox (bronze sponsor of a naval centenary, not sport). FloQast names the
+  Los Angeles Lakers as a customer; BTP shows Honda and Volkswagen testimonials; Big Brand Tire sells Pirelli.
+  Signals worth a look: Big Brand Tire bought Belle Tire (Jul 2026); Parkway Bank's new owners and management (Oct 2026); Chariot
+  Re's USD 700M raise (Sep 2026); Odyssey ML's Series B (Jun 2026); Gradium's NVIDIA round (Jul 2026); CleanPeak's KKR commitment
+  and acquisitions; nexfibre's GBP 2bn purchase of Substantial Group, under CMA review; Aster's Saudi expansion plan.
+
+NOT DONE: a marketing head is identified by title on two records only (Calendly: President of Go-to-Market; BWI Group: Group SVP
+  Sales, Marketing and Program Management); profitability on two (CAME, Fourthline); ownership is "requires verification" on nine
+  MAIN records (Ativa Logística, Claranet, Thousand Oaks, Brivo, CBC, DRA Advisors, Cinpal, DB Diagnósticos, Big Brand Tire);
+  no second source was sought for the Wikipedia figures; funding to date was not found for FloQast, PubNub, Braintrust, Clarify
+  Health, Ushur, Snapsheet, Argyle, Found, H2Pro, Aqemia, Sidera Bio, Field, Fu-Gen, Reibus (WATCH or, for FloQast, one round only).
+Scratch: v2/batches/b03/scratch_h526/ (add.py, lib.py, batch_a.py to batch_h.py: helpers that appended the records; several
+  records were corrected in place afterwards, so the batch scripts are not the final text; no web pages saved).

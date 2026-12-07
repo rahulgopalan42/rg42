@@ -1,0 +1,113 @@
+h529_queue (queue researcher), run 7 Dec 2026. INPUT in_h529.jsonl: 80 lines, all processed (MAIN 36, WATCH 29, DUPS 15).
+check.py was run on every name with and without its website, and on short, English, former and parent names
+(scratch_h529/check1.txt, check2.txt). WebSearch: 6 of 6 used (Enverus deal, McKesson Medical-Surgical separation, SEDEMAC
+listing, Eaze, Saudi German Health UAE, Qingdian Photovoltaic). No crunchbase.com page was requested.
+
+FOR THE COORDINATOR: ROUND SUMS (correction received mid-run: rule 3 of brief_b04.md stands; records already written are left)
+All 80 records were already written when the correction arrived, so nothing was added up by me. Records with separate round lines:
+- Greywolf Therapeutics (WATCH): USD 49M Series B + USD 50M Series B expansion, both press-release titles on its news page, both
+  UNDATED on the page. My sum of the two listed rounds would be USD 99M (Route B band, needs support). Caution: a media headline
+  on the same page gives 'EUR 46M Series B' (May 2024 by its link), which is probably the USD 49M round in euros, not a third round.
+  This is the one record where the sum would change the outcome.
+- Positron (MAIN A): USD 50M+ Series A (Jun/Jul 2025), USD 230M Series B (Feb 2026), USD 875M Series C (10 Sep 2026): sum
+  USD 1,155M; qualifies on the Series C alone and on the USD 5bn valuation.
+- EnergyX (MAIN A): the site states '$175M+ Funding' in total; GM-led USD 50M (Apr 2023) and a USD 75M retail round (Oct 2024)
+  are inside it and must not be added on top. Eni's USD 225M (Jul 2026) is a project-level stake, entered as transaction_value.
+- VITURE (MAIN A): USD 100M (two Series B rounds, 2 Sep 2025) + USD 100M (26 Feb 2026); the page itself states 'over $200 million'
+  within six months. Earlier rounds not found.
+- Reserv, Lightfield, Ansa, ElevateBio: one page-stated round each (USD 125M, 47M, 71.5M, 525M); nothing to add.
+
+RESEARCHED
+MAIN (36)
+Route A (15): VITURE (over USD 200M raised in six months, own blog); Accelerate Infrastructure Opportunities (lead name
+'Accelerate'; USD 1.25bn equity commitments, CBRE IM-backed: CBRE IM is IN MASTER); Reserv (USD 125M Series C led by KKR, own
+site; date inferred from the linked post id, about May 2026); EnergyX ('$175M+ Funding', own site; GM and Eni are investors,
+both F1 names); ElectroMobility Poland (nearly PLN 4.5bn from NFOŚiGW, Aug 2026, own news); Positron (USD 875M Series C at
+USD 5bn, Sep 2026); NUVACORE ('to raise over $200 million' Series A: announced, closing not confirmed: conf low); Sequoia
+Financial Group (USD 36bn investment assets at 30 Sep 2026); Winter Properties (interests in projects of USD 7.5bn asset value:
+a gross figure, conf low); Neocrm / 销售易 (lead name 'IngageApp'; Tencent-controlled, backing stated on its own site, plus named
+customers); SEMP TCL (lead 'TCL SEMP'; sponsor of the CBF national teams and CONMEBOL competitions per its history page);
+Enverus (lead name 'Drillinginfo', its former name per JPT; Reuters: Blackstone to pay USD 6.1bn to 6.4bn, a press figure;
+enverus.com was refused to an earlier researcher and not requested); McKesson Medical-Surgical (becoming 'Wellverse'; Apollo
+USD 1.25bn convertible preferred for about 13%, about USD 13bn EV; see QUESTIONS); Qingdian Photovoltaic Technology (RMB 1.5bn
+Series A, May 2023, EqualOcean citing 36Kr: press report, old, conf low); ElevateBio (USD 525M Series C, Mar 2021, title on its
+own press archive: old).
+Route B (3): Blockaid (USD 83M total raised, own about page; customer Coinbase is an Aston Martin partner); Slingshot AI (lead
+name was 'New York City, New York'; USD 93M total raised, Jul 2025); Jnana Therapeutics (Otsuka bought it: USD 800M upfront plus
+up to USD 325M milestones, Otsuka release of 1 Aug 2024; a research subsidiary, fit zero).
+Route C (18): OLIVER (5,000+ people, 50+ markets; parent The Brandtech Group is IN MASTER: kept and marked); CECloud (400+
+customers, 3,300P compute; parent China Electronics ALREADY DELIVERED: kept and marked; US lists not read); Oxford International
+Education Group (80,000 students a year, six countries, CMO named); DNI Group (1,100 staff, 35 countries); Republic Media
+Network (lead 'Republic World'; 2,000+ staff, 438M reach); PayIt (150M+ residents, named states); Blacklane (60 countries, 500+
+cities, 400+ staff; largest ever global brand campaign launched 1 Dec 2026: the best F1 fit in this file); ServeU (5,000 staff,
+600 clients); Securiguard (4,000+ staff, nine offices); Myralis (1,300 staff, 50M products a year); Forbes (lead 'Forbes
+Magazine'; 150M reach, 44 editions in 77 countries; only the magazine store site was read); energyRe (317 MWdc portfolio sale,
+USD 815M financing package, SOO Green); HOVER (300K+ pros, James Hardie and other named partners); Naaptol (seven TV channels,
+24,000 pincodes: thin); R/GA (offices in ten countries, Google team, Addition acquisition); Paragon Security (700 client sites,
+4,000 hires a year: thin); SETRAM (seven tram networks: a public transport service, fit zero); GreenScale (400MW power secured,
+540k m2 land, DTCP-backed: development stage, thin).
+
+WATCH (29)
+One page-stated round below the thresholds: Greywolf Therapeutics (see ROUND SUMS), Lightfield (USD 47M Series A, Sep 2026),
+Ansa Biotechnologies (USD 71.5M Series C, undated).
+One indicator only: Outlook Publishing (India) (Rajan Raheja group; 1.78M readers), NWADV (26 offices, all Brazilian states),
+PSA / Industrias Pugliese (nine country sites), Russell Tobin (a division of Pride Global; eleven countries), SmartSoC Solutions
+(1,400 engineers; 'now a Virtusa company': Virtusa IN MASTER), Saudi German Health UAE (three hospitals per Wikipedia; see
+QUESTIONS).
+A page read but no scale figure on it: PT Star Cosmos, BrioHealth Technologies / Suzhou Tongxin Medical (lead 'Tongxin Medical
+Equipment'), Allystar Technology, element8 (lead 'E8'), Tynor (store site only), WeWork China (owner not stated), Precision
+Biotechnology 精準生技 (a small Taipei firm: the Crunchbase row probably means another company), Seesaw, The Daily Sales (a small
+media brand; the Clay row is wrong).
+NO PAGE (lead figure kept, marked unverified): Engine Biosciences (home page is a slogan; /news 404), Gamma Biosciences (domain
+redirects to an unrelated site: probably wound up, not confirmed), Merritt Properties (site 403), RNJobSite (site 403), Rucha
+Engineers (503 twice), Stipple Bio (empty page), Kana Labs (name only), CNNC Huineng (site 412; cnnp.com.cn 503), Civitas
+Therapeutics (503; Canaan lists it with no status), Zageno (tagline only), Eaze (site 403, mjbizdaily 403; foreclosure,
+bankruptcy and a reported sale to Vireo Growth seen in search summaries only; cannabis: category closed in F1).
+
+LEFT OUT (DUPS 15)
+Master / delivered / F1: RootCloud (= IROOTECH, ALREADY DELIVERED b03 as Irootech); Red Bull Media House (Red Bull brand, F1
+partner); Six Flags Qiddiya City (one park of Qiddiya: F1 partner, Qiddiya Investment Company IN MASTER); Mérieux NutriSciences
+Brasil (national entity of a delivered company).
+Listed: OceanPact (B3 investor-relations site with share quotes; ticker not read); SEDEMAC (NSE and BSE since 11 Mar 2026).
+Not a separate company: Johnnie Walker (Diageo brand), NYK Shipmanagement (in-house arm of NYK), PT Kayaba Indonesia (KYB /
+Astra Otoparts plant JV; from the lead's description, its site gave 503), PT Panasonic Gobel Indonesia (national entity).
+Merged away: Heap (joined Contentsquare, delivered), Mynd (mynd.co redirects to roofstock.com; Roofstock is a separate lead on
+the register, not researched here).
+Single-project vehicle: Pentland Floating Offshore Wind Farm (100MW project of Highland Wind Limited).
+Not a commercial prospect: Paris 2024 organising committee.
+Not a prospect: SPORTFIVE (the user's own agency).
+
+QUESTIONS AND FLAGS FOR THE COORDINATOR
+1. McKesson Medical-Surgical: about 87% owned and consolidated by listed McKesson and still trading under the McKesson name
+   while it becomes 'Wellverse'; an IPO is planned (second half of 2027 per a search summary). Written to MAIN with the facts;
+   the same-brand-subsidiary rule may take it off until the new name is in use. Revenue USD 11.4bn FY2025 was seen ONLY in a
+   search summary (entered as estimated, source 'search snippet of ...'). Apollo's closing (1 Jun 2026) also search summary only.
+2. Saudi German Health UAE: Wikipedia shows the Saudi German Hospitals group as traded on Tadawul (4009). Whether the UAE
+   hospitals belong to that listed company or to the private Batterjee holding was not confirmed on a page.
+3. WeWork China: owner not on its site. If controlled by WeWork (delivered in b03) it is a regional entity and should come off.
+4. SETRAM (Algerian tram operator) and Jnana (Otsuka research unit) meet a route on paper and have no F1 case: fit is zero.
+5. CECloud and CNNC Huineng: Chinese state groups; no United States government list was read in this session.
+6. Eaze: if the reported sale to Vireo Growth (a listed company) closed, it is a unit of a listed group. Nothing read on a page.
+7. ServeU: owner not stated on its site; a link to listed Union Properties should be checked (not confirmed on a page).
+8. Forbes: check.py says POSSIBLE Forbes Marshall (a different name) and 'on the older sheet'; owner not read.
+9. Subsidiaries kept and marked whose parent is on the master or delivered: OLIVER (Brandtech), SmartSoC (Virtusa), CECloud
+   (China Electronics), Accelerate (backed by CBRE IM).
+
+ACCESS
+Refused, final for the site, not requested again by any tool: eaze.com (403), merrittproperties.com (403), rnjobsite.com (403),
+saudigerman.com (403), cnnchn.com.cn (412), blackstone.com (403), mjbizdaily.com (403), forbes.com (403 on /sites/forbespr; an
+earlier forbes.com address had returned 404; forbesmagazine.com was read before that refusal and not after).
+Not requested because an earlier researcher was refused: enverus.com (and drillinginfo.com, a second address of the same company).
+Did not open, not a refusal: ruchagroup.com, civitastherapeutics.com, kyb.co.id, tynor.com, cnnp.com.cn (503);
+gammabiosciences.com (redirect to an unrelated domain, not followed); several 404 sub-pages.
+Pages that returned no readable text (script-built sites): stipple.bio, kanalabs.io, zageno.com, sedemac.com, parts of jnanatx.com.
+No search-engine results page was fetched; no browser user agent, cache or feed was used; no curl.
+
+NOT DONE
+News pages not opened for 19 of the 36 MAIN records' worth of smaller companies where no news page exists or the budget went to
+identity and figures (signals_checked 'no' on: OLIVER, Republic Media Network, Sequoia Financial Group, Winter Properties, PayIt,
+Securiguard, Myralis, Enverus, Qingdian, Forbes, Naaptol, Paragon Security). Headquarters could not be read for VITURE,
+Positron, NUVACORE, HOVER, Jnana, Forbes, Slingshot AI, ElevateBio, energyRe, PayIt (left blank rather than filled from memory).
+ElevateBio press archive pages 2, 5 and 6 were not read (a later round may be there).
+
+SCRATCH: v2/batches/b03/scratch_h529/ (w.py record writer, check1.txt, check2.txt). No web page was saved to disk.
