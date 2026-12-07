@@ -1,0 +1,107 @@
+NOTES h542_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h542.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check of 1 Dec 2026 (found_by cb_equity_100m_private_active); discovery_source is 'Crunchbase cross-check' on every record.
+MAIN 25, WATCH 42, DUPS 13 (25 + 42 + 13 = 80; every input name appears once; every line parses as JSON).
+Two records carry a name different from the lead and keep the lead's name in "input_name": Audax Group (lead 'Audax Private Debt'), Groupe Grimaud (lead 'Groupe Grimaud La Corbière').
+Records kept under the lead's name although the company trades under another today (the new name is an alias): CitiXsys (iVend Retail), ForwardLine (BriteCap Financial), Sdui (Seven Education),
+AFGlobal Corp (AFG Holdings), PalFish (伴鱼, banyu.com).
+
+RESEARCHED: MAIN (25)
+ Route A (12): Insitro, Audax Group (AUM), Nimbus Therapeutics, Wanxue Education, Solugen, Lively, Mend.io, Nerdio, Carbon Health, One Space, Tubulis, Create Music Group.
+ Route B (3): Cleveland Diagnostics, NextPoint Therapeutics, Groupe Grimaud.
+ Route C (10): Templafy, Vestwell, Shiftsmart, Opportunity Restaurant Group, Weikaier Pharmaceutical Technology, Gokin Solar, CitiXsys, Houzz, PalFish, Sono Bello.
+ Best Formula 1 cases in this file, in my reading: Nerdio (profitable, USD 500M Series C in March 2025, CMO named, sells through thousands of MSPs),
+   Create Music Group (founder-controlled, reported USD 2.2bn valuation in March 2026), Mend.io (CMO named; crowded category), Gokin Solar (European brand push), Sono Bello (national consumer advertiser).
+
+RESEARCHED: WATCH, a page opened but no route shown (31)
+ i.am+, Enjoy Dental Clinic (欢乐口腔), Nasdaq Private Market, BluePath Finance, SQream Technologies, Nikols Mortgage Fund, NewLimit, Senad Technology (赛那德), CoRegen,
+ Bonum Therapeutics, Yahaha, Deepwise (深睿医疗), One Tree Pharmaceutical (一树), Phlow, Precede Biosciences, Sdui (now Seven Education), Stairway Medical (阶梯医疗), Voyage Foods,
+ Numerios, NeuroXess (脑虎科技), 1E Therapeutics, Aurion Biotechnologies, AFGlobal Corp (AFG Holdings), Blue Isle Studios, Bob Eco, ForwardLine (BriteCap Financial), Jiliguala (叽里呱啦),
+ Maiva Pharma, Onx Homes, Princeton Medspa Partners, Conigital (only a trade directory page; its own domain is for sale).
+ In nearly all of these the company's site simply states no funding: the Crunchbase row could not be confirmed, which is not evidence against it.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (11; field "no_page": "yes")
+ Ensequence (address did not resolve, three tries), Platelet BioGenesis (503 twice), StarNuclear Fusion (no website in the lead), Xingyuan Auto (503 three times),
+ COCC (cocc.com and two press pages refused), Nanochap (403), Zhongchuzhiyun (503, then 405 twice), Quanzhimai (no website in the lead),
+ COINVERCO (address now redirects to a betting site), Just Buy Live and Radnor Holdings (addresses for sale at a domain broker).
+ For these eleven nothing but the database row is known (for COCC also a search summary, see point 4). Their fit is not rated (zeros, category 3 as in earlier files).
+ COINVERCO, Just Buy Live, Radnor Holdings, Conigital and Ensequence have probably closed (their web addresses are gone); not confirmed on a page, so they are on the watchlist, not in DUPS.
+
+LEFT OUT: DUPS (13)
+ On the master / already delivered, or now part of such a company (6): TiDB Powered by PingCAP (PingCAP, delivered b03), Truphone (now 1GLOBAL, IN MASTER; redirect only),
+   Tianbing Technology (= Space Pioneer, IN MASTER), Alto Pharmacy (now FuzeRx, the pharmacy of Fuze Health, the group LetsGetChecked belongs to; LetsGetChecked IN MASTER),
+   Quench (Culligan Quench; Culligan delivered b02), GoHenry (owned by Acorns, delivered b03; UK business being sold to Barclays).
+ Listed (1): Keep (SEHK: 3650).
+ Not a separate company (3): Paytm Insurance (Paytm brand; parent listed), HYOSUNG VINA CHEMICALS (business area of Hyosung's Vietnam site), Food.com (website brand of Food Network's owner).
+ Holding vehicle (1): IRB Infrastructure Trust (private infrastructure investment trust holding 16 toll roads).
+ Closed (2): Agriprotein (administration February 2021), Spenmo (ceased operations 14 August 2025, stated on its own site).
+NOT RESEARCHED: none (StarNuclear Fusion and Quanzhimai have no website and no page was found; they are in the no-page list above).
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding, rule 3. A page-stated total is used for: Lively ('more than $120 million', Oct 2021), Mend.io (USD 121.2M, Apr 2021), Wanxue Education ('近20亿', nearly RMB 2bn, undated),
+    Tubulis (EUR 344M / USD 401M; the headline does not say whether that is the Series C or the company total), One Space (USD 116M, Wikipedia, Aug 2018).
+    Rounds I ADDED myself, each round listed in value_orig, no stated total on top: Nimbus Therapeutics USD 335M (125 + 210, both headlines on its own news page; kind reported),
+    Carbon Health USD 608M (30 + 28 + 100 + 350 + 100, all from Wikipedia; kind estimated). Both also pass USD 100M on a single round.
+    Single rounds only (no total stated or added): Insitro USD 400M Series C (undated on the page), Solugen USD 357M Series C (Sept 2021), Nerdio USD 500M Series C (Mar 2025),
+    Create Music Group USD 165M (June 2024). Route B on one round: Cleveland Diagnostics USD 75M (Jan 2024), NextPoint USD 80M (Jan 2023; an extension in Feb 2024 has no amount).
+ 2. Figures read on Wikipedia or in a press article, not on a company or investor page, are marked 'estimated': Carbon Health, One Space, Create Music Group, i.am+.
+    Solugen's Series C is read in an InnovationMap article that quotes the company's release (marked 'reported'; change it if press reports should be 'estimated').
+ 3. i.am+ is on the WATCH file although the scorer will read Route A from its record (USD 117M raised in Nov 2017, Wikipedia): nothing shows the company still exists
+    (its web address now belongs to an unrelated site; last dated events are tax liens in 2019). Please do not let it onto the ranked tabs without a check that it trades.
+    One Space is in MAIN on the same kind of evidence (Wikipedia total, last round 2018, own site 503): lowest confidence, 'present activity unclear' is in its description.
+    Carbon Health is in MAIN on funding, but that equity was wiped out in its 2026 Chapter 11 (now lender-owned): the distress field says so.
+ 4. COCC: the only figures are a Crunchbase row and a revenue of USD 224M with 730 employees seen in a search-result SUMMARY of a Hartford Business Journal article (July 2025)
+    that refused the request. It is recorded as kind 'estimated', source 'search snippet of <url>', which counts for nothing. A page-stated figure would put COCC on Route A (revenue).
+ 5. Two asset-sale prices are recorded WITHOUT usd_m so that they cannot count as company size: Takeda's USD 4bn for Nimbus's TYK2 programme (Dec 2022) and Roche's USD 250M for the
+    predecessor of Bonum Therapeutics (2022).
+ 6. Judgement calls the reviewer may reverse:
+    - Audax: the lead was the private debt arm (and Crunchbase's row is a fund vehicle's capital). The record is the whole firm, Audax Group, as one prospect, on AUM stated on its site
+      (private debt USD 30.0bn at June 2026; private equity USD 20.1bn, whose date footnote is misprinted). 'partnership' as ownership type is my reading, not stated on a page.
+    - Alto Pharmacy went to DUPS as part of the Fuze Health group. Fuze Health itself is NOT on the master (check.py NEW; on the discovery register via disc_v16_megafunds_cvc, not researched):
+      it is the live prospect here (it shows the Alto and Truepill logos and LetsGetChecked says it is 'part of Fuze Health'). Worth a queue slot.
+    - Quench (Culligan Quench) and Paytm Insurance went to DUPS as same-brand units; neither page states the ownership in words.
+    - IRB Infrastructure Trust went to DUPS as a holding vehicle (enterprise value about Rs 53,600 crore; IRB Infrastructure Developers 51%, GIC 25%, Cintra 24%).
+    - Tubulis is in MAIN, but Gilead announced on 7 April 2026 that it would acquire it; the news page shows no completion. If closed, it is a unit of a listed group and should come off.
+    - GoHenry: Barclays (Formula 1 roster) agreed in June 2026 to buy its UK business from Acorns; completion not stated. If it has closed, GoHenry UK is a Barclays brand.
+    - Route B for NextPoint Therapeutics (support is investor backing only) and Groupe Grimaud (revenue EUR 120M with no year; support is 950 staff and market position): either could be watchlist.
+    - Route C on self-reported indicators: PalFish (30,000 teachers; '2026 China unicorn enterprise' honour whose publisher is not named), CitiXsys ('used in over 90 countries' through partners),
+      Weikaier (900 staff, 21,000 sq m R&D site, a drug on the national insurance list), Sono Bello, Shiftsmart, Templafy, Vestwell, Houzz, Gokin Solar, Opportunity Restaurant Group.
+    - Gokin Solar and Weikaier are joint-stock companies (股份有限公司): their sites do not say their shares trade and no exchange page was checked. Verify listing before use.
+    - Nasdaq Private Market is on WATCH: the only round with an amount is USD 62.4M (2024). It trades under a name licensed from Nasdaq, a current Formula 1 partner, and Nasdaq and UBS are shareholders.
+    - One Tree Pharmaceutical is on WATCH with one strong indicator ('nearly 1,000 stores nationwide', on a page whose copyright line ends in 2020); a second indicator would make it Route C.
+    - Sdui now trades as Seven Education with Bain Capital as 'new lead investor' (no amount, no date on the page).
+    - Bob Eco sells its own crypto token to the public; see its compliance field.
+ 7. Crunchbase rows that look wrong as equity totals: Audax Private Debt USD 638M (a BDC's capital), Nikols Mortgage Fund USD 122M (investors' money in a loan fund),
+    IRB Infrastructure Trust USD 620M (trust capital), HYOSUNG VINA CHEMICALS USD 120M (plant investment), ForwardLine USD 120M (probably credit facilities), Blue Isle Studios USD 120M
+    (a small independent games studio), Numerios USD 120M (site says 'Launching Soon'), Conigital USD 628M (domain for sale), Create Music Group USD 615M (includes a 2026 financing that was part debt),
+    Wanxue Education USD 121M (the company itself states nearly RMB 2bn).
+ 8. Head offices not stated on the pages read (left blank or 'requires verification', nothing filled from memory): Audax Group, Lively, Templafy, Shiftsmart, Gokin Solar, Tubulis (country from 'GmbH'),
+    CitiXsys, Sono Bello, Opportunity Restaurant Group, NewLimit, Voyage Foods, SQream, Precede, Yahaha, Sdui (country from 'GmbH' and .de), AFG Holdings, Blue Isle Studios, Onx Homes, Nasdaq Private Market.
+ 9. No sports or event sponsorship was found for any company except a local event sponsored by Groupe Grimaud (May 2024). No company page named a Formula 1 deal.
+10. Nothing was read through a data feed, API, cache or mirror. Every page was opened with WebFetch as an ordinary page. No curl, no script requests, no browser user agent. crunchbase.com was not fetched.
+
+WEBSEARCH: 6 of 6 used (Solugen funding; Nerdio Series C; Mend.io / WhiteSource Series D; Conigital status; COCC; Lively Series C). Search summaries were used only to find pages;
+ a figure seen only in a summary is marked as such (COCC) or left out of the figures (Solugen's later rounds, Conigital's 'GBP 500M Series A+').
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused (final, not requested again): cocc.com 403; nanochap.cn 403; gohenry.com 403; createmusicgroup.com 403; citybiz.co 403 (Solugen Series D article);
+   hartfordbusiness.com 403 and cuinsight.com 403 (both about COCC).
+ Unavailable, retried with WebFetch only and then left: plateletbiogenesis.com 503 (twice); xingyuanauto.com 503 (three times); onespacechina.com 503 (twice);
+   zczy56.com 503 once, then 405 'method not allowed' twice. A 503 was treated as an outage, not a refusal, but no other route was tried for those sites.
+   mend.io's 2021 release returned 502 once and opened on a second WebFetch try some minutes later (a gateway error, not a refusal).
+ Did not resolve: ensequence.tv (three tries, with and without www).
+ Addresses that now belong to someone else (redirect seen, target NOT opened): iamplus.services -> tegas.id; coinverco.io -> m.betpas250.com; conigital.com -> forsale.godaddy.com;
+   justbuylive.com and radnorholdings.com -> hugedomains.com. agriprotein.com itself now serves an unrelated online-poker review page (opened once).
+ Redirects followed because they lead to the same company: alto.com -> hello.fuzehealth.com; coregeninc.com -> coregen.com; afglobalcorp.com -> afgholdings.com;
+   blueislestudios.com -> blueislestudios.ca; citixsys.com -> ivend.com; forwardline.com -> britecap.com; ipalfish.com -> banyu.com. truphone.com -> 1global.com was seen, not opened.
+ 404 on guessed addresses: fuzehealth.com/about, bluepathfinance.com/index.html and /news, livelyme.com/about and /press, getnerdio.com/newsroom/ and /press/,
+   vestwell.com/about and /newsroom, shiftsmart.com/about, carbonhealth.com/about, sqream.com/newsroom/, voyagefoods.com/news, grimaud.com/le-groupe/,
+   templafy.com/blog/templafy-raises-100m-in-series-e-funding/, en.wikipedia.org: Solugen, Templafy, Ensequence.
+ Wikipedia opened without trouble for: I.am+, AgriProtein, Paytm, GoHenry, Carbon Health, Create Music Group, Keep (app), Houzz, OneSpace, Food.com.
+
+MAIN GAPS
+ - 42 of 80 leads stay unverified: the companies' own sites do not state funding and the search allowance covers six companies. An investor-page or press pass with searches would move
+   several to Route A if their Crunchbase totals hold (Vestwell, Houzz, Sono Bello, Templafy, Shiftsmart are already in MAIN on indicators; NewLimit, Voyage Foods, Aurion, SQream,
+   Deepwise, Jiliguala, Stairway Medical, NeuroXess, Phlow, Precede, Onx Homes, Enjoy Dental are on WATCH).
+ - Chinese companies whose sites would not open (Xingyuan Auto, Zhongchuzhiyun, Nanochap, One Space) and two with no website (StarNuclear Fusion, Quanzhimai) need a Chinese-language search.
+ - A news page or dated history was read for 17 of the 25 MAIN companies (signals_checked 'yes'); not for Wanxue, Vestwell, Shiftsmart, Opportunity Restaurant Group, One Space, CitiXsys,
+   PalFish, Sono Bello (no news page found or site not readable), which is why they have no signals. Profitability is stated on a page for Nerdio (profitable) and Carbon Health (bankruptcy) only.

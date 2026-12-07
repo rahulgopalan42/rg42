@@ -1,0 +1,118 @@
+NOTES h535_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h535.jsonl: 80 lines, all worked through.
+MAIN 28, WATCH 32, DUPS 20 (28 + 32 + 20 = 80; every input name appears once; every line parses as JSON).
+
+RESEARCHED: MAIN (28)
+ Route A (14): Telit Cinterion, Sirona Medical, Martello Re, Kriya Therapeutics, CAIS, Vimar, Aipuqiang (上海艾普强粒子设备), Bungaejangter (Bunjang), Upstream Security,
+   PlanetScale, Postscript, SpecterOps, Counterpart, Exowatt.
+ Route B (2): Essential Pharma, Fenris Creations (lead name 'Fenris Games': the former CCP Games, maker of EVE Online).
+ Route C (12): Trusted Media Brands (TMB), Ulkasemi, TresVista, Viaero Wireless, Duetto, Waruna Group, Y-Axis, ZimVie, Huahong Group, Hallow,
+   University Canada West, TIC Trens.
+
+RESEARCHED: WATCH, a page opened but no route shown (21)
+ Crunchbase (the company), StoicLane, Harwell Science and Innovation Campus, Tegra Medical, SFJ Pharmaceuticals, Transire, Grupo Contatto, Theker Robotics, Plenty,
+ WeView (Weijing Energy Storage), nVoq, Augmedics, US Mobile Phones (USMP), Particle, Crazy Dog (疯狂小狗), Vanguard Media Limited (Wikipedia only), XIOPM Holding (西科控股),
+ Nabsys, Power2X, We Are Teachers, Yalidine Express.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (11; field "no_page": "yes")
+ CleanCapital (cleancapital.com 503 five times), YolTech Therapeutics (yoltx.com 503 four times), CFPA Microfinance Management Co (cfpamf.org.cn 503; chonghobridge.com 503 three times),
+ LeXiang Intelligence (lexangre.com 503 three times), RenewBuy (renewbuy.com 403: refused), KZMall (kzmall.cn opens with a title and nothing else), PPmoney (empty page),
+ MForma Group (its address formagroup.biz now redirects to an unrelated news site, not followed), Expansion Therapeutics (site is a logo on a placeholder page: may have closed),
+ Xijian Technology and Borui Jingxin (no website, no country, no Chinese name in the lead: nothing to open).
+ For these eleven nothing but the database row is known. Their fit is not rated (zeros, category 3, as in earlier files).
+
+LEFT OUT: DUPS (20)
+ Already delivered, or on the master, or the same brand as such an entry (7): TDK InvenSense (delivered in b03 as InvenSense), The Cellular Connection (delivered in b03 as
+   Round Room (Wireless Zone, TCC)), Topcon Healthcare (Topcon, b01), Flipkart Marketplace and Flipkart Health (Flipkart, b02), V.Ships Brasil (V.Group, b02),
+   Weta Digital (master: Weta FX; the Weta Digital name now belongs to the tools unit Unity bought in 2021).
+ National sales entities of listed groups (5): Texas Instruments India, Volkswagen France, Volkswagen Group Canada, Volkswagen Group Italia, Volvo Car USA
+   (from the leads' own descriptions; no page opened for these five).
+ Listed (1): Zhaoke Ophthalmology (HKEX 6622, read on stockanalysis.com; its own site refused).
+ Part of a listed group, no brand of its own (4): Island Star Mall Developers (Phoenix Mills; see point 3), Shazam Entertainment (Apple since 2018),
+   LivingSocial (Groupon since 2016, wound down), Yunwang Wandian (70% subsidiary of Suning.com, SZSE 002024; Suning Holdings delivered in b02).
+ Closed or in administration (2): Tuffnells Parcels Express (administration June 2023), Vyaire Medical (from the lead's own description; no page opened).
+ Holding vehicle (1): CPP IRA Joint Venture (inferred from the name alone: no website, no page opened).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding totals. A page-stated total is used wherever one was found: Sirona Medical ('Over $150 Million Raised', company site), Upstream Security ('a total of $105 million
+    investment since its founding', release of Aug 2021), PlanetScale ('has now raised a total of $105 million', TechCrunch Nov 2021), Postscript ('over $100 million', TechCrunch
+    June 2022; usd_m entered as 100, the floor), SpecterOps ('$108 million in venture capital funding', SecurityWeek Mar 2025), Counterpart ('total funding to $106 million',
+    LA Business Journal May 2026). Single rounds above the line: Kriya (Series D USD 320M, Sept 2025), Martello Re (USD 935M equity, July 2024), Aipuqiang (Series B 'nearly RMB 1bn',
+    Dec 2025; usd_m entered as 140, the ceiling).
+    MY OWN SUMS (brief_b04 rule 3, each round listed in value_orig, one fin line each, nothing added on top of a stated total):
+    - Exowatt USD 105M = seed 20 (Apr 2024) + equity half of the Series A 35 (Apr 2025; the other 35 is debt, entered as debt_funding) + extension 50 (Nov 2025). TechCrunch does not
+      say whether the extension included debt; if it did, the equity total is below 100 (Route B band). Wikipedia's 'USD 90M total as of April 2025' includes the debt and is not used.
+    - Bungaejangter USD 129.9M = KRW 56bn (Mar 2020) + 82bn (Jan 2021) + 40bn (Jul 2024), as its own timeline lists them. The page does not say whether the 2020 amount was new shares
+      or a purchase of existing shares; without it the sum is KRW 122bn = USD 89M (Route B band).
+    - Crunchbase (the company; WATCH) USD 56.5M = 8.5 (2015) + 18 (2017) + 30 (2019) from Wikipedia: below every funding line; a later round was not found on a page.
+ 2. Old funding: Upstream (last round Aug 2021), PlanetScale (Nov 2021) and Postscript (June 2022) qualify on totals that are four to five years old; no later round was found.
+    PlanetScale's own About page calls it 'a small team'; it ranked #24 in the 2026 Deloitte Technology Fast 500.
+ 3. Judgement calls the reviewer may reverse:
+    - Huahong Group (MAIN, Route C) is the unlisted state-owned parent; its foundry company Hua Hong Semiconductor is listed (check.py: LISTED?). If parent and listed
+      subsidiary count as one brand, the line is a duplicate. Export-control and sanctions lists were NOT checked for it (nor for Aipuqiang, WeView, XIOPM Holding).
+    - ZimVie (MAIN, Route C): ARCHIMED's site lists it as a company it bought in Oct 2025. No page opened says its shares stopped trading, and its investor-relations address
+      refused (403). check.py says NEW. Confirm the delisting before use.
+    - University Canada West (MAIN, Route C, conf low): subsidiary of Global University Systems, which was delivered in b02; kept and marked. Enrolment halved (14,485 in 2023,
+      about 7,000 in Sept 2025) and 240 staff (about 30%) were laid off in April 2026: recorded under distress.
+    - TIC Trens (MAIN, Route C, conf low): a rail concession (Line 7-Rubi plus the future São Paulo to Campinas intercity train) owned by Comporte and CRRC. No figure was read;
+      its financial statements are PDFs on its investor page. Treated like its sister concession Trivia Trens in h530.
+    - Fenris Creations (MAIN, Route B): bought back from Pearl Abyss by its management for USD 120M on 1 May 2026 (Wikipedia). The supporting profit figure (net income USD 63.6M,
+      2022) is a Wikipedia infobox value, old and high against the price. Layoffs on 30 Nov 2026. If the profit figure is set aside the company falls to WATCH or Route C (350+ staff).
+    - Essential Pharma (MAIN, Route B): the EUR 900M 'recapitalisation' (USD 990M) is a continuation-fund transaction, not equity raised; the Crunchbase row (USD 943M) is that deal.
+    - Hallow (MAIN, Route C): indicators are a Super Bowl 2024 commercial and a No. 1 App Store ranking, plus a press estimate of USD 51.4M annual income; page-stated funding
+      stops at USD 52M (2021). A religious product: rights holders may not accept the category.
+    - Island Star Mall Developers (DUPS): tied to listed Phoenix Mills through the lead's website (phoenixmarketcity.com) and a reference title about Phoenix buying CPP's 49% of
+      its retail joint venture; no page opened names Island Star.
+    - Particle (WATCH): acquired by Digi in Jan 2026 and joining Digi's IoT Solutions unit; ARR 'more than $20M'. Could equally be DUPS ('part of Digi').
+    - Harwell Campus and XIOPM Holding (WATCH): a part-public property joint venture and a state technology-transfer holding; the reviewer may prefer 'not a commercial prospect'.
+    - We Are Teachers (WATCH): probably a media brand of a larger company, not a company (owner not named on its site; footer address in Jacksonville, Florida).
+    - Tegra Medical (WATCH): subsidiary of SIX-listed SFS Group with plants in six countries; one sourced indicator only. With a page-stated headcount it would meet Route C.
+    - Augmedics (WATCH): VB Spine announced in Feb 2026 that it intends to acquire exclusive rights to its spine platform.
+    - Power2X (WATCH): its partnership with CPP Investments was concluded on 19 Nov 2026.
+    - Telit Cinterion: revenue USD 509M is Wikipedia's figure for 2023; the controlling owner is not named on the pages opened.
+ 4. Database figures that look wrong or are not equity: CleanCapital USD 949M and Plenty USD 941M (multi-year totals, probably with debt or before a restructuring), Essential Pharma
+    USD 943M (a recapitalisation), Huahong Group USD 925M (may belong to a subsidiary), Yunwang Wandian USD 912M, Harwell Campus USD 145M (a property venture), nVoq USD 144M,
+    SFJ Pharmaceuticals USD 144M, Nabsys USD 143M (twenty years of funding). Clay brackets (USD 200M to 500M) that look too high for the company found: Ulkasemi, TresVista,
+    Y-Axis, Yalidine, Vanguard Media, We Are Teachers, US Mobile Phones, Viaero Wireless (about 185,000 lines), Transire and Contatto (no figure to compare).
+    Clay's staff count for TresVista (276) is contradicted by its site (2,000+).
+ 5. Nothing was read through a data feed, API, cache or mirror. All pages were opened with WebFetch as ordinary pages. No curl, no script requests, no browser user agent.
+    Corrected after writing: a first pass of several records carried details I had not read on a page (a headquarters city, an owner, legal-name aliases, a product name);
+    each was removed or marked before the files were closed. What remains from the lead only is marked as such (for example Ulkasemi's and Transire's headquarters).
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused (final): zkoph.com 403 (Zhaoke); vanguardngr.com 403; renewbuy.com 403; investor.zimvie.com 403 (zimvie.com itself had opened earlier and was not requested again);
+   theinsurer.com 401 (pay wall; Counterpart's Series C report).
+ Unavailable (HTTP 503), retried with WebFetch only and then left: cleancapital.com (five times over about two hours), yoltx.com (four), lexangre.com (three), chonghobridge.com (three),
+   cfpamf.org.cn (one), nasdaq.com (one). huahong.com.cn (twice) and crazydoggy.cn (once) answered 503 and then opened normally on a later try, so 503 was treated as an outage, not a refusal;
+   no other route was tried for any of these sites.
+ Redirects followed (the company's own new address): sayit.nvoq.com to www.nvoq.com; kriyatherapeutics.com to kriyatx.com; upstream.auto to upstream.io; yalidine.com to
+   yalidine-express.com.dz; expansionrx.com to expansionrx.webflow.io (placeholder). NOT followed: formagroup.biz to livetodaynews.in (unrelated site).
+ 404 on guessed addresses: postscript.io/about, sironamedical.com/about, tresvista.com/about-us/ and /pressroom/, duettocloud.com/company, vimar.com company-profile page,
+   caisgroup.com/about-us, weareteachers.com/about-us/, y-axis.com/about-us/, contatto.com.br/sobre-nos and /quem-somos, trustedmediabrands.com/press/, plenty.ag/newsroom/,
+   particle.io/about/, viaero.com/sponsorships/, sfs.com organisation page, fenris.com independence article (address guessed), aol.com copy of the Postscript article;
+   en.wikipedia: Zhaoke_Ophthalmology, Plenty_(company), Plenty_Unlimited, Plenty_Inc., PlanetScale, Upstream_Security, RenewBuy, Lee's_Pharmaceutical, ZimVie, Vyaire_Medical, PPmoney,
+   Bunjang, CD_Finance, CleanCapital; zh.wikipedia 兆科眼科, 中和农信.
+ Pages that loaded without their content: exowatt.com (three pages, title only), kzmall.cn (title only), ppmoney.com (empty), theker.ai (stealth notice), tictrens.com.br news sections,
+   the statistics on usmphones.com, xiopmh.com and tegramedical.com, aastocks.com quote page (no quote shown). Wikipedia opened normally today. LinkedIn, SEC and crunchbase.com were not fetched.
+
+WEBSEARCH: 6 of 6 used: Exowatt, Upstream Security, PlanetScale, Postscript, SpecterOps, Zhaoke Ophthalmology (listing). No search-engine page was fetched.
+ Figures seen only in a search summary were NOT used; each company was then read on a page (techcrunch.com for Exowatt and PlanetScale, prnewswire.com for Upstream, postscript.io and
+ techcrunch.com for Postscript, specterops.io and securityweek.com for SpecterOps, stockanalysis.com for Zhaoke). Left out because seen in a summary only: Exowatt's 'USD 140M total',
+ SpecterOps' USD 108.5M and its USD 25M Series A, PlanetScale's seed and Series A amounts, Postscript's valuation and database totals, Upstream's USD 36M of May 2021, Zhaoke's listing date.
+
+NEWS PAGES (brief_b03 point 10): signals_checked 'yes' on 20 of 28 MAIN records. 'no' for Vimar, Postscript, Exowatt, Trusted Media Brands, TresVista, Viaero Wireless, Y-Axis and TIC Trens
+ (no news page opened, or it loaded without items). Paid sports sponsorship found on a page: Viaero Wireless only (Viaero Center arena naming and Tri-City Storm hockey, Pioneers Baseball,
+ NEBRASKAland Days; all regional, last dated 2022). Major advertising: Hallow (Super Bowl 2024). Marketing head named on a page: Duetto (CMO appointed Feb 2026), Trusted Media Brands
+ (Chief Brand Officer), CAIS (CMO appointed 2021; current holder not checked).
+
+LEADS SEEN WHILE RESEARCHING (queue mode has no DISC file; found.py says NOT FOUND ANYWHERE unless noted)
+ TF Trading Limited (relaunched the Tuffnells parcel brand in 2026), Jaeger Medical and Trudell Medical (bought Vyaire's respiratory diagnostics), Grupo Comporte (owner of TIC Trens),
+ Jijia Pet Group 吉家宠物集团 (owner of Crazy Dog), VB Spine, GrowthCurve Capital (owner of Duetto), Gyrus Capital (owner of Essential Pharma), Renaissance Pharma, Everlight Radiology,
+ Interfirst Mortgage Company and Lender's Valuation Services (StoicLane investments), Logplan (Grupo Contatto), Shanghai Alliance Investment 上海联和投资 (state owner of Aipuqiang),
+ Descrial (related to TresVista), Jukin Media (owned by Trusted Media Brands), Element Six, Diamond Light Source, Pertamina Trans Kontinental.
+ Already on the register: ARCHIMED, AlpInvest, Valor Equity Partners, Clinigen, Melia Hotels International, CRRC. Digi International: on the user's older sheet.
+ For the build: FLYR was researched in h45_queue; Duetto's release of 8 Oct 2026 says it has acquired FLYR Hospitality (check whether that is the same business).
+
+Not done: no figure could be confirmed for the 11 no-page companies or for the 21 WATCH companies above; owners of Telit Cinterion, Vimar, Bungaejangter, Ulkasemi, TresVista, Waruna, Y-Axis,
+ Trusted Media Brands, Transire, Contatto, nVoq and Power2X are 'requires verification'. No git. No Apollo, Clay or Crunchbase calls. Scratch: v2/batches/b03/scratch_h535/w.py
+ (a helper that appends and corrects my own lines; no web pages saved).

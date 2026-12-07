@@ -1,0 +1,100 @@
+NOTES h536_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h536.jsonl: 80 lines, all worked through.
+MAIN 21, WATCH 47, DUPS 12 (21 + 47 + 12 = 80; every input name appears once; every line parses as JSON; each record keeps the lead's name in "input_name").
+check.py was run on every name with and without its website, without its legal suffix, and under trading, former and Chinese names. found.py: none of the 68 MAIN/WATCH names was
+researched elsewhere in batch 3 (they appear only on discovery registers and in these files).
+
+RESEARCHED: MAIN (21)
+ Route A (13)
+   on a total or single round that a page states: Transcarent (about USD 450M total, valuation USD 2.2bn, company release May 2024), Applecart (USD 100M from Blackstone Growth, Jan 2026),
+     DNEG (USD 200M UASG 2024; USD 250M Novator 2021), Doma Biopharmaceutical (RMB 950M Series A, 2022), Ethyreal Bio (USD 101M 'in financing', Jun 2026);
+   on a total stated in the press ('estimated'): Rebag (USD 101M, TechCrunch Dec 2021), Jedox (about USD 150M, TechCrunch Jan 2021; the company's own headline says USD 100M+),
+     CloudTrucks (USD 141.6M, TechCrunch Nov 2021);
+   on MY SUM of rounds listed on the company's own news page (rule 3 of brief_b04; one fin entry, each round listed in value_orig): Aeovian Pharmaceuticals (55 + 50 = 105),
+     Exo Therapeutics (25 + 78 = 103), ImmunOs Therapeutics (CHF 15M + 74 + 11 = 102.25);
+   on revenue: Ace Designers (group sales above INR 2,500 crore, about USD 300M, in 2019: older than three financial years);
+   on state backing: LinkAja (owned and capitalised by Indonesian state-owned enterprises; no qualifying figure).
+ Route C (8): GlassPoint, Another Star (owner and operator of the citizenM hotels), SellerX, Evok Collection, Nursa, Netforward Microelectronics (lead name 'NetForward'),
+   Jiuzhou Xingi Technology (lead name 'Xingi Tech'), ZOOM International Services (lead name 'ZOOMenLinea', Venezuela).
+
+RESEARCHED: WATCH, a page opened but no route shown (30)
+ Vivace Therapeutics, Aurora's Grid, Tabit, Nav Technologies, NGM Bio, Warren Investimentos, Capstone (Capstone DC), Block Renovation, ONL Therapeutics, Quinn Residences,
+ COWAROBOT (Coowa Technology), Campus (Campus.edu), CommonGrounds Workplace, Upstream Health, First Street, Regor Therapeutics, Satellite Bio, Thirdwave RX,
+ Dongfang Jingyuan Electron (DJEL), Relevate Health, Zhejiang Eagle Semiconductor (lead name 'ZJeagles Comsemi'), Frontpoint, Capsida Biotherapeutics, Porton Advanced Solutions,
+ GoSecure (title of the page only), Onkos Surgical, Atmosic Technologies, Remora, BioIntelliSense, Allyes (an old directory profile only).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (17; field "no_page": "yes"; fit not rated: zeros, category 3 as in earlier files)
+ Site refused, 403 (final, not read by any other route): Shef (shef.com), Aisles (aisles.app), FGI Finance (fgiww.com).
+ 503 on three WebFetch tries, minutes apart, then left: KEURO MedTech (keuromedtech.com), Yufunian (foodspjm.com), N3twork (n3twork.com), Singularity Energy Technology (jd-energy.com.cn),
+   Tongchuang Purun (goldenwin.com redirects to tcpr-group.com, which gave the 503s), RVAC Medicines (rvacmed.com).
+ Host did not resolve in this session: Xinwanxing Composites (www.compositech.cn), selwix.cc (selwix.cc). The same happened for www.allyes.com (Allyes). These hosts either do not exist
+   or are outside the session's allowed network domains: they have to be allowed in the session's network settings before anyone fetches them again. Not retried.
+ 404 at both addresses: Autonomous Medical Devices (amdilabs.com bare and www).
+ Domain lapsed: Upward Farms (upwardfarms.com now redirects to an unrelated online-casino address, not opened; the company has very probably closed, but no page read says so).
+ Page loaded with its title only: China Reserve National Energy (caes.store: '中储国能（北京）技术有限公司-首页').
+ No website in the lead: Mandarinfish, Shenzhen Jinming Industrial, EduCo (no search left for them; 'EduCo' is a name several companies carry, so none was guessed).
+
+LEFT OUT: DUPS (12)
+ On the master (3): Market Kurly (= Kurly, IN MASTER; same website kurly.com), Divergent (= Divergent Technologies, IN MASTER; website divergent3d.com), Till Payments (tillpayments.com
+   redirects to Nuvei, IN MASTER). None of the three rests on a page read: the first two on check.py plus the lead's own domain, the third on the redirect.
+ Not a separate company (3): Nexenta Systems (part of DDN, IN MASTER: combined logo and links on its own site), Walrus (a data platform 'created by Mysten Labs', IN MASTER),
+   Isemia (healthcare property vehicle, 'Isemia by emeis').
+ Listed (1): Judo Bank (Judo Capital Holdings per check.py's listed register; judo.bank refused, 403).
+ Closed or dormant (4): Celsius Network (wound down 2024; not the Celsius drink), Solyndra (2011), EarlySense (Wikipedia: past tense, technology sold to Hill-Rom), Eviation Aircraft
+   (Wikipedia: 'indefinite pause', most staff laid off February 2025).
+ Single-project vehicle (1): EA Energy (joint venture building two power plants in the Bahamas).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Sums of rounds. Aeovian, Exo and ImmunOs carry one equity_funding entry each that is MY SUM of rounds on the company's news page, kind 'reported', with every round listed in value_orig
+    (the convention of h531/h532). Weak points: Aeovian's two headlines do not say the money was equity or which series; ImmunOs passes USD 100M only at the fixed CHF rate (102.25) and its
+    2024 round's type is not stated; Exo's last round was in 2021 and its news stops in November 2024. Largest single rounds: Aeovian 55, Exo 78, ImmunOs 74.
+ 2. Applecart: the only revenue on a page is 'more than $30 million' in a Forbes item of 2021 quoted on its own site. The scorer takes it as the latest revenue and sets Tier 5, although the
+    company took USD 100M from Blackstone at a reported USD 700M valuation in January 2026. A reviewer may want to cut that old revenue figure (fin_cut) so the tier follows the funding.
+ 3. Press-stated totals ('estimated'), all from 2021 and older than three financial years: Rebag, Jedox, CloudTrucks. Nothing after 2021 was found for any of them on a page; their own sites
+    state no funding (Rebag is a shop only; Jedox's pages loaded with their headline only). Jedox's 2021 round was a majority purchase by Insight Partners, so part may be secondary.
+ 4. Capsida: the launch headline 'Debuts with $140 Million of Capital' (April 2021) is recorded with usd_m empty, because 'capital' may include payments from a collaboration partner,
+    which are not equity; the release body could not be opened. If a page shows the venture round alone was USD 100M or more, it moves to MAIN.
+ 5. Route C judgement calls the reviewer may reverse: Nursa (its two indicators are the two sides of one marketplace: 4,500+ facilities, 500,000+ clinicians); Evok Collection (eight luxury
+    hotels in three countries is a small number of sites); Netforward (450+ staff, below 500, plus chip shipment volumes; listing status of this joint-stock company not confirmed);
+    Jiuzhou Xingi and ZOOM (both rest on the company's own claims; ZOOM is Venezuelan: screen before use); SellerX (its 'Fast Facts' sit above a 2021 copyright line and may be dated).
+ 6. LinkAja qualifies on state-enterprise ownership and 2019 capital injections as Wikipedia gives them (the rupiah amounts are not converted: the brief has no fixed IDR rate); linkaja.id refused.
+ 7. DNEG: who controls it and whether the parent's shares trade is NOT confirmed (its site names Prime Focus only in passing); check before use. check.py's near match 'DNE Group'
+    (delivered) is another company. Capstone DC is not Capstone Logistics (delivered); Frontpoint is not Front (master).
+ 8. Another Star says it is 'the majority owner of citizenM hotels' and their operator; the hotel links on its site lead to marriott.com. If the brand is now Marriott's, the consumer-facing
+    name is a current F1 partner's (Marriott Bonvoy): recorded as a potential conflict, not as established.
+ 9. Possible exclusions NOT applied because no page states them: First Street (its site sits behind a consent gate citing MSCI's terms of use: probably now part of MSCI, a listed company);
+    Porton Advanced Solutions (trades under the brand of its listed parent Porton Pharma Solutions; stake not on a page: if wholly owned, the same-brand rule takes it off);
+    NGM Bio (the site names no exchange; whether the shares still trade was not confirmed); Dongfang Jingyuan and Netforward (joint-stock companies; listing not confirmed).
+10. Upstream Health: the lead's website (upstream.health) is a small care-software firm in Hull, UK; a USD 140M total does not fit it. The Crunchbase row very probably describes another
+    company of the same name; it was not identified (upstream.care is an unrelated clinic in Omaha).
+11. Eviation is in DUPS as dormant, not as liquidated: reverse if operations have resumed. Wikipedia gives USD 200M of investment by early 2019 and Clermont Group as 70% owner.
+12. Crunchbase rows that look wrong or are not equity totals: Aurora's Grid USD 906M (a small Swiss software firm), Transcarent USD 905M (the company states about 450M), Isemia USD 886M and
+    Quinn Residences USD 900M (property capital), SellerX USD 830M (aggregator debt, very probably), Another Star USD 840M (filed under citizenM), EA Energy USD 140M (project finance, probably),
+    Walrus USD 140M (the page mentions no fundraising; possibly a token sale), COWAROBOT USD 871M and EduCo USD 878M (nothing found to support either), selwix.cc USD 140M (Crunchbase id 'zenmev';
+    the address looks like a crypto scheme).
+13. Clay 'funded band' leads (KEURO MedTech, Applecart, Tabit, Warren, Capstone, LinkAja) carried usd_m of about 100 to 105 beside a revenue bracket of USD 25M to 75M (LinkAja 10M to 25M):
+    the two do not match and the origin of the number is not stated, so the lead figure is kept as text with usd_m empty.
+14. A lead that is in no input: Cocos Capital (Argentina; check.py NEW), the buyer of most of Warren in July 2026. Forbes Brasil reports annualised recurring revenue of USD 70M and USD 2bn
+    under management for it at the end of 2025, with no outside funding. Not researched here (queue mode has no DISC file).
+15. Nothing was read through a data feed, API, cache or mirror. Every page was opened with WebFetch as an ordinary page. No curl, no script requests, no browser user agent.
+    crunchbase.com, LinkedIn and search-engine result pages were not fetched.
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused, 403 (final): linkaja.id, shef.com, aisles.app, fgiww.com, judo.bank, fiercehealthcare.com (Transcarent's Accolade merger: left unread).
+ Consent gate: firststreet.org/about (asks visitors to accept MSCI's terms; nothing behind it was read).
+ Unavailable (503), retried with WebFetch only and then left: keuromedtech.com, foodspjm.com, n3twork.com, jd-energy.com.cn, tcpr-group.com, rvacmed.com (three tries each); divergent3d.com (twice);
+   netforward-tech.com news page (once; its home page opened on the second try). A 503 was treated as an outage, not a refusal, but no other route was tried for those sites either.
+ Did not resolve: www.compositech.cn, selwix.cc, www.allyes.com (see NO PAGE above).
+ Redirects not followed: tillpayments.com to nuvei.com/offers/australia-and-new-zealand; upwardfarms.com to an online-casino address. Followed, same company: acemicromatic.net/ace-designers
+   to ace-designers.acemicromatic.net.
+ 404 on guessed addresses: blockrenovation.com/about, nursa.com/about, cloudtrucks.com/about, rebag.com/about, onkossurgical.com/news/, amdilabs.com (bare and www), a guessed Capsida release address;
+   en.wikipedia: Upward_Farms, Transcarent, Jedox, Rebag, Frontpoint_Security, GoSecure, Kurly, Market_Kurly.
+ Pages that loaded without their content: caes.store (title only), gosecure.ai home and about (title only), four jedox.com pages (headline only), earlysense.com (empty), eviation.com home and news (empty),
+   transcarent.com pages (truncated after the first sections), dfjy-jx.com history (an image), the key-figure counters on the Ace Designers and Xingi sites (zeros), vivacetherapeutics.com/news
+   (older items behind 'Load More'). Wikipedia opened normally where an article exists (Celsius Network, Solyndra, EarlySense, Eviation, LinkAja in English and Indonesian).
+
+WEBSEARCH: 6 of 6 used: Transcarent, Rebag, Jedox, Frontpoint, CloudTrucks, Nav. No search-engine page was fetched.
+ A figure seen only in a search summary was NOT used as a figure; each company was then read on a page: Transcarent on silicon.co.uk (the company's Business Wire release), Rebag, Jedox and CloudTrucks
+ on techcrunch.com, Frontpoint on securityinfowatch.com (Twin Point Capital's 2020 purchase of a controlling interest). Left out of the figures because seen in a summary only: Transcarent's merger with
+ Accolade (about USD 621M, April 2025; mentioned in notes, not as a figure or signal), CloudTrucks' USD 850M valuation, Jedox's Freiburg head office and its Boston and Singapore offices, Frontpoint's
+ Sterling address, and everything the Nav search returned (database pages putting its total at USD 88M to 91M: Nav stays in WATCH).
