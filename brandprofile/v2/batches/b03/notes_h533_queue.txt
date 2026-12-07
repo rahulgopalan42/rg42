@@ -1,0 +1,133 @@
+NOTES h533_queue (queue mode). Input: in_h533.jsonl, 80 lines. One run, 7 Dec 2026.
+
+RESULT: MAIN 31, WATCH 35, DUPS 14 = 80. Every input line has a line in one of the three files (a record written under another
+name carries "input_name"). check.py was run on every name with its website, without it, without the legal suffix and in its
+English / trading form, and on the parents named below (outputs for part of the run: scratch_h533/check2.txt, check3.txt, check4.txt).
+Funding: where a page states a total it is used; otherwise the rounds are listed in value_orig and the figure is marked as my sum
+(Volastra, TAR, Kickstarter, Spoonlabs), as the coordinator's correction during the run asked.
+
+MAIN (31)
+Route A on equity funding (6):
+- SendCutSend: USD 110M round co-led by Sequoia, Paradigm and the Collison brothers (19 May 2026) at a USD 1.01bn valuation, on its
+  own newsroom; crossed USD 100M revenue in October 2025 (press item in the newsroom); new plants in Pennsylvania and Reno; official
+  supplier to FIRST Robotics. The strongest prospect in this file. A Fortune headline says "USD 2.1bn": not explained on the page.
+- TAR (off-grid solar for AI data centres, Austin): USD 120M Series A led by Spark Capital (Sept 2026) stated on its own site, plus
+  USD 27M (June 2026): USD 147M by my sum; USD 1bn valuation is a press figure linked from its site.
+- Treasury (bitcoin treasury company): "has raised EUR 126 million ($147 million) to date" on its own site. It says it is pursuing a
+  Euronext listing (ticker TRSR) "in the near-term": if it has listed it must come off. Listing status NOT checked elsewhere.
+- Volastra Therapeutics: USD 104M by my sum of two page-stated rounds (seed extended to USD 44M in 2021, Series A USD 60M in 2023).
+  Clinical-stage biotech: fit is nil.
+- Kickstarter: USD 110M by my sum of two investments given on Wikipedia (about USD 10M early; USD 100M from a16z's crypto fund,
+  2021), marked estimated: kickstarter.com answered 403. Also USD 8.71bn pledged by 24.1M backers. Whether the 2021 money was new
+  equity or a purchase of existing shares is not stated on the page.
+- Jobcase: USD 100M growth-equity round led by PSG (Feb 2019), read on the deal law firm's announcement (Goodwin). Exactly at the
+  threshold, old, and no company page could be read (jobcase.com 403, psgequity.com 403, GlobeNewswire release 403). The July 2020
+  USD 30M / PSG majority stake is a search-result figure only and is marked so.
+- Stack AV: USD 1bn from SoftBank is a Bloomberg report repeated by TechCrunch (Sept 2023), marked estimated; SoftBank is "the sole
+  investor" and disclosed no terms. Nothing after 2023 was read; its own site states no figures. SoftBank is a current F1 partner.
+Route A, backing (1):
+- Helix Digital Infrastructure: created by KKR in 2026; anchor investments from KKR, Kuwait Investment Authority, NVIDIA and Vistra;
+  "more than $10 billion of capital committed to the Helix strategy at its launch"; Samsung committed USD 1bn (28 Sep 2026). These are
+  commitments to a capital fund, not stated as equity paid in: recorded as estimates. Led by the former AWS chief executive.
+Route B (1): Comanche Biopharma: one USD 75M Series B (Jan 2024, led by NEA) on its own site; no total, no Series A on a page.
+  Clinical-stage: fit is nil.
+Route C on indicators (22): tray.ai (Cisco, DocuSign, NetApp as customers; Gartner iPaaS Visionary 2024-26), Mattson Technology
+  (seven countries, plants in the US and Germany; subsidiary of BEST, listed in Shanghai since July 2025), Metrea (15 offices in six
+  countries, fifth-largest aerial refuelling fleet), Shanghai Jayson (lead name Jinyuansheng; copper-cobalt mines and plants in the
+  DRC and China), Tackle.io (USD 20bn of marketplace transactions; acquired by AppDirect in December 2025), Mevotech (650+ staff,
+  seven facilities), MIRA Transportes (900+ vehicles, 30 units), The Forest Road Company (CenterNode with up to USD 750M of
+  commitments; owns a Formula E team, Kiro Race Co, since Oct 2024), Matrox Video (weak: 560 to 700 staff; Wikipedia revenue USD 137M
+  undated, before the 2022 Imaging sale), Wealth.com (3,000+ firms, LPL Financial; Series B USD 65M in April 2026 is below the
+  funding bands), MEDWAY (largest private rail freight operator in Iberia; owned by MSC per its LinkedIn description only),
+  Net2Source (34 countries), Nextern (five sites, four countries), Qianhai Yueshi (2,000+ enterprise customers; see LISTING below),
+  Yinson Production (staff in 10 countries, FPSO fleet), Orbit & Skyline (600+ engineers, 150+ clients), OmniTRAX (20 states, 2
+  provinces; parent The Broe Group ALREADY DELIVERED in batch 3: kept and marked), Spoonlabs (five markets, KRW 80bn sales in 2020,
+  profitable), Movvi (1,500+ staff, 15 units), Arab Financial Services (60+ clients in 20+ countries; majority-owned by Bank ABC),
+  GaiaWorks (1,800+ customers incl. Nestlé, Swire Coca-Cola), Metaview (7,000+ teams; thin).
+
+FOR THE LEAD TO DECIDE
+- Maadiran Group (WATCH, no page): its own LinkedIn description says it is the leading technology sales and manufacturing company
+  "within Iran"; the lead lists it under the UAE. A compliance hold; no sanctions list was checked.
+- Missile Solutions (DUPS): L3Harris's rocket-motor division; DoD invested USD 1bn in convertible preferred; L3Harris keeps control;
+  IPO planned for H2 2026 (Defense News, 13 Jan 2026). Written out as a same-brand unit of a listed parent that may by now be listed.
+  If the lead wants it as a prospect, its listing status has to be read first.
+- LISTING to check before use: Treasury (Euronext listing "in the near-term"), Qianhai Yueshi (filed in Hong Kong in January 2026,
+  per its own site), GenHouse Bio / Qinhao (WATCH; crossover round Jan 2026), Baiwang Cloud (WATCH, no page; may already be listed
+  in Hong Kong: not confirmed), SICREAT and Shengjisheng (WATCH; joint-stock company names).
+- Midcoast Energy (WATCH): ArcLight bought it from Enbridge for about USD 1.1bn in cash (Aug 2018; ArcLight's release), which would
+  meet Route A on transaction value, but the figure is eight years old, midcoastenergy.com returned 503 twice and ArcLight's portfolio
+  page no longer lists it. Held on WATCH until its present state is read on a page.
+- Subsidiaries kept and marked: Mattson (parent BEST listed), AFS (parent Bank ABC: listed per check.py's register), Tackle.io
+  (AppDirect), MEDWAY (MSC; sister brand MSC Cruises is in F1), OmniTRAX (The Broe Group, already delivered), Yinson Production
+  (Yinson Holdings Berhad; its listing was not read on a page). Musanadah (WATCH) is a subsidiary of Alturki Holding (IN MASTER).
+- ThePaper.cn (WATCH): probably state-owned media; owner not confirmed on a page.
+- Metrô BH (WATCH): its parent Grupo Comporte (about 1 million passengers a day, per the same page) is NEW on check.py and not
+  researched: a possible lead. Likewise Stratix, Harness, Magnolia Oil & Gas and Talcott Financial Group, named in DUPS, are NEW
+  on check.py and were not researched here.
+
+WATCH (35)
+A page was read, no route shown (22): MA Labs (site gives one line; revenue may be far above the Clay bracket), Xingyue
+Semiconductor, Bolt Graphics, CoreStory, Beijing Humanoid Robot Innovation Center (X-Humanoid), Midcoast Energy, Metrô BH, Enlace
+Health (one USD 58M round, 2021), Nexgen Energia (an Indian biogas developer; nothing supports the USD 1bn row), Musanadah (own page:
+revenue SAR 100M+, about USD 27M, far below the Clay bracket), Palleon Pharmaceuticals, SICREAT, mylerz, Nangia & Co LLP, Tianji,
+Shengjisheng Semiconductor, GenHouse Bio (lead name Qinhao Pharmaceutical), Kuaidian Yuedu, NRF, Axoni, ThePaper.cn, Okinawa Autotech.
+NO PAGE (13; written to WATCH with the lead's figure marked unverified, as brief_b04 asks):
+- Googut Wine & Spirits (googutspirits.com 503 twice)
+- Maadiran Group (maadiran.com 503 twice; Iran, see above)
+- Lummo (bukukas.co.id is a domain-for-sale page)
+- Miclyn Express Offshore (aesengroup.com returned an empty page)
+- Helio Health / Laboratory for Advanced Medicine (heliohealth.com now redirects to an unrelated Syracuse non-profit treatment
+  provider; heliogenomics.com 403)
+- Solveo Energie (host did not resolve: ENOTFOUND for www.solveo-energie.com and solveo-energie.com; it has to be allowed in the
+  session's network settings, or it no longer exists)
+- Baiwang Cloud (baiwang.com.cn 503)
+- Bullfrog / Mybullfrog.com (domain parked for sale at GoDaddy)
+- High Domain Technology (govyair.com 503)
+- Nasıl Bir Ekonomi (ekonomim.com 403; tr.wikipedia address 404)
+- Voltron Data (voltrondata.com failed to resolve twice, EAI_AGAIN)
+- Wollemi (wollemi.com returned only its title; /about 404)
+- STEMedu (stemedu.cn 503)
+
+DUPS (14)
+- Listed: Viking Cruises (NYSE: VIK, IPO May 2024).
+- Merged away: WildFire Energy (bought by Magnolia Oil & Gas, completed Sept 2026), Traceable (now "by Harness"), Mobility
+  Consulting Group (bought by Stratix, Nov 2025).
+- Not a separate company: Mazda Motor Europe, Mercedes-Benz Italia, Mercedes-Benz Research & Development North America, Novomatic
+  Italia (Novomatic IN MASTER), Oculus VR (Meta: F1 PARTNER), OpenFive (Alphawave Semi IN MASTER), Newline Interactive Europe,
+  Missile Solutions (L3Harris; see above).
+- Not a commercial prospect: Luna Foundation Guard (foundation, site frozen in 2022), West Grove Re (Bermuda reinsurance sidecar of
+  Talcott and Goldman Sachs, Aug 2026).
+
+ACCESS (public pages only, WebFetch only; no curl, no search-engine pages, no crunchbase.com)
+Refused (403), left and not read by any other route: jobcase.com, afs.com.bh, kickstarter.com, psgequity.com, ekonomim.com,
+heliogenomics.com, globenewswire.com (the Jobcase 2020 release). For afs.com.bh the search results also listed PDFs on the same
+site: not opened.
+HTTP 503 (not opened; tried twice where marked): googutspirits.com (2), maadiran.com (2), midcoastenergy.com (2), baiwang.com.cn,
+govyair.com, stemedu.cn. No second address of the same company was tried.
+Did not resolve: solveo-energie.com (ENOTFOUND), voltrondata.com (EAI_AGAIN twice).
+Empty or title-only pages: aesengroup.com, wollemi.com, nrf.eu (navigation only on two pages).
+Wikipedia opened normally (Matrox, Kickstarter, Viking); no article for Ma Labs or Jobcase (the Jobcase address redirects to a
+printing term).
+WebSearch: 6 of 6 used (Jobcase, Arab Financial Services, Midcoast Energy, Stack AV, West Grove Re, Missile Solutions). Each fact
+used was then read on the page itself, except Jobcase's 2020 round, marked "search snippet of ...", kind estimated.
+
+LEAD DATA FOUND WRONG
+- MEDWAY: head office Lisbon, not Switzerland (that is its owner MSC).
+- Mazda Motor Europe: the lead's website (empli.fi) is a wrong match.
+- Helio Health: the lead's domain now belongs to a different organisation.
+- CoreStory: lead sector "Pharma & Biotech" is wrong (software). Enlace Health, Wealth.com, Kickstarter, Metaview, Voltron Data,
+  Axoni, Traceable, SendCutSend, Comanche: the v01 leads carry a Crunchbase total with metric "none"; treated as database rows.
+- Clay brackets contradicted or implausible: Musanadah (own page: about USD 27M), mylerz and Okinawa (Clay's own funding range is
+  USD 5M to 10M), Nangia, Nasıl Bir Ekonomi.
+- Crunchbase "USD 1,000M" rows are not equity raised by an operating company in most cases here: Helix (Samsung's commitment to a
+  fund), Midcoast (2018 purchase price), West Grove Re (sidecar capital incl. a credit facility), Missile Solutions (DoD preferred
+  stake in a listed group's division), Stack AV (press estimate), Viking (now listed), WildFire (sold), Luna Foundation Guard
+  (foundation), Nexgen Energia (nothing found), Yinson Production (not on the pages read).
+
+NOT DONE
+- News pages were read for 22 of the 31 MAIN companies (signals_checked "yes"; for Kickstarter the recent-events part of its
+  Wikipedia article, its own site being refused); not for Mattson (its news page returned no items), MIRA, Net2Source, OmniTRAX,
+  Movvi, Jobcase, AFS, Metaview and Stack AV (no news page found or no company page at all).
+- No sanctions or export-control list was checked for any company (Mattson's Beijing parent, Maadiran, the DRC cobalt operations
+  of Shanghai Jayson).
+- Marketing heads: only The Forest Road Company names one on a page read.
