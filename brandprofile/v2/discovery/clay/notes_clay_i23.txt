@@ -18,3 +18,73 @@ Telecommunications | 1B-10B, 10B-100B, 100B-1T | page 2 | 20 rows | hasMore=true
 Telecommunications | 500M-1B | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpnurayjXg3SAuUiHa
 Telecommunications | 500M-1B | page 2 | 20 rows | hasMore=true | taskId mcp-task_0tpnurang4Q2EKNXWDb
 Telecommunications | 200M-500M | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpnusvK26kZvRHpwgj
+
+SUMMARY clay_i23 (7 Dec 2026). Clay search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch, no web page opened.
+Filter: industry = <industry> and company_type in ("Privately Held","Partnership","Self Owned") and annual_revenue in (<brackets>).
+All four industry names were accepted as written. Page caps from tasks.md (industry line): P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M).
+20 pages read (the task's whole allowance), 385 rows saved. The taskId on each line above is that page's own id: pass it to load-more to get the next page.
+
+Where each query stopped:
+- Higher Education 1B+: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Higher Education 500M-1B: FINISHED on p2 (9 rows, hasMore=false; 29 rows in all).
+- Higher Education 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+- Events Services 1B+: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Events Services 500M-1B: FINISHED on p2 (17 rows, hasMore=false; 37 rows in all).
+- Events Services 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+- Leasing Non-residential Real Estate 1B+: FINISHED on p2 (19 rows, hasMore=false; 39 rows in all).
+- Leasing Non-residential Real Estate 500M-1B: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Leasing Non-residential Real Estate 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+- Telecommunications 1B+: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Telecommunications 500M-1B: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Telecommunications 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+So 3 of 12 queries are exhausted and 9 have more pages. Industries not reached: none.
+
+disc_check.py (385 rows): NEW 273, ALREADY DELIVERED 53, POSSIBLE 31, IN MASTER 20, LISTED 7, F1 PARTNER 1.
+By industry: Higher Education 89 (NEW 61, ALREADY DELIVERED 14, POSSIBLE 14); Events Services 97 (NEW 77, ALREADY DELIVERED 11,
+POSSIBLE 5, LISTED 4); Leasing Non-residential Real Estate 99 (NEW 89, ALREADY DELIVERED 3, POSSIBLE 5, LISTED 1, IN MASTER 1);
+Telecommunications 100 (NEW 46, ALREADY DELIVERED 25, IN MASTER 19, POSSIBLE 7, LISTED 2, F1 PARTNER 1).
+
+Quality notes (for whoever filters; nothing here was checked on a web page: every row is a Clay row, a lead, and the revenue
+bracket is a database value, not a page-stated figure):
+- Most of NEW is not a prospect. Higher Education 1B+ p2 and 500M-1B, Events Services 1B+ p2 and 500M-1B, and Leasing 1B+ p2 and
+  500M-1B p2 are mostly junk carrying a "10,001+" or "5,001-10,000" size with a handful of employees: alumni and student groups,
+  university departments, single trade fairs and conferences, single office buildings and shopping centres, local offices of
+  brokerage networks (NAI, KW Commercial, Cresa, Lee & Associates, Engel & Voelkers), pages with random text. Clay's revenue
+  bracket is unreliable in these three industries. The 200M-500M first pages are the cleanest (real companies, 500 to 4,000 staff).
+- Many rows are units of listed or larger groups that Clay types "Privately Held": Claro Brasil / Colombia / Peru / Argentina /
+  Chile, Telmex, Embratel (America Movil); Telefonica Tech, Movistar Hispam, GVT (Telefonica); Jio (Reliance); MTN, PLDT, Indus
+  Towers, Bouygues Telecom, Eutelsat, Oi, Brisanet, NOS, Afya, Carmila, Lippo Malls (listed, by their own descriptions or the
+  description's wording); Orange Egypt / Espana; etisalat Egypt and Ufone (e&); Three UK (CK Hutchison); Airtel Nigeria; Robi Axiata;
+  banglalink (VEON); vivo India, OPPO India; Sony Mobile; Netcracker and CSG (the row says both are NEC subsidiaries); Staff Pro
+  (Allied Universal); BEST Crowd Management (Garda); Vilaplana (Compass); FIRST and PSAV (Encore); Pearce Services (CBRE); Ingka
+  Centres (IKEA / Ingka); Real Plaza (Intercorp); Grupo Roble (Grupo Poma); Airaz (Zaffari); Kaplan rows (Graham Holdings is NOT
+  stated in the row: not recorded). Owner wording is in "desc" only where the Clay description states it.
+- Rows that say the company changed hands or name: LXP Industrial Trust (description: acquired by Brookfield Asset Management and
+  CPPIB on 2 Nov 2026, no longer on the NYSE; check says IN MASTER); Cox Communications ("Cox is now Spectrum"); Sandvine (now
+  AppLogic Networks, both rows saved); PSAV (now Encore); Berkeley Point Capital (now Newmark); Laureate Online Education (page no
+  longer affiliated with Laureate).
+- Check labels that look like name collisions, left as the script wrote them: LISTED for SHW, Inzone, Monogatari Co. and GDS Group
+  (small events firms); F1 PARTNER for Neat (the Oslo video-device maker; the check note says "current F1 partner (Red Bull
+  Racing)", not confirmed by me). LISTED for Mallplaza, Telefonica and Turk Telekom looks right. 31 POSSIBLE rows need a look.
+- Russian links stated in a row, for the compliance check: Faeton Company (Magnitogorsk, Russia); Multi Group Concern (Armenia;
+  description says it manages companies in Russia and Belarus); Synergy University International (India page of a Russian private
+  university); banglalink (description lists Russia among VEON's markets; the text is old).
+- Formula 1 or sport wording in a row: CSC - Contemporary Services Corporation lists "Formula 1 Grand Prix" among events it has
+  staffed (crowd management, employee owned); Three UK says it sponsors Chelsea FC; Marcus Evans Group lists Ipswich Town
+  Football Club in its portfolio; Creative Technology supplies AV to sports events.
+- Larger NEW names worth research first (lead only): Study Group, Navitas, INACAP, IE Business School, Ellucian, QS Quacquarelli
+  Symonds, OpenClassrooms, Istituto Marangoni, Universidad Alfonso X El Sabio (Higher Education); CSC, Marcus Evans Group, BCD
+  Meetings & Events, Clarion Events, Hyve Group, Comexposium, Easyfairs, Creative Technology, IQPC, Chateauform, Paris Society, SBC
+  (Events); CPI Property Group, Ingka Centres, Smartworks, Grupo Roble, Real Plaza, Cafaro, Woodbury Corporation, Sifton Properties,
+  Wilson Parking Australia, Excellerate JHI, Sri City, Grupo HD, Huayu Group (Leasing); Entel, CCI Global, Algar, GTT, Mobileum,
+  CityFibre, Open Fiber, Teltonika, Africell, Boldyn Networks, UFINET, Alloha Fibra, Camusat, Sirti, Alcatel-Lucent Enterprise,
+  TalkTalk, Tarana Wireless, JMA Wireless, Parallel Wireless, iBASIS, TEOCO, EOLO, SIAE Microelettronica, Monty Mobile (Telecom).
+- AFL (Duncan, SC; the company the user found missing in November) comes up in Telecommunications 500M-1B p2; check says ALREADY
+  DELIVERED (b03).
+- Contact details: descriptions that carried a phone number, an e-mail address or a named contact person (Hexagon Offices, Alfares
+  Intl. Tents, Edificio Torre Almirante, Center Parcs, WI ESTATE, One Notion Events, Ajans BoraakeR, UFINET, Camusat, Verveba,
+  MyEinvite, Assist Marketing, BCD) were cut before that text; none is in the OUT file (checked with a pattern search).
+- "employee_count": 0 means Clay gave no count for the row. "domain" is the row's domain, or the website host where Clay gave only
+  a website (Galileo Global Education, Expo 2025 Osaka, PW Institute of Innovation, Startup Mahakumbh, Embratel, Boldyn Networks).
+  The MKCC description is random characters and was not copied in full.
+- Access: nothing refused. No site was fetched.
