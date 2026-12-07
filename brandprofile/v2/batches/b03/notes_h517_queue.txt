@@ -121,9 +121,11 @@ Socra AI, RobCo, Welcome Group, tmGroup, Nex Team). Notable answers: Belfius IN 
 Tube Investments of India, SMIC LISTED?; 'STX' IN MASTER is STX Group, a different company; 'Sana' IN MASTER.
 A local-file check of earlier batch 3 output found one repeat (Willowwealth, above).
 
-SIGNALS: news, press or recent-history page read for 28 of the 43 MAIN records (signals_checked "yes"); not for 15, mostly because
-the company's site refused, returned a title only, or was not opened after the figure was found elsewhere: Weee!, o2o, 42dot,
-Betterfly, CloudPay, Tilting Point, Memebox, Riiid, Nex, Steward Partners, Praxis, Plentific, Shubham, and two more (see records).
+SIGNALS: news, press or recent-history page read for 30 of the 43 MAIN records (signals_checked "yes"); not for 13, because the
+company's site refused, returned a title only, showed no news, or was not opened after the figure was found elsewhere: Weee!, o2o,
+42dot, Betterfly, CloudPay, Tilting Point, Memebox, Riiid, Nex, Shubham Housing Development Finance, Steward Partners, Praxis,
+Plentific. Thirteen MAIN records carry conf "low": Juul Labs, Thrive, o2o, 42dot, Betterfly, StepFun, CloudPay, Tmap Mobility,
+Memebox, Riiid, Nex, Praxis, Plentific.
 
 ACCESS. Tools: WebFetch and WebSearch only. No curl, no script, no search-engine results page, no crunchbase.com page.
 Refused and left (final): betterfly.com 403; cloudpay.com 403; stewardpartners.com 403; studiomoviegrill.com 403.
@@ -150,3 +152,5 @@ FOR THE MAIN SESSION
 4. Not done: no second source for most figures; Crunchbase totals were not reconciled round by round; owners not confirmed for
    WHP Global, CloudPay, Interstate Waste Services (the lead's Harvest Partners), Generate Capital, Thrive, o2o, Praxis.
 5. Scratch: v2/batches/b03/scratch_h517/ (add.py, patch.py and the record files r01 to r09.json). No web page was saved.
+   patch.py corrected sixteen records after they were written (wording that went beyond the page, a wrong ownership type for
+   CloudPay, cities not read on a page): the three output files are the record, the r0x.json files are the earlier drafts.
