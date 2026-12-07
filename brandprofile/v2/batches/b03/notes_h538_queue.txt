@@ -1,0 +1,143 @@
+NOTES h538_queue (queue researcher, batch 3). Written 7 December 2026.
+INPUT v2/batches/b03/in_h538.jsonl: 80 leads. 76 came from the Crunchbase cross-check of 1 Dec 2026 (found_by cb_equity_100m_private_active),
+4 from the v01_us_vc sweep with a Crunchbase figure attached (Pepper, Platform9, Scorpion, Vima Therapeutics). Every line was worked through.
+crunchbase.com was never fetched. No search-engine results page was fetched. WebSearch: 6 of 6 used (list at the end).
+
+RESULT: MAIN 22, WATCH 47, DUPS 11 (= 80).
+
+MAIN (22), with the route and what it rests on
+ Route A, equity funding (a page states the round or the total; where I added rounds the value_orig says "my sum" and lists them):
+  DSD Renewables (USD 450M: Ares preferred equity 200M Mar 2022 + Cox Enterprises 250M Nov 2023, company releases)
+  Vima Therapeutics (Series A total USD 100M, company release, Mar 2026)
+  EnerVenue (USD 300M Series B extension, company release, 31 Mar 2026; no total stated)
+  Biotheryx (USD 127M: Series D 35M Jul 2020 + Series E 92M May 2021, company releases; old)
+  Enko (USD 150M per a Hartford Business Journal headline on the company's news page, kind estimated; company-stated Series C of 80M, Jan 2023)
+  Crux (total USD 157M stated by the company, Jan 2023)
+  Payactiv (USD 100M Series C, 2020, on the company's own timeline; old)
+  EliseAI (USD 350M at a USD 4B valuation, Sept 2026, company home page; plus a USD 250M round headline)
+  TiNDLE Foods, the lead "Next Gen Foods" (USD 100M Series A, company headline, undated on the page)
+  Blued (USD 100M Series D, 2018, a report title cited on Wikipedia, kind estimated; now a subsidiary controlled by Newborn Town)
+  Gate 52, the lead "SaveLive" (USD 135M first round, Apr 2022, Pollstar, kind estimated)
+ Route A, revenue:
+  Junlebao Dairy Group (CNY 20.38bn for 2025, from its Hong Kong listing application as reported by 10jqka and ifeng)
+  New Zealand Rugby (income NZ$304.2m for 2025, 1News)
+ Route B: Pepper (USD 80M in two company-stated rounds, with tripled revenue since the Series B);
+  Neuspera Medical (USD 88M in two company-stated rounds; WEAK support, see judgement calls)
+ Route C (two indicators, no financial figure on a page): iCrossing, AppGuard (the lead "Blue Planet-works"), CiDRA, WHILL, DispatchHealth,
+  Wilton Re, AVAIO Digital (the lead "AVAIO Capital")
+ I ran score.route on every record: the scorer's route equals mine for all 22, and no WATCH record recomputes to a route.
+
+WATCH (47)
+ A page was read, no route shown (30): Tingyun, Virsec, Platform9, Hynaero, Scorpion, Velas, Absolute Financial Group, Electrify Video Partners,
+  BigPay, Highland Pellets, Airtime (the lead "mmhmm"), Ponhu, Motion Brain, PollyPolymer, CenterNode Group, Verge Labs, Exactera, Ning,
+  Greenfield Midstream, Coast, Relativity Media, Soylent, Kaiima, LinkedCare, Hubei Xingchen Technology, Gestcompost, Chengdu Komet, Raynovent,
+  Conversica, Cardinal Midstream Partners.
+  For all of them the Crunchbase figure is kept as a fin entry of kind "estimated" with source "Crunchbase cross-check (database row, unverified)",
+  so the scorer does not count it.
+ NO PAGE (17): the lead's figure is unverified and nothing else is confirmed:
+  Amphivena Therapeutics (amphivena.com redirects to a domain-sale page at hugedomains.com)
+  Forever Oceans (503 twice, then no connection)
+  Osum (503 three times; no Wikipedia article under two titles)
+  RenRenChe (bot check, see refused sites)
+  Lusix (the site returns only the words "Lusix Technologies"; /about 404)
+  Beijing Allcure Medical Technology (503 twice)
+  D1 Brands (site says only "under construction / Coming Soon")
+  Fund Ourselves (the domain now carries bingo-bonus affiliate content, not a company site)
+  Indian Oil Tanking (www.iotl.com does not resolve from this session; two iocl.com addresses 404)
+  Delta Hydrocarbons (www.deltahydrocarbons.com does not resolve from this session)
+  DataX (403, see refused sites; no ja.wikipedia article under データX)
+  The CrownX (no website in the lead; masangroup.com 403; the English Wikipedia article on Masan Group does not mention the name)
+  Renrendai (login page only)
+  SK Ritz (security error page, see refused sites)
+  Lead Laser (no website in the lead; the name alone does not identify a company)
+  INVIDI Technologies (406 page, see refused sites)
+  Norson Biotechnology (read thrown away, see below)
+ www.iotl.com and www.deltahydrocarbons.com failed to resolve: they may need to be allowed in the session's network settings, or may no longer exist.
+
+DUPS (11)
+ already delivered (3): TARS (= TARS Robotics, b03); Different Technologies (= Banco Plata: found.py ALREADY DELIVERED; check.py did NOT catch it);
+  Choreo Labs (= WSO2, on the lead's own Crunchbase id "wso2"; choreolabs.com answered 403)
+ listed (1): Jinfang Pharmaceutical (= GenFleet Therapeutics, 劲方医药, 2595.HK, read on genfleet.com)
+ not a separate company (4): Yuyuan Jewelry & Fashion Group (jewellery segment of listed Shanghai Yuyuan Tourist Mart, 600655.SH);
+  Cadre (now part of Willow Wealth, footer of cadre.com); Vodafone AG & Co. KG (arcor.de redirects to live.vodafone.de);
+  Barça Vision (a platform of FC Barcelona, already delivered)
+ merged away (1): Be Fibre ("BeFibre is now Zzoomm"; Zzoomm is a separate lead on the register)
+ not a commercial prospect (1): African Trade & Investment Development Insurance (multilateral development insurer)
+ Russian (1): Rodnie Polya (the lead's site is rif-rostov.ru; it answered 503, so no page was read)
+
+JUDGEMENT CALLS for whoever builds (each is also written in the record)
+ 1. Junlebao Dairy Group: its Hong Kong listing application was filed on 19 Jan 2026 and re-filed on 20 Aug 2026. My last search (7 Dec 2026)
+    found no report of a completed listing, but I did not read the exchange's own site. CHECK THE LISTING STATUS BEFORE IT IS SENT: if its shares
+    now trade it must come off. Also a food-safety incident in Hong Kong (Sept 2026) is in `compliance`, and a debt ratio of 76.6% in `distress`.
+ 2. Neuspera Medical: Route B on USD 88M of funding, but the "supporting strength" is commercial readiness (FDA approval June 2025, proposed
+    Medicare payment parity), not profit or revenue. A strict reader would leave it unqualified. The scorer puts any company with USD 75-100M
+    of page-stated funding on Route B whatever the note says.
+ 3. AVAIO Digital: Route C on a development pipeline (four campuses, 3.7 GW planned, a USD 6bn campus under construction, a Schneider Electric
+    partnership). Nothing is energised before 2027. AVAIO Digital is also a separate lead on the register: same company as this record.
+ 4. AppGuard (the lead "Blue Planet-works"): Route C on 23,000 customer companies and paid-in capital of JPY 8.7bn (about USD 58M, below the
+    funding band). The change of name rests on the redirect of blueplanet-works.com to appguard.co.jp; no page states it.
+ 5. iCrossing: wholly owned by Hearst, which is on the user's master (The Hearst Corporation). Kept and marked under the standing rule on
+    subsidiaries. I left `parent_backing` empty on purpose: the site says only "Backed by Hearst", with no amount, and a filled field would make
+    the scorer call it Route A on parent backing.
+ 6. Blued: qualifies on a 2018 round; since 2022 it is a wholly owned subsidiary (Multelements Limited) controlled by Newborn Town, whose own
+    listing I could not confirm on a page (parent_listed "requires verification"). All figures are from Wikipedia. A sensitive category in
+    several Grand Prix host countries.
+ 7. New Zealand Rugby: a rights holder that sells sponsorship; kept because earlier researchers kept leagues and unions. NZD is not in the
+    brief's rate table: I used 0.595, the rate implied by Sportcal's own conversion in the article read.
+ 8. WHILL: its company page does not say whether its shares are listed; written as non-public on that basis only. SK Ritz reads as SK REIT,
+    a real-estate investment trust: probably listed, not confirmed, so it sits on WATCH with a warning instead of DUPS.
+ 9. Different Technologies = Banco Plata: the link rests on the same chief executive (Neri Tollardo) on dif.tech and in an FF News article on
+    Plata, and the same business; no page names both.
+10. Cardinal Midstream Partners: the USD 752M at which it SOLD its Delaware Basin assets (June 2026) is recorded under signals, not as a fin
+    entry, so that a sale price does not count as the company's size.
+11. Soylent is now a brand of Starco Brands (Wikipedia; starcobrands.com lists it). Whether Starco's shares trade was not read: if they do,
+    Soylent may be better treated as a brand of a quoted company.
+12. Chengdu Komet and Raynovent are subsidiaries of listed Chinese groups (Jiangsu Yoke Technology; Guangdong Zhongsheng Pharmaceutical)
+    with their own sites; no figure of their own was found, so both are on WATCH.
+13. Velas: a former Ferrari partner (2021 announcement linked on its own home page); its token showed a market value of about USD 115,000.
+
+ACCESS
+ Sites that refused (final; not opened again unless stated):
+  renrenche.com: redirect to a 58.com verification (bot check) page.
+  choreolabs.com: 403.   data-x.co.jp: 403.   masangroup.com: 403.
+  scorpion.co: 403 on /news/ (the /about/ page had been read before; the site was not opened again).
+  invidi.com: redirected an automated request to a "406" page.
+  skreit.co.kr: redirected to a security error page (se-cu.com/error.html). I did not recognise this as a refusal at once and sent one more
+   request through the page reader, which answered 503. Nothing was obtained from either request.
+ READ THROWN AWAY: norson-bio.com. Its home page opened with curl's default agent; the page reader then answered 503 for the about page, and I
+  read that page with curl afterwards. Under the rule added on 30 Nov (a failed page-reader request is not a go-ahead to use curl) that read
+  is not used: the Norson record carries nothing from it and is listed above under NO PAGE.
+ Other failures (server errors, not refusals; nothing obtained): rif-rostov.ru, osumcorp.com, foreveroceans.com, junlebaoruye.com, allcure.cn,
+  cardinalmp.com (empty page), capitala.com (empty answer), bigpayme.com ("Under Maintenance"). pollypolymer.com answered 503 to curl first and
+  was then read normally with the page reader.
+ How pages were read: WebFetch, and a small helper (scratch_h538/pg.py) that calls curl with its default agent and prints only the lines that
+  match keywords; it saves nothing. One PDF (Wilton Re's press release of 25 Aug 2026, linked on its site) was saved by the page reader itself
+  into its own tool-results folder outside the repository and read from there.
+ Wikipedia answered normally (several 404s for titles that do not exist; articles read: Blued (app), Relativity Media, Soylent, New Zealand Rugby,
+  zh 君乐宝; Masan Group opened without a match).
+
+NEWS PAGE (brief_b03 point 10)
+ signals_checked "yes" for 20 of the 22 MAIN records. "no" for iCrossing (its /news address is 404) and Blued (heesay.com returns only a
+ script shell). Several "yes" records rest on a news LIST page whose items carry no date: those signals are marked "inferred" and say
+ "date is when read". WATCH: "yes" for 16 of 47; the other 31 include the 17 with no page.
+
+NOT DONE / GAPS
+ - Funding totals: no page-stated total or round was found for Virsec, Platform9, Scorpion, Airtime (mmhmm), Verge Labs, Exactera, Conversica,
+   Electrify, Highland Pellets, Greenfield Midstream, Raynovent, LinkedCare, PollyPolymer, Motion Brain, Hubei Xingchen. Several of them probably
+   passed USD 100M in rounds announced in 2020-2022: a search each would settle it (I had six in total).
+ - Coast: only the USD 35M round of Oct 2026 was found; the press page hides older items behind "Load more".
+ - Wilton Re: owner and balance sheet not read (its financial statements are on its site).
+ - WHILL, BigPay, DispatchHealth: funding amounts not found on a page.
+ - Head office not stated on the pages read for Pepper, Gate 52, Payactiv, Electrify, Airtime, Conversica, Virsec, CenterNode.
+
+NAMES MET ON THE WAY (not in my input)
+ Zzoomm (Be Fibre's new name; already a Crunchbase lead on the register), Willow Wealth (Cadre's owner; on the discovery register),
+ Medically Home (merged into DispatchHealth, June 2025), Starco Brands (owner of Soylent; on the user's older sheet), Newborn Town (controls
+ Blued), Forest Road (parent of CenterNode; researched in h533), Jiangsu Yoke Technology and Guangdong Zhongsheng Pharmaceutical (listed parents).
+
+WEBSEARCH (6 of 6)
+ 1 Different Technologies / Plata  2 Junlebao revenue and listing application  3 BigPay  4 SaveLive (found the Gate 52 name)
+ 5 New Zealand Rugby results  6 Junlebao listing status in Oct-Dec 2026 (no listing reported)
+
+SCRATCH (v2/batches/b03/scratch_h538/): pg.py (page helper), w.py and b1.py to b5.py (the scripts that wrote the records), check1.txt and
+ check2.txt (check.py output). No web page was saved to disk in the repository.
