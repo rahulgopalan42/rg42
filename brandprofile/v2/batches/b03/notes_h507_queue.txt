@@ -1,0 +1,83 @@
+NOTES h507_queue (queue mode). Input: in_h507.jsonl, 80 lines.
+Two runs: 30 Nov 2026 (cut off by the usage limit after 27 lines; it left no notes file) and 7 Dec 2026 (the other 53 lines).
+Every line of the first run was kept; nothing was researched twice. All 80 input lines now have one line in MAIN, WATCH or DUPS.
+
+TOTALS: MAIN 17 (5 from 30 Nov, 12 from 7 Dec) | WATCH 48 (15 + 33) | DUPS 15 (7 + 8).
+
+RESEARCHED ON 7 DEC
+MAIN (12):
+  Route A: POWER (Nordic electronics retailer; input 'POWER Sverige'), Bibit, RRJ Capital, Antiva Biosciences, Evida (input 'Evida Syd A/S').
+  Route B: ICT Truck & Trailer Parts, Stahmann Webster (input 'Stahmann').
+  Route C: OLA Energy (input 'OiLibya'), SHL (input 'CEB Talent'), MMR Research Worldwide (input 'Mathematical Market Research Limited'),
+           Sexy Tea (茶颜悦色), AGA Benefit Solutions.
+WATCH (33): Suma Móvil, Antioch (input 'Antioch logo'), Aftermath Services, Minghao Technology, Daito Co., Ltd. (input 'daito'),
+  Axion Ray (input 'Axion'), Kyuzan, INSEKTUM, CapLinked, MobiDeck, Odyssée Venture, GLICO Group (input 'Glico General Insurance Company'),
+  Beijing Ruifuxiang, Delitraiteur, Prabhat Dairy, Tenacia, AnDAPT, Celaton, ERS electronic, Grupo America Limpieza, Pragoti Industries,
+  Ningxia Qilixiang Goji, Ningxia Qiyuan Pharmaceutical, Real Foodservice, Hela Investment Holdings, Vista Higher Learning, Fatecsa,
+  Port City BPO, MCG (Holdings) Ltd, Mitu Robot, DATAFLUCT, Coramaze, Guapaletas.
+
+LEFT OUT ON 7 DEC (DUPS, 8)
+  same company as one already researched: Hipermercados Tottus SA (= Tottus, watch_r54_queue / ver_w62; new indicator in the DUPS line: 11,205 workers).
+  same prospect as another line of this file: Glico Healthcare (= GLICO Group).
+  merged away: Solaris Equipamentos (into Mills), Lowendal Group (LowendalMasaï bought by Ayming in 2015; Ayming IN MASTER).
+  not a separate company: Midland Manufacturing (brand of OPW / Dover), ISS Turkey (national entity of ISS), HFC Limited (bank of listed HF Group).
+  sanctions: Syriatel (EU 2011; on the US SDN list per Wikipedia; not checked on an official list). A compliance decision for the user.
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 says)
+  Real Foodservice: realfoodservice.com.au answered 503 twice; only the lead's ATO figure (AUD 157.4M total income 2024-25).
+  Hela Investment Holdings: norfund.no detail address 404, helaclothing.com did not resolve; only Wikipedia on Hela Apparel Holdings
+    (listed in Colombo; winding-up filing reported). The link between the two is not confirmed.
+  Fatecsa: fatecsa.com 503; only the family-business association's member list.
+  Port City BPO: its pages return a title only; the Clay bracket (USD 500M to 1B for 843 staff) is not plausible.
+  Tenacia, Coramaze, Mitu Robot, Minghao Technology: only the investor's portfolio page.
+
+THINGS THE BUILDER SHOULD KNOW
+  1. POWER: check.py answers IN MASTER for 'POWER International' because the master has 'Power International Holding'. That is another
+     company. This record is the Norwegian-owned electronics chain (owners AWILHELMSEN AS and Dolphin Invest AS, per the NTB release of
+     29 Apr 2026). The record is named 'POWER (Nordic electronics retailer)' so the exact check does not drop it; the alias
+     'POWER International AS' will raise a name-overlap pair: the answer is DIFFERENT.
+     Revenue is per national company (Norway NOK 8,350M, Sweden SEK 4,329M, both FY2025, both read on press releases); no consolidated
+     figure was read on a page. Denmark (DKK 3.79bn) was seen only in a search summary and is not in the record.
+  2. Evida: the only figures read are for SIX MONTHS (H1 2026: revenue DKK 685.3M, EBITDA DKK 283.5M). They are labelled so in
+     value_orig and period. The half-year EBITDA alone is above the yearly USD 20M test. The 2025 annual report PDF was over the
+     reader's 10 MB limit. A regulated state gas network: fit is rated at the bottom.
+  3. Bibit: cumulative equity USD 190M+ = the USD 110M total TechCrunch stated in May 2021 plus the later round of 'more than USD 80M'
+     (TechNode, 26 May 2022). Added by me; the later round is not inside the earlier total. Stockbit launched Bibit in 2019; Stockbit
+     is on the discovery register (disc_v12_sea_anz), not researched: one group.
+  4. Antiva: USD 137M is my sum of five rounds listed on the company's news page (headlines; the releases were not opened).
+  5. OLA Energy: compliance flag. Wikipedia names a Libyan state investment vehicle as parent; no official list was checked.
+     Station count differs between the company site (1,350) and Wikipedia (over 3,000).
+  6. RRJ Capital: the AUM (USD 16bn, 2024) is from a Wikipedia infobox, kind 'estimated'. The firm's site states no figure.
+  7. Stahmann Webster and Real Foodservice: the ATO figures are the lead's read of the official report; I did not re-open the data set.
+  8. Delitraiteur: Companyweb shows a column labelled 2026 (EUR 92.1M) and no 2025; the period is unclear, so FY2024 (EUR 73.3M, a loss)
+     is the figure in the record and the company is on WATCH, not Route B. Parent not confirmed on a page (Louis Delhaize is the
+     usual attribution and is on the master).
+  9. Prabhat Dairy is a brand of Lactalis's Indian company; 'Lactalis India' was left out by h93 as an entity of Groupe Lactalis
+     (IN MASTER). Written to WATCH with that said; the builder may prefer to leave it out.
+ 10. Search summaries were never used as a source of a figure. Where a fact was seen only in a search summary the record says so
+     in 'outstanding' or 'exception_note' (SHL staff about 2,600; Sexy Tea's Shenzhen opening; Vista Higher Learning's 2025 purchase;
+     PSP's later deals for Stahmann Webster).
+
+SITES THAT REFUSED (final; not read by any other route)
+  403: trendstop.levif.be (the lead's source for ICT and Delitraiteur; Companyweb used instead), vistahigherlearning.com,
+       stahmannwebster.com.au, opwfluidtransfer.com (where midlandmfg.com redirects), ict.eu (where ict.be redirects),
+       businesswire.com, commercialrealestate.com.au
+  429: unquote.com (the lead's source for CEB Talent)
+  405: fruitnet.com
+  503 (no content; left alone after one or two tries): realfoodservice.com.au, fatecsa.com, minghaotech.cn, coramaze.com, hfgroup.co.ke,
+       pragotiindustries.gov.bd, nbd.com.cn
+  502: qilixiang.com (a guessed address)
+  title or empty page only: portcitybpo.lk, power.no/om-power, baike.baidu.com, datafluct.com (too long for the reader), sexytea2013.com
+  did not resolve (guessed addresses; may not exist or may be outside the session's allowed network): grupoamerica.cl, helaclothing.com,
+       tenaciabio.com, solarisbrasil.com.br, mctruckandbus.com
+  iqi-inc.com (the address Qiming gives for Mitu Robot) now shows unrelated gambling content.
+  Wikipedia opened normally on 7 Dec (en and zh).
+
+WEBSEARCH: 6 of 6 used on 7 Dec (POWER group; Bibit funding; SHL; Sexy Tea stores; Stahmann Webster; Vista Higher Learning).
+  No search-engine results page was fetched. No browser user agent, cookie, feed, cache or mirror was used.
+  One PDF (Evida half-year report 2026) was read through WebFetch; the tool kept its own copy outside the project. Nothing was saved in v2/.
+
+NOT DONE
+  News pages could not be opened for Bibit, OLA Energy, ICT Truck & Trailer Parts, SHL and Stahmann Webster (signals_checked "no").
+  Filed accounts not opened: MMR (Companies House 02304169), MCG (Holdings) Ltd (07015689), SHL.
+  Owners not found: ICT Truck & Trailer Parts, Aftermath Services, CapLinked, Grupo America Limpieza, both Ningxia companies, Beijing Ruifuxiang.
