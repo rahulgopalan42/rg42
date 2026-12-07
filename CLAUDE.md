@@ -241,6 +241,10 @@ Standing points from it:
   z12_final_checks are at the head of `batches/b03/pending.txt`; check-ins: 1 Dec 00:10 UTC (Crunchbase cross-check from this session
   only) and 7 Dec 04:15 UTC (resume). When research resumes, run FIFTEEN at once, not twenty: with twenty the shared page reader's
   safety check was rate-limited and "no page" rows rose from about 10 to 25-39 a file.
+- RESEARCH RESUMED on 7 Dec 2026 04:24 UTC after the weekly reset (the user had not answered the 30 Nov question; the plan given
+  to them was to resume after the reset; they were told at once and can say stop). Fifteen at once; state and the cycle to follow:
+  top of `brandprofile/v2/CHECKPOINT.md`. The session had slept from 1 Dec 17:46 to 7 Dec 04:15 with a finished real estate file
+  unsent: a check-in delivered five days late is possible, so never leave a built file unsent at the end of a step.
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.

@@ -1,0 +1,54 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z11_final_checks. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 10, only for the companies marked (search) below.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+SITES ALREADY REFUSED: before you open a company's own site, read the notes in its record (grep the name): if a researcher wrote that a site refused (403, bot check, challenge page), that site stays off limits for you too, by any tool; use another public page.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Shiraishi Kogyo (Japan) | do its own shares trade
+2. Taiwan Sugar Corporation | do its own shares trade (state-owned)
+3. VinES Energy Solutions (Vietnam) | do its own shares trade; has it been merged into listed VinFast, so that it is no longer a company of its own
+4. Taiwan Golden Bee | do its own shares trade in Taiwan
+5. Togo Seisakusho (Japan) | do its own shares trade
+6. Viva Armenia | owner today: it was owned by Russia's MTS; has the sale closed, and to whom (search)
+7. VÚB banka (Slovakia) | do its own shares trade in Bratislava; share held by listed Intesa Sanpaolo (its own site refused an earlier researcher)
+8. Nexus AG (Germany) | have its shares stopped trading after the squeeze-out by TA Associates
+9. Viriyah Insurance (Thailand) | do its own shares trade in Bangkok
+10. Metro AEBE (My market / METRO Cash & Carry) (Greece) | do its own shares trade in Athens
+11. Millennium bim (Mozambique) | do its own shares trade on the Mozambique exchange; share held by listed Millennium bcp
+12. Geely Riddara | a company of its own, or a brand division of a listed Geely company
+13. Integral inženjering (Bosnia and Herzegovina) | do its own shares trade (Banja Luka exchange)
+14. Petrolimex Gas (Vietnam) | do its own shares trade in Vietnam
+15. KCH Energy | do its own shares trade
+16. Magnati Payments (UAE) | has it been folded into Network International, or is it still run as a company under its own name (search)
+17. porta Möbel (Germany) | has its takeover by XXXLutz closed, and is it still run under its own name (search)
+18. Tessner (ROLLER, Germany) | has the sale of ROLLER / Tessner to XXXLutz closed; who owns it today; is it still run under its own name
+19. Palace Resorts | does it own Baglioni Hotels, and who owns Palace Resorts itself, as a page states it
+20. Midmac (Qatar) | is it part of QIPCO (also on the list) with no management of its own, or a company of its own
+21. Uniview | owner today, and whether the owner's shares trade on an exchange
+22. Lutronic | has it merged with Cynosure into 'Cynosure Lutronic', and under which name does the company trade today
+23. Toys R Us Asia | owner today, and is it run as a company of its own
+24. AGUNSA (Chile) | do its own shares trade in Santiago, or only those of its parent Grupo Empresas Navieras
+25. Megger | owner today: has it been bought by listed ESCO Technologies and combined with Doble as 'Doble-Megger'; is Megger still a brand with its own management (search)
+26. Halo Service Solutions | does McLaren's own partner page list Halo / HaloITSM as a partner today (an earlier check found only the 2023 announcement)
+27. Ligga Telecom (Brazil) | after the sale of its broadband business to Brasil TecPar, does the company keep trading under its own name (search)
+28. Sun Resorts (Mauritius) | do its own shares trade on the Stock Exchange of Mauritius (it was left off the list as listed without a page; it is in dups_h420_queue.jsonl)
+29. Kestra | do the shares of Kestra Medical Technologies trade on Nasdaq (it was left off the list as listed on a search result only; it is in dups_h420_queue.jsonl)
+30. Syndicate Holding Group (Saudi Arabia) | what it is and who owns it, as a page states it (it is Al-Nassr's shirt sponsor; its owner is unverified) (search)
+31. Tree Digital (Saudi Arabia) | what it is and who owns it, as a page states it (sleeve sponsor of Al-Hilal; owner unverified) (search)
+32. J.C. Flowers & Co. | assets under management as its own site or a regulator's page states them (the record has only a Wikipedia figure)
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z11.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

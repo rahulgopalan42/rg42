@@ -1,6 +1,24 @@
 # Continuation checkpoint: non-public prospecting
 
-## REAL ESTATE LIST: CORRECTED COPY SENT 7 Dec 2026 04:19 UTC (newest)
+## STATE AT 7 Dec 2026 04:30 UTC: RESEARCH RESUMED (newest; read this first)
+
+The weekly limit reset on 7 Dec 04:00 UTC (two one-word probes ran at 04:21). The user never answered the question of 30 Nov
+(continue on Sonnet, add credits, or wait), so the plan they were given stands: resume after the reset, fifteen researchers at once
+(their go-ahead of 28 Nov: use every resource, do not ask again, schedule the continuation and report). Told to the user at the
+top of the 7 Dec message, with the expected life of the allowance (about seven to nine hours at this pace) so they can say stop.
+Running since 04:24: the fifteen keys cut off on 30 Nov (h500 to h513, z12_final_checks), each with a note to keep the lines
+already written. `batches/b03/pending.txt` holds 35 more keys: h517 to h546 (written 04:27 with `tools/qh.py 517 30`: 2,400 names,
+Crunchbase leads first; 2,625 tier-0 names left in the queue), then h514 to h516, clay_i22, clay_i23.
+As each researcher finishes: `tools/nx.sh "<note>"` (logs, pops the next key, snapshots), launch the key it prints with
+"Read the file .../batches/b03/prompts/<key>.txt and do exactly what it says" (default model, background). Keep fifteen running.
+Before the next file for the user: `tools/feedq.py --apply`, `tools/snip.py`, name-overlap pairs (`tools/newpairs.py`, reviewer
+prompts d45 onward, `dedupe_apply.py b03`), apply `scratch_final/decisions_z12.jsonl`, fact check of new flags (z13), build with
+`consolidated.py <xlsx> --research-only --plain --hold`, `tools/tier_sort.py`, `tools/diffsent.py`, `tools/to_xls.py`,
+`tools/cmp_xls.py`, one .xls card, `tools/list_page.py` and the page publish, `tools/coverage.py` and its card.
+If the limit is hit again: log the cut-off keys at the head of pending.txt, tell the user, set a check-in for the next reset.
+The sector lists (real estate, networking, marketing) are separate and delivered; their sections follow.
+
+## REAL ESTATE LIST: CORRECTED COPY SENT 7 Dec 2026 04:19 UTC
 
 The top-up of 1 Dec 17:30 UTC is done and sent (the session was idle from 1 Dec 17:46 to 7 Dec 04:15 with the file built and unsent).
 `reports/F1-Luxury-Real-Estate-Developers.xlsx` is the corrected copy: 259 ranked, Verification Required 12, F1 partners 4, left out

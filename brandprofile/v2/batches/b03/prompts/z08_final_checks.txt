@@ -1,0 +1,68 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z08_final_checks. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 14, only for the companies marked (search) below.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Amic Energy | who owns it today and where it is based; any Russian ownership
+2. Borusan Cat | owner (Borusan Holding, Turkey?); does it run a business in Russia today
+3. TMS International | owner today; do its own shares trade (its only figure is from 2012, when it was listed in New York)
+4. YUANBAO TECH | is it the Nasdaq-listed Yuanbao (YB)
+5. AFP Cuprum | do its own shares trade on the Santiago exchange
+6. Shinsegae Food | do its shares still trade on the Korea Exchange, or was it delisted in 2026
+7. W Concept | owner; do its own shares trade
+8. Budapest Stock Exchange | owner; do its own shares trade
+9. Arcada Company | turnover in its latest filed accounts (two figures disagree: RON 1,406M and EUR 124.7M)
+10. Angel Wealth | is it part of listed Angel One, or a separate company
+11. Saudi German Health | is it, or the company that runs its Saudi hospitals (Middle East Healthcare Company), listed on the Saudi exchange
+12. China Gezhouba Group | is it now only a unit inside listed China Energy Engineering (Energy China), or a company run on its own; newer revenue than 2014
+13. ME Elecmetal | owner; is its parent listed in Santiago; is ME Elecmetal run as its own company
+14. Paras Healthcare | have its shares started trading (an IPO was filed)
+15. CanSemi | do its own shares trade
+16. Quimpac | do its own shares trade in Lima
+17. Creative Sensor | do its own shares trade in Taiwan
+18. Dewan Group | which company this is and whether its own shares trade
+19. Sanming Steel | is this the Shenzhen-listed steel company or its unlisted parent group
+20. Exide Energy Solutions | wholly owned by listed Exide Industries? the amount the parent has invested, as a page states it
+21. Coswell | revenue as its own site or filed accounts state it (the figure on file is from an unsourced Wikipedia article)
+22. Cementos Melón | do its own shares trade in Santiago; 2024 revenue as a page states it
+23. De La Rue | do its shares still trade in London, or has it been taken private (by whom, when)
+24. Banistmo | owner today: has Bancolombia's sale completed, and to whom
+25. ARC Resources | acquisition by Shell: completed? do its own shares still trade
+26. Shockwave Medical | still run as its own company inside Johnson & Johnson (listed), or absorbed; the purchase price as a page states it
+27. Aeroporto di Bologna | are its own shares listed in Milan (it was left out as listed from memory)
+28. Pilot Thomas Logistics | owner: part of Pilot Company, or separate
+29. RadiciGroup | revenue as a page states it; owner
+30. Transmec Ro | the Romanian unit of Italy's Transmec Group, or a company of its own
+31. Westwell | ChiNext listing: have its shares started trading
+32. Kallyope | renamed TriGemX Bio? has its SPAC merger completed (listed)
+33. Soul | Hong Kong listing: have its shares started trading
+34. Brayleys Cars | merged into Athenea: still a company of its own
+35. Triodos Bank | are its depositary receipts listed on Euronext Amsterdam today
+36. STAR7 | are its shares listed on Euronext Growth Milan (check that market's list, not the main list)
+37. Taipei Financial Center Corporation | do its own shares trade on an exchange or the Taipei Exchange emerging board (search)
+38. Macquarie AirFinance | owner (search)
+39. Grupo Rey | do Rey Holdings' shares still trade on the Panama exchange (search)
+40. Berau Coal | does it still operate; owner today (search)
+41. Purefert Balkans | owner (search)
+42. Uzbekneftegaz | do its own shares trade; newer revenue than 2014 as a page states it
+43. China Pacific Construction Group | newer revenue than 2018 as a page states it
+44. Sofgen Pharma (formerly Procaps Group) | its 2024 revenue: one check found about USD 190M, its Form 20-F says USD 373.8M: which does the filing state
+45. Ping An HealthKonnect | the same company as Ping An Healthcare Management, or a different Ping An unit; do its own shares trade
+46. Behr AG | merged into MAHLE (it was left out as merged, not confirmed on a page)
+47. Getz Pharma | part of Getz Group (also on the list), or separately owned
+48. ANT1 Group | does it hold the Formula 1 broadcast rights in Greece today (a rights buyer, not a sponsor: KEEP either way; say what the page states)
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z08.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

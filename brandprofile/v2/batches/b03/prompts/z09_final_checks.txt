@@ -1,0 +1,66 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z09_final_checks. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 12, only for the companies marked (search) below.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Dynacom (Dynacom Tankers Management, Greece) | is the company, or its owner, under United States, European Union or United Kingdom sanctions today (search)
+2. Amplitude Surgical | have its shares been delisted from Euronext Paris after the Zydus offer
+3. Artefact (France) | have its shares been delisted from Euronext Paris; owner today
+4. Deves Insurance (Thailand) | do its own shares trade on the Stock Exchange of Thailand today
+5. FabHotels (Travelstack Tech, India) | have its shares started trading (the regulator approved an IPO)
+6. Inox Clean Energy | have its shares started trading (IPO papers filed in 2026)
+7. Curefoods | have its shares started trading (IPO approved)
+8. Emlak Katılım | have its shares started trading on Borsa Istanbul
+9. Özseç Beton | have its shares started trading on Borsa Istanbul
+10. CJ Darcl Logistics | have its shares started trading (IPO papers filed)
+11. Care Health Insurance (India) | owner; do its own shares trade
+12. Cpl (Cpl Resources, Ireland) | owner today; if the owner is Outsourcing Inc. of Japan, do that company's shares still trade (search)
+13. TRANSEL (Colombia) | is this Transelca, a company of the listed ISA group
+14. LEAD Group (LEAD School, India) | total equity funding as a page states it (search)
+15. C Spire | owner; revenue as a page states it, if any page does (search)
+16. Jiffy Lube | has Shell's sale of it to Monomoy Capital Partners closed; owner today (search)
+17. Fonds Finanz | owner today (search)
+18. Tahakom (Saudi Arabia) | owner as a company or official page states it; is it the same company as Tahakom Investments (also on the list) or its subsidiary
+19. Basler Electric | has Littelfuse's purchase closed; is it still run as its own company (search)
+20. ROKiT | does it hold a Formula 1 deal today (it was a Williams title sponsor until 2020); where is it based; owner (search)
+21. Gruppo Lunelli (Ferrari Trento) | does it hold a Formula 1 deal today, or did its deal end in 2024
+22. INDUAUTO SA (Ecuador) | do its own shares trade on the Quito or Guayaquil exchange, or is it only a bond issuer
+23. FISA Fundiciones Industriales (Ecuador) | do its own shares trade, or is it only a bond issuer
+24. BRQ Digital Solutions (Brazil) | do its own shares trade on B3, or is it only a debenture issuer
+25. MultiChoice | have its shares been delisted from the Johannesburg exchange after the Canal+ takeover; owner today
+26. Sfakianakis (Greece) | do its own shares trade on the Athens exchange today
+27. Curia Global | owner today; do its own shares trade
+28. Agiliti Health | was it delisted from New York after the THL take-private (2024)
+29. Madison Industries | did its subsidiary Madison Air list in New York in 2026; is Madison Industries itself unlisted
+30. Aeonmed (China) | do its own shares trade
+31. Groupe NSIA | do the group holding's own shares trade (its bank NSIA Banque CI is listed on the BRVM)
+32. Albwardy Investment | its relationship to Dubai-listed Spinneys; do Albwardy's own shares trade
+33. Ege Carpets (Denmark) | do its own shares trade on Nasdaq Copenhagen today
+34. Manutan | was it delisted from Euronext Paris in 2023; latest revenue as a page states it
+35. Cint | was it delisted from Nasdaq Stockholm in 2026 after a take-private; owner
+36. Seam (Norway) | owner today (Hanwha Engine?); is it still run as its own company
+37. Hovis | owner today; has its merger with Kingsmill (Allied Bakeries, part of listed Associated British Foods) completed, and who owns the merged company (search)
+38. Pet Supplies Plus | owner today
+39. eHi Car Services | owner today; do its own shares trade
+40. AliExpress | a company run on its own, or a unit of listed Alibaba with no separate management
+41. MACFit (Turkey) | who bought it, has the sale closed, and is the buyer listed (search)
+42. Jinling Hotels & Resorts (China) | is it the Shanghai-listed Jinling Hotel Corporation, a unit of it, or the unlisted parent group
+43. AMRI Hospitals (India) | it was left out as merged into Manipal Hospitals: is that right, or does it still trade as its own company
+44. Danube Home (United Arab Emirates) | it was left out as a unit of Danube Group: is it run as its own company
+45. Morrow Batteries (Norway) | it was left out as bankrupt (board filing, May 2026): confirm (search)
+46. Grupo Fictor (Brazil) | it was left out as in judicial reorganisation with a fraud investigation: confirm (search)
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z09.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

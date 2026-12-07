@@ -1,0 +1,50 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z12_final_checks. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 10, only for the companies marked (search) below.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+SITES ALREADY REFUSED: before you open a company's own site, read the notes in its record (grep the name): if a researcher wrote that a site refused (403, bot check, challenge page), that site stays off limits for you too, by any tool; use another public page.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. SkyWater | has IonQ's purchase of SkyWater Technology closed, and have SkyWater's own shares stopped trading on Nasdaq (search)
+2. Volue (Norway) | have its shares been delisted from Oslo Børs; owner today
+3. Suparma (Indonesia) | do its own shares trade on the Indonesia Stock Exchange
+4. Young Chang (Korea; HDC group) | do its own shares trade on the Korea Exchange
+5. Builtech Group (Belgium) | does it or its parent VDK Groep hold a current deal with the Dutch Grand Prix or another Formula 1 property (the checker lists a 'VDK' as a Dutch GP supporter)
+6. Farmec (Romania) | do its own shares trade on the Bucharest exchange (including its AeRO market)
+7. Bamburi Cement (Kenya) | have its shares been delisted from the Nairobi exchange after the Amsons takeover
+8. Erco Energy | is it the same company as Erco Energia (on the user's master): same site, same country, same business
+9. Kayne Anderson | is the firm itself listed (not its funds), and has a Bridgepoint takeover been announced or closed (search)
+10. Vinatex (Vietnam National Textile and Garment Group) | do its shares trade on Vietnam's UPCoM market or on an exchange
+11. New NAIA Infrastructure Corporation (Philippines) | is it a single-concession company set up only to run Manila's airport (then say so: REMOVE as a single-project vehicle)
+12. Dumarey Group (Belgium) | is it acquiring, or has it acquired, Alpine Racing SAS or a stake in the Alpine Formula 1 team (its site is said to say so) (search)
+13. MTC (Mobile Telecommunications Limited) (Namibia) | do its own shares trade on the Namibian Stock Exchange
+14. Movilnet (Venezuela) | is it, or its owner CANTV, named on a sanctions list that a page states (search)
+15. ASG Eye Hospital (India) | have its shares started trading after the IPO pre-filing reported for 30 Sep 2026
+16. Yarych Confectionery (Ukraine) | revenue, staff or owner as a page OTHER than yarych.com states them (yarych.com answered 429 and is off limits by any tool)
+17. Taiwan Sugar Corporation | SKIP unless a page other than taisugar.com.tw and the TWSE code page (both refused) says whether its shares trade
+18. 高顿教育 | what it is, who owns it and whether its own shares trade (it is in v2/batches/b03/r66_queue.jsonl)
+19. 北京房多多信息技术有限公司 | is it the operating company of Nasdaq-listed Fangdd, with no brand of its own (it is in h352_queue.jsonl)
+20. 星火教育 | what it is, who owns it and whether its own shares trade (r57_queue.jsonl)
+21. 三六六教育 | what it is and who owns it (r57_queue.jsonl)
+22. 北京明弘科贸有限责任公司 | what it is and who owns it (r57_queue.jsonl)
+23. 더케이텍 | what it is and who owns it (r57_queue.jsonl)
+24. شغل أون لاين | what it is and who owns it (r66_queue.jsonl)
+25. 深圳市城市投资发展(集团)有限公司 | what it is and who owns it; is it a public body rather than a commercial company (r66_queue.jsonl)
+26. 新鸥鹏企业管理集团有限公司 | what it is and who owns it (r66_queue.jsonl)
+27. Foyer | do its own shares trade (Luxembourg)
+28. Serena Energia | do its own shares trade on B3 in Brazil
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z12.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

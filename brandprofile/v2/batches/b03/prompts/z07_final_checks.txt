@@ -1,0 +1,68 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z07_final_checks. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 12, only for the companies marked (search) below.
+
+ACCESS RULE (overrides everything else): public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a site map, a cache, a mirror or a proxy; use a different public page or say UNCONFIRMED. A figure seen only in a search-result summary is not read on a page: say so. Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, one taken private, or one that has only filed for a listing stays: KEEP, with the fact in the finding.) Shares quoted only over the counter (K-OTC, NEEQ, OTC Expert Market): KEEP and say "OTC" in the finding; the user decides those.
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE. A past supply job or a deal held by a sister brand is not one: KEEP, with the fact in the finding.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been merged away or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and the page you found (value as the page gives it, period, URL), or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Bcomp | does it hold a current Formula 1 team, championship or Grand Prix partnership (it built McLaren's natural-fibre seat in 2021)
+2. Taipei Financial Center Corporation | do its own shares trade on an exchange (its site mentions a stock)
+3. A-Pro | are its own shares listed anywhere
+4. STAR7 | are its own shares listed (Euronext Growth Milan?)
+5. CTBC Bank | wholly owned by CTBC Financial Holding (listed in Taipei)? do its own shares trade?
+6. Zero One Automobile | filed for a Hong Kong listing: have its shares started trading
+7. Wupo Technology (物泊科技有限公司) | filed for a Hong Kong listing in June 2026: have its shares started trading
+8. Asensing | filed for a Hong Kong listing in 2026: have its shares started trading
+9. Jupiter Semiconductor | Hong Kong listing application: have its shares started trading
+10. DeepWay | listing application: have its shares started trading
+11. Xinmai Semiconductor | listing application: have its shares started trading
+12. Hangzhou Youyun Technology | listing application: have its shares started trading
+13. AmeriHealth Caritas | its revenue as a page states it (the USD 28.1bn figure was seen only in a search summary); owner
+14. Asahi Breweries | a subsidiary of listed Asahi Group Holdings: does Asahi Breweries itself hold a current F1 deal, or is it the group's Peroni brand (which company signs it)
+15. Fendt | an AGCO (listed) brand: is there a Fendt company with its own management, or only a brand
+16. Daewoong Bio | do its own shares trade (the parent Daewoong is listed)
+17. Dragados Offshore | against Dragados (already on the list): a company with its own management, or a unit of Dragados; owner (ACS, listed)
+18. Resorts World Las Vegas | owner (Genting Berhad, listed): run as its own company? and is Resorts World Sentosa only Genting Singapore's (listed) own business
+19. ITC Infotech | has it merged with or been sold to Happiest Minds; do its own shares trade
+20. TopCC | owner today (search)
+21. TX Markets | part of TX Group or of SMG Swiss Marketplace Group (both listed?): do its own shares trade
+22. Abano Healthcare | do its shares still trade on the NZX (search)
+23. Apex Logistics | owner today (Kuehne+Nagel, listed?): run as its own company (search)
+24. Almalyk MMC | do its own shares trade on the Tashkent exchange
+25. Berau Coal | does it still operate; owner today; do its shares trade (the 2012 figure is old)
+26. Zameen.com | owner: part of Dubizzle Group (already on the list)? run as its own company
+27. Nesma United Industries | part of Nesma Group (already on the list)? run as its own company
+28. Multienlace | owned by Konecta (on the user's master)? run as its own company (search)
+29. ARLANXEO | owner (Saudi Aramco, an F1 partner): run as its own company
+30. AlphaTauri | owner (Red Bull, which owns two F1 teams): is the fashion brand a company of its own
+31. Grupo Rey | do Rey Holdings' shares still trade on the Panama exchange; owner (search)
+32. Macquarie AirFinance | owner
+33. Sofgen Pharma (formerly Procaps Group) | revenue as its annual report or a filing states it; where its shares are quoted today
+34. HD Hyundai Chemical | revenue on a page you open (the KRW 5.77tn figure was seen only in a search summary); has it been renamed or merged
+35. Hadeed | the price PIF paid SABIC for it, on a page you open; completed?
+36. Blue Canyon Technologies | sale to MDA Space (listed): completed? price on a page you open; is the Blue Canyon name still used
+37. Indofil Industries | revenue on a page you open; do its own shares trade
+38. Vanti | revenue on a page you open (Colombia; owner Brookfield)
+39. ArisGlobal | sale to Dassault Systèmes (listed): completed?
+40. Constellation Oil Services | do its own shares trade in Oslo today (search)
+41. Motion Industries | owner (Genuine Parts, listed): has its own listing happened yet
+42. Musco Lighting | does it hold a current deal with the Abu Dhabi Grand Prix or Yas Marina Circuit (search)
+43. Shenzhen Huafuyang Supply Chain | its revenue as its Hong Kong listing application or another page states it (the RMB 9.17bn ranking figure looks like trade volume); listed yet?
+44. African Alliance Insurance | do its own shares trade (Nigerian Exchange) (search)
+45. Purefert Balkans | what it is and who owns it (7 staff and loss-making per one page)
+46. Australian Gas Networks | revenue on a page you open; owner (CK group, listed?)
+47. Asahi Kasei Medical | the price of its sale on a page you open; owner today
+48. Maxim Healthcare Services | revenue on a page you open (search)
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z07.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>", "fin": [{"metric": "revenue", "value_orig": "", "usd_m": 0, "period": "", "kind": "reported", "source": "url"}]} ("fin" only for FIX with a figure you read on the page). Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

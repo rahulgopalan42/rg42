@@ -1,0 +1,22 @@
+Batch 3 access audit, part 2: data feeds (Formula 1 sponsorship prospects, non-public companies). KEY: a03_feed_audit. Work in /home/user/rg42/brandprofile. Today is 30 November 2026.
+
+The user's rule: public pages only, read with the normal declared user agent; a refusal is final; and (in the briefs) do not use a private data feed or API that a page calls. Researchers have now reported that several earlier discovery sweeps read their lists through a data endpoint instead of the page: the FT / Statista growth rankings through the ranking page's table feed (y04), a Hurun list through "Hurun's API" (v09), an investor's portfolio through wp-json (v17), Flourish chart embeds (y15), a Korean chamber's board list feed (k27b), and the Norwegian register's official open-data accounts service (y12c and several queue researchers). Nobody has the whole picture. Your job is to produce it from the files in this repository. This is a READ-ONLY audit of local files: make NO web request of any kind (no WebFetch, no WebSearch, no curl to the internet), and do not edit, move or delete any research file.
+
+What to do:
+1. Search every notes file and scratch script for signs that data was read from an endpoint rather than a rendered page:
+   grep -rIl -i -E "wp-json|/api/|api\.|graphql|ajax|\.json|/feed|table-data|open ?data|endpoint|xhr|algolia|elasticsearch|_next/data|datawrapper|flourish|airtable|sheets\.googleapis|docs\.google\.com/spreadsheets" v2/batches/b03/notes_*.txt v2/batches/b03/scratch_*/ v2/discovery/clay/notes_*.txt 2>/dev/null
+   Read each hit in context (the notes say what was read and how). Ignore hits that are only local file names (in_*.jsonl, *.jsonl outputs) or the MCP database tools (Clay, Crunchbase), which are not web pages.
+2. For each source found, record: the task key; the site (host); what kind of endpoint it was, in plain words; whether the notes say a page or request had been refused before the endpoint was used (a refusal first makes it a breach, not a grey area); and classify it as one of:
+   A. "official open data": a government or regulator service or dataset published for reuse (for example data.brreg.no, data.gov.lv, a tax office's published file, SEC filings);
+   B. "page's own feed": an endpoint a web page calls to fill its own table or list (wp-json, a table-data API, a chart embed, a board list feed), with no refusal involved;
+   C. "after a refusal": an endpoint, cache, mirror or other route used after the site refused the normal request;
+   D. "not a feed after all": on reading the context it was an ordinary page, a downloadable document (PDF, XLSX, CSV linked for download on the page) or a local file.
+3. For every source in classes A, B and C, count what rests on it:
+   - discovery rows: lines of v2/batches/b03/disc_<task>*.jsonl (and v2/batches/b03/scratch_final/HELD_*.jsonl) whose source, evidence or figure text names that host or list;
+   - researched companies: lines of v2/batches/b0*/[a-z]*_*.jsonl and watch_*.jsonl (not in_, disc_, dups_, dec_ files) whose `fin[].source`, `alt_indicators[].source` or `sources` name that host. Give the count and up to 25 names per source.
+4. Note which of these are already set aside: v2/batches/b03/scratch_final/HELD_*.jsonl and QUARANTINED_*.jsonl files, v2/batches/b03/scratch_k21c/QUARANTINED_*.jsonl, v2/batches/b03/access_hold.json, and the host pattern FEED_HOST in v2/score.py.
+
+OUTPUT (write only in v2/batches/b03/scratch_final/):
+- feed_audit.jsonl: one JSON line per source: {"task": "...", "host": "...", "endpoint": "<plain words>", "class": "A|B|C|D", "refusal_first": true|false, "evidence": "<the sentence from the notes or script, with its file>", "disc_rows": 0, "researched": 0, "names": [], "already_set_aside": "<file or rule, or empty>"}
+- feed_audit.md: a short summary a non-technical reader can follow: a table of the class A, B and C sources (site, what was read, task, discovery rows, researched companies, already set aside or not), then totals per class, then anything you could not determine.
+Never run git. No invented facts: if the notes do not say how something was read, say "not stated". Final report under 150 words: number of sources per class, total discovery rows and researched companies per class, and which class B or C sources are not yet set aside.

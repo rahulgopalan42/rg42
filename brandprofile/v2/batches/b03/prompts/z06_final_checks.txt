@@ -1,0 +1,54 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z06_final_checks. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch limit: 10, only for the companies marked (search) below, where two earlier checks opened no page that settles the question.
+
+ACCESS RULE: public pages only, with WebFetch or with curl and its default user agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall is final for that site: do not retry it another way; use a different public page or say UNCONFIRMED. Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, or one taken private, stays: KEEP.)
+- A Russian or Belarusian company, or one majority-owned from Russia, is not eligible: REMOVE. A company with Russian plants, customers or history but owned elsewhere stays: KEEP, with the fact in the finding.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been wound up or is in liquidation and no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and page you found, or saying none was found.
+- Two names for one company: say which name the company uses today and which row to keep.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Sarten Ambalaj | does it own or run a plant in Russia today; who owns the group
+2. Feimaotui Electronics | owner: is it part of SCUD Group (listed in Hong Kong)? run as its own company?
+3. Barrenjoey Capital Partners | its merger with Magellan Financial Group (ASX-listed): completed? do its own shares trade today, and under which name
+4. Fairfield Residential | assets under management stated on its own site or its SEC Form ADV page (the lead gave it the same figure as another adviser)
+5. CK Line | owner; any Russian ownership (it runs one Korea-Russia route)
+6. PKP (Polskie Koleje Państwowe S.A.) | against PKP Intercity (already on the list): parent and subsidiary? whose revenue is the PLN 11.7bn
+7. Noksel Çelik Boru | are its own shares listed on Borsa Istanbul today (one researcher says listed; an earlier check did not find it on the exchange's list)
+8. Chryso | still run as its own company, or only a Saint-Gobain brand today
+9. RUHA ELEKTRİK A.Ş. | against Ruha Enerji: one company under two names, or two companies in one group? owner
+10. Freshippo | owner (Alibaba, listed): run as its own company? is it the same business as the Dutch retailer HEMA (it is not expected to be: confirm in one line)
+11. Yanwen Logistics | Hong Kong IPO: have its shares started trading
+12. Fayrix | where it is based and who owns it; Russian link today
+13. Anex Tour | where it is based and who owns it; Russian link today
+14. Smart Business Technologies | where it is based and who owns it; Russian link today
+15. Gresham Investment Management | owner (Nuveen / TIAA?); Nuveen is a Williams F1 partner
+16. Guangdong Brunp Recycling | owner (CATL, listed) and the stake it holds; run as its own company?
+17. JOMOO (九牧) | are its own shares listed anywhere
+18. Sichuan Shengtunxinzhe Technology | part of a listed group (Shengtun Mining?) or its own company
+19. Sichuan Jingbangda Logistics Technology | part of a listed group (JD Logistics?) or its own company
+20. Quickmart | did its shares start trading on the Nairobi exchange in November 2026
+21. TAO Digital | Cyient (listed) agreed to buy it: completed?
+22. TV8 | owner (Acun Medya, already on the list): run as its own company or a channel brand
+23. Sinai Cement Company | (search) are its own shares listed on the Egyptian Exchange today
+24. OneLogix Group | (search) has it left the Johannesburg exchange, and when
+25. VDK Groep | (search) is it the "VDK" named as a Dutch Grand Prix event supporter; what the company does
+26. Dreamport | (search) what it is, where it is based and who owns it
+27. Herbion | (search) where it is based and who owns it; Russian link
+28. Emerging Travel Group | (search) who owns it today; is Russia's Ostrovok still part of it
+29. Arabi Company | (search) is its parent Arabi Holding Group listed on Boursa Kuwait
+30. Flexiplan | (search) does it belong to Grupo EULEN (on the user's master)
+31. Lindcorp | (search) who owns it
+32. Darwish Interserve Facility Management | (search) owner; the same group as Darwish Holding (on the user's master)?
+33. EVERSANA | (search) owner and any revenue figure stated on a page
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z06.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>"}. Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

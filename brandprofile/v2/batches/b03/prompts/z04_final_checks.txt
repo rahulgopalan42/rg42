@@ -1,0 +1,62 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z04_final_checks. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch: 0 (WebFetch or curl with the declared user agent only). Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, or one taken private, stays: KEEP.)
+- A Russian company, or one majority-owned from Russia, is not eligible: REMOVE. A company with Russian plants, customers or history but owned elsewhere stays: KEEP, with the fact in the finding.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE.
+- A brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary run as a company whose parent is listed, is on the user's master or holds an F1 deal stays (KEEP) with the parent named in the finding: the user decides those.
+- A company that has closed, been wound up or gone through liquidation and is no longer trading: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and page you found, or saying none was found.
+- Two names for one company: say which name the company uses today.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Interpipe | Ukrainian steel pipe maker: any Russian ownership or operations today; financial distress
+2. Teltonika | Lithuanian: who owns it; a broadcaster reported in Jan 2025 that its goods reached Russia through third countries: record what a page says
+3. The LYCRA Company | Chapter 11 or restructuring: status and owner today
+4. Braganza | Swedish group: its airline (Braathens) in reconstruction: status of the group
+5. Emerging Travel Group | link to Ostrovok (Russia): where it is based and who owns it today
+6. Drylock Technologies | two plants in Russia: still owned by it; who owns the group
+7. Esmax | Chile fuel retailer: owner (Aramco, an F1 partner?)
+8. Yelmo Films | owner (Cinepolis, which is on the user's master?); is it a separate company from Yelmo Cines
+9. GW&K Investment Management | owner (Affiliated Managers Group, listed?) and assets under management stated on a page
+10. Housing.com | owner (REA India / listed REA Group?); its figures came from search summaries
+11. Seojin System | listed on KOSDAQ?
+12. Samudera Indonesia | listed in Jakarta?
+13. Unimer Group | listed in Casablanca?
+14. TTEP | what it is and who owns it (EPH, on the user's master?)
+15. Sinai Cement Company | listed in Egypt?
+16. Optimera Svenska AB | part of STARK Group (already delivered) or of Saint-Gobain (listed)? run as its own company?
+17. Dole Asia Holdings | owner (Itochu, listed?) and relation to listed Dole plc
+18. Glowforge | assignment for the benefit of creditors in Nov 2025: still trading, and at what size
+19. CAPTRUST | assets under advisement and assets under management as its own page states them
+20. Diamond Infrastructure Solutions | which company this is (the Dow / Macquarie venture?) and who owns it
+21. Kopenhagen (Grupo CRM) | owned by Nestle (listed; KitKat is F1's chocolate partner)? since when
+22. The Kings Toys | what it is (a magazine?)
+23. AdapVector | what it is (a small consultancy?)
+24. Contentful | bought by Salesforce (an F1 partner)? completed? still run as its own company
+25. Sagres | a brand of Central de Cervejas (Heineken, an F1 partner): a separate company?
+26. UnaFinancial | where it is based and who owns it (Russian link?)
+27. USI Advisors | part of USI Insurance Services (delivered in batch 2)?
+28. detikcom | owned by CT Corp (on the user's master)
+29. Dreamport | what it is (multi-level marketing?)
+30. InfoCert | owned by Tinexta (listed in Milan): run as its own company?
+31. Elif Plastik Ambalaj | owned by Huhtamaki (listed)? since when
+32. Oğuz Gıda | its figure rests on one ranking page: owner, and a second page for the figure if one exists
+33. Matheson Tri-Gas | against Nippon Sanso Matheson: one company under two names? parent Nippon Sanso Holdings (listed)
+34. Nippon Sanso Matheson | see 33: which name does the company use today
+35. Stream Realty Partners | owner; any revenue or assets figure on its own page
+36. Vista Alegre | left out as listed; its delisting was approved in May 2026: has it left the exchange
+37. Electronic Arts | left out as listed; a researcher read that it was taken private in 2026: is that completed, and who owns it
+38. Warner Bros. Discovery | left out as listed; a researcher read that it now belongs to Skydance / Paramount: is it still listed itself
+39. Ali Alghanim & Sons Group | left out as a repeat of the master's "Alghanim Sons Group": is that the same company (it is not Alghanim Industries / Yusuf A. Alghanim & Sons)
+40. Vacasa | owned by Casago since May 2025: delisted and run as its own company?
+41. Kering Eyewear | part of Kering (listed): run as its own company with its own management?
+42. Bashan | Turkish company on the ISO 500 list only: what it is and who owns it
+43. Noksel | Turkish steel pipe maker on the ISO 500 list only: owner and listing
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z04.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>"}. For 36 to 39 the action is about the present treatment: KEEP means leaving it out is right, FIX means it should be researched as a non-public company. Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.

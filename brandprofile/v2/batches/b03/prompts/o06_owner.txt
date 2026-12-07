@@ -1,0 +1,31 @@
+Batch 3 owner check under the fourth instruction of 29 Nov 2026 (Formula 1 sponsorship prospects, non-public companies). KEY: o06_owner. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Why: the companies in your INPUT file are on the list the user receives, but only because a ranking page (a provincial private-enterprise top 100, a prefectural revenue ranking, a rich list) gives them a revenue figure. Nobody has checked who owns them. A spot check found that half of six such companies were plants or units of stock-exchange-listed groups, which are not eligible. The user's rule: "Verify ... ownership and financial classifications using independent sources." For each company establish, on a page you opened, who owns it and whether it is a company in its own right.
+
+INPUT v2/batches/b03/in_o06.jsonl (every line): name, aliases, hq_country, hq_city, sector, desc, ranking_figure, ranking_page, ownership_type (unverified), file.
+OUTPUT v2/batches/b03/ver_o06.jsonl: ONE JSON line per company, appended as you go, in exactly this shape:
+
+    {"name": "<exactly as in the input>", "verified": "owner confirmed|owner not found|listed|closed|not a separate company",
+     "ownership_type": "founder-owned|family-owned|privately held group|subsidiary of listed group|subsidiary of private group|state-owned|joint venture|requires verification",
+     "parent_immediate": "", "parent_ultimate": "", "parent_listed": "listed|private|state|",
+     "website": "", "aliases": ["the legal name in the local language, if you found it"],
+     "fin": [{"metric": "revenue", "value_orig": "the figure as the page gives it, with currency", "usd_m": 0, "period": "FY2025", "published": "YYYY-MM", "kind": "reported|estimated", "source": "url"}],
+     "employees": "", "distress": "", "f1_deal": "", "verify_note": "<what the page says about ownership, in one or two sentences, and which pages refused>", "sources": ["url"]}
+
+For each company:
+1. Find its legal name in the local language (the ranking page gives it; open the ranking_page if the input has only an English rendering) and look for: its own site (about / group profile page), a Wikipedia or encyclopedia article, a local government, industry-association or news page that names its controlling shareholder or parent group, and for a suspected listed parent the parent's own page or annual report naming the unit.
+2. Decide:
+   - its OWN shares trade on an exchange (Shanghai, Shenzhen, Beijing, Hong Kong, Tokyo, or abroad): "verified": "listed", "distress": "LISTED: <exchange, code, url>". A company quoted only on an over-the-counter board (NEEQ in China, K-OTC in Korea) is NOT "listed": write "owner confirmed" or "owner not found" and put "OTC: <board, code, url>" in `distress`.
+   - it is a plant, production base, branch or regional sales unit of another company, with no management or brand of its own: "verified": "not a separate company", and name the owner in parent_immediate / parent_ultimate with parent_listed.
+   - it is a subsidiary run as a company (own management, own brand or own customers) of a larger group: "verified": "owner confirmed", ownership_type "subsidiary of listed group" or "subsidiary of private group", parents named, parent_listed filled, and add "own shares do not trade" to verify_note.
+   - an independent private, family, founder or state-owned company: "verified": "owner confirmed", with the owner or controlling shareholder as the page names it.
+   - it has closed, is in bankruptcy liquidation or has been absorbed: "verified": "closed".
+   - no page settles it: "verified": "owner not found", ownership_type "requires verification", and say in verify_note which pages you tried (at least three). Never guess an owner from the name alone; a name that contains a known group's name is a reason to look, not evidence.
+3. `fin`: only a figure for the company itself that a page OTHER than the input ranking page states (its own site, a filing, a second ranking). Leave it empty otherwise: do not copy the ranking figure.
+4. `f1_deal`: if a page shows it holds a current Formula 1 championship, team or Grand Prix partnership, say what, with the URL.
+
+WebSearch limit: one per company on average for the whole file (count them; stop when the allowance is used). Otherwise WebFetch, public pages only.
+ACCESS RULE (overrides everything else): public pages only, with your normal declared user agent: WebFetch, or curl with its default agent. Never send a browser user-agent string. A 403, a bot challenge, a login or pay wall, a robots refusal or a refusal by this session's permission check is FINAL for that site: do not retry it another way, do not use a data feed or API the page calls, a cache, a mirror or a proxy; record the site as refused in verify_note and use a different public source. Company-registry sites that ask for a login (qcc, tianyancha, aiqicha and the like) are refused: leave them.
+Write only your OUTPUT file; scratch in v2/batches/b03/scratch_o06/; do not save whole web pages. Never run git. No invented facts.
+Check at the end that every line parses as JSON and that every input company has exactly one line.
+Final report, under 100 words: companies done; owner confirmed (independent / subsidiary of a listed group / subsidiary of a private group / state-owned); not a separate company; listed; closed; owner not found; which kinds of page worked.

@@ -1,0 +1,66 @@
+Batch 3 final checker (Formula 1 sponsorship prospects, non-public companies). KEY: z03_final_checks. Work in /home/user/rg42/brandprofile. Today is 29 November 2026.
+
+Researchers flagged the companies below as needing one fact confirmed before the list goes to the user. For each one, open a page that settles the question (the company's own site or investor page, the exchange's own page, a regulator's page, or Wikipedia if nothing better opens) and record what the page says. Do not answer from memory: if no page opens, say UNCONFIRMED. WebSearch: 0 (WebFetch or curl with the declared user agent only). Space out Wikipedia requests.
+
+The rules that decide the action:
+- A company whose own shares trade on a stock exchange is not eligible: REMOVE. (A company with listed bonds only, or one taken private, stays: KEEP.)
+- A Russian company, or one majority-owned from Russia, is not eligible: REMOVE.
+- A company that itself holds a current Formula 1 deal (a team, the championship, or a Grand Prix) is not eligible: REMOVE.
+- A figure nobody read on a page must not stand: FIX, giving the figure and page you found, or saying none was found.
+- Otherwise KEEP, with a one-line note if something should be shown to the user.
+
+The companies and the question for each (the name as on the list | what to check):
+1. Lavoro | traded over the counter?
+2. Zeron | Hong Kong IPO?
+3. Coteminas | listing status
+4. Cresyn | listing status
+5. PRE (Prague) | listing status
+6. Enaex | listing status
+7. Star Assembly | link to Mercedes (F1)
+8. HX Expeditions | same company as Hurtigruten? creditor standstill
+9. Octopus Group | against Octopus Energy
+10. innogy | part of E.ON (listed)
+11. Konzum | parent Fortenova
+12. FL Technics | parent Avia Solutions Group
+13. FIFGROUP | parent Astra (listed)
+14. Jadlog | parent Geopost / DPD
+15. Ess-Food | part of Danish Crown
+16. Scan | which company
+17. Ushuaïa | part of Palladium Hotel Group
+18. ActiveFence | renamed Alice? "Alice" is on the user's Wave 1 sheet (AI Modes & Applications)
+19. dMed | merged into Caidya
+20. Caidya | against dMed
+21. TENEX.AI | F1 partner match may be a false name match
+22. INDEVCO Packaging Solutions | parent INDEVCO Group on the master
+23. Vanti | figures came from search summaries
+24. Food Concepts | traded over the counter (NASD OTC)?
+25. Mobly | listed on B3?
+26. Lemminkäinen | merged into YIT (listed)
+27. Merlo | on the Monza circuit partner page: current Grand Prix deal?
+28. NAS | now part of Menzies Aviation (on the master)?
+29. MR PORTER | no brand-level figure; part of a listed group
+30. MSB | listing unconfirmed
+31. Pacific Inter-Link | belongs to Hayel Saeed Anam (on the master)?
+32. Flexiplan | belongs to Grupo EULEN (on the master)?
+33. Sushang Construction Group | owner and listing not confirmed
+34. Readymix Israel | parent decision
+35. Sachsenmilch | parent decision
+36. Volta | name collides with Volta Charging
+37. Byrne Group | link to WBHO (listed)
+38. Infocom | delisting rests on a search summary
+39. ANE Logistics | delisting rests on a search summary
+40. ANE | delisting rests on a search summary
+41. Simetrik | 2025 round rests on a headline
+42. Greenworks | parent listed?
+43. bHIP | headquarters Texas or Taiwan
+44. Kimpton | an IHG brand since 2015 (listed parent): separate company?
+45. Italcer | majority-owned by Wienerberger (listed) since April 2026
+46. XL-BYG | against XL-BYGG (Sweden), delivered in batch 3
+47. Schibsted Media | figure is only the lead's
+48. KIRKBI | figure is only the lead's
+
+Extra rules for this round: a brand, plant or national unit with no management of its own is not a separate company: REMOVE and name the owner. A subsidiary whose parent is listed or is on the user's master stays (KEEP) with the parent named in the finding: the user decides those. Two names for one company: say which name the company uses today.
+
+The record for a name is in v2/batches/b0*/*.jsonl (grep the name). Do not edit any research file.
+
+OUTPUT: v2/batches/b03/scratch_final/decisions_z03.jsonl, one JSON line per company, appended as you go: {"n": 1, "name": "...", "finding": "<what the page says, with its date>", "url": "<the page>", "action": "KEEP|REMOVE|FIX|UNCONFIRMED", "why": "<one clause>"}. Write only in that folder. Never run git. No invented facts. Final report under 100 words: counts per action and the REMOVE names.
