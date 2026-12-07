@@ -78,7 +78,11 @@ def metrics(d):
         if STRICT and unverified_figure(f): continue
         y = year(f.get('period')) or year(f.get('published')) or 0
         cur = out.get(m)
-        if cur is None or y > (year(cur[1]) or year(cur[5]) or 0) or (y == (year(cur[1]) or 0) and v > cur[0] and m in ('equity_funding',)):
+        cy = (year(cur[1]) or year(cur[5]) or 0) if cur else 0
+        # equity funding is cumulative (the user's rule, brief_b04 rule 3: no date limit): the largest page-stated figure stands, because a
+        # later single round is not less than the total raised before it. Until 7 Dec 2026 the latest entry won, which put 63 companies
+        # below a total a page states (20 of them below a threshold they meet). Every other metric keeps "the latest figure".
+        if cur is None or (m == 'equity_funding' and (v > cur[0] or (v == cur[0] and y > cy))) or (m != 'equity_funding' and y > cy):
             out[m] = (v, str(f.get('period') or ''), str(f.get('kind') or 'reported').lower(), str(f.get('source') or ''), str(f.get('value_orig') or ''), str(f.get('published') or ''))
     return out
 def ctype(d):
