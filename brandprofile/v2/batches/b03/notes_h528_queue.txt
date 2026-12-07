@@ -1,0 +1,76 @@
+h528_queue - queue researcher, 7 Dec 2026. No earlier h528 output existed, so all 80 input lines were worked from the start.
+INPUT in_h528.jsonl: 80 lines, all worked: MAIN 33 (Route A 21, Route C 12, Route B 0), WATCH 30, DUPS 17. Not researched: none.
+WebSearch used: 6 of 6 (ADGT, Pine Gate, yfood, NYDIG, Fibe, The Sterling Group). Every figure taken from a search was then read on a page, or is marked as a search snippet.
+All pages were read with WebFetch (declared agent). No curl, no search-engine pages, no crunchbase.com, no LinkedIn, no data feeds. Nothing was saved to disk except these files and scratch_h528/ (helper w.py, check outputs, log.txt).
+
+COORDINATOR'S CORRECTION (received mid-run): rule 3 of brief_b04.md stands, so rounds may be summed. Three records were already written with one fin line per round and were left
+as they are (the coordinator adds the sums): Moonwalk Biosciences (USD 57M launch financing Jan 2024 + USD 70M Series B Sep 2026 = 127), Gate Bioscience (USD 60M Series A Nov 2023 +
+USD 65M Series B Nov 2025 = 125), Ontra (USD 40M Series A 2019 + USD 200M Series B 2021 = 240; its USD 70M Silicon Valley Bank financing of 2025 is recorded as debt and must not be added).
+GOQii (WATCH) was written after the correction with my sum of the two rounds that carry amounts (USD 23.4M; incomplete, one round has no amount).
+
+check.py (name with website, name alone, without legal suffix, English form, parents and former names; outputs in scratch_h528/check1-3.txt)
+ IN MASTER: Liverpool Football Club (as Liverpool FC), MOONTON GAMES (as Moonton), KPMG Ireland (KPMG).
+ ALREADY DELIVERED parents: City Football Group (Manchester City FC), Harvest Fund Management (Harvest Capital Management), Eurofarma (Momenta kept in WATCH and marked), Bain Capital (investor in Eaton Fiber).
+ IN MASTER parents, company kept as its own brand and marked: EDGE Group (HALCON), FAW Group (FAW Bestune), InPost (Mondial Relay), Tether (investor in Volcano Energy).
+ F1 PARTNER parents or partners: Nestle (yfood: kept and marked 'established' conflict), Verizon (Eaton Fiber builds Verizon Fiber), ByteDance (Moonton's owner per check.py).
+ LISTED?: Road King Infrastructure, Herbalife, LMW Limited, Dasa (Hospital Nove de Julho), ALTEN (MIGSO-PCUBED), Kelly Services (Motion Recruitment), Maersk, Mitsubishi Heavy Industries; 'Stone Ridge' matched Stoneridge (a different company).
+ POSSIBLE, all different companies: Premiership Rugby / Premier Inc.; Avoca / Avocado Green Brands; Cera / CeramTec and others; Fibe / FiberCop; Ontra / OnTrac; Familia / Familia Torres; Mother / Mother Dairy;
+  Momenta Farmaceutica / Momenta (robotics); ROX Motor: 'ROX' alone answers IN MASTER as Rox, which master_names shows on the AI Models & Applications tab (a different company); with its website ROX Motor is NEW.
+ Everything else NEW (many with the note 'older 48-tab sheet; allowed').
+
+MAIN (33)
+ Route A (21)
+  Moonwalk Biosciences (rounds USD 57M + 70M on its news page; no stated total); RAGT (lead named RAGT Semences; group revenue EUR 680m, year not stated; 58% founding families and managers);
+  Huatai Insurance Group (Chubb control per zh.wikipedia, 83% or 93.4%; registered capital RMB 4.022bn recorded as equity_funding with that label: re-label if registered capital should not count);
+  yfood (about EUR 150m FY2025; Nestle buying 100%, closing planned 3 Jul 2026, completion not read on a page); FAW Bestune (lead: FAW Pentium; CNY 8.55bn from five investors Sept 2025, Wikipedia; RUSSIA: main export market per Wikipedia);
+  Avoca AI (USD 125M Series B at USD 1bn valuation, banner on its site, undated); ADGT (USD 250M investment led by Blackstone funds, 26 Mar 2026; equity share not stated);
+  Regal Global Entertainment, formerly Cineworld (lead: Cineworld Parent; GBP 1.8bn revenue is FY2021 = old; 747 sites, 28,000 staff; renamed May 2026; no website opened, Wikipedia only);
+  Eaton Fiber (USD 1.5bn investment by Bain Capital and Tillman, 29 Jul 2026, recorded as transaction_value because the equity share is not stated); Cera ('over $600 million in annualised revenues', undated);
+  Fibe ('over $265 million raised to date' and INR 1,228 crore FY25 revenue, profit INR 114 crore, Entrackr; own site refused); Ontra (USD 200M Series B with Blackstone 2021); Tessl (USD 125M across seed and Series A, TechCrunch Nov 2024);
+  CloudBees ('over $250 million' and USD 150M revenue 2024, both Wikipedia); Gate Bioscience (rounds USD 60M + 65M); LeapXpert (USD 180M growth investment led by Riverwood, 30 Jun 2026);
+  ROX Motor (USD 1bn round: a Sept 2023 headline cited on Wikipedia, marked estimated); Mondial Relay (EUR 575.27m FY2022 = old, fr.wikipedia; Tour de France partner since 2024; parent InPost was taken private by Advent, FedEx, A&R and PPF,
+  completed 20 Nov 2026 per inpost.eu: this also affects the master's InPost row); Premialab (USD 220M strategic growth investment from KKR, 16 Dec 2025); NYDIG (USD 1bn equity round led by WestCap, Dec 2021 = old; now a power and AI compute business);
+  The Sterling Group (about USD 9.0bn AUM, its release of 25 Mar 2026).
+ Route C (12)
+  HALCON (USD 1bn contract 2019 + state-owned EDGE parent, both Wikipedia; own and group sites refused; weapons maker); Highland Electric Fleets (1,000+ buses, LA28 500-bus deal; funding not on a page);
+  Premiership Rugby / PREM Rugby (CVC 27% for GBP 200m in 2018; partners and broadcasters; a rights holder, rated near zero as a sponsor prospect); Alpha Generation (26 plants, SMECO 10-year contract, ArcLight-owned);
+  Laboratorio Teuto (4,000+ staff, almost 7bn units in 2024, Melo family); Lello Condominios (4,200 condominiums, 1,000+ staff); Lyon Engenharia (2,500+ staff, 6th in O Empreiteiro 2022);
+  Mother (five agencies in four countries, named clients; Clay's 3,171 staff is not credible); Mirafra Technologies (five countries, Qualcomm supplier awards); OTG (11 airports, bought OHM Concession Group Nov 2026);
+  Perdaman (USD 4.5bn urea project, Woodside and Incitec Pivot contracts, family-owned); JD Property (13 countries, listed REIT; SAME-BRAND subsidiary of listed JD.com: decide whether it stays).
+
+WATCH (30)
+ with something read on a page: Grupo PMZ (web shop only; stores and staff are Clay text), Grupo Pro Security, Ashvattha Therapeutics (USD 69M Series B 2022 only), HCL GUVI (HCL Group since 2022; Clay bracket not credible),
+  Hospital Nove de Julho (470 beds, Dasa-controlled; own site refused), IC Transportes (named customers only), Jobot (About page has no figures), Ossium Health, Collate, Volcano Energy (USD 250M is a 2023 commitment, not confirmed paid in),
+  XOi (owner not named; J.P. Morgan debt May 2026), Maersk Supply Service (main business sold to DOF Group in 2024 per da.wikipedia; what remains is unclear), Healthmap Solutions (200,000+ members; funding not on a page),
+  Cartography Biosciences (USD 67M Series B Oct 2025 only), Bali Care (German web shop; USD 225M Crunchbase figure implausible as equity), Momenta Farmaceutica (Eurofarma subsidiary per pt.wikipedia; own site refused),
+  GOQii (USD 23.4M found, not 124M), EdenRoc Sciences (100+ staff), Wildtype (FDA cleared 2025; funding not on a page), Motion Recruitment ('a Kelly Company' per the lead; Kelly's investor site refused).
+ NO PAGE (written with the lead's figure marked unverified): Grupo TCC (site gave page titles only), Jiangsu Yuguan (503 twice), Sanyu Education / Better Sun Education (no website), Shanghai Yupei Group (503 twice), MIGSO-PCUBED (403),
+  Black Giant (no website), Mobi Logistica (403), Hong Kong Energy Investment Group (no website), Shanghai Gesi Xinxi Jishu (address does not resolve), Apollo - Bullrock Community Solar Partners (no website; the name reads as a financing vehicle:
+  if a page confirms it, move to DUPS as not a commercial prospect).
+
+LEFT OUT (DUPS 17)
+ IN MASTER: Liverpool Football Club, MOONTON GAMES, KPMG Ireland (national member firm of KPMG).
+ already delivered as the parent: Manchester City Football Club (City Football Group), Harvest Capital Management (Harvest Fund Management subsidiary, same brand).
+ listed: JK Agri Genetics Limited (SEBI LODR disclosures on its own site; exchange code not read), E Ink Holdings (TPEx 8069).
+ not a separate company: Road King Expressway International (toll-road arm of listed Road King Infrastructure, HK 1098; parent in offshore restructuring with a 70% disposal of a subsidiary proposed 23 Nov 2026: re-check if the roads are sold),
+  Herbalife International India, Knorr-Bremse Technology Center India, LMW Advanced Technology Centre (plant of listed LMW), Keolis.MHI (one-contract Dubai Metro joint venture of Keolis, IN MASTER).
+ closed or wound down: ByHeart (own site: 'discontinued and is not relaunching' after the Nov 2025 botulism recall), Pine Gate Renewables (Chapter 11 completed Apr 2026 after five asset sales), MPC (defunct 2026, absorbed into The Mill / TransPerfect).
+ F1: Mercedes-AMG PETRONAS Formula One Team (a team). Russian: Familia (famil.ru; ru.wikipedia: Russian store chain).
+
+FOR THE COORDINATOR TO DECIDE OR CHECK
+ - Same-brand or parent questions: JD Property; yfood (Nestle is an F1 partner); Mondial Relay and HALCON and FAW Bestune (parents IN MASTER); Momenta (parent delivered); Premiership Rugby (a rights holder).
+ - Old figures that still set the route: NYDIG (2021), Regal / Cineworld (FY2021), Mondial Relay (FY2022), Premiership Rugby (2018), HALCON (2019).
+ - Figures whose equity share is not stated on a page: ADGT USD 250M, LeapXpert USD 180M, Premialab USD 220M (all called 'investment'); Eaton Fiber USD 1.5bn (recorded as a transaction).
+ - Lead sector labels were wrong for several Crunchbase and portfolio leads (all 'Diversified & Other'; Collate was 'Utilities'); sectors were set from the pages read.
+ - Clay brackets that are plainly wrong for the business: HCL GUVI, Lello Condominios, Mother, Lyon Engenharia, Mirafra, Grupo Pro Security.
+
+REFUSED SITES (403; not requested again by any tool): halcon.ae, edgegroup.ae, h9j.com.br, fibe.in, migso-pcubed.com, mobi.com.br, momentafarma.com.br, mondialrelay.fr, businesswire.com, nestle.de, blockworks.co, ir.kellyservices.com.
+503 (service unavailable): roadkingexpressway.com, yuguanchina.com (twice), yupeigroup.com (twice), pgrenewables.com, pinegaterenewables.com, maersksupplyservice.com (twice), sterling-group.com home page (twice);
+ one sterling-group.com press release, found through WebSearch, opened normally with the same tool later and is the only Sterling page used.
+Did not resolve: www.scas-sh.com. Redirect not followed by the reader: bullrockrenewables.com (307).
+Empty or script-only for the page reader: tcc.com.co (home and /nosotros: titles only), goqii.com, highlandfleets.com/news, famil.ru.
+404 on guessed addresses: byheart.com/pages/about; guvi.in/about-us; xoi.io/about; ontra.ai/about; cloudbees.com/company/about-us; nydig.com/about; alphagen.com/about and /news; eatonfiber.com/news; otgexp.com/about;
+ leapxpert.com/news; healthmapsolutions.com/news; pmz.com.br/institucional/quem-somos; perdaman.com/chemicals-and-fertilisers; collate.com/blog; jobot.com/press; apmoller.com/portfolio; chubb.com who-we-are; a Chubb news item;
+ indexventures.com/companies/tessl; Wikipedia titles Huatai_Insurance_Group, YFood (en, de), Yfood (de), Pine_Gate_Renewables, The_Sterling_Group, Perdaman, Highland_Electric_Fleets, NYDIG, OTG_Management, Maersk_Supply_Service (en),
+ China_Logistics_Property_Holdings (en), 中国物流资产 (zh).
+Wikipedia opened normally today (en, fr, pt, zh, da, ru).
