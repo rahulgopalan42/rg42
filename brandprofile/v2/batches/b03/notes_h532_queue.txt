@@ -1,0 +1,95 @@
+h532_queue NOTES (queue researcher, 7 Dec 2026). INPUT in_h532.jsonl: 80 lines, all worked.
+
+RESULT: MAIN 27 (Route A 13, Route C 14), WATCH 41 (12 of them 'no page'), DUPS 12. Every line parses as JSON; no name or input
+appears twice across the three files. WebSearch used 6 of 6 (Anderon, Envisics, Pair Eyewear, Global Eggs, Canyon Ranch, Flagship);
+every figure a search showed was then read on a page, except Canyon Ranch's preferred equity (see below).
+check.py run on every name with and without website, on names without suffix, English and Chinese forms, aliases and parents
+(scratch_h532/check1.txt, check2.txt, check3.txt, check_final.txt).
+Coordinator's correction applied: one total is my own sum of listed rounds (Arrakis: Series A USD 38M 2017 + Series B USD 75M 2019 =
+USD 113M, said so in value_orig). Elsewhere a page-stated total or a single round is recorded as the page gives it.
+
+MAIN, Route A (13)
+- Flagship Pioneering: AUM USD 14bn (own release, 10 Jul 2024).
+- Global Eggs: combined 2024 revenue over USD 2bn (owner's statement, Reuters via The Poultry Site, 1 Apr 2025); BTG Pactual USD 300M
+  for 11%. The USD 1.1bn Hillandale purchase is NOT entered as its size. CHECK LISTING: a New York IPO was planned in 2025.
+- Anderon: new IBM company (quantum foundry, Albany); IBM to put in USD 1bn cash (IBM newsroom, 21 May 2026, letter of intent).
+  Parent IBM is a current F1 partner (Ferrari): recorded as an established conflict. Qualifies on parent backing.
+- Anchor Point Transmission: USD 1.0bn equity COMMITMENT from ArcLight funds (own site, 24 Aug 2026).
+- Qingtao Energy (Qingtao Development): valuation above RMB 20bn on its own About page, undated (site footer 2022).
+- Venturous Group: 'more than US$152 million for our Series A and B combined' (own site, no dates).
+- Pair Eyewear: total venture capital USD 145M (TechCrunch, 10 Oct 2023).
+- Spryker: USD 130M Series C, 2020 (own About page); a 2025 capital raise is listed on its news page without an amount.
+- Envisics: USD 100M Series C closed Sept 2023 (TechCrunch); valuation USD 500M at the March 2023 tranche.
+- Caldera Therapeutics: USD 112.5M launch financing (own site, Jan 2026). CHECK LISTING: merger agreement with Synlogic (29 Jul 2026).
+- Karma Automotive: USD 100M from outside investors, July 2020 (Wikipedia) plus Wanxiang backing. Wanxiang Group is on the master
+  as a left-out name; Karma kept as its own brand with the parent marked.
+- Built Robotics: USD 112M total across Series A, B, C (Wikipedia); 11-50 staff; company site refused (403).
+- Arrakis Therapeutics: USD 113M, my sum of two rounds on its news page.
+
+MAIN, Route C (14): XINYI Information Technology, Expreso Oro Negro, Fokker Services Group, FOLKS VFX, Xoxoday, Drawbridge Realty
+(AUM USD 2.68bn is below the Route A line: counted as an indicator), Upperline Health, Gulian Medical (the lead's 'CARE ALLIANCE'),
+HME, Hypertec Group, Gómez-Acebo & Pombo, Trove (thin: customer logos and a two-continent footprint), Canyon Ranch, Clēnera.
+- Canyon Ranch: the page I could open (Hospitality Net, 27 Jul 2023) gives 'additional $150 Million Investment' from VICI in its
+  headline without saying equity or loan; 'up to USD 150M preferred equity plus about USD 150M mortgage' was seen ONLY in a search
+  result (Business Wire and a law-firm page refused with 403), so that line is kind estimated, source 'search snippet of ...', and
+  the company is on Route C, not on equity. The headline amount sits under debt_funding only so that nothing counts it as equity.
+- Clēnera: 90.1% owned by Enlight (TASE and Nasdaq: ENLT per Wikipedia) since June 2021; own brand; parent marked.
+
+WATCH (41): no route shown. With a page: Exactech, AviadoBio, Shanshu Technology (Cardinal Operations), XLMEC, Tecfil, Ultromics
+(USD 55M Series C, July 2025, is the only page-stated round), Symend, Waaree Energy Storage System, FTL Gym, FUJIFILM Sonosite,
+Absaroka Energy, Allonda, Imvision Innovation, Proweb Tech Solution, Grupo Macor, Gunnebo Entrance Control, Yizhu Technology,
+Hammer Distribution, Hello Sunshine, Daybreak, Lifordi, Isprava, Arch Telecom (the lead's iMobile US), Lungpacer Medical,
+Erisha E Mobility, Kanjiko do Brasil, Seahi Robotics, Gravia, Love What Matters.
+
+NO PAGE (12, in WATCH with the lead's figure marked unverified)
+- Feinno: feinno.com does not resolve. Parent's listing read on zh.wikipedia (神州泰岳, ChiNext 300002); the subsidiary link is the lead's text.
+- Dinghe Insurance: edhic.com 503 twice; Baidu Baike returned no text; zh.wikipedia 404.
+- GFL Logística: gflogistica.com.br 503 twice.          - Global Wings: globalwings.com.cn 503 twice.
+- Fulian Integrated: unicompound.com 503 twice.          - Lionbridge Financing Leasing: sqcapital.cn 503 twice; zh.wikipedia 404.
+- Gaylin Holdings: gaylin.com redirects to a domain-sale page; Wikipedia 404. Listing and status NOT confirmed.
+- MOSS Intelligence: mosi-ai.com does not resolve.       - Carzam: carzam.co.uk does not resolve (twice); may no longer trade (not confirmed).
+- Hotayi Electronic: hotayi.com 403 (refused).           - iFM Facilities Management: ifmuae.net 403 (refused).
+- M.T.M. Ship Management: mtmshipmanagement.com 403 (refused); no second address of the group tried.
+Waaree Energy Storage System is close to this group: only the parent's page titles loaded (text truncated).
+
+SITES THAT REFUSED (not requested again, no other tool used): builtrobotics.com 403, hotayi.com 403, ifmuae.net 403,
+mtmshipmanagement.com 403, businesswire.com 403, hsfkramer.com 403 (Kramer Levin's page after its redirect), canyonranch.com 406.
+Did not open for other reasons: sonosite.com (redirect loop, twice), gunneboentrancecontrol.com (307 with no content, three
+tries), the six sites with 503 above, three hosts that do not resolve (feinno.com, mosi-ai.com, rethinkrobotics.com) and
+carzam.co.uk (name lookup failed twice). No search-engine result page was fetched; no curl was used at all.
+
+LEFT OUT (DUPS 12)
+- Jagex: IN MASTER.   - Grupo Amper: listed (Madrid and Barcelona, AMP).   - Mirae Asset Capital Markets India: Mirae Asset is on the master.
+- Khansaheb Facilities Management: same brand as Khansaheb Civil Engineering on the master (not opened on a page).
+- Disney Streaming: division of Disney (site redirects to the Disney+ press site).
+- Biomat USA: Grifols plasma arm trading as Grifols; Grifols listed (BMAD GRF, Nasdaq GRFS).
+- Summit Ridge Energy and Apollo (JV): a financing vehicle with no website (not confirmed on a page).
+- Gibson Innovations: domain parked for sale; 'part of Gibson Brands' per the lead; Gibson delivered in b03.
+- Unbabel: assets sold to TransPerfect for USD 5.7M in Aug 2025 (Wikipedia); TransPerfect is on the master.
+- Rethink Robotics: defunct (2018, relaunch shut 2025).   - Xilis: 'Xilis, Inc. has closed.' (own site).
+- Goldiran: Iranian company, compliance exclusion on the lead's data only: reviewer to confirm.
+
+CORRECTIONS TO LEADS
+- 'CARE ALLIANCE' = 顾连医疗 (Gulian Medical, Shanghai), a member of 新风天域集团 (New Frontier Group, Hong Kong): 30 institutions, 8,000 beds.
+- 'Cardinal Operations' = 杉数科技 (Shanshu Technology), Shanghai. 'Qingtao Development' = 清陶能源, Kunshan. 'XLMEC' = 重庆芯联微电子, registered 27 Oct 2023.
+- 'Anderon' is the IBM quantum foundry announced in May 2026, not an older company. 'Daybreak' (daybreak.ai) is AI planning software, not Daybreak Game Company.
+- 'iMobile US' now trades as Arch Telecom. 'Gravia' at the lead's address is a Brasília steel and building-materials business: the Crunchbase row may mean another company.
+- Database figures that pages contradict: Love What Matters (Clay: 993 staff, USD 200M+; its About page lists five people), Hello Sunshine
+  (Clay: 918 staff; Wikipedia: about half of roughly 60 staff cut in Oct 2026), Proweb Tech Solution (Crunchbase USD 150M; a template site),
+  Expreso Oro Negro and FTL Gym (Clay USD 200M+ looks too high). Crunchbase USD 1,000M rows for Absaroka Energy, Erisha E Mobility and
+  XLMEC look like project or announced investment, not equity raised (my reading, not confirmed).
+- Hello Sunshine: bought back from Candle Media by Reese Witherspoon and Mediawan in Oct 2026 'for a fraction' of the 2021 USD 900M
+  valuation; the 2021 figure is NOT entered in fin. Mediawan was delivered in batch 2.
+- Gunnebo Entrance Control: gunnebo.com announces an agreement to sell it to ASSA ABLOY (date and terms not on the page).
+
+FOR THE REVIEWER
+- Listing to check before use: Caldera (Synlogic merger), Global Eggs (IPO plan), Gaylin Holdings, Waaree Energy Storage (parent's listing not read).
+- Same-brand question: FUJIFILM Sonosite (wholly owned by listed Fujifilm, parent's name in the trading name) is in WATCH with the parent marked.
+- Aliases 'Plum' (Xoxoday), 'GA_P' (Gómez-Acebo & Pombo) and 'Hammer' were left out of the alias lists because check.py matches them to other companies.
+- Category conflicts were written against the roster paragraph in brief_check.md.
+- signals_checked is 'no' for Built Robotics and Canyon Ranch in MAIN (their own sites refused); for both no news since Dec 2024 was read.
+
+NOT DONE
+- No owner found on a page for Fokker Services Group, HME, Hypertec, Drawbridge Realty, Upperline Health, Tecfil, Exactech.
+- Fokker Services Group's 2024 and 2025 annual reports (linked on its About page) were not read: a revenue figure is probably there.
+- Spryker's 2025 'capital boost' release and Ultromics' Series C release were listed but not opened (totals may be stated there).
