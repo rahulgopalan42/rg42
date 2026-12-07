@@ -1,0 +1,91 @@
+NOTES h530_queue (queue mode), researched 7 December 2026. INPUT v2/batches/b03/in_h530.jsonl: 80 lines, all worked through.
+MAIN 26, WATCH 30, DUPS 24 (26 + 30 + 24 = 80; every input name appears once; every line parses as JSON).
+
+RESEARCHED: MAIN (26)
+ Route A (13): Qventus, Flapping Airplanes, Town, River AI, Coder, Spotnana, Corvia Medical, Contraline, Neurosterix, Semi-Tech Group (赛美特, lead name 'Semitech'),
+   CityMD, Ornikar, Synctera.
+ Route B (2): Magic Spoon, HTEC Hydrogen Technology & Energy.
+ Route C (11): Trivia Trens, V4 Company, VaynerMedia, We Are Social, Sanas, ARISE IIP, gamma., Vishvaraj Environment, Yarra Trams, ALDIA Logística, Alsaif Express.
+
+RESEARCHED: WATCH, a page opened but no route shown (18)
+ Inceptive, myLaurel, Parallax, Unimark Remedies, COUR Pharmaceuticals, HAYA Therapeutics, Virtana, Crossbeam, OncoResponse (investor page only), Track (lead name 'Synq'),
+ AML, Anjos da Guarda Segurança, Levenseat, AERTEC, VNR Seeds, Amarante International, Ambry Genetics, Freeview (Everyone TV).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (12; field "no_page": "yes")
+ Shoreline Biosciences (site 404 at both addresses: may have closed), TOOLS Digital Services (toolsds.com 403), UCB Power (ucbpower.com.br 403),
+ Atom Bioscience & Pharmaceutical (atomthera.com 503), Artosyn (artosyn.cn 503), China Overseas Personnel Service (cnsc.com.cn 503), WHB Automotive (503), myTVS (mytvs.in 503),
+ BayoTech (bayotech.us 503, Retry-After 600), Medici Living Group (522), BioMotiv (503), Bravera Bio (no website in the lead).
+ For these twelve nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (24)
+ On the master or same brand as a master entry (8): Times Network (Times Group), Unimed Curitiba, Unimed Grande Florianópolis, Unimed Porto Alegre (Unimed),
+   Al Shirawi Facilities Management (Al Shirawi Group), A.Menarini Diagnostics (Menarini Group), ARCA Defense (Arca Savunma), Aesculap (US) (B. Braun).
+ F1 partner and national sales entity (1): Audi España.
+ Listed (3 confirmed, 2 not fully confirmed): PHC Holdings (TSE 6523), Dazhong Dianping (merged into Meituan, SEHK 3690), Allist Pharmaceuticals (STAR Market IPO Dec 2020);
+   Yixin Capital (probably listed, NOT confirmed on a page), Cloudbreak Therapeutics (group site has 'Listing Documents' and 'Stock Chart' pages; exchange and code not read).
+ Not a separate company (3): Veolia Italia, Aeromexico Cargo, Cumulus Data (campus sold by Talen Energy to AWS for USD 650M, March 2024).
+ Closed (1): ENOVATE Motors (defunct 2024).
+ Single-project or holding vehicles (4): Transnordestina Logística (same company as 'Companhia Ferroviária do Nordeste' in dups_h503_queue), Repsol-Renewable Energy Portfolio,
+   Safehold-Brookfield Ground Lease JV, Egypt Renewables Holdings B.V (the last three inferred from the name alone: no website, no page opened).
+ Not a commercial prospect (1): Learner-Centered Collaborative (the Crunchbase row is AltSchool's funding history).
+ Already researched in this batch (1): Wiser Educação (MAIN in h503_queue).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Rounds are recorded ONE BY ONE, as each page gives them; no total I added myself is written as a figure anywhere. Companies placed in MAIN Route A because the
+    rounds LISTED on a page pass USD 100M together while no page states a total: Corvia Medical (55 + 54 + 34 + 9), Spotnana (75 + 41), Coder (Series C 90 + Series B total 65),
+    Contraline (92.5 + a page-stated 17.9 'raised to date' in 2022), Synctera (24.5 + 15 + 18.6 + 15 + 33, undated headlines). If the scorer takes only the latest
+    figure per metric they will not qualify by themselves: Spotnana, Coder and Contraline then sit in the Route B band (75 to under 100); Corvia and Synctera fall below it.
+    Qualify on a single round or a page-stated total without any adding: Qventus (105 and 100), Flapping Airplanes (180), Town (108; valuation 1,000), River AI (1,100),
+    Neurosterix ('$170M raised to date'), Semi-Tech (valuation RMB 7.3bn; financing over RMB 800M), Ornikar (EUR 100M).
+ 2. Press-reported, not company-confirmed, recorded as 'estimated': Flapping Airplanes' USD 1bn round and USD 6bn valuation (Bloomberg report repeated by The Next Web).
+    ARISE IIP's AfDB USD 100M is 'estimated' because the page does not say equity or loan.
+ 3. Judgement calls the reviewer may reverse:
+    - Times Network went to DUPS as part of the Times Group on the master. Wikipedia says the group was divided in May 2023 (broadcast with Vineet Jain, print with Samir Jain);
+      if the master entry means only the print company, Times Network is a separate prospect.
+    - Yixin Capital and Cloudbreak Therapeutics are in DUPS as listed without a page that states the exchange and code (details in each line).
+    - Yarra Trams is in MAIN although both joint-venture parents (Transdev, John Holland) are already delivered; its two indicators date from 2015/16 and 2019.
+    - CityMD qualifies only on the USD 8.9bn sale of Summit Health-CityMD together (2023, including debt); Wikipedia stops there, later owners were not checked.
+    - Alsaif Express: the fleet and client logos belong to the Alsaif Group's land transport business as a whole.
+    - Semi-Tech Group: the page does not say whether its shares trade (it has an investor relations section and publishes annual results): check listing before use.
+    - HTEC (hydrogen, Vancouver) is NOT the HTEC on the master (HTEC Group, software engineering): the record is named 'HTEC Hydrogen Technology & Energy' and the alias 'HTEC' was left off
+      so that a name merge does not join the two. Its CAD 217M deal mixed new shares and a purchase of existing shares: recorded as transaction_value, not equity.
+    - Trivia Trens: owner (Grupo Comporte) comes from the lead's LinkedIn description only.
+    - We Are Social: owner (Plus Company) comes from the lead's description and a footer link only; check.py's 'Plus' on the master is a different company (robotics).
+ 4. Crunchbase rows that look wrong as equity totals: Unimark Remedies USD 1,163M, HAYA Therapeutics USD 1,108M (its site shows one USD 65M Series A), Medici Living USD 1,132M,
+    ARISE IIP USD 1,143M (debt and equity mixed), Levenseat USD 166M (single waste site), Freeview USD 167M, Learner-Centered Collaborative USD 176M (AltSchool's).
+    Clay brackets that look too high for the company found: AML, Amarante, AERTEC, Anjos da Guarda, V4 Company (staff probably include franchise teams), Alsaif Express (35 staff).
+ 5. Nothing was read through a data feed, API, cache or mirror. All pages were opened with WebFetch as ordinary pages. No curl, no script requests, no browser user agent.
+
+REFUSED OR FAILED SITES (none read by another route or tool)
+ Refused (final): toolsds.com 403; ucbpower.com.br 403; veolia.it 403; wisereducacao.com 403; ornikar.com 403; arcadefense.com.tr 403; globenewswire.com 403 (COUR's release);
+   financialfilings.com browser challenge (reached by redirect from financialreports.eu); timesnetwork.in (WebFetch 'unable to fetch': session check, not retried).
+ Unavailable, retried with WebFetch only and then left: tlsa.com.br 503 (once); cnsc.com.cn 503 (twice); atomthera.com, artosyn.cn, mytvs.in, whbautomotive.com.br, biomotiv.com 503 (three times each);
+   bayotech.us 503 with Retry-After 600 (three times, minutes apart); medici-living.de 522 (three times); allist.com.cn 503 (once); cloudbreaktherapeutics.com 503 (once).
+   A 503 or 522 was treated as an outage, not a refusal, but no other route was tried for those sites either.
+ Did not resolve: oncoresponse.com, ir.yixincars.com. Redirect loop between http and https: yixincars.com.
+ Redirects not followed to a generic page: ir.chartindustries.com (now investors.bakerhughes.com), talenenergy.investorroom.com (now ir.talenenergy.com); cumulusinfra.com redirects to Talen's 2024 release.
+ 404 on guessed addresses: magicspoon.com/pages/about-us, shorelinebio.com (www and bare), town.com/about, htec.ca/about/our-story/, a16z.com/announcement/investing-in-inceptive/,
+   learnercentered.org/about/ and /about-us/, wearesocial.com/uk/about-us/, citymd.com/about-us, sanas.ai/company and /newsroom, aesculapusa.com about page, insider.crossbeam.com merger article,
+   irasia.com Yixin pages (two), en.wikipedia: Times_Network, Flapping_Airplanes, PHC_Holdings, Allist_Pharmaceuticals, Yixin_Group, Bitauto, Ambry_Genetics, Spotnana, Aesculap_(company),
+   TVS_Automobile_Solutions; zh.wikipedia 易鑫集团, 艾力斯; de.wikipedia Medici_Living_Group. en.wikipedia 'Inceptive' and 'Enovate' are other articles (grammar; disambiguation).
+ Pages that loaded without their content: flappingairplanes.com (title only), triviatrens.com.br/noticias (items load by script), vishvaraj.in/company-reports, virtana.com/press-releases (one item),
+   the reach counters on vnrseeds.com and unimarkremedies.com, cloudbreakpharma.com investor pages (menus only). Wikipedia opened normally today. LinkedIn, SEC and crunchbase.com were not fetched.
+
+WEBSEARCH: 6 of 6 used: Flapping Airplanes, River AI, Town, HTEC, Yixin Group (listing), Allist (listing). No search-engine page was fetched.
+ Figures seen only in a search summary were NOT used as figures; each company was then read on a page (thenextweb.com and techcrunch.com for Flapping Airplanes, techcrunch.com for River AI,
+ thenextweb.com and a16z.com for Town, hydrogen-central.com for HTEC, english.sse.com.cn for Allist). Left out of the records because seen in a summary only: Town's seed round, River AI's
+ state of incorporation and a Forbes valuation rumour, Flapping Airplanes' seed valuation, Chart's 2020 stake in HTEC, Allist's stock code (given in the DUPS line as 'search results only'),
+ and everything about Yixin (its DUPS line says so).
+
+NEWS PAGES (brief_b03 point 10): signals_checked 'yes' on 19 of 26 MAIN records. 'no' for Trivia Trens (news items load by script), V4 Company, Sanas, Vishvaraj Environment, CityMD,
+ ALDIA Logística, Alsaif Express (no news page opened or none on the site). No paid sports sponsorship was found on any page opened. Marketing head named on a page: Coder (CMO), HTEC (VP Commercial Development).
+
+LEADS SEEN WHILE RESEARCHING (queue mode has no DISC file; found.py says NOT FOUND ANYWHERE unless noted)
+ Grupo Comporte (said to own Trivia Trens), Alsaif Group (Dammam, 1,200 trucks), Summit Health (owner of CityMD; sold with it to VillageMD for USD 8.9bn), Ki Mobility / TVS Automobile Solutions (myTVS),
+ Shamrock Pharmagroup (owner of Unimark Remedies), VaynerX (owner of VaynerMedia), Plus Company (said to own We Are Social), Vydia (owned by gamma.), TROOP (bought by Spotnana, Aug 2026),
+ Yarra Journey Makers (the joint venture itself). Already on the register as their own leads: Everyone TV (operator of Freeview), Aesculap (B. Braun).
+ Aeroméxico: check.py says NEW with a note that its logo is on the Mexico City Grand Prix partner page; the airline itself was not researched here (the lead was its cargo division).
+
+Not done: no figure could be confirmed for the 12 no-page companies or for the 18 WATCH companies above; owners of V4 Company, ALDIA, Vishvaraj, AML, Amarante, AERTEC, Anjos da Guarda and Track
+ are 'requires verification'. No git. No Apollo, Clay or Crunchbase calls. Scratch: v2/batches/b03/scratch_h530/w.py (a helper that appends the lines; no web pages saved).

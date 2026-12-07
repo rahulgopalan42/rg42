@@ -1,0 +1,118 @@
+h522_queue (queue researcher), 7 Dec 2026. INPUT in_h522.jsonl: 80 lines, all processed (MAIN 26, WATCH 40, DUPS 14).
+Leads: 46 investor-portfolio leads carrying a Crunchbase funding row, 20 Crunchbase cross-check rows, 14 Clay rows.
+
+HOW FUNDING WAS RECORDED (instruction of 7 Dec): no total was added up by me. A total is recorded only where a page states it;
+otherwise each round is its own fin line exactly as the page gives it. A company whose rounds pass USD 100M only by my addition is
+in WATCH (Thrive Global: 7 + 30 + 80; Zenflow: 24 + 52 with earlier rounds not found; TuneIn: 6 + 16 + 50). Every Crunchbase and Clay
+figure is kept as a lead line (kind "estimated", source "Crunchbase cross-check (database row, unverified)" or the Clay row).
+
+RESEARCHED
+MAIN (26)
+Route A on a page-stated total: Sigma Computing (USD 560M, valuation 1.5bn, ARR over 100M: Wikipedia), RevenueCat (USD 100M to
+date, valuation 500M: TechCrunch May 2025), Spiko (USD 120M: own Series B post, Oct 2026; USD 2.7bn in its funds), Stedi (USD 142M:
+own Series C post, Mar 2026), Zafran Security (USD 130M: own Series C release, Dec 2025), Instawork (USD 160M: own Series D post,
+undated on the page), AppOmni (USD 123M: TechCrunch Jun 2022), Inkitt (USD 117M, valuation about 400M: TechCrunch Feb 2024),
+ScyllaDB (USD 103M: TechCrunch Oct 2023; a private-credit investor took part, equity share not confirmed), Ibex Medical Analytics
+("over USD 100 million": own release Sep 2023, recorded as 100), Apeel Sciences ("about USD 110 million raised to date": Wikipedia,
+undated and probably old).
+Route A on a single page-stated round of USD 100M or more (rounds listed one by one, no total): Plume Design (USD 300M Oct 2021,
+270M Feb 2021; valuation 2.6bn 2021), Thought Machine (USD 160M 2022, 200M 2021, 125M 2020; valuation 2.7bn 2022), Mapbox (USD 280M
+Sep 2023, 164M 2017; valuation 1.3bn), Cribl (USD 319M Aug 2024 at 3.5bn, 150M 2022, 200M 2021: TechCrunch headlines on its tag
+page, articles not opened), Cockroach Labs (USD 278M Dec 2021 at 5bn, 160M Jan 2021: TechCrunch headlines), PAX Labs (USD 420M
+Apr 2019, valuation 1.7bn: Wikipedia; cannabis products: category bar, written in compliance and fit), ClubFunding (EUR 125M from
+Bpifrance, Florac, Peninsula and EMZ, Sep 2022: MoneyVox; primary and secondary not split).
+Route A revenue: Wipro Lauak (lead "WIPRO LAUAK"; EUR 187M for the year to March 2026, net EUR 9.24M: French Wikipedia; Wipro 51%
+since June 2025, Charritton family 49%).
+Route B: WNBA (USD 75M of equity at a USD 475M valuation, Feb 2022, plus an 11-year USD 2.2bn media deal and expansion to 18 teams:
+Wikipedia). It is a rights seller, not a sponsorship buyer: rated low and said so.
+Route C: Altavair (lease transactions over USD 12bn on 300+ aircraft; offices in four countries; KKR raised its stake in Jan 2026
+and committed USD 1.4bn of equity for the portfolio in June 2026), Velocity Vehicle Group (about 3,000 staff; US, Mexico,
+Australia), PRG (lead "VER", which is now a PRG brand; 13 countries; Super Bowl and Grammys production), VLS Environmental
+Solutions (1,400+ staff, 50+ sites), VersaCold (2,600 staff, 27 cold stores: Wikipedia only; owner unclear), Westport Fuel
+Systems Italia (1,250 staff, ten brands, bought most of Landi Renzo's Green Transportation business in Oct 2026).
+WATCH (40)
+Rounds found but no route: Thrive Global, Zenflow, TuneIn (now a Stingray unit), QuantX Biosciences (USD 85M Series B, undated, no
+support), Daloopa (USD 47M Series C, May 2026), Habyt (total "just under $100M" in Oct 2023; its site now lists three cities
+against 30,000 units in about 50 cities reported then).
+Site read, no figure on a page: Lithic, Procurify, SafeBreach, MDClone, Catalant, Greenlight Guru, Wordsmith AI, OpenFX, Candex,
+Hopscotch Primary Care, Schüttflix, Hypershell (Sofina holds 1.83%, round size not given), Malta Inc., Trogenix, ENYO Pharma,
+Convergent Therapeutics, Lentra, Actility (bought by Netmore Group, Jan 2026), MineralTree ("A Global Payments Company"), Zhidou
+(relaunched 2024 after bankruptcy; Wikipedia only), Anycommerce (see lead notes).
+Clay rows with no figure on a page: Valmac Segurança, Varsity Education Management, Workforce Saudia, WS Insight.
+
+LEFT OUT (DUPS 14)
+Master or delivered under another name: Anhui YOFC Advanced Semiconductor (= Anhui Changfei Advanced Semiconductor, IN MASTER),
+Kakao Japan (= Kakao Piccoma; Piccoma IN MASTER), Rothesay Pensions Management (Rothesay, delivered b03), Zásilkovna (Packeta,
+delivered b03), Avangrid Renewables (unit of Avangrid, IN MASTER), Insight M (insightm.com redirects to Zeitview, IN MASTER).
+Listed: Coolpad (Hong Kong: 2369).
+Not a separate company: Canary (products owned by Arlo Technologies), VICE News (channel of Vice Media, itself researched in
+h458), VINCI Facilities France (VINCI Energies), ZEE News (channel of Zee Media Corporation), Myricx Bio (wholly owned by
+Novartis since 28 Aug 2026).
+Closed or merged away: Tricolor Auto (Chapter 7, Sep 2025), Zodiak New York (Zodiak Media merged into Banijay, Feb 2016).
+
+NO PAGE (WATCH with the lead's figure marked unverified; 9)
+Nobao Renewable Energy (site 503 twice; Silver Lake's page gives only the name, under Real Estate Technology), Shenzhen Energy
+Environmental Protection (site timed out twice), Shandong Hengsheng Graphite Technology (site 503 twice), Yantai Wanhua
+Petrochemical (no website in the lead), New Pluto Global (no website; one search found nothing under the name), Ability Energy Plc
+(abilitylng.com is a parked domain for sale), Walsons Facility Solutions (host did not resolve), Bitterroot Bio (site 403; GV's
+page gives only the name), Stable (site 503 twice; Notion Capital lists it as exited, UK, commodity-risk hedging).
+Anycommerce is close to a tenth: its own site answered 503 twice and only the redirect of wynd.eu was seen.
+
+REFUSED / LEFT SITES (not read by any other tool)
+403: globenewswire.com (Zenflow release), clubfunding.eu (clubfunding.fr redirects there), brbio.com, truckpartsandservice.com.
+503 twice, then left: nobaogroup.com, anycommerce.io, avangrid.com, versacold.com, sdhssmkj.cn, stableprice.com.
+Timed out twice: seee.com.cn. Did not resolve: walsonsfacility.com, en.evcar.com. Title only: coolpad.com.
+404 on guessed addresses (site not refused): instawork (TechCrunch tag), plume.com/press, safebreach /news and /about, procurify
+/press, velocityvehiclegroup /about-us and /news, myricxbio /news, convergentrx /news, thoughtmachine /press-releases,
+apeel /news, cockroachlabs /blog/series-f, wfsinc /about-us, techcrunch tags stedi and zafran; Wikipedia has no article for
+Instawork, Ibex Medical Analytics or ClubFunding (fr).
+Redirects followed: varsitymgmt.com to varsityedification.com; groupe-lauak.com to wiprolauak.com; schuettflix.de to
+schuettflix.com; notion.vc to notioncapital.com; wynd.eu to a chapsvision.com page. Not followed: revenuecat.com/about to a jobs
+board; abilitylng.com to a domain reseller; insightm.com to zeitview.com (the redirect itself is the evidence).
+TechCrunch tag pages (a publication's own listing, not a search engine) were read for RevenueCat, Cribl, Cockroach Labs, AppOmni,
+ScyllaDB, Habyt, Inkitt, Lithic, Wordsmith. No curl, no script fetch, no browser agent string, no search-engine URL, no
+crunchbase.com page. Nothing was saved to disk except the helper scripts in scratch_h522/.
+
+WebSearch used: 6 of 6. No figure was taken from a search summary.
+(1) Westport Fuel Systems Italia owner: led to the DieselNet page (sale to Heliaca Investments / Ramphastos, base price USD 73.1M).
+    The closing date (29 Jul 2025) and the USD 79.5M closing price appear only in the summary: mentioned as not read.
+(2) Coolpad listing: results show HKEX filings in 2025-26 under code 2369 (resumption Feb 2025, rights issue Nov 2026); the
+    filings were not opened; the DUPS line rests on Wikipedia's listing entry plus the absence of any cancellation.
+(3) "New Pluto Global": nothing.
+(4) Instawork funding: led to the company's own Series D post (USD 160M to date). The summary's USD 760M valuation was not read.
+(5) Ibex Medical Analytics: led to the PR Newswire release (Series C USD 55M; over USD 100M in total).
+(6) ClubFunding: led to the MoneyVox article (EUR 125M, Sep 2022). The summary's EUR 942M / 1.2bn collected were not read.
+
+LEAD NOTES (for the register)
+- Anhui YOFC Advanced Semiconductor: the Crunchbase name uses "YOFC"; the master has the pinyin form "Anhui Changfei Advanced
+  Semiconductor". check.py did not connect them: an alias is needed. Its site reports an IPO kickoff meeting on 10 Oct 2026.
+- Westport Fuel Systems Italia is no longer part of listed Westport Fuel Systems Inc. Its site calls the group "WFS Group":
+  do NOT add that as an alias, check.py answers ALREADY DELIVERED for it (Worldwide Flight Services).
+- PRG: "Production Resource Group" is also on the discovery register (disc_t56_gap_consumer_leisure, not researched): the PRG
+  record here covers it. Owner not found on its pages.
+- Altavair: the Crunchbase "funding" of USD 2,400M is fund capital (two funds over USD 2.5bn; USD 2.15bn managed for KKR funds),
+  not company equity. Neither figure reaches the USD 5bn AUM line and they were not added.
+- PAX Labs: Crunchbase row USD 2,477M against a largest page-stated round of USD 420M.
+- Zhidou: Crunchbase row USD 2,288M; Wikipedia shows a bankruptcy (2019), liquidation (2021) and a 2024 relaunch under Geely
+  and Aima, with no financing figure.
+- Lentra, Inkitt, Anycommerce, ClubFunding: the lead's usd_m (103.6, 117.0, 123.5, 123.0) does not match its own figure text
+  (a Clay bracket or a French Tech criterion); it is probably a Crunchbase total. Inkitt's was confirmed (USD 117M, TechCrunch).
+- Anycommerce: wynd.eu now redirects to ChapsVision's unified-commerce page; ChapsVision is IN MASTER. Written to WATCH with
+  ChapsVision as the inferred parent because no page states the ownership.
+- Stable: the lead's sector (Alcoholic Drinks) is wrong; it is a commodity-hedging fintech (Notion Capital page).
+- Bitterroot Bio and Trogenix: the lead's sector (Software) looks wrong; both are biotech (Trogenix from its site; Bitterroot from
+  the name only).
+- Myricx Bio (Novartis, Aug 2026), TuneIn (Stingray, Dec 2025), Actility (Netmore, Jan 2026) and Canary (Arlo) changed hands;
+  the Crunchbase rows still show them as independent.
+- VersaCold: Wikipedia names both KingSett / Ivanhoé Cambridge and Lineage (acquisition announced Aug 2022); if Lineage has
+  absorbed the brand it should come off. Its own site could not be read.
+- Habyt: the 2023 scale (30,000 units, Common Living) is not what its site shows now; treat the old figures as stale.
+- Velocity Vehicle Group: "revenues of $1 billion+" stands only in the Clay row's LinkedIn text, not on a page read.
+
+GAPS
+- signals_checked "no" for MAIN records Velocity Vehicle Group, VLS, VersaCold, Inkitt and ClubFunding (no news page opened or
+  site refused). Thought Machine's client wins (CIBC, CLICX) and AWS tool are undated on its press page and were not entered
+  as signals.
+- Cribl and Cockroach Labs rounds come from TechCrunch headlines; the articles were not opened, so the equity share of each
+  round is unconfirmed. Plume, Thought Machine, Mapbox, PAX, Sigma and Apeel figures are from Wikipedia, not company pages.
+- Head office not on a page for RevenueCat, Cribl, Stedi, ScyllaDB, Altavair, Lithic, SafeBreach, Procurify and several WATCH names.

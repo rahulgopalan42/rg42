@@ -1,0 +1,59 @@
+NOTES h527_queue (queue mode, 7 Dec 2026). INPUT v2/batches/b03/in_h527.jsonl: 80 lines, all 80 written once.
+Files: MAIN h527_queue.jsonl 25 | WATCH watch_h527_queue.jsonl 32 | DUPS dups_h527_queue.jsonl 23.
+check.py was run on every name with and without its website, and on short, English and alias forms (scratch_h527/check1.txt to check5.txt).
+WebSearch: 6 of 6 used (Doppel, AlayaCare, Qingju, Xinlian Power, CAIT, eTeam). Every figure taken from a search was then read on the page itself; where no page could be opened the figure is not used (AlayaCare database totals, eTeam database profiles).
+
+RESEARCHED: MAIN (25)
+Route A (11): RXR (gross asset value USD 16.4B, own site); MiRus (USD 1.5B from Boston Scientific for about 34%, own release, May 2026); MoEngage (about USD 307M primary funding, TechCrunch Dec 2025); Beacon Biosignals (over USD 132M total, own release Apr 2026); 6K (USD 102M Series D, own release 2022; rounds listed one by one, not added); Paradigm Health (USD 200M, a New York Times headline of Jan 2023 as listed on the company's resources page: headline only); Doppel (USD 124M total, SecurityWeek Nov 2025; 49ers partnership); AlayaCare (CAD 225M Series D = about USD 185M, lead investor's page, June 2021: old); Qingju (USD 1B Apr 2020 and USD 600M Series B Feb 2021, KrASIA: old; unit of Didi, which is IN MASTER); CAIT (over RMB 2B, Tencent News Oct 2025; 70.59% CATL); Xinlian Power (nearly RMB 2B Series C, Securities Times via 10jqka, Nov 2026; controlled by STAR-listed 芯联集成).
+Route B (1): VitriVax (USD 87M Series C Nov 2026; Series B USD 17.25M and grants as support; rounds not added).
+Route C (13): Design Bridge and Partners, FMM (Qatar), GAL, Grafton Recruitment, Hetao101, Financial Software & Systems, Grupo DIFARE, Principal Mineral, Maxwell Power, McLarens, Ignium, A2MP, Fitness First Middle East.
+
+Points for whoever builds from this file
+- Subsidiaries of a parent that is on the master or already delivered, kept and marked (the open question on such rows applies): Grafton (Gi Group, b01), Fitness First Middle East (Landmark Group, master), Qingju (Didi, master), FMM (co-owner Qatar Airways is a current F1 partner), Escola Eleva on WATCH (Inspired Education, b02), FQM on WATCH (Roemmers, master: Clay Leads), Casa Pellas on WATCH (Grupo Pellas, b03, link not confirmed on a page), V3 Group on WATCH (parent of OSIM and TWG Tea, both b03).
+- Subsidiaries of LISTED parents that carry the parent's name in part: CAIT (CATL时代智能) and Xinlian Power (芯联动力 / parent 芯联集成), both with outside investors and their own funding rounds. Written to MAIN with the parent marked; whether they count as separate brands under the same-brand rule is a judgement I did not make. Design Bridge and Partners (WPP) has a brand of its own; the WPP link is from the lead's LinkedIn text, not from a page.
+- Maxwell Power: the Crunchbase "equity" (USD 1,550M) is Fairtide Partners' commitments to finance and buy its solar and battery projects (USD 1.8B in all per the Oct 2026 release). Not equity; recorded as an indicator only.
+- Sabalo Energy (WATCH): the USD 715M on its page is the 2021 sale of the earlier Sabalo assets to Laredo. Kept out of `fin` on purpose so that a sale price is not read as the company's size.
+- 6K, VitriVax, Qingju, Pickle Robot, VGS: several rounds are recorded as separate `fin` entries exactly as the pages give them; none is a total and none was added up.
+- GAL: owner not confirmed (edgegroup.ae refused). If GAL is an EDGE Group entity, EDGE is IN MASTER.
+- Compliance flags set, not decided: Ignium (weapons components), GAL (defence), SWI Digital / Genesis Digital Assets (founders and countries of operation not read; check Russia and sanctions exposure), Chinese companies (US restricted-party lists not checked): Hetao101, Qingju, CAIT, Xinlian Power, Guanyun, Elpiscience, Xiaodu.
+- Undated signals (Doppel 49ers, AlayaCare newsroom items, Fitness First openings, SWI Digital rebrand) have an empty date because the pages show none.
+
+RESEARCHED: WATCH (32), no route shown on a page
+With a page read: Divisions Maintenance Group, Crossbar, SWI Digital (formerly Genesis Digital Assets), Embrasil, Tomo, VGS, Sabalo Energy, Emirates Hospitals Group, Intrinsic (Intrinsic Brands), Tejon Treating & Carbon Solutions, Escola Eleva, Osmo, Pickle Robot, Insilico (Korea), FQM (Farmoquímica), Variant Bio, Equilibrium Energy, Geolab, HyalRoute, Grupo Campseg, Elpiscience, Casa Pellas, Accurate Builders & Developers, Guanyun.
+Lead figures that do not fit the company found: Insilico (Korean consulting and microcapsule firm; Crunchbase USD 291M must be another Insilico); Intrinsic (the lead mixes Intrinsic Brands, a women's health brand owner at intrinsic.us, with a software company from NEA's portfolio); Guanyun (USD 1,542M looks like a currency error); McLarens and RXR (USD 1,600M each: not confirmed as equity anywhere).
+
+NO PAGE (8, written to WATCH with the lead's figure marked unverified)
+- Impact Exploration & Production: no website in the lead, no search left.
+- Project Faro: no website in the lead; reads like a deal code name; no search left.
+- eTeam: eteaminc.com refused (403); the one search returned only database profiles.
+- Xiaodu: xiaodu.com and dumall.baidu.com answered 503.
+- BeyonCa: beyonca.com 503 twice; no Wikipedia article at the address tried.
+- V3 Group: v3group.com 503 twice.
+- Vital Renewable Energy Company: vrec.com.br 503 twice.
+- Grupo Horizonte: grupohorizonte.com.br 503 twice.
+The six hosts answering 503 were not tried by any other tool. Whether the 503 comes from the sites or from this session's network I do not know; a later run could try them again.
+
+LEFT OUT: DUPS (23)
+Already delivered (4): 58 Daojia (as Tiane Daojia), Xingji Meizu (as DreamSmart), Chunyu Yisheng (as Chunyu Doctor), Minute (as Minute Media).
+Not a separate company (9): DHL Express Brasil (DHL, F1 partner), DPD France (Geopost, master), GLS Canada (GLS, master), Emperors Palace (a Peermont resort, b03), Grant Thornton INDUS (Grant Thornton, master), Freudenberg Filtration Technologies (Freudenberg, master), Exail (operating business of public Exail Technologies, same brand), Eurofins PSS Insourcing Solutions (Eurofins Scientific), Koubei (inside Alibaba's local services business).
+Merged away (4): Metronome (now part of Stripe, an F1 partner), Quartet Health (now part of NeuroFlow), Kentik (Infoblox, master), Grupo CBO (now OceanPact CBO).
+Listed (1): EcoRodovias (B3: ECOR3).
+Listing to verify, held out (1): EIPICO (described as a public shareholding company with an Investor Relations section; EGX listing not read on a page).
+Closed (2): Neurogastrx (own site: no longer operating), Inspiration Biopharmaceuticals (domain parked for sale; closure not confirmed on a page).
+Not a commercial prospect (1): Geap Autogestão em Saúde (non-profit health plan for public servants).
+Not identifiable (1): Empresa Confidencial (LinkedIn placeholder, no site or legal name).
+Decided without opening a page (lead fields only): DHL Express Brasil, Empresa Confidencial, and the four already-delivered names.
+Weakest of these calls, worth a second look: EIPICO (listing not proven), Inspiration Biopharmaceuticals (closure not proven), Koubei (the brand still has a live merchant site), Exail (the parent's Euronext listing was inferred from its notice of a Thales tender offer, not read).
+
+New lead noticed, not researched: NeuroFlow (owner of Quartet Health; check.py NEW). Also seen: Thales is to buy the Gorgé family's stake in Exail Technologies and bid for the rest (headline on exail-technologies.com).
+
+SITES THAT REFUSED (final; not read by any other route)
+moengage.com 403; eteaminc.com 403; edgegroup.ae 403; landmarkgroup.com 403; dfjgrowth.com 403. The New York Times article on Paradigm was not requested (pay wall); only its headline on the company's page was used.
+Not found (404, not refusals): several About/News paths guessed on company sites; en.wikipedia.org articles for AlayaCare, MoEngage, Koubei, BeyonCa, EIPICO, Genesis Digital Assets; wpp.com company page; betakit and techcrunch tag pages for AlayaCare and Tomo.
+An eastmoney.com article on CAIT returned only navigation; the same report was read on news.qq.com.
+
+NOT DONE
+- Owners not confirmed on a page: RXR, MiRus (other 66%), McLarens, Ignium, A2MP, Principal Mineral, Maxwell Power, FSS, GAL, Emirates Hospitals Group.
+- Funding of Tomo, VGS (after 2019), Osmo, Variant Bio, Equilibrium Energy, Crossbar, Elpiscience, Tejon and Pickle Robot (beyond its USD 50M Series B) not found on a page: all rest on the Crunchbase row.
+- News or press page read for 17 of the 25 MAIN companies; signals_checked is "no" for the other 8: Design Bridge and Partners, FMM (Facilities Management & Maintenance Company), Grafton Recruitment, Ignium, A2MP (Africa Minerals and Metals Processing Platform), Qingju (Didi Bike), CAIT (Contemporary Amperex Intelligence Technology), Xinlian Power (芯联动力).
+- Investor names for Xinlian Power were read through a translating page reader: check against the Chinese text.
