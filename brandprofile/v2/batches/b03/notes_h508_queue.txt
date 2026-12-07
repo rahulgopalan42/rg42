@@ -1,0 +1,98 @@
+NOTES h508_queue (queue mode). Input: in_h508.jsonl, 80 lines.
+Two runs: 30 Nov 2026 (cut off by the usage limit after 10 lines: 1 MAIN, 9 DUPS) and 7 Dec 2026 (the other 70 lines).
+The 30 Nov lines were kept as written. Every input line now has one line in MAIN, WATCH or DUPS.
+
+COUNTS
+MAIN 13, WATCH 50, DUPS 17 (total 80). WebSearch used: 6 of 6 (Cedacri, Visual Edge IT, Solmics, Capstone Lending / CapTrin
+Partners, Mielle Organics, Ruane Cunniff). check.py was run on every name, with its website, without legal suffix and under
+trading or parent names.
+
+RESEARCHED - MAIN (route)
+Tescan (B, transaction; 30 Nov run; input lines "Tescan" and "Tescan Group" are one company)
+NOVUM Hospitality (A, revenue EUR 450.9M 2025, company press page)
+Cedacri (A, revenue EUR 500M 2025, Il Sole 24 Ore; parent ION Group is on the user's master: kept as an own-brand subsidiary and marked)
+Purflux Group (A, revenue over USD 600M in 2023, investor's press release; Clay lead confirmed on an independent page)
+Sonacol (A, EBITDA CLP 59,117M 2025, rating agency report; a pipeline owned by its customers: qualifies on figures, fit rated very low)
+Ruane Cunniff (A, AUM about USD 15bn at 30 Sep 2026, firm's press release; input name "Ruane, Cunniff & Goldfarb")
+Mielle Organics (A, sponsorship: WNBA official partner since 2023, plus retail and country indicators; subsidiary of Procter & Gamble)
+Irrijardin (C: 140 stores, three countries; input name "Irripiscine By Irrijardin"; no revenue published and none entered)
+Jobzone (B: revenue band from the lead's list, backing of parent Job&Talent, office and workforce indicators)
+Visual Edge IT (C: 69 locations in 20 states, industry rankings; new CMO and Chief Growth Officer in 2026; input name "Visual Edge Technology")
+Solmics (B: sold to TKG Taekwang for KRW 540bn in Aug 2025; the lead's investor Hahn & Company has exited; TKG Taekwang is on the master: kept and marked)
+Mlijekoprodukt (B: revenue band from the lead's press ranking, part of Imlek group, home-market leader)
+Monarca Food Solutions (C: 9 plants, exports to 17 countries; input name "Evans Food Group" is a predecessor)
+
+RESEARCHED - WATCH (no route shown), 50
+With a page read: LAETIA, Ethos Care (Ireland, not the United States as the lead said), Corali, Seychelles Trading Company, MobilityPlus,
+Felix Ramiro, Premo, Princesa dos Campos, Boadas 1880, McGregor Boyall, Autolinee Varesine (input "Consorzio Trasporti Pubblici
+Insubria": its services now run under this name), Glico Life Insurance Company, Wayne Phillis Ford, CYRGO (loss-making), Agenium,
+Anduin, Celerity, ESG Score (Sustaynr GmbH), Cordio, Baaz Bikes, Billion Bricks, iVoiceUp, GuiaVet, LANDR, Groupe Volta (input name
+was an office address, "Corbières-en-Provence /"), HomeChoice (retail subsidiary of JSE-listed Weaver Fintech; sales falling),
+Yannick Alléno, datais, Mksemi, Monri Payments, Prothom Alo, Shandong Dayou Group, Ningxia Runguang Petrochemical, Ningxia Shunchang
+Flax Textile Technology, Beijing Ruisenxinpu Technology, Beijing Rushi Smart Power Technology, McLean Holdings, Fenno Yrittäjät Oy,
+Lyrestad Holding AB, Jarvis Ford (input "Wrightville": Wrightville Operations Pty. Ltd. trades as Jarvis Ford per the Australian
+Business Register), Iansagro.
+Several of these are a name on a list with no figure (ranking position or investor portfolio entry only): they are marked
+"unverified" in exception_note.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, as brief_b04 requires), 9
+Anvyl: company site 403; the investor's company list showed no entry.
+Capstone Lending: lead is a regulator filing (sec.gov refused); a search found no page about a company of this name.
+CapTrin Partners: same.
+Officium Asset Management: officium.fr is an unrelated cleaning firm; officium-am.com did not resolve.
+Pullman Cargo: pullmancargo.cl did not resolve; pullmango.cl returned 503.
+General Lease: trendstop.levif.be refused (403); generallease.be did not resolve.
+VPROP Operating: sec.gov refused; vprop.com did not resolve.
+R Group: rgroup-cargo.com returned 503 on two attempts.
+C R C Obras Y Servicios: crcobrasyservicios.com returned 503 on two attempts.
+
+LEFT OUT - DUPS, 17
+Listed: GARO AB (Nasdaq Stockholm), Prime Bank Limited (Dhaka and Chittagong), Hites S.A. (Santiago).
+Closed or in liquidation: Global Trust Bank (Uganda, licence revoked 2014), Iron Hill Brewery & Restaurant (Chapter 7 in Oct 2025;
+the brand reopened in 2026 under new, unnamed owners with five brewpubs).
+Not a separate company: Conrail (switching agent of CSX and Norfolk Southern), Ocean Prime (brand of Cameron Mitchell Restaurants,
+researched in h384), and from the 30 Nov run Cegid Public, Midleton Very Rare, Henkel Belgium, Naked Rain, Musical Freedom Records.
+Already delivered or on the master: T-MAIS (now Unitel T+, Cape Verde unit of Unitel, delivered b03; the link rests on Wikipedia
+only), and from the 30 Nov run OKKO, OFI Invest Asset Management, Qcells Georgia, Heineken International (F1 partner).
+
+POINTS FOR THE REVIEWER
+1. Iansagro is probably the operating arm of Empresas Iansa, which is listed in Santiago (ticker IANSA). No page opened says so
+   (iansa.cl 503 twice), so it is in WATCH with that warning, not in DUPS. If confirmed, it should come off.
+2. HomeChoice: the investor (DPI) probably holds the listed group, now Weaver Fintech (JSE: WVR), not the retail subsidiary. Written
+   as the retail subsidiary, WATCH, with retail sales ZAR 1,370M for 2025 from the group's interim report. The half-year figure
+   (ZAR 496M) is in the text only, not in fin.
+3. Cedacri: half-year 2026 revenue and EBITDA are in signals and profitability_basis only, not in fin, so a part-year figure cannot
+   replace the full year. The EUR 1.5bn enterprise value is the 2021 purchase of Cedacri itself.
+4. Monarca / Evans: the company history says Wind Point Partners bought Evans in 2016 and Palmex in 2022; Wind Point's own page
+   lists Evans as divested in August 2019. The present owner is not confirmed.
+5. Peso and Bosnian mark figures: the brief's rate table has no rate. Sonacol uses about 0.00105 USD per CLP, as other batch 3
+   records do; CYRGO and Mlijekoprodukt keep the lead's USD value.
+6. Figures seen only in a search summary were not entered: Visual Edge IT (database revenue and staff estimates), Solmics
+   (2022 revenue KRW 202.1bn), Mielle (NFL partnership, Nov 2025; its page refused access).
+7. Clay rows Premo, Princesa dos Campos, Pullman Cargo and R Group carry a "USD 500M to 1B" bracket that is not plausible for
+   their staff numbers (182 to 868); none was confirmed and all four are in WATCH.
+9. Purflux Group keeps the Clay bracket as a second revenue entry with no period, as brief_queue asks. If the scorer takes
+   that undated database row as the latest revenue, the page-stated USD 600M (2023) must win: check the row at the build.
+8. Monri Payments appears in the office directory of Payten, which says it is part of the listed Asseco SEE group; no page states
+   that Payten owns Monri, so ownership is "requires verification".
+
+ACCESS
+Refused (403), not read by any other route: sec.gov (curl with a string naming an automated research client; one request),
+anvyl.com, trendstop.levif.be, irripiscine.fr, homechoice.co.za, essence.com, pwc.com (Korean deal page).
+503 on two attempts, then left: jarvis.com.au, rgroup-cargo.com, crcobrasyservicios.com, iansa.cl.
+503 once, not retried: corporate.garo.se, www.mksemi.com (the company's real site mk-semi.com opened), pullmango.cl.
+Did not resolve (outside the session's network or no such host): www.stc.sc, www.pullmancargo.cl, www.generallease.be,
+www.baazbikes.com, vprop.com, mksemi.com, www.officium-am.com, www.solmics.co.kr.
+Opened but empty: solmics.com, rstech.com.cn, the Hahn & Company and Redpoint portfolio lists (script-built).
+404: several guessed sub-pages (cedacri.it/en/company, Wikipedia titles for Cedacri, garo.se/en/investors, empresasiansa.cl,
+jobzone.no/aktuelt, weaverfintech.com/investors, a guessed Ardian press release address).
+Three PDFs were read as text from the copy the page reader keeps in its own results folder (Grant Thornton Dorset report,
+Feller Rate report on Sonacol, Weaver Fintech interim results); nothing was saved in the project.
+One fetch went to a host that does not exist (a typing slip, "check.py.invalid"); nothing came of it.
+No search engine results page, feed, cache or mirror was fetched. No browser user agent was sent.
+
+NOT DONE
+No news page for Irrijardin (site refused), Jobzone (no news section found) and Solmics (site empty): signals_checked "no".
+Profitability is stated on a page for only two MAIN companies (Cedacri, Sonacol); the rest are "unknown".
+Marketing head identified on a page for one company only (Visual Edge IT).
+Scratch: scratch_h508/ (app.py from the first run, rec.py helper).

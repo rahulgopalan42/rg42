@@ -1,0 +1,103 @@
+h503_queue (queue researcher). Started 30 Nov 2026 (cut off by the usage limit after 18 DUPS lines), finished 7 Dec 2026.
+INPUT in_h503.jsonl: 80 lines, all processed. MAIN 10, WATCH 42, DUPS 28 (18 from the first run kept as written, 10 added).
+The 62 lines without a line were researched on 7 Dec; nothing from the first run was redone.
+
+RESEARCHED
+MAIN (10)
+- Wiser Educação (input name "Ometz Group") - Route A, EBITDA: BRL 220m EBITDA and BRL 610m revenue stated by the incoming CEO
+  (Brazil Journal, 5 Jan 2026); Wise Up, Conquer and other brands, 500,000+ students; founder Flávio Augusto, minority partners
+  Carlos Wizard family and Kinea. IDENTIFICATION IS AN INFERENCE: no page opened names "Ometz"; the Clay row for Ometz Group
+  describes the old Wise Up holding and ometzgroup.com.br does not resolve. "Wiser Educação" is also a separate, unresearched
+  Clay lead (clay_i21): one company.
+- IMS Group AS - Route B, revenue: NOK 1,358m (2025, consolidated), operating profit NOK 114m, net NOK 68m; revenue up 45% since
+  2023. Figures from the Norwegian accounts register's open-data service (data.brreg.no, class A in the feed audit: kept, user
+  decision open). Eight marine equipment companies in five countries. Owner not found.
+- Inversora La Paz (Organización La Paz) - Route B, revenue: COP 355.4bn 2024 with profit COP 72.4bn (Supersociedades 1000
+  spreadsheet, row re-read; file downloaded with a declared automated agent and deleted); EMIS: net sales +31% in 2025. Palm oil
+  and biodiesel, Bogotá/Meta. Fit is nil; it qualifies on the numbers only.
+- SIN Implant System - Route B, transaction: Henry Schein bought 100% on 5 July 2023 for USD 329m (Henry Schein 10-Q, read).
+  2022 sales of about USD 61m were seen ONLY in a search summary (marked estimated / search snippet). Subsidiary of a listed
+  group trading under its own brand.
+- Mallaghan - Route C: 500+ staff, products sold in 100+ countries, airline customers (Qatar Airways, BA, Delta, Ryanair);
+  new Dungannon factory 2025. Revenue not found.
+- System C - Route C: 700+ staff (2023), CVC-owned since 2021, market-share statistics on its site; Oranga Tamariki (NZ)
+  contract and MYP Technologies acquisition. Revenue not found.
+- Configit - Route C: 39 named enterprise customers (ABB, Caterpillar, John Deere, Siemens, Schneider Electric...), offices in
+  four countries, Polaris Private Equity since 2016. No revenue or headcount: the weakest of the ten.
+- Nekter Juice Bar - Route C: 171 stores in operation (220+ opened, 26 states), Technomic rank 245 (from the lead). Owner not
+  named on its sites.
+- NPD - Route C: 96 sites (2021), 240 with Gull, one billion litres a year combined. FLAG: NPD and Gull New Zealand (ALREADY
+  DELIVERED b03) are merging under Astra Energy Group (Commerce Commission approval 8 May 2026), brands kept separate: once
+  closed they are one company with two brands; the user may want one row.
+- GAMA Endustri (GAMA Industry) - Route C: 400+ projects in 25 countries, refinery, LNG, petrochemical and cement plant
+  contracts. FLAG: check.py answers POSSIBLE for the parent "GAMA Holding" against the master's "Gama Construction"; r33 left
+  GAMA Holding out on that ground, while scratch_dedupe/dec_master_8.jsonl records the master's Gama Construction as the
+  Egyptian gama.com.eg (DIFFERENT). Wikipedia (unsourced line) lists Russia among countries it worked in from the 1970s.
+
+WATCH (42)
+- Exceptional band without stated support: KG:s Ägg AB / Stjärnägg (SEK 1.16bn; three-year Swedish Curling Association deal,
+  Oct 2026: borderline, a small sports sponsorship), Gallery Homes (ATO total income AUD 158.0m; 3,000 homes, 500+ staff and
+  contractors), Electric Planners (EUR 74.2m energy trading turnover, 7 staff).
+- Below the routes on a stated figure: Conex (EUR 24m sales, 21 Invest), Northbridge Partners (AUM USD 2.9bn, AMG minority
+  stake), Northwind Group (funds of about USD 2.2bn added by me, no AUM stated), Anomaly (USD 17m, link title only).
+- One indicator only or under the thresholds: NCG Hospitality (31 hotels, 4,273 rooms; family-owned), Imo's Pizza (nearly 100
+  units), immergrün (66-70 outlets), Companhia do Metropolitano de São Paulo (state metro operator, 2020 loss; seller of rights
+  rather than buyer), Extrual (six presses), Sindiyan (durian plantation; the USD 1.5bn on its site is a projection),
+  Mellow.io (its "EUR 200M+ annual turnover" is payout volume at a 3.5-5.5% fee; 140 staff).
+- Start-ups and small firms with no figure: Enviromatic Systems (Wind Point, Dec 2025), Caerus, Extrepronatur, Connie Health,
+  Autoverse, Bateriku, envelio, Cykinso, Kino Technologies, Groupe Office Automation, mijn.host, Immensa Labs,
+  Meikesheng Energy (rounds reported only as "several hundred million yuan"; D round Feb 2024), Castello Italia (sold to
+  ARaymond Oct 2021), Sotelgui.
+- Clay revenue brackets (USD 500M-1B) that are not credible next to the staff count on the same row: Odisha Television
+  Network (87 staff), Ole Wolff (41), Olive Green Consulting (121).
+- Revenue only inferred from a rank (kind "inferred", counts for nothing): Ningxia Mingdao Aluminium (rank 19), Ningxia
+  Minsheng Real Estate (rank 40) on the Ningxia private top 100 (ranks 11-59 are the RMB 1-5bn tier).
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 asks)
+Sarawat Hypermarket, Savemore Supermarkets (uncited lines in Wikipedia lists), Beijing Qifutong Technology (北京奇付通科技有限公司)
+and Beijing Qingdakeyue (北京清大科越股份有限公司; ranks 50 and 21 on the Beijing list, names only), Aeroplazas de México (a name in
+Advent's filter list), Grupo Gastronómico (generic name; Endeavor's directory is paged and only its first page was read),
+Manor Farm Feeds (site error), Trimaster Manufacturing (the Ares filing is larger than the page reader accepts), Ningxia
+Mingdao Aluminium and Ningxia Minsheng Real Estate (list only), Immensa Labs (investor listing only).
+
+LEFT OUT (DUPS 28)
+First run (18): Yukiguni Maitake, MLB Network, Mercier Champagne, Odebrecht Ambiental, Groupe Pochet, Pearl-Continental Hotels &
+Resorts, PEL, G4S Security Services, Fund Instituto Profesional Duoc Uc, Waterford, Altiscale, Libet, Unifi Aviation North
+America, Groupe Saur, Mercure, Calceus, Envision Experience, Modular Recordings.
+Added 7 Dec (10):
+- part of a listed group, no separate identity: Novogene Europe (Novogene Co., Ltd.), Befesa Zinc (Befesa), Baser
+  Comercializadora de Referencia (TotalEnergies' regulated-tariff supplier), Gasco GLP (Empresas Gasco; listing read from a
+  Wikipedia category only), REYL Intesa Sanpaolo (renamed Intesa Sanpaolo Wealth Management SA on 28 Aug 2026, fully owned
+  since Jan 2026), Aboutbags (no staff, registered at Samsonite Europe's address: INFERRED from the address);
+- part of a delivered company: Casa.it (being integrated into Idealista, delivered b03);
+- single-project vehicles: Companhia Ferroviária do Nordeste (now TLSA, CSN's Transnordestina concession), CBD Development
+  Group Boxhill (one business name, "Whitehorse Trio": INFERRED from the register entry);
+- no longer trading under the name: Care Management Group.
+
+LEADS SEEN (not researched, not in my input): Achieve together (likely successor of Care Management Group; 2,300 people in 400+
+homes), ARaymond (owner of Castello Italia), Astra Energy Group (NPD + Gull), WorldStrides (noted by the first run),
+Bossgård Förvaltning AB (parent of KG:s Ägg). All NEW in check.py.
+
+COMPLIANCE FLAGS FOR THE FACT CHECK
+- Mellow.io: Cypriot operating company, Russian-language site version, founder's background not stated: whether the business
+  has Russian origins or ownership was NOT established. On WATCH.
+- GAMA Endustri: historical Russian work per an unsourced Wikipedia line.
+
+ACCESS
+Refused (403), not retried by any other means: npd.co.nz, casa.it, pwc.co.nz (NPD release), dentistrytoday.com, and the guessed
+domain castelloitalia.it. 429: unquote.com on the Castello Italia article (the Casa.it article had opened earlier); not read
+again. Errors (503), left alone: battery-doctor.cn, and the guessed domains immensalabs.com and manorfarmfeeds.co.uk.
+trendstop.levif.be was not opened (it refused earlier researchers); companyweb.be was used for Aboutbags.
+Hosts that did not resolve: ometzgroup.com.br (the lead's website) and trimastermfg.com (my guess). If they are outside the
+session's allowed network domains they would have to be allowed in the network settings; neither was tried again.
+Baidu Baike returned only its title for two company entries. The Ares Capital filing (sec.gov) exceeds the page reader's size
+limit. No search engine results page was fetched.
+curl was used once, with a string saying it is an automated research client, to download the Supersociedades 1000 spreadsheet
+from valoraanalitik.com (HTTP 200); one row was read and the file deleted. data.brreg.no (official open-data accounts) was read
+with WebFetch for IMS Group AS.
+WebSearch: 6 of 6 used (S.I.N. / Henry Schein; Inversora La Paz; NPD; Ningxia Mingdao: nothing found; Meikesheng funding;
+Wiser Educação). Figures seen only in a search summary are marked so (S.I.N. 2022 sales).
+
+FILES
+MAIN h503_queue.jsonl, WATCH watch_h503_queue.jsonl, DUPS dups_h503_queue.jsonl, this file; scratch in scratch_h503/ (add.py
+helper, done.txt, r1-r6.jsonl input batches, args.txt from the first run). Every line parses as JSON; no company appears twice.
