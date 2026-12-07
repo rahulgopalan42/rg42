@@ -1,0 +1,104 @@
+NOTES h524_queue (queue mode, 7 Dec 2026). INPUT in_h524.jsonl: 80 lines, all worked through.
+Result: MAIN 27, WATCH 35, DUPS 18 (27 + 35 + 18 = 80). No line left unwritten.
+
+RESEARCHED - MAIN (27)
+Route A (11): Ocrolus (company page: "Raised $110M in venture funding"); Filigran (investors page: "$100M+"); Eon (USD 7bn valuation,
+  USD 250M round Dec 2026; USD 300M Series D a year earlier); Magic / magic.dev (home page: "raised $768 million"); CytoReason (Calcalist:
+  USD 130M to date, USD 80M round July 2024); Radiology Partners (own release 1 Jul 2025: nearly USD 750M new growth equity in 18 months);
+  Wasabi Technologies (Wikipedia: USD 1.1bn valuation Sept 2022, USD 70M equity Jan 2026; sports deals on its own site); Artera (own
+  release 3 Dec 2025: USD 100M contracted ARR, USD 65M round); Room00 Group (EUR 400M from King Street, May 2025, press headlines on its
+  own press page: equity versus property capital not stated); Three Rivers Operating Company (Riverstone "up to $500M" commitment, 2019:
+  old, low confidence); Changxin Xinqiao / Changxin New Bridge (TechNode: CNY 14.56bn from the state chip fund, 2023: see flags).
+  Three Rivers and Changxin are the two low-confidence ones.
+Route B (2): Braincube (EUR 84M Series B 2023 on its About page; EUR 12M Series A 2018 recorded separately, no total stated on a page);
+  Wingify / VWO (combined revenue of more than USD 100M with AB Tasty, merger announced Jan 2026).
+Route C (14): eharmony, HopSkipDrive, Lighthouse, 10 Federal, Tasso, Bennie, Scanntech, ETIX (Etix Everywhere), isaac, Clever Care Health
+  Plan, ButterflyMX, Restaurant365, XREAL, Covalto. For each the funding or revenue figure of the lead is a database row and counts for
+  nothing; the route rests on indicators read on the company's own pages. Weakest of these (conf low): HopSkipDrive, Tasso, Bennie.
+
+RESEARCHED - WATCH (35): no route shown on a page
+AnaCardio (largest round EUR 62.5M; no stated total), FreeWave Technologies, inforcer (USD 50M Series C only), everdrop, Nelson (Nelson
+Mobility), Masterschool, TenX, Spine Wave, Coursedog, Cradle, NanoPhoria, Nexite, Lensing, Kantata, Mojo, Nick's, Unframe (USD 50M raise;
+"USD 100M contract value" is not ARR), Longtail Re, Ritual, Datameer, Jetty, Novelda, Arzeda (rounds of USD 38M, 33M, 12M; no stated
+total), Lyzr AI, Ashby, Scale Computing, Xingtu Finance (formerly Suning Finance), Pager Health, Direct Biologics, Consensus, TrustArc,
+and four with NO PAGE (below).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified)
+- Groot Systems: grootgroup.com redirects to a domain-for-sale page. A search summary traces the USD 2bn to one self-issued 2019 press
+  release (USD 30bn valuation claimed for a Windhoek holding company that directories put at 1 to 25 staff). Not credible as it stands.
+- Aixuexi Education Group: aixuexi.com shows the page reader only the name 爱学习. One search found only a database entry for Gaosi
+  Education (rounds seen in the search summary, recorded as 'search snippet', kind estimated).
+- Chalo: chalo.com gives only its page title; /about and its Wikipedia address returned 404.
+- The Bouqs Company: bouqs.com answered 403 (refused); not on the part of Partech's portfolio page that loaded.
+
+LEFT OUT - DUPS (18)
+Already on the master, delivered or F1 partner (6): Panther (Panther Labs, master 'Left Out'; its site also says it is now part of
+  Databricks); Woowa Bros (Woowa Brothers (Baemin)); BIT Official (bit.com: "BIT (Formerly Matrixport)", Matrixport is on the master);
+  Yuanxin Satellite (operator of the Spacesail / Qianfan constellation = SpaceSail on the master); Wangdiantong (delivered b03 as Huice
+  (Wangdiantong)); ZeniMax (ZeniMax Media: F1 PARTNER per check.py).
+Listed (1): OM Asset Management (omam.com -> bsig.com -> acadian-inc.com: Acadian Asset Management Inc., NYSE-listed).
+Not a separate company (8): Corvus by Travelers; Dext France (unit of Dext; Dext has its own lead in disc_v05_uk_ireland); Mina (part of
+  Allstar / Corpay, NYSE: CPAY); momondo (a KAYAK brand; Booking Holdings); Crypto Coin Club (a one-person page that links to
+  bitfury.com); T-Mobile Oak Hill JV; TotalEnergies & Adani Green Energy JV; Alexandria's Campus Point (a property of a listed REIT).
+  For the last three no page about the vehicle itself opened: the decision rests on the name, the empty website field and what
+  Wikipedia says about the parents. Say so if they are reviewed.
+Closed, merged or bankrupt (3): Village Roadshow Entertainment Group (Chapter 11 March 2025, library sold to Alcon June 2025); Vicarious
+  (lead records Alphabet as parent; host does not resolve); Delivery Agent (domain now redirects to an unrelated site; NOT confirmed on a
+  bankruptcy or company page).
+
+FLAGS FOR THE BUILD
+1. XREAL: filed for a Hong Kong main-board listing in April 2026 (company site milestone; UC Today 10 Apr 2026). No page read shows the
+   shares trading. CHECK THE LISTING before it goes on a list: if it has listed, it comes off.
+2. Changxin Xinqiao: CXMT (ChangXin Memory) listed in Shanghai on 27 July 2026 (Wikipedia). Search summaries say Xinqiao shares
+   shareholders and a general manager with CXMT; no page read settles whether it is inside the listed group. Chinese state chip fab:
+   export-control lists not checked. Fit is nil.
+3. Room00: the EUR 400M may be largely capital for buying hotels with King Street rather than equity in the operator.
+4. Artera: the qualifying figure is CONTRACTED ARR (CARR), not recognised ARR.
+5. eharmony: owned through ParshipMeet Group (ProSiebenSat.1 55%, General Atlantic 45% per Wikipedia); ProSiebenSat.1's listing was not
+   read on a page, so parent_listed says 'requires verification'. The group revenue (more than EUR 375M) is ParshipMeet's, not eharmony's.
+6. Radiology Partners: heavily indebted (about USD 2.3bn first-lien refinanced July 2025; PIK notes).
+7. Novelda: footer address reads 'Vitalthings UWB/Novelda' and news stops in September 2024: possible change of owner.
+
+LEADS THAT MATCHED THE WRONG COMPANY
+- Nelson: XAnge's portfolio company is Nelson Mobility (French fleet-electrification software, founded 2022, invested 2026, no amount).
+  The USD 114M Crunchbase row and the website nelsonworldwide.com belong to some other Nelson. Written to WATCH as Nelson Mobility.
+- Mojo: Beauhurst's Mojo is a London sexual-health app (GBP 3.7M raised, site mojo.so). mojo.com is Mojo Interactive, Inc.
+  (sports-betting pricing); the USD 100M Crunchbase row is presumably that company's. Written to WATCH as the Beauhurst company;
+  Mojo Interactive not researched (its site states no funding, owner or country).
+- Eon: the lead gave Germany; eon.io is a New York cloud data company (no link to E.ON).
+- Scanntech Brasil: recorded as the group, Scanntech (offices in six countries).
+- Suning Finance: now branded Xingtu Finance (星图金融) on jinrong.suning.com.
+
+FIGURES NOT READ ON A PAGE (marked kind 'estimated', source 'search snippet of ...')
+Aixuexi / Gaosi round list (data.kando.tech); Groot Systems USD 2bn claim (owler.com); Changxin Xinqiao CNY 39bn total (bloomberg.com).
+XREAL's 2025 net loss (36Kr) is mentioned only in profitability_basis as a search summary. Radiology Partners' shareholders (physicians,
+NEA, Whistler Capital, Future Fund) were seen only in search summaries and are in 'outstanding', not in the ownership fields.
+No total was added up from rounds: Braincube, AnaCardio, Arzeda, ButterflyMX, Eon and Wasabi list each round as the page gives it.
+
+ACCESS
+Refused (final; not requested again by any tool): bouqs.com (403), radiologybusiness.com (403), businesswire.com (403).
+Did not resolve (outside the session's allowed network or gone): www.vreg.com, www.vicarious.com.
+Returned 404 or an empty page: Wikipedia addresses for Radiology Partners, Delivery Agent, Chalo (company), Metronet (company);
+  are.com/campus-point.html (empty); infranity.com news item on Etix (404); several guessed About/News paths on company sites.
+Pages that give the reader no text without scripts: cytoreason.com, aixuexi.com, chalo.com, Ocrolus news pages, Wasabi press-release
+  list, HV Capital's everdrop page.
+crunchbase.com and linkedin.com were not fetched. No search-engine results page was fetched. WebFetch only; no curl.
+WebSearch: 6 of 6 used (CytoReason funding; XREAL listing; Radiology Partners equity; Aixuexi / Gaosi; Changxin Xinqiao; Groot Systems).
+
+CHECK.PY
+Run on all 80 names with and without website, then on former, trading and English names (Panther Labs, Woowa Brothers, Baemin, Bitfury,
+Matrixport, Dext, Receipt Bank, KAYAK, VWO, Mavenlink, BrightSphere, Acadian, Nreal, Spacesail, Shanghai Spacecom, CXMT, Changxin
+Xinqiao, Xingtu Finance, Credijusto, Scanntech, WELL Health, OTA Insight, ZeniMax Media, Metronet and others) and on every final record
+name. POSSIBLE answers judged different companies: inforcer (not Infor), Nelson (not Nelson Mullins), Magic / magic.dev (not Magic Eden,
+Magic Leap, Magic Media or Magic Costa Blanca), Mojo (not Mojo Vision or Mojo Concerts), Ritual (not Rituals), Dext (not Dexterity).
+
+SIGNALS
+signals_checked 'yes' on 38 of the 62 records (a news, press or history page was read); 'no' where the site has no such page or it
+would not open. Undated newsroom items were not recorded as signals (HopSkipDrive, Jetty, TrustArc, Coursedog): they are described in
+'outstanding'. Sponsorships found: Wasabi only (Liverpool FC, Boston Bruins / TD Garden, Boston Red Sox / Fenway Sports Group, Fenway Bowl).
+Customer overlap with F1 partners on a page: Eon (HPE, Red Bull logos), Kantata and Unframe (Deloitte), Consensus (Oracle, SAP,
+Salesforce, Atlassian), TrustArc (Hilton), Arzeda (Unilever), Wasabi (Dell, IBM, Adobe as integration partners), TenX (STC).
+
+NOT DONE
+Sponsorship searches per company (the six searches went on figures and status); a second source for the Route C companies' revenue;
+Mojo Interactive; dates and terms of several deals (Jetty-Rhino, Main Capital-TrustArc, FTV-ButterflyMX amounts).

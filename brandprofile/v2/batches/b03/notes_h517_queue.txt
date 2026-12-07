@@ -1,0 +1,152 @@
+NOTES h517_queue (queue mode). Input: in_h517.jsonl, 80 lines. Run of 7 December 2026 (one run, nothing cut off).
+
+RESULT: MAIN 43, WATCH 21, DUPS 17 = 81 lines for 80 input lines. Every input line has a line in one of the three files;
+the input line 'TM' has two (see MIXED LEADS). Route A 31, Route B 2, Route C 10.
+
+WHAT THIS INPUT WAS
+Mostly leads carrying a Crunchbase funding total (cross-check of 1 Dec 2026). No crunchbase.com page was fetched. A Crunchbase
+total counted for nothing by itself: a company is in MAIN only where a company, investor, agency, encyclopedia or press page I opened
+states a figure or two indicators. Where no page confirmed it, the Crunchbase total sits in `fin` as kind "estimated", source
+"Crunchbase cross-check", and the record says "unverified". discovery_source: "Crunchbase cross-check" for the eight pure Crunchbase
+lines; "<the input's source>; Crunchbase cross-check" for 'Multiple sources' lines that carried a Crunchbase total.
+
+MAIN (43)
+Route A on a page-stated figure:
+- Reflection AI (input 'Reflection'): USD 2bn round, Oct 2025 (TechCrunch headline).
+- Flock Safety (input 'Flock'): USD 275M at USD 7.5bn, Mar 2025 (TechCrunch headline); USD 4.8bn valuation 2023 (own site).
+  DISTRESS: 28% headcount cut announced 2 Dec 2026 (own blog); surveillance backlash headlines 2025-26.
+- Neolix: Series E of nearly USD 400M, 20 Oct 2026 (own site); 13,000+ vehicles, 15 countries.
+- Quantexa: Series E USD 129M (2023) + Series F USD 175M (2025), valuation USD 2.6bn, ARR over USD 100M (Wikipedia).
+- Swappie: revenue EUR 249M in 2024 (Wikipedia).
+- Interstate Waste Services: 'exceeding one billion dollars in annual revenue' (own site, no year); Official Waste & Recycling
+  Partner of the New York Yankees.
+- Steward Partners (input 'Steward Partners Global Advisory'): client assets nearly USD 50bn (InvestmentNews, Dec 2025). The USD 475M
+  from Ares is lending plus a minority stake: recorded as debt, not equity.
+- Sunwoda Electric Vehicle Battery: USD 1.17bn Series A in 2022 (Wikipedia article on the parent). Subsidiary of Sunwoda Electronic
+  (SZSE 300207), SAME BRAND as the parent: kept with the parent marked; whether such rows stay is the user's open question.
+- Naver Financial: share swap with Dunamu approved 26 Nov 2025, combined value about KRW 20 trillion (Korea Times: press estimate
+  for the combined group). Subsidiary of NAVER (listed), brand Naver Pay / Npay: same-name subsidiary, kept and marked.
+- YipitData: 'over $500M in investments from Carlyle and Norwest' (own newsroom; may include bought-out shares). Carlyle is a
+  current F1 partner (Red Bull Racing): noted in category_conflict.
+- Upvest: EUR 125M round, March 2026 (HV Capital page). Customers Revolut and Santander's Openbank.
+- Leocare: 'USD 133M raised' (own press page); acquired by Belfius Group on 12 June 2026. Belfius is on the user's master:
+  subsidiary kept and marked.
+- Weee!: over USD 800M raised, valuation USD 4.1bn (TechCrunch, Feb 2022). Nothing later found.
+- Current: Series B USD 20M + Series C USD 131M (Wikipedia) + USD 80M Series E (own press page); USD 2.2bn valuation April 2021.
+- Oyster HR: USD 1.2bn valuation, Series D USD 59M, Sept 2024 (TechCrunch headline).
+- Arsenal Biosciences: USD 325M financing, Sept 2024 (own news). Clinical-stage biotech: no F1 fit.
+- Mediar Therapeutics: USD 105M raised, March 2023 (headline on own news page). Clinical-stage biotech: no F1 fit.
+- Point2 Technology: Series B extended to USD 136M, 2026 (own site). Investors Arm and NVentures.
+- Vialto Partners: USD 225M equity from existing investors (own press room, undated).
+- Tilting Point: USD 235M first equity round, July 2021 (Global Venturing).
+- Swap (input 'SWAP'): USD 100M six months after USD 40M (TechCrunch headline of Jan 2026 on own press page).
+- OpenClassrooms: Series B USD 60M (2018) + Series C USD 80M (2021) on its own about page.
+- Betterfly: USD 125M Series C at USD 1bn, Feb 2022 (InvestChile). Site refused; nothing later.
+- Riiid: USD 175M from SoftBank, May 2021 (TechCrunch headline). riiid.com now redirects to corp.socra.ai (Socra AI): the
+  rename is inferred from the redirect, not stated on the page.
+Route A with a caveat the build should weigh (each said in the record's exception_note; confidence low):
+- Juul Labs (input 'JUUL'): qualifies only on 2018 equity (Altria USD 12.8bn and two rounds). COMPLIANCE FOR THE USER: youth-marketing
+  settlements above USD 3bn in total; the Wikipedia infobox still lists Russia as a market (not verified). FDA authorised its
+  tobacco and menthol vapes in July 2025.
+- StepFun: 'hundreds of millions of dollars' raised (SCMP via Wikipedia), entered at USD 200M as the lowest literal reading:
+  MY reading of a phrase, not a stated amount. COMPLIANCE FOR THE USER: September 2026 FBI / NSA / CISA advisory accusing it of
+  distilling US models. Official US lists were not checked.
+- Tmap Mobility: Uber's KRW 172.5bn at the 2020 launch (cited headline; may include money for the joint venture). SK Square 60.09%.
+- CloudPay: 'USD 120M in new funding' (TechCrunch headline, Aug 2024): equity share not stated. Site refused.
+- Plentific: 'cements USD 100M' (TechCrunch headline, 2021): exactly at the threshold, equity share not stated.
+- Puttshack: USD 150M 'growth capital' from BlackRock funds (2022) + USD 60M (2021): type not stated.
+- Memebox: USD 155M over three rounds in 2015-16 (TechCrunch headlines): ten years old, no current figure.
+Route B:
+- 42dot: USD 88.5M Series A (2021) plus Hyundai Motor Group backing (own site calls it the group's global software centre).
+- Measurabl: USD 93M round (2023) plus 1,000+ customers in 93 countries.
+Route C (no financial figure on a page; two or more indicators):
+- WHP Global (USD 9.5bn+ brand retail sales, 80+ countries, Marc Jacobs purchase), 99minutos (six countries, 5,000 clients incl.
+  Mercado Libre, Walmart, Santander; 99M+ deliveries), Bluevine (1M lifetime customers, USD 17bn loans, 500+ staff; VALLEY NATIONAL
+  BANK AGREED TO BUY IT in Sept 2026, closing expected Jan 2027), Generate Capital (USD 1.4bn financing commitments in H1 2026),
+  AutoFlight (100-aircraft CITIC order, certification firsts), Shubham Housing Development Finance (230 branches, INR 17,000 crore
+  disbursed), Praxis (1,300+ staff, 10+ countries), Nex (input 'NEX Playground': six national US retailers, four countries),
+  Thrive (500+ organisations incl. Aston Martin logo, offices in three countries; about 230 staff: meets Route C on its letter only),
+  o2o (65,000 leased bikes, Trends Top rank 971; about 100 staff: letter only).
+
+WATCH (21)
+With a page, no route shown: Polly, STX Entertainment (sold again Jan 2026), Merkle (own brand inside Dentsu; no size figure read),
+Lyst (sold to listed ZOZO for USD 154M, April 2025), Casavo (2022 'USD 410M' headline does not separate equity from debt),
+RobCo (input 'Rob'; only a USD 14M round read), Partior, Sayurbox, tmGroup, TI Clean Mobility (Montra Electric; subsidiary of
+listed Tube Investments of India), Neiwai, Descomplica, Welcome Group (input 'Welcome'), Valoo (input 'Valoo Oy'),
+Empiric Earth (input 'Nexar': Nexar and Nauto combined, launched 15 Sept 2026), Napster (formerly Infinite Reality): the USD 3.35bn
+Crunchbase figure is not confirmed on any page; its site carries a case study 'Turning Fans Into Buyers at the Formula 1 Belgian
+Grand Prix' (not opened).
+Distress: True Food Kitchen (Chapter 11 in October 2026, 12 restaurants closed), Studio Movie Grill (18 locations, down from 33;
+the lead's 30 theatres / 330 screens are out of date).
+NO PAGE (lead data kept, marked unverified, as brief_b04 asks): Essor (goessor.com returned only its title), Bold (bold.co returned
+only its title), AuraGroup AB (nothing on the Swedish company; Clay's match, Aura Group of Qatar, mentions no Swedish entity).
+
+DUPS (17)
+check.py: Crusoe AI Data Center (IN MASTER as Crusoe), Aidoc Engineering (IN MASTER as Aidoc), Luma (IN MASTER as Luma AI),
+Seasun Games (ALREADY DELIVERED), OakNorth in India (ALREADY DELIVERED as OakNorth; captive unit), Loop (Loop BV = Loop Earplugs,
+F1 PARTNER with McLaren).
+F1 partner parent, same brand: Sana Labs AB ('Sana, a Workday company'), LeanIX ('SAP LeanIX').
+Not a separate company: Cradlepoint (now 'Ericsson Enterprise Wireless Solutions'), Tokheim (Dover Fueling Solutions brand),
+Nucom (redirects to ProSiebenSat.1's SevenVentures), Mahindra Electric Automobile (redirects to mahindraelectricsuv.com),
+Alibaba Bendi Shenghuo Fuwu Gongsi (Ele.me, rebranded Taobao Shangou in Dec 2025), Advanced Vision Semiconductor Manufacturing Corp JV
+(Sony / TSMC fab venture announced 11 Aug 2026), Semiconductor Manufacturing North China Corporation (SMIC fab entity; SMIC is
+listed and on the US Entity List; the link rests on the name, no page on SMNC itself), TM (prepaid brand of Globe Telecom).
+Already researched in batch 3: Willowwealth (h220_queue: 'Willow Wealth (formerly Yieldstreet)').
+Public body, charity or university: none in this input.
+
+MIXED LEADS (one input line joining two different companies by name; say so when these rows are used)
+- TM: the name is Globe Telecom's prepaid brand (Wikipedia list of operators) -> DUPS; the website tmgroup.co.uk is a UK conveyancing
+  search firm -> WATCH as 'tmGroup'. The line's 'Crunchbase USD 287M' matches no row in the local Crunchbase files.
+- Loop: Trends Top 'Loop' of Antwerp is Loop Earplugs -> DUPS; loop.com is a US freight-payments company (Crunchbase USD 160M),
+  queued in in_s28 and not researched here.
+- Polly: Wikipedia fuel-retailer list entry vs polly.co (insurance marketplace, the Crunchbase row). Only polly.co researched.
+- Welcome: FTV Capital's 'Welcome' (not identified) vs Welcome Group, an industrial property owner (welcomegroup.com). Only the
+  second researched.
+- Essor: Premji Invest's 'Essor' (India) vs goessor.com (Crunchbase permalink 'branded-...'). Neither identified.
+- SWAP: Qiming Venture Partners' 'SWAP' (China, not identified) vs Swap (swap-commerce.com; Clay says London). The second researched.
+- Rob: rob.co is RobCo GmbH, Munich. The line's Crunchbase USD 160.5M matches no local Crunchbase row named Rob.
+- AuraGroup AB: Swedish turnover-list entry vs Clay's Aura Group (Qatar). Not confirmed as one company.
+- o2o (usd_m 169.9) and Shubham (usd_m 338.3): the input's usd_m has no stated source; not used.
+- Praxis: praxisglobe.com (Mexico), not praxissociety.com (the Crunchbase 'Praxis', researched in h418).
+
+RENAMED (input name -> record name): Flock -> Flock Safety; Reflection -> Reflection AI; JUUL -> Juul Labs; Rob -> RobCo; SWAP -> Swap;
+NEX Playground -> Nex; Shubham Housing Development Finance Company Limited -> ... Company; Steward Partners Global Advisory ->
+Steward Partners; Arsenal Biosciences, Inc. -> Arsenal Biosciences; Welcome -> Welcome Group; Valoo Oy -> Valoo;
+Nexar -> Empiric Earth (formerly Nexar and Nauto). The input name is in `aliases` each time.
+
+check.py: run on all 80 names with and without website, on names without legal suffix, English and local forms (StepFun / 阶跃星辰,
+Neolix / 新石器, Neiwai / 内外, AutoFlight / 峰飞航空, Memebox / 미미박스), on parents and on every new name (Empiric Earth, Nauto,
+Socra AI, RobCo, Welcome Group, tmGroup, Nex Team). Notable answers: Belfius IN MASTER (new owner of Leocare); Murugappa IN MASTER
+(Left Out; group of TI Clean Mobility); Carlyle, Workday, SAP F1 PARTNER; ZOZO, TSMC, SK Square, SK Telecom, Dentsu, Kingsoft,
+Tube Investments of India, SMIC LISTED?; 'STX' IN MASTER is STX Group, a different company; 'Sana' IN MASTER.
+A local-file check of earlier batch 3 output found one repeat (Willowwealth, above).
+
+SIGNALS: news, press or recent-history page read for 28 of the 43 MAIN records (signals_checked "yes"); not for 15, mostly because
+the company's site refused, returned a title only, or was not opened after the figure was found elsewhere: Weee!, o2o, 42dot,
+Betterfly, CloudPay, Tilting Point, Memebox, Riiid, Nex, Steward Partners, Praxis, Plentific, Shubham, and two more (see records).
+
+ACCESS. Tools: WebFetch and WebSearch only. No curl, no script, no search-engine results page, no crunchbase.com page.
+Refused and left (final): betterfly.com 403; cloudpay.com 403; stewardpartners.com 403; studiomoviegrill.com 403.
+Not answering, not a refusal: sunwoda-evb.com 503 twice (the parent's Wikipedia article was used); tiindia.com 503 once, opened later.
+Returned a title only: stepfun.com, goessor.com, bold.co, truefoodkitchen.com.
+Guessed addresses that returned 404 (no refusal): about or press pages of Thrive, Tilting Point, YipitData, Polly, Weee, WHP Global,
+Oyster, LeanIX, tmGroup, True Food Kitchen, RobCo, Merkle; Wikipedia titles 42dot, Tmap_Mobility, Lyst, Merkle_Inc., Oyster_HR,
+Infinite_Reality, Puttshack, 네이버파이낸셜; TechCrunch tag pages 99-minutos, puttshack, casavo, autoflight, sayurbox, partior,
+infinite-reality.
+Wikipedia: about twenty requests, no 429 met. For Juul, STX and SMIC only the first 100,000 characters were read.
+Redirects followed where the server sent them: leocare.eu, sayweee.com -> weee.com, cradlepoint.com -> cradlepoint.ericsson.com,
+riiid.com -> corp.socra.ai, getnexar.com -> ... -> empiricearth.com. Seen but not opened: mahindraelectricsuv.com, sevenventures.com.
+WebSearch: 6 of 6 used: Advanced Vision Semiconductor (identified the Sony / TSMC venture), Naver Financial and Dunamu, Betterfly,
+Steward Partners, Puttshack, Tilting Point. Each led to a page that was then opened. Figures seen only in search-result summaries
+and NOT used: Naver 69% / Mirae Asset 30% of Naver Financial, a KRW 5 trillion valuation of Naver Financial and the swap's delay to
+March 2027; Steward Partners client assets of about USD 53bn and 57bn in 2026; Betterfly 'over USD 200M' in total.
+
+FOR THE MAIN SESSION
+1. User decisions: Juul Labs and StepFun (compliance, above); Sunwoda EVB and Naver Financial (subsidiaries under the parent's name).
+2. Headline-only figures: Reflection AI, Flock Safety, Oyster HR, CloudPay, Plentific, Memebox, Riiid, Measurabl, 42dot and Swap rest
+   on a TechCrunch headline read on a tag page or on the company's press page, not on the article body.
+3. Old figures (2022 or earlier, nothing newer found): Weee!, Betterfly, Tilting Point, Riiid, Puttshack, Plentific, OpenClassrooms,
+   Memebox, Juul Labs, Current's valuation.
+4. Not done: no second source for most figures; Crunchbase totals were not reconciled round by round; owners not confirmed for
+   WHP Global, CloudPay, Interstate Waste Services (the lead's Harvest Partners), Generate Capital, Thrive, o2o, Praxis.
+5. Scratch: v2/batches/b03/scratch_h517/ (add.py, patch.py and the record files r01 to r09.json). No web page was saved.
