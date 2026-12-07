@@ -280,7 +280,7 @@ Standing points from it:
   ranked with a political-exposure note; whether Société des Bains de Mer (Monaco GP, through the organiser) and Fontainebleau
   (Las Vegas GP event partner 2024) count as current F1 partners (not confirmed on a partner page; DAMAC with Red Bull Racing and
   Aldar with the Abu Dhabi GP are).
-  TOP-UP, started 1 Dec 17:30 UTC, sent 7 Dec 04:25 UTC (the session went idle for five days with the file built and unsent: when
+  TOP-UP, started 1 Dec 17:30 UTC, sent 7 Dec 04:19 UTC (the session went idle for five days with the file built and unsent: when
   a file is ready, SEND it before any further polishing). Corrected copy, same file name in `reports/`: 259 ranked, Verification
   Required 12, Top 75 with seven names changed (out: Crescent Real Estate, Prestige Estates, Crown Resorts, Azizi, Lamda, Al Habtoor,
   Keystone / Rustomjee; in: Sekisui House, Dubai Holding Real Estate, SM Prime, Grupo Puntacana, Scentre Group, BIM Group,

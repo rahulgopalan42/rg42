@@ -1,6 +1,6 @@
 # Continuation checkpoint: non-public prospecting
 
-## REAL ESTATE LIST: CORRECTED COPY SENT 7 Dec 2026 04:25 UTC (newest)
+## REAL ESTATE LIST: CORRECTED COPY SENT 7 Dec 2026 04:19 UTC (newest)
 
 The top-up of 1 Dec 17:30 UTC is done and sent (the session was idle from 1 Dec 17:46 to 7 Dec 04:15 with the file built and unsent).
 `reports/F1-Luxury-Real-Estate-Developers.xlsx` is the corrected copy: 259 ranked, Verification Required 12, F1 partners 4, left out
