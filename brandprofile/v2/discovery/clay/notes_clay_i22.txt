@@ -13,3 +13,74 @@ Tobacco Manufacturing | 500M-1B | page 1 | 6 rows | hasMore=false | taskId mcp-t
 Tobacco Manufacturing | 200M-500M | page 1 | 20 rows | hasMore=true | taskId mcp-task_0tpnup5AAujMi95S9gA
 Wine and Spirits | 1B-10B, 10B-100B, 100B-1T | page 1 | 13 rows | hasMore=false | taskId mcp-task_0tpnuqdYmEHwMNXtsCp
 Wine and Spirits | 500M-1B | page 1 | 3 rows | hasMore=false | taskId mcp-task_0tpnur4vF3hGvkdU2Di
+Wine and Spirits | 200M-500M | page 1 | 19 rows | hasMore=false | taskId mcp-task_0tpnurk9WCGJmToYgRx
+
+SUMMARY clay_i22 (7 Dec 2026). Clay search only (search-companies + load-more-search-results); no enrichment, no render, no WebSearch,
+no web page fetched. Clay's results end with a "next steps" text that says to render the list: not followed (the task forbids rendering).
+Filter: industry = <industry> and company_type in ("Privately Held","Partnership","Self Owned") and annual_revenue in (<brackets>).
+All four industry names were accepted by Clay as written. Page caps from tasks.md (industry line): P1=2 (1B+), P2=2 (500M-1B), P3=1 (200M-500M).
+16 pages read (12 queries), 278 rows saved, no name saved twice.
+
+Where each query stopped:
+- Wholesale 1B+: stopped at the cap after p2, hasMore=true = UNFINISHED (next page p3).
+- Wholesale 500M-1B: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Wholesale 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+- Farming 1B+: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Farming 500M-1B: stopped at the cap after p2, hasMore=true = UNFINISHED (next p3).
+- Farming 200M-500M: stopped at the cap after p1, hasMore=true = UNFINISHED (next p2).
+- Tobacco Manufacturing 1B+: p1 only, 17 rows, hasMore=false = COMPLETE.
+- Tobacco Manufacturing 500M-1B: p1 only, 6 rows, hasMore=false = COMPLETE.
+- Tobacco Manufacturing 200M-500M: stopped at the cap after p1 (20 rows), hasMore=true = UNFINISHED (next p2).
+- Wine and Spirits 1B+: p1 only, 13 rows, hasMore=false = COMPLETE.
+- Wine and Spirits 500M-1B: p1 only, 3 rows, hasMore=false = COMPLETE.
+- Wine and Spirits 200M-500M: p1 only, 19 rows, hasMore=false = COMPLETE.
+So 7 of the 12 queries are unfinished (more pages remain), 5 are complete. Industries not reached: none.
+Four pages of the "about 20" allowance were left unused because the caps stop the unfinished queries; I did not go past a cap.
+
+disc_check.py (whole file): NEW 171, ALREADY DELIVERED 49, POSSIBLE 30, IN MASTER 18, LISTED 9, F1 PARTNER 1.
+By industry: Wholesale 100 rows (NEW 51, ALREADY DELIVERED 19, POSSIBLE 17, IN MASTER 11, LISTED 2);
+Farming 100 (NEW 57, ALREADY DELIVERED 24, IN MASTER 7, POSSIBLE 6, LISTED 5, F1 PARTNER 1);
+Tobacco Manufacturing 43 (NEW 35, POSSIBLE 4, ALREADY DELIVERED 3, LISTED 1);
+Wine and Spirits 35 (NEW 28, ALREADY DELIVERED 3, POSSIBLE 3, LISTED 1).
+F1 PARTNER row: BP Bunge Bioenergia (matched to bp, Audi).
+
+Quality notes (for the filter step; nothing here was looked up, it is what the Clay rows and the check say):
+- Every revenue value is a Clay bracket (a database row), never a confirmed figure. Several brackets contradict the company's own
+  description: Associated Wholesale Grocers is in 500M-1B while its text says sales of $12.2 billion; Do it Best 500M-1B vs "nearly
+  $5 billion"; Orgill 500M-1B vs "$3.5 billion"; Coamo 500M-1B vs R$ 28.7 billion; Sonepar and Würth Group 1B-10B vs EUR 33.6bn and
+  EUR 20.7bn. Sales sentences found in a description are copied into "desc" after " | " as leads only.
+- Clay labels listed companies "Privately Held". The description itself says listed for: Grupo Profarma, Biosev, SLC Agrícola, São
+  Martinho (SMTO3), Bumitama (SGX), SIPEF (Euronext Brussels), Jalles (JALL3), FAP Agri Tbk (name), and 华润雪花啤酒 (text says
+  "上市公司" ranking). Of these nine the check marks only SIPEF as LISTED; the other eight show NEW, so the listing has to be
+  caught at the research step (a listed company is not a non-public prospect).
+- National units and brands of larger groups (filter later; the parent sentence is in "desc"): Sonepar France/USA/Italia/Canada, Würth
+  Italia/Deutschland/España/Industry USA, Makro España/Atacadista/Argentina/Colombia/Peru/Venezuela (SHV), METRO Romania/Pakistan/
+  India, PRO à PRO (METRO), Booker (Tesco), Atacadão (Carrefour Brasil), GM Food (Transgourmet / Coop), Reece USA, TVH Americas,
+  Syngenta and Syngenta Biologicals, LG Sementes (Limagrain), TIMAC AGRO (Roullier, by brand list), Massey Ferguson (AGCO), EuroChem
+  Brasil, The Mosaic Company - Brasil, Hortifrut Perú, Mission Produce Perú, Olam Palm & Rubber Gabon, Agrex do Brasil (Mitsubishi
+  Corporation), LongPing High-Tech (CITIC), Eicher Tractors (TAFE), Godrej Agrovet, PT Surya Madistrindo (Gudang Garam), Tabaqueira
+  (Philip Morris International), IQOS Romania, CAMEL and R. J. Reynolds, TABACALERA USA (Imperial), Mashonaland Tobacco (Alliance
+  One / Pyxus), ITC Leaf Tobacco Business, Molins (Coesia), Paris Tobacco (YSQ International, which is also a row), RNDC Michigan,
+  Castel Frères, Alcohol Traditions (Bayadera).
+- Russian companies or .ru domains (7 rows, all NEW by the check; for the compliance filter): BFT Group of Companies, ООО "ГК
+  Кристалл-Лефортово", Ladoga Group, Alianta Group, Moscow Champagne Winery, Zolotaya Balka winery (Sevastopol, Crimea), Derzhava
+  Group. EuroChem Brasil's text mentions production sites in the CIS. Amber Beverage Group lists Moskovskaya Vodka as a core brand:
+  its owner was NOT looked up here. The check marks it ALREADY DELIVERED (batch 2), so it is on a file the user has: check it
+  against the user-decision holds (SPI Group / Stoli) on a source page.
+- Odd rows kept because the brief says skip nothing: Ninguna (zapata.es, a real estate agency under Farming with 111,314 employees),
+  Agriculture (KOUIMTZIS S.A.), MINAMAS PLANTATION, DON (Panama, text "NDA"), Gallaher Sweden AB and Lakson Tobacco Company (no
+  domain, country or text), Federació Catalana Estanquers and Associació d'Enòlegs (associations), InterTabac (a trade fair), Crown
+  Champagne, Hotels (ivy-hotel.com under Wine and Spirits), Walsh Vineyards Management (a division page), Royal Gulf International,
+  Grupo Dragodara, Marvel International Tobacco Group, Gopal Corporation (tiny head counts against 1B+ or 500M+ brackets). Tobacco
+  and Wine and Spirits brackets look unreliable for small companies.
+- Rows with no domain in Clay (domain ""): MINAMAS PLANTATION, Gallaher Sweden AB, DON, Federació Catalana Estanquers, Lakson
+  Tobacco Company, Grupo Global Cigars, Republic Beverage Company, Pacific Rim. For Ninguna Clay gave only a website (zapata.es),
+  written in "domain". Missing employee counts are written as 0 (Federació Catalana Estanquers, Associació d'Enòlegs, Hotels).
+- GULBAHAR: the first line of its Clay description is two company mailbox addresses; it is left out of "desc". No person's contact
+  detail is in the file.
+- POSSIBLE (30) are mostly units of names already on the master (Sonepar, Würth, Makro, Häfele, De Heus, Maïsadour, Cocamar, Usina
+  Coruripe, Lakson, Abul Khair, Castel, Laithwaites); false name matches: Martin & Servera / Martins (Marti Holding), Agriculture,
+  Tabacalera (Tabacalera Perdomo), Dollar (Dollar Shave Club), Mission Produce Perú (MISSION, Alpine), Walsh Vineyards (The Walsh Group).
+- Possible gap, not acted on (outside this task line): "Wine and Spirits" is thin in Clay (35 rows in all three revenue groups).
+  Clay's industry list also has "Distilleries" and "Breweries" as separate values; no clay file has queried them as an industry
+  filter (Beverage Manufacturing was done by clay_i10).
