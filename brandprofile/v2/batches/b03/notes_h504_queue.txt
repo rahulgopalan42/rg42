@@ -1,0 +1,108 @@
+NOTES h504_queue (queue mode, INPUT in_h504.jsonl, 80 lines)
+
+Two runs wrote these files.
+- Run 1, 30 Nov 2026: cut off by the usage limit after 37 input lines (MAIN 5, WATCH 23, DUPS 9). It left no notes; what follows about
+  those 37 lines is read from its records, not re-checked.
+- Run 2, 7 Dec 2026 (this continuation): the other 43 input lines (MAIN 6, WATCH 29, DUPS 8). No earlier line was changed or redone.
+Totals: MAIN 11, WATCH 52, DUPS 17 = 80. Every input line has one line in one of the three files.
+
+RESEARCHED, MAIN (11)
+Run 1: RhumbLine Advisers (A, AUM), Säkra (C), Meshy (C), Omorfia Group (C), Pacific Accounting & Business Services Inc. (C).
+Run 2:
+- SII Group (input "Groupe SII"): A, revenue EUR 1,022.5M FY2022/23 (fr.wikipedia), family-owned since the 2024 delisting. The figure is older
+  than three financial years; the group's own site shows no newer one. News page read (acquisitions June and July 2026, 1,600 hires in 2026).
+- Siyanli: B, revenue about RMB 850M (2024) and sale of 100% to Hong Kong-listed Beauty Farm for about RMB 1.25bn (law firm release,
+  15 Oct 2025); MBK lists its exit as January 2026. Now a subsidiary of a listed group trading under its own brand.
+- C.I. Excomin (input "SOCIEDAD DE COMERCIALIZACION INTERNACIONA EXCOMIN ..."): B, revenue COP 354.9bn (2024) with net profit COP 13.8bn,
+  read in the Supersociedades 1,000-largest table itself (rank 760, NIT 807005015, Cúcuta). COP is not in the fixed rate table: the lead's
+  USD 87M (about 0.000245) is kept. Owner not found.
+- Conquest Planning (input "Conquest"): B, equity funding: CAD 24M Series A (2022) + USD 80M Series B (2025) as listed on its About page.
+  The total of about USD 97.5M is MY SUM of those two rounds (no page states a total); the two rounds are separate fin entries, no third entry.
+- Carousel Logistics: C, 35 countries / 1.8M shipments a year / service centres in four countries, and named customers (Komatsu, John Deere,
+  ABB ...). No financial figure. Owner: Livingbridge's page says it agreed to sell to Axcel (undated); not confirmed as current.
+- H1 Capital: C, 2.6 GW of generation assets and bank / development-finance transactions (own site, h1holdings.co.za). Confidence low: the
+  lead (Norfund overview) names the investee H1 Capital, the site trades as H1 Holdings, and no page read links the two.
+
+RESEARCHED, WATCH (52: no route shown)
+Run 1 (23): SPM Telecom, Nuova Clar, SAVICOL, Wedgwood, Alude, Caristo Diagnostics, Enwitec, LightSpace Technologies, Control Monkey,
+Kinolights, Conformgest, Answers.com, Growth Investment Partners Ghana, Epic Production Technologies, Grupo Industrial Ideagro, Avant Arte,
+Impact Guru, New Castle Hotels & Resorts, SK Magic, Westley Richards, Maria Trading, NPB Neue Privat Bank AG, Mindento.
+Run 2 (29): BeeX, Catalyst Development, SAWA City Supermarket, Indiana Café, Beijing Qingsong Yikang Information Technology,
+Caldwell & Gregory, F-Box Palveluvarastot Oy, Pelwatte Sugar Industries, March Engineering, Gepys, GCNet, Ningxia Ningchuang New Material
+Technology, Ripplewood Holdings, American Operator, EOS Saunatechnik, LIVIN, Converge Bio, Da Eun Tech, Avantos, Beleaf Farms, InCurA,
+Grupo MeikO, Kiswe, Epika Fleet Services, US Salt, FiveStar Food Mart (Newcomb Oil Co.), CAV Systems, Meurer Verpackungssysteme, Sawa Prix.
+Figures found that are below every route: Avantos USD 35M Series A (Feb 2026); Converge Bio USD 25M Series A (Jan 2026); Beleaf Farms
+USD 6.9M Series A; LIVIN EUR 5.5M turnover (2018); Catalyst Development GBP 9m turnover (FY2016); CAV GBP 10m divisional turnover (2015)
+and a deal value above GBP 30m (2017).
+
+LEFT OUT, DUPS (17)
+Run 1 (9): Anon, Aeryon Labs, United Biscuits, MoreFun Studios, Tanabe Pharma, Method and Madness, Loxam A/S, Benteler Automotive Vigo,
+Page Outsourcing.
+Run 2 (8):
+- listed: CytoGen (KOSDAQ 217330, since 22 Nov 2018), Obsidian Energy (TSX: OBE).
+- already delivered: Miaoshou = online pharmacy brand of Yuanxin Technology (delivered in b03).
+- not a separate company: Star One (Embratel Star One, merged into Claro S.A. in 2018; Claro is an F1 partner), Aesynt (bought by Omnicell,
+  2016), Motive Studio (a studio of Electronic Arts, which is on the master).
+- not a commercial prospect: Companhia Paulista de Trens Metropolitanos (state commuter rail operator; same treatment as Companhia
+  Brasileira de Trens Urbanos in h502), George Institute Ventures (holding company of a medical research charity's for-profit arm; the
+  lead's AUD 157.8m is not trading revenue: commercial segment revenue AUD 5.5m in FY2025).
+
+NO PAGE (run 2: written to WATCH with the lead marked unverified, as brief_b04 says)
+- SAWA City Supermarket (Rwanda), Sawa Prix (Comoros): only the unlinked Wikipedia list entry; sawaciti.com returned no text.
+- Da Eun Tech: only a name and link on IMM Investment's portfolio page; daeun21c.com does not resolve.
+- Grupo MeikO: grupomeiko.com does not resolve; Endeavor's list page did not show the entry in the part read.
+- GCNet: gcnet.com.gh timed out, then 404; only a 2019 Ghana Club 100 rank on Wikipedia.
+- Ningxia Ningchuang New Material Technology: only the ranking page (rank 11); two searches found nothing about the company.
+- Gepys: only a company-directory page (genealog.cl); gepys.cl, linkhumano.cl, gepysest.cl do not resolve. 7,861 workers is the lead's figure.
+- Beijing Qingsong Yikang Information Technology: only the ranking page (rank 93). See "For the reviewer" below.
+
+NAMES CHANGED FROM THE INPUT (run 2; the input name is in aliases in every case)
+Groupe SII -> SII Group; Conquest -> Conquest Planning; SOCIEDAD DE COMERCIALIZACION INTERNACIONA EXCOMIN SOCIEDAD POR ACCIONES
+SIMPLIFICADA -> C.I. Excomin; Beex -> BeeX; Beijing Qingsongyikangxinxijishu -> Beijing Qingsong Yikang Information Technology;
+Gepys Empresa de Servicios Transitorios SpA -> Gepys; Livin -> LIVIN; Converge-bio -> Converge Bio; EPIKA -> Epika Fleet Services;
+Newcomb Oil Co./FiveStar -> FiveStar Food Mart (Newcomb Oil Co.); CAV -> CAV Systems.
+
+FOR THE REVIEWER (run 2)
+- Beijing Qingsong Yikang (WATCH) is probably the mainland operating company of Qingsong Health Corporation, listed in Hong Kong on
+  23 Dec 2025 (2661.HK). I could not confirm the link on a page, so it is not in DUPS. If confirmed it should come off as part of a listed company.
+- H1 Capital: "H1 Holdings" is deliberately NOT in its aliases: check.py answers IN MASTER "as H1" for that string, and the master's H1 is a
+  different company. Do not let a name-key merge drop the record for that reason.
+- Aliases left out for the same reason (a short name that collides with another company): "Carousel" (Carousell, delivered b03),
+  "Ripplewood" (Ripple), "EOS Group" (a different EOS Group is on the older sheet), "Catalyst".
+- check.py POSSIBLE answers that are different companies: Indiana Café (Hamdard Laboratories), LIVIN (Living Spaces), Ripplewood Holdings
+  (Ripple), Motive Studio (Motive).
+- Pelwatte Sugar Industries: the listed company was expropriated by the state in Nov 2011 and put under a winding-up order in March 2013
+  (Wikipedia); Lanka Sugar Company (Pvt) Ltd presents the Pelwatte and Sevanagala operations on lankasugar.lk. Kept in WATCH under the input
+  name with the successor as an alias; the link between the two is not stated on a page read.
+- The George Institute's FY2025 report gives two dates for the George Clinical sale (7 July 2023 in note 11, "July 2024" in the
+  directors' report); neither is used as a fact.
+- Siyanli: a profit multiple (P/E 14.8x) appeared only in a search summary and is not recorded as a figure.
+- Epika Fleet Services: its press list says Ares Management acquired it (21 April 2025) while Trivest still shows it as a portfolio company.
+  It has a past motorsport sponsorship (LubeZone with JR Motorsports, two races in 2023).
+
+ACCESS (run 2). Public pages with the page reader only; no curl, no scripts against websites.
+Refused or not served, and left alone:
+- connectamericas.com (403); finance.naver.com (the page reader would not fetch it); ripplewood.com and comp.fnguide.com (503);
+  gcnet.com.gh (time-out, then 404).
+- Hosts that did not resolve from this session (outside the allowed network, or they do not exist): gepys.cl, linkhumano.cl, gepysest.cl,
+  excomin.co, grupomeiko.com, daeun21c.com, marchengineering.co.uk (a guessed address).
+- Pages that returned no text: baike.baidu.com (company item), qsmutual.com (redirect target of qschou.com), sawaciti.com.
+- 404: axcel.com portfolio pages, livingbridge.com/portfolio/catalyst, conquestplanning.com /news and /press, kiswe.com/about,
+  h1holdings.co.za/about, norfund.no/investment/h1-capital, lankasugar.lk/about, obsidianenergy.com/investors, carousel.eu/about-us,
+  sii-group.com finance pages, cytogenlab.com/en, en.wikipedia articles for Aesynt and Ghana Community Network.
+- catalyst.co.uk redirects to a domain-for-sale page (not followed).
+Three files the page reader fetched were read where it had stored them outside the project (Grant Thornton Cheshire LTD 2026 PDF for
+March Engineering; The George Institute's annual report to 30 June 2025; the Valora Analitik / Supersociedades 1,000-companies spreadsheet
+for Excomin). Nothing was saved under v2/ except this run's scratch files in scratch_h504/ (recs_dec7.py, dec7_*.json, bak_*_before_dec7.jsonl).
+Registry look-up used: Companies House (company 16034384, March Midco Limited).
+
+WEBSEARCH (run 2): 6 of 6 used: Qingsong Health listing; Siyanli sale; Ningxia Ningchuang (twice, nothing found); Excomin; Gepys.
+A fact seen only in a search summary is not recorded as a figure.
+
+NOT DONE / GAPS (run 2)
+- No newer revenue than FY2022/23 for SII Group; no revenue for Carousel Logistics, H1 Capital, Epika, US Salt, Caldwell & Gregory,
+  FiveStar, Kiswe, EOS Saunatechnik, Meurer.
+- Owners not confirmed: Excomin, US Salt, Caldwell & Gregory, March Engineering, Indiana Café, Gepys, current owner of Carousel and CAV.
+- Signals: a news page was read for SII Group, Carousel Logistics, Conquest Planning (undated items), H1 (undated items), BeeX, Epika,
+  Caldwell & Gregory, CAV Systems, Converge Bio, Avantos, Beleaf Farms, InCurA; not for Siyanli or Excomin (no site opened).
+- Marketing heads: none identified on the pages read.

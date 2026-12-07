@@ -1,0 +1,101 @@
+h512_queue notes (7 Dec 2026; continuation of a run cut off on 30 Nov, which had written nothing: no MAIN, WATCH or DUPS
+file existed, so all 80 lines of in_h512.jsonl were researched today).
+
+Result: MAIN 18, WATCH 43, DUPS 19 = 80 input lines, none twice; every line of the three files parses as JSON.
+Routes in MAIN: A 4 (Neumann Group, Housing Finance Bank, Tele2 Kazakhstan, Sameday), B 5 (Proquinal, Yellow Fresh Fruits,
+Provecol Antioquia, Chambers and Partners, Light Field Lab), C 9 (think-cell, Azzurri Group, OTO Development, Gruppo Ceramiche
+Ricchetti, Core States Group, Hubo België, Alimentos Trendy, Rainco, European Sperm Bank). The scorer's own route agrees on all
+18 except Ricchetti, which it reads as A on a FY2018 revenue figure (flagged as old in the record).
+WebSearch: 6 of 6 used (Tele2 Kazakhstan, Thomas Scientific, Chambers and Partners, Sameday, NASN, Light Field Lab). Every figure
+taken from a search was then read on a page (see sources); nothing rests on a search summary alone.
+Each record carries "input_name" = the lead's name, because eight records are written under a different name (below).
+
+check.py: run on every name with and without website, without legal suffix, in English / local form, and on trading, legal and
+parent names found during research.
+- Sculptor = Sculptor Capital Management, ALREADY DELIVERED (b03) -> DUPS.
+- Carr Riggs & Ingram Capital = Carr, Riggs & Ingram, IN MASTER -> DUPS.
+- Jean Louis David: brand of Provalliance (ALREADY DELIVERED b03) -> DUPS. Color Line Crew AS: crewing entity of Color Line (b02) -> DUPS.
+- "I&M Bank: ALREADY DELIVERED (as iM Bank)" is a name collision with the Korean iM Bank; I&M Bank Uganda is left out for its own
+  reason (90% subsidiary of NSE-listed I&M Holdings, same brand).
+- Tele2 Kazakhstan: its parent Power International Holding is IN MASTER (Capacity To Confirm). Kept as a separately branded
+  subsidiary and marked in category_conflict, as the standing rule says. THE BUILD OWNER SHOULD SEE THIS ONE.
+- Sameday: parent eMAG was delivered in b01 (as EMAG); kept (own brand, own CEO-shareholder) and marked.
+- Different companies despite a POSSIBLE answer: Medici (Vietnam health/insurance app) vs master "Medici Brands"; Provecol vs
+  "Prove"; MASA vs "Masabi"; Neumann Group (Queensland) vs "Neumann Kaffee Gruppe"; Hash vs HashiCorp / HashCash; Shoppers
+  (Botswana) vs Shoppers Drug Mart; Trendy (Chile) vs Trendyol / Trendy International.
+
+Written under another name than the lead's:
+  Neumann Steel -> Neumann Group (the steel company is one business of the family group; group turnover "over AUD 300M" on its site);
+  Zizzi -> Azzurri Group (owner of the brand); Industria de Alimentos Trendy -> Alimentos Trendy; Ceramiche Ricchetti -> Gruppo
+  Ceramiche Ricchetti; New Eagle International -> Umart (ABN register: business name UMART ONLINE); Baohiem -> Medici;
+  Aperion Labs -> Apeiron Labs (the investor's page uses both spellings; site apeironlabs.com); Beijing
+  Shipingongyingchu34haogongyingbu -> Beijing Food Supply Office No. 34 Supply Department (北京市食品供应处34号供应部有限公司, brand 34号).
+  The two Ningxia names are 宁夏铁发技术服务有限公司 (rank 94) and 宁夏铁发人力资源服务有限公司 (rank 43): probably sister
+  companies, not confirmed, written as two WATCH lines.
+
+LEFT OUT (DUPS, 19):
+  listed: Home Finance Company (= Republic Bank Ghana, GSE: RBGH); NASN (HKEX 02261 since 7 Aug 2026, per Qiming's page).
+  part of a listed or delivered group, no separate identity: Caf Power & Automation and Caf Signalling (both sites now redirect
+  to cafmobility.com; CAF is on the Bolsa de Madrid), I&M Bank Uganda, Shoppers (Sefalana banner; thin evidence: a reference
+  title on Wikipedia plus Sefalana's listing), Jean Louis David, Color Line Crew, NetherRealm Studios (WB Games studio).
+  merged away: Cyata and CyberInt (both now Check Point), Exceltec (Severn Trent, 1998), Aladdin (SafeNet, 2009), MNX Global
+  Logistics (mnx.com redirects to UPS's Marken), Scanline VFX (merged into Netflix's Eyeline, Oct 2025).
+  not a commercial prospect / not an operating company: HR Rail (public-law employer of Belgian rail staff), I&P Afrique
+  Entrepreneurs (a closed-end fund vehicle).
+  master / delivered: Sculptor, Carr Riggs & Ingram Capital.
+
+FIGURES
+- Confirmed on a page: Sameday (group RON 1.6bn 2025, Romania RON 1.44bn = EUR 287.9M; the Clay bracket of USD 500M-1B is NOT
+  confirmed); Tele2 Kazakhstan (USD 1.1bn sale to PIH, Jan 2025, trade press; PIH's release gives no price); Chambers (valued
+  above GBP 400M, Nov 2023, Inflexion's page); Light Field Lab (USD 85M total stated by GamesBeat at the Feb 2023 Series B);
+  Proquinal and Provecol (rows re-read in the Supersociedades-based spreadsheet, downloaded with a declared research agent, read
+  in memory, nothing saved); Yellow Fresh Fruits (RON 409.0M turnover, RON 25.5M net profit 2024, topfirme); Housing Finance Bank
+  (Wikipedia: NSSF 50%, Government 49.18%, profit UGX 85.4bn 2025); Neumann Group (own site); Eurorad (EUR 31.65M, Bencis);
+  Cosmogen & Asquan (about EUR 50M 2025, Weinberg); DeepBrain AI (USD 41M "total investment", own site); ApplePie Capital
+  (USD 45M+ equity, own site); deepC Store (JPY 350M from Incubate Fund).
+- RON and COP have no fixed rate in the brief: RON at about 0.22 (EUR 1.10 / 4.97), COP at the lead's 0.000246.
+- Moved OUT of `fin` so the scorer's "latest figure per metric" does not misread them: Neumann Steel's own AUD 155.7M (a
+  subsidiary figure, now an indicator on the group record); Chambers' GBP 20M revenue of 2018; OTO's USD 4.1bn cumulative
+  development spend; Housing Finance Bank's total assets.
+- Route B band with no stated support, so WATCH: Bent Pedersen A/S (DKK 737M, Mercedes dealer, Esbjerg), Umart (AUD 156.4M),
+  Triple Living (EUR 73M, unverified).
+- Lead figures NOT confirmed: Saturn Electronics & Engineering (Clay USD 500M-1B against 183 staff; site does not resolve);
+  Triple Living (Trends Top 403, own site 503); Hubo's and HR Rail's Trends Top ranks; Core States' ENR rank, OTO's HOTELS rank,
+  Mildren's and Millennium's Grant Thornton ranks, the two Portal Chile ranks and MVision's Deloitte rank (lead's PDFs / tables
+  not re-opened).
+- Indicators-only MAIN records to treat with care: Rainco (both indicators from its own home page), European Sperm Bank (owner
+  not confirmed; a "TP53 case" press page on its site was not opened: read before any approach), Ricchetti (page data from 2018).
+- Healthatom (200 staff, 15,000 client clinics) and Strateq (six markets, one indicator) were kept in WATCH: my reading is that
+  they fall short of Route C.
+
+NO PAGE (WATCH with the lead marked unverified; `sources` empty): Radio Today (Wikipedia title not found), Triple Living,
+  Telcom Somalia (telcom.so does not resolve), Osterwalder (site redirects away: treated as refused), Otea Capital (503 twice),
+  Saturn Electronics & Engineering (host does not resolve), SEAVI Advent (503 twice).
+  Investor or list page only, nothing about the company itself: Marmite (Innova exited May 2016; marmite.pl does not resolve),
+  Hash (Kaszek marks its investment "exit"; hash.com.br does not resolve), Apnex Medical (Polaris lists the name only; whether
+  it still exists is not confirmed), Airport Shoppes (Advent lists the name only; site 503), Industrias Ceresita (site returned
+  its title only), Beijing No. 34 (list page only), the two Ningxia companies (list page only), Provecol Antioquia (regulator
+  list only; in MAIN on that reported figure).
+
+SITES THAT REFUSED OR FAILED (left alone, no other tool used on them):
+  403: trendstop.levif.be, sameday.ro, thomassci.com, housingfinance.co.ug, profit.ro, autonews.gasgoo.com.
+  redirect away from the site: osterwalder.ch (to google.ch).
+  503: proquinal.com, nasn.com.cn, lightfieldlab.com, tripleliving.be, seavi.com.sg, otea-capital.com, airportshoppes.com.
+  do not resolve from this session (outside the allowed network or gone): hash.com.br, telcom.so, saturnee.com, marmite.pl,
+  zendiamond.com.tr.
+  404 on guessed pages (company still researched from another page): Wikipedia titles for Telcom Somalia, Apnex Medical,
+  Republic Bank (Ghana) (found under "Republic Bank Ghana Limited"), HR Rail, Ricchetti, Thomas Scientific, Light Field Lab;
+  axcel.com/companies/european-sperm-bank; neumann.com.au/news; rainco.lk/about-us; umart.com.au/pages/about-us.
+  hr-rail.be serves only a language selector to the page reader.
+
+NEWS PAGE (brief_b03 point 10): signals_checked = "yes" on 20 records where a news, press or history page opened (11 of the 18
+MAIN records). "no" for Neumann Group (news 404), Housing Finance Bank (site 403), Yellow Fresh Fruits and Provecol (no site),
+Hubo België (no news on the page), Rainco (no news page found), Light Field Lab (site 503).
+Signals worth a look: Sameday took 100% of Cargus on 3 Aug 2026 and plans three logistics centres; Azzurri Group's Dave's Hot
+Chicken deal for 180 restaurants in ten European countries; PIH's stated plan to make Tele2 a "telecom and digital champion";
+OTO bought The Beachcomber (May 2026). No sports sponsorship was found on a page for any of the 61 researched companies.
+
+NOT DONE: no marketing head was identified by title for any MAIN record except European Sperm Bank (VP Corporate
+Communications and Brand); profitability is recorded for 5 MAIN records only; ownership is "requires verification" for
+Proquinal, Core States Group, Alimentos Trendy, Yellow Fresh Fruits, Provecol, European Sperm Bank and Hubo's shareholders.
+Scratch: v2/batches/b03/scratch_h512/ (add.py, batch_a.py, batch_b.py: helpers that appended the records; no web pages saved).
