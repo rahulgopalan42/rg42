@@ -1,0 +1,29 @@
+TASK: rewrite three parts of finished Formula 1 sponsorship emails into the user's new format. The input file __IN__ is a JSON array of rows (user_name, brand, variant, designation, category_default, target_audience, market_overlap). The facts in these rows were researched and verified on 29 Nov 2026. This is a REWRITE ONLY: do not research, do not use the web, do not add any fact, name, race, number or claim that is not already in the row. Keep every grid name exactly as written, with its team in brackets.
+
+The new email reads:
+  "A few of our Formula 1 clients are exploring opportunities within the [category] category, and we identified [brand] as a particularly interesting fit for a few reasons:
+   - Your target audience: [target_audience]
+   - Market alignment: [market_alignment]
+   - Market reference / Shared values / Formula 1 audience (unchanged, not your job)"
+
+FOR EACH ROW RETURN:
+1. "category": a short lowercase noun phrase that reads naturally in "exploring opportunities within the ___ category". Start from category_default (the designation without "Official" and "Partner"); fix it only if it reads badly (keep acronyms such as AI, EV, HR, 5G in capitals; keep proper nouns capitalised). Never include "Official" or "Partner".
+
+2. "target_audience" (55-95 words). The user does NOT want "Your target customers are..." and does not want us to explain their own customers to them. Rewrite into the approved pattern, keeping the SAME sectors or consumer groups and the SAME grid names as the source:
+   B2B source ("Your target customers are <sectors>, and leaders from each are in Formula 1: A (Team), B (Team)... B2B brands are in the sport to... Teams also introduce partners... at forums like X and Y."):
+     "Some of the world's leading <the same sectors, e.g. 'airlines, shipping groups, energy companies and technology firms'> already partner with Formula 1 teams, including A (Team), B (Team), C (Team) and D (Team). These are the kinds of organisations that <what they do with the brand, stated plainly from the row's own facts and designation, e.g. 'insure their aircraft, ships and energy assets with Tokio Marine'; if the row gives no more than the sector, write 'buy what <brand> offers'>, and the paddock gives you direct access to them. Partners use the sport to host key clients, show their technology working under pressure and meet new buyers, and teams run joint activations with them at forums like X and Y."
+     Keep the forum names from the source. If the source mentions a named customer of the brand on the grid ("your customer ServiceNow"), keep that.
+   B2C source ("Your target customers are <consumers>, and you reach them through <channel>. <Category> brands are already in the sport to reach the same people: A (Team), B (Team)..."):
+     "Some of the world's leading <the same category, e.g. 'wealth, health and insurance'> brands already partner with Formula 1 teams to reach the same <consumers, as named in the source>, including A (Team), B (Team) and C (Team). They are there for the people who buy <brand>'s <products, from the designation or source>, and a team partnership puts you in front of them at every race and across the sport's global audience."
+     Keep the channel only if it fits naturally. Never invent who buys.
+
+3. "market_alignment" (45-95 words), from market_overlap, in the user's phrasing:
+   Sentence 1: "The F1 calendar offers a strong overlap with <brand>'s international footprint, particularly across <the countries or regions from the source's first sentence that have races, plus useful specifics from that sentence>."
+   Sentence 2: "That includes <the races from the source list, grouped by country, e.g. 'Miami, Austin and Las Vegas in the US, Montreal in Canada, Sao Paulo in Brazil, Silverstone in the UK, Suzuka in Japan, Singapore and Melbourne in Australia'>."
+   Sentence 3 (only when the source's first sentence names markets the brand is expanding into, entering or growing in that have races in the list): "It also brings the sport to <those markets>, where <brand> is <expanding / growing / entering>, with <their races>."
+   Home-market-only sources ("brings the sport to your home market, with the X Grand Prix"): "The F1 calendar offers a strong overlap with <brand>'s home market, with the <X> Grand Prix in <city>." then keep the source's first-sentence detail in one short sentence.
+   Use ONLY races that appear in the source list; never add a race. Race to country: Bahrain=Bahrain; Jeddah=Saudi Arabia; Melbourne=Australia; Suzuka=Japan; Shanghai=China; Miami, Austin, Las Vegas=the US; Montreal=Canada; Monaco=Monaco; Portimao=Portugal; Silverstone=the UK; Spielberg=Austria; Spa=Belgium; Budapest=Hungary; Monza=Italy; Madrid=Spain; Baku=Azerbaijan; Istanbul=Turkey; Singapore=Singapore (write just "Singapore"); Mexico City=Mexico; Sao Paulo=Brazil; Lusail=Qatar; Abu Dhabi=the UAE. Never write Zandvoort, Barcelona, Sepang or Imola (drop them if a source still has one).
+
+STYLE (every field): plain, short sentences a busy CEO reads in one pass. Write "<brand>'s" (or "<brand>'" when the name ends in s). No em or en dashes, no " - ", no exclamation marks, no "actually / genuinely / honestly", no markdown, no dollar figures, no statistics in target_audience. Lists of names: "A (Team), B (Team) and C (Team)" with "and" before the last and no comma before it.
+
+OUTPUT: a JSON array with one object per input row, in the same order: {"user_name": <exactly as given>, "category": ..., "target_audience": ..., "market_alignment": ...}. Write it with the Write tool to __OUT__ (write the whole file again after every 10 rows so progress is saved). When done, return one line: "<n> rows written to <file>". Do not return the JSON in your reply.
