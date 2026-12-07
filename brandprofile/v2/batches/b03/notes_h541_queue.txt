@@ -1,0 +1,121 @@
+h541_queue (queue researcher), run 7 Dec 2026. INPUT in_h541.jsonl: 80 lines, all processed (MAIN 17, WATCH 53, DUPS 10).
+All 80 leads are Crunchbase cross-check rows (cb_equity_100m_private_active), every one with sector 'Diversified & Other' and no country.
+check.py was run on every name with and without its website, and on short, English, Chinese, former and parent names
+(scratch_h541/check1.txt to check5.txt). WebSearch: 6 of 6 used (Trumid sale price, Summit Carbon equity, Rewst funding, Lancium
+equity, D-Robotics funding, Tensor / AutoX). No crunchbase.com page was requested. The project scorer (score.route) gives the same
+route as the record for all 70 MAIN and WATCH lines (scratch_h541/verify.py).
+
+FOR THE COORDINATOR
+1. Trumid (MAIN A) has agreed to be bought by Tradeweb (check.py: LISTED?) for USD 1.97bn; closing expected in the first half of
+   2027. It qualifies today on the transaction value; after closing it is a unit of a listed company and may have to come off.
+   Sector is set to 'Financial Services & Payments', not 'Investment & Capital Markets', because the scorer does not count a
+   transaction value for an asset manager and Trumid is a trading venue, not a manager.
+2. The North Road Company (MAIN C) was acquired by Mediawan in January 2026 (Wikipedia). Mediawan is ALREADY DELIVERED (b02). Kept
+   as a separate brand and marked; whether it is delivered separately is your decision.
+3. AGP Sustainable Real Assets (MAIN C): check.py 'AGP' / 'AGP Group' answers ALREADY DELIVERED as AGP (Ag Processing Inc), a
+   different company; the full name answers NEW. Its platforms AMPYR Solar Europe and AMPYR Energy are IN MASTER.
+4. AaltoSemi (MAIN C): the company's own page states 'government and capital investment' of over RMB 4.5bn (about USD 630M, the
+   same number as the Crunchbase row). The page does not say it is equity, so I recorded it as an indicator, not as equity
+   funding. If a page shows it is equity the company is Route A.
+5. Tumblr (WATCH): Wikipedia states 'about $125 million of funding' as of 2011, which is the lead's figure. I did NOT enter it as a
+   qualifying figure: Yahoo bought the company in 2013 and Automattic (ALREADY DELIVERED, b03) bought it in 2019 for a reported
+   less than USD 3M. If rule 3 (no date limit) is read to the letter it would be Route A: your decision.
+6. Pear Video and Chukong Technologies (WATCH): each has a page-stated total inside the exceptional band (RMB 617M Series A in
+   April 2018, about USD 86M; USD 83.2M as of February 2014). Neither has supporting strength or a confirmed present status, so
+   the figures are in exception_note, not in fin (the scorer would otherwise award Route B by itself).
+7. Tensor Auto (MAIN C, conf low) is the best Formula 1 fit in the file (a luxury self-driving car for private buyers) but the
+   Route C is thin: no sales yet, the indicators are contracts for future delivery and its supplier list. It originated from
+   AutoX (robotaxis in China); US government lists were not read. No funding figure was confirmed on a page.
+8. D-Robotics (MAIN A): incubated by Horizon Robotics. If Horizon still controls it, it is a subsidiary of a listed group
+   (check.py does not flag Horizon as listed; not read on a page). Chinese AI-chip company: US lists not read.
+9. Hzymes Biotechnology and Bohai New Enzyme are two leads for one company (hzymes.com is the Chinese site, hzymesbiotech.com the
+   English one): written once to WATCH, the second name to DUPS.
+10. OCP Green Water and Godrej Garden City went to DUPS as parts of OCP Group (ALREADY DELIVERED) and Godrej Properties (listed).
+    For OCP Green Water the ownership was not read on a page (ocpgroup.ma refused): say if it should be researched instead.
+11. iQiyi Sports (WATCH): only the page title could be read. If it is a unit of iQIYI it is a same-brand subsidiary of a company
+    whose shares are understood to trade, and should come off; I could not confirm either point on a page.
+
+ROUND SUMS (rule 3 of brief_b04.md)
+- D-Robotics: total stated by a publication, USD 770M (EqualOcean, 18 Sep 2026: USD 400M Series C + USD 270M in two Series B
+  rounds in 2026; the Series C is listed as its own line and marked 'inside the total'). Nothing added by me.
+- Rewst: total stated by a publication, USD 104M (TheSaaSNews, Aug 2024, after a USD 45M round). Nothing added by me.
+- Summit Carbon Solutions: total stated by its parent, 'over $1 billion in total equity commitments' (11 May 2022). Commitments.
+- Nested Therapeutics: one financing of USD 125M (Oct 2022) on its own news list. Lancium: one press-reported round of more than
+  USD 500M (Bloomberg, Nov 2024, anonymous sources: kind 'estimated'); its USD 600M of October 2025 is debt and entered as debt.
+- Sums I added, each below any threshold (WATCH): CubeFabs / Nanotronics USD 7M (2013) + USD 30M (2017) = USD 37M; Ecovative
+  USD 10M (2019) + USD 60M (2021) = USD 70M; Indapta over USD 50M (2022) + USD 22.5M (2024) = USD 72.5M (a USD 4.5M CPRIT grant
+  left out). Each sum is one fin line with the rounds listed in value_orig.
+
+RESEARCHED
+MAIN (17)
+Route A (7): Trumid (agreed sale to Tradeweb, USD 1.97bn, The TRADE 20 Oct 2026; USD 1.7 trillion traded in 2025); Nested
+Therapeutics (USD 125M financing, Oct 2022, own site; fit zero); D-Robotics (USD 770M total announced funding, EqualOcean);
+Lancium (lead 'Lancium Technologies'; Blackstone more than USD 500M equity, press estimate; 4 GW under lease, 15 GW pipeline);
+Rewst (USD 104M total raised, TheSaaSNews; 900+ MSP customers); Summit Carbon Solutions (over USD 1bn equity commitments, parent's
+release of May 2022; project status in 2025-26 not read); MaxCap Group (AUD 8bn funds under management and advice at 30 June
+2026 = USD 5.28bn at the fixed rate: clears USD 5bn narrowly and includes advice and syndications).
+Route C (10): Incline P&C Group (lead 'Incline'; USD 1.6bn written premium, four rated carriers); Octopus Australia (AUD 2.0bn
+under management, 4,000MW+ portfolio; part of Octopus Group); Tensor Auto (thin, see 7 above); AGP Sustainable Real Assets
+(USD 20bn+ secured developments, 11.8 GW and 3.1 GW secured, 13 platforms, 8 countries); Petainer (sites in four or more
+countries; Coca-Cola, Carlsberg named; owner Ara Partners); Renewa (land interests in more than 9 GW of projects; backed by QIC
+and La Caisse); Wellvana Health (850,000+ patients in 40 states; USD 337M gross Medicare savings); The North Road Company (ten
+labels in four regions; number-one Netflix titles); ZhenYun Information Technology / 甄云科技 (900+ staff, 1,000+ customers);
+AaltoSemi / 芯爱科技 (RMB 4.5bn invested, 550+ staff).
+
+WATCH (53), no route shown
+With a page read (39): Refinery29 (Sundial Media Group since April 2024; UK operations closed Sept 2025); American Track
+(subsidiary of North American Rail Solutions, a DFW Capital Partners company; the lead's USD 670M looks out of scale); Changyang
+Tech / 长扬科技; Hzymes Biotechnology / 瀚海新酶; CubeFabs (lead 'Nanotronics Imaging': renamed); Tumblr; Yipin Fresh / 谊品生鲜; Even
+Healthcare; ACUTRONIC; Botamedi (lead's USD 658M looks out of scale); Coave Therapeutics; Coultreon Biopharma (formerly at
+onco3r.com); dConstruct Robotics; Bianlifeng / 便利蜂 (2,000+ stores at end 2020, nearly 700 closed in 2022); Iontra; Rafi Law
+Group; Sarborg; Tr1x; Zhiketong / 直客通; Viridi (lead 'Viridi Parente'); NEXT Trucking; iQiyi Sports (title only); Isarna
+Therapeutics; Xbiome / 未知君; Baraya Extended Care (TVM Capital Healthcare; 600+ beds); KraftPal; 4TEEN4 Pharmaceuticals; XG
+Entertainment / 兴格传媒; Gensciences / 晟斯生物; Heliae (trades as PhycoTerra); Ecovative Design; Indapta Therapeutics; Pear Video /
+梨视频 (Wikipedia only); Woebot Health; Chukong Technologies (Wikipedia only); Edaixi / e袋洗; Alereon (sold to Acron Technologies,
+a TJC company, April 2026); ClickLease; Hugo Biotech / 予果生物 (title only).
+Most are small biotechnology companies or Chinese start-ups of 2014-2018 whose Crunchbase total no page confirms.
+
+NO PAGE (14, written to WATCH with the lead's figure marked unverified, as brief_b04.md says)
+Storm Therapeutics (site answered HTTP 425 twice; Wikipedia and one investor address 404); Iqianbang (503 twice); AfricaDAO (404
+at the site root); eDaijia (site refused, 403; Wikipedia 404 in English and Chinese); Panshi (adyun.com 503 twice); NFF Sports
+Club (host did not resolve); Quicksilver Resources (its old address now shows an unrelated page that says it is 'Not a company';
+Wikipedia 404 twice); RiverRock Energy (503 twice); BNRG Renewables (503 twice); Best-Link Bioscience (503 twice); Bioheng (503
+twice); GRACE (cn-grace.com 503 twice); Prodea (host did not resolve; Wikipedia 404); Baturu Information Technology (503 twice).
+Plus two where the page gave only a title: Hugo Biotech and iQiyi Sports (counted under 'with a page read' above).
+With the six searches spent, I had no way to find a second source for these: they need a search each.
+
+LEFT OUT (DUPS, 10)
+Russian: Aurus. Not a separate company: Godrej Garden City (project of listed Godrej Properties); OCP Green Water (OCP Group,
+ALREADY DELIVERED; ownership not read). Merged away: Stellar Value Chain Solutions (site redirects to CEVA Logistics, an F1
+partner). Closed: Loon (shut down January 2021); Nimbus Communications (liquidated, 2018); Kaixin001 (Wikipedia: 'Inactive';
+flagged as possibly out of date). Listed: FajarPaper (PT Fajar Surya Wisesa Tbk, FASW). On the master: Recursive (Recursive
+Superintelligence). Same company twice in this file: Bohai New Enzyme (= Hzymes Biotechnology).
+
+ACCESS
+Refused, not requested again: edaijia.cn (403), ocpgroup.ma (403), datacenterdynamics.com (403).
+stormtherapeutics.com answered HTTP 425 on two WebFetch requests; left.
+503 from WebFetch on the first request and again on one later retry (the same host, once with https or without www), then left:
+iqianbang.com, adyun.com, bnrg.ie, bestlinkbio.com, bioheng.com, cn-grace.com, batulu.cn, riverrockenergyllc.com. nimbus.co.in
+gave 503, then an empty page. hugobiotech.com gave 503 over https and a title-only page over http. xbiome.cn gave 503; the
+company's other address xbiome.com (a guess from the name) opened. A 503 is an unavailable server, not a refusal, but say so if
+you read it differently: nothing was read from the eight hosts that kept answering 503.
+Hosts that did not resolve in this session (WebFetch says such a host is either outside the session's allowed network domains or
+does not exist; none was requested again): nffclub.org, www.prodea.com, www.chukong-inc.com, www.kaixin001.com,
+www.pearvideo.com, www.godrejgardencityahmedabad.com.
+Redirects followed because the company itself moved: nanotronics.co -> cubefabs.com; onco3r.com -> coultreon.com; heliae.com ->
+phycoterra.com; kraftpal.com -> kraftpal.us; tensor.ai -> tensor.auto; octopusinvestments.com.au -> octopusaustralia.com.au;
+zhiketong.cn -> zhiketong.com; dconstruct.co -> dconstruct.ai; d-robotics.cc -> en.d-robotics.cc; tumblr.com/about ->
+about.tumblr.com. stellarvaluechain.com redirects to cevalogistics.com (not followed: an F1 partner's site).
+Wikipedia opened for ten articles (Tumblr, Refinery29, Loon, North Road, Kaixin001, Chukong, Nimbus, Ecovative, 梨视频, 便利蜂)
+and returned 404 for the rest; no rate-limit message was met.
+Only WebFetch and WebSearch were used: no curl, no search-engine result pages.
+
+NOT DONE
+- No second source for the 14 'no page' companies or for the funding of the WATCH companies (search allowance used).
+- Signals: the news page was read for 16 of 17 MAIN records; Summit Carbon Solutions has signals_checked 'no' (its site's news
+  address returned 404 and the parent's site shows nothing dated about it).
+- Head office is 'not stated on the pages read' for Wellvana, MaxCap, D-Robotics and Summit Carbon Solutions; hq_country is left
+  empty for Even Healthcare, Sarborg, Tr1x, NEXT Trucking, KraftPal, Heliae, Woebot Health and ClickLease, whose pages do not
+  state it (I did not fill it from memory), and for the 14 'no page' companies.
+- US government lists were not read for the Chinese companies (D-Robotics, AaltoSemi, Changyang Tech) or for Tensor Auto.
+- No sponsorship was found on any page read; no marketing head was identified for any company.

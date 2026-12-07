@@ -1,0 +1,80 @@
+NOTES h543_queue (queue mode, 7 Dec 2026). Input: in_h543.jsonl, 80 leads, all from the Crunchbase cross-check of 1 Dec 2026
+(equity-funding totals of USD 118M-611M). Every lead figure is kept as a fin entry marked "estimated", source
+"Crunchbase cross-check (database row, unverified)". No crunchbase.com page was fetched.
+
+RESULT: MAIN 27, WATCH 48 (28 with a page read, 20 with no page), DUPS 5. All 80 input lines are accounted for.
+
+MAIN (27)
+Route A on a page-stated figure (9): EVAS Intelligence (rounds added from its About page, about RMB 2.1bn; Series B RMB 1.5bn Apr 2026);
+  Inno Medicine (Series D nearly RMB 800M, Sept 2026; home page separately states RMB 750M cumulative - not summed);
+  Producers Midstream (USD 500M equity commitments, Oct 2025); Trace Midstream (more than USD 600M equity commitments, home page);
+  Forterra (USD 228M Series A led by SoftBank, About page); Dutchie (over USD 600M total and USD 3.75bn valuation, TechCrunch Oct 2021);
+  Within3 (over USD 100M, TechCrunch Sept 2020); RARIO (USD 120M Series A, CoinDesk Apr 2022); Ionova Life Science (USD 100M, Aug 2021, About page).
+Route A on documented backing, no figure (3): Altruist (wholly owned by Vanguard since 1 Dec 2026), Gridworks Partners (owned and funded by the
+  British Government through BII), Lumara Energy (launched and backed by Brookfield's Catalytic Transition Fund).
+Route B (2): Zhongke Guosheng (Series C RMB 600M = USD 84M, Sept 2026); Realtime Robotics (rounds added: USD 76-88M).
+Route C (13): Bruntwood SciTech, Che300, Hygea Medical Technology, Umbra, Hazel Health, Tandems, Fidra Energy, iPlas, Kimia Farma Apotek,
+  aCommerce, Sungrow New Energy, Centric Software, Genera Energy.
+
+WATCH with a page read, no route shown (28): SLANT Energy, Sixents Technology, Guayaki Yerba Mate (now Yerba Madre), Bezeq International,
+  Velocity Risk Underwriters, Visterra, Admiral Permian Resources, One Concern, Bluwhale, Brightseed, GiGstreem, NewLeaf Symbiotics, GeoWealth,
+  N3XT, BillGO, Pegasus Resources, Ingenu, Adomex International, Centauri Health Solutions, SCIO Capital, Gradial, InxMed,
+  Treadwell Therapeutics, Zenith Energy Management, Anumana, HotelTonight, Leadsynbio, ArrayComm.
+
+NO PAGE (20, written to WATCH with the lead's figure marked unverified):
+  503 twice from the page reader: Serum (projectserum.com), MECH-I-TRONIC, CIP Real Estate, Delonex Energy, Coffee Box, Cardiorentis, Theracos,
+    Terra Energy Partners (also hartenergy.com and kayneanderson.com refused, 403).
+  503 then an http redirect the reader cannot follow: Minsheng New Technology (memsonics.com).
+  Refused 403: DataStory (datastory.com.cn).
+  Host did not resolve: Suning Sports (suningholdings.com), Haimawan, Wanwu Dezhi.
+  Site returned no text: HjMicro (name only), TAPTAP (titles only), aventron (navigation only), CDP Group (WordPress author list),
+    WorldCom Hengqi (name and logo only).
+  No website in the lead and the name does not identify a company: Tianteng Industry, Active Technology.
+
+DUPS (5): Wistron InfoComm (plant of listed Wistron); Bersama Digital Infrastructure (holding vehicle for 62.4% of listed Tower Bersama; the
+  USD 610M was a stake purchase); Duo Security (Cisco product line; Cisco is an F1 partner); Panrico (bread brand of Vicky Foods);
+  Ramky Enviro Engineers (probable former name of Re Sustainability, IN MASTER - the rename is NOT confirmed on a page, see below).
+
+ACCESS
+Refused (403), not requested again by any tool: wistron.com, within3.com, dutchie.com, bezeqint.net, datastory.com.cn, businesswire.com,
+  kayneanderson.com, hartenergy.com.
+503 from the page reader, tried twice and left (not read with curl): projectserum.com, mechitronic.com, brightseedbio.com, ciprealestate.com,
+  delonexenergy.com, coffeebox.com, cardiorentis.com, theracos.com, terraep.com; arraycomm.com once; memsonics.com as above.
+Hosts that did not resolve in this session (may need allowing in the session's network settings, or no longer exist): rario.com (twice),
+  haimawan.com, suningholdings.com, wanwudezhi.com, www.resustainability.com (resustainability.com redirects to re.one, which opened).
+Guessed addresses that returned 404: National Wealth Fund and EIG news pages (Fidra), EnCap portfolio (Pegasus), INA portfolio (Kimia Farma
+  Apotek), a Brookfield press page (Lumara), several Wikipedia titles.
+curl was not used. No search-engine results page was fetched. WebSearch: 6 of 6 used (Dutchie, Bersama, Within3, Rario, Terra Energy
+  Partners, Brightseed). A figure seen only in a search summary is marked so and counts for nothing (Brightseed USD 27M of 2020; all Terra notes).
+ramkyenviroengineers.com now serves a betting page: it is no longer the company's site.
+
+JUDGEMENT CALLS FOR THE BUILD (mine, to overturn if wrong)
+1. Altruist: Vanguard completed its acquisition on 1 Dec 2026. Vanguard is on the user's master (Clay Leads (Unconfirmed)). Kept and marked
+   under the open question on subsidiaries of master-sheet parents. No funding figure was read on a page.
+2. Lumara Energy: Route A rests only on the company's statement that Brookfield launched and backs it; no amount. Thin.
+3. Genera Energy: both Route C indicators (USD 340M+ plant, 2.5bn units a year) describe one campus. Thin.
+4. Kimia Farma Apotek and Sungrow New Energy trade under the name of a (probably) listed parent: the user's open same-brand question applies.
+   Sungrow's parent is NOT stated on the pages read (only a link to the Sungrow Power Supply site).
+5. Bezeq International: WATCH, not DUPS, because no page read says it is wholly owned; it trades under listed Bezeq's name.
+6. Ramky Enviro Engineers: DUPS on my own knowledge that it became Re Sustainability; the only page evidence is re.one/about
+   ("KKR owns 60% in Re Sustainability Limited"). If the build needs proof, it is still to find.
+7. RARIO: Route A on a 2022 round, but its site does not resolve: operating status unknown. conf low.
+8. Producers Midstream and Trace Midstream: the figures are sponsor equity COMMITMENTS, counted as equity funding and labelled as commitments.
+9. Dutchie: cannabis; funding and valuation are from Oct 2021; a search summary showed a much lower 2025 valuation on an aggregator (not read).
+10. Zenith Energy Management: check.py POSSIBLE against master entry "Zenith" (Capacity To Confirm, no website): unresolved.
+11. Listing status not confirmed on a page: aCommerce (an IPO on the Stock Exchange of Thailand was prepared), aventron (not checked at all).
+12. Realtime Robotics: Route B support is strategic backing and named customers only; the 2021 Series A may include the 2019 tranche.
+13. Tandems appears to be linked to SigFig (a nav link); the relationship is not stated. SigFig is NEW on check.py.
+14. Adomex International: joining Dutch Flower Group was subject to competition approval (Dec 2025); completion not confirmed.
+
+LEADS SEEN, NOT RESEARCHED (check.py NEW): Vicky Foods (owner named in the Panrico site footer); Dutch Flower Group; SigFig; Aerwave
+  (combining with Gigstreem); Terra Energy Partners II; investment firms Pearl Energy Investments, Tailwater Capital, Quantum Capital Group,
+  British International Investment. (EIG is ALREADY DELIVERED, b01.)
+
+NOT DONE
+- No second source for the scale claims of Che300, Hygea, Hazel Health, Tandems, iPlas, Sungrow New Energy, Centric Software (company pages only).
+- Equity committed to Fidra Energy, Lumara Energy, SLANT Energy, Pegasus Resources and Admiral Permian was not found on a page.
+- News pages were not read for the 20 no-page companies or for Within3, Dutchie, RARIO, Bezeq International (sites refused or unreachable).
+- Umbra and Realtime Robotics press dates are read from image upload paths on the page, so months are approximate.
+- Zhongke Guosheng's news list has a second page (earlier rounds may be there); Forterra's news runs to eight more pages.
+- No registry lookups (Chinese, Indonesian or Thai) were made.
