@@ -1,0 +1,127 @@
+h545_queue notes (7 Dec 2026). INPUT in_h545.jsonl, 80 lines (all Crunchbase cross-check leads, "Total funding" USD 113M to 570M), all worked through.
+
+Result: MAIN 25, WATCH 46, DUPS 9 = 80 input lines, none twice; every line of the three files parses as JSON.
+Each record carries "input_name" = the lead's name; discovery_source 'Crunchbase cross-check'. The lead's own figure is kept in every
+record as a fin entry of kind "estimated" with a non-web source, which the scorer does not count.
+Routes in MAIN: A 14, B 3, C 8.
+  A (page-stated total): OKESTRO (KRW 150bn+ on its home page), Speedata (USD 114M, TechCrunch), AssemblyAI (USD 115M, own post),
+     MIND ("more than $100M in 12 months", own post), Zilliz (USD 113M, About page), Phrontline Biopharma ("approximately $100 million"
+     in twelve months, own release)
+  A (single round on a page): LifeMine Therapeutics (USD 263M, Aug 2026), Monogram Health (USD 375M, Jan 2023), InnovaFeed (USD 250M
+     Series D, 2022), Vulcan Elements (USD 550M "private capital", Nov 2025)
+  A (rounds added by me, each listed in value_orig): Palmetto 525 (375 Feb 2022 + 150 Mar 2023), TechMet 620 (120 + 200 + 300; also a
+     stated valuation above USD 1bn), JOKR about 100 (about 50 + about 50, 2023)
+  A (revenue): Cosmobilis (EUR 4bn in 2025, company page)
+  B: Langa International (EUR 85M capital increase), Starna Therapeutics (about USD 82M over two rounds), TetraScience (USD 80M Series B, 2021)
+  C: PayNearMe (lead: Handle Financial), Solar Landscape, Mable, Knotel, Smartworld Developers, Transcendia, Agility Retail,
+     Corporación Multi Inversiones (lead: Multi Investment Holding)
+The scorer's own route (score.metrics / score.route) agrees on every MAIN and WATCH record except three WATCH records (below).
+
+FOR THE COORDINATOR
+1. Three WATCH records carry a web-sourced figure that the scorer reads as Route A; I do not claim a route for them:
+   - Sprout Pharmaceuticals: the USD 1bn is the price Valeant agreed to pay for Sprout in August 2015 (Wikipedia, Flibanserin). It is
+     eleven years old, was paid by a former owner, and the company's site today presents it as founder-led; how it left Valeant is not
+     on the part of the article read. Nothing about its present size is on a page.
+   - GreatPoint Energy: Wikipedia gives USD 150M of venture capital plus a USD 420M equity investment by Wanxiang (May 2012). No page
+     shows the company operating: greatpointenergy.com now redirects to an unrelated site (qh8800.com, not opened).
+   - FerGene: Wikipedia (Ferring Pharmaceuticals) says Ferring and Blackstone spun it out in Nov 2019 with a "joint investment of over
+     $570 million". fergene.com answered 503 twice, and Wikipedia's article on the therapy says the FDA approval of Adstiladrin went to
+     Ferring Pharmaceuticals A/S. If FerGene was folded into Ferring it is a duplicate of Ferring Pharmaceuticals (delivered, batch 2).
+   If the build promotes WATCH records on the scorer's route, these three need a decision first.
+2. Records written under another name than the lead's:
+   - Handle Financial -> PayNearMe (handlefinancial.com redirects to home.paynearme.com; the old name is not on the pages read).
+     PayNearMe is NEW on check.py, on the user's older sheet.
+   - Multi Investment Holding -> Corporación Multi Inversiones (CMI), Guatemala. Matched only on the English name Wikipedia gives
+     ("Multi Investment Corporation"); the lead's domain multiinvest.com is parked for sale and somoscmi.com answered 403. found.py:
+     CMI is on the batch 3 discovery register (disc_t25_restaurants), and its restaurant brand Pollo Campero is IN MASTER. Low confidence.
+   - One Tap BUY -> PayPay Securities (renamed Feb 2021; PayPay 75.2%, Mizuho Securities 24.8%, unlisted: Japanese Wikipedia). Kept on
+     WATCH, not DUPS: it trades under its parent's brand, so the same-brand rule may apply once PayPay's own status is known (PayPay is
+     on the discovery register, disc_s11_financial, not researched). Its capital of JPY 10.22bn is registered capital and is not entered
+     as a fin figure.
+   - Juwei Technology -> Juwei Technology (MICBOT) (microrobotech.cn redirects to micbotics.cn); Sublue Ocean Science & Technology ->
+     Sublue (Deepinfar); SprintRay -> SprintRay (SoonSolid, 迅实科技): the lead's address is the Chinese affiliate "SprintRay China",
+     not the US company; which of the two the database figure belongs to is open. JOKR -> JOKR (Daki). Onconano -> OncoNano Medicine.
+3. Possible duplicates of companies that are in a register but not yet researched: Axcient (its About address now redirects to
+   connectwise.com; ConnectWise is on disc_t01_software_pe and its site answered 403, so the takeover is not confirmed: WATCH);
+   Baibu (a platform of the Zhijing Technology group, zj.tech, same building in Guangzhou; Zhijing is in no register).
+4. DUPS decided on thin evidence, say if you want them moved to WATCH: VionX Energy (only evidence: its domain redirects to Largo
+   Inc.'s vanadium page; the Largo page was a 404); Guoquan Shihui (listing read from the investor site's Hong Kong filings wording, no
+   stock code on the page); Guobang Pharma (listing read from the exchange links for code 605507 on its home page); NxThera
+   (Wikipedia's Boston Scientific article). Allied Pacific IPA is a physician network of Astrana Health, not a company with a brand.
+5. UTOPIA Fiber is a network owned by Utah cities (public), but it has a commercial brand, so it is on WATCH and not in DUPS.
+6. Smartworld Developers (Gurugram; Trump and Elie Saab branded residences) may already be on the luxury real estate workbook of
+   1 Dec: sector_re was not checked. The Trump Organization as licensing partner is noted in `compliance`.
+7. Cosmobilis is the strongest record: EUR 4bn revenue, 4,700 staff, and a "breaking news" item on its home page that it and Park
+   Square Capital have acquired the commercial rights of the FIA World Rally and European Rally Championships (no date on the item;
+   entered as a signal dated "2026"). Worth a fact check before it goes near the top of a tab.
+8. Long Play sells cannabis / THC brands (Willie's Reserve): WATCH with a compliance note.
+9. Laser Link (蓝星光域) makes space, airborne and shipborne laser communication terminals in China: possible defence links not checked.
+10. Northcom: check.py says POSSIBLE - NorthC [master]. Northcom is a .cn address that does not resolve; NorthC is another name. Kept
+    as a no-page WATCH record, not treated as a duplicate.
+11. Data points that contradict the database row: OGQ (the company's own history lists investments of KRW 14.5bn, about USD 10.6M, not
+    USD 115M); M.Setek (capital JPY 18M, 101 employees, polysilicon business withdrawn in 2017, against a row of USD 540M); Aquaback
+    (still "accepting non-binding orders"); Finest Bay Area (a shop sub-domain that does not resolve); Climate First Bank (one round of
+    USD 67M read; the item behind the headline is an outside link that was not read).
+
+NO PAGE (WATCH with the lead's figure marked unverified, per brief_b04), 15:
+  ATAPEX (atapex.cn 503, then 403: refused), MoleculeMind (page returns only its name), Northcom (www.northcom.cn does not resolve),
+  T11 Food Market (www.myt11.com does not resolve), Duanrong (www.duanrong.com does not resolve), Forefront Physicians Holdings (no
+  website in the lead), Finest Bay Area (does not resolve), MCC Mining Corp (no website in the lead), Lithion Recycling
+  (www.lithionrecycling.com and www.lithiontechnologies.com do not resolve; lithiontechnologies.com 503), Accro Bioscience
+  (accropeutics.com 503 twice), Nash Work (nashwork.com 503 twice), Caixin Jixiang Life Insurance (life.hnchasing.com 503 twice,
+  hnchasing.com 503, jxlife.com.cn 503), Synergis (synergisfund.com.au 404 twice), Hong Kong Asia Heart Centre (403: refused),
+  Yimidida (pages return only a title).
+  The six searches went to companies with pages and larger F1 relevance, so none was left for these. In their records the fit
+  ratings are all 0, meaning unknown, and the sector is the lead's ("Diversified & Other") unless the name says more.
+  Read only on a third-party page because the own site would not open or said nothing: FerGene, GreatPoint Energy, PayPay Securities,
+  CMI (Wikipedia); InnovaFeed (TechCrunch); the four DUPS NxThera, Coraid, SHOWBOX (Wikipedia) and VionX (redirect only).
+
+ACCESS (nothing was read by another tool or agent string after a refusal; curl was not used at all; WebFetch only)
+  Refused, 403, left alone after the refusal: paypay-sec.co.jp, hongkongahc.com, innovafeed.com, connectwise.com, ferring.com,
+  blackstone.com, somoscmi.com, businesswire.com, taylorwessing.com, finsmes.com, atapex.cn (503 first, 403 on the second try).
+  Page reader could not fetch (its own check): ogqmarket.naver.com (once; the company's corporate site ogqcorp.com was read instead:
+  it is a different site of the same company, opened because the lead's address is a Naver store page, not to get round a refusal
+  by OGQ; say if that should be thrown away: the record then falls back to a no-page WATCH line).
+  Server errors (503), not tried beyond a second attempt: fergene.com, accropeutics.com, nashwork.com, life.hnchasing.com; once:
+  coraid.com, nxthera.com, hnchasing.com, jxlife.com.cn, lithiontechnologies.com, lifeminetx.com over http (https then opened).
+  Names that do not resolve from this session: northcom.cn, myt11.com, duanrong.com, lithionrecycling.com, www.lithiontechnologies.com,
+  shop.finestbayarea.online, alliedpacifichealthcarecity.com, zhijingkeji.com (my guess), attainhealthtech.com.
+  Redirects followed to the company's own new address: handlefinancial.com -> home.paynearme.com; microrobotech.cn -> micbotics.cn;
+  magnusmed.com -> magnusmedical.com; akuramed.com -> akuramedical.com; vitol.com -> www.vitol.com; climatefirstbank.com/news ->
+  news.climatefirstbank.com. Redirects NOT followed: greatpointenergy.com -> qh8800.com (unrelated); multiinvest.com -> a domain-sale page.
+  Many guessed addresses returned 404 (press, about and news pages); each was a single request to a public page.
+  crunchbase.com was not fetched. No search engine results page was fetched. No whole page was saved to disk.
+  Wikipedia answered normally (read: Flibanserin, Coraid, GreatPoint Energy, Corporación Multi Inversiones, ja: PayPay証券, AUO
+  Corporation, Showbox, Newmark Group, Boston Scientific, Ferring Pharmaceuticals, Nadofaragene firadenovec, and "Jokr", which is
+  a radio station; eight other titles do not exist).
+
+WebSearch: 6 of 6 used: Palmetto, JOKR, Monogram Health, VavaCars, InnovaFeed, TetraScience. Every figure taken into a record was then
+read on a page: Palmetto (tpg.com, pv-tech.org), JOKR (TechCrunch, Sept 2023), Monogram (its own release), VavaCars Series B (Vitol's
+site), InnovaFeed (TechCrunch, Sept 2022), TetraScience (its own release). Seen in search results but NOT read on a page and therefore
+NOT entered as figures: Palmetto's later financings (about USD 1.2bn, Bloomberg headline); JOKR's Series B of 2021, a 2025 round and
+iFood's investment in Daki (May 2026); VavaCars' USD 37M Series C of 2022 (three sites refused or 404) and "over $100m" of foreign
+investment; InnovaFeed's "cumulative financing US$450 million" as worded in its own release (businesswire refused; TechCrunch's "previously
+raised around $200 million" is quoted instead and not added); Monogram's database totals; TetraScience's database totals.
+
+FUNDING RULE 3 (brief_b04): where no page states a total, ONE equity_funding entry holds my sum with every round (date, amount, type)
+in value_orig and the words "researcher's sum"; a stated total was never added on top of its rounds; debt, tax equity, development
+financing, a government loan and registered capital are not counted (Solar Landscape, Langa's bonds, Vulcan's USD 620M loan, PayPay
+Securities' capital). Cosmobilis' EUR 129M property financing and Langa's EUR 20M RIVE transaction are left out because their type is
+not stated. Old funding (last round read before 2024): TetraScience 2021, InnovaFeed 2022, Zilliz 2022, Monogram Jan 2023, Palmetto
+Mar 2023, JOKR Sept 2023, AssemblyAI Dec 2023: said in each record.
+Borderline, read the wording before relying on them: JOKR (two rounds each given as "about $50 million"; with the valuation of
+USD 800M it is Route B at least; loss-making in 2023; nothing after 2023 read); Phrontline ("approximately $100 million");
+Vulcan Elements (USD 550M announced, not reported closed, not called equity).
+
+HQ country left blank because no page read states it: PayNearMe, Langa International, Knotel, Agility Retail, MIND, FerGene, Long Play,
+Aquaback, Geltor, Akura Medical, Sublue (Deepinfar), and the no-page records. Country inferred and said so in the record: Daring Foods
+(US retailer named), Sage Geosystems and Vulcan Elements (US sites), Climate First Bank (US bank), Starna and Juwei (city from the legal name).
+
+Signals: the news or press page was read for 17 of the 25 MAIN records (signals_checked "yes"). Not read (page 404, refused, or the
+site has none): Palmetto, Knotel, Transcendia, JOKR, Agility Retail, AssemblyAI (items undated), InnovaFeed, CMI. Monogram's
+resources page was read but its items carry no dates, so no signal is entered.
+No paid sports sponsorship was found for any of the 80.
+
+Scratch: v2/batches/b03/scratch_h545/ (findings.txt = running notes of every page read; common.py, r_main1.py, r_main2.py,
+r_watch1.py, r_rest.py, assemble.py = the scripts that wrote the three files; check_final.txt = check.py output for every written
+name and alias: all NEW except the Northcom line above). Nothing was written outside my four files and that folder. git was not run.
