@@ -4,8 +4,8 @@ Is a listed company already on the user's public lists or in the 24,554-company 
   ON THE 19 NOV LIST           on F1-PUBLIC-COMPANIES-NEW-PARAMETERS-NEW-BRANDS-2026-11-19
   IN THE POOL                  in the universe the public lists were screened from, on neither list
   NOT FOUND                    none of these: a new public company
-Matching: the ticker code (the part before any dot, letters and digits only) within the same country, else the
-exact name after dropping legal suffixes. Written 8 Dec 2026 for the public check (prompts p01-p12)."""
+Matching: the ticker code (the part before any dot, letters and digits only) or the exact name after dropping legal
+suffixes, within the same country when one is given (8 Dec: a name-only match had put STS Holding of Poland on a German STS). Written 8 Dec 2026 for the public check (prompts p01-p12)."""
 import gzip, json, os, re, sys, unicodedata
 H = os.path.dirname(os.path.abspath(__file__)); CACHE = os.path.join(H, 'data', 'inpool_cache.json')
 def code(t): return re.sub(r'[^A-Z0-9]', '', str(t).split('.')[0].split(':')[-1].upper())
@@ -32,9 +32,10 @@ def look(ticker, country, name):
     for label, rows in L.items():
         for rn, hq, tk in rows:
             tc = code(tk.split('/')[0]) if tk else ''
-            if (c and tc == c and (not country or country.lower() in hq.lower())) or (n and nm(rn) == n): hits.append(f'{label}: {rn} ({tk})')
+            same = not country or country.lower() in hq.lower()
+            if same and ((c and tc == c) or (n and nm(rn) == n)): hits.append(f'{label}: {rn} ({tk})')
     if hits: return hits[0]
     for sym, (un, uc) in U.items():
-        if (c and code(sym) == c and (not country or (uc or '').lower() == country.lower())) or (n and nm(un) == n): return f'IN THE POOL: {un} ({sym}, {uc}), on neither public list'
+        if (not country or (uc or '').lower() == country.lower()) and ((c and code(sym) == c) or (n and nm(un) == n)): return f'IN THE POOL: {un} ({sym}, {uc}), on neither public list'
     return 'NOT FOUND: a new public company'
 if __name__ == '__main__': print(look(*(sys.argv[1:4] + [''] * (3 - len(sys.argv[1:4])))))
