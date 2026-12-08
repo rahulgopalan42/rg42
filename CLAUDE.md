@@ -261,6 +261,21 @@ Standing points from it:
   on the Verification Required tab of the 05:38 file). Launch wording for researchers: the one in `launch_log.md` ("Funding
   follows rule 3 of v2/brief_b04.md ... Registered capital is not equity funding"). A researcher who writes that hosts "must be
   allowed in the network settings" is reporting, not asking: never change settings for that.
+- 8 Dec 2026 (session switched by the user to Opus 5.5; the private research stays stopped until 14 Dec unless the user says
+  otherwise; the cut-off keys are at the head of `batches/b03/pending.txt` and a check-in is set for 14 Dec 04:15 UTC).
+  The user asked "are there any new brands you can generate both private and public that have met my parameters since the last
+  list". PRIVATE: sent `reports/F1-New-Brands-Since-7-Dec.xlsx` (only what is new since the 7 Dec file: 154 qualified, 333 to
+  verify, plus a "Changes to the 7 Dec File" tab); the full 7 Dec file stays the record diffsent compares with. PUBLIC: the user
+  said "Start the public check". Done in `public35/pc/` (brief `brief_pc.md`, lookup `public35/inpool.py`, scoring `pc_build.py`
+  with the 19 Nov rules of `np_build.py`): twelve researchers checked the 170 listed companies the private research had set aside
+  and that could not be matched to the 24,554-company public pool. Sent `reports/F1-Public-Companies-New-8-Dec.xlsx` as one .xls:
+  41 new listed companies that meet the 19 Nov parameters (Large 8, Mid-Level 10, Challenger 7, Emerging 4, Strategic
+  Exception 12; High 20, Medium 12, Lower 9), Below Threshold 25, "Now Private - Check" 18 (taken off their exchange or never
+  listed: candidates for the private list, not assessed), Checked - Not Added 86 (51 already on the public lists). Lessons:
+  the public pool lacks many Taiwanese, Latin American, Romanian, Croatian, Baltic, Moroccan and recent-IPO companies (Asia Vital
+  Components, Winbond, Phison, Lenskart, Meesho, Soriana, Safaricom ...); name matching alone both misses and invents matches,
+  so the lookup matches by ticker or exact name within the same country (a name-only match had put Poland's STS Holding on a
+  German STS); an item read on a pay-walled page (even a headline) is dropped by the build (`pc_build.DROP_HOSTS`).
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.

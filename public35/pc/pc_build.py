@@ -20,8 +20,8 @@ clean = lambda x: re.sub(r'\s+', ' ', str(x or '')).strip()
 COLS = ['Company Name', 'Headquarters', 'F1 Investment Category', 'Outreach Priority', 'Short Company Description', 'Annual Revenue (USD)', 'Market Capitalization (USD)',
         'Cash / Profitability', 'Estimated Sponsorship Capacity', 'Financial Capacity Confidence', 'Geographic Reach', 'Existing Sports / F1 Partnerships',
         'Strategic Rationale for F1', 'Buying Signals', 'Sources / Verification Status',
-        'Sector', 'Stock Ticker / Exchange', 'Main Customer Markets', 'Priority Score (0-100)', 'Capacity Estimate (USD a year)', 'How It Was Found']
-WIDTH = [30, 24, 15, 11, 46, 14, 14, 40, 40, 13, 13, 52, 50, 52, 70, 28, 22, 44, 10, 14, 40]
+        'Sector', 'Stock Ticker / Exchange', 'Main Customer Markets', 'Priority Score (0-100)', 'Capacity Estimate (USD a year)', 'On Your Brand Sheet?', 'How It Was Found']
+WIDTH = [30, 24, 15, 11, 46, 14, 14, 40, 40, 13, 13, 52, 50, 52, 70, 28, 22, 44, 10, 14, 30, 40]
 GROUP = re.compile(r"(?i)\bparent\b|parent's|sister|subsidiary|owned by|majority|shareholder|same group|part of|brand of|owner of|stake")
 EXPAND = re.compile(r'(?i)expan|entering|\benter(s|ed)?\b|launch|roll-?out|new markets?|opening (stores|offices|in)')
 def num(x):
@@ -117,7 +117,34 @@ def cells(r):
             round(f['rev']) if f['rev'] else 'Not available', round(f['mcap']) if f['mcap'] else 'Not available', cash_profit(f, clean(fn.get('fy_end'))), cap,
             confidence(k, f, r['cat'] and r['cat'] != 'Strategic Exception'), r['reach'], sp, clean(d.get('rationale')), r['sigtxt'],
             'Sources: ' + (src or 'none recorded') + (f"; listing: {clean(d.get('listing_source'))}" if clean(d.get('listing_source')) else '') + '. ' + status,
-            SECTORS[r['code']]['name'], f"{clean(d.get('ticker'))} / {clean(d.get('exchange'))}", clean(d.get('markets')), r['score'], round(k['cap']) if not k['nodata'] else 'Not estimated', found]
+            SECTORS[r['code']]['name'], f"{clean(d.get('ticker'))} / {clean(d.get('exchange'))}", clean(d.get('markets')), r['score'], round(k['cap']) if not k['nodata'] else 'Not estimated', on_sheets(d), found]
+_K = None
+def on_sheets(d):
+    """the user's 48-tab brand sheet (np_build.load_known) and their private master / earlier deliveries (check.py)"""
+    global _K
+    import gzip, unicodedata
+    if _K is None:
+        _K = {}; p = os.path.join(os.path.dirname(H), 'brandprofile', 'data', 'brands.json.gz')
+        if os.path.exists(p):
+            for x in json.load(gzip.open(p, 'rt')):
+                for n in (x.get('brand'), x.get('orig_brand')):
+                    k = sheetkey(n or '')
+                    if len(k) >= 3: _K.setdefault(k, x.get('tab') or 'on the sheet')
+    names = [clean(d.get('listed_name')), clean(d.get('input_name'))]
+    names += [re.sub(r'\(.*?\)', ' ', n) for n in names] + [m for n in names for m in re.findall(r'\(([^)]+)\)', n)]
+    out = []
+    for n in names:
+        k = sheetkey(n)
+        if len(k) >= 3 and k in _K: out.append('Yes: ' + _K[k] + ' tab of your brand sheet'); break
+    pm = private_check(clean(d.get('input_name')))
+    if pm.startswith('on your private master'): out.append(pm[0].upper() + pm[1:])
+    return '; '.join(out) or 'No'
+SUF = re.compile(r'\b(inc|incorporated|corp|corporation|co|company|ltd|limited|llc|plc|sa|ag|se|nv|bv|gmbh|spa|srl|ab|as|oy|pte|pty|holdings?|group|the)\b')
+def sheetkey(s):
+    import unicodedata
+    s = unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode().lower().replace('&', ' and ')
+    s = re.sub(r'[^a-z0-9 ]', ' ', s); s = SUF.sub(' ', s)
+    return re.sub(r'\s+', '', s)
 def sheet(wb, title, rows, cols=COLS, width=WIDTH, first=False):
     ws = wb.active if first else wb.create_sheet(); ws.title = re.sub(r'[\[\]:*?/\\]', '', title)[:31].strip(); ws.append(cols)
     for r in rows: ws.append(r)
@@ -152,7 +179,7 @@ def main(out):
         if st in ('delisted', 'not_listed') and not re.search(r'(?i)merged (with|into)|absorbed into|now part of', clean(d.get('notes')) + ' ' + clean(d.get('unit_note'))):
             now_private.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + (' / ' + clean(d.get('exchange')) if clean(d.get('exchange')) else ''),
                                 'taken off the exchange' if st == 'delisted' else 'not listed', clean(d.get('notes')) or clean(d.get('unit_note')) or clean(d.get('pool_check')),
-                                private_check(clean(d.get('listed_name')) or clean(d.get('input_name')))])
+                                private_check(clean(d.get('listed_name')) or clean(d.get('input_name')))]); continue
         if st != 'new':
             other.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + (' / ' + clean(d.get('exchange')) if clean(d.get('exchange')) else ''),
                           {'on_list': 'already on your public lists', 'in_pool': 'in the pool your public lists were drawn from', 'not_listed': 'not listed', 'delisted': 'delisted or taken private',
@@ -170,7 +197,7 @@ def main(out):
     for p in ('High', 'Medium', 'Lower'): sm.append(['   priority ' + p, sum(1 for r in new if r['priority'] == p)])
     sm.append(['Below Threshold (entry test met, estimate under USD 3.5M, no stated reason)', len(below)])
     sm.append(['Now Private - Check (taken off the exchange or never listed: candidates for your private list, not yet assessed)', len(now_private)])
-    sm.append(['Checked - Not Added (already covered, not listed, delisted, below the entry test ...)', len(other)])
+    sm.append(['Checked - Not Added (already on your public lists or in their pool, merged away, over the counter, below the entry test ...)', len(other)])
     sm.column_dimensions['A'].width = 90; sm.column_dimensions['B'].width = 12; sm['A1'].font = Font(bold=True)
     sheet(wb, 'New Public Companies', [cells(r) for r in new])
     for code in sorted({r['code'] for r in new}):
