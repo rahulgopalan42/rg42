@@ -133,10 +133,21 @@ def sheet(wb, title, rows, cols=COLS, width=WIDTH, first=False):
             for j in (6, 7, 20):
                 if isinstance(ws.cell(i, j).value, (int, float)): ws.cell(i, j).number_format = money
     return ws
+def private_check(name):
+    """status of a company that is no longer (or not yet) listed against the user's private master and earlier deliveries"""
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(H), 'brandprofile', 'v2')); import check as C
+        st, disp, src = C.lookup(name)[:3]
+        return {'dup': 'on your private master or delivered: ' + str(disp), 'f1': 'holds an F1 deal: ' + str(disp), 'possible': 'name close to ' + str(disp) + ' (check)', 'listed': 'name matches a listed company: ' + str(disp)}.get(st, 'not on your private master or any earlier delivery')
+    except Exception as ex: return 'not checked (' + type(ex).__name__ + ')'
 def main(out):
-    L = load(); new = []; below = []; other = []
+    L = load(); new = []; below = []; other = []; now_private = []
     for d in L:
         st = clean(d.get('status')).lower()
+        if st in ('delisted', 'not_listed') and not re.search(r'(?i)merged (with|into)|absorbed into|now part of', clean(d.get('notes')) + ' ' + clean(d.get('unit_note'))):
+            now_private.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + (' / ' + clean(d.get('exchange')) if clean(d.get('exchange')) else ''),
+                                'taken off the exchange' if st == 'delisted' else 'not listed', clean(d.get('notes')) or clean(d.get('unit_note')) or clean(d.get('pool_check')),
+                                private_check(clean(d.get('listed_name')) or clean(d.get('input_name')))])
         if st != 'new':
             other.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + (' / ' + clean(d.get('exchange')) if clean(d.get('exchange')) else ''),
                           {'on_list': 'already on your public lists', 'in_pool': 'in the pool your public lists were drawn from', 'not_listed': 'not listed', 'delisted': 'delisted or taken private',
@@ -153,12 +164,14 @@ def main(out):
     for c in CATS: sm.append(['   ' + c, sum(1 for r in new if r['cat'] == c)])
     for p in ('High', 'Medium', 'Lower'): sm.append(['   priority ' + p, sum(1 for r in new if r['priority'] == p)])
     sm.append(['Below Threshold (entry test met, estimate under USD 3.5M, no stated reason)', len(below)])
+    sm.append(['Now Private - Check (taken off the exchange or never listed: candidates for your private list, not yet assessed)', len(now_private)])
     sm.append(['Checked - Not Added (already covered, not listed, delisted, below the entry test ...)', len(other)])
     sm.column_dimensions['A'].width = 90; sm.column_dimensions['B'].width = 12; sm['A1'].font = Font(bold=True)
     sheet(wb, 'New Public Companies', [cells(r) for r in new])
     for code in sorted({r['code'] for r in new}):
         sheet(wb, f"{code} {SECTORS[code]['name']}".replace('/', '-').replace('&', 'and')[:31], [cells(r) for r in new if r['code'] == code])
     sheet(wb, 'Below Threshold', [cells(r) for r in below])
+    sheet(wb, 'Now Private - Check', now_private, ['Name in the research', 'Company', 'Former ticker / exchange', 'Status', 'What the researcher found', 'Against your private master'], [34, 40, 24, 20, 90, 50])
     sheet(wb, 'Checked - Not Added', other, ['Name in the research', 'Listed company', 'Ticker / Exchange', 'Outcome', 'Detail'], [36, 36, 26, 34, 110])
     wb.save(out)
     print('lines', len(L), '| new', len(new), {c: sum(1 for r in new if r['cat'] == c) for c in CATS}, '| priority', {p: sum(1 for r in new if r['priority'] == p) for p in ('High', 'Medium', 'Lower')},
