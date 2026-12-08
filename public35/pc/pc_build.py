@@ -41,6 +41,11 @@ def fin_score(k):
     cap = k['cap']
     s = 25 if k['nodata'] else 45 + 55 * min(1, math.log(cap / 3.5e6) / math.log(50e6 / 3.5e6)) if cap >= 3.5e6 else max(10, 45 * cap / 3.5e6)
     return max(0, min(100, s - (15 if k['stressed'] else 0)))
+DROP_HOSTS = ('digitimes.com',)        # a pay wall: what a researcher read there (even a headline) is not used (access rule)
+def strip_items(txt):
+    """drops the items of a signals or sports text whose source is a site that refused"""
+    items = [x for x in re.split(r';\s+(?=[A-Z0-9])', clean(txt)) if x.strip()]
+    return '; '.join(x for x in items if not any(h in x for h in DROP_HOSTS))
 def signal_score(f, e):
     pts = 0; data = []; g = f.get('growth')
     if g is not None:
@@ -48,7 +53,7 @@ def signal_score(f, e):
         elif g >= 0.08: pts += 20; data.append(f'Revenue up {g * 100:.0f}% year on year (latest reported year)')
         elif g <= -0.1: pts -= 10; data.append(f'Caution: revenue down {-g * 100:.0f}% year on year (latest reported year)')
     if (f['mkt'] or 0) >= 2e7: pts += 15; data.append(f"Disclosed {f['mkt_kind'].lower()} {fm(f['mkt'])}")
-    sports = clean(e.get('sports')); sig = clean(e.get('signals')); markets = clean(e.get('markets')); found = []
+    sports = strip_items(e.get('sports')); sig = strip_items(e.get('signals')); markets = clean(e.get('markets')); found = []
     if sports: pts += 25; found.append('existing sports sponsorship (see Existing Sports / F1 Partnerships)')
     if sig: n = len([p for p in re.split(r';|\.\s+(?=[A-Z])', sig) if p.strip()]); pts += 20 if n <= 1 else 30; found.append(sig.rstrip('.'))
     if EXPAND.search(markets) and not re.search(r'(?i)no verified expansion', markets): pts += 10; found.append('international expansion noted in the company profile')
@@ -100,7 +105,7 @@ def cells(r):
     cap = 'Not estimated: no revenue or profit figures in the sources used' if k['nodata'] else f"{fm(k['cap'])} a year: {k['basis']}" + (' (Strategic Exception: ' + '; '.join(r['why']) + ')' if r['why'] and r['cat'] == 'Strategic Exception' else '')
     f1 = ({'partner': 'CURRENT F1 PARTNER: ', 'group': 'F1 LINK IN THE GROUP, check for conflict: '}[r['kind']] + r['f1'] + (f" ({clean(d.get('f1_source'))})" if clean(d.get('f1_source')) else '')) if r['kind'] else \
          'No current F1 partnership found (roster of 2025-26 partners and the team and Grand Prix partner pages read for the private research)'
-    sports = clean(d.get('sports'))
+    sports = strip_items(d.get('sports'))
     sp = f1.rstrip('.') + '. ' + ('Other sports (read on the pages cited): ' + sports.rstrip('.') if sports else 'No other sports sponsorship found') + '.'
     fn = d.get('fin') or {}; src = '; '.join(clean(u) for u in (fn.get('sources') or []) if clean(u))
     note = clean(fn.get('note')); flags = clean(d.get('flags')); unit = clean(d.get('unit_note'))
@@ -114,7 +119,7 @@ def cells(r):
             'Sources: ' + (src or 'none recorded') + (f"; listing: {clean(d.get('listing_source'))}" if clean(d.get('listing_source')) else '') + '. ' + status,
             SECTORS[r['code']]['name'], f"{clean(d.get('ticker'))} / {clean(d.get('exchange'))}", clean(d.get('markets')), r['score'], round(k['cap']) if not k['nodata'] else 'Not estimated', found]
 def sheet(wb, title, rows, cols=COLS, width=WIDTH, first=False):
-    ws = wb.active if first else wb.create_sheet(); ws.title = title[:31]; ws.append(cols)
+    ws = wb.active if first else wb.create_sheet(); ws.title = re.sub(r'[\[\]:*?/\\]', '', title)[:31].strip(); ws.append(cols)
     for r in rows: ws.append(r)
     head = PatternFill('solid', fgColor='1F3864'); wrap = Alignment(wrap_text=True, vertical='top')
     for j, w in enumerate(width, 1):
