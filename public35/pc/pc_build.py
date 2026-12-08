@@ -141,7 +141,12 @@ def private_check(name):
         return {'dup': 'on your private master or delivered: ' + str(disp), 'f1': 'holds an F1 deal: ' + str(disp), 'possible': 'name close to ' + str(disp) + ' (check)', 'listed': 'name matches a listed company: ' + str(disp)}.get(st, 'not on your private master or any earlier delivery')
     except Exception as ex: return 'not checked (' + type(ex).__name__ + ')'
 def main(out):
-    L = load(); new = []; below = []; other = []; now_private = []
+    L = load(); new = []; below = []; other = []; now_private = []; seen = set()
+    for d in L:                                                     # one company entered twice (two input names): the first line stands
+        if clean(d.get('status')).lower() == 'new':
+            key = (re.sub(r'[^A-Z0-9]', '', clean(d.get('ticker')).upper()), clean(d.get('country')).lower())
+            if key[0] and key in seen: d['status'] = 'duplicate'; d['notes'] = 'the same listed company as another line of this check'
+            seen.add(key)
     for d in L:
         st = clean(d.get('status')).lower()
         if st in ('delisted', 'not_listed') and not re.search(r'(?i)merged (with|into)|absorbed into|now part of', clean(d.get('notes')) + ' ' + clean(d.get('unit_note'))):
@@ -151,7 +156,7 @@ def main(out):
         if st != 'new':
             other.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + (' / ' + clean(d.get('exchange')) if clean(d.get('exchange')) else ''),
                           {'on_list': 'already on your public lists', 'in_pool': 'in the pool your public lists were drawn from', 'not_listed': 'not listed', 'delisted': 'delisted or taken private',
-                           'russia': 'Russian or Belarusian', 'not_operating': 'not an operating company', 'otc': 'quoted over the counter only (your decision)'}.get(st, st),
+                           'russia': 'Russian or Belarusian', 'not_operating': 'not an operating company', 'otc': 'quoted over the counter only (your decision)', 'duplicate': 'entered twice'}.get(st, st),
                           clean(d.get('pool_check')) or clean(d.get('notes')) or clean(d.get('unit_note'))]); continue
         r, why = assess(d)
         if r is None: other.append([clean(d.get('input_name')), clean(d.get('listed_name')), clean(d.get('ticker')) + ' / ' + clean(d.get('exchange')), why.split(':')[0], why]); continue
