@@ -148,7 +148,7 @@
 >
 > It became an Official Partner of the McLaren Formula 1 Team and the Arrow McLaren IndyCar Team in January, on a multi-year agreement. The first project was free digital collectibles for fans on Grand Prix weekends, and in March McLaren joined the Hedera Council, which governs the network.
 >
-> It's the first season, so there are no published results. But a team joining its partner's governing council is a sign of a relationship with substance on both sides."
+> It has had one season so far, so there are no published results. But a team joining its partner's governing council is a sign of a relationship with substance on both sides."
 
 **RUCKUS Networks at Haas**
 
@@ -180,7 +180,7 @@
 >
 > A second idea is measurement. Teams measure parts to tiny tolerances. Hexagon, Red Bull's measurement partner, says its laser scanners and measuring machines helped Red Bull Ford Powertrains hold sub-micron tolerances on its first power unit.
 >
-> Your photonic vibrometer measures vibration without touching the part, and TU Delft's aerospace structures department bought one to test materials. A film on how you know a part is right, without touching it, would work for an engineering audience.
+> Your photonic vibrometer measures vibration without touching the part, and TU Delft's aerospace structures department bought one for non-destructive testing. A film on how you know a part is right, without touching it, would work for an engineering audience.
 >
 > A third is how things are made. Teams design and build most of the car in their own factories, and you make your own chips in Tempe. A piece on making things in-house, from the wafer to the finished part, would sit well with aerospace and industrial buyers.
 >
