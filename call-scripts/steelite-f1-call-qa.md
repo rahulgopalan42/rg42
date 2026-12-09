@@ -476,6 +476,9 @@ So the accurate line is: on the pages we could read, we saw no tableware, porcel
 
 ---
 
+
+[Rahul: after checking, I narrowed the StarChefs line in the conversational guide to Las Vegas. StarChefs' own 2026 Las Vegas page lists Steelite International as a partner and says it runs the Art of Presentation contest, with up to $5,000 of Steelite product for one winner. I could not confirm a New Orleans role. Also confirmed: Zuma's Mercedes deal (team release, 23 January 2026, exclusive Lifestyle & Dining Curator, multi-year) and DO & CO's 10-year Paddock Club extension (Formula 1, December 2024). Not confirmed by me: the CEO's 'approach USD 450m' revenue line, which comes from Mergermarket, so keep it attributed to him.]
+
 ## Sources
 
 **Steelite: filings, owner and company news**
