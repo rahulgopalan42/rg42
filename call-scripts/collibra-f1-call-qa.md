@@ -66,7 +66,7 @@
 6. "How do you use events now? This year I can see Data Citizens on the Road in Rotterdam on 15 April, Munich on 21 April and San Francisco on 28 May. In December you're at GITEX in Dubai and The AI Summit in New York. Which of those does the most for sales? How do you look after your biggest customers outside them?"
 7. "Some of your customers are in F1 already. Siemens was your Data Program of the Year in October, and Siemens has been with Red Bull since 2005. Adobe's data governance lead spoke at Data Citizens this year, and Adobe joins Alpine next season. Toyota Motor Europe spoke in Rotterdam, and Toyota's racing arm is Haas's title partner. Do you know the people who run those F1 partnerships? Would you ever host alongside a customer?"
 8. "Your technology partners are in the paddock too. SAP was your Global Cloud and Technology Partner of the Year in October, and it's with Mercedes. You widened your Google Cloud partnership in April, and Google is McLaren's Official Primary Partner. Microsoft joined Mercedes in January. AWS is a Global Partner of Formula 1. How much do you market jointly with them? And how do you handle the fact that some sell governance tools of their own?"
-9. "Your CEO mentioned in his Rotterdam keynote that he'd compared AI to a Formula One car, and one session was called 'Delivering AI at race pace without losing control'. Does F1 come up inside the company? I found no sports partnership in Collibra's history. Has one ever been discussed? Does anyone on the leadership team follow the sport?"
+9. "Your CEO mentioned in one of his Data Citizens keynotes this year that he'd compared AI to a Formula One car, and one session was called 'Delivering AI at race pace without losing control'. Does F1 come up inside the company? I found no sports partnership in Collibra's history. Has one ever been discussed? Does anyone on the leadership team follow the sport?"
 10. "If you had a team partnership, which parts would you use most? Hosting chief data officers, CIOs and AI leaders at races? The title in your sales material and at Data Citizens? Content with a team's data and engineering people? A joint piece of research? Introductions to the team's other partners? Or your name on the car?"
 11. "How do you judge marketing now? Your growth marketing job posting talks about new business targets and account-based plays. When you run a Data Citizens event or publish a Harris Poll study, what does a good result look like in numbers?"
 12. "What's the biggest risk for you in doing something like this? What would make it go wrong? I'm thinking of cost, timing, the hospitality rules at banks and insurers, and the fact that some of your partners are sponsors already."
@@ -141,7 +141,7 @@
 >
 > It rebuilt the team's app with its watsonx technology. IBM says watsonx.ai writes race summaries and watsonx.data 'unifies information across Ferrari's racing, retail and brand ecosystems'. Ferrari's head of digital experience, Luca Mazzone, said: 'IBM brought all of its experience from projects like the Masters and Wimbledon.'
 >
-> IBM has published results. Since the app launched in May 2025, IBM reports a doubling of daily active users, 56% more users active during races, 35% more time spent in the app and churn down 34%.
+> IBM has published results. Since the app launched in May 2025, IBM reports a doubling of daily active users, 56% more users active during races and 35% more time spent in the app.
 >
 > Those are IBM's own app figures, not a sponsorship return. But it's a technology company using a team as a live reference."
 
@@ -426,6 +426,9 @@
 > What we'll do next is write that up as a short brief and send it over for you to correct. Then we'll check which teams have a conflict, starting with where Salesforce and your technology partners sit, look at the smaller options alongside them, and come back in [two to three weeks] with what's realistic. If the answer is that it doesn't make sense yet, we'll tell you that too."
 
 ---
+
+
+[Rahul: after checking, I changed four things in the conversational guide. The CEO's Formula One line is no longer placed in Rotterdam, because the agent inferred the city; it now says "one of his Data Citizens keynotes this year". I removed IBM's "churn down 34%", which I could not find in IBM's own material; the doubling of daily active users and the 56% rise in race-day users are on IBM's case study and May 2026 release. IBM's role now reads "a Premium Partner of Ferrari". And Adobe's speaker is "one of Adobe's data governance leaders". Confirmed in my own checks: Salesforce's partnership with Racing Bulls, announced 22 June 2026 (garage screens with Tableau dashboards, an Agentforce agent called TORO, and Agentforce for Paddock Club hospitality).]
 
 ## Sources
 
