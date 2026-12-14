@@ -1,0 +1,51 @@
+NOTES h607_queue (14 Dec 2026). Input 80 lines, all accounted for: MAIN 11, WATCH 42, DUPS 27.
+check.py was run with the system python3 (the venv named in the briefs no longer exists); it ran normally.
+
+RESEARCHED - MAIN (11)
+Route A: VIOL Medical (operating profit KRW 36.1bn 2024, press), Concesionarios Del Sur = Grupo Concesur (company statement of EUR 450M turnover, Oct 2023: "estimated"),
+  Rede (service revenue BRL 2.058bn 2025, read on Portuguese Wikipedia), Trian Partners (regulatory AUM USD 10.39bn, Form ADV as shown by formds.com).
+Route C: Sarku Japan, Yangshengtang, Qintess, Prista Oil, Sarovar Hotels, QKTech, Sindh Bank.
+Weakest of these: QKTech (both indicators are its own claims on one page), Sarku Japan (owner unknown), Yangshengtang (no figure of its own).
+
+RESEARCHED - WATCH (42), no route shown
+With a page: Furniture Medic, DEAS Group, Zen Studios, Quaero Capital (AUM EUR 3.7bn, below threshold), Climate (= Climate for Life), PDQ Chicken, African Sun,
+  Telkomsigma, Bertis, Biz Solutions, Ningxia Yongnong, Ningxia Zhongfang, TransMarket Group, AristaMD, Asseta, Flowtify, Pixelberry, Dioseve, Certa Therapeutics,
+  iVoy, Deb Group, Vision Craft, Aditya Birla MyUniverse, ClimateCare, Panreac, Peter Piper Pizza, Obrizum, Quantonation, Tuenti, Fusion Paperboard.
+'no page' (b04 rule: kept on WATCH with the lead marked unverified): Taurus Supermarkets, Tesbury Ghana, Simplifly, Gran Hotel Don Manuel, Vaskiluodon Voima Oy,
+  Aliados Laborales, Automotriz Escandinava, Yongjin Investment, Grannenfelt Holding Oy, MAGNiTT, Bifrost, NuReSys.
+
+LEFT OUT - DUPS (27)
+Listed: Selçuk Ecza, True (True Corporation), Kla.
+F1 partner: aexp.com (American Express), Shell&Turcas Petrol (Shell brand).
+Not a separate company: Origins, PT Suzuki Indomobil Motor, JFE Virton, Ahold Delhaize USA, Ahold USA, Reed Elsevier Philippines, Johnson & Johnson Medical,
+  Xylem Water Solutions Global Services AB, Concesur Madrid (same prospect as Concesionarios Del Sur).
+Closed or merged away / master: Agrokor (Fortenova delivered), Alphasmart, Coppergreen (Away Resorts delivered), NFI Empik (Empik in master), Dune Networks, Monokabu.
+Not a commercial prospect: Karbon Homes, AHPCRC. Rights holder: United Rugby Championship.
+Fund or project vehicle: Adenia Capital (III), JCM Greenquest Solar Corporation.
+Not identifiable: CHHJ (probably College Hunks Hauling Junk, delivered; not confirmed), CHHSZ.
+
+QUESTIONS FOR THE REVIEWER
+1. Yangshengtang and Yongjin Investment: their lead is the Hurun Global Rich List 2026 as reproduced on a cnpp.cn page (a public page, not a Hurun feed or API).
+   The launch text says a lead whose only source is "a Hurun ... list" is not researched. I read that as the Hurun feeds and researched both from other pages
+   (Yangshengtang to MAIN, Yongjin to WATCH with no page). If Hurun-list leads of any kind are to be held, move both to DUPS with "lead from a held source; not researched".
+2. Deb Group: present owner not confirmed (I believe SC Johnson, which is on the master; scjp.com answered 402). Peter Piper Pizza: owner not on its site
+   (I believe CEC Entertainment, delivered in b02). Both are on WATCH with that note; neither belief was read on a page.
+3. African Sun: a circular "Voluntary Delisting from VFEX" dated 17 April 2026 is on its investor page; whether it still trades was not read.
+4. Ningxia Zhongfang: the revenue band (RMB 5bn to 10bn) is my reading of the list's bands for rank 6, marked "inferred"; a stated figure would meet Route A.
+5. Bertis and Biz Solutions: the lead's EUR figures for 2024 do not match the filed 2024 turnover on the same topfirme.com pages (RON 199.1M and RON 246.0M).
+6. Trian: formds.com shows USD 10.39bn (ADV filed 31 Jul 2026); a search summary showed USD 6.71bn for a March 2026 filing. Either is above USD 5bn.
+7. New leads seen on the way, not in my input and answered NEW by check.py: PHM Group (owner of DEAS; 17,000 employees, 9 countries), SNKRDUNK (took over Monokabu),
+   TCB Franchising, Parcom, Climate Impact Partners, QualityKiosk (= QKTech).
+
+SITES THAT REFUSED OR FAILED (not read by any other route)
+403: origins.com, magnitt.com, adusa.com, userede.com.br. 402: scjp.com. 410: bertis.ro. 503: agrokor.hr, grannenfelt.fi, concesur.es (grupoconcesur.es is the group's site and opened).
+Redirect loop: vv.fi. Too large to open: two sec.gov filings (CHHJ, CHHSZ). Did not resolve (guessed addresses, may not exist): aliadoslaborales.com,
+automotrizescandinava.com, simplifly.lk. Pay wall, not opened: unquote.com records, Technomic sales figures.
+404 on guessed pages: sarkujapan.com/about and /news, eatpdq.com/about, true.th/en/about-us, qktech.com/about-us and /newsroom, sarovarhotels.com media and news pages,
+turcas.com.tr Shell page, epv.fi project page, bgf.co.uk first address, obrizum.com/about.
+
+NEWS PAGE (point 10) for MAIN: read for VIOL (press), Yangshengtang (press), Qintess (undated posts), Grupo Concesur, Prista Oil, Sindh Bank, Trian;
+not found for Sarku Japan, Sarovar Hotels, QKTech; refused for Rede.
+WebSearch: 6 of 6 used (VIOL, Yangshengtang, Ningxia Zhongfang, Climate for Life, Trian, Concesur). Figures seen only in a search summary are marked so
+(Climate for Life revenue EUR 133m 2019; Wantai stake 55.82%; Trian USD 6.71bn) and none of them qualifies a company.
+No fixed rate in the brief for PKR, RON, COP: Sindh Bank has no USD figure; RON converted at about 0.22; COP figures are the lead's.
