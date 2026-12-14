@@ -283,6 +283,15 @@ Standing points from it:
   research file it commits, so a later hand edit of a file under `batches/b03` (pending.txt, launch_log.md, manual_dups.json ...)
   is invisible to `git status` and `git add -u`, and the stop hook does not see it. After such an edit run
   `git update-index --no-skip-worktree <file>`, `git add -f <file>`, commit, and check `git log -1 --stat`.
+- DATA LOSS FOUND 14 Dec 2026 04:45 UTC (told to the user at once): because of the skip-worktree flag above, 118 of the 151 research
+  files with a reported count (h46 onwards, 28 Nov to 7 Dec) were committed ONCE, early, and never again; their later lines lived
+  only on the old container's disk, which is gone. Saved: about 2,628 of 5,240 MAIN lines and 2,054 of 3,937 WATCH lines in those
+  151 files; files without a reported count are probably affected too. Old researcher transcripts did not carry over, so the lines
+  cannot be recovered from logs. What is intact: every workbook sent to the user (reports/), the CHECKPOINT and CLAUDE notes, the
+  verification and decision files committed explicitly. A build from the repository now would drop thousands of rows the user has:
+  DO NOT send a fresh build until the user decides between carrying rows over from the last sent workbooks (reports/
+  F1-New-Brands-Research-Only.xlsx of 7 Dec plus F1-New-Brands-Since-7-Dec.xlsx) and re-researching. snap.py no longer sets the
+  flag (fixed 04:40); an autosave loop commits research files every two minutes while researchers run.
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
