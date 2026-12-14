@@ -1,0 +1,63 @@
+NOTES h557_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h557.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 30, WATCH 45 (30 with a page, 15 no page), DUPS 5 (30 + 45 + 5 = 80; every input name appears once; every line parses as JSON).
+check.py (run with python3: the venv is gone) on every name with and without its website, and on trading, former and parent names: all 80 NEW.
+ POSSIBLE answers decided as different companies: Weaver Services / Weaver, ACRE / Acre Security, Hasten / Hästens, Gojo & Company / GOJO Industries, Savage X Fenty / Fenty Beauty, Built Technologies / Built (Australian builder, b01).
+WebSearch: 6 of 6 used (LaunchDarkly, Orano Med, Savage X Fenty, Sesame, Material Bank, Sidecar Health); each was followed by opening a page; nothing rests on a search summary.
+
+RESEARCHED: MAIN (30)
+ Route A (21): Lattice (valuation; TechCrunch headlines), Karius (USD 100M round, own page), Drata, AltruBio (Series A + 'up to' Series B, own page), LaunchDarkly, Pacaso, ACRE (AUM USD 7.3bn, own page),
+   Viridi Energy (USD 300M+ equity commitment, own page), Noema Pharma, LTK (USD 2bn valuation, own page, undated), Ledgebrook (USD 200M, own page), Amogy, Onebrief, Gojo & Company, ShiftMed, TouchBistro,
+   Savage X Fenty, Orano Med (Sanofi release: EUR 300M for about 16%, EUR 1.9bn valuation), Sesame, Material Bank, Sidecar Health.
+ Route B (2): La Colombe Coffee Roasters (USD 900M acquisition by Chobani + U.S. Soccer sponsorship), PSR / Yanwei Semiconductor (lead name 'Pioneer Semiconductor': Series A of nearly CNY 700M, about USD 98M).
+ Route C (7): Secret Escapes, SageSure, Everywhen (lead name 'Towergate'), NW (NW Groupe), Built Technologies, Prestige Hospitality Ventures, FiberLight.
+ Funding basis, as rule 3 asks:
+   stated total on a page: Pacaso (USD 215M, TechCrunch 2021), TouchBistro (about CAD 430M, TechCrunch 2022), Savage X Fenty (USD 310M, FashionUnited 2022), Material Bank (more than USD 325M, Business of Home 2022), Viridi (commitment);
+   stated total plus later rounds, added by me: Amogy (270 + 23 + 15), Onebrief (103 + 20 + 200);
+   rounds added by me: Lattice (15 + 45 + 175), Drata (3.2 + 200), LaunchDarkly (2.6 + 8.7 + 54 + 200), AltruBio (63 + up to 225), Gojo (40 + 68 + 100; Series F of USD 233M is equity and debt combined and NOT added), ShiftMed (45 + 200);
+   one round only: Karius, Noema (CHF 130M; the 2023 CHF 103M is NOT added because the page does not say whether the extension includes it), Ledgebrook, Sesame, Sidecar Health, Orano Med, PSR.
+ Press-only figures are marked kind 'estimated' (TechCrunch, SD Times, FashionUnited, Business of Home, SiliconANGLE); company, investor and release pages 'reported'.
+
+FLAGS FOR THE REVIEWER (read before a build)
+ 1. Everywhen (Towergate): towergate.com redirects to everywhen.co.uk. The page does not name the owner. If it is The Ardonagh Group (ALREADY DELIVERED, b01) this is a subsidiary with its own brand whose parent the user has.
+ 2. Orano Med: parent Orano is IN MASTER and the unit carries the parent's name; kept and marked (the user's open question on subsidiaries; and the same-brand rule of 30 Nov may apply: the user's decision).
+ 3. La Colombe: parent Chobani ALREADY DELIVERED (b01); own brand; kept and marked. The USD 900M is an acquisition price, not equity.
+ 4. Prestige Hospitality Ventures: looks like the hotel arm of Prestige Estates Projects (listed; on the luxury real estate list) but no page opened names the parent or says whether its own shares trade ('Investors' and 'Public notices' sections exist). Confirm listing status first.
+ 5. ShiftMed and TouchBistro: the articles do not say whether the 2023 USD 200M / 2022 CAD 150M are equity or debt. Unybrands' USD 300M 'growth capital' (2021) is recorded as debt_funding with usd_m null and left on WATCH for the same reason.
+ 6. Drata: the USD 250M SafeBase price is a purchase Drata MADE (metric transaction_value): it must not count as Drata's size (the scan_fin.py lesson).
+ 7. Pacaso: the Q1 2026 EBITDA figure is one quarter; the 2021 debt (USD 1bn) is debt.
+ 8. Old figures (more than three financial years): Lattice (2022), LaunchDarkly (2021), Pacaso (2021), TouchBistro (2022), Savage X Fenty (2022), Material Bank (2022).
+ 9. Neuron23 (WATCH): one page-stated Series D of USD 96.5M, in the Route B band without stated support; one earlier round on a page would make it Route A.
+ 10. Nautilus Solar (WATCH): documented parent (Power Sustainable / Power Corporation of Canada, own page) but no amount or scale; a reviewer may accept it as Route A backing. I did not.
+ 11. Gojo & Company: HQ left blank (not on the pages opened). Operates in Myanmar and Tajikistan: compliance not checked.
+ 12. Cinq Music (WATCH) lists an office in Minsk, Belarus. PSR and Moffett AI are Chinese chip companies: US list status not checked.
+ 13. I corrected three things after writing: category conflicts I had first written from memory (Lattice, La Colombe, Drata) now say 'not re-checked against the roster'; ACRE's long name and two Chinese aliases I could not confirm on a page were removed.
+
+RESEARCHED: WATCH, a page opened but no route shown (30)
+ BuildGroup, FAIRINO, Weaver Services (placeholder page: title only), FlexCar, Africa Gateway (the lead's address is a tender directory; may not be the company in the row), Nautilus Solar Energy, Unybrands, Zing Health,
+ Adcendo, Kogta Financial (five equity rounds listed, amounts only in PDFs not read), Moffett AI, Welltok, Aiage, Cognito Therapeutics, Earlens, Nexus Renewable Power, IPUT Real Estate (figures behind a login),
+ EmendoBio, Vi Labs, Cloudwise, Hasten (Hastene Biomedicine), Noveon Magnetics, Huisuanzhang, AeroFarms (now owned by a Palm Ventures affiliate), Cinq Music Group (GoDigital Media Group), Neuron23, Protecht,
+ HiDream.ai, Aulton New Energy, Blink Health (BlinkRx).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (15; field "no_page")
+ NIO GeniTech, GlaSSEM, China Diagnostic Medical Corporation (CDMC), CPP Investments and CtrlS JV (no website in the lead; no search left; the last looks like a single-purpose joint venture, not a brand),
+ Womai (403), Splitero (403), LS Digital (cPGuard bot challenge), MediTrust Health (405 on both addresses), HENAN CABLE (503 twice), Inflection Energy (host 'Account Suspended' notice),
+ Anuvia Plant Nutrients (server default page only), Elemy (host does not resolve), Antwork (host does not resolve), Solve Therapeutics (empty pages three times), Haihe Biopharma (empty page twice).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (5)
+ Listed (1): Oriental InfraTrust (InvIT with listed units, NSE filings; also an asset trust, not a brand).
+ Merged away (1): Kanata Energy Group (bought by CSV Midstream Solutions, Feb 2023; site redirects). LEAD for a later run: CSV Midstream Solutions, Calgary, six Montney gas plants, check.py NEW, not researched, no figure found.
+ Not a separate company (2): Huochebang (Full Truck Alliance / Manbang app), CJ America (CJ Group's America page).
+ Not a commercial prospect (1): Invest in Women Taskforce (UK taskforce convening a funding pool).
+
+SITES THAT REFUSED OR WOULD NOT OPEN (none was tried again by another tool; no curl was used at all)
+ 403: womai.com, splitero.com. Bot challenge: lsdigital.com (cPGuard). 405: meditrusthealth.com. 503: henancatv.com. 404 on guessed pages: launchdarkly.com/about and /press, lattice.com/press, kariusdx.com/news,
+ touchbistro.com/about, aulton.com/about, techcrunch.com/tag/built-technologies and /tag/sidecar-health, en.wikipedia.org/wiki/LaunchDarkly and /wiki/Drata.
+ Empty text: aulton.com (home; the /en/ page opened), haihepharma.com, solvetx.com, blinkhealth.com. Did not resolve: www.elemy.com, www.xyitech.com.
+ Content not rendered: oranomed.com news list, touchbistro.com press-release list, several site counters (Kogta, Unybrands, Aulton).
+
+NOT DONE
+ signals_checked is "no" for 12 MAIN records where no news page with dated items could be read (LaunchDarkly, ACRE, Secret Escapes, Viridi, Everywhen, LTK, Prestige Hospitality, ShiftMed, TouchBistro, Savage X Fenty, Orano Med, Material Bank) and Sidecar Health (blog only).
+ Owners not confirmed on a page: ACRE, Secret Escapes, SageSure, Everywhen, Prestige Hospitality Ventures, IPUT.
+ Sponsorship searches were not run (the six searches went on funding); the only sponsorships recorded are those a page showed (La Colombe / U.S. Soccer; IPUT arts partnerships).

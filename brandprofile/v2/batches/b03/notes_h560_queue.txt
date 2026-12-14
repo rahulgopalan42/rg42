@@ -1,0 +1,61 @@
+NOTES h560_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h560.jsonl: 80 lines (all Crunchbase cross-check leads, USD 263M-280M), all worked through.
+MAIN 31, WATCH 43, DUPS 6 (31 + 43 + 6 = 80; every input name appears once; every line parses as JSON).
+check.py run on every name with and without its website, and on trading, former, Chinese and parent names (python3 -I: the venv path in the briefs no longer exists).
+check.py POSSIBLE answers decided as different companies: Rapid (RapidAPI) vs Rapido / Rapidus; Firework vs Fireworks AI; Proof (Notarize) vs Proofpoint;
+ Aspire Technology Solutions vs Aspire (payments).
+
+RESEARCHED: MAIN (31)
+ Route A (20): Marlowe, Enable, UnionTech, Zaihui, Mixpanel, ZenBusiness, HungryPanda, McCarthy Stone, Alembic, Placer.ai, Firework, DailyPay, Triveni Bio,
+   Biolinq, Redpanda, Iterative Health, Pathalys Pharma, Overhaul, Mark43, Proof.
+ Route C (11): IKF Finance, Anji Logistics (SAIC), GreenLine Mobility Solutions, FlexGen, Apothecon Pharmaceuticals, TransGrid Energy, Breezeline, Tealium,
+   Turntide Technologies, iD Fresh Food, ClassIn (Wing Gull EEO).
+
+RESEARCHED: WATCH, a page opened but no route shown (26)
+ Ancora, Homeward, UrgentMed, Stealth Communications, Fore Biotherapeutics, Generator, Aibee, AISpeech, Anagram Therapeutics, SavvyMoney, Serval, HoloSolis,
+ Rio Energy International, Atria Systems, MAXVAX, Events.com, Ariel Re, Battle Motors, HUboo, Nido Living, SMT Energy, Shadow, Yibin Libode (Libao), Bluecore,
+ Aviceda Therapeutics, Walnut Coding.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (17; field "no_page": "yes"; fit not rated)
+ Rue Gilt Groupe (site redirects to a careers address that answers 404; search summaries only), Qianxun Spatial Intelligence (title only, twice),
+ Morphi Robot (title only), Rapid / RapidAPI (title only), Worldwide Logistics Group (name only on wwl.cn), Nouscom (empty pages), Wzhouhui.com (does not resolve),
+ Mount Auburn Multifamily (404), Pure Food Mart (404), Lyndra Therapeutics (does not resolve), A2 Biotherapeutics (403: refused), Wangjiahuan (503), Dt Dream (503),
+ Wecash (does not resolve), US Wind (empty page), Aspire Technology Solutions (empty pages), Machine Zone (mz.com is a domain-for-sale page).
+
+LEFT OUT: DUPS (6)
+ Merged away (1): Light Years Beyond (fully acquired by Meituan, June 2023).
+ Not a separate company (4): Arthrosi Therapeutics (Sobi, listed, completed 9 Feb 2026), Gilt Groupe (brand of Rue Gilt Groupe, also in this file),
+   Xiao Ying Licai (platform of NYSE-listed X Financial), GOOD Meat (brand of Eat Just, Inc.).
+ Same-brand subsidiary or listed (1): ICICI Securities (ICICI Bank).
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (not requested again by any tool): mccarthyandstone.co.uk (403), gilt.com (403), a2bio.com (403), corpo.cogeco.com (403).
+ WebFetch's safety check was rate-limited once for goodmeat.co; one later attempt worked. No curl was used at all.
+ Hosts that did not resolve in this session: www.wzhouhui.com, www.lyndra.com, we-cash.in (reported only; nothing was changed).
+WebSearch: 6 of 6 used (Rue Gilt Groupe; Arthrosi / Sobi; Light Years Beyond / Meituan; Mark43 funding; HungryPanda funding; Proof / Notarize funding).
+ Figures seen only in a search summary were NOT entered as figures (Mark43 Series F, Proof's USD 213M total, Sobi's USD 950M upfront, HungryPanda fines): they are
+ named in exception_note / compliance as unread. crunchbase.com was not fetched.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Page-stated totals: Marlowe (USD 277M seed, own announcement of 23 Nov 2026), Enable ('$291M in funding', own About page), Zaihui ('nearly USD 300M', own site,
+    entered as 300), Firework ('$250M funding' headline on own home page), Mark43 (USD 257M, own release of July 2021), HungryPanda (USD 275M 'to date', TechCrunch
+    and the financier's release; the last USD 55M was lender-led and its equity / debt split is undisclosed, so equity may be about USD 220M).
+ 2. Rounds added by me (each round listed in value_orig): DailyPay 328 (five series rounds from its own timeline; its '$500 million' 2021 line mixes debt and is not
+    added), Mixpanel 277 (Wikipedia table; the article's own total is the same and is not added on top), Redpanda 250 (own press page; valuation USD 1bn),
+    Iterative Health 257, Triveni Bio 180, Biolinq 158 (USD 58M 'bridge' of 2024 + USD 100M Series C; without the bridge it is exactly 100), Overhaul 160 (USD 55M
+    'funding' + USD 105M Series C, headlines on its own news index), iD Fresh Food about 90 (not the qualifying metric: Route C), IKF Finance 45 (not qualifying).
+ 3. Single rounds on a company page: UnionTech (Series A RMB 1.1bn = USD 154M, year not shown), Alembic (USD 145M raise, date not shown), Pathalys (USD 105M Series B,
+    Aug 2024; if part was debt it may fall below 100), Proof (USD 130M Series D, March 2021: old funding).
+ 4. Weak figures, flagged 'unverified' in exception_note: ZenBusiness (ARR USD 80M and valuation USD 1.7bn are only titles of references on its Wikipedia article;
+    owned by ADP since 19 Nov 2026 per its own About page). McCarthy Stone's revenue (GBP 725M) is for 2019, older than three financial years, from Wikipedia;
+    its own site refused.
+ 5. LISTING TO VERIFY: IKF Finance says it 'made its first public issue in 1994-95' and has a 'Stock Exchange' section; no page read says whether its equity trades
+    today. If it does, take it off.
+ 6. Subsidiaries of listed or large groups kept with the parent marked: Anji Logistics (SAIC), TransGrid Energy ('A Hanwha company'; which Hanwha entity not read),
+    Breezeline (Cogeco; parent listing not read because the Cogeco site refused), Tealium (Zeta completed its acquisition: undated banner; brand's future unknown),
+    ZenBusiness (ADP), GreenLine (Essar: Essar Group was delivered in batch 2), Bluecore (WATCH; acquired by Insider One, which is IN MASTER).
+ 7. Mismatched leads: 'Atria Systems' (the Crunchbase address is 'aria-systems'; the website is now a small Adelaide IT firm), 'UrgentMed' (two local clinics),
+    'HUboo' (huboo.cc looks unrelated to a funded company). Their rows cannot be right for the sites found.
+ 8. Not checked against US government lists (Chinese companies): UnionTech (government operating systems), AISpeech, Aibee, Qianxun, Dt Dream, Libode.
+ 9. A lead for the register, not in this input: Eat Just (parent of GOOD Meat; check.py NEW).
+10. Signals: read for 23 of the 31 MAIN records (signals_checked "yes"); not found for Enable, Zaihui, HungryPanda, Firework, Proof, FlexGen, iD Fresh Food, ClassIn
+    (news pages 404, undated or empty); McCarthy Stone: Wikipedia shows none after 2024.
