@@ -1,0 +1,59 @@
+NOTES h564_queue (queue mode, 14 Dec 2026). Input: 80 leads from the Crunchbase cross-check (equity funding USD 220M-230M per database row).
+All 80 lines handled: MAIN 20, WATCH 48, DUPS 12. check.py run on every name with and without website, and on aliases / English and Chinese forms.
+
+RESEARCHED - MAIN (20)
+Route A on a page-stated figure (12): GT Medical Technologies (rounds summed, USD 153M), Menlo Micro (rounds summed, USD 194M, last 2022),
+ Autonomous Solutions (SoftBank USD 225M, Sep 2026), Solstice Oncology (Series A USD 225M), Midu Novels (Series C USD 110M, 2021),
+ Silk / ex-Kaminario (USD 143M total per press headline on Wikipedia, 2015), Quantum Metric (USD 251M stated total; USD 100M ARR 2023),
+ VEIR (rounds summed, USD 195M), GWI (Series B USD 180M, 2022), Engine / ex-Hotel Engine (valuation USD 2.1B, Permira page),
+ Aircall (valuation above USD 1B and USD 120M Series D, 2021), Republic (USD 150M Series B per Wikipedia, tagged article).
+Route C on indicators only, lead figure unverified (8): WorkTrans, Holidu, Hesi (input EKuaibao),
+ Clikalia, LEADRIVE, Fadada, COSMOPlat, Lendbuzz. (WorkTrans, Hesi, Fadada rest on the company's own customer statements: low confidence.)
+
+WATCH (48), lead figure unverified
+With a page (30): LeafLink, Green Energy Global, Canal Road Group, Plexium, Scipher Medicine, Noxtua, TISSIUM (EUR 60M round Jun 2026 on a page;
+ earlier rounds not read), Sunsea Parking, Matic Robots, Centivo, SiBionics, Loyal, MC Bank, MD Capital, NineDot Energy (USD 431M financing, type not
+ stated), One Kings Lane (brand of CSC Generation, already delivered), Evolve, Imperfect Foods (appears to be inside Misfits Market; not stated),
+ When I Work, ENVIRIA (BlackRock USD 200M 'capital commitment', equity not confirmed), Gene+, Madison Reed, Alphaeon, Knowde,
+ Aditya Birla Renewables (Grasim / Aditya Birla Group unit), Ambri (Chapter 11 in 2024), Hometap, Biossil, Podimo, Gubei Watertown.
+no page (18): PENG SHEN TECHNOLOGY (no website in the lead), Brise Pharma (host did not resolve), Terra CO2 Technologies (403), SPH Health Commerce
+ (empty page), Li Krypton Technology (503 x3), Zippy Shell (empty pages), Silan Semiconductor (503 x2), BeiBei (host did not resolve), Seek Pet Foods
+ (503 x2), Quantum Motion (empty pages), Superluminal Medicines (403), KMC Constructions (host did not resolve), LAXEY (503 x3), Nerviano Medical
+ Sciences (307 / empty), Xuele Zhongguo (503 x2), Battlecat Oil & Gas (503 x3), Bulage (unrelated page), HydroChile (domain for sale).
+ For these I had no search left and guessed alternative addresses (Wikipedia titles, parent sites) failed; a later run with searches should take them.
+
+LEFT OUT - DUPS (12)
+listed: OneSource (BSE/NSE since 24 Jan 2025), XP Investimentos (XP Inc., Nasdaq), Shiyue Daotian (Hong Kong 9676; see below)
+closed: Coda Automotive, SoloPower
+merged away / not a separate company: Optoro (Blue Yonder, Aug 2025), Hotstar (JioHotstar of JioStar, which is IN MASTER), Foxberry (MSCI),
+ Dividend Finance (Fifth Third Bank), Food Union Group (ice cream business to Froneri; see below)
+not a commercial prospect: Education Cannot Wait (UN fund)
+rights holder: Pickleball Inc. (PPA Tour and Major League Pickleball are its own sites)
+
+POINTS FOR THE REVIEWER
+- Shiyue Daotian: the listing rests on an HKEXnews listed-company document address (the PDF was not readable as text) and on search-result titles;
+  moomoo and etnet pages came back empty. Confirm before relying on it.
+- Food Union Group: put in DUPS because foodunion.com now redirects to Froneri's Latvian site and Froneri's own page announces the purchase of its
+  ice cream business (Oct 2025). Completion was not read on a page, and a search summary says the Latvian dairy stayed with its owners: if that dairy
+  business still trades as Food Union it could be looked at again.
+- Lendbuzz: IPO filed 12 Sep 2025, still 'Filed' on the Renaissance Capital profile (last item 13 Nov 2025). If it has priced, it is listed and comes off.
+  Its revenue figure is a half-year figure seen only in a search summary (marked estimated / search snippet).
+- Aircall: the USD 226M total is a search snippet (marked so); the valuation and the USD 120M round are on the company's blog. Aircall is in the scope
+  of the marketing and cloud communications list of 1 Dec 2026.
+- XP: Wikipedia names XP as an Aston Martin F1 partner (2022); not checked against the current roster.
+- Engine: Permira's page says the company had raised only USD 20M of outside capital before the USD 140M Series C, so the database total (USD 221M)
+  probably counts secondary sales. Qualifies on valuation.
+- Kaminario / Silk: the Jan 2025 USD 30M 'growth capital' from Trinity Capital was not added (type not stated; Trinity is a lender).
+- GT Medical: I did not add the USD 37M Series D item of Jan 2025 on top of the USD 53M final close of Jul 2025.
+- Country fields left empty where no page stated it (Aircall, Quantum Metric, VEIR, Noxtua, Knowde, Matic, Podimo, Alphaeon).
+
+ACCESS
+Refused (final, not retried by another tool): terraco2.com (403), superluminalrx.com (403), republic.com (403).
+ My error: after the 403 on terraco2.com's home page I sent one more WebFetch to terraco2.com/news; it was refused too and nothing was read.
+503 (service unavailable; retried with WebFetch only, then left): leekr.cn, silancd.com, seekpet.net, laxey.is, ab.xuelecn.com, battlecatoil.com, ambri.com.
+Hosts that did not resolve (reported, nothing changed): brisepharma.com, beibei.com, kmccl.com.
+No crunchbase.com page was fetched. No curl, no search-engine result pages. WebSearch: 6 of 6 used (OneSource, Shiyue Daotian, Aircall, Food Union,
+ Engine, Lendbuzz).
+Wikipedia answered normally; several guessed titles were 404 (Quantum Metric, Aircall, Loyal, Lendbuzz, Gubei Water Town, KMC Constructions,
+ Nerviano Medical Sciences, Shiyue Daotian, Quantum Motion, OneSource Specialty Pharma, Imperfect Foods).
+News page read ("signals_checked": "yes") for 14 of 20 MAIN records; "no" where only a home page opened.
