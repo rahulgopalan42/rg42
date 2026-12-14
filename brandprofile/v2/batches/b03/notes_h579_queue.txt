@@ -1,0 +1,66 @@
+NOTES h579_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h579.jsonl: 80 lines (all Crunchbase cross-check leads, USD 160M-164.5M), all worked through.
+MAIN 28, WATCH 46, DUPS 6 (28 + 46 + 6 = 80; every input name appears once; every line parses as JSON). Output files were empty at the start.
+check.py run on every name with and without its website, and on trading, former, Chinese and legal names (python3 -I: the venv path in the briefs no longer exists).
+check.py POSSIBLE answers decided as different companies: Frontier Power USA and Frontera Therapeutics vs Front; Marshmallow vs Marsh (F1 partner);
+ Vesta Healthcare vs Showroom (Vesta); Fortress Information Security vs Fortress Investment Group; Class vs Classiq / Classmethod; Equip vs Equip Super / Equipment Depot.
+check.py IN MASTER: "JOLT" (master, NEW EVs & New Mobility tab) -> Jolt Energy put in DUPS; see point 1 below.
+
+RESEARCHED: MAIN (28)
+ Route A (18): Purespring Therapeutics, Class Technologies, Annapurna Finance, Frontier Power USA, Ethic, Empathy, InduPro, Quobly, Marshmallow, Hebbia, AgentSync,
+   Manychat, LinkSquares, SmartAsset, Apartment List, Tennr, Material Security, Cornish Lithium.
+ Route B (3): CIRCTEC, DigiLens, FabFitFun.
+ Route C (7): DrFirst, Sidtek, Sparrows Offshore Group (Altrad), atVenu, Fortress Information Security, PeopleFund (PFC Technologies / Cple), Plate IQ (now Ottimate).
+
+RESEARCHED: WATCH, a page opened but no route shown (32)
+ ModRetro, Infinant Health, Lattice Microelectronics (= Zhejiang Jingneng Microelectronics, Geely Technology Group), Crosstown Fiber, Equip Health, Elephas,
+ Elu.AI (= INFIFORCE / 原力无限), Seeq, Real Pet Food Company, Endogenex, Fortell, Gowid, Applied Data Finance, CHARM Therapeutics, ZincFive, Exclaimer, Inagora,
+ MaryRuth Organics, Data Ownership Protocol, Meiwei Buyongdeng, Data Grand, NSL Renewable Power, e2Companies, DUOS, GlobalWide Media, Livescribe, Forge Medical,
+ Deskera, Frontera Therapeutics, Nous Research, Ratio Therapeutics, NewStore.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (14; field "no_page": "yes"; fit not rated)
+ Hanyu Medical (403: refused), Xiaohuanggou (503 twice), EASYPNP (safety check rate-limited, then 503), Wayspring (empty page), FineEx (503 twice),
+ Hebei Daan Pharmaceutical (host did not resolve), Aperto Networks (empty page), Cathedral (lead has no website), Crown Media Holdings (redirects to
+ corporate.hallmarkmedia.com, which returned a title only), Finio Technology (expired-domain parking page), Furie Operating Alaska (503 twice),
+ Haoqipei (host did not resolve), VelaVigo (503 twice), Vesta Healthcare (503 twice).
+
+LEFT OUT: DUPS (6)
+ On the master (1): Jolt Energy (as "JOLT"; see point 1).
+ Listed (2): HAGL Agrico (HOSE: HNG, site header), Mercari (code 4385, own IR page).
+ Merged away / not a separate company (2): Interactions (site redirects to soundhound.com), Conformal Medical (site: "now a part of W. L. Gore & Associates").
+ Rights holder (1): Ipswich Town Football Club.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (not requested again by any tool): annapurnafinance.in (403), hanyumedical.com (403), manychat.com (403), newstore.com (429),
+ fiercehealthcare.com (403), mobihealthnews.com (403).
+ WebFetch's safety check was rate-limited once for cple.co.kr, cornishlithium.com, zincfive.com, exclaimer.com and easypnp.com; one later attempt each (four worked;
+ easypnp.com then answered 503; the cornishlithium.com home page was too large to read and its About page was read instead). No curl was used at all.
+ Hosts that answered 503 on both attempts: xhg.com, fineex.com, furiealaska.com, velavigo.com, vestahealthcare.com. Hosts that did not resolve: www.hbdaan.com,
+ www.haoqipei.com (reported only; nothing was changed). 404s on guessed addresses (about / news pages) are not refusals.
+WebSearch: 6 of 6 used (Jolt Energy / InfraRed; Tennr Series C; Annapurna Finance equity; Material Security Series C; Equip Health funding; Cornish Lithium funding).
+ Figures seen only in a search summary were NOT entered as figures (Tennr USD 605M valuation and USD 162M total, Equip USD 156M total, Material Security USD 162-166M
+ total, Annapurna's 2026 loan): they are named in exception_note / outstanding as unread. crunchbase.com was not fetched.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Jolt Energy: check.py answers IN MASTER for the bare name "JOLT" (master tab NEW EVs & New Mobility), NEW for "Jolt Energy". The company brands itself JOLT,
+    so it is in DUPS; the master row has no website and could be the Australian charger company JOLT. If the reviewer decides it is a different company, the facts
+    are in the DUPS line (100+ sites, 12 metro regions; EUR 150M from InfraRed, May 2023, type of capital not stated: Route C at best, not Route A funding).
+ 2. Page-stated totals: Annapurna Finance (USD 100M equity round, company release via ThePrint), Quobly (Series A EUR 140M, own news headline; equity share not
+    stated), Frontier Power USA (USD 100M anchor equity from Cerberus, own site), Material Security (USD 100M Series C and USD 1.1bn valuation, own blog, 2022),
+    Marshmallow (USD 2bn valuation, own About page, 2025), Ethic (AUM USD 10bn+, own page, July 2026), Ratio (more than USD 40M: WATCH).
+ 3. Rounds added by me (each listed in value_orig; no total added on top): Purespring 163.5 (own news), Class 135 (own About), Empathy 162 (own About), InduPro 162
+    (own news), Cornish Lithium 115.2 (two National Wealth Fund pages; the 2025 GBP 35m was conditional and "up to"), Tennr 138 (SiliconANGLE), and from TechCrunch
+    HEADLINES on tag pages, articles not opened (kind "estimated"): Hebbia 160, AgentSync 129.4, Manychat 158, LinkSquares 100, Apartment List 101, DigiLens 97,
+    FabFitFun 83.5. SmartAsset: valuation "over $1 billion" and USD 110M Series D read in the TechCrunch article of June 2021.
+ 4. Threshold cases to look at: LinkSquares (exactly USD 100M, one headline), Frontier Power USA (exactly USD 100M, "anchor equity"), Apartment List (USD 101M,
+    2013-2018 headlines), Cornish Lithium (above USD 100M only if the 2025 round was drawn in full).
+ 5. Old figures (older than three financial years, flagged in exception_note): SmartAsset (2021), Material Security (2022), FabFitFun (2018-2019), DigiLens (2017-2019),
+    Apartment List (2013-2018), Annapurna AUM (2022), NewStore (2017).
+ 6. ZincFive (WATCH): a SPAC merger with Spark I Acquisition Corporation is pending (registration effective 9 Dec 2026): it will be a listed company when it closes.
+ 7. Tennr: SiliconANGLE prints the valuation as "$605 billion" (a misprint); no valuation entered.
+ 8. Route C records rest on the companies' own pages (self-reported counts): DrFirst, atVenu, Ottimate and PeopleFund are the weakest; Fortress has a dated
+    USD 919M federal contract; Sparrows has 2,000+ staff and 30+ locations and names Altrad as owner (Altrad's private status entered, not read).
+ 9. Names differ from the lead: Plate IQ is now Ottimate; PeopleFund is PFC Technologies (brand Cple); Elu.AI's site is INFIFORCE (原力无限); Lattice Microelectronics
+    is 浙江晶能微电子 (Geely Technology Group platform); Crown Media Holdings redirects to Hallmark Media.
+ 10. Not confirmed, flagged for a compliance look: Data Ownership Protocol (token project, no legal entity named). No Russian link or sanctions note was seen on any page read.
+ 11. News page (brief_b03 point 10): signals_checked "yes" on 18 of 28 MAIN records; "no" where only a home or About page with no dated items could be read
+    (Hebbia, Manychat, LinkSquares, Tennr, Material Security, FabFitFun, DrFirst, atVenu, PeopleFund).

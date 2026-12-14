@@ -1,0 +1,64 @@
+NOTES h578_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h578.jsonl: 80 lines (all Crunchbase cross-check leads, USD 164M-171M of
+"total funding"), all worked through. No output file had lines before this run.
+MAIN 28, WATCH 48, DUPS 4 (28 + 48 + 4 = 80; every input name appears once; every line parses as JSON).
+check.py run on every name with and without its website, and on trading, former, Chinese and parent names (python3 -I: the venv path in the briefs no longer exists).
+check.py POSSIBLE answers decided as different companies: Novo vs Novomatic / Novotech / Novo Banco / Novo Cinemas; ClearSky Global vs Clear; Heal vs Health... names;
+ Bridge to Life vs Bridge (stablecoin); Starshine Semiconductor vs The Stars Group; Video++ vs Video Research / Videoton / Vidéotron; Kasa vs Kasapreko; Posit vs Positec.
+ 'PMG' answers ALREADY DELIVERED (b03): that is a US performance-marketing agency, not Property Markets Group.
+
+RESEARCHED: MAIN (28)
+ Route A (17): Vaderis Therapeutics, Novo, AngelList, AffaMed Therapeutics, Teleport, Karat, Jetti Resources, Aureka Biotechnologies, Salience Labs, Quanta Therapeutics,
+   AssetWatch, Bionyra, Adverity, Aro Biotherapeutics, Georgiamune, CMBlu Energy, Steno.
+ Route B (1): Remember & Company (EQT deal at about USD 400M, with stated growth).
+ Route C (10): Leah (ex ContractPodAi), Panzura, Doktor.se, Udacity (Accenture), Everphone, OneSource Virtual, Xiaoe Tech, Greater Bay Technology (input: Juwan Technology),
+   Bridge to Life, Facet.
+
+RESEARCHED: WATCH, a page opened but no route shown (33)
+ GA Drilling, Govini (site now air.ai), NationsBenefits, R-Zero, Redefine Meat, Starfish Space, Vytalize Health, XOCEAN, Chaodian Culture, Transfix, Terrestrial Bio (ex Vaxess),
+ Alloy Therapeutics, Arrcus, ClearSky Global, Starshine Semiconductor, Brut, Quip, LuxWall, Greyhorse Clearinghouse, SellersFi, Posit (input: RStudio), Kasa Living, Eclairion,
+ Huixi Technology (input: Huixi Intelligent), Zuiyou, AZ NGA, SRTX (Sheertex), PayEgis, Property Markets Group, Vitara Biomedical, DataCore Software, GeneCast Biotechnology, CareZone.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (15; field "no_page": "yes"; fit not rated)
+ Equator Technologies, Xingmai Innovation, Serata Moyun (no website in the lead); Overair (503 three times); IARC, Caussade Semences Group, Genvid Technologies, Video++,
+ R2Net, YOHO (503 twice each); Hydrogen Energy (www.spiche.com.cn did not resolve); Asera (www.asera.com did not resolve); PhotonEx (its domain redirects to the SPIE
+ Photonex conference); OptiScan Biomedical (its domain redirects to an unrelated dowdsgroup.com); Heal (heal.com redirects to centerwell.com, which names neither Heal nor an owner).
+
+LEFT OUT: DUPS (4)
+ Listed (2): Laekna Therapeutics (2105.HK on its own site), Getui (brand of Merit Interactive, stock code 300766 on its own About page).
+ Not a separate company (1): Aisera ("now part of Automation Anywhere"; Automation Anywhere is IN MASTER).
+ Russian (1): Avito: decided on the lead's address avito.ru alone, because this session refused www.avito.ru and no page was opened. Please confirm.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (not requested again by any tool): www.nationsbenefits.com (403), www.businesswire.com (403), www.mobihealthnews.com (403), www.fiercehealthcare.com (403),
+ beckersasc.com (403), www.avito.ru (refused by this session's fetch tool). axios.com/pro (pay wall) was not requested. srtxlabs.com answered 410 Gone (the brand store
+ sheertex.com was read instead: a different site of the same company after a 'gone', not after a refusal). No curl was used at all. crunchbase.com was not fetched.
+ Hosts that did not resolve in this session: www.spiche.com.cn, www.asera.com (reported only; nothing was changed).
+ Addresses that answered 404: several guessed About / press addresses (novo.co/about, panzura.com/about, redefinemeat.com/about-us, adverity.com/about-us, arobiotx.com/news,
+ steno.com/press, cmblu.com/en/news, onesourcevirtual.com/company/about-us, xocean.com/about, getquip.com/pages/about, techcrunch.com/tag/govini).
+WebSearch: 6 of 6 used (NationsBenefits; Vytalize Health; Overair status; Everphone; Remember & Company; Bridge to Life).
+ Figures seen only in a search summary were NOT entered as figures: NationsBenefits' "more than USD 170M of growth capital" (Aug 2021 headline), Vytalize's USD 100M Series C and
+ USD 53M Series B, Everphone's 2024 Series D and 2026 mezzanine, Bridge to Life's refinancing of a Perceptive credit facility. They are named in exception_note as unread.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Page-stated single rounds or totals on the company's own pages (kind "reported"): Vaderis (USD 152M Series B, Aug 2026), AffaMed ("over $170m Series B", Mar 2021, a press
+    headline on its own news page), Jetti (USD 100M "financing round", Oct 2022: type not stated, exactly at the threshold), Aureka (USD 100M Series B, Aug 2026: exactly at the
+    threshold), Salience Labs (USD 125M Series B, Oct 2026), Bionyra (USD 165M Series A, 2026), CMBlu (valuation "EUR 1B+", Apr 2026, entered as USD 1,100M).
+ 2. Rounds added by me under rule 3 (no stated total; each round listed in value_orig): Quanta (60 + 50 = 110), AssetWatch (38 + 1.9 + 40 + 75 = 154.9), Adverity (30 + 120 = 150),
+    Aro (13 + 88 + 41.5 = 142.5), Georgiamune (75 + 95 = 170; the Series B includes converted notes), all from the companies' own news pages; Novo (41 + 90 = 131), Karat
+    (28 + 110 = 138, plus USD 1.1bn valuation), Teleport (110, one round), AngelList (USD 4bn valuation) from TechCrunch headlines on tag pages (articles not opened: kind "estimated").
+ 3. Steno is the weakest Route A: USD 38.5M stated total + USD 46M "additional capital" + USD 49M Series C = USD 133.5M, but the page does not say the USD 46M is equity and
+    gives no dates. If it is not equity the total is USD 87.5M. Marked conf low and "UNVERIFIED AS EQUITY" in exception_note.
+ 4. Bridge to Life: the USD 110M of Aug 2026 is "Series C and debt financing" with no split on any page read, so usd_m is empty and it sits in Route C on indicators only.
+    Everphone: equity read on a page is USD 65M (plus USD 135M debt, Dec 2021); Route C on 600+ customers and 100,000 devices (2021 figures).
+ 5. Route C records resting on thin indicators (conf low): Panzura (customer logos + CRN / Frost & Sullivan rankings), OneSource Virtual (1,600 Workday customers + Workday award),
+    Xiaoe Tech (one million merchants + "hundreds of millions" of end users: partly one fact), Greater Bay Technology (Hurun unicorn listing with no number + GAC incubation),
+    Facet (PGA Tour partnership + 24,000 members). Downgrade to WATCH if the build wants harder evidence.
+ 6. Udacity is "now part of Accenture" (listed) but keeps its own brand and site: kept as a subsidiary; the same-brand-subsidiary question is the user's.
+ 7. Near misses in WATCH: Terrestrial Bio (USD 71M read; earlier Vaxess rounds not on the page), Arrcus (USD 80M read, no supporting strength stated), Alloy Therapeutics
+    (WEF Unicorns Community, no valuation stated), NationsBenefits and Vytalize Health (figures exist on pages that refused).
+ 8. Renames found: ContractPodAi -> Leah (Jan 2026); Vaxess -> Terrestrial Bio (Mar 2026); RStudio -> Posit (2022); Govini's domain -> air.ai (rename not stated);
+    rhino.auto -> huixi.tech. Transfix sold its brokerage to NFI (June 2024).
+ 9. Caution: Greyhorse Clearinghouse (site gives no verifiable facts); CareZone and AffaMed (sites not updated since 2020 and early 2024); Avito (see DUPS).
+ 10. No sports league, club, federation or event organiser was among the 80. Sponsorship found: Facet (PGA Tour; player Ben Griffin). Brut is official partner of the Cannes
+    Film Festival (not sport).
+Scratch: v2/batches/b03/scratch_h578/ (gen.py, data.py, args.txt: the generator for the three output files; no web pages saved).

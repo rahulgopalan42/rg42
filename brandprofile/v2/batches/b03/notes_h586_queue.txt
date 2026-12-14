@@ -1,0 +1,55 @@
+NOTES h586_queue (researched 14 Dec 2026). Input 80 names: MAIN 36, WATCH 32, DUPS 12. All 80 accounted for.
+
+RESEARCHED - MAIN (36)
+Route A (15): Daimler India Commercial Vehicles (revenue INR 10,431 crore 2025, Wikipedia), Swarovski Optik (EUR 158.7M, 2019: old),
+ China COSCO Shipping Corporation (USD 44.7bn, 2020: old), Charlotte Tilbury (GBP 1.3bn majority-stake deal 2020; F1 ACADEMY PARTNER:
+ the user's open question), Cambridge Investment Research (USD 280bn assets under advisement), Groupe Léon Grosse (EUR 907M 2024),
+ JR Shikoku (JPY 31.4bn, 2007: very old, weak), Krëfel (EUR 405M, FY2017-18: old), Sweet (company-stated total funding USD 125M),
+ Mlinar (EUR 163M+ 2023), Conscia (EUR 764M, year not given), Bridgin Power (about USD 400M committed by Actis), Tata Asset Management
+ (AUM INR 1.77 lakh crore, July 2024), Saham Bank (net banking income MAD 6.2bn 2025), CAR Inc (HKD 8.5bn take-private 2021).
+Route B (3): Immutrin (USD 87M Series A), Maxion Therapeutics (USD 16M + 72M = 88M, added by me), Bretton AI (stated total 20M after
+ Series A + 75M Series B = 95M). Support in each case is investor backing / customers named on the company page: thin; all three low fit.
+Route C (18): Africa Finance Corporation, Cyfuture, Woodland Group, Colorobbia, Habitat Inmobiliaria, CETIN (parent PPF is on the
+ master: kept and marked), Bluestar Alliance, USU, H5 Data Centers, Tattarang, Cat España Fletamentos y Transportes (THE PROSPECT IS
+ ITS PARENT GROUPE CAT: rename at build), Health Management International, Bralima (sold by Heineken to ELNA Holdings Apr 2026),
+ Hasslacher Norica Timber, Nouria Energy, Burn Manufacturing, Dorra Group (site is Egyptian; lead said Jordan), Xibei (in distress:
+ 150 of 350 stores closed since Sept 2025).
+
+WATCH (32), no route shown: 1Energy, Bruynzeel Storage Systems, Boysen Paints, Bonanza Satrangi, Lotte Kolson, Ledmax Electronics,
+ Baştaş Hazır Beton, Thang Loi Group, Synoptik, Voyage Hotels, Polla Chilena de Beneficencia, JOMOO, Aerial Partners, 91 Squarefeet,
+ Archiva Group, Batteries Plus Bulbs, PSG Group, J. Knittel Söhne, plus the 'no page' names below.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Aijie Core (no site, not identified), KV Materials (no site),
+ Jafora (site 403), BALDO (site 403), MANISOL (503), Dubai Airport Freezone (empty page twice), Planet Home Lending (loading error
+ on both sites), D.A. Davidson (site refused per the lead; search summary only: revenues USD 719M 2024, employee-owned),
+ Metro Pacific Hospital Holdings (503 twice; search summaries only: 27-29 hospitals, KKR+GIC about 80%, USD 3.2bn sale valuation),
+ Inventchip (429), Breadcrumb (empty page, site guessed), Homelend (503), FITZ (403), Essel Mining & Industries (403).
+ D.A. Davidson and Metro Pacific would very probably qualify once a page is read: worth a verification pass.
+
+LEFT OUT - DUPS (12): listed: American Ocean Minerals (Nasdaq AOMC), Adtraction (IPO 2021), Moov Africa Burkina / ONATEL (own share
+ price page). Master or delivered: Publix, ASR Group, LR Health and Beauty Systems, Bit (formerly Matrixport), D. E. Shaw India
+ (entity of D. E. Shaw), 3esi (Enersight is a Quorum Software product). F1 partner: Motorola Mobility (Lenovo). Same-brand
+ subsidiaries of listed parents: JFE Shoji (read on its profile page), Vinci Energies (NOT read on a page: site 403; caller may
+ prefer WATCH). No rights holder, public body or charity among the inputs except possibly Dubai Airport Freezone (not confirmed).
+
+SITES THAT REFUSED (final; not retried by another tool): jafora.co.il 403, leongrosse.fr 403, vinci-energies.com 403,
+ batteriesplus.com 403, fitz.com.au 403, esselmining.com 403, tatamutualfund.com 403, baldo.com.br 403, medias24.com 403,
+ businesswire.com 403, mb.com.ph 403, bworldonline.com 403, inventchip.com.cn 429. dadavidson.com was not requested (lead: 403).
+ Server errors, not refusals: krefel.be 500 (twice), mphealth.com.ph / mphhi.com.ph 503, manisol.com.co 503, homelend.com.br 503.
+ crunchbase.com was not fetched. Wikipedia answered normally.
+
+WEB SEARCH: 6 of 6 used (CAR Inc, Xibei, Saham Bank, Metro Pacific Health, D.A. Davidson, Sweet Security). A figure seen only in a
+ search summary is marked kind 'estimated', source 'search snippet of <url>' (Xibei 2023 revenue; D.A. Davidson revenue).
+
+CRUNCHBASE LEADS (discovery_source 'Crunchbase cross-check'): 1Energy (94M not found on a page), Aijie Core (no page), American
+ Ocean Minerals (listed), Africa Finance Corporation (the 98M row is not what it is; qualified on indicators). Crunchbase totals
+ on 'Multiple sources' leads: Sweet 120M (company says 125M), Bretton 95.3M (confirmed as 20+75), Immutrin 87.1M (confirmed),
+ Maxion 91M (88M found in rounds), Mlinar 93.7M (not confirmed; qualifies on revenue), Metro Pacific 685M (not confirmed),
+ Bit 138M (duplicate).
+
+THINGS FROM GENERAL KNOWLEDGE, NOT A PAGE (flagged in each record's 'outstanding'): Puig being listed (Charlotte Tilbury),
+ hq city of Tata Asset Management and CAR Inc, Israel as Sweet's country. HKD and MAD are not in the fixed-rate table: CAR Inc
+ converted at about 0.128, Saham Bank uses the article's own USD figure; CDF (Bralima) not converted.
+NEWS PAGE READ (signals_checked yes) for 19 of 36 MAIN records; the others had no news page that opened.
+LEAD ERRORS: China COSCO Shipping given as Germany (it is Shanghai); Maxion given as Software (biotech); Dorra Group given as Jordan.
+Scratch: scratch_h586/ (lib.py, b1.py, b2.py, b3.py, check.txt). No web page saved. git not run.
