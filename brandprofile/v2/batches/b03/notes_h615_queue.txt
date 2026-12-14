@@ -1,0 +1,39 @@
+NOTES h615_queue (14 Dec 2026). Input: 80 lines of in_h615.jsonl, all worked through (5 MAIN, 54 WATCH, 21 DUPS). check.py run on every name with and without website, and on trading, former and parent names (AMMEGA, Sono International, Croom Medical, WiseCX, HeliumDoc, Desmet, WSH, GHX, Advans, Hierros Añón, SARIA, APM Terminals, the Chinese names of the two Qingdao companies ...). The scratchpad venv is gone; check.py ran with the system python3 -I.
+
+RESEARCHED
+MAIN (5): Ascension (A revenue, US$28.3bn 2023, Wikipedia infobox; non-profit Catholic health system: the reviewer decides if it counts as a commercial prospect), Samruk-Kazyna (A: sole shareholder the Government of Kazakhstan; total assets US$81bn per Wikipedia, undated; 2025 statements on KASE), Desmet (formerly Desmet Ballestra; A revenue, EUR 400M on its own page, year not stated), CABB Group (A revenue, EUR 494M FY2025 on its own page; the input line was its Finnish unit CABB Finland Oy), GHX / Global Healthcare Exchange (C: US$223B annual transaction volume, 4,100+ hospitals and 600+ global suppliers; Veritas Capital majority deal of Jan 2026).
+WATCH (54): 41 with a page read but no route shown; 3 read off a ranking page or article only (the two Qingdao companies, Unicompra); 10 "no page" (below).
+
+NO PAGE (WATCH line written, lead figure marked unverified)
+eClear International (the investor's link ecligner.com is a parked domain); Depolabo (depolabo.fr did not resolve; Sagard list did not load); S2e - Services Epargne Entreprise (s2e-net.com did not resolve); Assam Company (assamco.com 503 twice; no Wikipedia article); Acquire Market Research (host did not resolve); Ommax (about page 404); Clearview (ambiguous name, lender-schedule lead only); Sagehall (empty page); Sinochem Energy (own site 403, Reuters copy 403); Covecar (503 twice). WSH and HeliumDoc/Meddy have only their investor's page (own sites refused).
+
+LEFT OUT (DUPS, 21)
+listed: Virtu Financial (Nasdaq VIRT), Vi / Vodafone Idea (two input lines; BSE, NSE), Range Resources (NYSE RRC), Virtus Investment Partners (NYSE VRTS).
+already delivered or in master: Aegea Saneamento (b02), Sono Trinity Group (= Sono International, b01), Ammeraal Beltech (AMMEGA in master), TCBUEN (site redirects to APM Terminals Buenaventura; APM Terminals delivered b02).
+not a separate company: Pimm's (Diageo brand), Ascension Via Christi, Komatsu Europe International (Komatsu is an F1 partner), Pixar (Walt Disney Studios), AstraZeneca Canada, Adecco Permanent Recruitment, KONE Belgium.
+merged away: Endostream (Kaneka, 2025).
+rights holder: Y11 Sport & Media (owns three professional rugby clubs, academies, events).
+not a commercial prospect: VBI and AssoSoftware (trade associations), Sri Lanka Railways (government department).
+Not confirmed on a page this session and said so in the DUPS line: Ascension Via Christi, Komatsu Europe International, AstraZeneca Canada, Adecco Permanent Recruitment, KONE Belgium (decided on the name and check.py), the Sono Trinity rename, TCBUEN's shareholders.
+No lead in this file came only from a held source.
+
+SITES THAT REFUSED (final for this run; not retried by any tool)
+wshlimited.com 401; heliumdoc.com 403; astrazeneca.ca 403; sinochemenergy.com 403; open.endole.co.uk 403; business-standard.com 403; avcj.com 429.
+Other failures (not refusals): 404 on guessed addresses (blissclub about, cleanova about-us, cabb Kokkola page, artofsport about, ammega about-us, ecubelabs about-us, ommax about-us, komatsu.eu, daka.dk/en, Wikipedia WSH / BaxterStorey / GHX / Sinochem Energy / Sono International, ri.aegea ownership page); 500 on kone.be; 503 on assamco.com and covecar.es (twice each); hosts that did not resolve: www.s2e-net.com, www.acquiremarketresearch.com, www.depolabo.fr (reported only; nothing changed and nothing asked for); parked domains: ecligner.com, noonenergy.com (the redirect to a domain seller was not followed).
+crunchbase.com: not fetched. restaurantbusinessonline.com and trendstop.levif.be: not opened (pay wall / refused for earlier researchers).
+
+WEBSEARCH: 6 of 6 used (Aegea, WSH, AMMEGA, GHX, Samruk-Kazyna, Sinochem Energy). Figures seen only in a search summary and NOT entered as figures: GHX revenue USD 500M (aggregator); AMMEGA revenue EUR 954M (aggregator); Aegea 2025 pro forma net revenue BRL 18.3bn; Sinochem Energy 2017 revenue RMB 392bn and about 800 stations; Samruk-Kazyna read as KZT 18.77 trillion revenue (the KASE page itself was then read: it says "thous. tenge", see below).
+
+POINTS FOR THE BUILD / REVIEWER
+- Samruk-Kazyna: the KASE notice gives 2025 revenue 18,771,506, assets 44,242,913, net profit 3,213,711 "in thous. tenge"; a search summary of the same statements reads them as trillions (i.e. millions of tenge). No USD entered (unit unclear, no KZT rate in the brief). The counted figure is Wikipedia's undated "$81 billion" total assets, kind "estimated", entered as aum: a verification pass should read the audited statements (sk.kz/ar2025). It is on the user's older sheet (allowed).
+- Ascension: non-profit; revenue from Wikipedia (2023). Kept in MAIN because it has a national brand and for-profit arms; move to "not a commercial prospect" if charities are out.
+- Desmet: revenue is on the company's own page with no year; the owner since 2016 (Kartesia and Bayside) is from the former investor's page; today's owner not confirmed.
+- CABB Group: owner and headquarters not on the page read; "CABB" is on the user's older sheet (allowed). The Finnish unit is an alias, not a separate line.
+- GHX: Route C on two indicators from the company and its new owner; no revenue on a page.
+- WSH (Westbury Street Holdings; CD&R portfolio since 2019) and Sinochem Energy are very likely far above the thresholds but no page with a figure opened: both deserve a verification pass. For Sinochem Energy the listing status must be settled first.
+- Daka Denmark (lead figure about USD 103M) is inferred to belong to SARIA, which is already delivered; BGREEN (about USD 79M, small loss in 2024) and Compagnia Ferroviaria Italiana (EUR 64M, 2020) fall short of Route B.
+- PrimoHoagies' USD 90M is franchise system sales, not company revenue.
+- Leads not on any list (check.py NEW), found while researching: Hierros Añón (parent of Cortichapa; "largest family steel distributor in Europe", 6 factories, 8 service centres, 55 distribution centres in five countries); Advans (parent of La Fayette MFB); JDK Management (owner of Quaker Steak & Lube); WiseCX (Córdoba, Argentina; keepcon.com redirects there).
+- Acquire.io: check.py answers ALREADY DELIVERED for "Acquire" because of a different company (a game publisher in batch 2); the record is named "Acquire" with alias Acquire.io and may need a manual look in the duplicate review.
+- News page read (signals_checked yes): Ascension, Desmet, Cleanova, AD Mortgage. Not read for Samruk-Kazyna, CABB Group, GHX (the Veritas release was read instead).
+- Scratch: scratch_h615/ holds only the small scripts that wrote the lines (w.py, main.py, watch.py, watch2.py); no web pages saved.
