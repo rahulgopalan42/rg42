@@ -1,0 +1,68 @@
+NOTES h583_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h583.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active, totals USD 129M to 150M); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 28 (A 19, B 2, C 7), WATCH 45 (36 with a page, 9 no page), DUPS 7 (28 + 45 + 7 = 80; every input name appears once; every line parses as JSON).
+check.py (python3; the venv is gone) on every name with and without its website, and on trading, former, legal and parent names.
+ All NEW except: Ryefield Energy = FoxESS / 麦田能源, ALREADY DELIVERED in b03 (DUPS). POSSIBLE answers decided as different companies: Point / Point72 etc., Rive / River Island etc.,
+ Provepharm / Prove, Amber Electric / Amber Group, Universal Diagnostics / Univers, Toob / Toobit, Beren / Berenberg, Tiger Aesthetics / Tiger Corporation, Slate / Slate Auto.
+WebSearch: 6 of 6 used (Hysata, Laurel, Heart Aerospace, Colendi, Wine.com, Reveleer). Hysata, Laurel, Heart Aerospace, Colendi and Reveleer were followed by opening a page; for Wine.com no page could be
+ opened (its own site is refused), so its revenue is recorded as 'search snippet of ...', kind estimated, and it stays on WATCH. Laurel's USD 510M valuation and Reveleer's 2021 round were seen only in
+ search summaries and are not counted.
+
+RESEARCHED: MAIN (28)
+ Route A (19): Zarminali Pediatrics (lead 'Zarminali Health'), iPronics, Point, MinervaX, EnCharge AI, Heart Aerospace, Lumafield, Float, Xiu.com, Hysata, Slate Asset Management (AUM), Dwelly, Pryon,
+   Aspect Biosystems, LendingPoint, airSlate (valuation), Firestorm Labs, Anocca, Lampenwelt / LUQOM Group (revenue).
+ Route B (2): Colendi (USD 700M valuation + 17M users, Citi Ventures, bank plan), Laurel (USD 100M Series C incl. a secondary sale; usd_m left empty).
+ Route C (7): Schweiger Dermatology Group, GoBolt, toob, Photobox (Storio group), Duetti, Athora, Eastcastle Infrastructure.
+ Funding basis, as rule 3 asks:
+   stated total on a page: Zarminali (USD 150M 'funding to date', own release), Heart Aerospace (USD 145M, own release Feb 2024), Pryon (USD 137M, TechCrunch 2023), Firestorm Labs (USD 153M, TechCrunch Apr 2026);
+   stated total plus a later round, added by me: Anocca (SEK 1.3bn venture capital to May 2023 + SEK 440M Aug 2025);
+   rounds added by me: Point (about 54 + 115), EnCharge AI (21.7 + 22.6 + 100), Lumafield (35 + 75), Float (CAD 70M + CAD 85M), MinervaX (EUR 47.4M + EUR 54M; the EUR 72M of 2022 NOT added: EIB took part),
+     Xiu.com (20 + 100, Wikipedia, 2011);
+   one round only: iPronics (USD 125M), Hysata (USD 111.3M), Dwelly (USD 170M, stated as equity), Aspect Biosystems (USD 115M), LendingPoint (USD 125M preferred equity, Wikipedia).
+   sumrounds must not add these sums again.
+ Press- or Wikipedia-only figures are kind 'estimated' (Point, Pryon, Firestorm, airSlate, Xiu.com, LendingPoint, Laurel, Float); company, investor, release and state-agency pages 'reported'.
+ News page read (signals_checked yes) for 20 of 28 MAIN; not read: Xiu.com, Photobox, Duetti, Colendi, LendingPoint, airSlate, Firestorm Labs, Eastcastle.
+
+FLAGS FOR THE REVIEWER (read before a build)
+ 1. Xiu.com: WEAK. Only Wikipedia (rounds of 2011); www.xiu.com did not resolve, so whether it still trades is not confirmed. Take it off if it cannot be confirmed.
+ 2. MinervaX: above the line only if the 2023 EUR 54M 'upsized financing' is all equity. Its own total ('almost EUR 200M') mixes equity, grants and loans.
+ 3. Laurel: Route B with usd_m empty (the USD 100M includes a secondary sale; primary share not on a page). A reviewer may prefer WATCH until the primary amount or the valuation is read on a page.
+ 4. Zarminali: the USD 150M is 'funding to date'; K2 HealthVentures took part, so some may be debt. iPronics and Firestorm: 'raises'/'funding', equity not stated.
+ 5. Float: the sum assumes the Series B was CAD 70M (TechCrunch link says US$48.5M); its home-page 'over $300M raised' includes debt and is not counted.
+ 6. Old figures (more than three financial years): Xiu.com (2011), LendingPoint (Jan 2021), Lampenwelt revenue (2020), airSlate valuation (June 2022), Point (May 2022), Pryon (Sept 2023).
+ 7. airSlate: the USD 185.3M 'total financing' is partly debt (not counted). In 2022 about 80% of staff were in Kyiv (Ukraine): a note, not an exclusion.
+ 8. Photobox: the Route C indicators (11M customers, 13 countries) belong to Storio group, of which Photobox is one brand; the prospect may be better listed as Storio group (check.py NEW). Owners of Storio not on a page.
+ 9. Lampenwelt: recorded as 'Lampenwelt (LUQOM Group)'; the EUR 180M+ (2020) is the group's revenue; investors 3i and Project A.
+ 10. Athora: Route C only because no asset or capital figure was on the pages opened; its interim results (17 Sep 2026) would give one. Shareholders not read on a page. German business being sold.
+ 11. Eastcastle: its page carried unrelated casino advertisements (site possibly compromised). Operates in the DRC and Nigeria: compliance not checked.
+ 12. Slate Asset Management: Slate also sponsors listed vehicles (not checked); the manager itself is recorded.
+ 13. Keap (WATCH): 'A Thryv, Inc. Brand'; may be judged not a separate company. Thryv's listing was not read on a page.
+ 14. Near misses on WATCH that one page could move to MAIN: Credit Key (USD 33M Series A + USD 90M 'growth capital' of unstated type), Beren Therapeutics (USD 300M financing of unstated type, June 2026),
+     Wine.com (revenue USD 355M FY2021 in a search summary only), Reveleer (USD 65M 2024 led by a lender + USD 65M 2021 unread), Exoticca (EUR 60M Series D; total not stated), Universal DX (USD 70M Series B),
+     Knave (EUR 1bn 'strategic partnership' of unstated type).
+ 15. PharmaCann (WATCH): cannabis; a category question for the user. Salary Finance (WATCH): its site is offline after a security incident.
+ 16. DUPS leads for a later run: Tiger Aesthetics Medical (bought Suneva; check.py POSSIBLE only against Tiger Corporation, a different company).
+ 17. FoxESS / 麦田能源 (already delivered): new facts in its DUPS line (IPO application started 2025; pre-IPO valuation over RMB 10bn reported 2023; title sponsor of the 2026 World Tennis Masters MT1000 Wenzhou).
+
+RESEARCHED: WATCH, a page opened but no route shown (36)
+ Waste Eliminator, WuXi Diagnostics (one line of text), InfoBionic.Ai, Conventus Flower Orthopedics, Quartermaster AI, ColorChip, Keap, Eleanor Health, JWX (JW Player + Connatix), Provepharm, Infradebt,
+ Cambridge Epigenetix (now biomodal), Amber Electric, Universal DX, Domyn, Credit Key, True Fit, Knave, Reveleer, Exoticca, Salary Finance (incident notice only), Parachute, Nexxiot, Beren Therapeutics, Wildanet,
+ Calicéo, UrbanVolt, Virtual Incision, Phoenix Tailings, PolySign (site dated 2021), re:cap, Leia, Guzman Energy, Rain City Capital, PharmaCann, Promaxo.
+
+NO PAGE (9, on WATCH with the lead's figure marked unverified)
+ Rive (rivehomes.com HTTP 503 twice), Elveo Mobile (elveo.com 403), Singulex (DNS failure twice; no Wikipedia article), Citibox (empty content), GlassHouse Technologies (host not found; no Wikipedia article),
+ Neogrowth (neogrowth.in 403), Birch Creek Development (empty content), Mercury Financial (page shows only 'MercuryCorp'), Wine.com (own site 403; Wikipedia read).
+
+LEFT OUT: DUPS (7)
+ closed: Renovate America (Chapter 11, Dec 2020), BluSmart Mobility (shut down April 2025, Wikipedia);
+ listed: BiomX (SEC registrant, now Tessera Defense & Homeland Security Inc.), Panacea Biotec (CIN begins with L; Investor Zone), Hyphen Group (now MoneyHero Group, NASDAQ: MNY);
+ merged away: Suneva Medical (now part of Tiger Aesthetics Medical);
+ already delivered: Ryefield Energy (= FoxESS / 麦田能源, b03).
+
+ACCESS
+ Refused and left, not retried by any tool: biomx.com (403), elveo.com (403), neogrowth.in (403), wine.com (403).
+ Not refusals but no content: rivehomes.com (503 twice), blu-smart.com (404), techcrunch.com tag pages for hysata, laurel, phoenix-tailings, colendi, reveleer, citibox (404), pharmacann.com/about-us (404),
+   Wikipedia articles Singulex, GlassHouse Technologies, NeoGrowth (404).
+ Hosts that did not resolve in this session (reported, nothing changed): www.xiu.com, www.glasshouse.com, www.singulex.com.
+ WebFetch safety check rate-limited once (color-chip.com); one later attempt worked. No curl, no search-engine pages, no feeds, no crunchbase.com.
+ businesswire.com was not opened (an earlier researcher of this session recorded it as refused).
