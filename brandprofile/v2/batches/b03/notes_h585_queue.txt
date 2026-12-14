@@ -1,0 +1,39 @@
+NOTES h585_queue (queue mode, 14 Dec 2026). Input: 17 Crunchbase cross-check leads (all "Total funding USD 100-102M"). All 17 handled.
+check.py (python3 -I; the venv python named in the briefs no longer exists) run on every name with website, without, and under alias/short forms:
+all NEW (older-sheet notes only). "Bridgepointe" answered POSSIBLE - Bridge (stablecoin platform): a different company.
+
+Researched -> MAIN (7)
+- HighFive Healthcare: Route A, USD 100M "growth investment" led by Norwest (company release, 21 Jun 2023; instrument not named). Exactly at threshold.
+- Agrolend: Route B, rounds added from press pages = USD 81.6M (seed 1.6 + B 27 + C 53); "nearly $100m" per fintech.global. Series A not on a page read.
+- ASUENE: Route C. Company states only a mixed equity+loan cumulative total (JPY 25bn); itemised equity found = JPY 7.58bn.
+- Cutting Edge Group (lead name "Cutting Edge Media Music"; record written under the group name, lead name in aliases): Route C; USD 500M is DEBT.
+- QMC Telecom: Route C; own pages state only debt (BRL 1.6bn, BRL 1.25bn); equity unverified.
+- Radiance Renewables: Route C, thin (plant scale + 100% Eversource Capital); no news page on the site.
+- Snappt: Route C, thin (2.5M units; 18 of top 25 NMHC managers; EBITDA-profitable Q3 2026); no funding on a company page.
+Researched -> WATCH (8)
+- Renew Financial, BTCBOX, Bridgepointe Technologies, Lafayette Square (about USD 1bn deployed, below AUM route), Parabilis, URSUS Energy
+  (a consultancy on a personal site; lead figure implausible), and two with no page: Evren, Orazul Energy.
+Left out -> DUPS (2)
+- Airbase: part of Paylocity (listed). October: in run-off, no new loans since 2024, technology sold to Sopra Banking Software.
+
+No page (in WATCH with the lead figure marked unverified)
+- Evren: evren.com redirects to a GoDaddy domain-for-sale page (not followed); company not identified.
+- Orazul Energy: www.orazul.com did not resolve in this session (DNS); whitecase.com 403; MergerLinks login wall.
+
+Sites that refused (final; not retried, not read by any other tool)
+- 403: renewfinancial.com, btcbox.co.jp, agrolend.agr.br, agfundernews.com, whitecase.com, businesswire.com, finsmes.com
+- login wall: app.mergerlinks.com. Fetch tool unable: apnews.com.
+- WebFetch safety check rate-limited once for snappt.com (the single later attempt worked) and bridgepointetechnologies.com (later attempt
+  returned an empty page; left).
+- 404: lafayettesquare.com/about, charlesbank.com case-study guess, sogyotecho.jp article. corp.asuene.com/news returned a title only.
+- crunchbase.com not fetched. curl not used at all.
+
+WebSearch: 6 of 6 used (ASUENE funding, Agrolend funding, Orazul owner, Renew Financial owner, BTCBOX shareholders, Evren identity).
+Facts seen only in search summaries are NOT in the records as facts (Agrolend's June 2025 JICA extension, Renew's 26North deal, Orazul's
+2020 sale to ISA, ASUENE Series C cumulative figure): they are named in `outstanding` only.
+
+Open points for the reviewer
+- Radiance Renewables and Snappt are thin Route C cases; move to WATCH if two indicators of one kind should count once.
+- HighFive: whether a "growth investment" with the instrument unnamed counts as equity.
+- Cutting Edge: the USD 1bn+ is the Warner Bros joint-venture deal, not the company's own value; not entered as a fin figure.
+- ASUENE's JPY 25bn mixed total is entered as debt_funding so that it cannot count as equity.
