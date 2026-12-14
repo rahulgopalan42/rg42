@@ -1,0 +1,68 @@
+NOTES h588_queue (queue mode, 14 Dec 2026). Input: 80 lines. All 80 handled: MAIN 19, WATCH 37, DUPS 24.
+check.py (python3 -I; the venv python named in the briefs no longer exists) run on every name with website, without, without legal suffix,
+and under English / trading / parent names.
+
+COORDINATOR'S INSTRUCTION DURING THE RUN (held-source leads, 16 names): "do not research; if a line is already written, leave it; else one
+DUPS line". Already written before the instruction and left as they are: Advisors Mortgage Group (WATCH), Deepinfar (WATCH), CLX Europe
+(WATCH), Andy Transport (WATCH), Advantage Club (MAIN, thin C), SIMACEK (MAIN, C), Drools Pet Food (DUPS, already delivered).
+DUPS with why "lead from a held source (feed or access audit); not researched": Mondi Mobilya San, Be Tong Va Xay Dung Minh Duc, Albioma,
+A&K Robotics, Almaprism, CNA Ingles Definitivo, Alcumus, Living Platform, Aeroflow Health. Pages for some of these had been opened before
+the instruction arrived (Albioma, A&K Robotics, Alcumus, Aeroflow, CNA, Mondi, Almaprism, Living Platform); nothing from them is in any record.
+The reviewer should decide whether the seven held-source lines already written stay.
+
+MAIN (19)
+Route A: Imtech Belgium (revenue > EUR 170M, own site; owner not stated), Lumos (T-Mobile/EQT joint venture 'about USD 1bn', Wikipedia;
+  50% owner T-Mobile is an F1 partner), Blue Diamond Garden Centres (GBP 394.7M revenue 2025; SEE open point 1), deVere Group (USD 15bn
+  AUM, one press article; own site rendered empty).
+Route B: Engram (USD 98M raised, stated on its site), Blue Whale Materials (USD 80M Ara Partners 2022 + USD 55M DOE grant), Chomps
+  (USD 350M secondary minority stake, Sixth Street, Nov 2026 + growth), Falkor = Kongsberg Digital renamed (list revenue about USD 107M +
+  majority-owned by Kongsberg Gruppen), Seguridad Nápoles (lead revenue about USD 85M + positive net result, same list).
+Route C: PetScreening (thin), Digisystem, Divino Fogão, CitNOW Group, Advantage Club (thin), Manifattura Valcismon / MVC Group (the input
+  line named "40%": a fragment of the headline 'Equinox acquires 40% in Manifattura Valcismon'), SIMACEK, Domitys (parent AG2R La Mondiale
+  on the master: kept and marked), Perkins American Food Co., Kilwins (thin).
+WATCH (37): Pearlmark (Conning / Generali), Advisors Mortgage Group, Frantsila, BCI Group, Bioleum, Aspire Fiber (equity on a page USD 50M;
+  the USD 80M is a credit facility), Pinnacle Medicines (merger agreement with Artiva, 11 Dec 2026), Akeyless (USD 65M on a page), Deepinfar,
+  hoop.dev, Luzia, Fenzi Group, CLX Europe, Penwood, Andy Transport, Caret Digital (a VivoPower company; CAD 140M is a commitment, not
+  money raised), Diyar United, LTA Mondial (vegetable oils, not drinks), Keke's (Denny's, private since 16 Jan 2026), Lian Beng Group,
+  SkyBridge Capital, Partex Oil and Gas (site looks abandoned), OneFortyOne, Webmotors (70% CAR Group), EFFECT Photonics (EUR 93M
+  unverified: would be Route A if confirmed), Alethio Therapeutics, Tawada Healthcare, AAK Kamani, and the no-page list below.
+DUPS (24): on master / delivered: DiDi Global (Didi), DPD (brand of Geopost), Drools, Honor Device, Cavender Stores, Meiller,
+  Länsförsäkringar Fondförvaltning, Groupe Adelaïde (holding of Verlingue, delivered b03). Not a separate company: Cooper Standard Korea,
+  ZF Lemforder Chassis Korea, InBev Belgium, Cellnex Telecom España, Playdemic (EA studio), Mövenpick Hotels (Accor brand).
+  Listed: e-finance (EGX, 2021, per the group's site). Held-source: the nine names above.
+  For InBev Belgium and Cellnex España the parent's listing is general knowledge, not a page read in this session.
+
+No page (in WATCH with the lead figure marked unverified)
+- Battle Financial (battlebank.com 403), Medmark (medmark.ie HTTP 429), Bridestory (403), Khazenly (403), Celevant (503 twice),
+  St. Mary's Food and Wine Supermarkets (no site found), Regent Power Limited (no site found), Cassipoee (not identified), Redco
+  International (not identified), Tawada Healthcare (only the Navis page), Alethio Therapeutics (site rendered empty; Sofinnova page only).
+
+Sites that refused (final; not retried, not read by any other tool; curl not used at all)
+- 403: battlebank.com, webmotors.com.br, bridestory.com, khazenly.com, perkinsrestaurants.com, living-platform.com, dennys.com,
+  carsales.com.au, ajbell.co.uk. 429: medmark.ie.
+- 503: celevant.com (twice), aakkamani.com (twice), effectphotonics.com home page (its /news page opened). 500: cna.com.br (twice).
+- Hosts that did not resolve (guessed addresses; they may not exist): www.groupe-adelaide.com, www.groupeadelaide.com, www.redco-intl.com,
+  www.tawada.co.id, www.cassiopee.fr. Reported only; no network setting was touched.
+- Empty or title-only pages: devere-group.com, alethiotherapeutics.com, mondihome.com.tr, almaprism.com, kekes.com, aandkrobotics.com home.
+- Several en.wikipedia.org article addresses returned 404 (guessed titles). crunchbase.com not fetched. Not opened because earlier sweeps
+  were refused there: apax.com, icra.in, trucknews.com, progressiosgr.it, rankings.statista.com, iso500.org.tr lists, hurun.net.
+- The Choiseul PDF (lead of Groupe Adelaïde) was saved by the fetch tool itself under /root/.claude/projects/.../tool-results/; I read two
+  lines of it with pdftotext and saved nothing else.
+
+WebSearch: 6 of 6 used (Albioma figures, Chomps deal, Lian Beng privatisation, deVere AUM, Blue Diamond share trading, Keke's owner).
+Facts seen only in search summaries are NOT in records as facts: Chomps 'nearing USD 1bn sales', Lian Beng delisting date 28 Aug 2023,
+Blue Diamond trading on 'TISE Private Markets' and Caledonia's investment, Keke's 74-78 units, deVere 80,000 clients. They are named in
+`outstanding` / `exception_note` only. The Albioma result is unused (held-source name).
+
+Open points for the reviewer
+1. Blue Diamond Garden Centres: revenue qualifies, but its shares change hands (IR page: last price GBP 1.50, market cap GBP 318.6M, trade
+   table). No exchange named on the pages read. Same question as K-OTC: is a company with a private share market 'non-public'?
+2. Lumos: half-owned by T-Mobile (current F1 partner) and now sold as T-Mobile Fiber: category blocked; keep or drop.
+3. Falkor: was a same-brand subsidiary (Kongsberg Digital) until the 2026 rename; Kongsberg Gruppen's listing not re-read on a page.
+4. Thin Route C cases: PetScreening, Advantage Club, Kilwins, Domitys, Digisystem.
+5. Chomps: Route B on a secondary transaction (USD 350M minority stake), not on funding; no revenue on a page.
+6. deVere: AUM is 'advised' money in one press article; regulatory history not checked.
+7. Fenzi Group: its site mentions activity in Russia (not established what or whether current).
+8. SkyBridge: the fetch summary of its home page carried an 'In Memoriam' line about the founder that I could not corroborate; not used.
+9. Medmark: an Irish .ie site paired with a US investor (LLR Partners) may be two different companies.
+10. AAK Kamani: comes off as a same-brand unit of listed AAK AB if AAK owns it outright (stake not confirmed).

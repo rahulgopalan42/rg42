@@ -1,0 +1,61 @@
+NOTES h589_queue (queue mode, 14 Dec 2026). Input: 80 leads. All 80 handled: MAIN 10, WATCH 57, DUPS 13.
+check.py (python3 -I; the venv python named in the briefs no longer exists) run on every name with and without website, and on short,
+English and parent forms. Not NEW: Groupe April (ALREADY DELIVERED as APRIL), Huawei (IN MASTER), Froneri (delivered; Mövenpick's maker),
+Hari Krishna Exports (IN MASTER; parent of Dholakia LGD), Viettel (IN MASTER; parent of Telemor), Geopost (IN MASTER), Edenred (LISTED?).
+POSSIBLE answers that are other companies: EJADA / Ejadah, Bridget Williams Books / Bridge, Perry's Steakhouse / Perrys, Perfect Drive / Perfect Corp.
+
+COORDINATOR'S MESSAGE (arrived after all lines were written): 22 input names have leads from a held or quarantined source and should not
+have been researched. Told: "if you already wrote a line for one, leave it". All 22 already had a line, so nothing was changed and no
+DUPS line was added. Where they are - decide whether the build should hold them:
+- MAIN (4): Alsapan, Wolf Systembau Gesellschaft m.b.H., Grupo Ecipsa, Dholakia Lab Grown Diamond.
+- WATCH (18): Gürsoy Tarımsal Ürünler Gıda San, Bibica, Alchemer, AMCAD, Acuva Technologies, DERA Storage, AltX Research, Agraga,
+  Companhia Sulamericana de Distribuição, Arnold Bros. Transport, Agilisium, Beşan Nişasta Gıda San, Bm Windows, Allfleet India,
+  AnesthesiaGo, AdStash, Desman, Amifiable.
+For these I did not open the held source itself (crisil.com, trucknews.com, iso500 list, vnr500, Hurun, statista, K1 / BC Partners / SBI /
+Actis feeds were not fetched); the records rest on company or other public pages, and the lead figure is kept marked unverified.
+
+MAIN (10)
+- Multiply Labs: Route A, company news page (6 Oct 2026): USD 75M Series B and "total capital raised exceeds $100M" (stated total,
+  earlier rounds not listed). HQ San Francisco, not Italy. Ex-Scuderia Ferrari manufacturing head runs its new Italian unit; Lingotto invested.
+- Alsapan: Route A, revenue EUR 180M 2025 on the company site. Owner not on a page. [held-source lead]
+- Wolf Systembau (WOLF Gruppe): Route C, 3,200 group staff, 29 branches in 19 countries (Leitbetriebe profile). [held-source lead]
+- EJADA: Route C, 4,500+ professionals, four countries (own site). Shareholders not named.
+- TransMontaigne: Route C, 42.0M barrels of storage in six US regions; 100% ArcLight fund; delisted 2019 (FY2021 SEC annual report: old).
+- Ferraro Foods: Route C, 8,000+ customers in 26 states, seven distribution centres; Kelso since April 2021.
+- CitySprint: Route C, 3,000+ couriers, 26 service centres; parent DPD Group per Wikipedia only.
+- Grupo Ecipsa: Route C on its own claims (five countries, USD 1bn+ invested); thin. [held-source lead]
+- Dholakia Lab Grown Diamond: Route B, Rs 800+ crore round (Apr 2026, instrument not named); parent Hari Krishna is on the master. [held-source lead]
+- BATERIAS WILLARD: Route B on the lead's Supersociedades figures (revenue about USD 84M, profit), which I could not re-read; conf low.
+DUPS (13): listed: Renata, Paz, Richard Pieris; Cementos Molins (listing inferred from its 'The share' pages, exchange not read);
+delivered or master: Groupe April, Huawei; not separate: Mövenpick Ice Cream (Froneri brand), Pogo (EA; not confirmed on a page),
+Edenred Pay (ownership not stated on its pages), YTL Construction, Société Générale Capital Partenaires (site 403; rests on name and address);
+sanctions: PDV (PDVSA); merged away: Cloudlink (EMC).
+WATCH (57): see file. Worth a second look: Grupo Alacant (large ice cream maker, no figure found), Cramele Recas (about USD 71M at my
+RON rate, 26% net margin: just under Route B), Perry's Steakhouse (ranking + 24 sites), Perfect Drive Sports Group (2020 estimates only),
+D-Fend, Fratelli Piacenza, Kneaders (55 sites), Bibica (LISTING NOT SETTLED), Allfleet India (identity not settled), SL Capital Partners
+(probably no longer a separate firm).
+
+No page (in WATCH, lead figure unverified): QBD Books, AVOFRUIT, SL Capital Partners, AMCAD, AnesthesiaGo, DERA Storage, Desman,
+AltX Research, Amifiable, Agraga (title only), Bridget Williams Books, Companhia Sulamericana de Distribuição, Croissant, Star United,
+CB Nike, EarthLink Telecommunications, Eminevim, Daejin Machinery, NF Fleet A/S, Groupe Chimirec, Bm Windows.
+
+Sites that refused (final; not retried, not read by any other tool)
+- 403: qbd.com.au, nestle.com, earthlink.iq, capitalpartenaires.societegenerale.com, meatpoultry.com, hartenergy.com
+- bot-manager redirect (not followed): paz.co.il investor page
+- 503 on two attempts: eminevim.com.tr, chimirec.fr, nffleet.com; 503 once: amcad.com
+- empty page or title only: renata-ltd.com, transmontaigne.com, wolfsystem.at, desman.com, act.is portfolio, agraga.com, pogo.com;
+  list not rendered: k1.com/companies, sagard.com/portfolio
+- guessed addresses that did not resolve: arcelectronic.ro, avofruit.com.co, bmwindows.com.vn (guesses; no settings change is asked for)
+- 404: several guessed sub-pages and Wikipedia titles (Bibica, Cementos Molins, HeadSpin), ea.com/studios, Deloitte Australia press page,
+  investindustrial current-investments page, dholakia.co/news, alsapan.com/actualites, telesom.com/shareholders
+- crunchbase.com not fetched. curl not used at all. Not fetched: crisil.com, trucknews.com, iso500.org.tr, vnr500.vn, hurun.net, statista.
+
+WebSearch: 6 of 6 (TransMontaigne owner, Dholakia round, SL Capital Partners, HeadSpin funding, Goodnight Midstream owner, Ferraro Foods).
+Facts seen only in search summaries are in `outstanding` only (HeadSpin's Series C and reported return of funds, Goodnight's 2019 TPG and
+Tailwater items, abrdn's sale to Patria, Ferraro's GDS Foods), except where I then opened the page (TransMontaigne 10-K, Dholakia report).
+
+Open points for the reviewer
+- RON is not in the fixed rates: Arc Electronic and Cramele Recas converted at about 0.22; the lead's "EUR 72.0m" for both is not on the pages.
+- Multiply Labs: "capital raised exceeds $100M" is a stated total at the threshold, not itemised.
+- Route C cases resting on two own-site indicators: EJADA, Ferraro, CitySprint, Wolf, Ecipsa; TransMontaigne's are from FY2021.
+- Compliance not checked for EarthLink (Iraq) and Telesom (Somaliland).
