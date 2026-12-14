@@ -1,0 +1,24 @@
+h618_queue - notes (14 December 2026). Input 80 lines, all handled: MAIN 10, WATCH 53, DUPS 17.
+check.py was run with python3 -I (the venv python named in the briefs no longer exists) on every name, with and without website, without suffix and in English form.
+WebSearch used: 6 of 6 (SPB Hospitality, Apex Service Partners, Consilium, Wallace/Huashi, Voloridge, Middle East Glass). Figures seen only in a search summary were NOT used; each figure in a record was read on the page named.
+
+MAIN (10)
+Route A: Apex Service Partners (USD 3.4bn continuation transaction, Oct 2023; a secondary, not new equity), Voloridge Investment Management (AUM USD 9.5bn in 2022 per Wikipedia; USD 36.17bn gross regulatory assets per Form ADV as shown on formds.com), Wallace (Hualaishi) (H1 2025 revenue CNY 4.625bn, a HALF-YEAR figure; parent Huashi Food was quoted on the NEEQ over-the-counter board and applied to delist in Jan 2026: completion not confirmed on a page; the user's open question on over-the-counter companies applies).
+Route B: GOLD LAND (Colombian live-cattle exporter; revenue and profit are the lead's reading of the Supersociedades list, the file was not reopened; reputational sensitivity noted).
+Route C: World of Talents (CVC), CEJN AB (family; EUR 100M+ turnover is a 2021 statement), Thor Equities (pipeline statement, not AUM), Consilium Marine & Safety (Antin; about 900 staff, 55+ offices), Andor Tech (own statements only; low fit), Aviation Industry Corporation of China.
+FOR REVIEW: AVIC is a Chinese military aircraft maker. United States government lists were not read in this session; the record's compliance field recommends holding it for the user's decision. Its state ownership is the lead's statement, not on the pages read.
+
+WATCH (53): no route shown. Worth a second look because size is probably above a threshold but no page read states it: SPB Hospitality (Fortress affiliate; J. Alexander's, Stoney River, Krystal, Garces), Zenitel Norway AS (list revenue about USD 103M, Route B band without stated support), Yohji Yamamoto (Integral Corporation since 2009; no figures), Middle East Communications Network (owner not confirmed), INDUSTRIAS IN (lead revenue about USD 79M with profit; business not identified).
+Database rows that are plainly wrong: The Southern Company, Inc. (a furniture restoration workshop in Pennsylvania, not the utility), Azoma (a Series A start-up), both with Crunchbase revenue 'USD 10bn+'.
+
+DUPS (17): in master or delivered 5 (Powers Whiskey via Irish Distillers, La Lorraine Ninove, Virgin Mobile Middle East, ProVation Software, ClubCorp/Invited); F1 partner brand 1 (Standard Chartered Pakistan); listed 1 (Middle East Glass, EGX: MEGM); not a separate company 7 (Avnet Abacus, AXA Korea, AXA UK, Dana Automocion, Del Monte Fresh Produce Spain, Ayvens Bank, Rich Oil); closed 1 (Afren); not an operating company 1 (Lereko Metier Sustainable, a fund); not a commercial prospect 1 (State Bank of Pakistan).
+Decided without a page of the company itself (name, lead and parent only): Avnet Abacus, AXA UK, Dana Automocion, Del Monte Fresh Produce Spain, Ayvens Bank, State Bank of Pakistan, Standard Chartered Pakistan.
+
+no page (written to WATCH with the lead only): Bluejay, Didix, Geospin GmbH, Sapienta Gestion, VITI, Way supermarket, Rock & Brews, Speedee Mart, INDUSTRIAS IN, CTC Aviation, Anatole, Grupo Empresarial Maor (name on a member list only).
+
+Sites that refused (final; not retried, no other tool used): unquote.com (HTTP 429; lead source for Conscriptor and Consilium), rockandbrews.com (403), optika-anda.com (403), axa.co.uk (403), businesswire.com (403).
+Sites that failed without a refusal: consilium-safety.com, geospin.de, sapienta.fr, viti.pf (HTTP 503 twice each); ayvensbank.nl (HTTP 500 twice); avnet.com Abacus page (400); didactic.fr, didix.nl, industriasin.com (did not resolve); didix.com is a parked domain; mcn.com is another company. Several guessed addresses returned 404.
+To disclose: after consilium-safety.com answered 503 (a server error, not a refusal) I read the company's page at consiliumsafety.com, an address returned by the search. If a 503 is to be treated as a refusal, drop the Consilium record's figures (staff, offices, owner date) and move it to WATCH.
+News page read (signals_checked yes): good2grow, Patron GO, Sanso Longchamp, World of Talents, Thor Equities, Wallace, GOLD LAND, SPB Hospitality, AIUC, Eleven Corporation Korea, Klay, Azoma, La Belle Iloise. Not read for the other MAIN records (CEJN, Apex, Voloridge, Consilium, Andor Tech, AVIC).
+No lead in this file came only from a held source (cnpp.cn and the Marlin site map are allowed).
+Scratch: scratch_h618/ (rec.py helper and three batch scripts; no web pages saved).
