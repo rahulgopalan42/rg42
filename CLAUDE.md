@@ -292,6 +292,12 @@ Standing points from it:
   DO NOT send a fresh build until the user decides between carrying rows over from the last sent workbooks (reports/
   F1-New-Brands-Research-Only.xlsx of 7 Dec plus F1-New-Brands-Since-7-Dec.xlsx) and re-researching. snap.py no longer sets the
   flag (fixed 04:40); an autosave loop commits research files every two minutes while researchers run.
+- 14 Dec 2026, second loss found (by the h587 researcher): the quarantine and held files (`scratch_final/QUARANTINED_*`,
+  `HELD_*`) were never committed, so the queue lost its filter and today's files h567 onward carried leads from quarantined or
+  held sources again. Rebuilt with `tools/feedq.py --apply` plus a hand pass for the access-audit sites, and COMMITTED this time;
+  37 such names already handed out are in `hold_extra.txt`, and running researchers h588 to h597 were sent their skip lists.
+  Launch wording since 05:05 also tells researchers not to research a lead whose only source is a held one. Rule: any file the
+  build or queue depends on must be committed, not left in a scratch folder.
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
