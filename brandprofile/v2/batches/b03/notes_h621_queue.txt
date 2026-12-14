@@ -1,0 +1,72 @@
+NOTES h621_queue (queue mode), 14 December 2026. Input: in_h621.jsonl, 80 lines, all handled (MAIN 5, WATCH 58, DUPS 17).
+The venv python named in the briefs no longer exists; check.py was run with the system python3 -I (it ran normally).
+v2/brief_check.md (the Formula 1 roster) is missing in this container: category_conflict rests on check.py only.
+
+RESEARCHED
+MAIN (5)
+  Munck Gruppen (input: Munck Asfalt a/s; Route A, revenue about DKK 4.8bn on the company page, year not printed; the record is
+    written for the group, of which the asphalt company is one of five units; owner not stated);
+  Welsh, Carson, Anderson & Stowe (Route A, AUM: latest fund over USD 5bn, July 2023; current AUM not on a page; the USD 31bn is
+    cumulative capital raised since 1979 and is NOT counted);
+  Vodafone Egypt (Route C: about 51.5M subscriptions, 10,000 staff, both from Wikipedia; trades under a brand it does not own;
+    55% Vodacom, 45% Telecom Egypt; its own About page returned 404);
+  Schaffhauser Kantonalbank (Route C: CHF 8.6bn lending, 394 staff, FINMA category 4; net profit CHF 51.6M in 2025; low fit);
+  Lomé Container Terminal (Route C: 1.6M TEU in 2023, 35-year concession; a single-site 50/50 joint venture whose owner TiL is
+    on the master: a reviewer may prefer to treat it as part of TiL).
+WATCH (58): Rosa's Cafe Tortilla Factory; Cobham Slip Rings SAS; Peripass; Scale UP Capital; Grupo Gedauto; AVT; Basys; BayOne
+  Solutions; Lanckriet André; Xita Laotaitai; Rommel Energie; Ascent (AscentAI); Ansira; Azion; Cutwel; Gimborn; Pallars; Exceed.ai;
+  Render Biotech; emium; Bombay Play; CoLearn; Monq; Koltin; Outlier Collective; Groupe CTI; Distriktstandvården; BIGLOBE; Stinker
+  Stores; Purdey; Roy Rogers Restaurants; Collision SP Subco; Pixii; Grupo Hergar (Callaghan); Be10x; BeaconFire; BeneCard PBF;
+  Deterra Global Agro; Tara Air; Qingdao Tainuofulun Machinery; Ingenio Sancarlos; Weston Presidio; Vodafone Oman; Asempra; Anthem
+  Education Group; b-ONE Ortho; CWC Group; GlassDollar; Papīrfabrika Līgatne; eXelate; RENS Energy Technology; emol; Bongo; Comet CX;
+  Morni; Kompa Saúde; SupremeSAT; Specialty Tapes business (formerly Berry Global).
+Judgement calls a reviewer may overturn (kept on WATCH so that the parameters are not loosened):
+  Ingenio Sancarlos: revenue about USD 78M (Route B band) with a net margin of about 2% as the only support; the dataset file was
+    not opened by me.
+  Morni: 3M+ users, 2M+ memberships, 200+ corporate clients, 55K+ providers, all the company's own counts; no funding or revenue.
+  Vodafone Oman: about 1.5M users and 17% share (one fact), revenue growth but no absolute revenue.
+  Purdey: Richemont maison with its own brand; no size figure of its own.
+  Clay rows (AVT, Basys, BayOne Solutions, Be10x, BeaconFire, BeneCard PBF, Azion): the revenue bracket and staff count are database
+    rows; no page states a figure, so none counts.
+  Specialty Tapes business: sold by Berry Global to Nautic Partners for about USD 540M; present name, revenue and EBITDA not found.
+Compliance notes: BIGLOBE (a search summary reports fictitious transactions disclosed by KDDI in March 2026: not read on a page);
+  SupremeSAT (political exposure and funding allegations per Wikipedia); WCAS (a 2018 SEC fine per Wikipedia).
+
+LEFT OUT (DUPS, 17)
+Already delivered: Rompetrol (b03, as KMG International (Rompetrol)).
+Listed, or part of a listed group with no identity of its own: Volkswagen (also owner of the Audi F1 team); wayfair; Żabka Polska
+  (Zabka Group); Bell Canada (BCE, current F1 partner); Coretrax (now a product line of Expro, NYSE: XPRO); Dentsu Media (Spain);
+  WHIRLPOOL COLOMBIA; Bing (Microsoft); Qingdao Suningyigou Trading (Suning, delivered in b02).
+On the master through the parent: Lantmännen Unibake Londerzeel (Lantmännen); NTT DATA Business Solutions A/S (NTT DATA).
+Not a commercial prospect: Behavior Change for Good Initiative; Biointerfaces Institute; Biomimetics and Dextrous Manipulation Lab.
+Not an operating company: AFRICAN DEVELOPMENT PARTNERS I LLC (a fund vehicle).
+Closed or merged away: Link Commerce (formerly Mall for Africa; its site says the company and IP were acquired).
+Decided from the lead and check.py without opening a page: the three university units, Lantmännen Unibake Londerzeel, NTT DATA
+  Business Solutions A/S, the IFC fund vehicle, Bing, Dentsu Media, WHIRLPOOL COLOMBIA. Listing was NOT re-read on a page for
+  Volkswagen (share page 404), and only implied for Wayfair and Zabka Group (share sections, no exchange named).
+No lead in this file rested only on a held source (the two Shandong list names came from the list as reproduced by cnpp.cn, an
+  ordinary article). Two leads (Anthem Education Group, CWC Group) came from investor site maps; I read the ordinary pages.
+
+NO PAGE (written to WATCH, nothing verified beyond the lead)
+Scale UP Capital (guessed address did not resolve); Lanckriet André (lanckriet.be 503 twice); Pallars (not on the first of 83
+Ardian portfolio pages); Exceed.ai (503 twice); Collision SP Subco and Cobham Slip Rings' loan line (lender filings not opened);
+Ansira (site refused); Bongo (site refused); eXelate (not on the Viola page as read); Asempra and Anthem Education Group (a name
+only on the investor's page); Deterra Global Agro (the page found cannot be tied to the company); Qingdao Tainuofulun Machinery
+(a name and rank only).
+
+SITES THAT REFUSED (not requested again, by any tool)
+ansira.com (403); cutwel.co.uk (405); bongobd.com (403); vodafone.om ("Request Rejected" page); businesswire.com (403).
+Server errors, not refusals: lanckriet.be and exceed.ai (503, tried twice each).
+Did not resolve: www.scaleupcapital.fr (a guessed address; it may not exist).
+404: peripass.com/news; web.vodafone.com.eg About page; volkswagen-group.com shares page; purdey.com/pages/our-story;
+  royrogersrestaurants.com/about-us and /news; pixii.com/about-us/; shkb.ch/ueber-uns; taraair.com/about-us; stinker.com/news/;
+  benecardpbf.com/about-us/.
+Other: capiton.de's Gimborn page came back as an image (not readable); wcas.com returned only the firm's name; the Advent
+  "investments" address showed portfolio stories, not Ansira. One mistyped address (tiaraair.com, a parked domain) was requested
+  once by mistake; nothing was read from it.
+
+WEB SEARCHES: 6 of 6 used (Welsh Carson, Vodafone Oman, Cobham Slip Rings, Berry Specialty Tapes, BIGLOBE, Ansira).
+Figures seen only in search summaries were not used as figures (Ansira's 1,300 staff; BIGLOBE's JPY 246.1bn correction; the
+3 Feb 2025 completion date of the tapes sale): each is marked as a search summary in the record.
+Scratch: scratch_h621/ holds only the small scripts that wrote the lines (w.py, b1.py to b4.py); no web page was saved.
+The page reader saved the capiton image (4 KB PNG) to its own tool-results folder by itself; I did not save any page.
