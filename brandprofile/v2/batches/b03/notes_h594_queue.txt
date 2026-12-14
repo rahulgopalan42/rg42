@@ -1,2 +1,27 @@
 h594_queue notes (14 Dec 2026)
 Coordinator instruction mid-run: 22 input names have leads from quarantined or held sources and are not researched. 18 got a DUPS line 'lead from a held source'; four already had a line when the instruction arrived and were left as written: Aster Renewable Energy (WATCH), Voiceitt (WATCH), Beyond Appliances (WATCH), AXDRAFT (DUPS, merged into Onit). Pages had been fetched before the instruction for baseafood.vn (read; nothing written from it), soyyigit.com.tr and ffalcon.com (both 503, nothing read).
+
+RESEARCHED: MAIN 8 (A 3: KymaThera, Auramet International, Sycamore Partners; B 1: tem; C 4: Safir, Fletchers Group, Opteven, Piguet Galland). WATCH 48. DUPS 24 (18 held-source leads not researched; Telkom Infra same-brand unit of listed Telkom Indonesia; AXDRAFT merged into Onit; Petrol Group listed LJSE; Ripple Effect Studios an EA label; Ceva FVL Spain unit of F1 partner CEVA; Ingram Micro Belux national entity).
+News page read (signals_checked yes): tem, KymaThera, Auramet, Sycamore, Fletchers, Piguet Galland; WATCH: Memento, Mazrica, AccèsBanque. Not read: Safir (no dated items), Opteven (news address 404).
+
+NO PAGE (WATCH, lead figure unverified): HashedIn by Deloitte (hashedin.com 403), Kongsberg Aviation Maintenance Services (kongsberg.com 403), Cereales Torremorell (site did not resolve), LB Lusem (503 twice), ING Equipment Lease Belgium (404), Cleveland Group, Qianna Hotel Brand, Super Ckdo, Galaxy Group (Xinghe Holdings), Celebration (name not identifiable), Long Way Fortune (search found nothing), Mlion Corporation (site did not resolve), Hitachi Systems India (title only), Meritum / Alior and Metropolis Media (investor's one-line entry only).
+
+SITES REFUSED (not retried, not read by any other tool): hashedin.com 403; kongsberg.com 403; tenzai.one 403. 503s (not treated as content): lblusem.com, telkom.co.ke, soyyigit.com.tr, ffalcon.com. Did not resolve: cerealestorremorell.com, mlion.com.sg (reported only; no settings change asked). Empty or title-only pages: kymathera.com, sycamorepartners.com, hitachi-systems.co.in, be.ingrammicro.com. mementomedicines.com is 'under construction'. hyfunfoods.com carries unrelated casino text and links (looks compromised): ignored.
+WebSearch: 6 of 6 used (Tenzai, KymaThera, Memento, Long Way Fortune, tem, Auramet). Figures were then read on a page (pulse2, BioSpace press release, AlbionVC, Greylock, Business Wire via financialcontent); nothing rests on a search summary except: Tenzai's country (Israel), noted in its record; a USD 330M Tenzai valuation and a USD 300M+ tem valuation seen only in summaries are NOT counted.
+
+TO CHECK / DECIDE:
+- Safir: RON is not in the rate table. RON 320.7M (2024) is USD 78.7M at the lead's conversion, about USD 70.5M at 0.22; recorded 70.5 and qualified on Route C (546 staff, plants). Accounts read in topfirme.com (directory of filed accounts).
+- ATP Motors RO: the lead's 'EUR 71.4m (2024)' is wrong: the page shows RON 192.2M for 2024 (RON 314.1M in 2023) and a loss. WATCH.
+- KymaThera: total is 'more than USD 100M' in a press report (pulse2) of the company's release; HQ not on the page.
+- tem: Route B on USD 94M total (AlbionVC page); support is gross transaction value USD 300M+, not revenue. Silverstone Circuit is a customer.
+- Auramet: 'over USD 25bn annual revenues' is a commodity trader's turnover in its own release; small firm. The Crunchbase 'USD 10bn+' lead is thereby confirmed on a page, but capacity is overstated by it.
+- Sycamore Partners: about USD 10bn committed capital from Wikipedia, undated (kind estimated).
+- Piguet Galland: thin Route C (FINMA category band, six offices, Verbier naming deal); owner not on the page: if it is a subsidiary of listed BCV (check.py flags BCV as listed) the parent must be marked.
+- Fletchers Group: owner (Sun Capital, per lead) not confirmed on a company page.
+- Opteven: now majority-owned by Apax Partners per its site (the lead described Capzanine to Ardian).
+- NeuWave Medical: its site says wholly owned by Quantum Surgical, not Johnson & Johnson as the lead (J&J 10-K exhibit) had it.
+- Petrol AD: probably listed in Sofia (investor section with shares); not confirmed: WATCH, must come off if listed.
+- Valorem: the lead's website and Clay text belong to a French energy company; the Colombian holding's listing and owner are unconfirmed: WATCH although revenue and profit would fit Route B.
+- Hitachi Hi-Rel (100% Hitachi, page-stated) and Hitachi Systems India: same-brand subsidiary question; kept on WATCH, not DUPS, because other Hitachi units were delivered.
+- HDFC Securities, ING Equipment Lease Belgium, Kongsberg Aviation Maintenance Services, HashedIn by Deloitte (Deloitte is a McLaren partner per check.py): likely same-brand units; ownership not read on a page, so WATCH.
+- Kvadrat: the lead's directory row (DKK 721M under 'food and beverage service') may be another entity; no revenue on the company pages.
