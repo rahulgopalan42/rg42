@@ -1,0 +1,61 @@
+NOTES h608_queue (14 Dec 2026). Input 80 lines; all 80 accounted for: MAIN 11, WATCH 52, DUPS 17. WebSearch used: 6 of 6.
+check.py run on every name with and without website, without legal suffix and under trading/English names (scratch_h608/check.txt).
+
+RESEARCHED - MAIN (11):
+ A  Quantum Immobilien AG (lead name: its Kapitalverwaltungsgesellschaft): AUM EUR 12bn, from a konii.de headline of 14 Feb 2024
+    (article body not read; the figure on quantum.ag did not render). Search summaries say about EUR 12.5bn after 2025.
+ A  Sindh Engro Coal Mining Company: revenue Rs 109.4bn (about USD 390M) FY2023, Wikipedia infobox only; state-controlled lignite
+    miner, very weak fit; secmc.com.pk refused.
+ A  Trilantic Capital Partners: USD 9.7bn cumulative fund commitments as of July 2019 (Wikipedia): OLD and not the same as AUM;
+    flagged in the record. A coordinator may prefer to move it to WATCH.
+ B  Northius (Spain, vocational schools): revenue about EUR 117M in 2024 (company news), 1,000 staff, Investindustrial since 2020.
+ B  W Concept (Korea): SSG.com paid KRW 265bn in May 2021; KRW 100bn convertible preferred from IMM Credit Solution in March 2022
+    at a value above KRW 500bn (Asia Economy). All figures 2021-22. Parent group's listing not read on a page.
+ C  Fluido (500+ staff, eight countries; "backed by Infosys"), CloudExtel (14,900 km fibre, 6,600 small cells; Macquarie Capital
+    majority since May 2023; the USD 100M deal value is from search summaries only, marked estimated), Salam (Saudi telecom, part of
+    Mawarid Holding; 600 staff and network facts from one Wikipedia article; conf low), Congalsa (500+ staff, six plants),
+    Sbarro (630 eateries, 28 countries), Greenstep (800+ staff, six countries).
+
+RESEARCHED - WATCH with a page (41): PROBO TRANS PRAHA, Unitex (CVC 2026), AssetCool, Dux, Magnus AI, JAI, Pluslife Biotech,
+Zorit (bijnis.com redirects there), Divido (investor page only), Mubiko, Munice, Air Products & Services (a Van Nuys HVAC dealer:
+the Crunchbase USD 10bn+ row is not this firm), Paris Match (LVMH Maison; parent is an F1 partner), The Chocolate Room, OciusX,
+OMRT, Arivihan, Astraeus, Cornwall Insight, FlyNex, Nova Reperta, PMPM, Chemist2U, Mala, JetBov, Arivale (investor list only),
+Cora Health, FVO, Debtist (Norvestor, June 2026), VKL (True North former investment), Dodge's Southern Style, Philly Pretzel
+Factory (partner of the Philadelphia Eagles and Union), Romsons (shop site only), Ningxia Zhonghuan PV Materials (rank 12, no
+figure), Tune Talk, Uzabase, DMB Technology (domain for sale), Galco (AEA realized), CMAI (ICG since 2018; old figures), Tianjin
+Zhongyuan Xinrong (rank 97, no figure), Pieology, Vendara (formerly Choice Merchant Solutions), Rcube.
+NO PAGE (11, in WATCH with the lead marked unverified): Chazence (zenceobject.com 404), Jiffy Kenya AS, Chilton (sec.gov 403;
+borrower not identified), Grasas Industriales (not on AREF pages 1-2; page 3 returned 503), 7 Steel Service Sweden (parked domain;
+503s), Berhlan de Colombia (blank site), Dynamic Yield (empty site), Kagera Sugar (host did not resolve), Definition (Sagard list
+did not load), plus Arivale and DMB Technology, which have only an investor-list line.
+
+WORTH A SECOND LOOK:
+ - Uzabase: Carlyle's 2022 take-private (about JPY 61.4bn, USD 411M) was seen in search summaries only, so it is in WATCH marked
+   estimated. One page stating the deal or revenue would make it Route B.
+ - Berhlan de Colombia: lead figures COP 329.8bn revenue and COP 6.8bn profit (2024, Supersociedades file) = Route B candidate;
+   I could not open any page about it.
+ - Aisin Kiko (DUPS, same-brand subsidiary of listed Aisin): its own profile page states revenue JPY 87.1bn FY2025 and 2,730
+   staff. Kept out under the same-brand rule; reverse if such subsidiaries are to stay.
+ - MIG Marketing Investment Group RO (DUPS): Romanian arm of Poland's Marketing Investment Group (Sizeer, 50 style), said by
+   search summaries to be owned by JD Sports since 2023; not confirmed on a page (profit.ro 403). Parent MIG is a lead, not researched.
+ - Zhangmen Technology (WiFi Master Key): not researched, treated as a held-source lead because its only source is the Hurun
+   rich list (as reproduced on cnpp.cn). If a reproduction on cnpp.cn does not count as held, it needs research; check.py also
+   points to LinkSure Network on the master.
+
+LEFT OUT - DUPS (17): held source 1 (Zhangmen); listed 2 (Legal & General Group: share price and RNS on its investor page;
+TGS Dış Ticaret: IPO information and material-disclosure sections on its own site, ticker not read); in master 1 (Scania Latin
+America = Scania); not a separate company 7 (AIA Thailand, AIA Hong Kong & Macau, Air Products Canada: all three on the name and
+lead only, their sites refused or failed; Passport Scotch: a Pernod Ricard brand; MIG RO; Aisin Kiko); merged away or defunct 4
+(Alsbridge -> ISG 2016; Jonckheere -> VDL Bus & Coach 2010; ProJet -> Shell 2007; AltoCom -> Broadcom; Bill Bachao -> Reliance
+Jio is the fifth: 5 in all); single-project vehicle 1 (Adjaristsqali Georgia: hydropower project company); passive fund 1 (Adlevo
+Capital Africa: a private equity fund).
+
+SITES REFUSED (final; not retried by any tool): secmc.com.pk 403; galco.com 403; airproducts.ca 403; aia.co.th 403;
+mastercard.com 403; profit.ro 403; sec.gov 403 (one curl request with a declared automated-research agent, nothing read).
+Other failures (not refusals): hosts that did not resolve: www.divido.com, www.dodgesstores.com, www.kagerasugar.co.tz,
+www.tgsas.com.tr, www.berhlan.com.co (the session reports such hosts as possibly outside its allowed network; reporting only);
+empty pages: romsons.com, fvoalimentos.com.br, dynamicyield.com, hl.com transaction page, pluslife.com (title only);
+503 (several in a burst near the end, probably the shared page reader): aia.com x3, aref.es page 3 x3, largestcompanies.com x2,
+definitiongroup.com x2, 7steel.com, arivale.com; 404: several guessed About pages and Wikipedia titles (Dynamic Yield, W Concept,
+Arivale, Salam). A guessed site for "Chilton" (chilton-consulting.com) was an unrelated consultancy: read once, not used.
+No signals page read for: Sbarro, Greenstep, Salam, SECMC, Trilantic, W Concept (signals_checked "no").

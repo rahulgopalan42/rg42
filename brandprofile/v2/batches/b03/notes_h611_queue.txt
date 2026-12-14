@@ -1,0 +1,48 @@
+NOTES h611_queue (queue mode), 14 December 2026. Input: in_h611.jsonl, 80 lines, all worked through.
+
+RESEARCHED
+MAIN (10): Fortaco Group (A revenue EUR 348M FY2025; steel business sold to HANZA 2 Nov 2026, remaining size unknown; owner not on a page),
+  Egged (A revenue about NIS 5.6bn, year not stated; ILS converted at about 0.27, my assumption), General Datatech / GDT (A transaction:
+  H.I.G. agreed 17 Sep 2026 to sell to Softcat plc at EV USD 1.05bn, not closed), Shamin Hotels (C), Sercotel Hotel Group (C),
+  Sky Zone / CircusTrix (C; revenue only a 2019 figure), TO THE NEW (C; Clay bracket unverified), Panpan Food Group (C; from the cnpp.cn
+  ranking page only), Kymenlaakson Sähkö (B: EUR 111.3M turnover, operating profit EUR 21.4M, FY2025 annual report), Unitel (Star
+  Telecom, Laos) (A parent/state backing; revenue seen only in a search summary).
+WATCH (44): AFP Confía (AUM USD 8.9bn seen only in a search summary: would be Route A once read on a page), Blue Star Group
+  (Todomoda / Isadora) (about USD 400M revenue and ~900 stores only in search summaries: likely to qualify once read), JIRO, Technotask,
+  PJ's Coffee (Ballard Brands), Kenafric, RGREEN INVEST (AUM EUR 2.95bn), Marblegate, Rethink Capital Partners, Demas, NPO Torino,
+  Doands, Chuangkit, Atomic Canyon, Orgbrain, Optimeering Aqua (Bioplan), JOTA, Gem Shopping Network, Deltalys, Grúas Guerrero,
+  White Lodge, Arpeggi Labs (Kits AI), CPOMS, Adumo, Seowon Distribution (TopMart), MANTRA, Chronicle, Newchat, PRCXI, Dot Inc,
+  Unikulma, Vitalink, American Access Care, Biostack, and the ten 'no page' names below.
+
+LEFT OUT (DUPS, 26)
+listed: Soneri Bank (PSX), Vestel Elektronik (Borsa Istanbul), Questerre (TSX, Oslo), Procter & Gamble.
+not a separate company: six Amazon units, National Grid (US unit of National Grid plc), T-Systems ICT India (T-Systems is IN MASTER),
+  Toyota Argentina, Toyota Motor Manufacturing Türkiye, KBC Bank, KBC Global Services, Macgregor Norway (MacGregor ALREADY DELIVERED),
+  Pizza Inn (Rave Restaurant Group, Nasdaq), Peppers Hotels (Accor brand), PepsiCo-Strauss Fresh Dips (PepsiCo is an F1 partner),
+  Novotema (business unit of Carco Novotema PRP), Thryve Digital Health (renamed enGen Global, a captive capability centre).
+merged away: PowerGenix (now ZincFive), Bioserve (Reprocell), Eikona (acquired), fos4X (exit).
+No lead came only from a held source. No rights holder in this file.
+
+NO PAGE (in WATCH with the lead marked unverified)
+JIRO (jiro.com.co 403), Technotask (503 three times), Wendu, CN Group, CIH, Construcciones San Martin, Unbound Group, Joyride (503 three
+times), Kensta, Nexa3D (domain redirects to an unrelated marketplace: probably closed), Codema, Constructora del Cardoner (domain for sale).
+
+SITES THAT REFUSED (not requested again, no other route used)
+gdt.com 403; jiro.com.co 403; panpanfood.com 403; soneribank.com 403; modaes.com 403; vietnamnews.vn 403.
+503 (retried later, then left): technotaskglobal.com, onjoyride.com, vestelinvestorrelations.com, sanmartin.es.
+Hosts that did not resolve in this session (they would have to be allowed in the network settings, or do not exist): codema.com,
+codema.nl, codemasystemsgroup.com, wendu.com, bolsadevalores.com.sv. sec.gov filing for CIH exceeded the reader's size limit.
+PDFs read as text with pdftotext from the reader's own saved copy: KSOY annual report 2025, PERE 200 (BGO copy).
+
+SEARCHES: 6 of 6 used (Egged, GDT, Sky Zone, Blue Star Group, Unitel, AFP Confía). Figures seen only in search summaries are marked
+kind "estimated", source "search snippet of <url>": Unitel revenue, AFP Confía AUM, Blue Star Group revenue and stores.
+
+FOR THE NEXT RUN
+- ZincFive (successor of PowerGenix; nickel-zinc batteries; SEC registration effective 9 Dec 2026 for a merger with Spark I Acquisition
+  Corporation): not in this input; check.py not run on it; it will be listed if the merger closes.
+- AFP Confía and Blue Star Group: one page read each would likely move them to MAIN.
+- GDT becomes a Softcat (LSE) subsidiary on closing (expected by end Q1 2027).
+- Adumo: confirm Lesaka ownership and listing; then it is part of a listed group.
+- Signals not read (signals_checked "no"): Sercotel (press room listed nothing), Panpan (site refused).
+- check.py was run with python3 -I (the venv path in the briefs no longer exists); every name checked with and without website,
+  without suffix and in English/trading form. POSSIBLE answers read: MANTRA is not Mantrac; Unitel Laos is not Unitel (Angola).
