@@ -1,0 +1,49 @@
+NOTES h582_queue (queue mode, 14 Dec 2026). Input: 80 Crunchbase cross-check leads, each "Total funding (Crunchbase): USD 150M".
+All 80 worked through. check.py run on every name with and without website, plus trading, former and legal names.
+
+RESEARCHED
+MAIN 14:
+ Route A funding, page-stated or rounds added: Pelage Pharmaceuticals (rounds added, USD 150.75M), Auger (USD 100M + USD 50M from its newsroom),
+   Brahma AI (USD 150M round, company newsroom), Clasp Therapeutics (USD 150M launch, company news list), HyAxiom (USD 150M private placement, company news),
+   Urbanic (USD 150M Series C, Just Style; kind estimated; own site refused), Lykos Therapeutics, now Resilient Pharmaceuticals (USD 100M Series A per Wikipedia; kind estimated; heavy distress).
+ Route A revenue: Yingfa Group / Yingfa Ruineng (RMB 8.713bn 2025 per Eastmoney citing the listing application). LISTING OPEN: Hong Kong IPO filed March 2026; not found listed; check.
+ Route C: Bombas (USD 2bn lifetime sales, 150M items, national retailers; no annual revenue read on a page), NatureWorks (150,000 t plant, 10+ countries; Cargill / PTT GC joint venture),
+   Roc360 (USD 20bn loans funded, 400+ staff in 5 countries), Trackforce Valiant (300,000 users, 30,000 sites, 45 countries; 2022 figures on K1's page),
+   Intersection (14 US metro networks, SEPTA / LinkNYC / Citi Bike contracts), Draslovka (group valued CZK 15.6bn in 2021, four-country plants; see below).
+ WEAKEST MAIN, for the reviewer: Draslovka (revenue USD 454.8M is a search snippet of its own annual report; site refused; Route C rests on cs.wikipedia),
+   Lykos (one Wikipedia-cited round exactly at USD 100M), Intersection and Trackforce Valiant (indicators only, owner unconfirmed), Urbanic (press figure, 2023, own site refused).
+WATCH 56 (no route shown on a page; the lead's figure kept as unverified).
+ Read but figure not confirmed (39): CathWorks (now Medtronic; price not read), Fapiaoer, Yidian Zixun, Echo360, Labster, Lightforce Orthodontics, Prime Intellect, Calterah (listing status not stated),
+   ConcertoCare, Smava, Zhizi Automobile, Alleviate Financial, Arkay, Aspect Imaging, Bolt Data & Energy, Cardless, Cavalcade Midstream, Eka Robotics,
+   Enhance Health (USD 150M "total capital", not stated equity; litigation seen in search summaries only), GreenMet, Hulcan, IMH Finans, Investors Clinic, Kitchen United,
+   LiveOak Fiber, Mesa Minerals Partners, MSquared, Neurimmune (royalty sale up to USD 425M, not equity), New World Communications (may be a different company from the lead),
+   Next Net Media, Overton Moore Properties, Profluent Bio, Quercis Pharma, Rebellion Defense, Rezonate Music Rights, The Honest Kitchen, The Lifetime Value Co., Trust Machines, Voice (dormant since 2022).
+ no page (17, flagged no_page): Copperbeck Energy Partners (logo only), AssetTrain (host did not resolve), PathoCare (no website), Dick Cook Studios (heading only),
+   MicroPort NeuroTech (403; LISTING NOT CHECKED), Avant Energy (503 x2), Curon Biopharma (503 x2), Elevate Renewable Energy (503 x2), Fairfield Energy (no resolve),
+   Hero K12 (no resolve x2), Hummingbird Bioscience (empty page x2), Nolan Living (403), Peilian.com (no resolve), Radiant Energy Solutions (no website),
+   Strategic Bauxite USA (no website), Stronghold Energy II (domain for sale), Too Lost (403).
+ (Count check: 56 = 39 + 17.)
+
+LEFT OUT (DUPS 10)
+ in administration: Build A Rocket Boy, True Brit Entertainment
+ merged away / not a separate company: Ordermark (UrbanPiper), Alkeus Pharmaceuticals (Tarsus Pharmaceuticals), Serra Verde (USA Rare Earth), Triten Energy Partners (redirects to Vitol, IN MASTER)
+ IN MASTER: InnoEnergy (as EIT InnoEnergy)
+ listed: Jinxin Fertility (HKEX 01951)
+ rights holder: Unrivaled (basketball league)
+ no operating business: Knopp Biosciences (royalty holding)
+
+SITES THAT REFUSED (not requested again, by any tool)
+ bombas.com (429), draslovka.com (403), mining.com (403), microportneurosci.com (403), nolanliving.com (403), toolost.com (403), trackforce.com (403),
+ urbanic.com (403), enhancehealth.com (401).
+ WebFetch safety check rate-limited once for echo360.com, knoppbio.com, labster.com: each tried once more later with WebFetch and opened. No curl was used for any page.
+ Other failures: fapiaoer.cn 504 then opened; lykospbc.com redirect loop; 503 twice for avant.energy, curonbiopharma.com, elevaterenewableenergy.com;
+ hosts that did not resolve: assettrain.io, fairfield-energy.com, herok12.com, peilian.com (reported, not a request to change settings).
+ crunchbase.com was not fetched.
+
+WEBSEARCH: 6 of 6 used (Bombas, Draslovka, Yingfa listing, Urbanic, Trackforce Valiant, Enhance Health). Figures seen only in search summaries are marked as such and not counted
+ (Bombas about USD 500M revenue; Draslovka USD 454.8M; CB Insights USD 163.2M for Urbanic; Enhance Health layoffs and litigation).
+
+NOT DONE
+ News page not read (signals_checked no) for most WATCH records where the home page gave no news link or the site failed.
+ Second alternative source not tried for most no-page companies: the search allowance was spent, and investor or registry pages could not be found without search.
+ Brahma AI's parent and HyAxiom's parent (Doosan implied) are not stated on the pages read.
