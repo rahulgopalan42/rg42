@@ -1,5 +1,13 @@
 # Continuation checkpoint: non-public prospecting
 
+## STATE AT 14 Dec 2026 04:30 UTC: RESEARCH RESUMED (newest; read this first)
+
+Running since 04:25: h514, h515, h516 (keep lines already written), h547 to h556, z14_final_checks, z15_final_checks (z15 keeps
+items 1, 2, 4, 6). `batches/b03/pending.txt` holds h557 to h566; `tools/qh.py 567 <n>` writes more (needs the venv).
+The venv is gone with the old container (see CLAUDE.md, 14 Dec): ask the user before recreating it, then rebuild with the cycle
+below. Hand edits under batches/b03 need `git update-index --no-skip-worktree` before `git add -f` (snap.py's flag).
+Open with the user: whether to research the top 50 of the under-the-radar list (reports/F1-Under-the-Radar-8-Dec.xlsx).
+
 ## STATE AT 7 Dec 2026 05:50 UTC: INTERIM FILE SENT, RESEARCH RUNNING (newest; read this first)
 
 Sent 05:38: `reports/F1-New-Brands-Research-Only.xlsx` as one .xls, 19,641 qualified, 12,828 to verify; coverage workbook 05:44;

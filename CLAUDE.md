@@ -276,6 +276,13 @@ Standing points from it:
   Components, Winbond, Phison, Lenskart, Meesho, Soriana, Safaricom ...); name matching alone both misses and invents matches,
   so the lookup matches by ticker or exact name within the same country (a name-only match had put Poland's STS Holding on a
   German STS); an item read on a pay-walled page (even a headline) is dropped by the build (`pc_build.DROP_HOSTS`).
+- 14 Dec 2026: research RESUMED at 04:25 UTC after the weekly reset (fifteen cut-off keys, researchers on the model whose allowance
+  reset, not the session's Opus 5.5). The session had moved to a new container: the scratchpad venv (openpyxl, xlrd) is GONE, so
+  builds, to_xls/cmp_xls and the list page cannot run until it is recreated; the user was asked before reinstalling.
+  LESSON (cost the 8 Dec queue edits, log lines and the Baiwang removal): `tools/snap.py` sets git's skip-worktree flag on every
+  research file it commits, so a later hand edit of a file under `batches/b03` (pending.txt, launch_log.md, manual_dups.json ...)
+  is invisible to `git status` and `git add -u`, and the stop hook does not see it. After such an edit run
+  `git update-index --no-skip-worktree <file>`, `git add -f <file>`, commit, and check `git log -1 --stat`.
 - A merge of two records of one company keeps the pages of both and fills the winner's empty fields from the other (build.py,
   30 Nov 11:13). Side effect to expect and to say: a note only one record had now counts. Axéréal left the 11:17 file that way
   (a 2025 loss and a removed president, in a record that had lost the merge, make it "insufficient capacity"); the user was told.
