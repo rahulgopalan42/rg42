@@ -1,0 +1,43 @@
+NOTES h598_queue (queue mode), 14 December 2026. Input: in_h598.jsonl, 60 lines, all worked through.
+
+RESULT: MAIN 13, WATCH 34, DUPS 13 (60 of 60).
+
+MAIN (13): Checkers & Rally's (input "Rally's"; C), Hive Box (A, revenue CNY 3.8bn 2023), Ceres Pharma (C), PhoenixAI formerly CelerData (B, USD 80M Series B June 2026),
+Project Omega (B, USD 80M Series A Nov 2026; borderline, support is thin), La Maison Bleue (C; lenders took control Jan 2026, critical state inspection),
+Lifemark Health Group (C; owned by Shoppers Drug Mart / Loblaw), M.I.S-Grup (B, RON 329M 2024, profitable), Crosby's / Reid Stores (C), Mandiri Tunas Finance (A, Rp 4.75tn 2023 per id.wikipedia),
+Sucros (B; Nordzucker 80%), Pluto Finance (C), Hongrongyuan Group (C; 2022 article only).
+
+WATCH (34), no route shown: AccessBank Tajikistan, Sola Media, Splatter Connect, Chemopharm, Superette BRP, Superior Food Market, Mimi's Bistro + Bakery, Premier Aesthetics & Vitality Alliance,
+Interore, Sarasavi Bookshop, TGS Management, Petrom (Morocco), CMap, Fiagon, Mobius Group, CalReply, Lamaa, Influur, Globaleur (input "MG Innovation Lab"), Daems Giovanni, Theodore Alexander,
+China XD Plastics, Novavision, Mo'Bettahs, CFCo, Portzamparc Gestion, Gasóleos Sánchez y Murcia, Red Cedar Capital Partners, AccurEdit Therapeutics (input "Ruizheng Gene"), Samson Sky,
+Red Link (input "link"), Machu Picchu Foods, Seojin Industrial Development, Taesung Electric.
+
+DUPS (13): already delivered 1 (Garnica Plywood = Garnica); listed 2 (Telstra; China Taiping Insurance, see below); not a separate company 6 (Cie Roof Systems, CHEC Colombia, CLP Power Hong Kong,
+Flower Child, Indorama Eleme Fertilizer, Novar); closed or merged away 3 (KOKO Networks in administration since 1 Feb 2026; Dazz bought by Wiz Nov 2024; Archivas bought by Hitachi Data Systems 2007);
+not a commercial prospect 1 (Accion International, a 501(c)(3)).
+
+no page (WATCH with the lead only, nothing confirmed): Superette BRP, Superior Food Market, Sarasavi Bookshop, Petrom (Morocco), Novavision, CFCo, China XD Plastics, Sola Media and Splatter Connect (only Embracer's
+office list), Seojin Industrial Development and Taesung Electric (NOT ATTEMPTED: no web address known and the six searches were spent on larger names).
+
+DECISIONS OF MINE TO REVIEW
+- Hive Box and Hongrongyuan: the leads cite Hurun lists as reproduced on cnpp.cn (a third-party page, not the Hurun feed). I read the held-source rule as covering Hurun's own feed and researched both;
+  the Hurun figures were not used for anything. If the rule is meant to cover any Hurun list, drop these two records.
+- Seojin and Taesung come from a k27b file on gumicci.korcham.net (a chamber press file, not the list feed that was set aside). Kept on WATCH with nothing confirmed.
+- China Taiping Insurance: put with DUPS as listed, because the brand's operating company (China Taiping Insurance Holdings, HK 966) is listed and the unlisted state parent shares the brand. It belongs to the public lists.
+- Project Omega is Route B on one confirmed USD 80M round with weak supporting evidence (government programme partners, pre-revenue). Move to WATCH if Route B support must be commercial.
+- Samson Sky: USD 80M "production funding" on the company site, type and provider not stated; filed as debt_funding so it is not counted as equity; WATCH.
+- China XD Plastics: listing status not confirmed (search summaries say the 2020 take-private was terminated in May 2021). Do not rank it before that is checked.
+- Hongrongyuan: CRIC contracted sales (CNY 8.3bn, 2021) kept as an indicator only, not entered as revenue. Sucros: the unsourced Wikipedia turnover (about EUR 150M) is in the note, not in fin.
+- Currency: IDR (0.000062) and RON (lead's EUR conversion) are not in the brief's rate table; said in each record.
+- Figures seen only in search summaries were not used as figures (Hive Box prospectus revenue series, Pluto's 2026 items, Mobius Group's sale to Saretec); they are marked as such where mentioned.
+
+SITES THAT REFUSED (final, not retried by any tool): checkersandrallys.com 403; avcj.com 429; sarasavi.lk 403; clp.com.hk 403; redlink.com.ar 403; mtf.co.id 403; omm.com 403;
+sec.gov 403 to curl with a declared research-client agent (one request; the exhibits behind Novavision, Novar, CFCo and Ceres Pharma were therefore not re-read); realdeals.eu.com subscription wall (headline only).
+Did not resolve in this session (reporting only): accessbank.tj, kokonetworks.com.
+503 or empty (tried twice where noted, then left): chemopharm.com.my, fcbox.com, splattergroup.co.uk, hongrongyuan.com, largestcompanies.com company page, sola-media.com (empty), la-maison-bleue.fr (title only),
+sucros.fi (title only), groupeleduff.com (error page). 404: several guessed addresses. plutofinance.com is a parked domain; chinaxd.net shows unrelated content; hrygroup.com is an unrelated firm.
+
+WebSearch: 6 of 6 used (Hive Box, Pluto Finance, Chemopharm, China XD Plastics, Mobius Group, Hongrongyuan). crunchbase.com was not fetched. No held-source lead (icra, crisil, Inc. 5000, tech.eu, VNR500, iso500 ...) was in this input.
+check.py run on every name with and without website, without legal suffix and under trading names (args in scratch_h598/args.txt). Parents on the master or delivered: Groupe Le Duff (Mimi's), Shoppers Drug Mart (Lifemark),
+Nordzucker (Sucros), Indorama Corporation (Indorama Eleme). The brief's venv python path no longer exists; the system python3 -I ran check.py without error.
+News page read (signals_checked yes): 18 records; not possible for the rest (no site or site refused).
