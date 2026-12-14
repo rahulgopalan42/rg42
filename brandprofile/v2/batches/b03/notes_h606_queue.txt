@@ -1,0 +1,37 @@
+h606_queue notes (14 Dec 2026)
+
+INPUT 80 lines, all written: MAIN 13, WATCH 49, DUPS 18. Every file parses as JSON; no name appears twice.
+check.py was run on every name with and without its website, without legal suffix, and under trading, former and parent names (system python3: the venv is gone).
+
+MAIN 13
+ Route A (4): Fletcher Hotels (EUR 400m revenue on the Egeria portfolio page, year not stated); Jet Import (turnover 'over 360 million euros' on its own site, year not stated); TIP Group (EUR 955M for 2021 from the Wikipedia infobox, kind estimated, older than three financial years; Route C indicators also met); Cleverbridge (EUR 566m for 2019 in Unquote: old and gross merchant-of-record revenue).
+ Route B (1): Edificia Star Construct (RON 353M turnover, RON 140M net profit 2024).
+ Route C (8): Tratec AS, Roti'O, PRIO, Papa Gino's, PT Chemco Harapan Nusantara, touch (Lebanon), MadfoatCom, iVisa.
+News page or dated items read (signals_checked yes): Tratec, Roti'O (no dated items), TIP Group, Cleverbridge, PRIO (product blog only), Papa Gino's (Wikipedia history), Chemco (no dated items), MadfoatCom (none), iVisa. Not read: Fletcher Hotels (news address 404), Jet Import (no dated items; left as 'no'), Edificia (no site found), touch.
+
+WATCH 49. With a page read (36): Sinarmas Multifinance, Ningxia Yinhai Hongxing Coal Chemical, Ningxia Yinshan Energy Chemical, Molinos del Atlántico, Alma, Fishing Base, Nevel, Dot Compliance, Pine & Power Biotech, Dimension 4 Tech, BharatAgri, Castlepoint, Maalexi, Itaro, Modo, Funambol (investor page), OneLane (formerly De Jong & Laan), Via Mechanics, Sandpiper Hospitality, Orient Express, Tao Tao Ju, Chex Finer Foods, Nucleus Security, Quadoro, Advent Payments, Sikder Group, Nordic Import Export Co, Tradebot Systems, TPLUS, Unily, ARInsights, Ascerta, Cooplands, Pintar (investor page), Bidso (title only), Cauldron.
+NO PAGE (WATCH, lead figure unverified) (13): Jean Goldschmidt International (jgi.be HTTP 522 twice), COMSA Corporación for the two Comsa leads (comsa.com 403), Ingenio Carmelita (403), Pride Stores (404 twice), Aril Inc (investor page 404; company not identifiable), Converse Ai (not on the investor page today), Jambo Roses (source is a spreadsheet), We Sing Company (503), Graginsa (503 on both addresses; only the association's member list read), PT Sasa Inti (403), Nextron (investor page empty), Secret Double Octopus (404), DiNona (503 twice).
+
+DUPS 18: listed 3 (Intercontinental Exchange NYSE; Jordanes ASA Oslo per Morningstar; monoAI Technology TSE Growth 5240). Already delivered 3 (TowerBrook, Ufinet, Java House). Not a separate company 8 (PT Mitsubishi Motors Krama Yudha Indonesia; Siemens Pakistan; Mercedes-Benz Türk; RC Rönesans İnşaat; PT Amerta Indah Otsuka; Advocate Aurora Enterprises; Adenia Capital (II) fund vehicle; Comsa Service Facility Management = same prospect as the other Comsa lead). Merged away 2 (Ascendify into Radancy; Alog into Equinix). Not a commercial prospect 1 (Aerospace Industries Association). Held source 1 (Xinliyi Group: Hurun list reproduced on cnpp.cn).
+
+SITES REFUSED (not retried, not read by any other tool): sasa.co.id 403; comsa.com 403; ingeniocarmelita.com 403; funambol.com 403; pintar.co 403; iberianlawyer.com 403; digitalmag.theceomagazine.com 403; businessobserverfl.com 403.
+503 or 522 (not treated as content): jgi.be (522 twice), dinonainc.com (twice), wesing.com, graginsa.com, graginsa.es, shsongli.com. Empty page: aio.co.id. 404s on guessed addresses: several about and news pages (listed in each record's 'outstanding').
+WebSearch: 6 of 6 used (Jordanes listing; Sasa Inti; PRIO owner; Unily; Cleverbridge; Nucleus Security). Nothing counted rests on a search summary: Jordanes' listing was read on the Morningstar page, PRIO's sale on Executive Digest, Cleverbridge's figures on Unquote and EIN Presswire, Unily's on Wikipedia and CVC. NOT counted because seen only in a summary: Nucleus Security's total of about USD 86M; Sasa Inti's factories and revenue estimates; Unily's 201 to 500 staff; PRIO's deal value of about EUR 150m.
+crunchbase.com was not fetched. No search-engine results page was fetched.
+
+TO CHECK / DECIDE
+- TIP Group: the lead was the Danish national entity; I wrote the group as the prospect (check.py: TIP Group NEW; owner I Squared Capital already delivered). Revenue is Wikipedia's 2021 figure: a recent group figure on a company page would settle Route A.
+- Cleverbridge: Route A rests on 2019 gross revenue of a merchant of record (Unquote; the page showed subscription prompts but the text was readable). If a pay-wall-adjacent page must be dropped, it still has Route C indicators (EUR 650m volume 2020 in a press release, 200+ staff, five offices).
+- Jet Import: distributes Red Bull in Belgium; turnover is other brands' sales.
+- Edificia Star Construct: Route B at 0.22 USD per RON (RON is not in the rate table); 24 employees: may be one developer's vehicle. Should come off if it is a single-project company.
+- Molinos del Atlántico: revenue about USD 81M (lead) with a profit margin of about 0.3%: I did not count that as Route B support (WATCH).
+- Ingenio Carmelita: lead figure USD 81M with a COP 12.3bn profit would be Route B, but no page could be read (WATCH).
+- Nucleus Security: becomes Route B if a page states total equity of USD 75M or more.
+- Unily: USD 68M (2019) plus an undisclosed CVC majority investment (2021): WATCH for want of a figure; strong fit.
+- Orient Express: owner not on its page; if LVMH (Formula 1 global partner) holds a stake, it is a partner-group brand. Tao Tao Ju and Alma: own-brand subsidiaries of listed groups per check.py, parents not confirmed on a page.
+- Sikder Group: serious compliance notes (asset freeze 2025, loan exposure, 2020 criminal case with acquittal), all from Wikipedia: keep off any list until decided.
+- touch (Lebanon): thin Route C on 2019 to 2022 Wikipedia figures; state-run in a country in crisis.
+- Sinarmas Multifinance: probably a same-brand unit of Sinar Mas (already delivered); shareholder not read.
+- Xinliyi Group: I treated the cnpp.cn reproduction of the Hurun rich list as a held source and did not research it; if only Hurun's own feed is held, it can be queued again.
+- Jordanes: listing read on Morningstar, not on the company's or the exchange's page.
+- Cauldron: cauldron.bio is another company; the Main Sequence one is cauldronferm.com.
