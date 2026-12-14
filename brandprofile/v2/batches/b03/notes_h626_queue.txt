@@ -1,0 +1,53 @@
+NOTES h626_queue (queue mode), 14 December 2026. Input: in_h626.jsonl, 80 lines, all worked through.
+
+RESEARCHED: 55 records (MAIN 8, WATCH 47). LEFT OUT (DUPS): 25.
+
+MAIN (8)
+- WideOpenWest (WOW!): Route A. Private since 31 Dec 2025 (DigitalBridge and Crestview, EV about USD 1.5bn). Figures are NINE MONTHS to 30 Sep 2025
+  (revenue USD 438.2M, adjusted EBITDA USD 215.8M): not a full year; no FY2025 result was published after delisting. Mark as part-year in any build.
+- Confluent Health: Route C (609 clinics in 35 states, release of Feb 2023; 60+ brands, 1,650 sites of care). No revenue; owners only in a search summary.
+- Spinx: Route C (1,400+ associates; 80+ stores and about 50 car washes). Database revenue estimates not used.
+- HASA: Route C (850+ employees; 14 facilities, 675+ trucks). Wind Point Partners since Jan 2023.
+- Lovenfosse: Route C, low confidence (1,730 employees may be the Belgian Pork Group figure; Trends Top rank from the lead).
+- Envases de Tocancipá: Route B (COP 316.7bn revenue 2024, net profit COP 46.1bn, read in the Supersociedades file). OWNER NOT CONFIRMED: possibly a
+  captive packaging plant in the 'Parque Industrial Femsa' (search summary only). If captive, take it off.
+- Yanfu Investments: Route A on an UNVERIFIED AUM figure (USD 7.7bn, June 2024, Wikipedia infobox without a source); own site states only CNY 10bn (Oct 2020).
+- Siparex (lead: Sigefi Private Equity, its management company): Route A, AUM EUR 4.6bn = USD 5.06bn at the fixed rate: only just over the line; undated.
+
+WATCH (47): no route shown. Start-ups and small firms from investor portfolio pages with no qualifying figure (Astro Mechanica, Basic Capital [USD 25M
+Series A, Aug 2025], Desana, GQ Bio Therapeutics, FireDome, SandwichLab/Lexi, Engate, Brainfish, Cotiss, Lastlink, PHYTunes, Pico MES, PortPro, Atalanta,
+DEScycle, CounterCurrent, Nestrom, Lastro); small or old development-finance projects (Agro Guayabito 1998, Agro Management Uganda 1996, Malawi Mangoes,
+Magriser); DSI Dantech (EUR 76M revenue 2024 pro forma: Route B band, no supporting strength on a page); Phibo (EUR 32M in 2018); Beyond (formerly Qodea,
+Appsbroker CTS; Marlin-backed, no figure); Clay rows whose bracket nothing confirms (CLOUDSUFI, Cobalt MedPlans, Codingal, Colavria Hospitality, Colombo &
+Hurd); ranking-only leads (two Qingdao companies, NEO Pay Iraq, Sharetea, The Rivett Group, Shari's, Position Green, Sino-Ocean Capital); wecom, Dreyer,
+Grupo Laura Otero, Grandcentrix, Fischer (FBC), Hazmasters, Brainvisa, Grupo LMB, Confine Visual.
+
+NO PAGE (written to WATCH with the lead's information marked unverified): Confine Visual (SEC filing too large to open; no company page), Shari's Cafe & Pies
+(sharis.com 403), Position Green (404 / truncated / safety check rate-limited), Sino-Ocean Capital (503 twice), Grupo LMB (not on AREF page 1; page 2 503),
+Colombo & Hurd (colombohurdlaw.com 403), Brainvisa (not on the WestBridge page shown).
+
+LEFT OUT (25): listed 8 (Titas Gas, Burlington, Eqva, TPL Properties, Santos, SeeYA Technology, BYD Electronics, and Lotus Bakeries België as the Belgian
+entity of a listed group); not a separate company 8 (Ramazzotti, Edp Renovables España, IKSO, Ramset, C&D Clean Energy, C21Global Stillwater, Cognitus,
+Lotus counted above); merged away or closing 4 (Appriver, BastionZero, Covis Pharma, Enlighted); not a commercial prospect 4 (BNIC, BASES Stanford, Phoenix
+Partners, Covidence); Russian 1 (Sakhalin Energy); repeat inside the input 1 (Yanfu = Yanfu Investments). No lead came only from a held source.
+
+SITES THAT REFUSED (not retried, not read by another tool): sharis.com (403), santos.com (403), burlingtoninvestors.com (403), colombohurdlaw.com (403).
+Unavailable, not refusals: sinooceancapital.com (503), wecom.co.il (503), aref.es page 2 (503), spinxco.com (522), nestrom.com (404), hasa.com/about (404),
+positiongreen.com (404 and truncated), grandcentrix.net (redirects to an unrelated site), sharetea.com (domain for sale), barchart.com (empty page).
+WebFetch safety check rate-limited once for sinooceancapital.com, myplacehotels.com, positiongreen.com, codingal.com, engate.co.jp (one later attempt only).
+www.ikso.com.co did not resolve (reported, nothing changed). The SEC filing of the Confine Visual lead exceeded the reader's size limit.
+The Valora Analitik file (Supersociedades 1,000 largest, .xlsx, the lead's own source) was read for the two Colombian rows from the copy the page reader
+kept in its own tool-results folder; nothing was saved in the project.
+
+WebSearch: 6 of 6 used (WOW, Confluent Health, Spinx, Envases de Tocancipá, IKSO, Shari's). Figures seen only in search summaries were NOT written as
+figures (WOW FY2024 revenue USD 630.9M; Spinx database estimates; Confluent's investors): they are named in 'outstanding' only.
+
+check.py: all 80 names NEW except POSSIBLE for Spinx (SpinX Games: different company) and Confluent Health (Confluent, Racing Bulls: different company);
+variants: Lotus Bakeries, Sino-Ocean Group, Xiamen C&D, Illinois Tool Works, Falabella = LISTED?; Siemens, IBM = F1 PARTNER; Petrobangla, Qi Card = delivered.
+
+NEW LEADS seen, not researched (not in this input): Azurity Pharmaceuticals (now owns Covis Pharma; check.py NEW), Belgian Pork Group (parent of Lovenfosse;
+NEW), Marathon Telecom (owner of wecom; NEW), MDI NetworX (parent of Clarity Performance Solutions; NEW), My Place Hotels (possible Rivett family brand: not
+confirmed; NEW), Securonix (buying OpenText's SMB security business).
+
+Corrections to the leads: Codingal's office is in Bengaluru (lead: United States); Pico MES is given as USA by Bosch Ventures (lead: Germany); Desana is
+workspace software (lead sector: aerospace); the Covidence found is an Australian non-profit, not the Nordic company of the Unquote record.
