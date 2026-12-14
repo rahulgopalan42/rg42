@@ -1,0 +1,40 @@
+NOTES h562_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (all "Total funding (Crunchbase)" USD 241M-250M; all on the older 48-tab sheet, none on the master).
+check.py run on every name with and without its website: 73 NEW; 7 POSSIBLE, all read and found to be different companies (Clear Blue / ClearGen vs Clear; Montana Renewables vs Monta; Alliance Magnesium vs Alliance Group; Seismic Therapeutic vs Seismic; Harbour Group vs HarbourVest; Papa vs Papara / Papaya Global; Zola vs Zola Electric).
+
+RESEARCHED
+MAIN 17: Route A on a page-stated equity figure (12): FourKites (USD 240M, own site), Hadron Insurance (USD 250M 'capital support', own site), Matchpoint (100+150), Seismic (101+121), AIRNA (60+155), Papa (USD 240M, own site), Moximed (40+91), Salmon (USD 160M equity, TechCrunch), Cloudbeds (USD 253M, company release 2021), Lusha (USD 245M, company release 2021), Zola ('over USD 140M', company release 2018), Yellowbrick Data (44+48+81+75).
+  Route C on indicators (5): Yotel, DRIVECO, Plus Power, Saudi Tabreed, Priority Power Management.
+WATCH 58 (route none; the Crunchbase figure is kept as an unverified lead).
+DUPS 5: Campaign Monitor (part of Marigold), Mariana Oncology (a Novartis company), Onshape (PTC product), SmartSens Technology (listed, stock code 688213), SquareTrade (trades as Allstate Protection Plans).
+
+LEAD FIGURE NOT CONFIRMED / DIFFERENT ON A PAGE
+- Zola: lead USD 241M; the company's own release says 'over USD 140M' (2018).
+- Seismic 222 vs lead 247; AIRNA 215 vs 245; Moximed 131 vs 244 (earlier rounds not on the page).
+- Salmon: lead 249 mixes equity and bonds; equity is USD 160M.
+- Yotel: Starwood's USD 250M (2017) was a 30% stake plus property investment: not counted as equity.
+- DRIVECO: APG's EUR 250M (2023) is 'common equity and quasi-equity', split not stated: no amount counted.
+- Plus Power: page shows project finance and tax equity only: not counted.
+- Tezos: the figure matches a token sale, not equity. Fraction, Colonies, Pioneer Aluminium, Acquco, ClearGen, Rise Growth, Partager: the lead figure probably includes debt, project finance or fund commitments (not confirmed).
+- Tage Zhixing: revenue CNY 526M FY2025 (USD 73.6M) read on Sina Finance; funding 'over CNY 1.5bn' seen only in a search summary (marked estimated / search snippet). It filed for a Hong Kong listing in May 2026: CHECK whether it now trades before it goes on any list.
+- Bluesail Surgical: its site shows 7,000 staff and 130 countries, which read like the parent group's figures; held as WATCH.
+- Acquco: 'more than USD 420M revenue' on a site last copyrighted 2022; held as WATCH.
+
+NO PAGE (written to WATCH with the lead's figure unverified)
+Bungalo (bungalohomes.com HTTP 503 twice); Covenant (covenant.com HTTP 403: refused); Ecological Service Partners (503 twice); LASO (503 twice); Alliance Magnesium (redirects to tergeominerals.com, 503 twice); Hongqing Technology (503 twice); Nutcracker Therapeutics (503 twice); Syneron (www.syneronbio.com did not resolve); Sinovent (www.sinovent.com.cn did not resolve); Yuanxin Huibao (empty page); THINK Surgical (empty page); InterVenn and Augustus (title only); MHX Technology, Bloom Parent, Fumi Technology (no website on the lead, nothing to identify them); Onto (on.to now redirects to an unrelated business).
+Identity doubtful: Moray Energy (the lead's site is a small Chilean consultancy); Silver Creek Midstream (the lead's site is an oil and gas producer, Silver Creek Oil & Gas).
+
+SITES REFUSED OR UNAVAILABLE (not requested again)
+covenant.com: 403. businesswire.com: 403 (one address tried; a wrong guess of mine, nothing used). 36kr.com: security-check interstitial (not read; no other tool used). Tage's own site i-tage.com: 503 twice.
+WebFetch safety check rate-limited once for marianaoncology.com and montanarenewables.com; one later attempt each succeeded.
+Not resolving from this session: www.syneronbio.com, www.sinovent.com.cn (reported only; no settings changed).
+404s: several guessed about/news addresses (yotel, cloudbeds, onshape, squaretrade, liqid, artbio, calahealth, lovol, bondvet): the home page or a linked page was read instead. sauditabreed.com/en/about-us: HTTP 500.
+No curl, no browser agent, no search-engine pages, no crunchbase.com fetch. Wikipedia not used.
+
+WEBSEARCH: 6 of 6 used (Yotel owners, Cloudbeds funding, Lusha funding, Zola funding, Tage listing, DRIVECO/APG). Every figure taken from a search was then read on the page itself, except Tage's funding total and DRIVECO's shareholders (Mirova, Corsica Sole), which are marked as search summaries.
+
+NEWS PAGE READ (signals_checked yes): Matchpoint, Seismic, AIRNA, Papa, Moximed, Salmon, Cloudbeds, Yellowbrick, Yotel, DRIVECO, Plus Power, and 16 WATCH records. Not read (no news page opened): FourKites, Hadron, Lusha, Zola, Saudi Tabreed, Priority Power.
+
+NOT DONE
+- Second sources for owners of Saudi Tabreed, Plus Power, Priority Power, DRIVECO (search allowance spent).
+- Biotechs and energy vehicles on WATCH had one or two page reads each; an investor page or release would settle most funding figures.
+- Sector on the input was 'Diversified & Other' for all 80; sectors were assigned from the pages read, and left as given for the no-page names.
