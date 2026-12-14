@@ -1,0 +1,48 @@
+NOTES h576_queue (14 Dec 2026). Input: 80 lines, all Crunchbase cross-check rows at "total funding USD 175M to 181M" (database rows; crunchbase.com not fetched).
+check.py run on every name with and without its website, and on trading, legal and English forms. No name was on the master, delivered or an F1 partner.
+'Weave' alone answers IN MASTER (Changes Since 18 Nov); 'Weave Living | weave-living.com' answers POSSIBLE: confirm the master row is another company.
+
+RESEARCHED: MAIN 35 (A 27, C 8), WATCH 42 (14 no page), DUPS 3.
+
+MAIN, Route A on a page-stated total or single round (equity_funding unless said):
+ Nuance Pharma (USD 181M Series D, 2020, company milestones), Shift5 (USD 185M, company page), Borealis Biosciences (USD 150M launch funding 2024),
+ cAMPfield (USD 180M Series A, June 2026), Celea (USD 180M financing, July 2026; launched by PureTech), Federato (USD 100M Series D, Nov 2025),
+ Stackline (USD 180M: Goldman Sachs 50M 2020 + TA 130M 2021, stated as a total), Tropic Biosciences (USD 105M Series C, Mar 2026),
+ Antares Therapeutics (USD 177M, press headline on its own site), NexHealth (USD 176M as of end 2022; USD 1bn valuation 2022), Sardine (USD 170M, About page),
+ Muck Rack (USD 180M Series A minority investment 2022, on the page of its law firm Fenwick), Snowplus (USD 125M round, TechNode 2020; weak: one old press report, layoffs reported),
+ Ironbark Financial Group (AUM: AUD 97.3bn funds under management, trusteeship and advice; a combined figure), Arcee AI (valuation above USD 1bn, own blog, Sep 2026),
+ Pinion Insurance (documented backing: 'up to USD 180M' commitment from Barings; NOT confirmed as equity; the fin line is marked estimated).
+MAIN, Route A on rounds I added myself (each round listed in value_orig; sumrounds must not add them again):
+ MarginEdge (18 + 45 + 80 = USD 143M), Enlaza (61 + 100 = 161M), Revel Software (30 + 150 = 180M, press headlines in its newsroom; valuation USD 1bn+ headline),
+ GlycoEra (49 + 130 = 179M), TBM (JPY 1.5 + 3.12 + 1.55 + 2.06 + 13.5bn = JPY 21.73bn = USD 145.6M; loans left out; the SK Group 13.5bn is a 'capital and business alliance'),
+ Heron Power (38 + 140 = 178M), Magenta Medical (55 + 105 = 160M), Normunity (65 + 75 = 140M), GentiBio (20 + 157 = 177M), VectorY (EUR 129M + 74.5M = USD 223.9M at the fixed rate),
+ Step (50 + 100 = 150M read only from titles of press links on its home page: marked estimated and unverified; weakest Route A here; current owner not stated).
+MAIN, Route C (two indicators, no figure on a page): Unigrace New Energy (lead name Yuze Semiconductor; 50 GW wafer capacity, four plants, 2022 unicorn list; subsidiary of
+ Shanghai Xinronghe; registered capital not counted), Weave Living (56 properties in five markets; Warburg Pincus and institutional ventures), Limehome (13,000 units, 13 countries),
+ ANDPAD (1,076 staff; first in its market eight years; capital incl. reserves not counted), Canary Technologies (20,000 hotels, 125 countries), OpenGov (2,000+ agencies, 38 states;
+ owner to confirm: 'partnered with Cox Enterprises'), Percent Technology Group (lead name Baifendian; government data contractor: compliance check needed),
+ Druk Green Power Corporation (3,607 MW, 1,748 staff; a public utility in Bhutan: decide whether it is a commercial prospect).
+
+WATCH with a page: SMARTSCORE (KRW 110bn from Affirma Capital, Feb 2026, instrument not stated, a database summary calls it a convertible note; owner of Majesty Golf; Route B if equity),
+ Zongteng Network (own site 503; YunExpress page shows 1M+ parcels a day and four 777F freighters but does not state the ownership: strong candidate to confirm),
+ Natural Fiber Welding, Skyhawk, CTERA, Monteris Medical (now 'a Zimmer Biomet company'), EdiGene (news stops in 2020), Antheia (USD 56M Series C; USD 80M conditional government commitment),
+ Minerva Project (USD 25M seed only), HiFiBiO, Highnote, Lyric (site is a 'coming soon' page), Centrexion, Elucid (USD 55M Series D; sued by HeartFlow), Seurat, Timberlyne, Accent, Kumquat,
+ Honeycomb Interconnect, Futuring Robot and Yuanli Semiconductor (page title only), Simple Love (Honest Dairy), Style3D, Splend, Santa Ana Bio, Alleviant Medical,
+ Flow Cannabis Co. (site now redirects to the FK+ gummies shop), Baidu Video (now Baisou Video, operator Beijing Xiaodu; link to Baidu not stated).
+No page (WATCH, lead figure unverified): Cascade, MitrAssist, Protego Biopharma, AAT Communications, AutoAgronom, Huantian Wisdom, Alladapt Immunotherapeutics, 5Lmeet,
+ Osler Diagnostics, Smule, FreeCharge, Food52, Juni, OneLogin.
+
+DUPS: Deerma (stock code 301332 on its site), Gu Sheng Tang (HKEX 02273), SK biopharmaceuticals (KRX 326030).
+
+ACCESS. Refused and not requested again by any tool: freecharge.in (403), juni.co (403), food52.com (429), smule.com (the page reader would not fetch it).
+The page reader answered HTTP 503 for cascadepharm.com, mitrassist.com, protegobiopharma.com, aatcomm.com, website.htwisdom.cn, alladapt.com, 5lmeet.com, oslerdiagnostics.com,
+zongteng.com.cn and skbp.com (first address), and 522 for autoagronom.com; each was tried again once or twice with the page reader only, never with curl.
+The page reader's safety check was rate-limited once for alleviantmedical.com, calculet.com.cn, drukgreen.bt and santaanabio.com; one later attempt each worked.
+404: onelogin.com (two addresses), weave-living.com/about-us and /press, seurat.com/news, marginedge.com/about. No curl, no search-engine pages, no crunchbase.com.
+WebSearch: 6 of 6 used (SK Biopharmaceuticals listing, Weave Living, SMARTSCORE, Snowplus, Zongteng (nothing usable), Muck Rack). Figures seen only in search summaries were not used:
+ each figure in the records was read on a page (Fenwick, TechNode, AGIF, stockanalysis.com were opened after the searches).
+
+TO CHECK BEFORE A BUILD: Pinion (not equity), Step (headline-only figures; owner), Snowplus (2020 report; nicotine), Celea (PureTech stake; 'financing' type), Borealis (split of the 150M),
+ Stackline and Muck Rack (possible secondary share sales), Nuance / NexHealth / GentiBio / TBM / Stackline / Muck Rack / Snowplus (last round older than three financial years),
+ Arcee (valuation only, round amount not stated), Ironbark (combined FUM/trusteeship/advice figure; owner unknown), OpenGov and Druk Green (owner), Percent Technology (compliance).
+News page read (signals_checked yes) for 30 of 35 MAIN; not for NexHealth, Step, Unigrace, Weave Living, Snowplus (no news page found or opened).
