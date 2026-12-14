@@ -1,0 +1,64 @@
+NOTES h561_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity_funding rows, USD 250M to 263M). All 80 handled.
+
+RESEARCHED
+MAIN 28: Stax (A), Flexe (A), RWDC Industries (A), TOCA Football (A, also C), Spectro Cloud (A), CatalYm (A), Atavistik Bio (A), NiKang Therapeutics (A),
+Wilson Wolf Corporation (A on EBITDA), Strand Therapeutics (A), Hexagon Bio (A), Harbor Health (A), Cloudian (C), Dian Xiaomi (C, low), Fundamental (A),
+Meter (A), Clutch (C), Cora (A), Deep Green (A backing, low), Firehawk Aerospace (A; now Firehawk Defense), Ring Therapeutics (A), TaxBit (C),
+Diagonal Therapeutics (A), Aven (A), TOPI Imaging Technology / TowardPi (A), Qualia (A), Sterlite Electric (C), Suki (B).
+WATCH 44 (no route shown on a page). With a page read (31): v2 Ventures, Pristine Sun, Finnforel, Antiy Technology Group, Immuta, Ensoma, Repertoire Immune
+Medicines, Frontier Medicines, Cortica, Tencent Trusted Doctors, Imvax, Full-Life Technologies, Chayora, Snapdocs, Sineva, Baihe, SpinQ Technology,
+AbsoluteCARE, Aer Soleir, Merge Labs, ibibo Group, EVERFI, NantOmics, Zero Gravity Aircraft Industry, MariBank, Atomic Machines, bit.bio, BRIDGE Housing,
+Taobao Movie, Adjust (parent's page only), Marea Therapeutics (site returned only its menu).
+
+no page (13, written to WATCH with the lead's figure marked unverified):
+Fresh Easy (503 twice), Fulcrum Bioenergy (host not resolved; Wikipedia title 404), Weimai (host not resolved), Jiangsu Shekoy (no website in the lead; no
+search left), Tessa Therapeutics (empty page; Wikipedia title 404), Stemirna (host not resolved), Sirin Labs (522), Luxe Minerals (safety check
+rate-limited, then 503), LinkDoc Technology (403), Provu (site redirects to an unrelated address), Outrider (empty pages), AgBiome (503),
+Cardiac Dimensions (empty pages). Fulcrum, Tessa, Sirin Labs, Provu and AgBiome may no longer trade: not confirmed on any page.
+
+LEFT OUT (DUPS 8)
+In master: FPL Technologies (= OneCard, confirmed on getonecard.app). Listed: Ausnutria Dairy (HKEX 1717, read in its 2025 results announcement),
+Acepodia (Taipei Exchange Emerging Stock Board: OTC question). Closed: FreeWire Technologies. Merged away: Lafarge India (Nirma, 2016; Nirma is on the master).
+Not a separate company: Clumio (Commvault), Nalu Medical (site redirects to Boston Scientific), Rong360 (brand of Jianpu Technology, OTCQB: AIJTY: OTC question).
+OPEN QUESTION TOUCHED: Acepodia and Rong360/Jianpu trade over the counter only. If the user decides OTC companies count as non-public, Acepodia qualifies on
+funding stated on its own site (USD 109M Series C 2021 + USD 100M Series D 2023) and should be moved to MAIN.
+
+FUNDING (rule 3)
+Rounds added by me: RWDC USD 263.1M (4 rounds, company press page), Spectro Cloud USD 235M (4), Atavistik USD 260M (4), NiKang USD 250M (2),
+Hexagon Bio USD 247.3M (4), Ring USD 203.5M (2), Diagonal USD 253M (2), Cora USD 153M (3, undated), Qualia USD 120M (2; earlier rounds not on the page),
+Harbor Health USD 258M (stated total of 128M+ as of Jan 2024 plus the Sept 2025 round of 130M; one trade-press article).
+Totals stated by a page: Aven 'USD 400M+ equity raised', TowardPi RMB 1.5bn cumulative financing, TOCA 'approximately USD 100M' (undated headline).
+Single stated rounds: Stax USD 245M Series D (2022), Flexe USD 119M Series D (2022), CatalYm EUR 140.8M Series E (Dec 2026), Strand USD 153M Series B,
+Fundamental USD 255M Series A, Meter USD 170M Series C, Firehawk USD 150M+ Series D, Suki USD 90M (Route B).
+Not counted as equity: Wilson Wolf's USD 257M (Bio-Techne bought a 20% stake; the company qualifies on trailing EBITDA of USD 55M, 2023), Pristine Sun's
+USD 250M 'capital commitment', Tao Piao Piao's RMB 1.3bn stake purchase. Deep Green's GBP 500M from Octopus Energy Generation: form not stated (written
+as backing, low confidence).
+Partial figures left on WATCH: Frontier Medicines USD 80M (2024), Ensoma USD 53M (2025), Imvax USD 29M (2025), bit.bio USD 25M (2026).
+
+SITES REFUSED (final; not requested again): flexe.com (403), harborhealth.com (403), linkdoc.com (403), adjust.com (429).
+Safety check rate-limited once: luxeminerals.com (one later attempt: 503).
+Hosts that did not resolve in this session (reported, no settings change asked): www.fulcrum-bioenergy.com, www.myweimai.com, www.lafarge.in, www.stemirna.com.
+503 / 522: fresheasy.co.kr (twice), agbiome.com, goibibo.com, luxeminerals.com, sirinlabs.com (522).
+Empty pages from the reader: tessacell.com, outrider.ai, cardiacdimensions.com, mareatx.com (menu only), nuvoco.com, ausnutria.com.hk.
+404: several guessed news/about pages and Wikipedia titles (Ausnutria, Fulcrum BioEnergy, Tessa Therapeutics).
+A PDF (Ausnutria's 2025 results announcement) was stored by the page reader in its own tool-results folder, not in the project; pages 1-2 were read for the
+stock code. Nothing was saved in the batch folder.
+WebSearch: 6 of 6 used (Flexe, Harbor Health, Wilson Wolf, Meter, Stax, Ausnutria). Every figure written was then read on a page; one item seen only in a
+search summary (Merck KGaA completing its purchase of Bio-Techne, Dec 2026) is in Wilson Wolf's `outstanding` as unread, not as a fact.
+
+POINTS FOR THE BUILD / REVIEW
+- BRIDGE Housing: two scale indicators on its site, but it is an affordable-housing organisation and very probably a non-profit; its legal status was not on a
+  page read, so it is on WATCH with that note rather than MAIN or DUPS. Decide before use.
+- Fundamental's site lists a Formula 1 case-study video (Aug 2026) and names AWS and SAP as partners; it also has a paid partnership with LA Galaxy / AEG.
+- Firehawk Aerospace now trades as Firehawk Defense (munitions propulsion): category check noted in `compliance`.
+- Stax, Flexe, NiKang, Ring, Qualia, RWDC qualify on funding of 2020-2023; RWDC's home page links an unread 'Grant of Waiver Announcement'.
+- Wilson Wolf: ownership in transition (Bio-Techne 20%, option on the rest); EBITDA figure is from early 2023.
+- Meter may already be on the user's computer-networking list of 1 Dec 2026, and Adjust is on the marketing list (as an AppLovin unit): not checked against those.
+- MariBank: parent not named on its site; if it is a listed group's unit the same-brand subsidiary question applies. ibibo Group (Goibibo) and Taobao Movie
+  (Tao Piao Piao) are own-brand units of listed MakeMyTrip and Damai Entertainment (Alibaba): kept on WATCH with the parent marked.
+- Tencent Trusted Doctors: its address redirects to medlinker.com ('Future Doctor'); no page links the two.
+- Antiy: Chinese state-linked cybersecurity vendor; US lists not read.
+- check.py POSSIBLE answers judged different companies: Flexe, Immuta (Immutable), Hexagon Bio (Hexagon), Frontier Medicines (Front), Cora (Coralogix, Coral),
+  Aven (Aventurine, Avenue One), BRIDGE Housing (Bridge stablecoin).
+- Sector was 'Diversified & Other' on every input line; I set it from the page where one was read (no-page rows keep a guess from the name or stay as given).
+Scratch: scratch_h561/ (w.py, main.py, rest.py, args.txt). No web pages saved.
