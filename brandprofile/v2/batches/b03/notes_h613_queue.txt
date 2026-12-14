@@ -1,0 +1,64 @@
+NOTES h613_queue (queue mode, 80 input lines, researched 14 Dec 2026)
+
+COUNTS: MAIN 9, WATCH 46, DUPS 25. No lead came from a held source (checked against the list in the task); none skipped for that reason.
+Two leads worth a second look for the held-source rule, both researched: Creative ITC (lead is ldc.co.uk's case-study site map file: a site map, not on the held list) and
+ADVANS CAMEROUN (IFC disclosure page: class A, kept).
+
+MAIN (9)
+ A  Rivage Investment (AUM EUR 8.2bn at 31 Dec 2025, own site; owner not stated)
+ A  Square Group, Bangladesh (USD 3bn turnover and 70,000 staff in a Daily Star interview of 26 Jul 2025: a press figure, kind "estimated"; Square Toiletries was
+    delivered in b03 and Square Pharmaceuticals is probably listed: decide whether the group is a separate prospect)
+ A  UQ Communications (parent backing only: capital and capital reserve JPY 142.0bn from KDDI, JR East, Kyocera, Daiwa, MUFG; entered as operating_budget, NOT as equity
+    funding; no revenue or subscriber figure; may be a same-brand unit of listed KDDI: weakest of the A rows)
+ C  Wissen Technology (5,000+ staff, 7 countries; Clay revenue bracket unconfirmed; Wissen Infotech is the same site and went to DUPS)
+ C  Yape (17M monthly active users, loan book S/ 2,300M; Credicorp business; owner not named on the pages read)
+ C  Stampen Media (about 1,500 staff, 16 newspapers; lead revenue SEK 1.09bn not re-read; owners not found)
+ C  VXI Global Solutions (thin: '40K+' unlabelled on its About page, Bain Capital portfolio since 2022)
+ C  GetixHealth (thin: 1,500+ staff per H.I.G., invested 2025)
+ C  Otonomee (thin: 700+ staff, nine countries, Deloitte Fast 500; its own site also says 'more than 300')
+ News page read (signals_checked yes): Rivage, Square Group, VXI, Yape. Not read or undated: Wissen, UQ, GetixHealth, Otonomee, Stampen.
+
+WATCH (46)
+ Close to qualifying / to follow up:
+  Col Giovanni Paolo (Oaktree 70%, grid components, NOT a salami maker): EBITDA about EUR 25M on revenue about EUR 90M (2021) seen only in a search summary
+    (milanofinanza); marked estimated, 'search snippet of ...'. A page-stated figure would make it Route A.
+  American Renal Associates: believed to be today's Innovative Renal Care (240+ centres, 16,000 patients, 28 states on innovativerenal.com) but no page states the link.
+  WOM Colombia: 7M customers, sold to SUR Holdings in Jan 2025; in reorganisation and in a brand dispute (search summaries); NOT the delivered WOM (wom.cl).
+  VSS Capital Partners (Veronis Suhler Stevenson): USD 4bn cumulative committed capital, below the AUM threshold.
+  City Barbeque: only search summaries (61 locations, AUV USD 3.3M); GLD: sports-league licensee, H.I.G.-backed, no figures; Kaleido: strong named customers, no figures.
+  Pingluo County Yangguang Coking: rank 44 of the Ningxia private top 100; the RMB 1bn to 5bn band is my inference from the page's tier counts, not entered as a figure.
+ no page (lead's figure or name only): Kinyeti Capital Ltd, NextHive (cohive.space did not resolve), Demetra (astorg.com 429), Winsome Green (not in the readable part of
+  the Advantage Partners page), Skylight Hotel Group (grandskylight.com 404), TSN Supermarket (not attempted: no known site), City BBQ (403), Anadolu Grubu (redirect
+  loop; I believe it is the Istanbul-listed AG Anadolu Grubu Holding: would be DUPS once a page confirms), Qingdao Deshengze Trading, AUTOMOTRIZ ITALOAMERI (name cut
+  short in the source), Creative ITC (403), Nine AM (ctee.kr returned one word), Cinch (investor page has no text).
+ Small or early-stage, one page each: American TV. (the Crunchbase USD 10bn+ row is baseless: a comparison website), Arrakis Therapeutics, Audette, Creative Car Park,
+  FundaMental Pharma, NutriTech Baltics, Prismlab, Black Sheep Foods, Cincera Therapeutics, Massive Bio, Advans Cameroun, Pokeworks, Grupo Adolfo, Nafarco, US Mobile,
+  Array, Auditoria.AI, Funico International, PRM Technology, DubGuild, Blackbox AI, Mazika, Kalto (Kaszek shows 'exit'; site redirects elsewhere), KMR Holding
+  Pédagogique, Demeures Caladoises, Wisdom (Shanghai Huasenwei).
+
+DUPS (25)
+ master / delivered: Verition (b03), RaceTrac Petroleum (master), Sri Chaitanya (master), Coopecarn Girona (= Costa Brava Mediterranean Foods, b03; site redirect),
+  Kemin Europa (regional entity of Kemin Industries, master), Empiric Earth (2026 merger of Nexar and Nauto; Nauto is on the master: for the duplicate review),
+  RaceWay (taken as RaceTrac's franchise brand; not confirmed on a page).
+ listed: Royal Caribbean Cruises, Vinci Compass, Watt's (Santiago: WATTS), Odigeo (eDreams ODIGEO). For three of these the investor page shows stock and SEC sections
+  but the exchange and ticker were not on the text returned.
+ not a separate company: Amazonprime, American Airlines Cargo, Amgen Australia, Anheuser Busch Companies (same-brand US unit of AB InBev: reviewable), Keyence
+  International (Belgium), Stevanato Group Denmark, TRAFIGURA ENERGY COLOMBIA, American Radiology Services (RadNet), Perrier-Jouët (Pernod Ricard brand), Drivemode
+  (Honda unit; Honda is an F1 partner), Wissen Infotech (same site as Wissen Technology).
+ other: Russian Railways (Russian), Emergence Therapeutics (acquired by Lilly 2023), Volleyball World (rights holder).
+ Written without a page read, on the name and check.py only: Amazonprime, American Airlines Cargo, Amgen Australia, Keyence Belgium, Stevanato Denmark, Trafigura
+  Energy Colombia, Kemin Europa, Russian Railways, Volleyball World, RaceWay.
+
+CRUNCHBASE LEADS (8 lines, 'revenue USD 10bn+' rows): none confirmed; all are units, brands or listed groups (Amazonprime, American Airlines Cargo, Royal Caribbean,
+ Amgen Australia, Anheuser Busch, Russian Railways -> DUPS; American TV., Anadolu Grubu -> WATCH). No crunchbase.com page fetched.
+CLAY LEADS (6): Vinci Compass and Watt's listed; Wissen Infotech/Wissen Technology one company (Route C on indicators); WOM Colombia WATCH; Yape Route C. No Clay
+ revenue bracket was confirmed on a page.
+
+REFUSED SITES (final, not retried by any tool): watts.cl 403; astorg.com 429; citybbq.com 403; qsrmagazine.com 403; creative-itc.com 403; perrier-jouet.com 403;
+ aacargo.com 403. bebeez.it pay wall after the first paragraph (only the open paragraph used). nomnom-prod.citybbq.com (a citybbq.com address in search results) not opened.
+Did not resolve or errored (not refusals): www.squaregroup.com, cohive.space (DNS, reported only), www.wom.co (DNS temporary failure), anadolugroup.com (redirect loop),
+ advansgroup.com (503), colgp.it (empty page), kddi.com group page / vxi.com/locations / usmobile.com/about / wissen.com/about-us and /news / grandskylight.com (404).
+WebSearch used: 6 of 6 (Skylight Hotel Group, WOM Colombia, City Barbeque, Square Group, Yape, Col Giovanni Paolo). Wikipedia: one page (es, Watt's).
+check.py run on every name, with website where given, and on trading / parent / former names (Costa Brava Mediterranean Foods, Nauto, VSS, Innovative Renal Care ...).
+Python: the venv in the brief no longer exists; system python3 -I was used (check.py needs only the standard library).
+Scratch: scratch_h613/w.py (record writer), args.txt. No web page saved.
