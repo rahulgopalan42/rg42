@@ -1,0 +1,44 @@
+NOTES h577_queue (queue researcher, 14 Dec 2026). Input: 80 Crunchbase cross-check leads (cb_equity_100m_private_active), USD 171M-175M rows.
+check.py run on every name with and without its website: all NEW; POSSIBLE answers were other companies (Felix, FineToday, Kakao Mobility, SenseCare, Matrix, Emergent, Tiger Corporation).
+Also checked: parents and former names (Insurify, TMX Group, Kakao Entertainment, RayNeo, Zego, ASSA ABLOY, RateGain, Evernorth, Groupe Pierre Schmidt ...).
+
+RESEARCHED
+MAIN 27: Route A 18 (Azafaros, Glow, Higharc, TeraDAR, BigHat Biosciences, RoadRunner Recycling, QL Biopharma, Kynexis, MPOWER Financing, ShopMy, CScale,
+  Kepler Communications, Machina Labs, Deep Intelligent Pharma, Outdoorsy, Defense Unicorns, Mazama Energy, uberall);
+  Route B 2 (Ulab Systems, Efficient Computer); Route C 7 (Summit Ridge Energy, Eoroom Technology, Matrix Pharma, Bloom & Wild, Yanara, Harmoni Towers, SIRCLO).
+  Funding basis: total stated on a company page: BigHat (USD 223M), RoadRunner (USD 149M), CScale (USD 188M), uberall (EUR 143M), Kynexis (Series A EUR 97M);
+  one round stated on a company page or in headlines on the company's own news page: Glow (USD 180M, valuation USD 1.2B), TeraDAR (USD 150M), Kepler (USD 430M Series D),
+  Machina Labs (USD 124M), Mazama (USD 135M), Defense Unicorns (USD 136M, valuation USD 1B), Efficient Computer (USD 97M, valuation USD 650M);
+  rounds added by me: Azafaros (EUR 25M + 132M), Higharc (USD 40M total + 53M + 95M), QL Biopharma (RMB 500M+ and ~300M), Ulab (USD 6M + 18M + 54.5M; USD 20M note excluded);
+  valuation: ShopMy (USD 1.5B, company blog), Deep Intelligent Pharma ('several billion US dollars' on its site; entered at the USD 1B floor: a judgement, flagged);
+  press only (kind estimated): MPOWER (Technical.ly 2021: USD 25M + 5M + 100M), Outdoorsy (Global Venturing 2021: equity 'over USD 170M').
+  Buying signal worth a look: Defense Unicorns sponsors a NASCAR Cup car (Spire Motorsports, April 2026).
+WATCH 50: no route shown on a page. Subsidiaries: Compare.com (Insurify), VettaFi (TMX Group; now branded TMX VettaFi), MDLIVE (Evernorth), Level Home (ASSA ABLOY),
+  Sojern (RateGain), Stoeffler (Groupe Pierre Schmidt). One round below the threshold on a page: Zhiran Medical (RMB 300M), Denovo Biopharma (RMB ~300M, 2020).
+  Debt only on a page: Surf Internet (USD 407M ABS). Likely large but nothing stated: symplr, InfluxData (2,600+ enterprise customers), League, Solo.io, TigerGraph, Nylas, Mux, Outside.
+  Identity doubts: Advanced Telecom Group (the lead's site is a small Arkansas telephony installer: the Crunchbase row is probably another company);
+  Felix Pharmaceuticals (site carries casino links; staff and plant numbers look like a parent group's); INBRACE (inbrace.com redirects to InSmile Braces, (c) Lorelli Technologies);
+  Alisports (site now shows only 橙狮体育 / Orange Lion Sports; may be an event operator = rights holder; owner not stated);
+  ZEGOCLOUD (check.py says ALREADY DELIVERED for 'ZEGO | zego.im', but the delivered Zego looks like the UK insurer zego.com; link to 即构科技 not stated on a page).
+DUPS 3: Falcon Technology (= RayNeo, already delivered b03; site rayneo.cn); Kakao M (merged into Kakao Entertainment, already delivered b03; newsroom.kakaoent.com);
+  Ultraleap (in administration since 19 Oct 2026, per its own site).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified)
+GermanSubCo (no website in the lead; a search summary calls it the German holding subsidiary of Vulcan Energy Resources: if so, not a separate company);
+Isabers (503 twice); Celframe (no answer twice); F-Tranzacts Group (404); HAGL Myanmar (503 twice; Myanmar: compliance not checked); FMX (403, refused);
+Neurolens (503 twice); Hangzhou DAC Biotech (host did not resolve); Zhidian Automobile (503 twice); Songtradr (pages returned a title only).
+Matrix Pharma had no website: researched from one trade article (medicaldialogues.in); the Rs 1,445 crore Kotak investment matches the Crunchbase amount, instrument not stated.
+
+ACCESS
+Refused and left: fmx.com (403), outdoorsy.com (403; a trade article was used instead), mpowerfinancing.com (405; a press article was used instead), crowdfundinsider.com (403, twice on two articles before I stopped).
+WebFetch safety check rate-limited once for mdlive.com, stoeffler.com, cscale.ai, kepler.space: one later WebFetch attempt each succeeded; nothing was read with curl.
+Hosts that did not resolve in this session: www.kakao-m.com, www.dacbiotech.com (reported only).
+Empty or 404 pages: symplr.com home and about (no text), shopmy.us home (no text), several /press or /about addresses (404).
+No crunchbase.com page fetched. No search-engine results page fetched. No curl used. WebSearch: 6 of 6 used (MPOWER, ShopMy, Outdoorsy, Matrix Pharma, GermanSubCo, Kakao M); figures seen only in search summaries were not used.
+
+CAVEATS
+- Dates for Summit Ridge (GIP deal), Kepler (Series D year), Mazama and symplr items are read from link or image addresses, as marked in the records.
+- Head office country left blank where no page read states it (League, uberall, Kepler, Nylas, Solo.io, TigerGraph, OM1, Sense, ShopMy, Outside, symplr, Efficient Computer, Emerge, Mux, Glow, Level Home ...).
+- F1 ties in customer_overlap / category_conflict come from the project roster in brief_check.md (names only), not from a partner page read today.
+- News page not read (signals_checked "no") for: MPOWER, ShopMy, Outdoorsy, Matrix Pharma, uberall among MAIN.
+- Route C records rest on company-stated indicators only (Eoroom, Bloom & Wild, SIRCLO, Harmoni Towers, Yanara, Summit Ridge, Matrix Pharma).

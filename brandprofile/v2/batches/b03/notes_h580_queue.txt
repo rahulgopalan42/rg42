@@ -1,0 +1,72 @@
+h580_queue (queue mode, 14 Dec 2026). INPUT in_h580.jsonl: 80 lines, all handled (Crunchbase cross-check leads, USD 155M to 160M).
+
+RESULT: MAIN 22 (A 14, C 8), WATCH 55 (12 no page), DUPS 3. 22 + 55 + 3 = 80.
+
+check.py: run on every name with and without its website (all NEW; the five POSSIBLE answers were other companies: Beyon, PointClickCare,
+Revolut, Clear, Forter), and on other forms: Sensor Tower, JobGet, Karman, Clearer, AtlasBase, Bow River Capital, Coinstar (IN MASTER:
+sister of ecoATM), Yingdao / 影刀, Newsonic, Saky / 薇美姿, Meiyou / 美柚, Weimai / 微脉, Geely, Zhejiang Geely Holding (IN MASTER, left out),
+Balaji Wafers (ALREADY DELIVERED b03), Hungritos, Castle Tech, Soltecture, Corheart, 核心医疗, Synyi AI / 森亿智能, BeyondAI, Motatos, Danone,
+Utilidata, Twist Bioscience, FG Imperii, Omnidea, Spitfire Audio, Prime Insights, Exmox, 食行生鲜, 瑞云冷链, 沃飞长空, 千顾科技, 中科时代, FRDジャパン.
+The venv python named in the briefs no longer exists; check.py ran with the system python3 -I.
+
+MAIN
+Route A on a company-stated total or round: Aonic (revenue 'USD 450M+' on its home page, no year), Pontera (USD 160M total, own blog of
+  Dec 2023), HqO ('$200M+' total, own page; not said to be all equity), Sling Therapeutics (USD 123M Series C, Sep 2026), Zanskar
+  (USD 115M Series C, Jan 2026; the USD 40M development financing is entered as debt), Scan.com (USD 220M raise on its home page, undated,
+  investors not named), Numeral (USD 100M Series C, exactly at the line, undated), Connecteam (USD 120M Series C on its own press page).
+Route A on rounds I added myself (sumrounds must NOT add them again): Aerin Medical (48 + 60 + 32.5 = USD 140.5M, own news page),
+  Clear Labs (16 + 21 + 18 + 60 + 30 = USD 145M, own news page), Splice (4.5 + 57.5 + 55 = USD 117M, TechCrunch headlines on its tag
+  page, kind estimated), Hammerspace (100 + 56 = USD 156M, one SiliconANGLE article, kind estimated).
+Route A on a publication: groundcover (USD 100M Series C, SiliconANGLE 29 Jul 2026, exactly at the line; valuation USD 500M as it cites
+  CTech), Lansweeper (EUR 130M investment by Insight Partners in June 2021, Wikipedia only, kind estimated; may include a purchase of
+  existing shares; company site refused).
+Route C (thin, indicators from the company's own site): CarOnSale (about 40,000 dealers, 20+ European markets, Mercedes-Benz partner),
+  Topia (enterprise customer logos, 4 countries; bought by Bow River Capital in 2025), Iscon Balaji Foods (750,000+ t of potatoes a year,
+  35+ export countries), Newsonic / Xinsheng Semiconductor (3bn+ filters shipped, 100+ customers), ecoATM (7,500+ kiosks, 50M+ devices;
+  Apollo ownership per Wikipedia's 2016 account), LogicGate (Gartner, Forrester, IDC leader rankings, named customers), Showpad (2,000+
+  customers, IDC and Aragon rankings), Weimai (2,500 to 4,700 partner hospitals, 700,000 daily users; the page's two hospital counts
+  disagree). Topia, LogicGate and Showpad are the weakest: no size figure at all.
+Signals read (news page) for 16 of 22 MAIN; not for Lansweeper, Connecteam, Scan.com, Hammerspace, ecoATM, Showpad (no dated news on a
+  page I could open).
+
+WATCH (no route shown on a page; the lead's Crunchbase figure is kept as unverified)
+XVERSE (calls itself a unicorn, no figure), Core Medical Technology, CSA Medical, tZERO (SPAC merger with FG Imperii pending: would then be
+listed), Synyi, Big Health, Yingdao / ShadowBot, Beyond Limits / BeyondAI (Aramco, BP, QatarEnergy logos: worth a second look), FRD Japan,
+Kernel, BeatBread (funding probably credit lines), Curative (worth a second look: a real insurer in Texas and Florida), Kate Farms,
+Matsmart, Aerofugia (Geely links in its footer), Meiyou, Ostendo, Neuros Medical (one round of USD 56M), Francis Medical (J&J-led
+financing, no amount), Point C Health, Rythm Health, Revolution Foods, Snagajob (owned by JobGet since Nov 2024, Wikipedia), Akamis Bio,
+Sparrow Pharmaceuticals (one round of USD 95M: a Series A on a page would qualify it), Sinsegye, Weimeizi / Saky (worth a second look: a
+national toothpaste brand, no figure on its site), Centerfield, KSQ Therapeutics, MORROW (a 'S$200 Million Vision' headline, not said to
+be funding), Petfolk, VBA (125 employees), Credit Sesame, Overjet, Nuclera, Virtuous, Luma Health, Trugo Tech (one round of RMB 700M,
+about USD 98M, on its own site: worth a second look), Fortera, Karman (formerly Utilidata), Adcytherix (title only), Clearer (formerly
+AppHub, by redirect), AtlasBase (Atlas Data Storage, by redirect).
+no page (12): Ruiyun Cold Chain (title only), WWEC Holdings (no website; one search found only database profiles, not used), Huisheng
+Biopharmaceutical, Chemsemi, Binhui Biotech, Zenitar (HTTP 503 twice each), SulfurCell (parked domain for sale), SoftWheel (empty page),
+Evox Therapeutics (403), 58fangdai (domain now an unrelated streaming site), FreshMarket (title only), Ashita Group (404).
+
+DUPS (3)
+Closed: Orbex (ceased operations 18 Feb 2026, Wikipedia). Merged away: Data.ai (its own site: acquired by Sensor Tower). Listed: Archean
+Chemical Industries (NSE and BSE since 21 Nov 2022, Business Today). No rights holder, public body or master repeat in this input.
+
+TO DECIDE / CHECK
+- Sensor Tower (owner of data.ai) checks NEW and is in no input of mine: a lead for the queue.
+- Aonic AB (publ): its investor page did not load; whether shares or only bonds are listed is open. Listed shares would move it to DUPS.
+- tZERO: leaves the non-public universe if the FG Imperii merger closes.
+- SulfurCell, 58fangdai, SoftWheel: probably no longer trading, but no page says so; kept on WATCH as 'no page', not put with the closed.
+- Core Medical, Synyi, Meiyou, Weimeizi are joint-stock companies (股份有限公司): listing status not confirmed on a page.
+- Country is blank where no page supported it (Splice, Scan.com, Showpad, Big Health, Nuclera, Clearer, AtlasBase, SoftWheel, Evox, WWEC).
+  Connecteam's 'Israel' and Hammerspace's, Numeral's, Pontera's 'United States' rest on press coverage or the market served, not a
+  head-office statement.
+- Ownership type is 'requires verification' on 54 records: 'venture-backed' was kept only where a page names investors or a round.
+- Search summaries gave totals I did not read on a page and did not use: groundcover USD 160M, Connecteam USD 160M and USD 800M+
+  valuation, Hammerspace about USD 157M and a 2026 round.
+- Chinese semiconductor and AI names (Newsonic, XVERSE, Sinsegye): US export-control and 1260H lists not checked.
+
+ACCESS
+Refused and not requested again: lansweeper.com (403), evoxtherapeutics.com (403), finsmes.com (403, three tag pages requested in one
+batch before the first answer came back), morganstanley.com (403).
+Server errors, not refusals: huishengpharm.com, chemsemi.com, binhui-bio.com.cn, zenitar.com.cn, archeangroup.com (503 twice each).
+WebFetch safety check rate-limited once for seven sites in one batch (beyond.ai, softwheel.technology, frd-j.com, kernel.com,
+aerinmedical.com, katefarms.com, matsmart.se); each was tried once more later with WebFetch and answered. No curl used.
+Not found (404) on guessed sub-pages of many sites. crunchbase.com was not fetched. WebSearch: 6 of 6 used (Archean, Hammerspace, WWEC,
+Connecteam, groundcover, Pontera). No git.

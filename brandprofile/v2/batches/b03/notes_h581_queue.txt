@@ -1,0 +1,37 @@
+NOTES h581_queue (queue mode, 80 Crunchbase cross-check leads, all "Total funding (Crunchbase) USD 151M-155M"). Researched 14 Dec 2026.
+check.py: every name run with and without its website: all NEW (older 48-tab sheet note), except Qualified Health = POSSIBLE "Qualified" (a different company, sales software; kept).
+Also checked: Sabancı Holding = LISTED? (parent of Sabanci Renewables: subsidiary kept and marked); Priority Technology Holdings = LISTED?; Veralto, Halozyme, HealthEdge, BSO, Joyson Electronics = NEW.
+
+RESEARCHED: MAIN 17
+ Route A, funding stated on a page or rounds added: Pairwise Plants (stated total 155), Qualified Health (30+125), Rad AI (company states "nearly $150M"), TabaPay (155 fundraise led by FTV; equity not stated),
+   Otrium (120, 2021), Sendoso (stated total "over $152 million"), JOYNEXT (CNY 720M, 2020; subsidiary of Joyson Electronics), GB News (GBP 60M + 60M; Wikipedia only), Sun Cable (AUD 210M Series B 2022, BEFORE its 2023 administration: caution).
+ Route A, parent backing: Sabanci Renewables (wholly owned through Sabanci Climate Technologies by listed Sabancı Holding; no figure of its own).
+ Route B: Ethernovia (Series B "over $90 million", Porsche SE and Qualcomm Ventures as backers), Tenpoint Therapeutics (Series B equity USD 85M; the USD 235M headline includes a USD 150M loan).
+ Route C: Sitetracker (equity 66 verified; 400 staff, named telecom and utility customers), Quantum Lending Solutions, TactoTek, Sauce Labs, Babycare (sales ranking, 90M users, IPO tutoring).
+   The Route C cases for Quantum Lending Solutions, TactoTek and Sauce Labs rest on the companies' own pages: low confidence.
+RESEARCHED: WATCH 32 with a page read (no route shown): Beond, Carrick Therapeutics, MAGIX, Pocket Gems, X-Rite, Genalyte, Anaveon, Zhichi Technologies, Casma Therapeutics, Snap Kitchen, Eclypsium, Pintu,
+   Kaishu Jianggushi, AmbAgon Therapeutics, PatientsLikeMe, SciNeuro, Plastiq, Automox, CONTI Capital, Flywheel.io, General Medicine, Trust Mutual Life, Venn, Ellevest, Wunderkind, ARLDN Capital Partners,
+   One Moto, Ancora Heart, Motatos, zolar, Chexiang, RadRock Tech.
+   Distress or shrinkage found: Beond (December 2026 scheduled flights suspended; Moscow route listed), Motatos (DACH shop closed May 2026), zolar (restructuring, installer business sold to Sollit), Ellevest (robo business sold to Betterment), Casma (no news since Feb 2024).
+LEFT OUT (DUPS 8): Practice Fusion (part of Veradigm), Statsig (part of Amplitude), GVK Energy (insolvency, CIRP), InterCloud (acquired by BSO; site redirects), Major League Volleyball (rights holder),
+   UST HealthProof (site redirects to HealthEdge), Elektrofi (acquired by Halozyme), Prepared (now part of Axon).
+   Possible new leads seen but NOT researched: BSO (bso.co), HealthEdge (healthedge.com), Sollit, Veralto / Pantone.
+
+NO PAGE (23, written to WATCH with the lead's figure marked unverified):
+ HTTP 503 (site unavailable to the page reader; one retry for some, none answered): Locanabio, Innoforce Pharmaceuticals, Tiandi Hexing, Interius BioTherapeutics, Galloping Horse, Mighty Buildings, LeCloud, TopOlefin Technology,
+   ROOBO, ELEMENT Insurance, Citycloud, Snapmaker, Bryn Pharma.
+ Refused (final for the site, not read by any other tool): gkht.com 403, goldentec.com 403, waterwipes.com 403, 3i.com 403 (WaterWipes), finovafinancial.com HTTP 445, haohaizi.com HTTP 514.
+ Did not resolve in this session (reported only; no setting was or should be changed for it): novusbank.com, qianbaocard.com, chowsinglive.com.
+ Empty page: grit-bio.com. No website on the lead: Phase One Lionheart.
+ For these I did NOT try two alternative sources each: the six searches were spent on companies with more Formula 1 relevance, and Wikipedia had no article at the guessed address for Mighty Buildings, Plastiq, Pocket Gems and WaterWipes. They need a search-led pass.
+ WaterWipes: the 3i investment of about EUR 145M appears only in a search summary: recorded as kind "estimated", source "search snippet of ...", counts for nothing.
+
+OTHER REFUSALS AND FAILURES: xrite.com 403 (X-Rite written from Wikipedia); patientslikeme.com 403 (written from Wikipedia); gbnews.com redirects automated readers to a paid gateway (tollbit.gbnews.com): treated as a pay wall, not read
+ (GB News written from Wikipedia); citybiz.co 403 (the Sitetracker "nearly $200 million total" could not be read: not counted); joynext.com HTTP 500, bc-babycare.com 503, suncable.sg 503 (written from press or Wikipedia; a second
+ company address was not tried); the page reader's safety check was rate-limited once for xrite.com and tabapay.com (one later attempt each: tabapay.com then opened, xrite.com answered 403).
+ crunchbase.com was not fetched. No curl, no script requests: WebFetch only.
+WEBSEARCH: 6 of 6 used (Sitetracker, Sendoso, Tenpoint, WaterWipes, Babycare, JOYNEXT). Figures seen only in search summaries were not used unless the page was then opened.
+SIGNALS: signals_checked "yes" on 26 records (11 MAIN, 15 WATCH); signals_checked "no" for the rest (no news page, or only the home page read).
+CAVEATS FOR THE BUILD: (1) Sendoso's company blog page is dated 9 Feb 2024 but describes the Series C that press dates to Sept 2021; (2) TabaPay's USD 155M and Rad AI's "nearly $150M" are company statements that do not say
+ the money is all equity; (3) GB News and Sun Cable figures are from Wikipedia (kind "reported"; the underlying references were not opened); (4) Sun Cable's round predates its administration and change of owner;
+ (5) JOYNEXT is at USD 100.8M only at the fixed CNY rate; (6) GB News carries a political-exposure note and is a media owner: for the user's judgement.

@@ -1,0 +1,90 @@
+h587_queue (queue mode, 14 Dec 2026). INPUT in_h587.jsonl: 80 lines.
+
+RESULT: MAIN 16 (A 5, B 1, C 10), WATCH 39 (10 no page), DUPS 14, NOT RESEARCHED AND HELD 11.  16 + 39 + 14 + 11 = 80.
+
+*** HELD, NOT RESEARCHED (11 lines; nothing written for them in MAIN, WATCH or DUPS) ***
+These input lines carry, as their only source, a site or data feed that CLAUDE.md lists as quarantined or held until the user
+decides (access audit of 29 Nov, feed audit of 30 Nov). The quarantine files themselves (scratch_final/QUARANTINED_*.jsonl,
+HELD_*.jsonl) are no longer on disk (lost with the old container), so queue.py / qh.py no longer keeps such rows out of the
+input files. I did not open any page for them and did not use their figures. The caller decides; other in_h5xx files very
+likely contain the same kind of row.
+  access quarantine (site had refused; read with a browser agent):
+    Sungwoo Stamping (icra.in, y03b)            J.G. Hosiery (icra.in, y03b)
+    4 Tracks (trucknews.com, y08b)              Aheer Group (trucknews.com, y08b)
+    S&W (apax.com, v17)                         ATK Sports (progressiosgr.it, v19)
+  feed class C (read by another route after a refusal):
+    Advanced Powder Products (Inc. 5000 data feed, y09)
+  feed class B (a page's own list feed; rows held):
+    Fişekçioğlu Demir Çelik San (iso500.org.tr list, k24)     Be Tong 620 Chau Thoi (VNR500 /Charts/SearchBusiness, k25)
+    AironWorks (sbinvestment.co.jp portfolio.xml, v10)        BTE Renewables (Actis WordPress portfolio feed, v15)
+  Not held, but note the source: Kenai Therapeutics (hurun.net page plus Crunchbase: researched from its own site only);
+  AGC Fine Techno Korea (a Gumi chamber press file, not the chamber board list feed: went to DUPS on other grounds);
+  Roompricegenie (Five Elms site map: the v02 site maps were kept); IFF's Savory Solutions and 3173 (Unquote headlines, pay-walled:
+  unquote.com not opened).
+
+check.py: every name with and without its website, then without suffix, in English and under parent, former and trading names
+(about 250 calls). The venv python named in the briefs no longer exists; check.py ran with the system python3 -I.
+Results that decided a line: ASFINAG, Brantner, Plaion, Wellmark = ALREADY DELIVERED; G.H. Mumm = F1 PARTNER; Deutsche Bahn = ALREADY
+DELIVERED; Delta Electronics, AGC = LISTED?. POSSIBLE matches that are other companies: Sogo (Sogou, Sogo & Seibu), Upside (UPSIDER).
+
+MAIN (16)
+Route A: NovaTaste (the former IFF Savory Solutions Group: EUR 470M turnover, PAI release Dec 2022; the rename rests on a search
+  summary), Olympus Partners (over USD 12bn committed capital, own site: cumulative, not current AUM), Vía Célere (valued at
+  'nearly EUR 1bn', Värde release Aug 2025: right at the line), Hot Mobile (2025 revenue NIS 1.41bn, Globes; NIS rate 0.27 is mine,
+  not in the table), Parkland Corporation (bought by Sunoco LP for about USD 9bn, completed 31 Oct 2025, Wikipedia: kind estimated).
+Route B: Sotreq (lead's Exame row: revenue about USD 123M with a profit; I did not reopen Exame, and the lead's 'BRL 684.879
+  thousand' is read as BRL 684.9 million: CHECK THE UNIT; a national Caterpillar dealer may be far larger).
+Route C: Bruster's (220 shops; USD 190.4M 2024 on Wikipedia, probably system sales), Fairfield Residential (1,580 staff, 50,700
+  units), Alltub Group (7 plants in 5 countries, 1.5bn units), AdOnMo (66,000 screens, 5,000 advertisers; merging with Mygate),
+  Upside (formerly GetUpside: 35M consumers, DoorDash and QuickChek), Dalux (1.7M users, Skanska / Vinci / Kajima), Groupe Quéguiner
+  (40 branches, 200 trucks, IMOCA sailing sponsorship), Forcit Group (500 staff, three countries), PPS (130,000 members, R6.88bn
+  profit allocation 2025), China Tobacco Hunan Industrial (top five by volume in China on 2010 data, Hurun brand value; fit zero:
+  tobacco; no company page opened).
+Rounds I added myself (sumrounds must NOT add them again): Cynet (7 + 13 + 40 = USD 60M, Wikipedia, kind estimated; WATCH).
+Decisions the caller may overturn: Parkland and Sime UMW are kept as own-brand subsidiaries of listed parents (Sunoco LP, Sime
+  Darby), with a note that they may now be same-brand units; Ideal Standard and Filorga likewise (Villeroy & Boch, Colgate-Palmolive).
+
+WATCH (39)
+In the exceptional funding band with a company- or investor-stated round but no supporting strength (all pre-revenue):
+  Kenai Therapeutics (USD 82M Series A, Feb 2024), Astrobase (USD 75M Series A, Nov 2026), Infinimmune (USD 75M Series A, Aug 2026),
+  Actithera (USD 75.5M Series A, July 2025).
+Would qualify once a figure is read on a page (figure seen only in a search summary, marked 'search snippet of ...', kind
+  estimated): Ideal Standard (2022 sales EUR 737.2M; the EUR 600M price is on Wikipedia), Filorga (EUR 1,495.5M purchase price in
+  Colgate's SEC filings: the 10-K opened was cut off before the acquisition note; read it from offset 100000), 3173 (GBP 25m).
+Would qualify if the database row is confirmed: EQuest (USD 120M), Cargomatic (valuation USD 1,260M).
+Evidently large but no figure on a page: Sime UMW (simeumw.com refused).
+One indicator only: Market Építő (1,600 staff), Hyne Timber (four plants), Peregrine Hospitality (46 hotels, lead), Cargomatic,
+  Kharabeesh.
+Lead figure wrong: Dea Prim Consulting: topfirme.com shows RON 221.6M for 2024 (about USD 48M), not EUR 72.3M.
+Others: Lindus Health (now lindustx.com), Sogo Hong Kong, Bangxin Semiconductor, Moana New Zealand, J., Fiuu, Pinturas Berel,
+  RoomPriceGenie, 4AG Robotics, fomo, CorTec, Cynet, Breaker, Tama Electronics Industry (the JIP page writes 多摩電子工業),
+  A/S Vereinsbank Riga (a 1996 joint-venture bank; no page shows it still trading), Muni-Link.
+no page (10): ACO Group (aco.com timed out twice), Franck Dokumentit Oy (no site known), Vroegop Ruhe & Co (503 on both sites),
+  Organización Solarte (no site known; would fit Route B on the lead's Supersociedades figures), EQuest Education Group (site
+  returned a title only), Zhide New Energy (maintenance notice), Homelend Tecnologia (not on the Endeavor page opened), FCX
+  Performance (404; applied.com refused), Peregrine Hospitality (503 three times), Somon Supermarket (a list entry only).
+
+DUPS (14)
+Already delivered or F1: ASFINAG (full legal name in the input), Brantner green solutions, Wellmark Blue Cross Blue Shield,
+  Plaion Pictures (label of Plaion), Mumm Champagne (G.H. Mumm, Ferrari).
+Not a separate company: Nixxes Software (Sony studio), Delta Electronics India, Deutsche Telekom Digital Labs, AGC Fine Techno Korea
+  (these three on check.py plus the lead's own description; no page opened), Cat España Logistica Cargo (rests on the name),
+  DB Cargo (Deutsche Bahn, delivered).
+Closed: Rite Aid (3 Oct 2025), Regent Airways (liquidation approved 29 Mar 2023).
+Not a commercial prospect: Athens LifeTech Park (not-for-profit park, an ELPEN initiative).
+Names met on the way that are NEW in check.py and in no input of mine: NovaTaste (written here), Groupe CAT, ELPEN, Mygate,
+  Sunoco LP (older sheet), Hyne Group.
+
+ACCESS
+Refused, not requested again by any tool: idealstandard.com (403), simeumw.com (403; reached by redirect from umw.com.my),
+  applied.com (403). Not opened at all because earlier notes name them as refused or pay-walled: icra.in, trucknews.com, apax.com,
+  progressiosgr.it, inc.com, hurun.net, iso500.org.tr, vnr500.vn, unquote.com, crunchbase.com.
+Server errors or time-outs (not refusals): aco.com, vroegop.nl, vroegop-windig.nl, peregrinehospitality.com.
+Did not resolve: www.4ag.ca (wrong address; BDC links 4ag.ai, not opened). 4agrobotics.com is a parked domain.
+404: several Wikipedia titles guessed wrongly (Filorga, Vía Célere, PPS, J., Fairfield Residential, Lifestyle International,
+  湖南中烟工业, EQuest) and company sub-pages (brusters.com/about, dalux.com/about-us, pps.co.za/about-us, parkland.ca/en/about-us,
+  cynet.com/company, fcxperformance.com/about, sogo.com.hk/en/about-us).
+WebSearch: 6 of 6 used (Hot Mobile sale, Savory Solutions' new name, Vía Célere, Filorga price, Ideal Standard, 3173). Nothing from
+  a search summary is recorded as a page-stated figure. No page saved to disk. No git.
+
+Scratch: scratch_h587/check1.txt (first check.py run).
