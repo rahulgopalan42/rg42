@@ -1,0 +1,52 @@
+NOTES h632_queue (queue mode), 14 December 2026. Input: in_h632.jsonl, 80 lines, all handled (MAIN 7, WATCH 61, DUPS 12).
+The venv python named in the briefs no longer exists; check.py was run with the system python3 -I (it ran normally) on every name,
+with and without website, without legal suffix and under trading names. brief_check.md is missing: F1 ties rest on check.py only.
+WebSearch: 6 of 6 used (Côte, Convey Health, Frontegg, Zain Iraq, Echosens, PRGX). No lead came only from a held source
+(PRGX's lead is Ardian's portfolio PAGE, not its site map; the Marlin and FTV site maps are among the kept v02 ones).
+
+RESEARCHED
+MAIN (7)
+  Chongqing RATO Holding Group (Route A: revenue 'CNY 8bn+' on its own home page, year not stated; owner and listing not stated);
+  Usercentrics (input: Cybot, which merged with Usercentrics in 2021; Route A: ARR over EUR 100M, company press headline Oct 2025);
+  Côte Brasserie (Route A: turnover GBP 151.7M to Sept 2024; loss-making, closing sites; owned by Karali Group since Oct 2025: low fit);
+  Convey Health Solutions (Route A: TPG take-private at about USD 1.1bn in 2022; revenue USD 338M is 2021, older than three years);
+  Zain Iraq (Route A: Q1 2025 revenue USD 286M read on a page; the annual USD 1,292M is a search summary, marked estimated);
+  SROA Capital (Route C: Fund IX over USD 1.1bn commitments + PERE 200 rank 184; AUM not on a page);
+  Merensky Timber (Route C: about 2,600 employees, 65,000 ha and three sawmills, FMO page; forestry arm of Hans Merensky Holdings).
+WATCH (61): see watch_h632_queue.jsonl.
+Judgement calls a reviewer may overturn:
+  Zain Iraq trades under its listed parent's brand; Zain Group's stake and whether Zain Iraq's own shares trade in Baghdad were
+    not read on a page. If it is a same-brand unit or listed itself, it comes off.
+  SROA Capital: fund commitments are not AUM; kept MAIN on Route C only. A stricter reading puts it on WATCH.
+  Merensky Timber: both indicators come from one FMO page.
+  Chisty Tex (WATCH): 3,000 staff and Costco / Walmart as clients are its own claims; Route C not applied.
+  Echosens (WATCH): 427 staff, 145 distributors, no revenue on a page. Copenhagen Malmö Port (WATCH): turnover MSEK 1,042 in 2025
+    (USD 99M, Route B band) with no profit or owner read. Sevicol and Tennis (WATCH): about USD 77M each, support only in the
+    lead's dataset. Frontegg (WATCH): USD 70M total, under the Route B floor. Convergent Dental (WATCH): USD 50M is a credit
+    facility; USD 40M headline of unknown type; not added.
+  HEPACO (Clean Harbors), DriveWorks (Bechtle), Heritage Distribution (Beijer Ref): WATCH as subsidiaries of listed groups; whether
+    HEPACO still trades under its own name was not confirmed.
+  Al Ezz Dekheila (input: Alexandria National Iron & Steel): Ezz Steel over 90%; own listing (IRAX) and its delisting unconfirmed.
+  Ruinart: maison of LVMH, whose Moët Hennessy is a current F1 partner; no page opened; may belong with the duplicates.
+  Clay and Crunchbase figures (Ecoserv, Ecovole, Effectual, Eishtec, Ellis Porter, Engage3, Chisty Tex, RATO, Chuo Densetsu): database
+    rows, counted for nothing.
+No page (WATCH lines with the lead only): Chuo Densetsu (cde.co.jp 503 three times), Guld & Marstrand (Axcel page 404; gm.dk now
+  redirects to another company), U-Pak-It (503), Square Capital, Grupo Sagar (domain expired / does not resolve), Link Mobile,
+  BuildingConnected (lead says acquired), Simpson Oil (only as a sub-entry of Sol, now 'a member of the Sunoco LP family'), Ruinart.
+  Shiyunji and Merec Industries: only the investor's one-line description. Quanzhou Minhai Energy and Quanzhou Pengshun: only
+  the ranking page. Eishtec: LinkedIn page only; its domain now redirects to an unrelated gambling address.
+Compliance notes: Zain Iraq (Iraq, high-risk market; not assessed further). Nothing else found.
+
+LEFT OUT (DUPS, 12)
+Units of listed groups with no identity of their own (decided from the lead and check.py): Manitou Benelux, Enagas Internacional,
+  Engie Cartagena, Discovery Networks Norway (Warner Bros. Discovery, F1 partner), CIBC Bank, CIBC Innovation Banking, Citigroup
+  Global Markets, Royal Stag (a Pernod Ricard brand). Part of a delivered company: Manuchar ITS (Manuchar, b01).
+Merged away: Big Switch Networks (Arista), Bikam Pharmaceuticals (Shire), Arcplan (add-on of Longview).
+
+ACCESS
+Refused, not requested again: astorg.com (HTTP 429), mobihealthnews.com (403).
+503 (server error, retried, then left): cde.co.jp, shiyunji.com, upakit.com, squarecapital.fr.
+404 on several Wikipedia articles (Zain Iraq, Simpson Oil, Côte, PRGX, Echosens) and on guessed company pages.
+Not resolving: www.grupo-sagar.com (outside the session's network or not existing). zain.com/SR2025 answered 307 and its PDF was
+unreadable. crunchbase.com was never fetched. The lsvp.com lead address redirects to Lightspeed India (lsip.com).
+News pages: read for all seven MAIN except Merensky Timber (the HMH site has no dated news).

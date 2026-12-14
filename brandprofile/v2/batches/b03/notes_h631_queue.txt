@@ -1,0 +1,40 @@
+NOTES h631_queue (queue mode), 14 Dec 2026. Input: in_h631.jsonl, 87 lines, all worked through.
+
+COUNTS: MAIN 13, WATCH 62, DUPS 12. WebSearch used 6 of 6. check.py run on every name with and without website, and on short / English / Chinese forms.
+
+MAIN (13): Chery Holding (A, revenue FY2024 but pre-restructuring: see exception_note), ChemChina (A, only a 2016 figure; now inside Sinochem Holdings;
+ Pirelli shareholder), Practisistemas (B), Químicos del Cauca (B), Obilet (C; majority-owned by BlaBlaCar since Dec 2024), Mediterraneo Industries (C, one
+ FMO page), Ecoplexus (C), Magotteaux (C; subsidiary of listed Sigdo Koppers), Cocio (B; wholly owned by Arla Foods, which is on the master),
+ ECF Group (A, figure of 2016), Continental Battery Systems (C; H.I.G. Capital), Jing Brand / Jinpai (A), Xifeng Liquor (A, press statement 'over RMB 10bn').
+ Weak ones to look at before they count: ChemChina, Chery Holding, ECF Group (old figures), Mediterraneo (single source), Cocio (year of figure not stated).
+
+WATCH (62), no route shown. Of these NO PAGE (lead figure unverified, nothing confirmed on a page): Diverse Angels (site 404), Empresa Mixta Valenciana
+ de Aguas (503 twice), YooMee (Wikipedia 404), DR&P Group (drpgroup.com is another company), EA Pharma (not on Naxicap pages 1-3), TWC Management (domain
+ redirects to an unrelated firm), DTC Energy Group (DNS failure), Verka (verka.coop does not resolve here; reported only, no setting requested),
+ Bubbly (not on page 1 of 16 at WestBridge), Leonali (Endeavor page text cut off), Qentelli (site 403), Customs Support Group (three sites refused; search
+ summaries only). Known only from an investor or list page (name, one line): AudioAudit, Better Life Medical, Fore Bio, ForSight VISION6, Shenogen,
+ Shenzhen DST, eSep, Essen, Brite, Dachin, Lenk, Praan, Dreamhub, DanteHQ, Oda Studio, PreAct, Arbiter, Postservice Group, Heath Company, the two Jinjiang
+ companies, Hundun, Sunrise International, Xinliyi, Hongshang (Cathay Fortune: holder of 30.19% of listed CMOC; probably a holding vehicle).
+
+DUPS (12): Chase (brand of listed JPMorgan Chase); Shell Oil Company and Shell V-Power (Shell, F1 partner); PSAV (delivered as Encore); Uttara Bank
+ (listed, DSE); Chery International (export division of listed Chery Automobile); Zhangmen Technology / WiFi Master Key (LinkSure Network is on the
+ master; identity from lead and check.py, not re-read on a page); Ron Zacapa (Diageo brand); Rotary Lift (Dover / VSG brand); Contentful (Salesforce,
+ F1 partner: footer '© 2026 Salesforce, Inc.'); Drexi (product of AMPS); Mercator Novus (single-project vehicle, EUR 0.12M).
+ No lead in this file had a held source as its only source (the seven cnpp.cn leads were researched as told; Zhangmen is a master repeat).
+
+FOR THE USER'S DECISION (compliance): YOU (Yemen, ex MTN Yemen) is on WATCH with a compliance note: alleged Houthi control, disputed (Wikipedia).
+ ChemChina: US government lists were not read.
+
+SITES THAT REFUSED (final, not retried by any tool): uttarabank-bd.com 403; tacocasa.com 403; customssupport.com 403; qentelli.com 403; sinochem.com 403;
+ whitecase.com 403; unquote.com 429 (one earlier Unquote page, CuraMed, had opened before the 429). Not refusals but failures: chemchina.com.cn 400;
+ emivasa.es, ecf.fr, studio.odaportal.com, preact-tech.com, largestcompanies.com company page 503; several 404s. No curl was used; WebFetch only.
+ crunchbase.com was not fetched. Search-summary figures are marked 'search snippet of <url>' and kind 'estimated' (Obilet funding, Magotteaux entity
+ turnover, Customs Support staff).
+
+NAMES SEEN THAT ARE NOT IN THIS INPUT and look worth a queue line: Sinochem Holdings (state-owned parent of ChemChina; check.py NEW);
+ AMPS / Advanced Medical Pricing Solutions (Phoenix; 760 clients, 4.2M members; check.py NEW); Tribune Publishing (older sheet); Milkfed Punjab (Verka's
+ presumed owner, unconfirmed).
+
+NOT DONE: news pages for records marked signals_checked 'no'; Sigdo Koppers' report for Magotteaux revenue; Xifeng's shareholder list; Naxicap pages 4-6;
+ WestBridge pages 2-16; owners of Bankgirot, Practisistemas, Químicos del Cauca, Ecoplexus. COP figures use the lead's USD conversion (no COP rate in
+ the fixed table).
