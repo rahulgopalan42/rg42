@@ -1,0 +1,33 @@
+NOTES h622_queue (14 Dec 2026). Input: 80 lines of in_h622.jsonl, all worked through. check.py run on every name with and without website, without legal suffix and in English/Chinese forms.
+
+RESEARCHED
+MAIN (6): Rontec (A revenue, GBP 1.56bn of parent GMR Capital, press report of accounts), Aspora (B funding: "over USD 99M" total stated by TechCrunch, plus USD 500M valuation), Daiei (A revenue, about JPY 300bn, press figure from Aeon's reorganisation; Aeon subsidiary), TCS (Pakistan) (C, Wikipedia only, low confidence), Yu Ni Zai Yiqi 鱼你在一起 (C: 2,700 stores, Hongcan Top 100), Corilus (C: 540 staff, 47,000 customers; owner unconfirmed).
+WATCH (51): 35 with a page read but no route shown (Blue Compass RV, Texas de Brazil, Taziki's, Rudy's, Runza, GT Independence, Qeelin, Nissen Holdings, Place Exchange, Bonobos, Better World Books, BirchStreet, BlackBeltHelp, BISA, Blackstone Group (market research), Block and Company, Scobag Privatbank, Plaace, Grupo Iceasa, Distriwatt, divRIOTS, CompAsia, Cyted Health, GlassFlow, Pasta Berruto, Konko AI, Palette Cloud, eMotion Fleet, Corndel, RiboX, EyeYon Medical, Mr. Usta, ApartmentIQ, GMC-I Gossen Metrawatt, Patent Co.), 2 read off a ranking page only (Qingdao Tianyirenhe, Qingdao Wendatong), 14 "no page" (below).
+
+NO PAGE (WATCH line written with the lead's figure marked unverified)
+Oulun Sähkönmyynti Oy (largestcompanies.com 503 twice, own site 503); Relacom Finland Oy (no page found); Lecot (lecot.be 403, Trends Top 403); Compañía Colombiana de Seguridad Transbank (transbank.com.co did not resolve; lead figure COP 316.8bn with profit would meet Route B if confirmed); Vodafone Vanuatu (site 503, Wikipedia 404); Wantok (Tonga); Growth Ortho; Lona Group; Reunion Biotech (host did not resolve); Baicai; Daintta (empty page); Grupo IBC Corporación; BLOCK M.D. (404); BlockCorp (503).
+
+LEFT OUT (DUPS, 23)
+listed: African Eagle Resources (AIM, per 2011 IFC page; status today not checked), Scottish Mortgage Investment Trust, ACME Laboratories, Yu Jian Xiaomian (HKEX 02408, Dec 2025).
+merged away / not separate: OxyMem (DuPont), Aspect Medical Systems (Covidien 2009), BabbleLabs (Cisco 2020), Eximo (AngioDynamics 2019), Purina Pro Plan (Nestlé brand; F1 partner), DHL Freight Spain and DHL Global Forwarding Spain (DHL; F1 partner), BESIX Watpac (BESIX delivered), BitRaser (brand of Stellar Information Technology), Leerdammer (brand), William Blair Capital Partners, Apex Fund Services (Apex Group delivered), Blue Cross and Blue Shield of Texas (HCSC in master), Cepsa Colombia (Moeve in master).
+duplicates: Wilshire (Wilshire Advisors delivered).
+other: Africap (closed-end fund), Commander and Commitments (not company names: fragments of lenders' schedules), Rosneft (Russian).
+Not confirmed on a page this session and said so in the DUPS line: William Blair Capital Partners, Apex Fund Services, BCBS Texas as a division of HCSC, Cepsa Colombia's current owner.
+
+SITES THAT REFUSED (final for this run; not retried by any tool)
+bluecompassrv.com 403; betterworldbooks.com 403; lecot.be 403; trendstop.levif.be 403; armut.com 403; m.thepaper.cn 403.
+Other failures (not refusals): 404 on several guessed addresses (besixwatpac about, bitraser about, buenaventura, corndel about, rudysbbq about, tazikis news, daiei company, lactalis brands, moeve, dupont, norfund, trivest detail, unquote Corilus record, wikipedia Blue Compass / Relacom / Vodafone Vanuatu); 503 on oulunsahkonmyynti.fi, largestcompanies.com, vodafone.com.vu, blockcorp.com; 500 on blackbelthelp.ai/about-us; hosts that did not resolve: www.transbank.com.co, www.reunionbio.com (reported, nothing changed).
+restaurantbusinessonline.com: the Technomic figures sit behind a pay wall; not read.
+crunchbase.com: not fetched.
+
+WEBSEARCH: 6 of 6 used (Blue Compass RV, Rontec, Aspora, Yu Jian Xiaomian listing, Texas de Brazil, Daiei). Figures seen only in a search summary were not entered as figures: Blue Compass RV revenue estimates (USD 179M / 371M), Rontec Roadside Retail turnover GBP 1,560M from an aggregator (the same number was then read on the bmmagazine page), Texas de Brazil USD 334M US sales 2018, Daiei three years of operating loss (noted in `distress` as unverified), Yu Jian Xiaomian 451 restaurants.
+
+POINTS FOR THE BUILD / REVIEWER
+- Rontec: the revenue is the parent GMR Capital's, whose business is Rontec; press report, accounts not opened.
+- Aspora: funding is a stated total (TechCrunch "over $99M"), not my sum; other outlets say USD 93M to 99M and Series B 50M or 53M. Kind "estimated" (press).
+- Daiei: figure is an approximate press figure for the merged Kinki business from March 2026, kind "estimated"; ownership by Aeon from Wikipedia and Aeon's group page.
+- TCS (Pakistan): no USD value entered (no PKR rate in the brief); figure from 2021.
+- Blue Compass RV is very likely above the revenue threshold (100+ dealerships in 33 states) but no page states revenue or owner: worth a verification pass.
+- Stellar Information Technology / Stellar Data Recovery (India; owner of BitRaser) is not on any list (check.py NEW; "Stellar" alone matches a different delivered company, Stellar Group Inc.): a lead for a later run.
+- Patent Co.'s parent RWA Raiffeisen Ware Austria is already delivered.
+- News page read (signals_checked yes): Rontec, Aspora, Daiei, Yu Ni Zai Yiqi, Blue Compass RV, BirchStreet, Cyted Health. Not read for TCS and Corilus.
