@@ -1,0 +1,30 @@
+NOTES h633_queue (14 Dec 2026). Input 80 lines; every line has one output line: MAIN 9, WATCH 52, DUPS 19.
+
+RESEARCHED - MAIN (9)
+Route A: Manuport Logistics (revenue EUR 259.8M FY2025, Belgian accounts via Companyweb); Stockbridge (AUM about USD 28bn at 30 Sep 2026, own site; EQT to acquire, headline of 15 Oct 2026).
+Route B: Granos y Cereales de Colombia (revenue about USD 76M with a profit; both from the lead's regulator file, which I did not open; edge of the band, conf low).
+Route C: CollisionRight (1,700 staff, 130 shops, Summit Partners majority); Grupo Sesé (15,000 people, 15 countries); Valor Hospitality Partners (7,000 staff, 11,000 keys, 74 hotels); CoAd, formerly CoAdvantage with PrimePay (17,000 clients, USD 15bn payroll processed; conf low); Explore Industries (23 countries, 500 dealers, 4 plants; conf low, Clay shows only 102 staff); The Halal Guys (100+ locations, Technomic rank 299; conf low).
+
+RESEARCHED - WATCH (52): no route shown. Nearest to qualifying: Ecritel (250 staff, 12 data centres, revenue not found), CoolSys (national, no staff figure on a page), Dat Bike (one USD 22M round read; total not established), Bureau (funding not read), Bioenergy Zona Franca (revenue about USD 76M with profit but in insolvency reorganisation, so kept off MAIN).
+Subsidiaries kept and marked: EP Cube (Canadian Solar), RxSafe (ITW), Eyefinity (VSP Vision, delivered b03), Fullpath (Cox Automotive, on the master), Zain Jordan (same brand as Zain Group: the user's open question on same-brand subsidiaries), Meridian Port Services (APM Terminals / Bolloré venture / Ghana port authority).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Eurostal Oy; 泉州乾元新景汽车销售有限公司 and 泉州荣顺鞋业有限公司 (ranking page only); Zain Jordan (site opened but gave no facts); QualiZeal (503 three times); City Power (site returns a title only); Eyefinity (403); Volvo Pakistan; LiSim (title only); The Hampton Social (403); Bioenergy Zona Franca (lead's file only).
+
+LEFT OUT - DUPS (19)
+Already on the master / delivered / F1: D&G (Domestic & General, master), Algar Telecom S/A (delivered b03), Manuchar Steel (part of Manuchar, delivered b01), Sabritas (PepsiCo unit; PepsiCo is an F1 partner).
+Listed: Exicom, HAKI Safety AB; Zain KSA and EuBiologics are marked "listed?" - their sites show investor/share sections but I could NOT read the exchange on a page (finance.naver.com could not be fetched): a fact checker should confirm both.
+Not a separate company: Citigroup Private Bank, Citigroup Service Japan, Engie Clientes, Equinix (Spain), Sinclair (brand of HF Sinclair, NYSE: DINO).
+Not a commercial prospect: Clinical Translational Science Institute (UCSF); FAM Construction, LLC (single-project joint venture per the lead's database description only, not confirmed on a page).
+Not identifiable: Vijaya Dairy (seed name, no source, parked domain), August (not on the readable part of NEA's portfolio), Dashboard.io (not on Golden Gate's portfolio page), "building the verification layer of AI" (a description, not a name).
+No lead came from a held source.
+
+SITES THAT REFUSED (final for those sites): eyefinity.com 403; thehamptonsocial.com 403; manuport-logistics.com 429; wikiwand.com 403; engineeringnews.co.za 403; finance.naver.com (the fetch tool would not fetch it).
+MY ERROR: after manuport-logistics.com had answered 429 I requested its /about page once more with WebFetch (it answered 429 again). Nothing was read from that site and nothing from it is used; the Manuport record rests on Companyweb only.
+Unavailable, not refusals: qualizeal.com 503 (three tries); largestcompanies.com 503; zain.com 307 with no content; hak.nl and the Houlihan Lokey page came back empty; eurostal.fi shows a server test page; vijayadairy.com is a parked domain; grupo-sese.com (the lead's address) does not resolve, gruposese.com works; several 404s on guessed sub-pages (coad.com/news, coolsys.com/news, mps-gh.com, gruposese.com press page).
+
+SEARCH: 6 of 6 WebSearch used (Eurostal, HAK, Manuport, City Power, Granos y Cereales, Zain Jordan). Anything taken only from a search summary is marked "search snippet" / unverified in the record (Eurostal's 2017 turnover, HAK's owner KDV Group and 2005 sales, City Power's distress figures, Manuport's owner Euroports / Cardinal Partnership, Zain Jordan's ownership, the EMIS profile of Granos y Cereales).
+
+CORRECTIONS TO LEADS: EqualOcean is in Beijing / Shanghai, not the US; Dublin Meat Company is an Irish butcher and ready-meal business, not UK software; Duncan and Todd is a Scottish optician chain, not software; Linte is legal software, not automotive; CoAdvantage now trades as CoAd; DA Languages now trades as Dals; Haminan Energia's own page says the City of Hamina owns it (the lead came from CapMan's portfolio).
+Crunchbase revenue brackets (USD 10bn+) for CITS, City Power, CoAdvantage and the Citi units are database rows and count for nothing.
+Check.py run on every name with and without website and on trading / former names (python3 -I v2/check.py; the venv python named in the briefs no longer exists).
+Signals: news read for 22 records (signals_checked yes); not for the rest (no news page reachable or no dated items).
