@@ -1,0 +1,58 @@
+NOTES h565_queue (queue researcher, 14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity total USD 211M to 220M each, database rows).
+All 80 input names are accounted for: MAIN 28, WATCH 42, DUPS 10. check.py was run on every name with and without its website and on aliases;
+all answered NEW (most with the note 'older 48-tab sheet; allowed') except the POSSIBLE lines dealt with below.
+
+RESEARCHED - MAIN (28)
+Route A on a page-stated funding total: Sentry (USD 217M, own About page), Imply (over USD 215M, own site), Density (more than USD 225M, own About page),
+  Nourish (USD 215M, own blog), Lendingkart (over USD 340M, Inc42), Namely (USD 157.8M, Wikipedia), Thrive Market (revenue over USD 700M and funding USD 141M, both press figures read in Wikipedia).
+Route A on rounds I added from the company's own news list: Asher Bio (55+108+55 = USD 218M), Geneoscopy (6.9+105+105 = USD 216.9M; the 2021 round's type is not stated), Inspiren (100+70 = USD 170M).
+Route A on one round of USD 100M+: Candid Health (USD 120M Series D), terralayr (EUR 192M equity), Osanni Bio (USD 190M Series B), Tune Therapeutics (USD 175M Series B), Emerald AI (USD 150M Series A, valuation USD 1.05bn).
+Route A, to be read with care: Pathlock (USD 200M 'capital raise' of 2022, form not stated; Route C also met), Xiaoice (valuation above USD 1bn from the title of a 2021 article cited in Wikipedia; core app reported shut down: marked unverified, distress recorded), 3650 Capital (AUM USD 17B+).
+Route C: The Richman (Group), Alloy, Passport (now part of Arrive), Earned Wealth, Weishi Energy (FTXT, Great Wall Holding), SkyCell, char.gy, Swiftly, Synlight Crystal (Hebei Tongguang Semiconductor), Kanbrick.
+Parent already on the user's lists, kept and marked: Namely (Vensure Employer Solutions, delivered b03). On WATCH: BrightFarms (Cox Enterprises, IN MASTER).
+
+RESEARCHED - WATCH, no route shown on a page (29)
+SEMYOU, Claris Biotherapeutics, EpimAb Biotherapeutics, TIFIN, Pollinate, Calysta, Goodleaf Farms (CAD 52M round only), RADAR, Third Arc Bio (USD 52M round only), Onit, Route 92 Medical,
+To8to, Juma Peisong, Dispatch Bio, ECOBAT Technologies (Clarios, IN MASTER, has announced plans to buy it), FangQing Technology, Blacknut, Soul Community Planet, Warp Sciences, Nura Bio, Cents,
+Vecna Robotics (USD 31M round only), Booster, Epicrispr Biotechnologies (SPAC merger agreed 10 Dec 2026: becomes listed when it closes), BrightFarms, Cornami, Electric, Andion Global (EUR 150m+ 'raised' mixes equity and credit), Ansun BioPharma.
+
+NO PAGE (13, on WATCH with the Crunchbase figure marked unverified, fit not rated)
+Shenzhen Luye, PB Healthcare Services, LIHC Employees Credit Union, OPE GEDC Holdings (no website on the lead; search allowance used up);
+Soley Therapeutics, ProbablyMonsters (empty pages); EigenCOMM, Bibost Automotive Electronics, DigiCable (503); Coocaa, Pulnovo Medical, VIPThink (title only);
+Brite Energy Partners (403).
+
+LEFT OUT - DUPS (10)
+Not a separate company / listed parent: TRIA Beauty (The Beauty Tech Group plc, LSE: TBTG), Empower Semiconductor (acquired by Analog Devices, July 2026).
+Merged away: AM Pharma (acquired by Ambrose Healthcare, Oct 2026), Vendr (acquired by Vertice, June 2026; Vertice is NEW in check.py and was NOT researched: a possible lead).
+Already delivered under another name: Aikucun (= Mengxiang Technology, b03).
+Closed: MobiTV (Chapter 11, 2021), eSolar (ceased business late 2016), Monarch Tractor (assignment for the benefit of creditors, assets to Caterpillar, 2026), PosiGen (Chapter 11, Nov 2025, ending all operations).
+Russian: Lamoda.
+No rights holder, public body or held-source lead was in this file.
+
+SITES THAT REFUSED OR FAILED
+403 (refused, not read by any other tool): vendr.com, lendingkart.com, lamoda.ru, bep.co.kr, businesswire.com (Vendr release), business-standard.com, yourstory.com.
+MY ERROR: I requested lamoda.ru a second time (its /about/ page) after the first 403. It answered 403 again and nothing was read or used; the DUPS line rests on Wikipedia only.
+503: eigencomm.com (3), sz.to8to.com (1; www.to8to.com opened), bebest-sh.com (2), mobitv.com (2), digicable.in (2).
+Host did not resolve: monarchtractor.com (reported only; no settings change asked for).
+Redirects followed: triabeauty.com -> trialaser.com; r92m.com -> route92medical.com; soulcommunityplanet.com -> scphotel.com; usenourish.com -> nourish.com; andionglobal.com -> andionch4.com.
+  ecobatgroup.com now redirects to an unrelated restaurant site (not opened); esolar.com redirects to a domain-for-sale page (not opened).
+Wikipedia: 7 articles opened without a rate limit (Lamoda, Thrive Market, Xiaoice, MobiTV, eSolar, Namely; Monarch Tractor, PosiGen, Lendingkart, Ecobat, ProbablyMonsters gave 404 = no article at that title).
+Text in one page (pathlock.com/about) was flagged by the page reader as addressed to the reader; treated as page content.
+
+WEBSEARCH: 6 of 6 used (Pathlock funding, Lendingkart owner, Monarch Tractor status, Vendr funding, PosiGen status, Vendr / Vertice). Nothing in a record rests on a search summary alone:
+each figure or status was read on the page named as its source.
+
+FIGURES TO TREAT WITH CARE
+- Funding totals for Sentry, Imply, Density and Nourish are the company's own statement of 'raised'; none says the amount is all equity, and none gives the date of the last round except Nourish (with its Series C, undated on the page read).
+- Pathlock's USD 200M (2022) is called a 'capital raise' in the release; equity is not stated.
+- Earned Wealth's USD 200M is a 'capital commitment' and char.gy's GBP 100M a funding 'commitment': neither is counted as equity.
+- Thrive Market, Namely, Xiaoice: figures read in Wikipedia, which attributes them to press; not on the companies' own pages.
+- Geneoscopy's 2021 'USD 105M financing' may include debt.
+- Category conflicts and customer overlaps cite the roster paragraph in brief_check.md, not partner pages opened in this session.
+- Many company news lists show no dates; such signals are marked 'inferred' with the year only.
+
+NOT DONE
+- News page not read for Sentry, 3650 Capital, The Richman Group, Lendingkart (signals_checked 'no').
+- No second source was tried for the 13 no-page companies beyond the attempts listed (search allowance spent).
+- Listing status of To8to (土巴兔集团股份有限公司) and Hebei Tongguang Semiconductor was not checked on an exchange page.
+- Owners of Arrive (Passport's new parent) and whether its shares trade were not checked.

@@ -1,0 +1,33 @@
+NOTES h604_queue (queue mode, 14 Dec 2026). Input 80 lines, all worked through. System python used (the venv is gone); check.py run on every name, with website, without suffix and in English / parent forms.
+
+RESEARCHED: MAIN 10, WATCH 50, DUPS 20.
+MAIN (route): Shandong Innovation Group (A revenue: RMB 120bn+ for 2024, Xinhua), Tiger Global Management (A AUM: USD 55.9bn May 2024, Wikipedia), Twinset (A revenue EUR 200M+ and EBITDA EUR 30M+ for 2024; sold by Carlyle to Borletti / Quadrivio & Pambianco June 2025), Knightec Group (A revenue SEK 2,408m; Ratos 90%; the lead named one legal entity), Georgia Power (C: 2.83M customers, 7,760 staff; revenue only inferred from a tax ratio, marked kind 'inferred'), ChenMed (C: 100+ centres, 6,000+ staff in 2022), Numeric (C; Legrand subsidiary), Petpooja (C; own-site indicators only, weak), SB1 Markets (C; turnover NOK 1.1bn from the lead's list), Ruby Tuesday (C: 187 restaurants, Technomic rank 170; weak).
+Renamed from the input: 'Twin Set' -> Twinset; 'Knightec Group Hardware and Design AB' -> Knightec Group; 'NUMERIC INDIA - A Group Brand Legrand' -> Numeric; 'Sb1 Markets AS' -> SB1 Markets (input name kept in aliases).
+
+LEFT OUT (DUPS 20):
+ listed: AB InBev, PKN Orlen, ACS Group Directory, HCA Healthcare, Tuhu, Shifa International Hospitals.
+ not a separate company: Janssen Pharmaceutica (J&J), Oral-B (P&G brand), AC Hotels by Marriott, Abott Diagnostics (Abbott division), Acciona Ingenieria, Clawford Lakes (one resort of Lakeshore Leisure Group), PRO BTP Finance, Kibar Dış Ticaret, JTI Tütün Ürünleri Pazarlama, NITOL MOTORS (the last four are parts of groups already delivered in b03; for Nitol the site names the Nitol-Niloy Group chairman but does not state the group link in words).
+ already delivered: Soulgate (as Soul).
+ merged away: Arkin (VMware), Allocadia (Brandmaker), Video Games Deluxe (Rockstar Australia, March 2025).
+ No lead came only from a held source. Two leads (Shandong Innovation Group, Soulgate) came from CNPP reproductions of Hurun lists (a page, not the Hurun feed): researched as earlier queue files did; say if these should be held instead.
+
+NO PAGE (WATCH with the lead's figure marked unverified): Classic Stripes, Private Corner (sas), Niplan, Companyia General Carnia, SERVIOPTI, Togocel, Digital Blast, Intizen, DCI, Súper San Francisco de Asís, P.J. Whelihan's (ranking row only), Gorper Logística y Transportes, JBS Toledo, Compañia Mayorista De Fibra, TABASCO OC LLC SUCURSAL COLOMBIA, TOKAI Cable Network.
+Thin WATCH rows (only an investor's list entry read): Argon Networks, Disc-O-Tech ('Acquired', acquirer not named), Fresh-Pak, Conduct, Mirai Tech, Better Auth, Lite, Argus Systems.
+
+SITES REFUSED (final, not retried by any tool): avcj.com (429), dovercorporation.com (403), financialafrik.com (article truncated behind a pay wall: not used).
+Server errors, not refusals (503 / 502): classicstripes.com, pjwrestaurantgroup.com, tokai-catv.co.jp, digitalblast.co.jp, privatecorner.eu, togocom.tg.
+Hosts that did not resolve in this session (reported, no settings changed): niplan.com.br, serviopti.com, gorper.es, supersanfranciscodeasis.com.mx.
+Wikipedia opened normally for existing articles; several guessed article names answered 404.
+
+WEBSEARCH: 6 of 6 used (Georgia Power revenue, ChenMed, Twinset, Knightec Group, Togocom, Shandong Innovation Group). Figures seen only in search summaries were not recorded as figures: Knightec merger forecast (SEK 2.7bn), Togocom deal (51% to Axian / ECP, rebrand to Yas Togo) and ChenMed revenue estimates are mentioned only as unconfirmed in 'outstanding'.
+
+POINTS FOR THE BUILD / REVIEW:
+ - Togocel: if the search summaries are right it is a unit of Axian Telecom (IN MASTER) trading under the parent's Yas brand: a likely removal once a page confirms it.
+ - Karema Fruct and Otter-distribution: the lead gave EUR 69.7M for both; the filed accounts on topfirme.com show RON 279.8M and RON 321.9M for 2024 (about USD 62M and 71M at RON 0.22, a rate outside the brief's table). Both below the Route B floor: WATCH.
+ - Georgia Power: no page states operating revenue in dollars; the USD 12.3bn is my arithmetic from 'taxes of more than $1.6 billion, about 13 percent of operating revenues' and is marked 'inferred' so it does not count.
+ - Shandong Innovation Group: the RMB 120bn is the chairman's statement in a Xinhua feature; whether listed group companies carry part of it was not checked on a page.
+ - Ruby Tuesday: owner per Wikipedia is NRD Capital (2017); ownership after the 2020-21 bankruptcy not confirmed.
+ - Prax Group: WATCH with the 2025 administrations and liquidations recorded; arguably a removal.
+ - Crunchbase bracket rows (USD 10bn+) were group figures or wrong (ACCURAT, Prax): not used anywhere.
+ - News pages read for: Georgia Power, Twinset, ChenMed, Tiger Global, Ruby Tuesday, Shandong Innovation (MAIN); Novatus, Prax, Toscafund (WATCH). Not read for Knightec Group, Numeric, Petpooja, SB1 Markets.
+ - No sponsorships were found on any page read.
