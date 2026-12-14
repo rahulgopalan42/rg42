@@ -1,0 +1,78 @@
+NOTES h548_queue (queue mode), researched 14 December 2026. INPUT in_h548.jsonl: 80 lines, all handled. Every lead is a Crunchbase
+cross-check row (total funding USD 106-108M or a flat USD 500M; no country, sector or description). The Crunchbase figure is kept in
+every record as an UNVERIFIED database row (kind "estimated", source "Crunchbase cross-check (database row, unverified)") and counts for
+nothing; crunchbase.com was not fetched. discovery_source 'Crunchbase cross-check' on every record.
+
+RESULT: MAIN 20, WATCH 52, DUPS 8 (20 + 52 + 8 = 80; every input name appears once, field input_name; every line parses as JSON).
+Routes in MAIN: A 6, B 2, C 12.
+check.py was run on every name with and without its website (scratch_h548/check1.txt: all 80 NEW or POSSIBLE-unrelated) and on aliases,
+former names, parents and local-language names. Hits: MobileCoin IN MASTER (= Sentz, see DUPS); ION Group IN MASTER (= Reval's owner);
+"Sana" IN MASTER (ambiguous, see Sana Benefits); Onex, Nipro, Shanghai Highly LISTED?; EssilorLuxottica = owner of F1 partner brands.
+WebSearch: 6 of 6 used (IndiaFirst Life, Fleur Hotels, Sinovac Life Sciences, Sentz / MobileCoin, Siccar Point, HASI-Sunrun).
+
+MAIN (route; what qualifies; where the figure was read)
+ A  Convex Group: GWP USD 5.2bn (2024), valued at USD 7.0bn (Oct 2025), Onex 63% / AIG 35% (company capital-raise timeline). Sponsors
+    triathlete Flora Duffy and the Convex Seascape Survey. Onex's own listing not read on a page.
+ A  Bazaar Technologies (Pakistan): "More than $100 million raised" on its own site; last amount-bearing round March 2022 (old funding).
+ A  Until Labs: "We've raised $100M+ to date" (own blog, 22 Sept 2025). HQ country not on the page.
+ A  PAQ Therapeutics: 30M Series A (Jul 2021) + Series B total 77M (Jan 2026) = 107M, rounds added, company pages.
+ A  Miso Robotics: "$130M+" total invested to date on its own crowdfunding page; mostly retail money; the same page calls it "pre-revenue".
+ A  IndiaFirst Life Insurance: FY25 gross written premium above INR 7,218 crore (about USD 866M), from a Planify article on its results,
+    NOT from the company's own pages (too long to read to the figures). Promoted by Bank of Baroda (site title). Listing status and
+    stakes NOT confirmed on a page; news not read (signals_checked no).
+ B  Laundrygo (의식주컴퍼니, Korea): page-stated cumulative investment KRW 128.0bn (about USD 93M); support: monthly revenue above KRW 7bn
+    (April 2026, one month only: fin kind "estimated", not to be read as a year), 1.3M households, LG Electronics investment Oct 2025.
+ B  Cagent Vascular: 9M (2021) + 30M Series C (2024) + 41M Series D (Jul 2026) = 80M from its news page; earlier rounds not listed.
+ C  Mazarine Energy: 16,500 boepd operated, three countries, two acquisitions in 2026; owner after the Feb 2025 "ownership transition" not named.
+ C  Hotel Equities: 60+ markets, 70+ brands under management, Marriott's #1 franchise manager four years running; hotel count not on a page.
+ C  Adentro: 6,000+ locations, 100M+ profiles, named customers INCLUDING Circuit of the Americas (F1 weekend case study). Owner / funding not on page.
+ C  Hoteam Software (华天软件, Jinan): 3,000+ enterprise clients, 4M+ users, Chery / GAC named. LISTING NOT CHECKED (a 股份有限公司; no code on the page).
+ C  Bubble: 6M builders, 104 countries, Amazon / L'Oréal / Danone logos; funding amounts not on its pages.
+ C  Kilter Finance: USD 1.35bn of commitments funded; KKR "up to $500m" (2020 headline; equity or debt not stated: recorded as backing only).
+ C  Vision Source: 16M patients a year; members' sales USD 3bn+ (Wikipedia; members' sales, not its revenue). Owned by EssilorLuxottica
+    (Wikipedia), whose Ray-Ban / Oakley hold F1 deals: category_conflict "established". Parent's listing not read on a page.
+ C  ACTIVE Network (ACTIVE.com) (lead "Active.com"): 1,000-5,000 staff and Global Payments as parent, both from Wikipedia only. THIN.
+ C  Storage Post: Official Self-Storage Partner of the New York Yankees; four states; no count, owner or figure. THIN.
+ C  ShopEx (商派): 2,000+ brand customers; JD and Alibaba joint strategic investors. THIN.
+ C  CSV Midstream Solutions: six gas plants in Alberta, KANATA acquisition (2023), Albright plant online (Nov 2025). Owner not on page.
+ C  Brandart (lead "Brandart Spa"): four manufacturing companies in Italy, operations on four continents; no owner or revenue. THIN.
+ The six rows marked THIN or with listing unchecked deserve a fact check before any of them reaches a ranked tab.
+
+WATCH with a page read, no route shown (34)
+ Armour Group (site dated 2021), Movius (T-Mobile equity investment, Vodafone / TELUS partners; no figure), Crane Capital (USD 1.9bn equity
+ under management, below the AUM threshold), Wireless CCTV (US site only), Vertilite, NinePoint Medical, Fourcore Capital, Everytable
+ (38 stores), Highly Electric Appliances (PROBABLY a same-brand unit of listed Shanghai Highly: decide), Hua Kong TsingJiao (title only),
+ JuliaHub (USD 65M Series B only on a page; Williams Racing is a named customer: strongest F1 link in the file), Achates Power (Wikipedia
+ only), GoldState Music (USD 500M headline from Northleaf / Ares, nature unknown, article 404), Dtex Systems, Hanbang Laser / HBD (lead
+ "Hanbang Technology"), Unravel Data, Open Source China (title only), Nullmax, Sana Benefits (the bare name "Sana" is IN MASTER:
+ confirm it is a different Sana), Accession Therapeutics (£55.5M = about USD 72M, just under Route B), Lyric Capital Group, PepLib (lead
+ "ZSPepLib"; Series C over CNY 300M; Novartis and Lilly deals), Matic Insurance (USD 30M growth funding), Anlaiye (site stale since 2022),
+ InfraReDx (Nipro unit; Nipro consolidated its US vascular subsidiaries from 1 Apr 2026), Ortet, Dearer Medical (publishes periodic
+ reports: shares may be quoted, not confirmed), LaiHua (title only), Holmusk, Trice Medical, Aero (semi-private jets, Las Vegas route,
+ luxury hotel partners; no figure), Cullgen (bought by Gyre Therapeutics for about USD 300M in stock, May 2026), Elveo (formerly Lynk
+ Global; Wikipedia only), Takanock.
+
+NO PAGE: written to WATCH with the lead figure marked unverified (18; field no_page)
+ Suzhou Kerun New Materials, EGX Bond, Vegafin Capital (no website in the lead, no search left);
+ Wellari, Anton, Forty-nine union, Xiaoqule, SCI Ecommerce, Giga Carbon Neutrality, TBSTest Technology, Kind Pharmaceutical, Juventas
+ (HTTP 503 twice each); Tarabut (HTTP 307 three times, /en/ 404); Sedron Technologies (empty page twice); Powerspan ("coming soon");
+ Arkuda Therapeutics (domain now redirects to a betting site, not followed); Entrisphere (domain for sale); DAIZ (domain shows betting content).
+
+DUPS (8)
+ Reval.com (a product of ION; ION Group IN MASTER); InMyShow (listed, 600556); Sentz Global (= MobileCoin, IN MASTER; the link rests on
+ a search summary, sentz.com does not state it); Siccar Point Energy (bought by Ithaca Energy, July 2022; search summary); HASI-Sunrun
+ Joint Venture (financing vehicle; search summary); Sinovac Life Sciences (operating unit of Sinovac Biotech under the same name, but
+ 15.03% is held by Sino Biopharm for USD 515M: main session may overturn); Fleur Hotels (hotel-owning arm of listed Lemon Tree, no brand
+ of its own, due to list on NSE / BSE itself); HashKey Capital (business line of HashKey Group, 3887.HK).
+
+ACCESS: sites that refused, not requested again
+ elveo.com (403; lynk.world redirects there); hb3dp.com (home page read, then /about/ answered 403: stopped). No other tool was used on either.
+ Redirects to unrelated betting domains (arkudatx.com) were not followed. Wikipedia opened normally (five articles).
+ 404s (not refusals): wcctv.co.uk/about-us, csvmidstream.com/about, activenetwork.com/about, brandart.com/about, highly.cc/about.html,
+ sinovac.com about page, ithacaenergy.com history page, goldstate.com article, juliahub.com Series B post, Wikipedia IndiaFirst / Siccar Point.
+
+NOT DONE
+ News pages not read for 7 MAIN records (signals_checked "no": IndiaFirst Life, Adentro, Bubble, Vision Source, ACTIVE Network, Storage
+ Post, Brandart). No sponsorship search (search allowance spent on ownership questions).
+ Parent listings recorded "requires verification" where no page read stated them (Onex, Bank of Baroda, EssilorLuxottica, Global Payments, Gyre).
+Scratch: scratch_h548/ (check1.txt, args.txt, w.py, m1.py, m2.py, m3.py). No web pages saved.
