@@ -1,0 +1,42 @@
+NOTES h514_queue (second run, 14 Dec 2026; the first run was cut off and left no notes file)
+Input 80 lines. The first run wrote 46 names (MAIN 15, WATCH 21, DUPS 10); three of its records carry a different name from the input
+(CFC's -> CFC; Titan Acquisition Holdings -> Vigor Marine Group; Eze Castle Integration -> ECI), so 34 names were left. This run did those 34.
+Files now: MAIN 17, WATCH 43, DUPS 20 (80 in all, no name twice, every line parses).
+
+THIS RUN
+MAIN (2, both Route C on the company's own statements): Versatile Credit (its press page says Synchrony, NYSE: SYF, acquired it; item undated),
+  BaubleBar (league and Disney licences, Target distribution; no figure; conf low).
+WATCH (22): Bobobox, AppMap, Hilab, Canaragua, Tofusan, Chill Insurance, evitria, Novamab, Kashier, LiTPLA, Falcon Gases Management,
+  Jeremiah's Italian Ice, Morrish Group Limited, MINEX Industrial Services, Black Stump Ventures, Beijing Tangyeyanjiu Group,
+  Chairman Mentors, I.B.V. & Cie, WEngage, Inmobiliaria Parques y Jardines, Sococé, ICCF.
+DUPS (10): listed: Deepnoid (KOSDAQ 121800), Ningxia Xiaomingnongmu (Shenzhen 300967; matched on name and industry, own site did not resolve);
+  on the master: Alchemy Insights (= Alchemy); not a separate company: Shenzhen KTC Commercial Display (unit of listed KTC, 001308),
+  Hyundai Assan Otomotiv (now Hyundai Motor Türkiye, about 97% Hyundai Motor), Cyberx-labs (Microsoft, 2020), Nickelodeon (Skydance),
+  Mortlach (Diageo brand); not a commercial prospect: SRMS Institutions (charitable trust), Casa Grande de Cartagena (Del Pino family office).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, or with none):
+  WEngage (lead: EUR 72.9m turnover), Black Stump Ventures (lead: AUD 155.2m total income, ATO), MINEX Industrial Services (lead: COP 345.2bn),
+  I.B.V. & Cie, Inmobiliaria Parques y Jardines, Chairman Mentors, ICCF. Sococé: only a bare list entry on Wikipedia.
+  Search-snippet-only statements (marked as such in the records): Morrish Group turnover band (Endole), MINEX staff and 2025 sales fall (EMIS),
+  Beijing Tangyeyanjiu's parent Shounong Food Group, Chairman Mentors' owner MW&L.
+
+SITES THAT REFUSED OR FAILED (not requested again, no other tool used)
+  403: psgequity.com, trendstop.levif.be, abr.business.gov.au, open.endole.co.uk.   429: unquote.com.
+  503 from the page reader (tried again later, then left): wengage.be, ibv.be, cyberx-labs.com, nxxmqy.com, prosuma.ci.
+  Not requested because an earlier researcher of this file met a 403 there: restaurantbusinessonline.com.
+  Did not resolve in this session: chairmanmentors.com, xiaomingnongmu.com (reported only; nothing to change).
+  404 or empty: chill.ie/about-us, evitria.com/about-us, kashier.io/en/about-us, hyundai.com/tr (two paths), nick.com terms, canaragua.es/conocenos,
+  litpla.com/company, edfi.eu (three paths), parquedelrecuerdo.cl (empty page), en/fr Wikipedia for BaubleBar, Hyundai Motor Türkiye, Sococé.
+  The Grant Thornton Dorset report is a PDF: the page reader stored it in the session's tool-results folder and I read its text from there.
+
+WebSearch: 6 of 6 used (Morrish Group, Black Stump Ventures, Minex, Beijing Tangyeyanjiu, Chairman Mentors, Casa Grande de Cartagena).
+
+POINTS FOR THE REVIEWER
+  - Lead labels that were wrong: evitria (travel -> antibody services), LiTPLA (chemicals -> children's play parks), Falcon Gases (gas storage ->
+    packaged gas distribution), Casa Grande de Cartagena (pig farming -> family investment holding), Chill Insurance (UK software -> Irish broker).
+  - Versatile Credit: its own history page says private equity invested in 2023 (PSG per the lead) and its press page says Synchrony acquired it;
+    neither item is dated. If the purchase closed it is a subsidiary of a listed group under its own brand.
+  - Morrish Group Limited = Morrish Homes is my reading of the name and the Poole address, not stated on a page.
+  - ICCF may be a development-finance co-financing facility and not a company: not confirmed, flagged in the record.
+  - Jeremiah's Italian Ice has 130 to 150+ stores (one indicator read); with the Technomic rank read on a page it would meet Route C.
+  - Signals were read for 9 of the 24 MAIN and WATCH records of this run (signals_checked yes); the rest had no news page that opened.
