@@ -1,2 +1,18 @@
 NOTES h630_queue (14 Dec 2026)
 Refused sites (final, not retried by any tool): cyble.com (403), unquote.com (429), island.lk (403)
+Input 80: MAIN 5 (Riverty, CSM Ingredients, Roadie, HealthPlan Services, Swig; all Route C), WATCH 55, DUPS 20.
+DUPS: listed 2 (Luxempart, United Finance) + Changan (listing not confirmed on a page: left out pending a check); already delivered / master brand 4 (Zurich Cantonal Bank, Yes 5G, Yettel, Consor); not a separate company 8 (Shell Australia, Shell Canada, Lyreco Benelux, Algeco Norway, Debtwire, Centocor Ortho Biotech, Charles Schwab Investment Management, Consumer & Business Services = a sector label); merged away 3 (DeepMap, Deerwalk, Aptina); not a commercial prospect 2 (Center for Integrated Systems, Centre for Population Health Initiatives).
+no page (in WATCH, lead only, unverified): Embutidos Monter, Grupo Rafael González, Upali Newspapers, Digit7, Triumph Energy, Lemon Studios, Lemu, Matanuska Africa, EPOQ, Shennapusi, Pointe des Arts, Dopplr. NUTRIENTES AVICOLAS also had no page (lead figure kept).
+Also refused: schwabassetmanagement.com (403), chainstoreage.com (403), lemu.earth (403). Server errors (not refusals, not retried further): monter.es, nutriavicola.com, aref.es, largestcompanies.com, ytlcomms.my (503).
+WebSearch: 6 of 6 used (Riverty, Swig, CSM/Nexture, Cyble, YTL Communications, Wernersson Ost). Figures seen only in search summaries were NOT used as figures (Swig 150+ stores and USD 56M sales; Nexture EUR 1.2bn; Frulact; Cyble totals; Accent Equity as Wernersson's owner) and are named as such in 'outstanding'.
+Questions for the reviewer:
+- CSM Ingredients: every figure is at Nexture group level (about EUR 800M aggregate revenue per efanews, 2,800 staff, 29 sites); check.py says a 'Nexture' is IN MASTER (Consumer Health & Wearables tab), probably a different company of that name. Decide whether CSM stays or the row becomes Nexture.
+- Roadie: ownership by UPS rests on the lead's SEC filing, not on a page opened.
+- Riverty: Route C on its own user/merchant numbers; the Arvato Group revenue in fin is the division's and is labelled so (usd_m null).
+- The delivered b03 record 'Yes' (Malaysia) carries the website yes.co.il, which is the Israeli TV company: the Malaysian brand's site is yes.my.
+- PETROMILGAS may be the gas unit of Petromil (delivered as PETROLEOS DEL MILENIO): not stated on petromil.com.
+- CTD: footer links a Topps Tiles statement; may now belong to listed Topps Tiles.
+- ALAHLI TAKAFUL: listing status today not confirmed (IFC page of 2004-07 expected an IPO).
+- Changan Automobile and Charles Schwab Investment Management were left out without a confirming page (see DUPS).
+News pages: read only for CSM Ingredients (efanews launch article); the other four MAIN records have signals_checked 'no' (press pages 404 or search allowance spent).
+No held-source leads in this input. Wikipedia not used.
