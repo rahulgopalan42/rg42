@@ -1,0 +1,39 @@
+NOTES h563_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity_funding rows, USD 230M to 240M). All 80 handled.
+check.py was run on every name with and without its website (system python3: the venv named in the briefs no longer exists).
+
+RESEARCHED
+MAIN 25: 4C Medical Technologies (A), Outschool (A), Diverzify (C), Healogics (C), Sanegene Bio (A), UBQ Materials (C), Pacific Energy (C), Ubicquia (A), Atsena Therapeutics (A), Simple Energy (A), VidMob (A), ipsy (A), Reltio (A), Deliverect (C), Deep Genomics (A), MOMA Therapeutics (A), Zhenge Biotech (A), Awardco (A), Adapture Renewables (C), Svatantra (A), Alterome Therapeutics (A), Engrail Therapeutics (A), Qijing Automotive (A), Euclyd (A), TraceLink (A)
+  Route A on funding stated on a page or rounds added: 4C Medical (Series D is 'up to'), Outschool and ipsy (Wikipedia only), Sanegene Bio, Ubicquia, Atsena,
+  Simple Energy (Autocar Professional), VidMob (stated total), Deep Genomics, MOMA (currency sign not in the text read), Zhenge / Zencore, Awardco, Svatantra,
+  Alterome (Series C is 'up to'), Engrail (stated total plus one later round), Euclyd, TraceLink (TechCrunch 2018 total less the secondary part).
+  Route A on ARR: Reltio (USD 185M) - BUT SAP, a current F1 partner (Mercedes), announced on 27 Mar 2026 that it will acquire Reltio; closing not read. Take it off if closed.
+  Route A on parent backing: Qijing Automotive / AISTALAND (GAC put CNY 1.5bn into the company at formation; GAC's listing not read on a page).
+  Route C: Diverzify, Healogics, UBQ Materials, Pacific Energy, Deliverect, Adapture Renewables (weak: two views of one fleet).
+WATCH 52 (no route shown on a page). With a page read (37): LeVP, Macro, Rimrock Energy Partners, Haier New Energy, Nuvaira, Entropy, Numerion Labs, Inflammatix, Ablative Solutions, AutoAI, HUATAI FUTURES, MojiaBio, Vubiquity, TUNGEE, BTS Bioenergy, Beyond Music, Flipboard, SOCi, Asklepios BioPharmaceutical, Beckett Collectibles, ClearList, Lanhu, Top Hat, Ortivity, Bright Peak Therapeutics, Imbue, Seekr, Newlight Technologies, Cyclone Robotics, Light Chain Bioscience, Ray Therapeutics, Cambrian Innovation, Yicai, Arglass, BitDAO, Cheyipai, Go Digital Music
+  Closest to qualifying: SOCi (USD 120M in 2023, debt/equity split not stated), Entropy (300M Brookfield agreement and a Canada Growth Fund investment, instrument
+  not stated), Flipboard (only an unsourced Wikipedia sentence), Beckett (revenue USD 42.2M), BitDAO / Mantle (token treasury, no legal entity).
+no page (15, written to WATCH with the lead's figure marked unverified): Global Metro Networks; Advantage Insurance; Genapsys; Escient Pharmaceuticals; Neurophth Therapeutics; North Ocean Photonics; Jaka Robot; Sirius AI; TSG Entertainment; Datong; XIKANG; Univercells; Creative Biosciences; Berry Oncology; CENTRA
+
+LEFT OUT (DUPS 3)
+VitalConnect (now part of iRhythm Holdings; check.py LISTED? for iRhythm), ARRIS (Arris Composites, IN MASTER), Karrot Market (Daangn (Karrot), IN MASTER).
+check.py POSSIBLE answers read and judged different companies: Macro (Macromill, Macron, Macropay), North Ocean Photonics (North), Beyond Music (Beyon), SOCi
+(Socios.com and others), ClearList (Clear), Univercells (Univé), CENTRA (CentralReach, Central Group ...).
+
+ACCESS
+Refused (403) and left: genapsys.com, beckett.com, dtinsure.com, xikang.com, tracelink.com, businesswire.com (SOCi 2021 release).
+503 twice and left: neurophth.com, ncphotonics.com, thisistsg.com, kangliming.com, berryoncology.com.
+Did not resolve in this session (reported, not requested): www.escientpharma.com, www.jakarobot.com, www.univercells.com.
+404: tophat.com/company/about, askbio.com/about-us, Wikipedia titles TraceLink and Asklepios_BioPharmaceutical.
+Empty or title-only text: advantagelife.com, centradigital.com, lanhuapp.com, cheyipai.com, jaka.com/en. globalmetro.com redirects to a domain-sale page.
+WebFetch safety check rate-limited once for diverzify.com; one later attempt worked. No curl, no search-engine pages, no crunchbase.com.
+Other sources used: Wikipedia (Outschool, Ipsy, Flipboard, Beckett Media, Vubiquity), Utah Business (Awardco release), TechCrunch (TraceLink),
+Autocar Professional (Simple Energy), SiliconANGLE (SOCi).
+WebSearch: 6 of 6 used (Awardco, JAKA, TraceLink, SOCi, VidMob, Simple Energy). Figures seen only in search summaries are not recorded as facts
+(Awardco Series A USD 65M, JAKA 2024 revenue, SOCi 2021 Series D, VidMob 2025 round, Simple Energy INR 2,530 crore equity total).
+
+QUESTIONS FOR REVIEW
+- Reltio: unit of a current F1 partner once SAP closes.  - Deliverect: DST Global is among its investors.  - BitDAO / Mantle: crypto protocol, no legal entity.
+- MOMA: '150M' Series B taken as USD.  - 4C Medical and Alterome: rounds stated as 'up to'.  - Outschool, ipsy: Wikipedia is the only source for the rounds.
+- AskBio: its home page names no parent; a corporate parent is likely and must be confirmed.  - Light Chain Bioscience is a brand of Novimmune SA.
+- Vubiquity: Wikipedia says Premiere Digital Services bought it in October 2026.  - Qijing: parent GAC's listing not read; Huawei (partner) is IN MASTER.
+News page not read (signals_checked no): Outschool, Simple Energy (own site), ipsy, MOMA (page empty), Adapture, TraceLink, and the no-page companies.
