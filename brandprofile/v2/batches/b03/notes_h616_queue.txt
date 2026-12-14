@@ -1,0 +1,34 @@
+NOTES h616_queue (14 Dec 2026). Input 80 lines, all handled: MAIN 5, WATCH 52, DUPS 23.
+
+RESEARCHED - MAIN (route met)
+- Sobeys (Route A revenue: Empire Company FY2026 sales CAD 31,950M; Sobeys Inc. is the wholly-owned operating subsidiary of listed Empire, TSX: EMP.A; figure is the parent's consolidated one, said in exception_note)
+- Atlas Oil (Route A revenue: "more than $8 billion" on the owner Simon Group Holdings' page; year not stated)
+- Vitruvian Partners (Route A AUM: c. EUR 20bn on the firm's own page; partner-owned)
+- Gebhardt Stahl (Route A revenue: EUR 221.22M on the Bencis portfolio page; year not stated)
+- Vivo Capital (Route A AUM: USD 5.3bn as of March 2025, Wikipedia only, marked estimated; firm site returned no text; low confidence)
+
+RESEARCHED - WATCH (a page was read, no route shown): Aenel, Sail Research (USD 80M is a Crunchbase row, on no page), Avalanche Energy (only a USD 29M round on a page), WillowWood (CVC majority June 2026, no figures), Numat, GoEngineer, DFW Capital Partners, Yamaha Livingtec, One Shot Hotels (EUR 17M at entry), Qihe Biotech, Eden Technologies, EditForce, Blowhorn, Claimdi, Melltoo, Oobelisk, Qinbaobao, Clearbot, Menthum, KIBERNUM, Dhomus, Yamane Holdings, Gemaco Group, Aimpoint Digital, Aionos, AirPro Diagnostics (three Clay brackets, unverified), CLEO Communications (H.I.G.; 4,200 customers; no revenue), Razzoo's Cajun Cafe, Sagis Asset Management, GRUPO BALEAR OIL, VINI, C.I. Green Metal (USD 79M lead figure, Route B band but no supporting strength), Sri Lanka Rupavahini Corporation (state broadcaster, 2015 figures), CroiValve, bloXroute (USD 70M Series B on a page; USD 95M total only in a search summary), Qingdao Jinghan Logistics, Qingdao Jiuzhou Materials (Chinese names corrected from the cnpp page: 青岛经汉物流服务有限公司, 青岛九州物资有限公司).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): COMERCIALIZADORA FLORALIA, Pathos Communications Limited, SOPL 1 Pte Ltd, Cuadros Electricos Nazarenos, Kyboe, Lake Harvest Group, Refinor, ComplianceOnline, Wing Resources VIII LLC, Valuezone Hypermarket, Red Barn (Gas Barn), Crêpeaffaire, enSilo, Kenoby, Art.com.
+
+LEFT OUT - DUPS (23)
+- F1 partner units: AT&T Aspire, AT&T Business, AT&T Labs, AT&T Partner Exchange.
+- Already delivered: Kruidvat Health & Beauty (Belgian entity), Essencemediacom Norway AS, Vidéotron, Gold Coast Beverage (unit of delivered Reyes Beverage Group).
+- Listed: Sri Lanka Telecom.
+- Not a separate company: ASUS Japan, Aegis Lumber & Building Materials Division, agap2 Italia, Cox Energy Epc, Plymouth Gin, SPIE (Nederland), Fiskars Denmark (Vita).
+- Merged away: Amplify Snack Brands (Hershey), AMQUIP (Maxim Crane), AveXis (Novartis), Entitle (BeyondTrust), O2 Power (JSW Energy).
+- Single-project vehicles: Afghan Power Plant Company, Lake Turkana Wind Power.
+No lead in this file came only from a held source.
+
+SITES THAT REFUSED (final; not retried by any tool): sobeys.com (403), plymouthgin.com (403), payonresultspr.com (403), beyondtrust.com (403), art.com (403).
+Errors, not refusals: refinor.com, lakeharvest.com, cen.es (503, tried twice); rupavahini.lk (400); kyboe.com, kenoby.com, gemaco-group.com, wingresourcesllc.com (did not resolve); vivocapital.com, bloxroute.com, ltwp.co.ke, crepeaffaire.com (empty text); several guessed addresses 404.
+Wikipedia opened for five articles this run (no rate-limit message).
+
+WEBSEARCH: 6 of 6 used (Empire/Sobeys, Vitruvian, Cleo, Atlas Oil, GoEngineer, bloXroute). Figures seen only in search summaries are marked 'search snippet of <url>', kind estimated (Vitruvian fifth fund EUR 7.3bn; bloXroute USD 95M total).
+
+OPEN POINTS
+- Sobeys: parent is listed and the revenue is the parent's; decide whether it belongs on the private list or the public one.
+- agap2 group (parent of agap2 Italia; 30 agencies, 12 countries) is NEW in check.py and not researched: a lead.
+- Atlas Oil: own site gives a Houston address; a search summary says Taylor, Michigan.
+- Yamaha Livingtec: current name and owner not found on a page.
+- check.py POSSIBLE answers read and judged different companies: Avalanche Energy (not Ava Labs), Numat (not Numatic), Clearbot (not Clear).
