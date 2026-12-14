@@ -1,0 +1,39 @@
+NOTES h571_queue (14 Dec 2026). Input: 80 lines (20 Crunchbase cross-check rows at "USD 200M funding", 60 Clay rows at a modelled "USD 500M to 1B" bracket).
+check.py run on every name with and without website, and on short, parent and English forms.
+
+RESEARCHED: MAIN 9, WATCH 37.
+MAIN (route): Kraken Resources (A: adjusted EBITDAX USD 1,049M FY2025, company news page; lead name Kraken Oil & Gas; not the crypto exchange that sponsors Williams);
+ Royal Van Leeuwen (A: revenue EUR 1,223M 2025, company release); bilstein group (A: turnover EUR 1.3bn 2025, group brochure; the lead was its French subsidiary,
+ recorded as the group, which check.py answers NEW; About page names a Moscow subsidiary: status not checked, see compliance);
+ Sanimax (C), Mucci Farms (C), Roy. / Les Services Ménagers Roy (C), MSM GROUP (C; CSG member; ammunition maker), iconectiv (C; owned by Koch Equity Development),
+ HRI Properties (C, weak: two cumulative portfolio counts; owner unknown).
+WATCH with a real company behind it: HarmonyCares (USD 200M round of July 2024 seen only in search summaries; fiercehealthcare.com and mobihealthnews.com answered 403:
+ a page-stated figure would make it Route A), FirstDigital Telecom, Bonnie Plants (owner unclear: Scotts / Alabama Farmers Cooperative), Charlie's Produce, GuideOne Insurance,
+ Just Salad, Monrovia, Jadeed Group, Paris Society (owner not named on its site), iCarbonX, Layne Water Midstream, Liminal Energy (NGP-backed), LinkNYC, Lobo Leasing,
+ Espacio Urbano, Asia Pacific Group, ProKitchens, Coltebienes, CSC India, DMD Ventures, MyEinvite, Fabric Invest / FabInvest, Froxt.
+No Crunchbase "USD 200M" row was confirmed as equity on a page except Kraken's March 2026 USD 200M equity contribution. MedAccess's figure is BII capital (USD 170M on its page).
+
+NO PAGE (WATCH, lead figure marked unverified): Futaste (HTTP 503 twice), Gigabit Squared (domain now redirects to an unrelated site), FAP Agri Tbk (bot check; 'Tbk' = Indonesian
+ listed company, very probably listed), FEELINGS - Bagneux (no site), Grupo ODISA and IUSL Campus (hosts www.odisapark.com and www.iusl.org did not resolve in this session),
+ HFC Realty and iCORE Global (domains for sale), Islamic Coin (page shows only 'ISLM.XYZ'), Marry Mantra (HTTP 503), MICE International (no site), Pearly Events (not opened),
+ PIISA Industrial Park (403), Santander Eventos (no site; POSSIBLE Santander F1 partner, unconfirmed).
+
+LEFT OUT (DUPS 34): listed 2 (Carmila, Indegene); closed 1 (KKW Beauty); already delivered 1 (Irvine Company Chicago); single property or site 10 (Arlington Park,
+ Place des Halles, CENESP, Complexe Desjardins, Jumbo, Kent Science Park, NEO Leipzig, Park Central Phoenix, Plac Unii, Somernova); trade shows and events 6 (CREMAI,
+ Drive to Zero, FIREX Egypt, Infectious Diseases 2019, Nextmove Egypt, PhilEnergy Expo); local or regional entity of a known group 6 (Casa Martini / Bacardi, Cresa Omaha,
+ Encore Middle East, Häfele America, Lee & Associates Indianapolis, RX Middle East); network, not a company 1 (AV Alliance); not a commercial prospect 7 (Bharati Vidyapeeth
+ CDOE, ChemEdge HITK, ESPM e FGV, Hacettepe Kariyer Fuarı, HMTE Universitas Andalas, UCA institute, MedAccess). No sports rights holder in this file.
+ Decided on the name alone, no page opened: Bharati Vidyapeeth (503), Cresa Omaha (403), Häfele America (403), RX Middle East (403), ESPM e FGV, Hacettepe, HMTE, UCA institute.
+
+SITES THAT REFUSED (not retried by any tool): carmila.com 403; fap-agri.com bot check; cresa.com 403; hafele.com 403; piisa.com 403; rxglobal.com 403; fiercehealthcare.com 403;
+ mobihealthnews.com 403; businesswire.com 403; portseattle.org 403; globenewswire.com 403. HTTP 503: futaste.com, bharatividyapeethonline.com, marrymantra.com.
+ LinkedIn addresses in the leads were not opened (login wall). No crunchbase.com page was fetched.
+Hosts that did not resolve (reported, not a request): www.odisapark.com, www.iusl.org.
+The bilstein figure was read from the group's own PDF brochure, which the page reader returned as a file; text extracted locally, nothing else saved.
+
+WEBSEARCH: 6 of 6 used (Van Leeuwen, bilstein group, Bonnie Plants, iconectiv, HarmonyCares, Charlie's Produce). Figures seen only in a search summary are marked
+ 'search snippet of ...' and kind estimated (HarmonyCares funding) or left in `outstanding` (Van Leeuwen staff, Charlie's Produce staff, iconectiv completion).
+
+LEAD FOR A LATER RUN: Lee & Associates (group; check.py NEW; about 85 broker-owned offices; no figure read). Pioneer Group (owner of Kent Science Park) and Willsflower not checked.
+GAPS: no news page found for Mucci Farms and Roy. (signals_checked no); owners not named on a page for HRI Properties, FirstDigital, Monrovia, Paris Society, Layne;
+ Wikipedia not used beyond one French article.
