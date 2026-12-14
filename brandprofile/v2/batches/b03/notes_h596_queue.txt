@@ -1,0 +1,46 @@
+NOTES h596_queue (14 Dec 2026). Input 80 lines; all 80 accounted for: MAIN 6, WATCH 37, DUPS 37.
+
+COORDINATOR INSTRUCTION during the run: 20 input names had leads from held or quarantined sources and were not to be researched.
+Two already had a DUPS line for another reason (ARCO Construction Companies: already delivered b01; Trenkwalder Personaldienste GmbH:
+already delivered b03) and were left. The other 18 have one DUPS line each, "lead from a held source (feed or access audit); not
+researched": eXalt; Şık Makas Giyim San; Chung Khoan Kafi; Biosynth; Bidhive; Agolo; AlumaPower; Genecast; Biofidelity; Biryani Blues;
+HRZ Transmissoras; Arsipa; Lalwani Ferro Alloys; Groupe Bellemare; Comfort Click; ARGI; Edirne Yağ San; Chung Khoan Kis.
+Before that instruction arrived I had opened exalt-company.com and crossjeans.com once each; nothing from them was written.
+
+RESEARCHED - MAIN (6): PKB Private Bank (A, group client assets CHF 15.9bn, press release 29 Apr 2026); STG / Symphony Technology
+Group (A, AUM about USD 12bn, read on Wikipedia citing Form ADV, not on the filing); NextRoll / AdRoll (B, USD 89M total raised stated
+by TechCrunch in 2014; all figures old; Crunchbase valuation USD 1.55bn not confirmed); CenExel (C, 1,200+ staff, 18 sites; the
+USD 1.5bn price is a search snippet only, marked estimated); AccessHolding (C, 3,211 staff, five banks in Africa; weak fit);
+Haiya Group (C, 38,000 staff and mall portfolio from its own site; revenue not published).
+RESEARCHED - WATCH (29 with a page): Garbellotto, Block (meetblock.com; the Crunchbase USD 10bn+ row is another company), Infinix,
+ISMG, Telkomsat, Intenseye (Series B USD 64M only), Dataloop, Flexsys, Centegix, Mazzio's, Fennoa, Kolektif House, Côté Sushi
+(EUR 100M is network sales incl. VAT, no year), Geek Bar (motorsport: partner of Absolute Racing GT3; nicotine rules), Nexus W2V
+(USD 75M structured equity commitment seen in search summaries only), NorthStar Medical Radioisotopes (USD 185M Hercules facility
+looks like debt), OFS / Oilfield Solutions (Exponent deal, amount not stated), Peopleworks, Peopleworks Arsenal (may be one group),
+Bygen, InCeres (Husqvarna unit), MeLife, The Food Purveyor, Rainbow Cinemas, North Star Imaging (ITW unit), Super Supermarket,
+García Mimbrero, CQM Rewards (Cheque Motiva), Marcos Provit.
+NO PAGE (8, in WATCH with the lead marked unverified): Cos 2000 Distribution (cos2000.ro 503 twice), PKT Logistics Group
+(pkt.my did not resolve; Deloitte page 404), Piquemal Houghton Investments (host did not resolve), Charterhouse Voice & Data,
+Jieyue United (aixinrenshou.com did not resolve), KaarTech, Kariyer.net, Sitzler.
+
+LEFT OUT - DUPS (37): held-source leads 18; already delivered 2 (ARCO, Trenkwalder); listed 4 (Sampath Bank, Petrolina, CBRE,
+Sapphire Textile: the last on check.py's match only, no page opened); not a separate company 10 (Nippon Life India AIF Management,
+Isuzu Motors India, Nes Fircroft Norge, ADISTEC Colombia, INOVYN Manufacturing Belgium, INOVYN Trade Services, Ceva Ground Logistics
+España, Pepsi Cola Colombia, Skandia Fonder, Slingshot Studios); merged away 2 (Micropross, Clifford Thames:
+both on search summaries only); single-project vehicle 1 (One Condado).
+Several of the "not a separate company" lines rest on the name and the lead, not on a page (Isuzu India, INOVYN x2, Ceva España,
+Skandia Fonder): their pages returned 404, 503 or 403. Said so in each line.
+Leads for the parents (check.py NEW, not researched here): NES Fircroft (site: turnover over USD 3bn, 2,200+ staff), Adistec
+(Miami, 17 countries, 300+ staff), INOVYN / INEOS Inovyn.
+
+SITES REFUSED (final; not retried by any tool): kaartech.com 403; kariyer.net 403; sitzler.com.au 403; august.co.uk 403;
+skandia.se 403; fiercebiotech.com 403; biofuelsdigest.com 403.
+Other failures (not refusals): cenexel.com and thefoodpurveyor.com and wastetodaymagazine.com returned empty pages; 503 from
+sampath.lk, cos2000.ro, ucr.com, sapphire.com.pk, ceva-logistics.com; 504 from nexusw2v.com/news; hosts that did not resolve:
+pkt.my, piquemalhoughton.com, aixinrenshou.com; several guessed addresses 404 (Wikipedia Kariyer.net, Micropross, Sapphire).
+No curl, no search-engine pages, no crunchbase.com, no git. WebSearch used: 6 of 6 (NextRoll, Nexus W2V, CenExel, PKB,
+Kariyer.net, Clifford Thames/Micropross). Figures seen only in a search summary are marked kind "estimated" with source
+"search snippet of <url>" (CenExel price, Nexus W2V commitment).
+Signals: news page read for 18 of the 43 records (signals_checked yes); "no" for the rest.
+Open points: STG AUM should be confirmed on Form ADV; NextRoll's Route B rests on 2013-14 figures; Haiya's staff figure is
+undated; Maybe-affiliates Peopleworks / Peopleworks Arsenal should be one prospect if common ownership is confirmed.
