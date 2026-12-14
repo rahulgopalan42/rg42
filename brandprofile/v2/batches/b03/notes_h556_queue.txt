@@ -1,0 +1,66 @@
+NOTES h556_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h556.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 30, WATCH 48, DUPS 2 (30 + 48 + 2 = 80; every input name appears once; every line parses as JSON). check.py run on all 80 with and without website, plus parents, former names and brands.
+
+RESEARCHED: MAIN (30)
+ Route A (25): Thyme Care, Terremoto Biosciences, Zest AI, Globality, Foursquare, Cosm, Diamond Foundry, Choco, Qumulo, Cover Genius, Pax8, Avistone Pharmaceuticals,
+   ID.me (lead name 'IDMe'), Leyden Labs, Paidy, unico IDtech, MadeiraMadeira, TechStyle Fashion Group, Soufflé Therapeutics, Algolia, Chime Biologics, Vorboss, Octane, Razor Group, Ripple Foods.
+ Route C (5): Mirattery, Thriveworks, Happy Money, Benlai, beqom.
+
+RESEARCHED: WATCH, a page opened but no route shown (31)
+ Meishubao, Mammoth Biosciences, ReCode Therapeutics, First Due, Jusda, Meati, F2G, GMT Exploration Company, CassTime, Antimatter, Tuandaiwang, Nova Fusion, Agilitas Energy,
+ Chengjia Apartment, Elysian, ERS Insurance, Grenadier Energy Partners, Lumin Digital, Nephron Pharmaceuticals, Sherman Associates, Speed Bay, Lanxin Computing, Hupu,
+ Connectwave (lead name 'KOREACENTER'), Anext Bank, MDS Energy Development, Cunningham Mining, ADACEN, Crystalys Therapeutics, Recovery Centers of America, Reve.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (17; field "no_page"). Fit not rated.
+ AusperBio (site returned only its name), Halio (503 twice), Be Biopharma (host did not resolve), E-Life Financial Services (no website in the lead), Giganet (host did not resolve),
+ NW Storm (503 twice), Frubana (503 three times), Aseana Insurance (host did not resolve), Four Spring Capital Trust (empty page), TLP Energy (no website), Wacai.com (name only),
+ RocketSpace (DNS failure; no Wikipedia article), Money Metals Exchange (403), Taiyang Curtain Wall (503 twice), Zhongxin Breeding (no website), DELFI Diagnostics (503 twice),
+ Silicor Materials (host did not resolve).
+ Hosts that did not resolve in this session: be.bio, www.giga.net.uk, aseana-insurance.com, www.silicormaterials.com, rocketspace.com (reported, nothing requested of anyone).
+
+LEFT OUT: DUPS (2)
+ Closed (1): Natron Energy (ceased operations 3 Sept 2025, Wikipedia).
+ Not a separate company (1): Guideline ('Gusto by Guideline'; wholly owned by Gusto, which is ALREADY DELIVERED b03).
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (final; not requested again by any tool)
+ id.me (403; ID.me researched from Wikipedia), unico.io (403; researched from the adviser Foley's page), moneymetals.com (403; no page), vorboss.com (403; researched from Wikipedia),
+ rv-pro.com (403; Octane read on thepaypers.com instead), connectwave.co.kr/ir/ (403 after the home page had opened; nothing further requested of that site).
+ The Lloyd's accounts document for Syndicate 218 opened but only its header was readable (the rest is embedded image data).
+WebSearch used: 6 of 6 (Pax8, Razor Group, unico, Octane, MadeiraMadeira, ERS). A figure seen only in a search summary is either left out or marked 'estimated' with source 'search snippet of ...' (one case: ERS gross premium).
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding follows rule 3 of brief_b04.md. Stated totals used as stated: Choco (over 328, company page), Globality (310, press quoted on company page; Series E 138.3 is inside it),
+    Qumulo (346, Wikipedia), Diamond Foundry (about 315, Wikipedia), TechStyle (250 'total capitalization', Wikipedia), Octane (342, The Paypers; part of the last round was secondary).
+    Rounds added by me, each listed in value_orig: Terremoto 358 (company page), Avistone over 375 (company page), Leyden Labs about 147 (company page; two of three amounts are not
+    labelled equity), Cover Genius 216 (company page; the 2026 USD 100M raise backed by Vista Credit Partners is left out and recorded as debt_funding), Foursquare 184.35 (Wikipedia),
+    Algolia 221.3 (Wikipedia), MadeiraMadeira 338.8 (one press article), Ripple Foods 108.6 (Wikipedia; only just above the threshold and last round 2018).
+    Single rounds: Thyme Care (more than 125), Zest AI (200, undated), Pax8 (185 equity, Apr 2022, company release), ID.me (340, Sept 2025), unico (100, Apr 2022), Soufflé (135, Oct 2026),
+    Chime Biologics (over 100, pre-IPO, 9 Dec 2026), Cosm (250, July 2024).
+    In records with both a round and a total (Globality) the two are alternative statements of the same money: do not add them.
+ 2. Wikipedia-only or press-only figures are marked 'estimated': Foursquare, Cosm, Diamond Foundry, Qumulo, ID.me, Paidy, TechStyle, Algolia, Vorboss, Ripple Foods (Wikipedia);
+    unico (law firm page), MadeiraMadeira (Global Venturing), Octane (The Paypers), Razor Group (TechCrunch).
+ 3. Possible repeats and parents, for the duplicate review:
+    - TechStyle Fashion Group: its main brand Fabletics is IN MASTER (All New Brands). check.py says NEW for the group name. Decide before it goes on a list.
+    - Anext Bank (WATCH): wholly-owned subsidiary of Ant International, which is IN MASTER; own brand, kept and marked.
+    - ERS Insurance (WATCH): part of Starr since 23 March 2026; check.py finds 'Starr Insurance Companies' on the master; ERS keeps its own brand.
+    - Elysian (WATCH): owned by Buckeye Partners (ALREADY DELIVERED b03) since 2023; no news since 2023.
+    - Paidy (MAIN): subsidiary of PayPal with its own brand; PayPal is not on the master (check.py NEW); PayPal's listing was not read on a page.
+ 4. Ownership changes found:
+    - Foursquare: Infillion announced on 18 Sept 2026 that it will acquire the whole company; co-founder writes of 'a $0 outcome for equity holders'. Kept in MAIN with the distress noted.
+    - F2G (WATCH): 'to be acquired by Shionogi' (company news, 30 Nov 2026).
+    - Chime Biologics: calls its Dec 2026 round 'pre-IPO'.
+    - KOREACENTER is now Connectwave; its site has an IR section and the IR page answered 403: LISTING STATUS NOT CONFIRMED (WATCH; do not rank before it is checked).
+ 5. Not equity, although the lead calls it funding: Nephron (USD 320M+ is plant investment), MDS Energy Development (USD 1bn+ is investor drilling-partnership capital),
+    Agilitas Energy (USD 500M 'capital raised', mix not stated), Mirattery (RMB 3bn asset-backed notes), Vorboss (GBP 200M+ network investment; route is parent backing, low confidence),
+    Razor Group (valuation is an enterprise value including about USD 400M of debt).
+ 6. Worth a second look although on WATCH: Antimatter (its No. 73 Ferrari 296 GT3 raced at the Abu Dhabi F1 weekend, 4-6 Dec 2026: the only live motorsport spend in this file; funding
+    not on any page); ERS Insurance (motor insurer incl. supercars; premium of GBP 490M only seen in a search summary); Crystalys Therapeutics (2026 round, amount not on its page);
+    CassTime (Bosch-backed car aftermarket platform; no figure).
+ 7. Compliance flags: ID.me (facial recognition controversy 2021-22), TechStyle (2025 settlement with 33 US states), Tuandaiwang (peer-to-peer lender; status unconfirmed), Cunningham Mining
+    (tokenised mining claims; nothing supports the lead's figure), Diamond Foundry (payment claim and water-use opposition as linked on Wikipedia).
+ 8. hq_country left empty where no page states it: Choco, Cover Genius, Chime Biologics, beqom, Meishubao, Antimatter, Reve and most 'no page' rows.
+ 9. signals_checked "yes" where a news or press page (or the History part of Wikipedia) was read; "no" for Paidy, Happy Money, unico, MadeiraMadeira, Algolia, Vorboss, Razor Group,
+    Ripple Foods, Benlai and most WATCH rows.
+Scratch: v2/batches/b03/scratch_h556/gen.py (the script that wrote the three files; no web pages saved).
