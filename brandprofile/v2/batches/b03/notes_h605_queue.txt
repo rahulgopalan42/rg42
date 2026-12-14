@@ -1,0 +1,57 @@
+NOTES h605_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h605.jsonl: 80 lines, all worked through.
+MAIN 3, WATCH 53, DUPS 24 (3 + 53 + 24 = 80; every input name appears once, field "input_name"; every line parses as JSON).
+check.py run on every name with and without its website, and on trading, former, parent and legal names (python3 -I: the venv path in the briefs no longer exists).
+check.py POSSIBLE answers decided as different companies: PrimEra vs Primer; touch vs Touchlight; Premier Oil vs Premier Inc.; Frontier Spinning vs Front.
+Same company: Cherry Bekaert Advisory = Cherry Bekaert (IN MASTER); LC Waikiki Mağazacılık = LC Waikiki (IN MASTER); United Test and Assembly Center = UTAC (delivered b02).
+
+MAIN (3)
+ Route A: Two Six Technologies (Carlyle; 'USD 300 million in annual revenue' said by its VP of corporate development to Technical.ly, Aug 2025; about 900 staff).
+ Route C: PrimEra Medical Technologies (own site: 4,000+ staff, 70+ US hospitals and medical groups; owner not stated, a primehealthcare.com address suggests a
+   captive of Prime Healthcare: fit rated low); touch (Lebanon, state-owned mobile operator; Wikipedia: about 2 million lines and 53% share in 2019, 1.5 million
+   subscribers in 2022; indicators are old and pre-date much of Lebanon's crisis: conf low).
+
+WATCH, a page opened but no route shown (44)
+ Cora Health (the input's Connect Health: merged with Healthshare in Dec 2024, LDC), finmarie, NETOPIA Group, Dono, Longwill (Pharmasky), Digital Entertainment
+ Asset, Carted (USD 10M seed), Lumnion, Involves (24 countries, 900 brands: two own-site indicators, not taken as Route C because staff is 'hundreds' and no
+ customer is named), IXAfrica, FreshEdge (25+ states; no revenue on a page), DCK Concessions (2005 figures), Salamander Collection (7 resorts), Voxler, Clean Cells,
+ Orbitalum Tools (ITW), Súper Willy's, Pal's Sudden Service (31 sites), Promepar AM (AUM EUR 3.8bn, below USD 5bn), Gradis 1685, Plamont, PT Kobe Boga Utama,
+ Pet Product (RON 316M 2024, about USD 70M), Ningxia Yimei Biotechnology, Touradji Capital, Aria Retirement Solutions, Allyes, Artyc, Content+Cloud, FION Energy,
+ Netsprint Group, Dori Media Group, Photon Crystal Technology, DigitalArchi, CAStar, Lyve, De Hooge Waerder, ADA Ticaret, Warhorse Studios, Tanyu Grilled Fish,
+ Pancheros (70+ sites), nsure, Qantara AM, Grafometal.
+ Content+Cloud: ECI's case study gives revenue 'above 100m' and EBITDA 'above 20m' around its 2021 sale to Advania. That would meet Route A on EBITDA, but the
+ figures are older than three financial years, the currency is not printed and no page shows the brand still trades separately (its site answered 503): WATCH.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (9; field "no_page": "yes"; fit not rated)
+ Betty Labs (the lead's Lightspeed address now shows an India list without it), SM Industries A/S (site does not resolve; largestcompanies.com 503),
+ Compañia Sudamericana De Alimentos (ranking line only), Chestnut Optical (BDC borrower only), ISystems (site does not resolve), Clergerie (unquote 404, own site 503),
+ Adnovate (domain for sale), Additive Manufacturing (403; looks like a trade publication), Izili / Baobab+ (izili.com 503 twice, Norfund page 404).
+
+LEFT OUT: DUPS (24)
+ In master / delivered (3): Cherry Bekaert Advisory, LC Waikiki Mağazacılık, United Test and Assembly Center (UTAC, b02).
+ Listed (2): Mirairo (TSE 335A, own IR page), Heidelberg Materials.
+ Merged away (5): Artemis Health (Nomi Health), Novorender (Procore), Premier Oil (Harbour Energy, 2021), Bharat Light and Power (Enel), Modcam (Cisco).
+ Not a separate company (10): ADM Animal Nutrition, ADM WILD Flavors, JD Sports Fashion Belgium, TCS Solution Center Sucursal Colombia, Frontier Spinning Mills
+   (site redirects to Gildan), Velocity Frequent Flyer (Virgin Australia), Saltgrass Steak House (Landry's; Fertitta Entertainment is IN MASTER), Orchard Thieves
+   (Heineken brand; F1 partner), ADP Canada, ADP Employer Services.
+ Single-project vehicle (1): AD Hydro Power (192 MW Allain Duhangan plant).
+ Not a commercial prospect (1): Shyampur Sugar Mills (one state-owned mill of BSFIC).
+ Lead from a held source; not researched (2): Sunrise International (toys) and Xifeng Liquor. Their only source is a Hurun list reproduced on cnpp.cn. I read
+   the launch instruction ("a Hurun ... list") as covering the reproduction too; if only the Hurun feed itself is meant, these two go back in a queue.
+NOT RESEARCHED: none beyond those two.
+
+DECISIONS MADE WITHOUT A PAGE (by the name or the lead only; say if a page is wanted): JD Sports Fashion Belgium, TCS Solution Center Sucursal Colombia,
+ ADP Employer Services, ADM WILD Flavors, Orchard Thieves, Velocity Frequent Flyer (the listing of Virgin Australia, ADP, Procore, Embracer and Gildan was not read on a page).
+
+SITES THAT REFUSED (not requested again by any tool): additivemanufacturing.media (403), progressivegrocer.com (403).
+ 503 answers: carted.com (525), clean-cells.com (/about-us/ 503, home page later opened by WebFetch), izili.com (twice, left), warhorsestudios.com (twice, left),
+ largestcompanies.com, netsprint.eu, clergerie.com, contentandcloud.com (once each, left). 404: several guessed About addresses.
+ Hosts that did not resolve in this session: www.smindustries.dk, www.isystems.com.br (reported only; nothing was changed). No curl was used. crunchbase.com not fetched.
+WebSearch: 5 of 6 used (Two Six Technologies; FreshEdge; Tanyu; Cora Health; Izili / Baobab+). Figures seen only in a search summary were NOT entered as figures
+ (FreshEdge's 830 trucks, Norfund's EUR 10M in Baobab+, Two Six's USD 60M ARR): they are named in exception_note as unread. Two Six's USD 300M was read on the page.
+
+POINTS FOR THE BUILD
+ 1. Pet Product: usd_m 70 is my own conversion (no RON rate in the brief); the lead's EUR 69.7m would give 76.7. Either way no route is claimed.
+ 2. Connect Health is written under its present name Cora Health (alias Connect Health, Healthshare); connecthealth.co.uk redirects there.
+ 3. Leads for the register that are NEW in check.py and not in this input: Nomi Health, Healthshare / Cora Health, Advania, Landry's, Baobab+, Clean Biologics.
+ 4. News pages read (signals_checked yes): Two Six, touch, Cora Health, DEA, FreshEdge, Salamander, Clean Cells, Orbitalum, Dori Media, CAStar, De Hooge Waerder,
+    Tanyu, nsure. For the other WATCH rows no news page was opened (signals_checked no).
