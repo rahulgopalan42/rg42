@@ -1,0 +1,37 @@
+NOTES h617_queue (14 Dec 2026). Input: 80 lines of in_h617.jsonl, all worked through. check.py run on every name with and without website, suffix-free and English forms.
+WebSearch used: 6 of 6 (Aviceda funding, SSM Health revenue, Compo, Grupo Bensaude, CSN Care Group, Cloud Technology Solutions).
+
+RESEARCHED: MAIN 10 / WATCH 45 / DUPS 25.
+MAIN (10): Aksia (A, AUM USD 40bn, company site); Voleon Group (A, AUM USD 23.4bn, Wikipedia citing P&I: estimate); Voloridge (A, AUM USD 9.5bn, 2022, Wikipedia: estimate, old);
+  OptiGroup (A, sales EUR 1,418M 2025, company site); Aviceda Therapeutics (A, USD 207.5M Series C Jan 2025, read on ophthalmologytimes.com; only this round found);
+  SSM Health (C: 40,000+ staff, four states; revenue USD 12.7bn seen ONLY in a search summary, marked estimated / search snippet);
+  Grupo Bensaude (C: 3,000+ staff, dozens of companies, 8 hotels; press pages); Compo (C: 17 country sites, brand rankings; staff and deal value only from search summaries, marked);
+  Works Human Intelligence (C: 2,290 staff, Bain Capital since 2019, named customers); Sri Lanka Transport Board (C: 32,640 staff, 7,769 buses, both 2016 from Wikipedia; weakest of the ten, fit near zero).
+WATCH with a page read (35): Afghanistan International Bank, Red Crab Juicy Seafood, PatientFi, Banque Saint Olive, Akitra, Corpacero, El Gran Langostino (figure only), Virgin Mobile Chile, Artie, Genow,
+  Optical Investment Group, Qingflow, EhonNavi, Bluecopa, Clika, Metrobi, Kinedu, Oncoustics, Golden Guernsey, Di Marco, Yasojima Proceed, Afluenta, SunStop, Walaida, Rib & Chop House,
+  Cloud Technology Solutions, Patriot Conceptions, Grupo Coll, Alimentos Mary, American Industrial Systems, Hapro, Avilar Therapeutics (USD 75M, floor of Route B, no support found), CSN Care Group, Geo Square, ALE Solutions.
+no page (WATCH with the lead's details marked unverified, 10): South Pacific Management, Village Supermarkets, Cultivar, Qingdao Langdishun Trading, Qingdao Langsai Chemical Technology, Connecthing,
+  Alimentos Yupi Ecuador, Dai Fruits, Amx Corporation, QQSF. (El Gran Langostino also had no page of its own; its record carries only the Supersociedades figures as the lead read them.)
+
+LEFT OUT (DUPS 25):
+  check.py: Standard Chartered Nepal (F1 PARTNER), Virgin mobile KSA (ALREADY DELIVERED as Virgin Mobile MEA), Reitangruppen (IN MASTER as Reitan AS), Atrium Companies (Advocate Health delivered),
+    Autech Japan (Nissan Motorsports & Customizing delivered), GELITA Sweden AB (GELITA delivered).
+  listed: Regal Petroleum (AIM), AMS / ams-OSRAM (SIX).
+  not a separate company: Audi France, L'Oréal Belgilux, L'Oréal Libramont, AVCARD (World Fuel), Synchrony (Johnson Controls), Powerade (Coca-Cola), Pole/Zero (Dover MPG), Clever Devices (now Hitachi Mobility Multimodal Solutions), Saint Olive Gestion.
+  merged away or closed: Entro Security (SailPoint), Ermetic (Tenable), CSH (sold to Advanced Computer Software 2013), Artifact (shutting down).
+  rights holder: WTA. not a commercial prospect: ACMA (India), APMA (Canada). single-project vehicle: Lake Turkana Wind Power.
+  No lead in this file came only from a held source. OptiGroup's lead came from ardian.com: that site was not opened (earlier notes say it refused); the company's own site was used.
+
+SITES THAT REFUSED (not requested again, by any tool): bensaude.pt 403; mpgdover.com 403; unquote.com 429; cloudsolutions.co.uk 403; ypxfood.com 403; beckershospitalreview.com 403;
+  businesswire.com 403; fiercebiotech.com 403; finsmes.com 403.
+Did not resolve or unavailable (not refusals): elgranlangostino.com, southpacificmanagement.com, csncaregroup.co.uk, daifruits.com, dimarco.fr, walaida.com (DNS); cultivar.es, grupocoll.es, largestcompanies.com (503);
+  yupisnacks.com (526); several 404s (aksia.com/news, patientfi.com/press, avicedarx.com/news, corpacero.com/noticias, hapro.no/om-oss, compo.com/corporate, two Wikipedia titles).
+One fetch of bain.com was made by mistake (nothing used).
+
+FIGURES SEEN ONLY IN A SEARCH SUMMARY (marked kind "estimated", source "search snippet of ..."): SSM Health revenue USD 12.7bn; Compo deal value about EUR 290m and 750 staff.
+Not used at all: database totals quoted in search summaries (Aviceda USD 287M, Bensaude revenue figures); CSN's Clece parent and CTS's Appsbroker merger are mentioned only as open points.
+
+QUESTIONS / FLAGS: Afghanistan International Bank and Alimentos Mary carry a country compliance note (Afghanistan, Venezuela), not assessed. Works Human Intelligence reported an unauthorised-access
+  incident in Nov-Dec 2026. Whether Duke Street still owns Compo in 2026 is unconfirmed. Sri Lanka Transport Board is in MAIN on old headcount and fleet only: a reviewer may prefer WATCH.
+  Clay revenue brackets for Akitra (94 staff) and AIS (32 staff) look implausible. Hapro's NOK 1.08bn list figure could not be re-read.
+  Names were normalised in the records (e.g. "OptiGroup", "Aviceda Therapeutics", "Virgin Mobile Chile"); each record keeps the input spelling in "input_name" and aliases.
