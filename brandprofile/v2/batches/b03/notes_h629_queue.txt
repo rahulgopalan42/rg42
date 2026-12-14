@@ -1,0 +1,33 @@
+NOTES h629_queue (queue mode), 14 December 2026. Input: in_h629.jsonl, 80 lines, all worked through.
+
+RESULT: MAIN 5, WATCH 60, DUPS 15.
+
+MAIN (route): Dutscher (A, revenue over EUR 400m in 2025, privateequitywire.com; sale by LBO France to Vivo Capital signed Feb 2026, closing not confirmed);
+GRITEC, formerly Betonbau (C: 1,300+ employees, 7 plants; owner capiton not confirmed on a readable page);
+Zhong Ou Asset Management (A, AUM USD 70bn as of Q1 2023 - Wikipedia, older figure, not the company's own page);
+Minipak (B: revenue about USD 77M and net profit COP 84.2bn FY2024 as given by the lead from the Supersociedades list, which I did not re-open; 800 employees, 2 plants, exports to 35+ countries per Bobst 2023);
+TPG Hotels & Resorts (C: about 130 hotels under management in 40+ states, own site; HOTELS 225 rank from the lead, PDF not re-opened).
+The Minipak and TPG routes lean partly on the lead's own figure: treat as low confidence.
+
+WATCH (no route shown), 60: CV3 Financial Services, Cyrix Healthcare, Cyshield, Luvanis, Elmya, Quanzhou Haotai Supply Chain Management, Gestora Adminegocios, Yemen 4G, Athos, Belenos Biosciences, Direct Online Services, gridscale (OVHcloud unit since Aug 2023), Piz'wich (Frostkrone Food Group; BVB partner), floLIVE, EpiFrontier Therapeutics, Bright Money, Currus Biologics, NOW Money, Legiti, Maris, Plerion, Health Union, Toot'n Totum, Cryptomathic, rf IDEAS, Sullivan's Steakhouse, Consensus Sales, Propely, Società Bancaria Ticinese, Grupo Osaba, CBS, CCC Steel, Darwoft, DCI Engineers, Luxembourg Stock Exchange, United Auto Industries, Quanzhou Huaao Zhixing Automobile, Yemen Mobile, Atlas Health, Aprimo, Bellwether Coffee, Dishpatch, TimeOne - LMT (formerly Place des Leads), Floodlight, Shanzhen, EpiValley, Brightpoint, Cuttable, Nowlun, Lemon Energy, Maroc Data Centre, Plunk, Health-E Commerce, Déco, CS Group Polska, Super Chix, Consertus, Proxify, Solutions d'Epargne et d'Assurance, Grupo Pancorbo.
+
+LEFT OUT (DUPS), 15:
+ listed: ShaMaran Petroleum, Shansong (BingEx, Nasdaq FLX), Airtel Networks Zambia;
+ not a separate company: NTG Road AB, Unilever Pakistan, CBRE Sweden, Uponor Infra AB, Shamrock (Valero), Ricard (Pernod Ricard), CEMEX Mexico;
+ on the master: AirTrunk Malaysia (AirTrunk);
+ merged away / in liquidation: Aprima (add-on to e-MDs), Zhongzhi Capital;
+ not a commercial prospect: Cámara Chilena de la Construcción, Emaya.
+
+NO PAGE (written to WATCH with the lead's figure unverified, or nothing beyond the lead): Gestora Adminegocios, Yemen 4G, Athos, rf IDEAS, Consensus Sales, Proxify, Solutions d'Epargne et d'Assurance, Brightpoint (index name only), EpiValley (portfolio logo only; its old domain is parked).
+
+SITES THAT REFUSED (final; not requested again by any tool): unilever.pk 403; rfideas.com 403; cbre.se 403; ir.ishansong.com 403; airtel.co.zm 403; africanfinancials.com 403; proxify.io 403; investor.ntg.com 403; cfnews.net 403; unquote.com 429.
+Safety check rate-limited once: heliosinvestment.com (a single later attempt worked) and sonyinnovationfund.com (not retried; Plunk read on its own site).
+Not refusals, just unavailable: emaya.es and minipak.com.co 503 (twice each); 404 on several guessed addresses (cyrixhealthcare.com/about-us, ntg.com/about-ntg, lsvp.com/portfolio/, brightmoney.co/about, health-union.com/about/, bancaria.ch/en/about-us, tpghotelsandresorts.com/about/, aprimo.com/company/about-us, flolive.net/press-releases/, the SEC trin-20260930 address, valoraanalitik.com list page, two Wikipedia titles); grupoosaba.com did not resolve (osaba.es read instead); capiton.de/beteiligungen/gritec returned an image only.
+No crunchbase.com page was fetched. No held source among the leads (none of the 80 rests only on a held list). Two leads come from the Ardian portfolio page (Piz'Wich, Place des Leads): researched on the companies' own sites; the Ardian page showed only its first page and neither name.
+
+WEBSEARCH: 6 of 6 used (floLIVE funding, Airtel Zambia listing, Toot'n Totum, Aprimo, Dutscher, Minipak). Figures seen only in a search summary are NOT counted and are marked as such: floLIVE database totals (USD 41M to 130M, in conflict), Toot'n Totum 1,600 employees and Mitchell family ownership, Dutscher 'EUR 410m' (the counted figure is 'over EUR 400m' read on privateequitywire.com), Minipak Bogotá location.
+
+CHECK.PY: run on every name with and without website, without legal suffix, in English / Chinese form and under trading, former and parent names (python3 -I; the scratchpad venv named in the briefs no longer exists, check.py runs without it). POSSIBLE answers read: Shamrock vs Shamrock Foods (different), Ricard vs Ricardo (different), AirTrunk Malaysia vs AirTrunk (same group: left out).
+
+QUESTIONS FOR REVIEW: (1) CBS is in WATCH, but its parent's Paramount+ is a current F1 partner: it may belong with the left-out names. (2) Yemen Mobile and Yemen 4G carry a compliance note (Yemen; control and sanctions exposure not checked). (3) gridscale, Piz'wich, TimeOne - LMT and CCC Steel are now units or product lines of larger groups and may be 'not a separate company'. (4) Zhongzhi Capital's own liquidation status is not stated separately from its parent's. (5) CS Group Polska: its address redirects to WeNet, which does not mention the old name.
+One stray fetch (a Wikipedia article on the Luxembourg central bank) was unrelated and nothing from it was used.
