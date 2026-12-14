@@ -1,0 +1,57 @@
+NOTES h547_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h547.jsonl: 80 lines, all worked through.
+MAIN 19, WATCH 53, DUPS 8 (19 + 53 + 8 = 80; every input name appears once; every line parses as JSON).
+check.py run on every name with and without its website, and on trading, former and parent names (python3 -I: the venv path in the briefs no longer exists).
+
+RESEARCHED: MAIN (19)
+ Route A (14): TestMu AI (ex LambdaTest), Agon, Clear Street, Confo Therapeutics, Star Therapeutics, Osso VR, Dren Bio, Ruizhi Hechuang (睿智科技 / Wiseco),
+   Unchained, BabylonChain (Babylon Labs), Titan Operating System, CData Software, Fab2, Komodo Health.
+ Route B (1): Delova Biotech (Nanjing Qingpu, 清普生物).
+ Route C (4): Capchase, GI Alliance, Doral Renewables, Shaner Hotels.
+
+RESEARCHED: WATCH, a page opened but no route shown (33)
+ Embo, Hostway, MBrace Therapeutics, MingMed, Mstar Defense, NantMobile, Nirvana health, Powermat Technologies, StoneWise, Tectonic Media Entertainment Group,
+ Workit Health, PacketFabric, Volant Aerotech, Como, Associated Danish Ports, Hejaz Financial Services, Knock, ICON Aircraft, HiScene, Noosh, Abiochem Biotechnology,
+ Pactum, Checkerspot, MicroPoint Bioscience, ONES.com, Versana, AURA Network Systems, Webroot, Solides Tecnologia, African Metallic Resources, Farmland LP,
+ Reef (Reef Capital Partners), Delphinus Medical Technologies.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (20; field "no_page": "yes"; fit not rated: zeros, category 3)
+ FUSION Foundation (fusion.org redirects to a domain-sale page), Huimin (huimin.cn 504 twice), Ryckman Creek Resources (peregrinempllc.com does not resolve),
+ Bancar Technologies (no website), PanOptica (500), Chromatin (address now an unrelated blog), Zaofu Intelligent Technology (no website, no Chinese name),
+ Zipstorm (empty page), Stemcentrx (503; Wikipedia 404), RED 6 (empty page), FreedomPop (403: refused), UINO (503), NestAway (page title only),
+ Sepax Technologies (307 twice), aPriori Technologies (403: refused), National Tobacco Enterprise (address redirects to an unrelated shop),
+ Nido Biosciences (503 twice), Guy & Doron Levy (empty page), Welspun Energy (does not resolve), Helicon Therapeutics (domain for sale).
+ Redirects to domain sellers or unrelated shops were not followed.
+
+LEFT OUT: DUPS (8)
+ On the master or delivered (3): Goodtill by SumUp (SumUp), GoTymeX (Tyme Group), SILQ (group name of Sary, delivered in b03: see point 4).
+ Not a separate company (3): DAZN Poland (office of DAZN), Split Software (part of Harness, researched in h523), Aecon Utilities Group (line of listed Aecon).
+ Listed (1): Tonghai Financial (HKEX 0952, now Quam Plus International Financial).
+ Russian (1): Cotton Way (.ru site, 'OOO' entity; no page opened).
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (not requested again): freedompop.com (403), apriori.com (403), citybiz.co (403), mobihealthnews.com (403).
+WebSearch: 6 of 6 used (Clear Street IPO; GI Alliance / Cardinal Health; Fab2; CData; Komodo Health; Tonghai / Quam Plus). crunchbase.com was not fetched.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Page-stated totals: TestMu AI (USD 108M, own page, equals its six listed rounds), Agon ('total funding to $100m', Northzone's page, exactly on the line),
+    Ruizhi Hechuang (RMB 750M '总融资金额', own page, last round 2019), BabylonChain ('Total Raised $110M', own site, no equity / token split),
+    Titan OS ('reach 110M$ funding', headline on its own newsroom; the release body gave 404, so the equity share is not confirmed).
+ 2. Totals I added from rounds (value_orig lists each): Confo (EUR 6.7M + 30M + 60M = EUR 96.7M = USD 106.4M: above the line only if the 2016 round was all
+    equity; otherwise Route B), Osso VR (14 + 27 + 66 = 107), Unchained (3 + 25 + 15 + 60 = 103), Dren Bio (6 + 60 + 65 + 25 Novartis equity + 350 = 506; the
+    2022 statement 'over $156 million total capital' is NOT added), Komodo Health (50 + 44 + 220 = 314, from McKesson Ventures' page, 2021: old),
+    Fab2 (15 + 500 = 515, from one Dealroom news page; the company's site names the investors but no amount: both figures marked estimated).
+    Single rounds above the line: Clear Street (Series B USD 685M, own page; revenue USD 945M LTM Sep 2025; IPO withdrawn 19 Feb 2026), Star Therapeutics
+    (USD 200M, Oct 2026), CData (about USD 350M growth capital, June 2024, own release).
+ 3. Figures seen only in a search summary, marked kind 'estimated' with source 'search snippet of ...' and not counted: GI Alliance price (about USD 2.8bn for 73%,
+    Cardinal Health 10-K), CData total USD 510M. Capchase, Doral Renewables and Knock state capital without an equity / debt split: recorded as estimated
+    with usd_m null (Knock: only the USD 32.5M Series A is confirmed equity). Capchase and Doral qualify on indicators (Route C) only.
+ 4. SILQ: check.py answers NEW for 'SILQ' but ALREADY DELIVERED for 'Sary'; silq.net presents SILQ as Sary plus Fina. Put in DUPS as the same business;
+    the site's figures are in the DUPS line if the build prefers the group name.
+ 5. Mstar Defense (Thailand, arms and defence logistics): the only support for 'USD 110M raised' is the headline of two promotional-style articles linked from
+    its own site. Kept on WATCH as unverified; arms trade noted under compliance.
+ 6. Questions not settled on a page: Bancar Technologies may be a legal entity of Ualá (on the master): not confirmed; Stemcentrx may have been absorbed by an
+    acquirer; Como's privacy link points to globalpayments.com (owner?); Delphinus's home page now shows unrelated gambling text (may have closed);
+    GI Alliance's About page still says it is majority-owned by its providers while a Cardinal Health release says Cardinal owns 73%.
+ 7. Pactum: USD 74M on its own news page (54 + 20), one million below the Route B floor: WATCH, but a strong hospitality fit if another round is confirmed.
+ 8. Reef: the lead is Reef Capital Partners (Utah resorts), not Reef Technology; the lead's usd_m (1501.9) does not match its Clay bracket (500K-1M) and is not used.
+ 9. Webroot (OpenText) and Noosh (HH Global, delivered in b02) are brands of larger groups with no figure of their own: WATCH with the parent marked.

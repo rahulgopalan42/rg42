@@ -1,0 +1,40 @@
+NOTES h516_queue (queue mode). First researcher cut off on 7 Dec 2026 after 19 lines (18 WATCH, 1 DUPS); second run 14 Dec 2026 did the other 61 input names. Lines of the first run were kept unchanged and not researched again.
+Totals for the 80 input lines: MAIN 19, WATCH 54, DUPS 7. This run: MAIN 19, WATCH 36, DUPS 6.
+
+RESEARCHED, MAIN (19)
+Page-stated figure (8): Sodifram (revenue EUR 216m 2024, fr.wikipedia), IMEC (EUR 846m 2022, Wikipedia), Skagen Funds (AUM EUR 6.6bn 2024, own page), Streparava (EUR 282.1m 2024, QN Top Aziende), Swoboda Technologies (more than EUR 200m, own page), Imperial Meat Products (about EUR 200m, own page), Charles & Alice (EUR 161m 2020, Réussir: older than three financial years), Parallel (about UAH 11bn 2025, Wikipedia; hryvnia rate is my assumption, not in the rate table).
+Route B (2): PLASTILENE (lead's Supersociedades figure, about USD 85M, profitable, named customers), Cyolo (USD 85M total equity stated by the company, June 2022; thin support).
+Route C (9): Patron Capital Partners, TOPdesk, Melt Pizzas (Inversiones VFR I SpA), Penn Station East Coast Subs, Moynat, MTS Systems, Alianza Fiduciaria, Telemach, NEWITY.
+
+TO DECIDE / CHECK BEFORE USE
+- IMEC: non-profit research organisation (VZW) with Flemish Government delegates on its board: is it a commercial prospect? Kept in MAIN with the question in `compliance`.
+- Skagen Funds: its own page names the entity as Storebrand Asset Management AS and Wikipedia's infobox shows 'defunct 23 November 2023': may now be a brand of Storebrand, not a company.
+- Telemach: a brand run through country companies of United Group (BC Partners / KKR); the prospect may be United Group itself. check.py's 'United Group' hit is a Bangladeshi group.
+- Imperial Meat Products: parent Campofrio Food Group was delivered in batch 2 (kept as a subsidiary with its own brands).
+- Moynat: parent LVMH holds the global F1 partnership (category conflict 'established').
+- MTS Systems: figures are FY2019 and cover the former listed company including the sensors business now at Amphenol; used as indicators only.
+- Alianza Fiduciaria: check.py POSSIBLE against 'Alianza' on the master (AI Models & Applications tab): looks like a different company, confirm against the master row. Asset figures on its site carry no currency.
+- NEWITY: thin Route C (cumulative loan volume and customer count from one page).
+- Casen Recordati and SYNERGIE ESPAÑA are in DUPS on the shared name and brand; neither page read names the listed parent in words.
+- Ningxia Xinao Cashmere (WATCH): possibly a unit of a listed 'Xinao' textile group; owner not read. Beijing Tianshenghua (WATCH): listing status not checked. Tacmic SP (WATCH): sold to ARRK in 2003, may no longer exist. Taminco Finland Oy (WATCH): probably a plant company of a chemicals group, not confirmed on a page.
+- Ninja Theory (WATCH): Microsoft is selling or closing the studio (Wikipedia, September-October 2026).
+- STV GROUP a.s. (WATCH): Czech ammunition maker; only figure is a Clay bracket (unverified); sponsors Czech football and army sport; category suitability to judge.
+
+LEFT OUT, DUPS (6 this run): Spreadtrum Communications USA (unit of UNISOC, on the master), 1MG Technologies (Tata 1mg, on the master), Casen Recordati (Recordati, listed), Crocus Technology (bought by Allegro MicroSystems, 2023), IMF Baobab RDC SA (country unit of Baobab Group; Baobab Group itself is NEW and could be queued), SYNERGIE ESPAÑA (Synergie SE, listed).
+
+NO PAGE (WATCH with the lead only, figure unverified): Holistik, Castle Management, Inebolu Shipyard, Peakline Partners, Lunewave, Taminco Finland Oy, Sogech (one uncited list entry), Hobson Engineering Co (site returned only its name; ATO income figure kept from the lead).
+
+NEWS PAGE: read for Streparava, Imperial Meat Products, Charles & Alice, PLASTILENE, STV GROUP, Aquafortus, Ninja Theory, Floréac (signals_checked yes). Not read for the other MAIN records (13) and the other WATCH records.
+
+ACCESS
+Refused, left and not read by any other route: t-garden.jp (403), trendstop.levif.be (403; lead source of Imperial Meat Products and Floréac), baobab.com (403).
+Server errors (503), tried at most twice, left: peaklinepartners.com, grupoplastilene.com, largestcompanies.com.
+Did not resolve: holistik.mx. Returned nothing readable: hobson.com.au, lunewave.com, creandum.com, dentbird.com.
+Too large for the page reader: the SEC filing in the Castle Management lead.
+404: several guessed Wikipedia and company addresses (Creandum en, İnebolu, Taminco, Johnny's, cyolo.io/about, one-chip.com, newitymarket.com/about, catalisgov.com/about, craftontull.com/about, lvmh.com maison page, the unquote.com page for Chambers).
+No curl, no scripts against web sites; WebFetch and WebSearch only.
+WebSearch used: 6 of 6 (Streparava, Charles & Alice, Cyolo, Telemach, Castle Management, Peakline Partners). Figures seen only in a search summary were not used (Streparava 2025 from atoka.io; United Group revenue).
+
+check.py: every name run with and without website, without legal suffix and under trading or parent names (Melt Pizzas, Chambers and Partners, Trees.com, Imagoworks, Johnny Brusco's, Grupo Plastilene, Telemach Slovenija, Chinese names).
+The venv python named in the briefs no longer exists; check.py was run with the system python3 -I and worked.
+Scratch: scratch_h516/add.py (helper that appends records).
