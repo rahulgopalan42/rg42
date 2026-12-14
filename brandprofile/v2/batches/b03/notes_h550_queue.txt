@@ -1,0 +1,114 @@
+h550_queue (queue researcher), run 14 Dec 2026. INPUT in_h550.jsonl: 80 lines, all processed (MAIN 27, WATCH 49, DUPS 4).
+All 80 leads are Crunchbase cross-check rows (cb_equity_100m_private_active), sector 'Diversified & Other', no country.
+check.py was run on every name with and without its website (scratch_h550/check1.txt) and on trading, former, Chinese and
+parent names (scratch_h550/check2.txt). No crunchbase.com page was requested. Only WebFetch and WebSearch were used: no curl,
+no search-engine result pages. The project scorer (score.route) gives the same route as the record for all 76 MAIN and WATCH lines.
+The records were built by scratch_h550/gen_common.py, gen_main.py and gen_watch.py.
+
+RESEARCHED
+MAIN, Route A (11): Whop, Unconventional AI, Abcuro, OMass Therapeutics, Proudreed, Eddyfi, Somatus, Reify Health, HiStarlink,
+  Reflect Orbital, Eat Just.
+MAIN, Route B (4): Sahyadri Farms, ZHIYI TECH, Quinyx, Infinitus Systems.
+MAIN, Route C (12): US Acute Care Solutions, ExaGrid, Sinoiov, Udesk, INSUNGDATA, Kossel Medical, Corvias Group, Texas Stock
+  Exchange, Bushel, FilmRise, Biofourmis, Altera Infrastructure.
+WATCH with a page read (30): Cequence Security, Esper, Limonta, Guoquangzi, ai3Bio, ENTITY, EOC Pharma Group, HZO, Devil Mountain
+  Wholesale Nursery, Girasole Energies, Yanhe Technology, Triastek, Open Blue, KS Distribution, LP Pharmaceuticals, Olatec
+  Therapeutics, Jinjiang Electronics, Ouyeel, Ursa Space Systems, Capnesity, Link Cell Therapies, iRegene, Sail Biomedicines,
+  Atonarp, Clearsense, Enkowithus, Therini Bio, Arara, Yunyao Aerospace Technology, Xiaolinggou.
+
+NO PAGE (19; written to WATCH with the lead's figure marked unverified, as brief_b04.md requires)
+  HTTP 503 twice: Nanovision Technology, Lestis Private Capital Group, NuProbe, Varnotech, Presidio Medical, Yongtai High-tech Materials.
+  Host does not resolve: Telenisus, Aerospace Yuxing (emposat.com), Attivio, Enesoon, NeuralGalaxy; PINPAIBAO (temporary DNS failure).
+  HTTP 404: JuLive.com.  HTTP 403 (refused, not requested again): Dailuobo.
+  Empty, script-only page: SalubrisBio, Notch Therapeutics.  Domain for sale: Nuron Biotech.
+  No website in the lead: ReNew Photovoltaics, Yili Pharmaceutical.
+  None of these got a second source: the six searches went to companies that could qualify.
+
+LEFT OUT (DUPS 4)
+  Nanosolar (closed 2013, Wikipedia); Inscripta (merged into Manus, April 2025); Center (getcenter.com: service is being
+  decommissioned on 31 Dec 2026); Youxin (check.py LISTED? Uxin Limited; uxin.com answered 503, so the listing was not read on a page).
+
+FOR THE COORDINATOR
+1. HiStarlink (MAIN A, conf low): the company's home page states cumulative financing of '10亿+' with no currency. I read it as
+   RMB (about USD 140M) and entered it as page-stated equity funding. If an unstated currency or 'financing' that may include
+   debt is not acceptable, the company falls to Route C at best (35+ terminals in orbit is its one indicator) or WATCH.
+   It names 'large defence' users among its targets: US government lists were not read.
+2. ZHIYI TECH (MAIN B): its own page states rounds of 'nearly USD 10M' (2018) and 'nearly USD 100M' (2021). I entered USD 99M
+   (the larger round, just under) so the scorer gives Route B. Taken at face value the two are about USD 110M, which is Route A:
+   your decision.
+3. US Acute Care Solutions (MAIN C): Apollo's 2021 release says its funds 'committed to invest up to $470 million of preferred
+   equity' in a recapitalisation that bought out Welsh Carson. This is the lead's USD 470M. I did not enter it as equity funding
+   (a commitment, preferred, partly a secondary). If it counts, USACS is Route A.
+4. Link Cell Therapies and Therini Bio (WATCH): each has a page-stated total inside the exceptional band (USD 90M Series A,
+   Sep 2026; USD 92M over three rounds, last May 2025). The figures are in exception_note, not in fin, because neither has
+   supporting strength beyond its investors (the scorer would otherwise award Route B by itself). Same treatment as h541.
+5. Eddyfi (MAIN A): bought by NYSE-listed ESAB (completed 2 June 2026, USD 1.45bn agreed). It keeps its own brand and site, so
+   it is kept as a subsidiary of a listed group with the parent marked; whether such rows stay is the open question in CLAUDE.md.
+   The 2026 revenue projection (about USD 270M) is in alt_indicators, not fin: it is guidance, not a year's result.
+6. Proudreed (MAIN A): qualifies on the EUR 2.3bn transaction with Blackstone (in control since 5 May 2026). The same number is
+   the portfolio's value on its home page; what was bought and what the founders keep was not read (PDF release).
+7. Reify Health (MAIN A): the company says the Reify name is now used 'in a more limited capacity'; its businesses are
+   OneStudyTeam and Care Access (both NEW on check.py). The prospect may really be Care Access. Figures are from August 2021.
+8. Eat Just (MAIN A): qualifies on old funding (about USD 345M to 2022, Wikipedia), but Wikipedia records unpaid-supplier
+   lawsuits to 2025 and a closed facility: capacity is doubtful and the record says so in distress and compliance.
+9. Altera Infrastructure (MAIN C, conf low): check.py 'Altera' = IN MASTER is another company. A search summary said Brookfield
+   sold Altera in three parts in 2025 (FPSOs to Carlyle); I could not read that on a page, so the owner is 'requires
+   verification'. Confirm before use.
+10. Texas Stock Exchange (MAIN C): the best Formula 1 fit in the file (new national exchange in Dallas, needs brand and CEO
+    access, three US races), but its site states no capital raised; it qualifies on backers and listing transfers only.
+    Nasdaq is a current F1 partner (Mercedes) per check.py.
+11. Ouyeel (WATCH): the lead's address is China Baowu's supply-chain finance platform (operated by Huabao Digital Technology
+    under Huabao Investment, wholly owned by Baowu), and the page does not mention Ouyeel. Which company the row means is unresolved.
+12. FilmRise (MAIN C) is one of two brands of Radial Entertainment (Oaktree-backed); HZO (WATCH) has joined Forge Nano, for which
+    check.py answers LISTED?; Biofourmis (MAIN C) merged with CopilotIQ in Oct 2024 and sold its life-science arm in Jan 2025.
+13. Sail Biomedicines' home page carries injected spam text (a German pharmacy advert): its site appears compromised.
+14. Limonta (WATCH): an 1893 Italian textile group; its site's staff and site counters did not render. A registry or press
+    revenue figure would very likely qualify it; the lead's 'funding' is not credible for a family group.
+
+ROUND SUMS (rule 3 of brief_b04.md; 'added' = added by me, each round in value_orig)
+- Abcuro: added, USD 421M = B 155 (Aug 2023) + C 200 (Feb 2025) + D 66 (Aug 2026). Series A not found, not included.
+- OMass Therapeutics: added, USD 410M = B 100 (Apr 2022) + C 310 (Oct 2026). Series A (GBP 14M, extended to GBP 27.5M) not added.
+- Quinyx: added, USD 89M = 14 (2014) + 25 (2019) + 50 (2021). Battery's 2017 investment has no amount.
+- Eat Just: added, about USD 345M = about 120 (early venture capital, taken to include the 2014 rounds of 30 and 90) + 200
+  (Mar 2021) + 25 (2022). GOOD Meat's USD 267M not added.
+- Sahyadri Farms: added, Rs 700 crore (about USD 84M) = 310 + 390 crore; equity not stated.
+- Reflect Orbital: total stated by the company ('more than $100 million', Nov 2026); nothing added on top.
+- HiStarlink: total stated by the company ('10亿+'); nothing added.
+- Whop (USD 200M Series D), Unconventional AI (USD 475M seed), Somatus (Series E of more than USD 325M; 'nearly $500 million'
+  total stated, not entered as a number), Reify Health (USD 220M Series C), ZHIYI TECH (see point 2): single rounds.
+
+ACCESS
+- Refused, not requested again by any tool: dailuobo.com (403), fiercehealthcare.com (403), businesswire.com (403).
+- 503 on two tries (not a refusal, but nothing read): nanovision.com.cn, lestispcg.com, nuprobe.com, varnotech.com.cn,
+  presidiomedical.com, yongtaitech.com, uxin.com, nanosolar.com.
+- Did not resolve (the tool says such hosts may be outside the session's allowed network domains; this is a report, not a
+  request to change anything): telenisus.com, emposat.com, attivio.com, enesoon.com.cn, neuralgalaxy.com, pinpaibao.com.cn.
+- 404: julive.com; usacs.com/about-us/ownership; Wikipedia articles Reify Health, Attivio, Altera Infrastructure, Biofourmis.
+  Wikipedia 'Uxin' is an article about a place (Uxin Banner), not the company. Wikipedia opened for Nanosolar and Eat Just; no
+  rate-limit message was met.
+- sec.gov opened for one ESAB exhibit (completion release). The Jefferies page on the Altera sale showed only a fraud notice.
+- Sites named in a lead's note as refused: none (the leads carry no notes).
+
+WEBSEARCH: 6 of 6 used: Unconventional AI, Eddyfi / ESAB, Somatus, Reify Health, US Acute Care Solutions, Altera Infrastructure.
+ Figures seen only in a search summary were NOT used; each was then read on a page (techcrunch.com, finance.yahoo.com and
+ sec.gov, medcitynews.com, clinicaltrialsarena.com, ir.apollo.com). Left out because seen in a summary only: Unconventional AI's
+ San Diego base; ESAB's final consideration (about USD 1.5bn) and the sellers; Somatus's database totals and a June 2023 round;
+ Reify's second USD 220M round (April 2022), USD 4.8bn valuation and totals of USD 478M to 484M; Altera's 2025 sale (USD 3.1bn,
+ FPSOs to Carlyle) and its 18 shuttle tankers.
+
+LEADS SEEN, NOT RESEARCHED (check.py NEW): Manus / Manus Bio (merged with Inscripta, Augusta biofacility); Care Access and
+ OneStudyTeam (Reify Health's businesses); Radial Entertainment and Shout! Studios; CopilotIQ; Previan and NDT Global; TXSE Group;
+ LSG Sport Group and AUNDE Italia (Limonta stakes); Logiall / 생각대로 and Bikebank (Insung Data affiliates); Mirova.
+
+NOT DONE
+- 19 companies have no page and no second source (search allowance used on six qualifying candidates).
+- signals_checked is 'yes' for 21 of the 27 MAIN records; 'no' for Reify Health, Udesk, ZHIYI TECH (undated items), Bushel,
+  FilmRise and Altera Infrastructure (no news page with dates found). Corvias's dates are read from image paths (marked inferred).
+- Head office is not stated on the pages read for Whop, Unconventional AI, Reify Health, Udesk, Infinitus, Biofourmis, Corvias,
+  Altera Infrastructure, Esper, ai3Bio, Open Blue, Capnesity and Arara: left empty, not filled from memory.
+- Owners unconfirmed for ExaGrid, Bushel, Corvias, Sinoiov, Insung Data, Kossel Medical, Altera Infrastructure, Limonta.
+- US government lists were not read for the Chinese companies (HiStarlink, Sinoiov, Udesk, ZHIYI TECH, Kossel Medical,
+  Guoquangzi, Yanhe, Triastek, Jinjiang, iRegene, Yunyao, Xiaolinggou and the no-page Chinese leads).
+- No paid sports sponsorship was found on any page read. A marketing head was identified for Quinyx (CMO), Cequence (new CMO,
+  Oct 2026) and Esper (SVP Marketing) only.
+- About 15 biotech and medical-device leads have low sponsorship fit whatever their funding.
