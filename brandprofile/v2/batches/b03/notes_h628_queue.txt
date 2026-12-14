@@ -1,0 +1,49 @@
+h628_queue notes (14 Dec 2026). Input: in_h628.jsonl, 80 lines, all worked through.
+
+RESEARCHED
+MAIN (6): Yunfeng Capital (A, AUM USD 20bn but dated 2021 and from Wikipedia only: low confidence); Dupont Restauration (A, revenue EUR 318M 2024, own site);
+  Lutosa (A, revenue EUR 705.3M 2025, filed accounts via companyweb.be; owned by McCain per a 2017 article); Piovan (A, revenue EUR 570.5M FY2023; taken
+  private by Investindustrial, single-shareholder company per its own site; delisting date itself not read); Marginpar (C, 4,000 staff, 17 farms, 5 countries:
+  all from one company page); Emboss Specialty, formerly Health Network One (C, 7M+ members, 23K+ providers, 40 states: all from one company page; H.I.G.).
+WATCH (60): every other eligible name; none shows a route on a page. Closest: Direct Ferries (GBP 61.09M turnover seen only in a search summary, for
+  an entity whose link is unconfirmed), Autopacífico and Almacenes Máximo (lead's Supersociedades figures of about USD 77M, no page opened), MP Konserni
+  (lead's EUR 91.4M, no page opened), Luminess (EUR 58.8M to 78.1M in search summaries), AppViewX (new owner Haveli, good signals, no figure anywhere),
+  Cosette Pharmaceuticals (Avista; no revenue on a page), Bedrock Energy (rounds add to USD 44.5M), Smallcakes (130+ licensed units: two indicators exist
+  but not real scale, explained in the record).
+
+LEFT OUT (DUPS 14)
+listed: TRG Pakistan. Not a separate company: Microsoft Development Center Copenhagen (Microsoft is an F1 partner), Redbreast (Pernod Ricard brand),
+CarMax Auto Finance, Revod (Dover holding entities), CB Richard Ellis (Australia), CBRE Poland. Merged away or closed: Appway (FNZ), gravit (Corel),
+Ahli United Bank (Kuwait Finance House), Tuwairqi Steel Mills (mothballed since 2013). Single-project vehicle: Corpus Christi Polymers. Already
+researched: Plasmonics = Syzygy Plasmonics (watch_h549_queue). Not a commercial prospect: Catholic Health Services (Archdiocese of Miami).
+No lead came from a held source.
+
+NAMES CHANGED IN THE RECORD: Health Network One -> Emboss Specialty (rebrand Sept 2026); Connexin Software -> Office Practicum (trading name; link rests
+on the site's YouTube channel name); Bricknbolt -> Brick&Bolt; Appviewx -> AppViewX; Cartune -> Car Tune; Beijing Star Sports Medicine -> Star Sports
+Medicine; Zelnick Media Capital -> ZMC; AUTOPACIFICO -> Autopacífico; Crowd Street -> CrowdStreet.
+
+NO PAGE (written to WATCH with the lead's figure or indicator marked unverified)
+Almacenes Máximo (parked domain), TKo Hospitality (domain for sale), Simple Simon's Pizza (empty page twice), Connections Health (503 x3), Priori (company
+not identified), Smart Lenders Asset Management, Société Parisienne de Gestion, MP Konserni, Autopacífico (503 x3), Y Telecom, CriticalArc (404),
+CryptoSlam (403), NovNat (503 x2), CSSI Services (403), Fleetonomy (investor list only, 'Exited').
+
+SITES THAT REFUSED (final, not retried by any tool): cssiservices.com 403; cryptoslam.io 403; carmax.com 403; cbre.pl 403; directferries.co.uk 403;
+luminess.eu 403 on a second page (home page had opened earlier); businesswire.com 403; fiercepharma.com 403; njbiz.com 403; open.endole.co.uk 403.
+Answered 503 on two or three tries (not read, not a refusal I could tell apart from overload): crossrental.co.uk, autopacifico.com.co, connectionshealth.com,
+sgeet.net, sh-eco.com.cn, largestcompanies.com, novnat.co.uk, spgestion.fr (guessed), lejournaldesentreprises.com, travolution.com, etra.es, myprioriti.com (guessed).
+Did not resolve (guessed addresses): www.electronictrafic.com, www.elmarfrozenfood.com, www.mpkonserni.fi, www.smart-lenders-am.com. No settings were changed.
+404: several guessed About pages; Wikipedia articles for XOX and the Yemeni operator.
+
+WebSearch: 6 of 6 used (Piovan, Cosette, Luminess, Direct Ferries, Lutosa, Corpus Christi Polymers). Figures seen only in a search summary are marked
+kind 'estimated', source 'search snippet of ...' (Direct Ferries, Luminess) and count for nothing.
+
+TO CHECK BEFORE USE
+- XOX (Malaysia): listing status NOT confirmed on a page; it may be a listed company. It is on WATCH with that warning.
+- Yunfeng Capital: political exposure through Jack Ma (as reported); AUM is five years old.
+- Y Telecom (Yemen): ownership and any sanctions exposure not read.
+- Carrier Enterprise: a Watsco (NYSE) business trading under Carrier's brand; may be better treated as part of Watsco.
+- Aguas Provinciales de Santa Fe: only source is an IFC disclosure of 2000; the company may no longer exist.
+- Lutosa's reach, Marginpar's and Emboss's Route C rest on one company page each.
+News pages: read for Piovan (events list), AppViewX, Bedrock Energy, Cosette, CrowdStreet, Office Practicum, Star Sports Medicine, Emboss; signals_checked
+is 'no' elsewhere (no dated news page opened).
+check.py run on every name, with site, without legal suffix and under the trading names found (all NEW; POSSIBLE hits were different companies, noted in the records).
