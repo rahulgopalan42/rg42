@@ -1,0 +1,31 @@
+NOTES h591_queue (14 Dec 2026). Input 80 names; every line accounted for: MAIN 14, WATCH 35, DUPS 31.
+
+RESEARCHED - MAIN (14)
+Route A: Central Lechera Asturiana (group sales above EUR 1bn, EBITDA EUR 65.9M, own news item 18 Jun 2026; lead name "Central Lechera Asturiana Sat N° 471" kept as alias); Léa Nature (EUR 520M forecast for 2025, trade press; marked estimated); Sampension (about EUR 27bn AUM, Wikipedia only, undated: weak).
+Route B (funding USD 75M to under 100M, with support): Firecrawl (USD 75M Series B on its own blog; earlier rounds not found on a page, Crunchbase total 89.5M unverified); Go.AI (USD 90M total stated by pulse2.com; profitable, ARR up 8x); Good Protein (CAD 128M growth equity, vegconomist.com); Sail (USD 80M seed plus Series A, valuation USD 450M, siliconangle.com; support is investor backing only).
+Route C (indicators): FlairsTech, FOURSYS, COMPAS (Compañía de Puertos Asociados), PM Hotel Group, Lou Malnati's, FuzulEv, Comfresh.
+
+RESEARCHED - WATCH (24 with a page): ALL4, FENIX360, Fricalex Instalaciones, AltaVista Strategic Partners, Phitrust, Telesur, Flova AI, Excel Entertainment, Onyx Renewable Partners, SolAmerica Energy, BizCover, Finvi, Kijamii, Hunty, Mangamo, DAGsHub, eyefactive, Mediplast, AB Drobe Wool, Aries Industries (lead "Astorg's Aries Alliance"), Central Quesera Montesinos, Scala Assistance, Proagro, Runner automobiles Ltd.
+(ALL4 and AltaVista were written before the coordinator's hold message arrived; left as told.)
+
+NO PAGE (11, in WATCH with the lead marked unverified): Philippe Hottinguer Gestion (hottinguer.com 503 twice); Clarityblue (ecipartners.com company pages 404); CRV (sagard.com portfolio shows only "Loading..."; business not identified); Techpack Solutions (not on the loaded part of mbkpartners.com; techpack.co.kr 503); Geosang and Geumo Distribution (no website; chamber files are .hwp); Su Plaza (suplaza.mx did not resolve); China Tobacco Jiangsu Industrial (jstobacco.com.cn did not resolve); Petcom (petcom.com.jm did not resolve; Wikipedia 404); Fricansa (fricansa.com 503 twice); CCFF (SEC filing too large for the reader; business not identified).
+
+LEFT OUT - DUPS (31)
+Held source, not researched (coordinator's message, 17 lines): HLE Glascoat, Şenocak Gıda, Cang Nam Dinh Vu, Altitude Aircraft Leasing, AroFlo, Lace Lithography, Agilicus Incorporated, DIS Microelectronics, AppZone Mauritius, Ayekart, El Pelicano Solar Company SpA, Amber River, Jabs International, Caravan Group of Companies, HYPO NOE Landesbank, Zerun, Cao Phong. (Traçim Çimento, also on that list, already had a DUPS line: plant of listed TITAN Group. Pages for some of these had been fetched before the message came; nothing from them was written.)
+Listed: Brite Semiconductor (stock code 688691 on its site), Stanbic IBTC Holdings (NGX), Rupali Bank (DSE).
+Already delivered: Groupe Socotec (as SOCOTEC); HITSS COLOMBIA (national entity of HITSS, delivered).
+Not a separate company: Faber-Castell Brasil, Industeel Belgium, Ineos Styrolution Belgium, Dow Sverige AB, Fuji Electric India, Garanti BBVA Teknoloji, Nellcor (Medtronic brand), Red Storm Entertainment (Ubisoft studio), Traçim Çimento.
+
+POINTS FOR THE COORDINATOR
+- Runner automobiles: listing NOT settled (Wikipedia: public limited company, 2016 "go public" article; dsebd.org answered 410). Check before it goes anywhere.
+- Proagro: filed 2024 turnover is RON 93M (about EUR 19M), not the lead's EUR 71.6M; loss-making.
+- Onyx and SolAmerica: the Crunchbase "rounds" coincide with debt facilities (Onyx: USD 260M credit facilities dated 6 Jun 2025 on its site); no equity confirmed.
+- Excel Entertainment: Universal Music India's 30% stake values it at INR 24bn (about USD 270-290M); price and primary/secondary split not stated: not counted as funding.
+- Flova AI: funding seen only in a search summary; marked estimated, source "search snippet of ...". The summary says the team comes from ByteDance's imaging business: origin to check.
+- Industeel (the ArcelorMittal subsidiary brand) and Lafuente Group (parent of Montesinos) answer NEW in check.py and are not in my files as records: possible leads.
+- Dow Sverige AB and Fuji Electric India were set aside on the name and the lead's description alone (no company page read).
+- RON is not in the fixed-rate list: I used about 0.22 and said so in the records.
+
+ACCESS
+Refused, not retried by any tool: nosh.com (403). Gone or missing: dsebd.org (410), several guessed addresses (404). Temporarily unavailable (503, tried at most twice, then left): hottinguer.com, fricansa.com, mediplast.com.pl, techpack.co.kr. Did not resolve: scala-assistance.ro, suplaza.mx, jstobacco.com.cn, petcom.com.jm (these may be outside the session's allowed network domains or not exist; nothing was changed). No crunchbase.com page fetched. No curl used. WebSearch: 6 of 6 used (Excel Entertainment, Good Protein, Léa Nature, Go.AI, Flova, Sail); figures were then read on the pages, except Flova.
+Sponsorship searches were not run (search limit); sponsorships recorded only where a company page showed them (FuzulEv, FlairsTech charity events, Léa Nature unnamed).
