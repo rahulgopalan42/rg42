@@ -1,0 +1,63 @@
+NOTES h600_queue (queue mode), 14 December 2026. Input: in_h600.jsonl, 59 lines, all handled.
+The venv python named in the briefs no longer exists; check.py was run with the system python3 -I (it ran normally).
+
+RESEARCHED
+MAIN (9, all Route C on indicators): FoodChain ID; Praedium Group; Strickland Brothers 10 Minute Oil Change; Eastern Steel Sdn Bhd;
+  MDS System Integration Group; Somaco Grup Prefabricate; Tillman Infrastructure; Trimco; Rita's Ice.
+WATCH (37): Lamsa; Iniciador; microCMS; Daher Montrichard Industrie; Toyota Caelum; Aceros Corsa; Resolute Road Hospitality;
+  Tarsier Studios; CHR Numerique; Obela; Supermercado La Franco Italiana; Moe's Original BBQ; CFS Management; Gelpeixe; SpacemiT;
+  Stream BioEnergy; Alpi Danmark A/S; INVERSIONES ELDORADO; Archus Orthopedics; ArCHitect Therapeutics; CNX Therapeutics;
+  Fietsenwinkel.nl; MXT Holdings; Definity; Canopy Study; Laverie; Inmunova; Innovation media Ltd; Midnight Labs; FoodScience
+  Corporation; Tatsujin; Chris Mee Group; Officine Universelle Buly; Supermercados Aramburo; Mr. Gatti's Pizza; CHA Vision; Gerako Oy.
+
+LEFT OUT (DUPS, 13)
+Already delivered: The Children's Investment Fund Management (b01, as TCI Fund Management); Pretium Partners (b03, as Pretium).
+Held source, not researched: Hundun Investment; Jing Brand (Jinpai). Both leads rest only on a Hurun list as reproduced by cnpp.cn.
+  I read the instruction "a Hurun ... list" as covering them; if a CNPP reproduction is not a held source, they can be queued again.
+Listed: Servis Industries Limited (Service Industries Limited, Pakistan Stock Exchange).
+Not a separate company: MediaMarkt Nederland (MediaMarktSaturn, on the master); Medline India (Medline); Methanex Korea (Methanex);
+  ITM Alimentaire Belgium (Les Mousquetaires, on the master); Cirsa International Business Corporation (holding entity of Cirsa);
+  ACIBADEM CITY CLINIC B.V. (Acıbadem Healthcare Group, delivered in b01).
+Not an operating company: Injaro Agricultural Capital (a USD 49M fund). Closed: Petrotrin (30 Nov 2018).
+MediaMarkt Nederland and Medline India were decided from the lead's own description and check.py; no page was opened for them.
+
+NO PAGE (written to WATCH with the lead's figure, unverified)
+CFS Management and CHA Vision (known only as borrowers in two 10-Q loan schedules; filings not opened);
+INVERSIONES ELDORADO (lead's spreadsheet not opened, no company site found); MXT Holdings (not on the Ardian page as read);
+Inmunova (site returned no text); Supermercados Aramburo (guessed site did not resolve); Mr. Gatti's Pizza (site 522 three times);
+Gerako Oy (site 503 twice); Supermercado La Franco Italiana (only a name on a Wikipedia list).
+
+SITES THAT REFUSED (not requested again, by any tool)
+resoluteroad.com (401); ritasice.com (403); fietsenwinkel.nl (403); autonews.gasgoo.com (403); scmp.com (403).
+Server errors, not refusals: gattispizza.com and cmse.ie (522), gerako.fi, hiapteck.com, chr-numerique.fr (503).
+Did not resolve: obela.com, caelum.co.jp, dmi-shelter.com, supermercadosaramburo.com (guessed addresses; may not exist).
+404: weinbergcapital.com DMI page, moesoriginalbbq.com/about, sboilchange.com/newsroom, iniciador.com.br/newsroom,
+  franchise.org Princeton Equity release, trimco-group.com Nilörn news page, en.wikipedia Mr_Gatti's_Pizza.
+The HOTELS ranking PDF was returned as a binary file that the fetch tool saved by itself; I read one row from it (Resolute Road).
+
+WEB SEARCHES: 6 of 6 used (Tillman Infrastructure, Strickland Brothers, SpacemiT, Stream BioEnergy, Eastern Steel, Rita's).
+Figures seen only in search summaries were not used as reported figures (SpacemiT's USD 86M is marked estimated, "search snippet of").
+
+FUNDING (rule 3)
+No company in this file qualifies on equity funding. The three Crunchbase rows could not be confirmed:
+- SpacemiT: the 36Kr page says "several hundred million yuan" for the January 2026 Series B; the USD 86M figure is on pages that
+  refused; earlier rounds are listed nowhere I could read, so no total was added up. WATCH.
+- Stream BioEnergy: pages show a debt raise of over EUR 75M and project funding of unstated type for an EUR 80M plant; the
+  Crunchbase USD 85M looks like that, not equity. WATCH.
+- Strickland Brothers: a search found no report of a USD 90M round. MAIN on indicators only (280+ locations in 27 states).
+- Tillman Infrastructure: USD 1bn package of April 2024 is a USD 500M term loan plus USD 500M of unstated type; Carlyle's 2022
+  commitment of up to USD 1bn does not say equity. Not counted as equity; MAIN on indicators (2,500+ tower sites, 48 states).
+
+TO CHECK (thin or uncertain)
+- Strickland Brothers: both indicators come from one company release; owner not confirmed.
+- Somaco: filed turnover RON 276M for 2024 is about USD 61M (my conversion; RON is not in the fixed-rate table), not the lead's
+  EUR 70.8m; it qualifies only on 669 staff and five factories; it is a Holcim subsidiary.
+- Praedium: USD 13bn is cumulative deal value, not AUM.
+- Eastern Steel: the Crunchbase "USD 10bn+" revenue row is not credible; Chinese-controlled (Beijing Jianlong); no sanctions list read.
+- Rita's and Praedium each rely on one ranking taken from the lead and not re-opened.
+- Alpi Danmark may be the Danish unit of a foreign ALPI group (then a national entity): not confirmed on a page.
+- Obela and Officine Universelle Buly: parents PepsiCo and LVMH hold Formula 1 deals (marked in category_conflict).
+- Chris Mee Group is Irish (lead said United Kingdom); Midnight Labs is in Dublin and Berlin (lead said United Kingdom).
+- Innovation media Ltd is an events organiser (a technology conference, not a sports rights holder): WATCH, no route.
+- SpacemiT: state-linked Chinese investors; no US list read.
+News pages read (signals_checked yes): 9 MAIN, 7 WATCH. No paid sports sponsorship found on any page. No marketing head identified.
