@@ -1,0 +1,57 @@
+NOTES h558_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity_funding rows, USD 296M to 307M). All 80 handled.
+check.py (with and without website): all NEW; POSSIBLE answers were other companies (Vantaca ~ Vanta, Zapp ~ Zappos, Circle Pharma ~ Circle, The Moon Group ~ Moonfare/MoonPay).
+
+RESEARCHED
+MAIN 21: May Mobility (A funding), Arbor Biotechnologies (A funding), AGS Airports (A revenue and sale value), VTS (A funding, old), Cloverleaf Infrastructure (A, sponsor pledge),
+Compeer Financial (C), Enavate Sciences (A, sponsor commitment to an investment platform), Maimai (C), Neogenyx Fuels (C), Periodic Labs (A funding), ShiftKey (A valuation),
+SparrowHawk (C), Table Space (A revenue), Uniquity Bio (A, 'up to'), Everlaw (A ARR and funding), HomeLight (A, old figures), findhelp (C), esVolta (C), Apollo Healthco (C),
+Vantaca (C), Circle Pharma (B).
+WATCH 55 (no route shown on a page). With a page read (34): Zero One Auto, Omni Conversion Technologies, Aledia, T-Rize Group, Doc.com, Revere Resources, Normax Biomed, Sironax,
+Polkadot, Biohub, Blue Racer Midstream, Bluepha, Braya Renewable Fuels, Buffalo Biodiesel, Cloyes Gear and Products, Elevage Medical Technologies, eviCore healthcare, GondolaBio,
+Massed Compute, Maxum Petroleum, PREP Property Group, Remedi SeniorCare, Scale Microgrids, Simile, T&B Media Global, The Moon Group, The Sessions Studios, Unity Advisory,
+Wrightwell, DARAG Group (menus only), Astribot, CelLink, AgicMicro, Zapp (title only).
+
+no page (21, written to WATCH with the lead's figure marked unverified):
+Intuity Medical (itamg.com 403, massdevice.com 403, mobihealthnews.com 403), Qinghai Lihao (503), Tongcheng Shenghuo (503), Fullcryo (503), Huikedu Group (503),
+Humble Midstream (503), Sabinal Energy (503), Validity Finance (503), Valorem Energy (503), Moviebook (host not resolved), Connect Midstream (host not resolved),
+Eagle Energy Exploration (host not resolved), Heyuan Biotechnology (host not resolved), Vorpen AI (host not resolved), SKIO Matrix (host not resolved),
+Guillemot Brothers (no website in the lead; Wikipedia 404), Knowbox (title only), TV Joy (one line), Sangon Biotech (one word), Evolution Midstream (empty page),
+Clutter (empty pages, Wikipedia 404, one search without result).
+
+LEFT OUT (DUPS 4)
+Listed: Bullish Global (NYSE, per its own site). Not a separate company: Symphogen (Servier's antibody research centre), Oryx Midstream Services (merged into the Plains Oryx
+Permian Basin joint venture in 2021). Not an operating company: Bond Street REIT (private NAV REIT).
+
+FUNDING (rule 3)
+Rounds added by me: Arbor USD 288.9M (Series B 215M Nov 2021 + Series C 73.9M Mar 2025, company news page); Everlaw USD 264M (Series C 62M Mar 2020 + Series D 202M Nov 2021,
+company newsroom); VTS USD 174M (total of 84M stated by TechCrunch as of May 2016 + 90M round of May 2019 from Bisnow; the 2022 Series E was seen only in a search summary and is
+entered separately as 'search snippet', kind estimated, not added).
+Totals stated by a page: May Mobility USD 194M as of July 2022 (Wikipedia; NTT's JPY 10bn of Nov 2023 entered as its own line, not added); HomeLight USD 160M by Nov 2019
+(Wikipedia; equity and debt not split); Periodic Labs USD 300M founding round (a16z page); Cloverleaf USD 300M from Sandbrook and NGP (type not stated); Enavate USD 300M initial
+commitment from Patient Square; Uniquity 'up to' USD 300M from Blackstone Life Sciences (type not stated); Circle Pharma USD 92.5M Series E only (Route B).
+Not counted as equity: esVolta's USD 243M preferred equity of Jan 2025 (raised for three projects; in exception_note and alt_indicators, not in fin) and all its debt;
+Blue Racer's notes and revolver; CelLink's DOE loan; Scale Microgrids' USD 1bn project financing; SparrowHawk's 300 million 'growth capital' through a joint venture IS in fin as
+equity_funding with a caveat (currency sign missing on the page; route set to C on indicators): the build should decide whether it counts.
+
+SITES REFUSED (final; not requested again): www.agsairports.co.uk (403), www.itamg.com (403), www.vts.com (403), www.mobihealthnews.com (403), www.massdevice.com (403).
+Bisnow showed the first lines of its article before a login prompt: only those lines were used (USD 90M, date, Brookfield Ventures).
+Hosts that did not resolve in this session (reported, no settings change asked): www.moviebook.cn, connectmidstream.com, eagleenergyexploration.com, www.oobio.com.cn, www.vorpen.ai, www.skio.cn.
+503 on first request (not retried): www.qhlihao.net, www.ixiancheng.com, www.fullcryo.com, www.huikedu.com, www.humblemidstream.com, www.sabinalenergy.com, validity-finance.com, www.valorem-energy.com.
+404: guessed news/press pages (May Mobility, Vantaca, Scale, ShiftKey, Aledia, Compeer, Biohub) and Wikipedia titles (VTS, Clutter, Compeer Financial, Guillemot Brothers).
+WebSearch: 6 of 6 used (VTS, ShiftKey, Clutter, Periodic Labs, Table Space, Intuity Medical). Figures seen only in a search summary are marked 'search snippet of <url>' with kind
+estimated (VTS Series E, Intuity Series D) or left out (Periodic's valuation, Table Space's SEBI approval, ShiftKey's investor list beyond the page read).
+
+POINTS FOR THE BUILD / REVIEW
+- May Mobility: plans a SPAC listing with ACP Holdings Acquisition Corp. (announced Sep 2026); if it has closed, it is listed and comes off.
+- Table Space: draft IPO prospectus filed (Inc42, 13 Aug 2026); searches on 14 Dec showed no listing date. Recheck before each file.
+- Zero One Auto (WATCH): investor site has a prospectus section and a placeholder code '123456.HK': probably a Hong Kong listing applicant; not confirmed listed.
+- Apollo Healthco: trades as Apollo 24|7 under the parent's name ('a part of Apollo Hospitals'): the same-brand subsidiary question open with the user applies.
+- Enavate Sciences and Elevage Medical Technologies are investment platforms (Enavate of Patient Square Capital); Enavate is in MAIN only because a page states the USD 300M commitment.
+- eviCore healthcare (EviCore by Evernorth), Maxum Petroleum ('A PTL Company'), Blue Racer Midstream (media contact at Williams): units of larger groups; parents not confirmed on a page.
+- Biohub looks like a research institute (possibly non-profit): move to DUPS 'not a commercial prospect' if confirmed. Polkadot is a blockchain network, its 'funding' most likely token sales.
+- Periodic Labs: DST is among its investors (DST Global is on the user's compliance hold list as a firm; noted in `compliance`).
+- AGS Airports qualifies on revenue (GBP 198M, 2023) and the GBP 1.53bn sale, both from Wikipedia only (own site refused).
+- Compeer: USD 37.3bn is total assets of a lender, entered as an indicator, not as AUM.
+- HomeLight and VTS rest on figures older than three financial years.
+- Sector was 'Diversified & Other' on every input line; I set it from the page where one was read.
+Scratch: scratch_h558/ (w.py, main.py, rest.py, args.txt). No web pages saved.
