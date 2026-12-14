@@ -1,0 +1,50 @@
+NOTES h554_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity_funding rows). All 80 handled.
+
+RESEARCHED
+MAIN 23: RapidAI (C), Reed Semiconductor (A), G.Network (A, distressed sale), JumpCloud (A), Rocket Youth (C), RSP Architects Planners & Engineers (C),
+GridPoint (C), Shipa (C), Dimension Energy (C), Precision Neuroscience (A), Sundrop Farms (A, low confidence), SynthBee (A), Vertelo (A backing),
+Cloaked (A, equity part undisclosed), Top Aces (C), Fundbox (A valuation), Jidu Auto (A, status unconfirmed), Hippocratic AI (A), Vantora (A),
+Oxford Science Enterprises (A), AGBO (A valuation), CPM Holdings (A transaction), Scaled Cognition (A).
+WATCH 44 (no route shown on a page). With a page read (25): Marigold, Rectify Pharmaceuticals, RubiX Networks, SF Engenharia & Financas, Shiyu Precision,
+Southern Scripts (now Liviniti), Striding AI, Surgerii Technology, Tichuang Biotechnology, TJM Labs, Triumvira Immunologics, TypTap Insurance, Upwell Water,
+Veterinary Emergency Group, XYZ Films, Yeehoo Group, YI Technology, ZYBER 365, Atlas Atomics, Edgewater Midstream, Forge Energy, HEQ Deepwater,
+Key Real Estate Company, Naive.ai, SignSplit, Taylor/Theus Holdings (the last ones: site shows little or only a title).
+
+no page (18, written to WATCH with the lead's figure marked unverified):
+REALTIME.CO (host not resolved), Sierra Resources (host not resolved), Upcurve Energy (host not resolved), Reistone Biopharma (503),
+Suqian Times Energy Storage (503), Westinghouse Solar (503), Xingyuan Borui (503), Xinrong (503), Elevation Resources (503), Utonic Protocol (403),
+Ribbon Home (empty page), United American Energy (empty page), Unity National Bank (empty page), Carrier Energy Partners (empty page),
+QuantRx Biomedical (domain for sale: probably defunct, not confirmed), Renovo Health, Reverse Matrix Technology, Shangxian Technology (no website in the lead;
+no search left).
+
+LEFT OUT (DUPS 13)
+In master: Sonalika Tractors International. Listed: Yuehai Feed Group, Arrail Dental Clinic (both from check.py's listed register, not confirmed on an exchange page).
+Closed: The East India Company, ThriveDX, Silvergate Bank, Brash Entertainment, Yota Devices (also Russian). Russian: Russian Towers (site not opened).
+Not a separate company: Saxet III Minerals, Vermont Transco, Futu Clearing (same-brand subsidiary of listed Futu Holdings), LOGOS India.
+
+FUNDING (rule 3)
+Rounds added by me: JumpCloud USD 337.5M (8 rounds, Wikipedia), Hippocratic AI USD 284M (3 rounds on its press page; seed and Series A not on the page),
+Fundbox USD 157.5M (3 rounds; Wikipedia's USD 410M total mixes debt and is not used), Jidu Auto USD 700M (2 parent investments), G.Network GBP 235M (2 USS
+equity injections, one of them 'up to'). Totals stated by a page: Precision Neuroscience USD 180M (the Crunchbase row says 405M), Oxford Science Enterprises
+GBP 850M+, SynthBee USD 100M (20M seed + 80M, headline on its news page), Reed Semiconductor USD 100M (one round, company headline), Vantora USD 100M+,
+Scaled Cognition USD 100M Series A, Cloaked USD 375M (equity and growth financing not split). Dimension Energy: every financing on its page is debt or tax
+equity: nothing counted as equity.
+
+SITES REFUSED (final; not requested again): onecpm.com (403), utonic.org (403), businesswire.com (403), fiercebiotech.com (403).
+Hosts that did not resolve in this session (reported, no settings change asked): www.realtimecorp.com.br, sierraresources.energy, www.upcurveenergy.com.
+503 on first request (not retried): reistonebio.com, energydefender.cn, westinghousesolar.com.au, xybrpower.com, xinrong.net, elevationres.com.
+404: several guessed news/about pages and Wikipedia titles (RapidAI, Marigold, G.Network, Hippocratic AI, VEG, Arrail, Yi Technology, CM Group).
+WebSearch: 6 of 6 used (VEG, CPM Holdings, Cloaked, RapidAI, Scaled Cognition, G.Network). Figures seen only in a search summary are marked
+'search snippet of <url>' and kind estimated (VEG's 2021 round) or left out (RapidAI's Series C; G.Network's March 2026 administration is in `distress` as unread).
+
+POINTS FOR THE BUILD / REVIEW
+- G.Network: qualifies only on equity put in before a distressed sale (Jan 2026); turnover GBP 10.2M, operating loss GBP 52.8M.
+- Jidu Auto: the page read has nothing after 2024; confirm the company still trades before it is listed.
+- Sundrop Farms: '$100 million' from KKR in 2014, currency not stated (AUD would be USD 66M, below the threshold); owner now Morrison & Co.
+- Cloaked: equity share of the USD 375M not disclosed. AGBO: Nexon's USD 400M may include a secondary purchase.
+- CPM Holdings: now a subsidiary of LSE-listed Rosebank Industries (May 2026, EV about USD 2.1bn); trades under its own brand.
+- Shipa: 'backed by Agility'; ownership share and Agility's listing not read on a page. Vertelo: Macquarie Asset Management platform, USD 405M type not stated.
+- Vantora is the company Crunchbase lists as UP.Labs (vantora.us redirects to vantora.com).
+- check.py POSSIBLE answers: Sierra Resources ~ 'Sierra' (different company by name, no page), Westinghouse Solar ~ Westinghouse Electric (no page).
+- Sector was 'Diversified & Other' on every input line; I set it from the page where one was read.
+Scratch: scratch_h554/ (w.py, main.py, rest.py, args.txt). No web pages saved.

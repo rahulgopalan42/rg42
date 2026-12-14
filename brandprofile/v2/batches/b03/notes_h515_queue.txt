@@ -1,0 +1,58 @@
+NOTES h515_queue (queue researcher; second run of 14 Dec 2026, continuing a run that was cut off)
+
+The first run left 6 MAIN, 21 WATCH and 7 DUPS lines and no notes; those lines are kept untouched. This run did the 46 input names
+that were in none of the three files. (Six input names had been written by the first run under another form of the name: Head Energy,
+MTS Cleansing Services, Imperial Group of Hotels, Arboretum LifeSciences, MAW Men At Work, Hogarú.)
+
+RESEARCHED THIS RUN
+MAIN (8): Dwango (lead: Niconico; A revenue, JPY 48,981m, figure read on Japanese Wikipedia), Enex (lead: Inversiones Enex S.A.; A revenue,
+  Quiñenco page; USD value is my approximate conversion, no CLP rate in the table), Sodifram (lead: Sodicash, one of its banners; A revenue,
+  French Wikipedia), Lincor Trans (B; one directory of filed accounts, owner unknown: low confidence), TWE Group (lead: TWE Meulebeke, one of
+  its sites; C), Rastriya Banijya Bank (C; state-owned), Partech (C; AUM close to EUR 3bn is below the AUM threshold), CPL (C).
+WATCH (31): Challenger Technologies, Densford Civil (ATO total income AUD 154.7m is in the Route B band but no supporting strength found),
+  Petroworks (Route B band but loss-making), Ciphr, Case IQ, Alegra, Cymbio (logo reads 'Cymbio By PayPal': probably acquired, not stated),
+  Kenzz, Nova Banka (listing status open), Joe Peña's Cantina y Bar, Beijing Tangzhi Technology Development, Ningxia Xiaoniu Automation
+  Equipment, Ningxia GCL Photovoltaic Technology (probably a GCL group unit), FNG Fornés Logistics, Soluciones Inmediatas (Clay bracket
+  USD 500M-1B is implausible), Carhaus, Nantstream (a holding company; operating business not identified), Industries Mécaniques
+  Maghrébines, Silverfleet Capital (in run-off), Telecom Niue, Tongyi Lubricant, Arcade, evoxx technologies, McBath, Cascade Residential
+  Services (identity with Cascade Services not confirmed on a page), and the six 'no page' names below.
+
+LEFT OUT (DUPS, 7)
+- regional or national entity of a company on the master or delivered: Opella Healthcare Colombia (Opella), IKEA Belgium (IKEA),
+  Sonaca North America (Sonaca, delivered b03)
+- division of a delivered company: Specialized Education Services (FullBloom, delivered b03)
+- merged away: Apteligent (VMware, 2017), OHCOOL / CHOCO TV (merged with LINE TV, 2018)
+- brand owned by a current F1 partner: Panolin (Shell bought the brand in 2022; the family company is now Laemmle Chemicals AG)
+
+NO PAGE (written to WATCH with the lead marked unverified)
+- Nemuru: nemuru.com refused by the page reader's safety check; elreferente.es and Banco Sabadell's press site answered 403
+- Nenda: nenda.com returned no readable text (two addresses tried)
+- BazaarNow: only the name on Peak XV's list
+- Mouvex: mouvex.com 503; psgdover.com 403; dovercorporation.com 403; fr.wikipedia article not found
+- MEC Denmark: largestcompanies.com 503 (twice); Wikipedia article on the successor agency not found
+- Pakistan Standard Oil: only an unlinked name on a Wikipedia list
+
+SITES THAT REFUSED OR FAILED (not retried by any other tool)
+refused (403 or safety check): nemuru.com, trendstop.levif.be, psgdover.com, dovercorporation.com, elreferente.es,
+  comunicacion.grupbancsabadell.com, mergr.com
+503: mouvex.com, largestcompanies.com, carhaus.es, mcbath.es, sodifram.com
+did not resolve: www.densford.com.au (the company's site is densfordcivil.com.au, which opened)
+too large for the page reader: kenzz.com
+no longer the company's: panolin.com (an unrelated blog), panolin.ch (a domain-sale page)
+Wikipedia: several English articles answered 404 (not rate-limited); Japanese and French articles opened.
+
+WEB SEARCHES: 6 of 6 used (Cascade Residential Services, Nemuru, Challenger Technologies, Partech AUM, Panolin, Enex). Facts from a search
+summary alone were not written as facts; where one is mentioned it is labelled as a search summary.
+
+CHECK.PY: run on every name with and without website, without legal suffix, and on parents and alternative names. Results that decided
+something: Opella IN MASTER; IKEA IN MASTER; Sonaca ALREADY DELIVERED; FullBloom ALREADY DELIVERED; Shell F1 PARTNER; General Motors F1
+PARTNER (noted on IMM); Quiñenco LISTED? (Enex's parent; Enex's own shares do not trade); 'Arcade' POSSIBLE Arcade Beauty (a different
+company); 'Specialized' POSSIBLE (bicycle brand, a different company). All others NEW.
+The Python venv named in the briefs no longer exists; check.py was run with the system python3 -I.
+
+OPEN POINTS FOR THE BUILD OR A FACT CHECK
+- Dwango and Sodifram revenue rest on Wikipedia infoboxes, not on company pages.
+- Enex: usd_m 5,200 is an approximate conversion. Enex sells under the Shell brand in Chile (Shell is Ferrari's partner).
+- Lincor Trans: single source; net profit of about a third of turnover with 31 staff is unexplained.
+- Rastriya Banijya Bank and Nova Banka: whether any shares trade was not confirmed.
+- No news page could be read for Sodifram, Lincor Trans and CPL (signals_checked "no").
