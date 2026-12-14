@@ -1,0 +1,66 @@
+NOTES h559_queue (queue mode, 14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity funding USD 280M-296M per the database row).
+Every lead's Crunchbase figure is kept as an 'estimated' fin entry and counts for nothing; crunchbase.com was not fetched.
+
+RESULT: MAIN 27, WATCH 47, DUPS 6 (80 of 80 input lines written).
+
+MAIN (27)
+ Route A on a page-stated figure or rounds read on a page (19): Endeavor BioMedicines (rounds 295.5M), Eliyan (two 2026 rounds 195M; ~USD 1B
+ valuation per Reuters headline on its page), Xueqiu / Snowball Finance ('several hundred million USD' on its About page: no exact number,
+ recorded at the lowest reading 200), Flare Therapeutics (rounds 290M), Rivus (rounds 167M, last 2022), Sayari (~USD 100M ARR self-reported;
+ USD 228M from TPG per WSJ headline on its page), Synthekine (rounds 289.5M), Merchants Union Consumer Finance / mucfc.com (revenue CNY
+ 16.144bn FY2025, Jiemian article), Viz.ai (USD 1.2bn valuation and USD 100M round, April 2022, Insight Partners page: older than 3 years),
+ Voltus (USD 225M Series D Oct 2026), Life Biosciences (rounds 212M), Labelbox (USD 1.25bn pre-money, 100M+ Series E Oct 2026, profitable),
+ Expel (USD 288.8M total, Paladin page, Oct 2022), Treasure AI / Treasure Data (USD 234M round Nov 2021), Xoople (USD 130M Series B Apr 2026,
+ press headlines on its own news page: 'estimated'), Flagstone (GBP 149m raised; GBP 20bn+ under administration), Auvik (rounds ~USD 280M
+ incl. USD 250M Great Hill 2022), Quaise Energy (USD 230M total per JPT and ThinkGeoEnergy: 'estimated'), BRINC Drones (USD 125M Jul 2026).
+ Route B (2): Juvenescence (USD 76M tranche, M42 backing), Worg Pharmaceuticals (about USD 98M in two quantified rounds + one unquantified).
+ Route C, indicators only (6): I-Pulse (USD 250M CHIPS award is a grant, not equity), Bohao Internet Data Services (18 data centres),
+ Opry Entertainment Group (70% owned by NYSE-listed Ryman Hospitality), AEG Vision / Acuity Eyecare (500+ practices, 5,000+ staff),
+ XSKY (about 2,000 large customers, No.1 object storage in China), Valvitalia (7 plants, agents in 70+ countries).
+ Most promising for Formula 1 on what the pages show: Sayari, Treasure AI, Flagstone, Voltus, Labelbox. Fourteen MAIN records are
+ biotech, clinics or domestic Chinese businesses with low fit; rated so.
+
+WATCH (47)
+ no page (12): 8 Financial Intelligence (host did not resolve), Prescient (503 twice), Viiyong (503), Kona Private Capital Group (503 twice),
+ Bioneb (503 twice), KargoBot (503 twice), ngena (ngena.net and ngena.com did not resolve), Iranian Net (503; Iran-based by name and
+ domain: COMPLIANCE HOLD for the user's decision), Changsen Pharmaceutical (503), PPTV (pptv.com 403: refused, not retried),
+ Yi'an Holdings and Zhongshi Cloud Group (no website in the lead; name alone does not identify a company).
+ page opened but almost nothing readable (6): Alzheon, Quell Therapeutics, ABclonal, Yonghui Caishixian (title only), Sichuan Coal
+ Industry Group (title only), Futur Pension (navigation only).
+ page read, no route shown (29): Vegro (Asker Healthcare subsidiary, 700 staff, 45 shops), Gruppo Barletta, Cellarity, Kahua, GO.FARM
+ Australia, Anew Labs, Harbinger Health, Cellanome, The EVERY Company (only a USD 55M Series D read), Lightwheel, Prysm (now Motherson
+ Prysm), Mythic, TPx (Siris-owned, ~25,000 customers), Fenbeitong, Route, SiliconFlow, La Regina, Vestaron (site says Suterra acquired
+ assets and product rights: possible wind-down), Up&Up, Exer Urgent Care, Paragon Biosciences, PeptiStar, Binx Health, Distilled,
+ Crossover Health, Triana (a USD 120M Series B appears only in a link address), AppZen, Castlehaven Finance, ETCP.
+ Worth a second look by a verifier (figure likely exists on a press page I did not reach): AppZen, Route, Kahua, Crossover Health, Mythic,
+ The EVERY Company, Triana, Cellarity, Harbinger, TPx, KargoBot, ngena, Lightwheel, SiliconFlow, Fenbeitong.
+
+DUPS (6): DuerOS (part of listed Baidu; no page opened, the lead's address is dueros.baidu.com), Singlera (IN MASTER as Singlera Genomics),
+ Vets First Choice (site redirects to Covetrus, IN MASTER), Multiexport Foods / Multi X (listed, Bolsa de Santiago), Yunmanman (app of
+ NYSE-listed Full Truck Alliance), Jianke (platform of HKEX-listed Fangzhou Inc., 06086).
+
+check.py: run on all 80 names with and without website, and on aliases, former names, English and Chinese forms and parents. Only
+ Singlera Genomics and Covetrus answered IN MASTER; 'Fangzhou Inc' and 'Asker Healthcare Group' answered LISTED? (Asker is Vegro's parent:
+ Vegro's record says the parent's listing was not read on a page). POSSIBLE answers (Endeavor, Vegrow, EveryMatrix, Mythical Games,
+ Harbinger, Route Inn, Future Electronics, Vesta, Irani Corp, Clara) are other companies.
+
+ACCESS. Refused and not retried: pptv.com (HTTP 403). HTTP 503 (server error, tried at most twice, no other tool used): prescientco.com,
+ viiyong.com, konapcg.com, bioneb.com, kargobot.ai, iranian-net.ir, lwbpsh.com. Hosts that did not resolve: www.8fi.com.hk, www.ngena.net,
+ www.ngena.com (the reader's message says such hosts are outside the session's network settings or do not exist; nothing was changed).
+ 404s on guessed sub-pages only. No curl, no search-engine result pages, no data feeds, no crunchbase.com. Wikipedia not used.
+ WebSearch: 6 of 6 used (Zhaolian figures; Treasure Data; Expel; Viz.ai; Fangzhou / Jianke listing; Quaise). Every figure taken from a
+ search was then read on a page (Jiemian, treasure.ai press release, Paladin, Insight Partners, etnet company profile, JPT and
+ ThinkGeoEnergy); what stayed in a search summary only is named as such in the record and not counted.
+
+CAVEATS
+ - Researcher's own sums of rounds (rule 3): Endeavor, Eliyan, Flare, Rivus, Synthekine, Life Biosciences, Auvik, Worg. Each lists the
+   rounds with dates in value_orig; none adds a stated total on top.
+ - Single rounds of USD 100M+ read on a page, earlier rounds not read: Voltus, BRINC, Labelbox, Treasure Data, Viz.ai, Xoople.
+ - Xueqiu: usd_m 200 is the lowest reading of 'several hundred million USD', not a stated number.
+ - Flagstone: 'GBP 149m raised from investors' does not split equity from other capital.
+ - Quaise: 'total funding USD 230M' may include grants; a later final close (total USD 280M) was seen only in a search summary.
+ - Sayari: two signals carry the year only (2026); the page gives no dates.
+ - Mucfc: the HQ city and a late-2025 regulatory fine were seen only in a search summary.
+ - Opry: the database figure is probably the price of a minority stake; no OEG revenue or valuation read.
+ - signals_checked 'no' on records where no news page opened (Opry, Kahua, TPx, Fenbeitong, Valvitalia, Mucfc, AppZen, Crossover and
+   the no-page records).

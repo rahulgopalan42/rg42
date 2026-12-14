@@ -1,0 +1,75 @@
+NOTES h570_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h570.jsonl: 80 lines, all worked through.
+Leads: 20 from the Crunchbase cross-check (discovery_source 'Crunchbase cross-check'; no crunchbase.com page fetched), 60 from Clay (clay_i.. searches; one 'Multiple sources').
+MAIN 17, WATCH 32, DUPS 31 (17 + 32 + 31 = 80; every input name appears once, field "input_name"; every line parses as JSON).
+check.py run on all 80 with and without website, plus parents, brands, short and former names. Scratch: scratch_h570/ (two helper scripts, no web pages saved).
+The Clay half of this file is mostly noise: LinkedIn pages of university units, single buildings, events and micro firms carrying a "USD 1B to 10B" bracket.
+
+RESEARCHED: MAIN (17)
+ Route A, funding (7): AirNexis Therapeutics, Exaforce, Eridu, eMed, Backlight, Circular Services, AG&P Pratham.
+ Route A, revenue (1): ClearScore (GBP 144.7M revenue and GBP 17.1M adjusted EBITDA for 2025).
+ Route C (9): Availity, The Orchard, Chadwell Supply, Ingka Centres, TIMAC AGRO International, Usina Santa Terezinha, Grupo Moreno, Terisio,
+   Competitive Power Ventures (CPV) (lead name 'CPV Renewable Power').
+
+RESEARCHED: WATCH, a page opened but no route shown (14)
+ HM.CLAUSE, Téréva, Usina Caeté, Reybanpac, Limcamar, Sri City, Aspen Midstream, DeSo Foundation, Animal Supply Company, Vilaplana Catering, SOLID (event crew),
+ PS-Stearns, ODM (Odysseus Destination Management), Nedco.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (18; field "no_page"). Fit not rated.
+ Candor Midstream (site 503 twice; Business Wire 403), Bravo Natural Resources (503 twice), 55tuan.com (503; Wikipedia address 404), Capricorn Protocol (host did not resolve),
+ EPG (host did not resolve), Bubble Down (empty page), Service Systems Associates (host did not resolve), Staff Pro (503 twice; the lead calls it an affiliate of Allied
+ Universal, which is IN MASTER), EECO (403), Agrimatco (503 twice), Zona Franca San Isidro (503 twice), Huayu Group (safety check rate-limited, then 503),
+ Private Client & Co. (503 twice), World Leadership Federation (host did not resolve), Veer Sona OPC (403), One NoTion Events (404), Wu-Gams holding (404),
+ VK Neophytech (host did not resolve).
+ Hosts that did not resolve in this session (reported only; nothing asked of anyone): www.capricorn.fund, www.epg-power.com, www.kmssa.com, www.grupocarloslyra.com.br,
+ www.neophytech.com, www.worldleadershipfederation.com, www.onlinecareer360.com.
+ Many ordinary company sites answered 503 through the page reader today (about 20 requests); each was tried at most twice or three times and then left.
+
+LEFT OUT: DUPS (31)
+ On the master or delivered (2): Usina Coruripe (IN MASTER); The Charmer Sunbelt Group (merged in 2016 into Breakthru Beverage Group, IN MASTER).
+ Listed (2): AgroGalaxy (B3, read from the listing mark on its IR site), Jalles (B3: JALL3).
+ Not a separate company (16): KW Commercial (division of Keller Williams, delivered), Eicher Tractors (brand of TAFE, master), Syngenta Biologicals (inside Syngenta, delivered),
+   The Mosaic Company - Brasil (unit of NYSE-listed Mosaic), OrpiPRO (Orpi, delivered), U partenaires (Système U, master), Agroleite (event of Castrolanda, delivered),
+   TecnoCarne (trade fair of Informa Markets), World Halal Summit Istanbul (an event), BitClout (same project as DeSo Foundation), and six single sites or projects:
+   Park West Business Park, The Park at Broken Sound, Waltrovka Work, ALLO Alcântara Lisbon Offices, Amazonas Shopping, Vila Mairinque.
+ Not a commercial prospect (11): 4M Collision (one body shop in Oklahoma; the Crunchbase row with permalink 'auto' and USD 200M is evidently another organisation's
+   funding attached to this website), Pakistan Testing Service, PLuS Alliance, Publicidad UNAB, Rice ENRICH, UC San Diego Process Palooza, 3U Partnership, Tetrix Challenge,
+   and three that are not identifiable companies: Online Work Opportunity - Work From Home, Subestação Elétrica, xyz ('This is just a test').
+ Ten of these rest on the lead's own description because no page opened (OrpiPRO, Park West, Amazonas Shopping, Vila Mairinque, Publicidad UNAB, Rice ENRICH,
+ UC San Diego Process Palooza, and the three non-companies): each DUPS line says so.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (final; not requested again by any tool)
+ clearscore.com (403; ClearScore researched from Wikipedia and UKTN; the company's second address clearscoregroup.com was NOT opened), eecoonline.com (403),
+ eichertractors.in (403; ownership read on tafe.com), amazonasshopping.com.br (403), veersona.com (403), businesswire.com (403; Candor's 2018 release not read),
+ www.sonymusic.com (the page reader would not fetch it; The Orchard's owner read on Wikipedia).
+ huayug.com: the reader's safety check was rate-limited once; one later attempt gave 503; left.
+ 3u.ie now serves unrelated (illicit market directory) content: nothing from it was used.
+WebSearch used: 6 of 6 (Availity, ClearScore, Circular Services, Backlight, the three EnCap midstream companies, AG&P Pratham). Every figure used was then read on a page,
+ except two commitments seen only in search summaries and marked 'estimated', source 'search snippet of ...' or left as text: Aspen Midstream (USD 200M, NGI) and
+ Candor Midstream (USD 200M, Business Wire 2018).
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding follows rule 3 of brief_b04.md.
+    Stated totals used as stated: Eridu ('over USD 200M in funding', company release 10 Mar 2026, rounds not itemised); Backlight ('Backed by USD 200M in funding' led by PSG,
+    12 Apr 2022, on the page of its unit Iconik: it paid for five acquisitions and the page does not split equity from other funding; no later round found).
+    Rounds added by me, listed in value_orig: Exaforce 75 (Series A, 17 Apr 2025) + 125 (Series B, 12 May 2026) = 200 (company blog index; the Series B post itself was 404).
+    Single rounds: AirNexis (200, Series A, 9 Jan 2026, company page), eMed (200, Series A at a USD 2bn valuation: a headline on the company's news page with no date),
+    Circular Services (200 invested by Brookfield, 15 Nov 2022; Brookfield's further USD 500M commitment is NOT counted),
+    AG&P Pratham (120 new equity from Osaka Gas and JOIN, Dec 2021; the USD 200M from I Squared Capital of Aug 2021 is listed but NOT added because the page does not say what it was).
+ 2. Not counted as equity: Availity (Novo Holdings bought Francisco Partners' existing stake: secondary; Route C on 1,300 staff, 13bn transactions, insurer owners);
+    DeSo Foundation (a 'USD 200 million treasury', apparently a 2021 token sale: WATCH); Aspen and Candor (commitments, search summaries only); CPV (nothing on a page).
+ 3. Subsidiaries or units of groups already on the master or delivered, KEPT and marked in exception_note and category_conflict (the open question in CLAUDE.md applies):
+    The Orchard (Sony Music Entertainment, delivered b03), TIMAC AGRO International (Groupe Roullier, delivered b03; it is Roullier's core business, so the build may well
+    treat the two as one), Ingka Centres (IKEA on the master; the Ingka Group parent is from the lead, the page only says 'together with IKEA'), CPV (OPC Energy on the master),
+    Terisio (Syngenta Group, delivered b01, is one of the two partners), and on WATCH: HM.CLAUSE (Limagrain, delivered b02), Staff Pro (Allied Universal, master; no page).
+ 4. 'CPV Renewable Power' is a business line of CPV Group LP, not a company of its own: the record is written for Competitive Power Ventures (CPV), input_name kept.
+ 5. Distress: Usina Santa Terezinha and Grupo Moreno each have a 'Recuperação Judicial' (court restructuring) section on their own sites; the status pages did not open.
+    Both are in MAIN on Route C (plants and workforce) with the distress field filled: the build should expect 'insufficient capacity' for them unless the status is cleared.
+    AgroGalaxy (DUPS, listed) carries the same link.
+ 6. Compliance, for the user's decision: DeSo Foundation (founder charged with wire fraud and sued by the SEC in July 2024; both cases dropped, Feb 2025 and Mar 2026, per Wikipedia).
+ 7. Thin Route C cases, conf low: Chadwell Supply (34 branches and trade awards; headcount only in Clay), Terisio ('thousands of people', three continents; brand launched
+    1 Dec 2026, which is the one strong buying signal in this file), Grupo Moreno (jobs figure mixes direct and indirect).
+ 8. Candidates met on the way and not researched (check.py NEW): Groupe Martin Belaysoud (parent of Téréva), Pet Food Experts (animalsupply.com now redirects to it),
+    Dümmen Orange / Syngenta Flowers (now Terisio), Grupo Carlos Lyra (parent of Usina Caeté), Favorita Fruit Company (parent of Reybanpac), Closed Loop Partners.
+ 9. ClearScore: check.py answers POSSIBLE 'Clear' (Red Bull Racing partner): a different company. Best prospect in this file: profitable, 25 million users, UK, Australia, Canada.
+ 10. signals_checked is "yes" only where a news or press page (or the Wikipedia history) was read: 20 of the 31 page-researched records.

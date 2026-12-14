@@ -1,0 +1,35 @@
+h567_queue (queue researcher), 14 Dec 2026. INPUT in_h567.jsonl: 80 lines, all handled. MAIN 24, WATCH 31, DUPS 25.
+
+MAIN (24)
+Route A on a page-stated figure: Xona Space Systems (USD 420M = Series C 170M Mar 2026 + Series D 250M Oct 2026, own news page), Antares (USD 470M Series C Jul 2026, own page), SkyNRG (up to EUR 475M: Macquarie 175M 2023 + round up to 300M May 2025, own page; 'up to', word equity not used), Kinaset Therapeutics (USD 103M Series B Jan 2026, Gimv page; 5 staff, no fit), Cambridge Mobile Telematics / CMT.AI (USD 500M SoftBank Vision Fund 2018, from Wikipedia only), parcelLab (USD 112M, own press page, undated), Hyve Group (EBITDA above USD 100m per Providence release; revenue USD 391m and deal about USD 1.8bn per Private Equity Wire; H&F buying it, completion due end 2026), Paris Society (EUR 288M revenue 2022, fr.wikipedia; Accor majority), Pet Circle (A$308.8M sales 2022, SmartCompany; rounds A$125M 2021 + A$75M 2023, currency assumed AUD), Avanse Financial Services (INR 1,726.96 crore FY24, broker page of the IPO document; IPO pending: if it lists, it leaves).
+Route A on the lead's chamber or ranking figure only (not re-read by me): Toray Advanced Materials Korea, Jeonbuk Bank, JB Woori Capital (Korean chamber reports); Eker Süt Ürünleri, İSFALT, Sumitomo Rubber AKO (iso500.org.tr list pages: the session holds figures citing those list pages, so these three will fall to verification unless the rule changes).
+Route C: Freshippo (GMV above RMB 75bn, nearly 900 outlets; Alibaba), Apraava Energy (about 2 GW, CLP / La Caisse 50:50), Reintel (54,000 km fibre; Redeia), EOLO (610 staff, 6,900 municipalities), makeO / Toothsi (2,200 professionals, 110+ centres, Zenyum merger Feb 2026), Moon Valley Nurseries (USD 775M Stonecourt transaction 2021, 34 stores + 18 farms; both from one 2021 release: weak), Dext (700,000 businesses, 12,000 firms; weak), SugarAI ex SugarCRM (4,000+ customers in 120+ countries; weak).
+
+For the session to decide (flagged in each record's 'outstanding'):
+- Same-brand or plant subsidiaries of listed groups: Toray Advanced Materials Korea, Sumitomo Rubber AKO (a Dunlop/Falken plant; tyres are Pirelli's exclusive category), Jeonbuk Bank, JB Woori Capital, Reintel.
+- İSFALT is a municipal enterprise of Istanbul with no commercial brand.
+- Freshippo: parent Alibaba was put on the US 'Chinese military companies' list in June 2026 (Wikipedia): compliance note written, user's decision.
+- The Crunchbase 'USD 775M funding' of Moon Valley is the 2021 transaction, not equity; the 'USD 1,100M' of Reintel is probably KKR's stake purchase.
+- Best follow-up: CoLab (WATCH): USD 72M round on its page, customers Bombardier, Vestas, Schaeffler; earlier rounds would take it over USD 100M; strong technical fit.
+
+WATCH (31)
+no page (lead figure kept, unverified): VELVET (503 twice), MYbank (site returns only a title), SBC (403), Tilson Technology Management (503 twice), Biosev (probably absorbed into Raízen: not confirmed on a page), Emco Corporation (403; may be the Canadian arm of Hajoca, already delivered), Dongwoo Fine-Chem (empty page; chamber revenue KRW 1,958.5bn would qualify once owner and listing are confirmed).
+Page read, no route shown: AMINA Bank, Beam Mobility, Pendulum, Conquest Planning, Fabory (owner Torqx per its own page, not Hg), Legallais (1,000+ staff, no revenue), Terabase Energy, Surexport, Cortex, CoLab, Opensignal, SpinLaunch, HANOS (23 branches; revenue not read), Digital Marketing Institute (acquired by BPP), NewSpring Capital (AUM USD 3.5bn, below 5bn), Sequoia Financial Group, Newline Interactive, Foresight Diagnostics (Natera subsidiary since Dec 2025), Treeline Biosciences (lead name 'Ballast' with Treeline's site: mixed lead; has an IR site, listing to check), Evrotek (only a 2008 IFC disclosure).
+Clay bracket plainly wrong for the company on the site: Synnex Group (Indian conference firm), Kouimtzis (lead name 'Agriculture'; Greek farm-machinery dealer), Zapata S.A. (lead name 'Ninguna'; Madrid land developer), HighLine Technology (Freiburg start-up).
+
+DUPS (25)
+Master or delivered repeats 13: Equinox Fitness (Equinox Group), BMG Music Publishing (BMG), Sonepar USA, Nadir Metal Rafineri, STT Global (ST Telemedia GDC), Notion Labs, Ahlsell Sverige, Bayer's Environmental Science Professional (Envu), Elior's Areas (Areas), iCapital Network, Apax's Marlink, Lambda Labs (Lambda), Glazer's Distributors (merged 2016 into Southern Glazer's).
+F1 partner 1: Dcar (Dongchedi). Rights holders 2: LaLiga, Six Nations Rugby. Not a commercial prospect 2: Col·legi d'Enòlegs de Catalunya, Özyeğin University.
+Listed 1: CPI Property Group (Frankfurt). Merged away 2: Wave Computing (now MIPS, GlobalFoundries), NuCom Group (site redirects to SevenVentures). Not a separate company 2: Fleur Hotels (material subsidiary of listed Lemon Tree Hotels), EuroChem Brasil (unit of EuroChem; Russian link).
+Lead not identifiable 2: 'Unity' (FIS host and Waymo LinkedIn as sources), 'Labs' (the Hurun copy prints the name without its first word).
+
+Access
+Refused, not retried by any tool: petcircle.com.au (429), moonvalleynurseries.com (429), legallais.com (403), sbcgaming.com (403), emco.ca (403), avanse.com (403), ir.treeline.bio (403), business-standard.com (403), partnersgroup.com (403).
+503 (tried twice, left): velvet.investments, tilsontech.com. surexport.es gave 503 once and opened on the one later attempt.
+WebFetch safety check rate-limited once for commerceandventures.com; the one later attempt returned a redirect to sevenventures.com, which was not opened.
+Wikipedia: several English addresses returned 404 (guessed titles); Freshippo redirects to the Alibaba article.
+No curl, no search-engine pages, no crunchbase.com, no data feeds. No scratch files other than the two helper scripts in scratch_h567/.
+Leads whose discovery source is in a quarantined or held access class (for the build to treat as the session rules say): Inc. 5000 profiles (Sequoia Financial, Tilson, Newline: all WATCH), Hurun list pages (Foresight Diagnostics WATCH; Notion, iCapital, Lambda, 'Labs' DUPS), iso500.org.tr list pages (Eker, İSFALT, Sumitomo Rubber AKO in MAIN; Nadir DUPS), WordPress or site-map portfolio feeds named in the lead source (Eolo via act.is feed, CoLab via Insight wp-json, Sugarai via Accel-KKR site map, Fleur Hotels via Warburg Pincus).
+
+WebSearch used: 6 of 6 (Hyve, Pet Circle, Avanse, Moon Valley, Freshippo, MYbank: the last returned nothing relevant). Figures seen only in search summaries were not used (Avanse FY23 numbers, Moon Valley '50+ locations', Pet Circle aggregator totals, Freshippo RMB 100bn target).
+signals_checked 'yes' where a news or history page was read; 'no' for Pet Circle, Avanse, Moon Valley, Jeonbuk Bank, JB Woori Capital, Eker, İSFALT, Sumitomo Rubber AKO.
