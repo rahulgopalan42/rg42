@@ -1,0 +1,64 @@
+NOTES h572_queue (queue mode), researched 14 December 2026. INPUT in_h572.jsonl: 80 lines, all worked through.
+Leads: 20 from the Crunchbase cross-check (discovery_source 'Crunchbase cross-check'; no crunchbase.com page fetched), 59 Clay rows, 1 'Multiple sources' (True Balance).
+MAIN 12, WATCH 48, DUPS 20 (12 + 48 + 20 = 80; every input name appears once; every line parses as JSON). WebSearch used: 6 of 6.
+check.py was run on every name with and without its website (output: scratch_h572/check1.txt) and on about 90 aliases, parents and short forms.
+The files are written by scratch_h572/write.py (one run; nothing was in the output files before).
+
+MAIN (12)
+ Route A (4): ResolveAI (own news page: 'USD 1.5B valuation and more than USD 190M in funding'; no round list or dates on the page),
+   Shield Technology Partners (own headline: 'Raises USD 100 Million From Thrive Holdings', 2 Feb 2026; the page does NOT say equity: to confirm),
+   Sia (formerly Sia Partners; own release of 16 Dec 2024: 'close to EUR 500 million in revenue'; Blackstone minority stake of up to EUR 250M recorded as transaction_value, not funding),
+   Tambasa Atacadistas (R$ 6.66bn for 2025, ABAD/NielsenIQ ranking read in two press articles; its own site refused, so owner and news unread).
+ Route C (8): Abudawood Group, Alfares Intl. Tents, ARMA Trading, FIRST, Nightpeak Energy, ReElement Technologies, NWP Property, Prelude Fertility.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. No funding total was added up by me in this file. Do NOT run sumrounds over it.
+ 2. ReElement Technologies: the USD 200M is a committed, milestone-based preferred equity FACILITY (Transition Equity Partners, Jan 2026), not cash raised: recorded as
+    kind 'estimated' and the company put on Route C, not A. A separate 'USD 150M private capital raise' (ReElement Africa interview) and the Department of War sums are listed
+    in value_orig but not counted. American Resources (Nasdaq: AREC) is described as a minority holder / former parent: ownership needs confirming. Press says a possible IPO in H2 2026.
+ 3. Nightpeak Energy: 'US$200 million backing' is a 2023 headline that does not say equity; recorded as 'estimated'; Route C on plants and financing. Weak fit.
+ 4. Figures seen ONLY in a search summary (kind 'estimated', source 'search snippet of ...'): QS Quacquarelli Symonds (turnover about GBP 50.5M, 2023: below every route, WATCH),
+    Agrex do Brasil (about R$ 5bn revenue, owner Mitsubishi Corporation: WATCH, no page; would be Route A if a page confirms).
+ 5. Prelude Fertility: its footer carries the Inception Fertility logo; the relationship is not described on the page. It may belong under Inception (on the user's older sheet; check.py NEW).
+ 6. NWP Property: joint venture of Warburg Pincus and IDX-listed City Retail Developments (NIRO); whether NWP itself is listed is not stated on its site.
+ 7. FIRST: check.py POSSIBLE only on the word 'First' (different companies). The lead's text says FIRST is part of a larger group (cut off); no owner on its site.
+    Encore (event technology) is ALREADY DELIVERED b03: if FIRST belongs to it, decide whether to keep.
+ 8. Subsidiaries kept and marked: Narragansett Bay (wholly owned by NYSE-listed Heritage Insurance; own brand; WATCH), Nortel-Dimensional (Sonepar, IN MASTER; own name; WATCH),
+    EAE Business School (Grupo Planeta, IN MASTER; own brand; WATCH), Istituto Marangoni (lead owner Galileo, ALREADY DELIVERED, not on the page; WATCH).
+ 9. Compliance note: ResolveAI's news page names a person from DST Global among its investors (DST Global is on the user's hold list). AppLogic Networks: the name Sandvine
+    appears in the site's file paths; nothing about the predecessor is stated on the pages opened: check before any approach.
+10. Alfares Intl. Tents: a blog image caption on its site reads 'Triple-Decker Structure for F1 Champions Club'; Formula E and Dakar are listed projects. It is an event supplier.
+
+WATCH, a page opened but no route shown (33)
+ Mento Research Labs, Micro Territory (title line only), Narragansett Bay, NeueHCT, New Perspective Senior Living, Pembroke Resources, Qiuzhi Technology (DISCOVER Robotics),
+ R K Pharma, Serán Bioscience, SolmeteX, True Balance, T4production, The Great Company Productions, The PM Event Agency, Workation Azores (Livin'it Azores), Etkin Kampüs,
+ EVENT ORGANIZERS, Demarest Advogados, Machado Meyer Advogados, DISAGRO, EAE Business School, Grupo Bom Jesus, Istituto Marangoni, L'Etudiant, Maxiconsumo, Yaguar Wholesale
+ (press article only), Agroceres, Araguaia, Nortel-Dimensional, NSLS, UNICAMPO, AppLogic Networks, QS Quacquarelli Symonds (Wikipedia and Companies House only).
+ Many of the 'USD 500M to 1B' Clay rows are tiny event firms (2 to 5 staff in the lead): the Clay bracket is plainly wrong for them.
+ True Balance would be Route B if a page stated its revenue (profitability is cited in a CRISIL upgrade headline).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (15; field "no_page")
+ Moriah Henry Partners (no website), NTX (502 twice), PACT Pharma (404), Sinopec Green Energy (503 twice), add (503 twice), Agrex do Brasil (site 403; three press sites 403),
+ ARCOM (title only), Centro Universitário UniFatecie (403), Electric House (empty page twice), IQPC (403), Lippo Malls Indonesia (403), LongPing High-Tech (403),
+ METRO Wholesale India (503 on two addresses), TozziniFreire Advogados (header only), Unicid (403). Their fit is not rated (zeros, category 3).
+
+LEFT OUT: DUPS (20)
+ Listed (1): Smartworks (NSE: SMARTWORKS, BSE 544447, per its own investors page).
+ Regional entity or same brand as a master name (4): Würth Industry USA (Würth Group), BCD Meetings & Events (BCD Travel), Makro Peru, Makro Venezuela (Makro (South America)).
+ Not a separate company (6): Stücki Park, Tour CBX, Tour Hekla, Workstation La Défense (single buildings or sites), Trainings by Informa Markets, Terrazza Martini (a Martini venue; Bacardi IN MASTER).
+ Rights holder / event (4): Startup Mahakumbh, World Utilities Congress, World Of EV Confex, Women in Business Law Awards (the last two decided on the lead's own description).
+ Not a commercial prospect (5): Summer at UCD, Universo Salvador, UFSCar - Alumni, Universidad del Valle de Guatemala, Universidade São Francisco.
+ check.py POSSIBLE 'Univers' on the four university names is a different company (an AI firm on the 48-tab sheet).
+
+SITES THAT REFUSED (403; not requested again by any tool)
+ ucd.ie, agrex.com.br, news.agropages.com, comprerural.com, canalrural.com.br, unifatecie.edu.br, iqpc.com, lippomalls.com, lpht.com.br, qs.com, tambasa.com, unicid.edu.br, yaguar.com.ar.
+ Behind a login (not passed): ri.araguaia.com.br (Araguaia's investor portal).
+ WebFetch's safety check was rate-limited once for reelementtech.com; one later attempt worked (no other tool was used).
+ Host did not resolve: womeninbusinesslaw.com (reported only; no settings change asked for).
+ Server errors, tried twice: ntx.global (502), sgeg.sinopec.com (503), addenterprise.com (503), metro.co.in (503), terrazzamartinimilano.com (503 once).
+ No search-engine results page was fetched. Wikipedia opened for Sia and QS (es.wikipedia had no Maxiconsumo article).
+
+NOT DONE / GAPS
+ News pages were read for the MAIN records except Tambasa (site refused), Abudawood and ARMA (no news page on their sites): signals_checked 'no' for those three.
+ Sia's revenue is the Dec 2024 statement (period not given); no 2025 figure found. No sponsorship was found on any page opened.
+ NOT RESEARCHED: none.

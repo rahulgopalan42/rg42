@@ -1,0 +1,63 @@
+h574_queue (queue mode, 14 Dec 2026). INPUT in_h574.jsonl: 80 lines, all handled (Crunchbase cross-check leads, USD 189M to 197M).
+
+RESULT: MAIN 18 (A 15, C 3), WATCH 51 (11 no page), DUPS 11. 18 + 51 + 11 = 80.
+
+check.py: run on every name with and without website, and on other forms (Persefoni, Vianai Systems, HYBE, Dalmia Bharat, Allstate,
+Octopus Energy, Ellucian, Cerecin, Qijia, Lucky Film, MISUMI, Mystic Cruises, Stripe, Tokyu Fudosan Holdings, EXEDY, ReENE Energy,
+Arashi Vision, Mesh Connect, MotoRefi, WhyHotel, ProteoDesign, Zappistore, SilkRoad Technology). The venv python named in the briefs no
+longer exists; check.py ran with the system python3 -I.
+
+MAIN
+Route A on a company-stated total or round: Alveus Therapeutics (USD 197M total, own release), Glycomine (USD 115M Series C),
+  Incorta (USD 195M total, own 2021 release; includes mention of a credit facility; old), Evolved By Nature (USD 120M Series C on its
+  site, undated), ForSight Robotics (USD 125M round from a headline on its site, undated), Parallel Systems (USD 100M Series C,
+  exactly at the line), WorkOS (USD 100M Series C at USD 2bn valuation, own blog).
+Route A on rounds I added myself (sumrounds must NOT add them again): Attralus (25 + 116 + 56 = USD 197M, own press list),
+  Peak Energy (55 + 157 = USD 212M, own news list), Splice Bio (EUR 50M + USD 135M = about USD 190M, own news page),
+  Akeneo (2.3 + 13 + 46 + 135 = USD 196.3M, Wikipedia, kind estimated), KKday (180M sum of rounds on Wikipedia, kind estimated;
+  Wikipedia also says 'over $250M'; company site refused).
+Route A on a publication: Thatch (USD 192.5M equity and USD 1bn valuation, MedCity News 15 Sep 2026), Mesh (USD 1bn valuation and
+  'more than $200 million to date', SiliconANGLE 27 Jan 2026), Atmosphere (USD 1bn valuation and 80 + 65 = USD 145M, one Built In
+  article of Feb 2023; weak and ageing).
+Route C (thin, all indicators from the company's own site): Accela (900+ agencies, GovTech 100), MetricStream (500+ staff, Fortune 500
+  customers in 35+ countries, Chartis ranking), LIQID Investments (AUM EUR 4bn+, below the USD 5bn line; 12,000+ clients).
+Signals read (news page) for 16 of 18 MAIN; not for KKday and Atmosphere (no company page opened).
+
+WATCH (no route shown on a page; the lead's Crunchbase figure is kept as unverified)
+Greenlabs, Health Monitor Network, Genome Medical, Sound Agriculture (one round of USD 25M), Esusu, Zap Surgical Systems (one round of
+USD 36M; installations in 10+ countries), CIX Technology, DataCanvas, Rival HR, AheadComputing (USD 51.5M on its site), NYMBUS, Habitat,
+Renewable Japan (now ReENE Energy, Tokyu Fudosan Holdings group), Solink, Protean Electric (acquired by EXEDY, Mar 2026), Yunxi
+Technology, Zappi, Antigravity (incubated by Insta360), INMO Glass, Mural, Aera Therapeutics, Canada Drives, Fictiv (MISUMI link, owner
+not stated), Hefei Lucky Technology (state-owned, CASC / China Lucky Group), Placemakr, Red Rocket South Africa (5,545 MW: worth a
+second look), Hipac.cn, Pivotal Commware, Wonolo, Ledger Investing, Accel Club, Xingyuanzhi Robotics, Alameda Health Care, Big Hit
+Music (private subsidiary of Hybe; Hybe's listing not on the page read), Cantina Labs, National General Insurance (an Allstate
+company), ITS Technology, Caribou, Trinity Gas Storage, h.wood Group.
+no page (11): Qitan Technology (site returns a title only), Embibe (title only; Wikipedia 404), Accera (domain now an unrelated
+betting-affiliate page), Pluris (domain now a valuation advisory firm), Zhimeng Biopharma (HTTP 503 twice), Meiliche (HTTP 503 twice),
+Jia.com (403), Keking (name only), Meican (403), OpenPeak (domain now a small app developer founded 2018), Evolution Parent Holdings
+(no website; one search found only a third-party profile, not used).
+
+DUPS (11)
+IN MASTER: Persefoni AI (Persefoni), Vianai (Vianai Systems). Merged away: CampusLogic (redirects to Ellucian, already delivered).
+Same group as a delivered name: Mystic Invest Holding (Mystic Cruises, b03). Closed: Xiaoheiyu Technology Group and Black Fish (one
+company; its own notice says business suspended since 2019). Being absorbed by an F1 partner: Parafin (joining Stripe). Listed / not
+separate: Dalmia Cements (Dalmia Bharat), UltraVolt (unit of UltraTech Cement). Same-brand unit of a master name: Octopus Electric
+Vehicles (Octopus Energy Group; parent not named on the page read: to confirm). Russian: IXcellerate (Moscow data centres).
+
+TO DECIDE / CHECK
+- Octopus Electric Vehicles: put with the duplicates on the brand, not on a page naming the parent.
+- Parafin: the 'joining Stripe' banner is undated; if the deal has not closed it is still an independent company.
+- Big Hit Music and National General Insurance: parents (Hybe, Allstate) are not in check.py's listed register; listing not confirmed.
+- Mesh total 'more than $200 million' is not said to be all equity; Incorta's 2021 total may include a credit facility.
+- Atmosphere rests on one 2023 article; a search summary mentioned USD 62.7M of 2025 growth capital from Trinity Capital (not read).
+- Hefei Lucky Technology: ultimate parent is a Chinese state aerospace group; sanctions lists not checked.
+- Head office country for several US start-ups (Sound Agriculture, Esusu, Glycomine, Genome Medical, WorkOS, Zap Surgical, Thatch,
+  Wonolo, National General) is entered as United States from the company's US addresses, customers or 'Inc.' form, not a head-office
+  statement; left blank where nothing supported it.
+
+ACCESS
+Refused and not requested again: kkday.com (403), jia.com (403), meican.com (403), businesswire.com (403).
+Server errors, not refusals: core-biopharma.com and mljr.com (503 twice each). Not found (404) on guessed sub-pages of several sites.
+crunchbase.com not fetched. WebSearch: 6 of 6 used (Atmosphere, WorkOS, Thatch, Mesh, Evolution Parent Holdings, Incorta); no figure
+was taken from a search summary: each figure used was then read on the page cited. No curl, no scripts fetching pages. No git.
+Scratch: scratch_h574/ (helper scripts and the record batches only).
