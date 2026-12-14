@@ -1,0 +1,44 @@
+NOTES h599_queue (14 Dec 2026). Input 58 lines; all handled. MAIN 6, WATCH 38, DUPS 14.
+check.py was run with system python3 -I (the venv is gone) on every name, with website, without suffix and under other names.
+
+MAIN (6): Sherweb (B, funding: '$125 million' from Investissement Québec, currency not stated on the release, taken as CAD = USD 91M);
+CFS Brands (B, USD 750M sale in 2018 + revenue >USD 320M LTM Sep 2017, both old); Setara Biosciences (B, USD 90M Series A on its
+own site; support is investor backing only); Masterboi (C: 4,200 staff, 3 plants, 117 export countries, one branded-content article);
+Thuraya (C; subsidiary of Yahsat / Space42, listed parent); Infocorp (C; unit of Constellation since 2020, about 200 staff).
+
+WATCH (38), no route shown. With a page read: Sapte Spice, Mechrom Industry (both: the lead's euro turnover is NOT supported by the
+lei figures on the same topfirme page: RON 273.8m and RON 213.9m for 2024, about USD 59M and 46M; the brief has no RON rate, I used
+about 0.215), Oridian Capital Partners (= Thayer Hidden Creek / HCI Equity Partners), Aquam Corporation, CMME, FibreMax, Modular System,
+Calven, Lami Technologies, Fluo, Dagard, Topes, Reliance Oil, Chiorino Technology, Modern Market Eatery, Maveric Systems, IPTP Networks,
+Circutor, Archon Biosciences, Aravo, CMSPI, Fidlock, Moyca, DeepCure, PinGuo Technology (Camera360), Petrom Maroc, Petronic,
+Supermercado Dar, Gela Inversiones, Mi-tsukea, Archive (identity not confirmed).
+'no page' (nothing about the company was opened; lead's figure kept and marked unverified): Cigahotels España, Distribuciones La Nieve,
+Excavaciones y Proyectos de Colombia, Shuoke Zhongkexin (Crunchbase row USD 100M), Matrix Comsec (Clay bracket), Taesung Hitech,
+Schreiber Dynamix.
+
+DUPS (14): listed: Ion Beam Applications (Euronext Brussels), Telus, Sazgar (PSX), Country Garden (HKEX 2007). Not a separate company:
+Trimble Solutions Oy (Trimble), Sucker Punch (Sony), Novotel (Accor), Visma Software International (Visma, delivered b01),
+Indorama Eleme Fertilizer (Indorama Corporation, delivered b02). Already delivered: The Children's Investment Fund (TCI Fund Management,
+b01). Not a commercial prospect: Power Financial (holding of Power Corporation), Accion Investments in Microfinance SPC (fund vehicle).
+Merged away: dbMotion (Allscripts 2013). Held source: Hongshang Industrial Holdings (the lead's only source is a Hurun list reproduced
+on cnpp.cn: treated as a Hurun list lead, not researched; the caller may decide otherwise since cnpp.cn is a page, not a feed).
+
+COMPLIANCE, for the caller: IPTP Networks: possible Russian link, unconfirmed (Wikipedia category 'Telecommunications companies of
+Russia', MSK-IX member; company says Cyprus, independent). It would meet Route C on indicators; kept on WATCH for that reason only.
+Petronic: Nicaraguan (state?) oil company brand; sanctions status not checked on a page.
+Taesung Hitech's lead comes from a Gumi chamber press file on korcham.net (k27b); I did not open it.
+
+SITES REFUSED (final, not retried by other means): thuraya.com 403, space42.ai 403, powercorporation.com 403, matrixcomsec.com 403,
+cmme.co.uk 403, moyca.eu 403, streetinsider.com 403, mccarthy.ca 429, bolta.io 429.
+Unavailable (HTTP 503, not a refusal; tried again later, same): petrom.ma, aquamcorp.com, mechrom.ro, chiorinotechnology.com.
+Did not resolve in this session: semicorezkx.com, meetscare.jp, schreiberdynamixdairies.com, epcolombia.com (guess), supermercadosdar.com.ar
+(guess), lanieve.com.co (guess). 404: lsvp.com/portfolio, npm-capital former-investment page, fluo.fi/en, several Wikipedia titles.
+Pages that returned only a title: masterboi.com.br, cfsbrands.com, wam.ae article, quebec.ca release.
+
+WebSearch: 6 of 6 used (Sherweb, CFS Brands, Masterboi, Thuraya, Taesung Hitech, Matrix Comsec). Figures seen only in search summaries
+were NOT used as figures (Masterboi R$ 3.5bn / 6.5bn; CFS 1,800 staff and Cornerstone purchase Dec 2025; Matrix directory figures;
+Taesung 61 staff; Sherweb 'C$125M' on mccarthy.ca): they are named in 'outstanding' or 'exception_note' only.
+
+Leads for later (not in my input, NEW in check.py): Purever (Dagard's parent: about 1,600 staff, 8 plants, 100 countries);
+Thrive Restaurant Group (Wichita: 200+ restaurants, 8,000+ staff; parent of Modern Market Eatery).
+Open: Sherweb's currency (USD would make it Route A); news pages not read for CFS Brands, Maveric (404) and most WATCH rows.
