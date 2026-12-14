@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Commits and pushes the research files while researchers write them, and keeps `git status` clean in between.
-Only the files that changed since the last cycle have their skip-worktree flag lifted, and only for the moment of the commit."""
+Since 14 Dec 2026 it no longer sets skip-worktree (that flag hid later changes and lost most research lines when the container
+was replaced); changed files are simply committed."""
 import os, subprocess, sys, time
 SP = os.path.dirname(os.path.abspath(__file__)); REPO = '/home/user/rg42'; BR = 'claude/f1-sponsorship-prospects-3esslw'
 PATHS = ['brandprofile/v2/batches/b03', 'brandprofile/v2/discovery/clay', 'brandprofile/v2/discovery/crunchbase', 'brandprofile/v2/sector_re', 'brandprofile/v2/sector_net', 'brandprofile/v2/sector_mkt']      # sector_re: the luxury real estate list of 1 Dec 2026
@@ -31,7 +32,8 @@ while not os.path.exists(stop):
         git('add', '-f', '--pathspec-from-file=-', '--pathspec-file-nul', inp=z)
         if git('diff', '--cached', '--quiet').returncode != 0:
             git('commit', '-q', '-m', MSG, '--pathspec-from-file=-', '--pathspec-file-nul', inp=z)
-        git('update-index', '--skip-worktree', '-z', '--stdin', inp=z)
+        # 14 Dec 2026: the skip-worktree flag that was set here hid every later change to a committed research file from git, so
+        # 118 research files kept only their first lines in the repository; files are no longer hidden
         for d in (2, 4, 8, 16):
             if git('push', '-q', 'origin', BR).returncode == 0: break
             time.sleep(d)
