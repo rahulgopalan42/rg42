@@ -1,0 +1,31 @@
+NOTES h573_queue (14 Dec 2026). Input: 80 leads (Clay 43, Crunchbase cross-check 36, Multiple sources 1).
+
+RESEARCHED
+MAIN 21: Route A 9 (Tenvie Therapeutics, OpenSpace, Outpace Bio, Mytra, Tend, Viral Nation, T-knife, FullStory on page-stated equity rounds; Sevépi on page-stated revenue EUR 143.3M),
+  Route C 12 (CAFARO, Carnegie, Diamond Properties, Tillman FiberCo, Grupo Intur, iBASIS, JMA Wireless, PanAfrican Tobacco Group, PT Nojorono, Xforceplus, Meiwei Dental Group, AeroSafe Global): indicators only, no page-stated figure.
+WATCH 51: 28 with a page but no route shown; 23 with no page (below).
+DUPS 8: EuroShop and InterTabac (trade fairs), ITC Leaf Tobacco Business (division of ITC Limited), Salvador Shopping and Sambil Santo Domingo (single malls), Tabaqueira (PMI's Portuguese entity), Snack Is Busy (store brand of Mingming Busy Group), Helomics (site of Predictive Oncology).
+
+check.py: every name run with and without its website, plus trading, former and parent names. Not NEW: Carnegie (POSSIBLE DNB Carnegie: another company), Tend (POSSIBLE Tendam / Tenda Atacado: other companies), Excellerate JHI (POSSIBLE Excellerate Services, delivered b03: relation not confirmed, kept on WATCH with that note), Messe Düsseldorf (ALREADY DELIVERED), Coesia (IN MASTER; Molins is on WATCH as 'no page' with that note).
+
+NO PAGE (WATCH, lead figure unverified)
+Refused, not requested again: spur.us (429), bmjindustries.com (403), mtobacco.bg (429), lottery.jackpocket.com (403; Jackpocket was written from DraftKings' SEC release instead), whitecase.com (403), optionfinance.fr (403).
+HTTP 503 twice through WebFetch (left; not read with another tool): cta.com.br, molinstm.com, troodo.com, viridos.com, ysq-international.com, xiyun.com.cn, yudo.com.cn, lejournaldesentreprises.com.
+Did not resolve in this session (reported, not a request to change anything): techniquesolaire.com, traditionmidstream.com, rometx.com, chemao.com, ugf.br.
+Empty or title-only pages: grimco.com, canalplustelecom.africa (Group Vivendi Africa), paristobacco.com, teltonika-gps.com, lulobank.com, terraytx.ai (Terray Therapeutics).
+Other: vecinoenergy.com now shows an unrelated online-gaming page; Grupo Global Cigars has no website on the lead.
+Technique Solaire: a search summary gives a EUR 200M equity raise (Nov 2023, Bpifrance and Crédit Agricole investors); no page with it would open, so it is on WATCH with the figure marked 'estimated', source 'search snippet of <url>'. Worth one more look from another session: it would be Route A.
+
+LEADS FOR A LATER RUN (NEW on check.py, not researched): Grupo JCPM (Brazil, malls), Mingming Busy Group (China, snack retail; check its listing first), BICS (buyer of iBASIS), Roam Charging (new name of EVC).
+
+POINTS FOR THE BUILD
+- iBASIS: sale to BICS announced 10 Dec 2026 (iBASIS site); if it completes iBASIS may stop being a separate prospect.
+- Viral Nation: the CAD 250M round (Apr 2022) is not called 'equity' in the release and CAD 100M was to follow over 18 months; counted, flagged in exception_note.
+- FullStory: two rounds added by me (a little over USD 100M in 2021 + USD 25M in 2022); the 'around USD 200M' total in TechCrunch is cited to Crunchbase and not counted. Valuation USD 1.8bn is from Aug 2021.
+- Tend, T-knife, OpenSpace: funding from 2021 and 2022 (eligible, lower confidence). Tend's figure is from headlines listed on its own press page.
+- Tillman FiberCo: USD 500M (Northleaf) and USD 1bn financings are not described as equity on the page; kept as indicators, not as funding.
+- Sevépi: revenue year not stated on the page; the Crunchbase 'USD 198M funding' for a 109-staff co-operative looks like a database error.
+- Tobacco rows (PanAfrican Tobacco Group, Nojorono on MAIN; six on WATCH) carry a compliance note: fit 0.
+- Jackpocket and Ting are subsidiaries of listed groups kept on WATCH with the parent named (Tucows' listing not stated on the page read).
+
+WebSearch used: 6 of 6 (Technique Solaire, Tenvie, Jackpocket, FullStory, Viral Nation, OpenSpace). No figure was taken from a search summary except the Technique Solaire one, marked as such. No crunchbase.com page fetched. No git.
