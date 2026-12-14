@@ -1,0 +1,34 @@
+NOTES h619_queue (queue mode, 14 Dec 2026). Input: in_h619.jsonl, 80 leads, all worked through.
+
+RESULT: MAIN 6 | WATCH 54 | DUPS 17 | not written 3 (unidentifiable names).
+
+MAIN (route):
+- Worldpac (A, transaction value USD 1.5bn, Carlyle from Advance Auto Parts, Nov 2024; revenue ~USD 2.1bn seen only in a search summary, marked estimated)
+- State Life Insurance Corporation of Pakistan (A, total income PKR 526bn in 2023 on its own site; PKR is not in the fixed-rate table, 0.0036 used; low Formula 1 fit)
+- MML Capital (A, AUM EUR 4.7bn = USD 5.17bn at the fixed rate: only just over the line, undated figure)
+- Starwood Hotels, formerly SH Hotels & Resorts (C: 40+ properties open or in development, 13 countries; affiliate of Starwood Capital Group, which check.py shows ALREADY DELIVERED in b01: marked in the record)
+- Winners / Winner's supermarkets, Mauritius (C: 2,500+ staff, 29 stores; subsidiary of IBL group; low fit)
+- LITOPLAS, Colombia (B: revenue ~USD 79M with positive net result, both from the lead's Supersociedades list, not re-opened; low fit)
+
+WATCH worth a second look (close to a route, need one page-stated figure): Curinos (Informa majority, Inflexion minority; USD 500M value only in a search summary), GPD Companies / Nexeo Plastics (USD 640M price and ~2,500 staff only in search summaries), OpusClip (no funding figure on its site), Associated Motorways (Al-Futtaim, parent IN MASTER; Clay bracket only), Spire Hospitality (24 hotels; hotel count and ranking restate one fact), Sauren (AUM EUR 2.8bn, below threshold), Xi'an Yikang Pharmacy (10M members, one indicator), KLog.co.
+Listing to settle before any use: ELP (own site has share-price information), Asia Asset Finance PLC, SB Saanen Bank ('Unsere Aktie'), Lacroix Group (which Lacroix).
+
+DUPS (17): listed: Letshego (BSE), Toll Brothers (NYSE). Not a separate company / same-brand unit: Orange Slovensko, Banco Promerica de Costa Rica (Grupo Promerica already delivered), Bank of America Private Bank, BASF Agricultural Solutions, Bayer Fine Chemicals, Pruftechnik (unified under Fluke), BB&T Insurance Services (redirects to McGriff, footer Marsh Agency LLC). Merged away: Anesthetix (TeamHealth), everc (redirects to G2 Risk Solutions, already on the register), Ridgeback Resources (Saturn Oil and Gas), Contentserv (Centric Software), Axioma (exited per Nyca; site does not resolve). Not commercial / not operating: Banco Central de la Republica de Argentina, Africa International Financial Holdings (2003 fund vehicle), LevasFlor AB (forest concession holding, USD 1.2M grant).
+
+NOT RESEARCHED, no line written (name does not identify a company):
+- Boards (Bessemer portfolio page did not load its list)
+- CMG (borrower in an Ares Capital filing; filing not opened)
+- CMT (borrower in a Barings BDC filing; filing not opened)
+
+'NO PAGE' (WATCH line with the lead marked unverified): Rickers, Arweave (site timed out), GESS, Young Hwa Engineering, Wikianos Supermarket, Rock N Roll Sushi (pages empty), Grupo Exojo (503), Argus Managed Compliance, Asia Asset Finance PLC, Lacroix Group, Warwick Energy Group (503), Knotion, DIGISAP Solutions, PSG Dover.
+
+SITES THAT REFUSED (403; left alone, not read by any other route): opsmx.com, lacroix-group.com, agmit.com, knotion.com, psgdover.com, dovercorporation.com, businesswire.com, plasticsnews.com, citybiz.co.
+Cookie or bot check: orange.com country page. WebFetch safety check rate-limited once for cvc.com (one later attempt worked).
+Hosts that did not resolve in this session (reported only, nothing changed): www.asiaassetfinance.lk, www.axioma.com, www.argusmanagedcompliance.com.
+503 or empty: grupoexojo.com, warwick-energy.com, reetian.com.cn, gouldandlamb.com, rocknrollsushi.com, cyclotronargus.com, nexeoplastics.com/about-us.
+No held-source leads in this input. No crunchbase.com page fetched (4 Crunchbase leads: 3 DUPS, UNUM to WATCH as a different, small company than the figure implies; BB&T and Bayer/BASF/BofA units are DUPS).
+
+WebSearch: 6 of 6 used (Worldpac, GPD, Curinos, Starwood Hotels, Winners, AMW). Figures seen only in a search summary are marked kind 'estimated', source 'search snippet of <url>'.
+check.py run on every name with and without website, without legal suffix, and on successor / parent names (Arctiq, G2 Risk Solutions, CTI Digital, Dansk Avis Omdeling, Nexeo Plastics, SH Hotels, Al-Futtaim = IN MASTER, Starwood Capital = ALREADY DELIVERED, Grupo Promerica = ALREADY DELIVERED). The scratchpad venv python no longer exists; the system python3 -I ran check.py and found.py without error.
+Record names changed from the lead for clarity (lead kept in aliases and in 'lead_name'): State Life, CTI, RDS, UNUM, ELP, EvertAfter, Anexinet (now Arctiq), dao Distribution Øst, Winner's supermarkets.
+Not done: news pages for most WATCH names (signals_checked 'no'); 2025 Worldpac press releases (page 2); owner of Litoplas, Orbitvu (after Abris's 2024 exit), VIVIFI.
