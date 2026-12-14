@@ -1,0 +1,61 @@
+NOTES h592_queue (14 Dec 2026). Input: 80 leads (mixed streams). All 80 have a line: MAIN 3, WATCH 45, DUPS 32.
+
+COORDINATOR INSTRUCTION DURING THE RUN: 24 input names came from held or quarantined sources (feed or access audit) and were not to be
+researched; each has one DUPS line "lead from a held source (feed or access audit); not researched": Apex Analytix, Athlete Network,
+LoginRadius, Agrisoma BioSciences Inc., DoGain Optoelectronics, Argus Cyber Security, Baaz, Eneo, American Orthopedic Partners,
+IAC International Automotive India, Chambers Transportation Group, Kellner & Kunz AG, Westrafo, AltSource, Boyçelik Metal San,
+Che Bien Dua Luong Quoi, Artlist, Auric Systems International, Aifred Health, Elpiscience, ASF, Baker's Dozen, Eolicas Babilonia,
+Amherst Pierpont Securities. Before the instruction arrived I had already opened pages for some of them (apexanalytix.com,
+loginradius.com, baaz.in, dogain.com, eneocameroon.cm, iacgroup.com, leitbetriebe.at and reca.co.at, artlist.io, elpiscience.com,
+two BDC portfolio pages; refusals from athletenetwork.com 403, thebakersdozen.in 403, chamberstransportationgroup.com 503,
+altsourcesoftware.com 503, boycelik.com.tr 503, westrafo.com empty). Nothing from those reads is in any record.
+
+RESEARCHED (56 remaining leads)
+MAIN 3:
+  Route A: The Very Group (GBP 2.1bn revenue and GBP 317.5m adjusted EBITDA on its own investors page; year not printed beside the
+    figure; owner not stated; the Crunchbase USD 96M row was not confirmed and is not used),
+    Solina (EUR 1.7bn turnover, 60 sites, 5,000+ people on its home page; year and owner not stated; five acquisitions since Nov 2025).
+  Route C: Clarke Energy (27 countries, 550+ field service engineers, largest INNIO Jenbacher distributor; "a Rehlko company").
+WATCH 45: 31 with a page but no route; 14 with no usable page (below).
+  To look at: Singularity Defense (USD 80M Series A at USD 400M valuation, SiliconANGLE 14 Jul 2026; exceptional band, no supporting
+  strength, not raised to B); Standard Intelligence (USD 75M from Sequoia and Spark on its own site, undated; same);
+  Hiranandani Financial Services (INR 800 crore from Vitruvian, Sept 2025: read in SEARCH RESULTS ONLY, marked estimated / search
+  snippet; may include a secondary sale); Hybrid Motors Nigeria (the Crunchbase USD 95M is a "USD 95 million equipment investment"
+  headline on its own site, not labelled equity); BES = British Engineering Services (GBP 225m deal 2021, 2019 revenue GBP 45m);
+  Raffaello Shoes Factory (page shows RON 247.2m turnover 2024; the lead's EUR 71.6m does not match; no USD value given because RON
+  is not in the rate table); Genial Investimentos (sponsors Gustavo Kuerten; no figure on a page).
+DUPS 32: 24 held-source names (above) and 8 others:
+  Petro-Canada (brand of Suncor, merged 2009), Nescafé (Nestlé brand; rests on the lead, nestle.com 403), RedLynx (Ubisoft studio),
+  Grant Thornton Brasil (member firm of Grant Thornton, IN MASTER), China UnionPay (UnionPay ALREADY DELIVERED b02),
+  Petroecuador (EP Petroecuador ALREADY DELIVERED b03), Abdulkadir Özcan Otomotiv Lastik (Petlas IN MASTER),
+  Gloria (Leche Gloria is the dairy company of Grupo Gloria, IN MASTER; sales about USD 1,341M in 2025 per Diario Financiero).
+
+check.py: every input name run with and without its website; then trading, English and parent names. The last four DUPS above were found
+only on the second pass (UnionPay, EP Petroecuador, Petlas, Grupo Gloria); the input names themselves answered NEW or POSSIBLE.
+Other POSSIBLE answers were different companies: ClearSphere / Clear, Schwarze und Schlichte / Schwarz Group, Gloria / Gloria Jean's Coffees.
+Notes on older-sheet names: The Very Group, GTA, Kymera International (Fiven's parent) are on the older 48-tab sheet (allowed).
+
+NO PAGE (WATCH, lead figure unverified): Pops Mart, CCM, Phoenix Capital Management, Hainan Yucheng Holding Group,
+GS Gumi Combined Heat and Power, Eikså Invest AS, Centro Comercial Especializado Industria Telecomunicaciones, INTEGRA TRADING, Ibushak,
+Kiralabunu, idwall, Masters of Pie, Brosa, Melzi d'Eril (probably not a company: a search returned a person and a Milan street where
+Ardian sold an office building).
+
+REFUSED, not requested again by any tool: petro-canada.ca (403), suncor.com (403), kingpin.global (403), petlas.com.tr (403),
+nestle.com (403), unionpayintl.com (403), markncompany.co.kr (403), gloria.com.pe (403), brosa.com.au (403), dcadvisory.com (403),
+athletenetwork.com (403), thebakersdozen.in (403).
+HTTP 503 through WebFetch (tried at most twice, then left; not read with another tool): teletalk.com.bd, ibushak.com,
+genialinvestimentos.com.br, mastersofpie.com, largestcompanies.com, popsmarttechnologies.com, chamberstransportationgroup.com,
+altsourcesoftware.com, boycelik.com.tr.
+Did not resolve (reported only; no settings were touched): argus-sec.com, americanorthopedicpartners.com, integratrading.co, gsepsgumi.co.kr
+(the last two were guessed addresses). 404: fiven.com/about-us, solina.com/about-us, dianxiaoer.com.sg/about-us, telikom.com.pg/about-us,
+theverygroup.com/who-we-are, cn.unionpay.com profile page. auricsystems.com redirects to a domain-for-sale page (not followed).
+SEC filing obdc-20260930.htm too large for the page reader. No curl, no search-engine pages, no crunchbase.com.
+
+WebSearch: 6 of 6 used (Hiranandani, Singularity, Gloria, Melzi d'Eril, Hainan Yucheng, Genial). Wikipedia opened for Petro-Canada, Teletalk,
+UnionPay, Petroecuador (no rate limit met).
+
+NEWS PAGE READ (signals_checked yes): Clarke Energy, The Very Group, Solina (all MAIN), plus Singularity, Hybrid Motors Nigeria, ClearSphere on WATCH.
+Caveats: Clarke Energy news months were read from image paths (approximate) and only the newest news page was read; The Very Group news
+before Aug 2026 was not read.
+
+NOT DONE: owners of The Very Group, Solina and Rehlko on a page; a page read of the Hiranandani round; listing status of Leche Gloria S.A.
