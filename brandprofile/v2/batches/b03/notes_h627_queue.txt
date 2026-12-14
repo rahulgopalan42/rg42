@@ -1,0 +1,71 @@
+NOTES h627_queue (queue mode), 14 December 2026. Input: in_h627.jsonl, 80 lines, all handled (MAIN 6, WATCH 58, DUPS 16).
+The venv python named in the briefs no longer exists; check.py was run with the system python3 -I (it ran normally).
+WebSearch: 6 of 6 used (WOW!, HL-Family, HCS Group, Pigu, Sexy Tea twice). No lead rested only on a held source.
+
+RESEARCHED
+MAIN (6): CW Advisors (input "Congress Wealth"; Route A, AUM USD 18.1bn at 30 Sep 2026, company site);
+  WOW! / WideOpenWest (Route A, take-private at about USD 1.5bn enterprise value, completed 31 Dec 2025, DigitalBridge release);
+  Silver Diner (Route A, borderline: site says sales of "about USD 150 million", year not stated);
+  Grandeco Wallfashion Group (Route B: EUR 100M turnover from July 2021 on the Gimv page, older than three years; Gimv backing, Rasch stake 2024);
+  Appspace (Route C: 2,700+ subscription customers; 2026 Gartner Leader); Pigu Group (Route C: four countries; largest Baltic marketplace
+  with several million customers, MidEuropa page).
+WATCH (58): TPS; 泉南（泉州）鞋服; York Capital Management; WIN (Peru); Ataraxis AI; Bayesline; SequoiaDB; enpay byGMO; Brands.live;
+  Coviu; Nexford University; ManoCap Energy; The Wills Group (Dash In); Coltala Holdings; Combined Ratio Solutions; Millbrook HomeCare
+  (input "Comforting Home Care by Phoebe"); 泉州宝闽钢材; The Yucaipa Companies; Athenix; Flamingo; Enterasense; Laudex; BLADE (formerly
+  HDT Global); DualSun; TheLifeCo; JWX (input "Connatix"); Previsico; Smalt Capital; Communify; HL-Family Oy; Eigo Gestion De Obras;
+  HMV Ingenieros; Phönix/Strack; Five Sigma; Latir; Picable (input "Pikable"); Dualparts Group; Aguas Argentinas; Aguas del Illimani;
+  Coyo; Shoney's; PostGrid; SMA Gestion; Grupo Logístico Santos; Cal Atlantic; Electricidad Eleia; Adelante Soluciones Financieras;
+  SASCO; Apptega; Beads; GraphX; 茶颜悦色 (Sexy Tea); Breathe Well-being; Crayon Data; PIXO VR; CRM; Grupo López Bolaños;
+  Constructora Capital.
+
+POINTS TO READ BEFORE A BUILD
+- HL-Family Oy: the lead's EUR 91.7M is wrong for this company. Its Profinder page shows a 48-person call centre in Tampere with
+  EUR 2.3M turnover in 2025 (parent Ihamo Invest Oy).
+- 茶颜悦色 (Sexy Tea): 734 stores (April 2026) but no revenue, valuation or funding on a page; one indicator, so WATCH. Worth a second look.
+- SASCO: its own site returned no text and LISTING WAS NOT CHECKED. If its shares trade on the Saudi Exchange it must come off.
+- WOW!: the quarterly revenue in the record is from a search summary (marked estimated, 'search snippet of ...'); the route rests on the
+  transaction value read on the DigitalBridge page. It is on the user's older 48-tab sheet as WideOpenWest (allowed).
+- HMV Ingenieros and Adelante Soluciones Financieras: revenue (about USD 77M each) is the lead's reading of the Supersociedades 1000
+  spreadsheet, not re-read here. HMV shows a profit in the lead, so Route B may apply once a page confirms the figures.
+- Aguas Argentinas and Aguas del Illimani: the only source is an IFC project record from 1995 / 1998-2000 marked "completed"; whether
+  either company still exists was not confirmed on a page. Do not use without that check.
+- Coyo: I believe the company now trades as Haiilo, but no page confirmed it (haiilo.com refused).
+- Millbrook HomeCare: comfortinghome.com redirects there; the Clay revenue bracket (USD 75M to 200M) looks far too high for 80+ caregivers.
+- CW Advisors: congresswealth.com redirects to cwadvisorsgroup.com; the rename and the owner are not stated in text.
+- Silver Diner: "about USD 150 million" sits exactly on the Route A line.
+
+LEFT OUT (DUPS, 16)
+On the master: Saras S.p.A. (as Saras); Krone Fleet A/S (regional entity of Krone Group; decided from the name, no page opened).
+Already delivered: HCS Group (b03, as Haltermann Carless; H.I.G. gives haltermann-carless.com as its site).
+Listed: Treet Corporation (PSX: TREET).
+Not a separate company: DevOpsGroup (site redirects to Amdocs); Luciad NV (site redirects to Hexagon, a current F1 partner);
+  RAV Equipment (brand of Vehicle Service Group, Dover); Dianomi (now a Taboola company); Mansard Insurance (AXA Mansard, member of
+  the AXA Group with its own investor relations section); Capital One DevExchange (developer portal of Capital One); Candy Crush Saga
+  (a game title); Red Stripe (a Heineken brand; Heineken is a current F1 partner).
+Not a commercial prospect: CARA (French mobility cluster, about 400 members); Canadian Association of Petroleum Producers;
+  Cantor Art Center (university museum).
+No current company found: NGM Advertising (Turkven held it 2008 to 2014; nothing later found).
+Decided from the lead and check.py without opening a page: Krone Fleet, Canadian Association of Petroleum Producers, Cantor Art Center,
+  Capital One DevExchange, Candy Crush Saga, Red Stripe, Saras.
+
+NO PAGE (written to WATCH with the lead's figure, unverified)
+Eigo Gestion De Obras (eigo.es redirects to an empty Adobe Portfolio page); HMV Ingenieros (site refused); Phönix/Strack (ardian.com not
+requested; no company site known); Latir, Breathe Well-being, Grupo Logístico Santos (guessed sites did not resolve); Dualparts Group
+(portobellocapital.es 503 twice); Coyo (haiilo.com refused); Shoney's (site refused); PostGrid (about page empty); SMA Gestion (503
+twice); Cal Atlantic (503 twice); Electricidad Eleia and Adelante Soluciones Financieras (guessed sites 503); SASCO (site returned no
+text; Wikipedia article address 404); GraphX (lead's Axcel page 404; not on Axcel's current list); CRM (Unquote record 404; company
+not identified); Grupo López Bolaños (no site known); Constructora Capital (site refused); Bayesline and Athenix (a name only).
+
+SITES THAT REFUSED (not requested again, by any tool)
+403: h-mv.com (after the home page), haiilo.com, shoneys.com, constructoracapital.com, king.com.
+Not requested because earlier researchers met a refusal: ardian.com. crunchbase.com was never fetched.
+WebFetch safety check rate-limited once (apptega.com, dianomi.com, axcel.com, mideuropa.com, breathewellbeing.in, crayondata.ai): each
+was tried once more later with WebFetch only; no curl was used at any point.
+503 (server unavailable, tried at most twice, then left): h-c-s-group.com, portobellocapital.es, sma-gestion.fr, calatlantic.com,
+eleia.es, adelantesoluciones.com. 404: unquote.com record, axcel.com/companies/graphx, several guessed sub-pages.
+Did not resolve (reported, not a request to change settings): krone-fleet.dk, latir.co, pikable.jp, grupologisticosantos.com,
+breathewellbeing.in.
+
+NOT DONE
+News pages were read for only a handful of companies (signals_checked "yes" on 9 records); most WATCH records rest on one page.
+Sponsorships: none found on any page read. No head of marketing was identified for any company.
