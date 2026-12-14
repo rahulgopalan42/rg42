@@ -1,0 +1,74 @@
+NOTES h555_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h555.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 28, WATCH 46, DUPS 6 (28 + 46 + 6 = 80; every input name appears once; every line parses as JSON). WebSearch used: 6 of 6.
+check.py was run on every name with and without its website and on aliases (output summarised below under DUPS and 'to decide').
+
+RESEARCHED: MAIN (28)
+ Route A (13): Velaura AI (formerly Auradine), Angle Health, Gimlet Labs, Our Next Energy (ONE), EvenUp, D3 Bio, Neros, Juniper Square, Beacon Therapeutics,
+   Mariana Minerals, Apollo Therapeutics, Reliable Robotics, Mission Lane.
+ Route B (2): Torchy's Tacos (stake sale of about USD 400M, 2020, with 83 restaurants), Astronomer (USD 93M Series D with 122% EMEA ARR growth).
+ Route C (13): Pendo, ActiveCampaign, iSpot (lead 'iSpot.tv'), ShipMonk, JMGO, Miramax, OnePay, Dispatch Energy, Tebra, OpenWeb, WorkFusion, ClearMotion, De Sangosse.
+
+RESEARCHED: WATCH, a page opened but no route shown (35)
+ The Open Network Foundation, Emory Peak Capital, Plastic Logic (Wikipedia only), Rightway, Fiture, Volta Trucks, Auxmoney, Little Leaf Farms, SetPoint Medical, Gotham Greens,
+ JobNimbus, Visby Medical, Modular, Chinac.com, GoGoX, TauRx, AVAIO Digital, Race Communications (title only), Recurrent, Somerset Re, Main Street Health, Pico, Oishii,
+ Tizona, Vedanta Biosciences, Ventus, Weidian (title only), Tango (one line only), SK Finance (menus only), Sonoma Biotherapeutics, Castle Creek Biosciences,
+ Twin Health (press page only), SLL (lead 'Studio LuluLala'), Kaleidofin Capital, Leyline Renewable Capital.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (11; field "no_page")
+ Dotc United Group (503 twice), Yipes (the address now belongs to an unrelated wet-wipes brand), Congressional Bank (its site and forbrightbank.com returned empty pages),
+ Arrow Yuan Technology (no website in the lead), Benitago Group (host did not resolve), IDG Energy Investment (address forwards to an unrelated site),
+ ADMI Holdings (no website in the lead), Bordrin Motors (host does not resolve), Aditya Birla Housing Finance (HTTP 406), Dewpoint Therapeutics (empty page),
+ Source (source.co HTTP 402).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (6)
+ Listed (3): Qiniu (its own home page calls it Hong Kong-listed), Zhaogang.com (6676.HK on its home page), Beisen (investor relations section with prospectus and annual results;
+   stock code NOT on the page: marked 'to confirm').
+ Not a separate company (3): Teva Pharmaceuticals (US site of listed Teva, same brand), Mango TV (absorbed into listed 300413.SZ in 2018, per its own corporate page),
+   LINE Securities (100% LY Corporation, same LINE brand, per its company page).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding totals I ADDED MYSELF from page-stated rounds (each round is listed in value_orig; kind 'reported'; nothing stated was added on top of rounds inside it):
+    Gimlet Labs 380 (80 + 300), D3 Bio 308 (200 + 108; a Series A+ has no amount), Beacon Therapeutics 245 (170 + 'over 75'), Juniper Square 263 (133 + 130),
+    Apollo Therapeutics 421.5 (Series C first close 226.5 + '195 previously raised', both on Cambridge Enterprise's page, a founding partner; funding last read: Sep 2023).
+    Do NOT run sumrounds over this file: the sums are already in.
+ 2. Company-stated totals or single rounds, no adding: EvenUp ('$385M raised'; valuation 2bn+), Velaura AI (valuation over 1bn; Series A 110), Angle Health (Series C 600 at 2.7bn;
+    the page does not split equity and debt), Neros (Series C 250 at 2.5bn; the 450 is a conditional government LOAN, recorded as debt_funding), ONE (Series B 300 equity at
+    over 1bn: an UNDATED headline on its own news page, older than Dec 2024).
+ 3. Press-stated, not company-confirmed, recorded as 'estimated':
+    - Mariana Minerals: 310 Series B read on the page of Cooley (law firm); its second entry 'about 400 in parent AND project capital' mixes equity with project money and must not
+      be taken as the equity figure (the scorer takes the largest equity figure: please take 310). The 1.5bn valuation appeared only in search summaries: not recorded.
+    - Reliable Robotics: 'more than 380 in equity' (Crypto Briefing, Oct 2026) and 'total raised 300' (DroneXL, Apr 2026); valuation 'above 1bn'. Its own site gave only titles.
+    - Mission Lane: 200 Series A (Electronic Payments International, Sept 2019), seven years old; 300 of debt recorded as debt. Its own site refused (403).
+    - Torchy's Tacos: stake 'valued at about 400' (NRN, Nov 2020) recorded as transaction_value, NOT equity: the article does not say whether new shares were sold.
+    - Twin Health (WATCH): 53 round (HLTH, Aug 2025). A valuation of about 950 would give Route B but was seen only in search summaries; left on WATCH.
+ 4. Amounts deliberately NOT written as fin entries because the page does not say equity or debt (they are in alt_indicators only):
+    Tebra 'secures $250M' (own newsroom, undated), Dispatch Energy '$160 million investment from Terramont Infrastructure Partners' (own site, June 2025).
+    Either would meet Route A if confirmed as equity.
+ 5. JMGO's About page claims '10 billion units sold': impossible, not used.
+
+TO CHECK / TO DECIDE (for the fact checker or the user)
+ - LISTING not settled: GoGoX (its investor-relations link goes to gogoxholdings.com, which returned an empty page: very probably a listed holding company; it is on WATCH
+   with a warning), SK Finance (IPO status unreadable), IDG Energy Investment and Congressional Bank / Forbright (no page; check.py shows 'Forbright, Inc.' as listed),
+   Beisen (DUPS as listed, stock code not seen).
+ - Our Next Energy: a business combination with Wen Acquisition Corp (Nasdaq: WENN) was announced on 16 Nov 2026 and was pending: once it closes the company is listed and must come off.
+ - Subsidiaries of listed groups kept under their own brand and marked: OnePay (Walmart), WorkFusion ('a UiPath company'; weak case), Modular (WATCH; 'A Qualcomm Company' since
+   July 2026; Qualcomm / Snapdragon is a current F1 partner with Mercedes), Miramax (joint venture of beIN Media Group, on the master, and Paramount, F1 partner through Paramount+).
+ - Aditya Birla Housing Finance: by name a same-brand subsidiary of Aditya Birla Capital; no page could be read (406), so it sits on WATCH/no page instead of DUPS.
+ - Source (source.co): check.py POSSIBLE for SOURCE Global (on the master); the site answered 402, so whether it is the same company is not confirmed.
+ - Compliance, for the user's decision if the company ever qualifies: Plastic Logic (largest historic investor Rusnano, a Russian state corporation, per Wikipedia; the article
+   also says the company may no longer exist). Neros makes armed military drones (category sensitivity, not a legal finding).
+ - The Open Network Foundation is a non-profit funded by contributions: written to WATCH, not DUPS, because TON is a commercial crypto brand; the build may prefer 'not a commercial prospect'.
+ - Yipes: the lead is a dot-com-era telecom carrier; its address now sells children's wipes. Recommend dropping.
+ - Headquarters country left blank where no page stated it: Astronomer, Pendo, Rightway, ClearMotion, Juniper Square, Tizona, Sonoma, Twin Health, Leyline, Beacon, TauRx, and others on WATCH.
+
+ACCESS (refusals, all final; none was read by another tool)
+ 403: plasticlogic.com, missionlane.com, businesswire.com (two releases: Reliable Robotics, Apollo second close), mobihealthnews.com.
+ 402: source.co. 406: homefinance.adityabirlacapital.com (treated as a refusal; the group's other address was not tried).
+ 503 twice: dotcunitedgroup.com. Hosts that did not resolve: www.benitago.com, www.bordrin.com (the fetch tool says such a host would have to be allowed in the session's network settings; nothing was changed).
+ Empty or title-only pages: congressionalbank.com, forbrightbank.com, gogoxholdings.com, dewpointx.com, reliable.co, race.com, m.weidian.com, w.mgtv.com, jmgo.com.
+ Wikipedia was opened once (Plastic Logic). No search-engine results page was fetched; no curl was used.
+ News page read (signals_checked yes) for 18 of 28 MAIN records; not for Mission Lane, Torchy's, Pendo, ActiveCampaign, iSpot, ShipMonk, JMGO, Miramax, OnePay, WorkFusion
+ (single About or home page with no dated news; marked 'no').
