@@ -1,0 +1,61 @@
+NOTES h552_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h552.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 16, WATCH 60, DUPS 4 (16 + 60 + 4 = 80; every input name appears once; every line parses as JSON).
+check.py was run on every name with and without its website, and on aliases, new names and parents found (RAILTRAC, Greenskies, FacilityOS, Intellistack, Edding Genor, REIC Rentals ...).
+WebSearch: 6 of 6 used (Yotpo, Tarana, Genor, AppDirect, ElasticRun, Hartbeat); every figure written was then read on a page, never taken from a search summary.
+
+RESEARCHED: MAIN (16)
+ Route A (11): Bourque Logistics, Climavision, Yotpo, ElasticRun, AppDirect, Endeavor Energy, Granite Bio, Tarana Wireless, Hartbeat, Formstack (now Intellistack), Insurance Supermarket.
+ Route C (5): GSSG Solar, Treaty Oak Clean Energy, Experimental Group, Buyers Edge Platform, FacilityOS (lead name 'iLobby').
+
+RESEARCHED: WATCH, a page opened but no route shown (24)
+ Brandbadge, Caesarea Medical Electronics, Corium Innovations, Cornerstone Builders, Cruising Kitchens, Electric Mind, Elysium Private Equity Firm, The Earth Partners, Genrobot.ai,
+ Genuine Biotech, Stormfisher Biogas, Himalaya Media, Himin Solar Energy Group, InnoStar Semiconductor, Interventional Pain Management, Infinitum, Contextual AI, Concert Group,
+ Emergency Care Partners, Honest Networks, Greenleaf Power, Clean Focus (page read is Greenskies Clean Energy), Essent Guaranty, Green Mountain Energy (Wikipedia only; own site 403).
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (36; field "no_page")
+ Bojin Biotechnology (503 twice), BSR Trust (525), C Ray Therapeutics ('Home' only; /about 404), qccr.com (does not resolve), Chesterwein (the lead's website is an unrelated tax-number guide),
+ CIM Abundant Solar Power JV (no website), Cloud Constellation (empty page), Coffee Cherry (503 twice), Chunqing Technology (no website), CrytocoinMiner (does not resolve),
+ Deepdun (blank page), YinLong Group (503 twice), Dongsheng Fusion (no website), Eceyes Internet Financial (empty page), EDENA Capital Partners (403), Elevate Midstream Partners (does not resolve),
+ Eluminex Biosciences (empty pages), Fair Square Financial (empty page), Feimo Technology (no website), Foundry Brands (site redirects to LinkedIn, not fetched), Galaxy Jiutian (no website),
+ Georgia Truck Depot (404), GOFO (page title only, twice), Grab Steel (404), Great Point Media (503 twice), GS Solar (503 twice), H2O Midstream (the domain now shows an online casino),
+ Hengfeng Guoji (503 twice), Hengrui Therapeutics (does not resolve), HIHEY.COM (does not resolve), Hitex (404), IC ICTAS ENERGY (503 twice), Sentiment Strategies (503 twice),
+ Insight Energy (503 twice), iProperty.com (does not resolve), Iron Armour (timeout twice).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files). With six searches for 80 names I did not look for second sources for them.
+
+LEFT OUT: DUPS (4)
+ Closed (2): Ynsect (judicial liquidation ordered 1 Dec 2025, per Wikipedia), Areteia Therapeutics (own site: 'The Company is no longer operating').
+ Listed (1): Genor Biopharma (now Edding Genor Group Holdings, still listed on the HKEX after the merger of 30 Dec 2025, per Maples Group).
+ Not a separate company (1): Cahill Services (now part of REIC Rentals, which check.py answers ALREADY DELIVERED, b03, as Rental Equipment Investment Corp).
+NOT RESEARCHED: none.
+
+REFUSED SITES (final; not requested again by any tool): edenacapital.com (403), greenmountainenergy.com (403), taranawireless.com (403), fiercetelecom.com (403), businesswire.com (403, two addresses
+ requested in one parallel batch before either answer was seen), ir.essentgroup.com (403). No site was read with curl; everything went through WebFetch.
+ Hosts that did not resolve (reported, not a request to change anything): genorbio.com, qccr.com, crytocoinminer.com, elevatemidstream.com, hengruitherapeutics.com, iproperty.com, hihey.com.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. No total I added myself is written anywhere. Stated totals: AppDirect 'approximately $465 million' total equity (CDPQ release, 16 Sep 2020; reported), ElasticRun 'over $430 million' all-time
+    (TechCrunch, Feb 2022; estimated), Tarana 'more than $375 million in its lifetime' (TelecomTV, Mar 2022; estimated), Granite Bio '$100 Million of Capital' (own headline, Apr 2025).
+    Single stated rounds: Yotpo Series F 230 (own post, Mar 2021), Climavision 100 from TPG (2021 headlines on its own news page), Hartbeat 100 from Abry (Kirkland release, Apr 2022),
+    Insurance Supermarket US$100M equity from Gallatin Point (own site, undated), Bourque Logistics 'over $100 million' from Sixth Street (own site, Jan 2025), Formstack 425 from Silversmith (Wikipedia; estimated).
+ 2. Form of the money NOT stated as equity on the page, so the reviewer may want to hold these: Bourque Logistics ('strategic investment'), Endeavor Energy ('$460M+ invested by Denham Capital',
+    capital structure described as equity and debt), Hartbeat ('minority investment'), Formstack (Wikipedia gives no type), Granite Bio ('capital'), Tarana (round type not stated in the article).
+ 3. Old figures (more than three financial years): Yotpo (all three, March 2021), AppDirect (Sept 2020), ElasticRun (Feb 2022), Tarana (Mar 2022), Hartbeat (Apr 2022), Climavision (2021), Formstack (2021).
+ 4. Treaty Oak Clean Energy: the Crunchbase 'total funding' of USD 430M is the tax equity commitment of 19 Nov 2026 (project finance). It is written as debt_funding with that explanation, and the
+    company is on Route C with Macquarie Asset Management as parent. I did not read on a page that Macquarie's shares trade: parent_listed says 'requires verification'. Same for NRG (Green Mountain Energy).
+ 5. GSSG Solar: 'over $3 billion of renewable energy capital raised' is written under metric aum only for want of a better label; it is not AUM and the USD 5bn line is not shown. Route C.
+ 6. Probably not eligible, kept on WATCH for the reviewer: Essent Guaranty (operating unit of Essent Group Ltd., whose listing I could not read: investor site 403), Green Mountain Energy
+    ('one of NRG's brands' per Wikipedia), IC ICTAS ENERGY (check.py: IC Holding IN MASTER, IC İçtaş İnşaat delivered), CIM Abundant Solar Power JV (a project vehicle by its name),
+    Hengrui Therapeutics (name suggests a unit of a listed drug maker; no page).
+ 7. Rows that look like Crunchbase errors (exactly USD 100M on a page that supports nothing of the kind): Brandbadge (template site), Cornerstone Builders (local builder), Chesterwein,
+    CrytocoinMiner, Georgia Truck Depot, Elysium Private Equity Firm (caution noted in 'compliance'), Interventional Pain Management (11 clinics).
+ 8. Worth a second look with a search each (one page-stated round would qualify them): Infinitum (200+ employees, data-centre customers; funding not on the pages read), Contextual AI,
+    Honest Networks (a USD 100M financing named only in a link address), Emergency Care Partners (1.4M patients a year), Concert Group, Clean Focus / Greenskies (400 MW, 735 projects), GOFO, YinLong Group,
+    qccr.com, Fair Square Financial, Great Point Media, Eluminex Biosciences.
+ 9. Names: the FacilityOS record keeps input_name 'iLobby' (rebranded 2024); Formstack was rebranded Intellistack on 25 June 2025 (alias given); Bourque Logistics is part of RAILTRAC Technologies
+    after merging with AllTranstek (aliases given; all NEW in check.py).
+10. News pages read (signals_checked yes): Bourque Logistics, Climavision, Yotpo (blog shows no dates), AppDirect, Treaty Oak, Granite Bio, Buyers Edge, Formstack (Wikipedia history), Infinitum,
+    Contextual AI, Genrobot.ai, Genuine Biotech, Stormfisher. Not read (no such page opened): ElasticRun, Endeavor Energy (news 404), GSSG Solar, Experimental Group, Tarana, Hartbeat, FacilityOS,
+    Insurance Supermarket (news 404).
+11. F1 ties: none found on any page read. No customer_overlap is claimed except logos on the companies' own sites (DHL Express at FacilityOS, Google as a Treaty Oak power buyer).
+Scratch: v2/batches/b03/scratch_h552/gen.py (the script that wrote the three files; it refuses to overwrite them).
