@@ -1,0 +1,62 @@
+NOTES h624_queue (queue mode), 14 December 2026. Input in_h624.jsonl: 80 names, all accounted for (12 MAIN, 53 WATCH, 15 DUPS).
+Each record carries "input_name" = the name as it stood in the input, where the record is written under the company's proper name.
+
+RESEARCHED
+MAIN (12)
+Route A: Faye (equity funding USD 100M, a total stated by investor Portage after the USD 50M Series C of 5 Aug 2026: exactly at the
+threshold); GoodLife Foods (revenue EUR 267m on Egeria's portfolio page, year not stated); SICORE Real Assets (AUM EUR 8.71bn on its
+own site, undated); Celtic Bank (interest plus non-interest income USD 439M for NINE MONTHS to 30 Sep 2026, call-report data on
+bankregreports.com: a part-year figure, to be decided in review); Apollo 24/7 / Apollo HealthCo (Advent equity INR 2,475 crore, April
+2024; majority-owned by listed Apollo Hospitals and trading under the Apollo name: possible same-brand subsidiary, user decision).
+Route B: Madiautos (revenue COP 319.7bn 2024, about USD 77M at COP 1 = USD 0.00024, with a positive net result; both from the lead's
+Supersociedades list file, not re-opened; no page about the company; at a slightly lower rate it falls below USD 75M).
+Route C: Domingo Alonso Group (input: Domingo Alonso Gran Canaria; 1,600+ staff, 48 countries; its site shows two revenue figures,
+"+1300m" and "exceeding EUR 600 million", with no year, so neither is counted); Draxton (3,500+ staff, 14 plants in 6 countries;
+the main business of listed GIS: separate-prospect question for review); ComPsych (20K+ customers, 100M+ lives, 150+ countries, own
+figures); CCS Global Tech (1,100+ staff, five countries, own figures; low fit); MyFatoorah (80K+ merchants, eight countries, own
+figures); The Indigo Road Hospitality Group (2,000+ staff; HOTELS list rank 187; low fit).
+WATCH with a page read (44): DataScope Systems, Gnist Barnehager (Altor page only), Royal Tiger Baby, Boomerang AI, CopilotIQ, MunchOn,
+Kunzapp, Peggy, Handgards, Donora, The Carioca Co., Cosmos-Maya, Zhuguangyu Hotpot, Salata, Compass Precision, Podspace, Seventure
+Partners, Grupo Inprex, Castle & Cooke Mortgage, CEC, Liander, The Express Tribune (parent Lakson Group is on the master: kept and
+marked), the two Qingdao companies (ranking page only), Wateen Telecom, Ballet, Pehart Group, FeminAI, Cygnus Biosciences (input:
+Saina Biotech), BoonBox, Kura Biotech, Perx Technologies, CEI, Rabbit Hole Distillery (Pernod Ricard brand), Polarsteps, Grupo
+Intersur, CEOWORLD magazine, Cermati Fintech Group, Libeco, Alltransport i Östergötland, The News International, WL Ross & Co.,
+AgCert International (2005 IFC record only; probably no longer trading, not confirmed).
+
+NO PAGE (9, written to WATCH with the lead's figure marked unverified, fit not rated)
+PC Soft (pcsoft.fr bot check; not on page 1 of 84 of Ardian's portfolio); ENDROLL and Energy Baton (not on page 1 of 11 of the Incubate
+Fund portfolio, no website); Corenetic (site returned its title only); Dorel (Sagard page showed "Loading..."; not identified);
+Zmart (a name on a Wikipedia list); Salsarita's (site 403); BrightOrder (empty page; Crunchbase row); Bon Secours (site 403;
+may be a not-for-profit hospital group); DISTRIBUIDORA DE CARNES ET LOS MONOS (site did not resolve; lead figures kept, loss in 2024).
+
+LEFT OUT (DUPS, 15)
+On the master or delivered: M-kopa Kenya Limited and M-KOPA Kenya Mobility Limited (M-KOPA), Quilmes (delivered b03), british
+united provident association limited(the) (Bupa, delivered b01).
+Listed: Baili (Sichuan Baili Tianheng, 688506), WisdomTree Investments (NYSE: WT).
+Not a separate company: BofA Securities, Air Liquide Gas AB, Brecknell Willis (Wabtec), Handstands (Energizer, an F1 partner).
+Closed or merged away: AGBANK (licence revoked 2020), Associated Content (Yahoo, shut 2014), Datum360 (site redirects to Autodesk).
+Russian: Rusneftegaz. Not a commercial prospect: BP Pension Fund.
+Decided from the name or the lead only, no page opened: Bupa legal name, Rusneftegaz, BP Pension Fund, Air Liquide Gas AB, Brecknell
+Willis, the two M-KOPA entities. Check if in doubt.
+
+ACCESS
+Refused (not requested again): bonsecours.ie 403; salsaritas.com 403; wisdomtree.com 403; apollohospitals.com 403; pcsoft.fr CrowdSec
+security check. No held source among the leads. No curl, no search-engine pages, no crunchbase.com.
+Did not resolve in this session's network (reported, nothing changed): www.agbank.az, www.ceispa.com, www.losmonos.com.co.
+503: gnistbarnehager.no (twice). 404: several About / press addresses I guessed (BGF Datascope page, sicore.de/presse, celticbank.com/about,
+apollo247.com/aboutUs, seventure.fr about, tribune.com.pk and thenews.com.pk about, alliander financial news, some Wikipedia titles).
+WebFetch safety check rate-limited once for salata.com, theindigoroad.com and glfoods.com; one later attempt worked for the last two;
+salata.com newsroom was not retried.
+royalxiaohu.com (the address on Shunwei's page for Royal Tiger Baby) now shows unrelated content under another company name: nothing used.
+
+SEARCHES: 6 of 6 used (Faye, Celtic Bank, Polarsteps, Apollo 24/7, Carioca Co., Gnist Barnehager). Figures seen only in a search
+summary are marked as such and not counted (Gnist revenue and its 2021 sale to Norlandia Care; Polarsteps users and revenue; Faye's
+earlier rounds and valuation; Apollo HealthCo's own enterprise value).
+
+OPEN POINTS FOR REVIEW
+1. Celtic Bank qualifies on a nine-month gross income figure from a third-party call-report page.
+2. Apollo 24/7: same-brand subsidiary of a listed parent (not wholly owned).
+3. Draxton: most of listed GIS.
+4. Madiautos: Route B rests on the lead file and an exchange rate outside the fixed list.
+5. Liander is large (3 million connections) but a regulated grid monopoly; left on WATCH with no figure read.
+6. COP is not in the fixed rate list; 0.00024 was used.
