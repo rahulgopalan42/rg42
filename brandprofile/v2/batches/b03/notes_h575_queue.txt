@@ -1,0 +1,66 @@
+NOTES h575_queue (14 Dec 2026). Input: 80 Crunchbase cross-check leads (equity_funding rows, USD 181M to 189M). All 80 handled: MAIN 22, WATCH 53, DUPS 5.
+check.py (with and without website, plus aliases): all NEW except Groupe One point (alias 'Onepoint' = ALREADY DELIVERED in b03) and DealHub AI (POSSIBLE DealHub on the master: same company).
+POSSIBLE answers that are other companies: Cohere Health ~ Cohere (Aston Martin), MISSION Therapeutics ~ MISSION (Alpine), Cape ~ Capella Space, 'OCP' ~ OCP Group.
+'蜻蜓FM' answered ALREADY DELIVERED '(as FM)': a key artefact of a name with no Latin letters, not a real match; QingTing FM itself is NEW and is on WATCH.
+
+RESEARCHED
+MAIN 22. Route A (17): SeekOut, Pheon Therapeutics, Numab, Typeform, Utility Global, SonoThera, Orthopedic Care Partners, Vouch, Sudo Biosciences, Reprieve Cardiovascular,
+PostHog (valuation), MISSION Therapeutics, Airbyte, Antithesis, Cohere Health, Akur8, Modern Treasury (valuation and funding, both of 2021).
+Route C (5): Waterdrop, SanteVet, YH Global, Kyruus, AvantStay.
+WATCH 53. With a page read (32): United Capital, Seegrid, CallMiner, GrowUp Farms, Callio Therapeutics, Protix, Khatabook, MAD Energy, WeLink, Vero Biotech, Borro Private Finance,
+Quippo Infrastructure, Vizgen, Exuma Biotech, AsymBio, Modern Meadow, Semios, TBC Uzbekistan, Innovance, Sagist Group, Neocis, QingTing FM, CareBridge, BEGiN, NantBio, Cinesite,
+Privateer Holdings, Afresh, Renibus Therapeutics, TMRW Life Sciences, Cape, ILiAD Biotechnologies.
+
+no page (21, written to WATCH with the lead's figure marked unverified):
+Changingedu (host not resolved), Q-Edge Corporation (no website in the lead), MydreamPlus (404), XCENA (403), Incoco Charney Tavros JV (no website in the lead), Culture Trip (503),
+EPARK (503), TeamFresh (host not resolved), Stratus Therapeutics (host not resolved), Uoko.com (host not resolved), Huangbaoche (title only), Lagou (bot verification page),
+GCL Optoelectronics (403), Element Science (empty page), Fight (one word), Ignis Therapeutics (502), Kaikeba.com (503), ICONIQ Motors (host not resolved), Banma Kuaipao (503),
+SolarReserve (the address now carries an unrelated blog), Crossbow Therapeutics (404 and a name-only page).
+
+LEFT OUT (DUPS 5)
+Already delivered: Groupe One point (= Onepoint, b03). On the master: DealHub AI (= DealHub). Not a separate company: Endpoint Closing (integrated into First American Title; 'no longer
+operating as a standalone company'), TotalEnergies Egypt (national marketing entity under the parent's brand). Closed: MycoWorks (insolvent Oct 2025, liquidated; Wikipedia).
+
+FUNDING (rule 3)
+Rounds added by me (sumrounds must NOT add these again): Numab CHF 202M (Series B CHF 22M Mar 2020, taken to include the CHF 15M tranche of Dec 2019 + Series C CHF 180M: 100M May 2021
+extended to 180M by Jan 2025; company news page); Reprieve Cardiovascular USD 103M (Series A 42M Feb 2024 + 61M financing Aug 2025, type of the second not stated; just above the line).
+Totals stated by a page: SeekOut 'over $189 million' (own site, no dates); Typeform about USD 187M to March 2022 (Wikipedia); Vouch '$225M+' (own site; not labelled equity, no dates);
+Airbyte '$181M' (own site, no dates); Cohere Health USD 200M to May 2025 (company release); Akur8 USD 180M to Sept 2024 (company release, read in an AAP copy of the GlobeNewswire text);
+Modern Treasury USD 133M to Oct 2021 (company release); MISSION Therapeutics GBP 117M 'Capital Investment' (home page; not split into equity and other).
+Single rounds at or above the line: Pheon USD 120M Series B (May 2024), Utility Global USD 100M Series D first close (Feb 2026), SonoThera USD 125M Series B (June 2026),
+Sudo USD 147M Series B (Feb 2024), Antithesis USD 105M Series A (Dec 2025; PR Newswire), Orthopedic Care Partners USD 185M Brookfield 'strategic investment' (Dec 2024; type not stated).
+Valuation: PostHog USD 1.4bn (Series E, Sept 2025, company blog); Modern Treasury above USD 2bn (Oct 2021: older than three financial years).
+Not counted as equity: Vero Biotech's USD 65M credit facility and its USD 30M of 2023 (type not stated); OCP's USD 358M debt refinancing; Numab's USD 1.25bn sale of a subsidiary to
+Johnson & Johnson (entered as transaction_value); Kyruus's USD 72M of 2020 (entered, below the line, one part may be debt).
+
+SEARCH SNIPPETS (figures seen only in a search summary: kind 'estimated', source 'search snippet of <url>', company stays on WATCH)
+Callio Therapeutics USD 187M Series A, March 2025 (geekwire.com then answered 403); Khatabook USD 100M Series C, August 2021 (no page opened).
+Not entered at all: Modern Treasury's USD 50M Series C extension of 2022 (would make USD 183M); Antithesis's earlier seed rounds.
+WebSearch: 6 of 6 used (Antithesis, Callio, Cohere Health, Akur8, Modern Treasury, Khatabook).
+
+SITES REFUSED (final; not requested again): www.mycoworks.com (403), www.xcena.com (403), www.gcl-perovskite.com (403), www.lagou.com (bot verification page), www.geekwire.com (403 on the
+single later attempt after its safety check was rate-limited).
+WebFetch safety check rate-limited once, then read on the single later attempt: www.coherehealth.com, www.aap.com.au, www.moderntreasury.com, www.kyruushealth.com. No site was read with curl.
+Hosts that did not resolve in this session (reported, no settings change asked): www.changingedu.com, www.teamfresh.co.kr, www.stratustx.com, uoko.com, iconiqmotors.com.
+503 / 502 on first request (not retried): theculturetrip.com, epark.jp, www.kaikeba.com, www.bmkp.cn, www.ignistherapeutics.com.
+404: guessed news or about pages (CallMiner, Crossbow, Akur8, Protix, MISSION, Modern Treasury /company, Vouch /news, SanteVet /presse, TMRW /press, ILiAD /news, SeekOut blog, BEGiN /about,
+Antithesis /company, MydreamPlus home page) and the Wikipedia title for Khatabook. Wikipedia was read for Typeform, MycoWorks and Onepoint (fr).
+
+POINTS FOR THE BUILD / REVIEW
+- Waterdrop is the best prospect in the file: Vienna drinks brand, 50+ own stores, 400+ staff, Official Hydration Partner of the ATP Tour and an Australian Open partner, Djokovic an
+  investor. Route C (no money figure on a page); its sponsorships may meet Route A. One of its brand athletes is Andrey Rublev (Russian player; noted in compliance, no company link).
+- Kyruus: RevSpring announced in Sept 2025 that it would acquire it and the site says 'Kyruus Health joins RevSpring': may no longer be a separate company. Same for TMRW Life Sciences
+  ('now part of Reprotech', WATCH).
+- TBC Uzbekistan (WATCH): brand of the TBC banking group; parent and its listing not read on a page; the same-brand subsidiary question open with the user applies.
+- AsymBio (WATCH): 'a strategic business of Asymchem Group' (002821.SZ / 6821.HK), own brand and site.
+- Innovance and Privateer Holdings, Borro, Quippo (WATCH): the site at the lead's address may not be the company the Crunchbase row describes (see each exception_note).
+- Incoco Charney Tavros JV reads like a property joint venture (single-project vehicle) and SolarReserve's domain is now an unrelated blog: both probably belong in DUPS; nothing was read.
+- Khatabook: 50 million registered merchants on its own page but only one indicator read, and DST is among its investors (DST Global is on the user's hold list as a firm).
+- Orthopedic Care Partners and Vouch: the page does not say the figure is equity. MISSION: 'Capital Investment'. Reprieve: sum only just above USD 100M.
+- Typeform, Modern Treasury, SeekOut, Airbyte: funding is old or undated; Modern Treasury's two figures are from October 2021.
+- Thin Route C rows: AvantStay and SanteVet (company's own claims on one page), YH Global (Nike hub and network; owner and listing status not stated).
+- Airbyte disclosed a cybersecurity incident in November 2026 (in `distress`).
+- Headquarters left empty where no page stated it: Pheon, Sudo, PostHog, Airbyte, Semios, Cinesite, Afresh, TMRW, ILiAD.
+- signals_checked 'yes' for 18 of 22 MAIN (not SeekOut, Vouch, SanteVet, AvantStay: no dated news page opened). Akur8's two signals are undated on the page (marked inferred).
+- Sector was 'Diversified & Other' on every input line; I set it from the page where one was read.
+Scratch: scratch_h575/ (w.py, rest.py, main.py, names.txt). No web pages saved. rest.py and main.py append: do not run them again.
