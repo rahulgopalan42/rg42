@@ -1,0 +1,81 @@
+NOTES h553_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h553.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 23, WATCH 49, DUPS 8 (23 + 49 + 8 = 80; every input name appears once; every line parses as JSON). The output files were empty at the start.
+check.py was run on every name with and without its website (all NEW), and again on trading, former and parent names (results below).
+
+RESEARCHED: MAIN (23)
+ Route A, funding or valuation stated on a page (18): Podium, ezCater, Longbridge (lead name 'Longbridge Group Singapore'), Oricell Therapeutics, Majestic Labs,
+   MD7, Adept AI, MetaApp, Miracle Miles (lead name 'Miracle Miles tech'), Starburst, Soli Organic, Nudge, Neurona Therapeutics, OTR Therapeutics,
+   Green Flexibility, TORL BioTherapeutics, Verdiva Bio, RadixArk.
+ Route C, two or more sourced indicators (5): Hero Esports (lead name 'VSPN'), Leader Energy, Valsoft, Setanta Sports (lead name 'Setanta Georgia'),
+   PowerFlex (lead name 'PowerFlex Systems').
+
+RESEARCHED: WATCH, a page opened but no route shown (28)
+ Kanin Energy, Keystone (Keystone Strategy), LearnVector, Legalist, Liga de Futbol Americano Profesional, Lisuan Technology, LOGIX Fiber Networks, Lumicore, Maltego,
+ ModnPods, Inspiration Mobility, MODO Eyewear, Nadel and Gussman, NeuShen Therapeutics, Lambda256 (lead name 'Nodit'), Nordic Bioscience, ONE Amazon, Orbitworks,
+ Pandion Energy, Penelope Health, Phase III Development, PowerFin Partners, PROENERGY, Progressive Dental, Pulse Medical Technology, Qosmosys, Ark Energy, Rainmed.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (21; field "no_page")
+ Jiuwanli Future Technology, Lightning Gas, PoShell Robotics, PV Technologies India (no website in the lead), Joyn Bio (redirects to a Ginkgo Bioworks post that is 404),
+ Kemia (503 twice), Xiaopangxiong (503 twice), Luminary Media (host does not resolve), Maihaoche.com (title only), Kylinsoft (empty page), ManuCo (503 twice),
+ MAR mining (403), MAYKOR (host does not resolve), Musaddilal Projects (company name only), Neso Brands (503 twice), Nova Science Publishers (empty page twice),
+ Orfinex (522 twice), PayVMS (526), American Petroleum Partners (503 twice), Price Legacy (domain parked for sale), Proxicoin (did not resolve, twice).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+
+LEFT OUT: DUPS (8)
+ Listed (2): Lili & Beauty (Shanghai 605136, on its own site), Karvy Fintech (= KFin Technologies per check.py LISTED? and the shared website; NOT read on a page: site 403).
+ Not a separate company (2): ITA Software ('by Google'), Oxygen Media (TV channel brand; footer links to Versant).
+ Merged away (1): dbt Labs (one company with Fivetran since 1 June 2026).
+ Not a commercial prospect (3): Neptune Regional Transmission System (one transmission line), Carroll County Energy (one power plant; subsidiary of Advanced Power, IN MASTER),
+   Railways Pension Scheme (pension scheme, GBP 36bn, managed by Railpen).
+NOT RESEARCHED: none.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding (rule 3 of brief_b04.md). A total stated by a page, nothing added: ezCater (USD 425M 'total funding to date', company release 15 Dec 2021), Longbridge ('over USD 150 million',
+    company page, undated), Adept AI ('over $415 million', TechCrunch 28 June 2024, kind estimated). Rounds I ADDED myself, each listed in value_orig with date, amount and type,
+    no stated total on top: Oricell 280 (125 + 45 + 110), Neurona 287 (23.5 + 41.5 + 120 + 102; CIRM grants left out), TORL 412 (158 + 158 + 96).
+    One page-stated round, nothing added: Podium (201 Series D), Starburst (250 Series D), Verdiva (410 Series A), Soli Organic (nearly 125 Series D, from the investor's release),
+    Green Flexibility (up to EUR 400M = 440, press, kind estimated), and seven that sit EXACTLY at USD 100M: Majestic Labs, MD7, MetaApp, Miracle Miles, Nudge, OTR Therapeutics, RadixArk.
+ 2. Old figures (older than three financial years; eligible, lower confidence): ezCater (Dec 2021), Starburst (Feb 2022), MetaApp (Mar 2021), Miracle Miles (2022), Soli Organic (Oct 2022).
+    Undated on the page: Podium's Series D and ARR headlines, Longbridge's total, Nudge's Series A.
+ 3. Records a reviewer should look at before they are listed:
+    - Adept AI: meets the funding threshold on a press total, but in June 2024 its founders went to Amazon, which licensed the technology. Own site refused (403). Possibly a shell.
+    - Soli Organic: its own site did not resolve in three attempts; the record rests on the investor's 2022 release alone.
+    - Hero Esports: the lead is 'VSPN' (vspn.com does not resolve). heroesports.com links to a LinkedIn page named VSPN; no page says in words that it is the renamed VSPN.
+    - Setanta Sports: its page lists Formula 1 among the sports it broadcasts. If those rights are current it is a media rights licensee of F1: the user decides how to treat that.
+    - Majestic Labs and MD7: the USD 100M is read from a HEADLINE on the company's own page; the article body was not opened. MD7's is called a 'strategic equity partnership'.
+    - Green Flexibility: 'up to' EUR 400M is a commitment ceiling. Partners Group (the investor) is itself listed; its stake was not read.
+    - Longbridge: 'strategic investment' is the page's wording, not 'equity'.
+    - MetaApp: DST is named as an investor (the user has a pending decision on DST Global); an investor, not the owner.
+    - Leader Energy, PowerFlex, Valsoft: owner not stated on any page read. If PowerFlex or Leader Energy is a wholly owned unit of a listed group, mark the parent.
+ 4. WATCH records where one more fact would probably settle a route: PROENERGY (majority-owned by Energy Capital Partners; revenue or headcount missing), Nordic Bioscience (its 2025
+    annual report is public; figures not read), Ark Energy (~7 GW pipeline; parent not stated), Maltego (6,000 customer organisations; headcount missing), Keystone (9 offices in 5 countries).
+ 5. WATCH records that are probably not prospects at all: Pandion Energy (sold all its remaining licences to Vår Energi, completed 30 Sept 2026), Rainmed (its site has an investor relations
+    section with filings: probably listed; the IR page answered 403), Pulse Medical Technology (joint-stock company, listing status not read), Joyn Bio (redirect suggests it was folded into
+    Ginkgo Bioworks in 2022), Price Legacy (domain for sale), Phase III Development (the lead's site is a small Calgary software contractor, perhaps not the company the row means),
+    Liga de Futbol Americano Profesional (a league that sells sponsorship), Legalist (AUM USD 2.0bn; the database figure is probably fund capital).
+ 6. Compliance and origin, for the user's decision, nothing decided here: MAYKOR (country not confirmed; check that it is not Russian), Lisuan Technology and Kylinsoft (Chinese chip and
+    operating-system makers: US export-control lists not read), Orfinex (possibly a trading broker; regulator not read), ONE Amazon (plans a tokenised product 'not yet offered').
+ 7. Subsidiary kept and marked: Lambda256 (products Nodit, CLAIR, SCOPE) calls itself a subsidiary of Dunamu, which is IN MASTER.
+
+check.py ON OTHER NAMES
+ NEW: Hero Esports, VSPO, Lambda256, Railpen, Longbridge, Long Bridge Securities, Dream Pairs, Miracle Miles, Starburst Data, Majestic Labs, Setanta Sports, Kylin Software, PROENERGY,
+   Leader Energy Holding, LOGIX Fiber Networks, Shenandoah Growers, Rainmed, Keystone Strategy, PowerFlex, EDF Renewables, Energy Capital Partners, Versant, and the short forms of the other names.
+ NEW with the older-sheet note: Fivetran, Ginkgo Bioworks, Lenskart, Korea Zinc, KylinSoft, Valsoft Corporation.
+ IN MASTER: Dunamu, Advanced Power. LISTED?: KFin Technologies, Shanghai Lily & Beauty Cosmetics.
+ POSSIBLE, both different companies: 'Keystone' against Keystone Agency Partners (batch 2); 'MODO' against Modo Casino (Alpine partner).
+
+ACCESS
+ Refused and left (no second tool, no second address): kfintech.com (403), adept.ai (403), marmining.com (403), rainmed.com (its investor page 403 after the home page had opened;
+   no further request), energy-storage.news (403).
+ Server errors, tried twice and left: kemia.com, nmm80.com, manuco-nc.com, nesobrands.org, app-lp.com (503); orfinex.com (522); payvms.com (526, once).
+ Did not resolve from this session (reported only; no setting was changed or asked for): vspn.com, luminarypodcasts.com, maykor.com, soliorganic.com, proxicoin.com.
+ Empty or title-only pages: kylinos.cn, novapublishers.com, maihaoche.com, musaddilal.in. 404 on guessed addresses of sites that otherwise opened: several (about, news and press paths).
+ Wikipedia: two article addresses tried (VSPN, KFin Technologies), both 404; not used otherwise.
+ WebSearch: 6 of 6 used (ezCater, dbt Labs, Starburst, Soli Organic, Green Flexibility, Adept AI). No figure was taken from a search summary: each was read on the page afterwards
+   (ezcater.com release, getdbt.com blog, starburst.io blog, lacaisse.com release, bayern-innovativ.de, techcrunch.com). tech.eu appeared in results and was not opened.
+ No search engine results page was fetched. No curl was used. Scratch scripts: v2/batches/b03/scratch_h553/ (no web pages saved).
+
+NOT DONE
+ News pages not read (signals_checked 'no') for: Hero Esports, ezCater, Leader Energy, Longbridge, Adept AI, Miracle Miles, Starburst, Soli Organic (8 of 23 MAIN).
+ No marketing head was identified for any company. Headcount is missing for most. Owners are unconfirmed where the record says 'requires verification'.
