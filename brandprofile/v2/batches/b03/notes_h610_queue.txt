@@ -1,0 +1,55 @@
+NOTES h610_queue (queue mode), 14 December 2026. Input in_h610.jsonl: 80 names, all accounted for.
+
+RESEARCHED
+MAIN (7): Construcciones Rubau (Route A: revenue EUR 227M 2025, Ara 26 June 2026); Tybourne Capital Management (Route A on AUM
+USD 8.6bn, but the figure is from 2021 and from Wikipedia: low confidence); ETERNIT COLOMBIANA and GRUPO DECOR (Route B: about
+USD 81M revenue 2024 with a positive net result, both figures from the lead's Supersociedades list file, which was not re-opened);
+Schlotzsky's (Route C: 290+ restaurants, Technomic rank 144; parent GoTo Foods is on the master: kept and marked);
+CMO SteriPack, now trading as Ensera (Route C: 650+ staff, sites in five countries; Inflexion); Spassu (Route C: 2,000+ staff,
+Petrobras and CAIXA as clients; low fit).
+WATCH with a page read (32): Forenom, Forestia AS, Regiobank Solothurn AG, Gelest, Qstar, Jules Destrooper, Grondona, Ontime Networks AS,
+ADMIC SAL, WATCHNIAN GROUP, Uganda Telecom (now UTel), Ultra Mobile, PDQ Manufacturing, Somoy TV, Sohrab Cycles, Portto, Manafa, Chope,
+Operto, Count, AtmosZero, Arlyn AI, DoctorMate, Navix Solutions, Jooycar, Delo Instruments Srl, alsol, Amba, Visionary RCM Infotech,
+AMAIT, Tiendas Chapur, Edikted.
+
+NO PAGE (20, written to WATCH with the lead's figure marked unverified, fit not rated)
+Delices des 7 Vallees; Wavedash; Tiendas Atlas; Pizza Factory; Pizza Guys; Regardbtp; Spread Tecnologia; SSG (Super Star Group);
+Construcciones Mariano Lopez Navarro; Ningxia Zhongyi Development Group; Novasol Invest La Isla; Binaris; KCB Bank Uganda Limited;
+SUMIDENSO DO BRASIL; Scottford Enterprises; CMS Window Systems; CHVAC Services Investment; Gronlund Palvelut Oy; Amarte; Match.
+The reason for each is in its `outstanding` field. Amarte and Match are Crunchbase rows with no website and could not be identified.
+
+LEFT OUT (DUPS, 21)
+On the master: Cronimet Fagersta AB (CRONIMET Holding Group), TUSAŞ (Turkish Aerospace Industries), Q8 (Kuwait Petroleum
+International), SURA México (SURA Asset Management, read from the name only).
+Listed: Türk Hava Yolları, Magna International, Virgin Australia.
+Not a separate company: Chrysler, Allianz SE Reinsurance, Allianz France, Peace Tea, CP Electronics, KBC Autolease, STIHL Ferramentas
+Motorizadas, Administradora Alpha, Alliance Wealth Partners, Ningxia Zhongxin Wafer, UAP Old Mutual Holdings.
+Merged away: AlliedSignal, Armorblox, Atomic Alchemy.
+Decided from the name and domain only because the site refused or failed: Allianz France, STIHL Ferramentas, SURA México. Check if in doubt.
+Chrysler: the lead is a borrower called 'Chrysler' in a direct-lending fund's SEC filing; it may not be the car brand. Not resolved.
+
+SITES THAT REFUSED (final for those sites; not read by any other route)
+403: opwvws.com, pizzafactory.com, pizzaguys.com, alliancewealthpartners.stewardpartners.com, allianz.fr, ultramobile.com,
+oldmutual.co.ke, ug.kcbgroup.com, somoynews.tv, jooycar.com, qsrmagazine.com.  429: unquote.com.
+503 / 502 (tried, twice where noted, then left): regardbtp.com (twice), mln.es (twice), aforesura.com.mx, amait.com.mx, tiendasatlas.com,
+wavedash.co.jp, binaris.com, largestcompanies.com company page, virginaustralia.com, watchnian.com (502).
+Did not resolve (reported, nothing changed): sohrab.com.pk, utel.co.ug, sumidenso.com.br, chapur.com, delicesdes7vallees.com, wavedash.jp.
+Too large or unreadable for the page reader: julesdestrooper.com, two SEC filings, the Inflexion portfolio PDF (images), spread.com.br and
+ssgbd.com (empty), sagard.com portfolio ('Loading...').
+Hijacked domains: portto.com (gambling promotion) and cmswindows.com (redirects to a gambling domain): nothing on them was used or followed.
+One page (forestia.no) carried a line of text that repeated my question as if it were a notice: treated as page content.
+
+WEB SEARCHES: 6 of 6 used (Schlotzsky's sales; portto funding; Rubau revenue; Forenom revenue; SteriPack / Ensera; Ningxia Zhongxin Wafer).
+Figures seen only in a search summary are marked `kind: estimated`, `source: 'search snippet of <url>'`: Schlotzsky's USD 341M system
+sales (QSR), SteriPack USD 162.9M (ZoomInfo). Neither is used to qualify.
+
+FOR THE MAIN SESSION
+- Regiobank Solothurn's shares trade over the counter (OTC-X of BEKB): the open question about OTC companies applies. It is on WATCH anyway.
+- Ultra Mobile (T-Mobile, an F1 partner) and Somoy TV (City Group, delivered b02) are kept on WATCH and marked, as undecided subsidiary cases.
+- check.py answers IN MASTER for 'Visionary RCM Infotech (India)' as Hamdard Laboratories (India): a false match on '(India)'.
+- New leads not in the input, not researched: Bravedo (Finnish group, EUR 700M+ combined turnover and 9,500+ FTE per bravedo.fi; new owner
+  of Forenom per a search summary); Hangzhou Semiconductor Wafer / 杭州中欣晶圆 (parent of the Ningxia company; revenue RMB 1.26bn 2024 and
+  loss-making per a search summary; preparing a Beijing Stock Exchange listing); Elementia Materiales (Mexico; parent of Eternit Colombiana).
+  check.py: all three NEW.
+- Not done: no news page could be read for Tybourne, Spassu, Eternit Colombiana or Grupo Decor (signals_checked "no"); owners of Rubau,
+  Spassu and Grupo Decor not found on a page; no sponsorship search was run for any company (search limit).
