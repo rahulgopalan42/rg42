@@ -1,0 +1,57 @@
+NOTES h549_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h549.jsonl: 80 lines, all worked through.
+All 80 leads are Crunchbase cross-check rows (equity funding USD 103M to 500M); no crunchbase.com page was fetched.
+MAIN 20, WATCH 55, DUPS 5 (20 + 55 + 5 = 80; every input name appears once; every line parses as JSON).
+WebSearch: 6 of 6 used (humans&, Aira, Questel, OneTeam Partners, Texas LNG, Kr Space). Every figure recorded was then read on an opened page; nothing rests on a search summary.
+
+RESEARCHED: MAIN (20)
+ Route A (12): HoneyBook, Gravie, Upscale AI, Decagon, humans&, Aira, Goat Group, Rothy's, One Team Partners, DISA Uranium, Acceldata, Kr Space.
+ Route C (8): ZongTeng Group, Questel, Hex Trust, MakeO, Simbe Robotics, Guangdong Xinjuneng (AccoPower), Xinjie Energy, Marketplacer.
+
+RESEARCHED: WATCH, a page opened but no route shown (31)
+ Kainova Therapeutics (formerly Domain Therapeutics), Su Yingshi (INSNEX), Annoroad, Oceanwide Expeditions, KeyMe Locksmiths (error page only), Feedback Infra, Slichem, Riverside Investment & Development,
+ Stellaromics, Micronano Core, Castle Trust, Navvis & Company, R3 Vascular, Syzygy Plasmonics, Imagine Pediatrics, Strutt, FLN, Apella Technology, N-Power Medicine, Illuminarium Experiences,
+ Argo Biopharma, Bicycle Health, Denholtz Properties, Fujian Deer Technology, Novaliq, Operator Group Delft (OGD), YOPA, CurtCo Media Group, Fosun Kite Biotechnology (now Fosun Kairos), Tryton Medical, Perfumeo.
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (24; field "no_page": "yes"; fit not rated)
+ Prilenia (empty page twice), Yitiao (503 twice), Pixel Vault (domain for sale: may have closed), Anji Pharmaceuticals (526), LuxN (domain now an unrelated PR firm), MECO IV (503 twice),
+ Nevakar (503), Solidia Technologies (403: refused), Zecui Biotechnology (no website or country in the lead), Laronde (possible successor sailbiomedicines.com 503 twice),
+ MediPole Partenaires (domain now an unrelated editorial site), Travelzen.com (503), VentiRx Pharmaceuticals (503), Landa Digital Printing (title-only page), Kuntian New Energy (503 twice),
+ Nusantara Aplikasi Apartindo (does not resolve), Sorbent Therapeutics (domain now an Australian tissue brand), Africa Logistic Properties (500 twice), 9REN group (503), BPGbio (empty page),
+ Yantai Lannacheng Biotechnology (502), Shanghai High-Flying Electronics Technology (503), Moxin Technology (title-only page), Vascular Dynamics (526).
+
+LEFT OUT: DUPS (5)
+ On the master (2): CORE POWER (UK) Ltd (master: CORE POWER); Wuyuan Technology (its site is tensorworld.com; TensorWorld is on the master, Capacity To Confirm).
+ Listed (2): United Internet Ventures (the lead's row is United Internet AG itself; its site has share, dividend and AGM pages; the exchange was not named on the page read);
+   Monstar Lab (its investor page links the stock quote 5255:JP).
+ Single-project vehicle (1): Texas LNG (owned by Glenfarne; not yet at final investment decision). Its owner Glenfarne Group answers NEW in check.py and was NOT researched: a lead.
+NOT RESEARCHED: none.
+
+SITES THAT REFUSED (not requested again, by any tool)
+ solidiatech.com (403), questel.com (402 payment required), siliconcanals.com (403), businesswire.com (403).
+ Answered 503 / 500 / 502 / 526 or an empty page (tried at most twice with WebFetch, never with curl): yitiao.tv, mecoiv.com, nevakar.com, sailbiomedicines.com, travelzen.com, ventirx.com, ktxny.com.cn,
+ krspace.cn, 9ren.it, hi-flying.com, bbtg.nl, africawarehouses.com, dc-lnc.com, anjipharma.com, vasculardynamics.com, prilenia.com, bpgbio.com, goatgroup.com, glenfarnegroup.com.
+ Did not resolve: fosunkitebio.com, nusaapartindo.com, ir.monstar-lab.com. Redirects not followed: pixelvault.com (to a domain-sale page), landa.global (to an unrelated property site).
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Funding totals a page states: Gravie ('total funding to $463 million', company news page, 30 Jul 2026; equity/debt split not given); Upscale AI ('Reaching Half-Billion Dollars in Total Funding',
+    company site; entered as 500). Single rounds above the line: Decagon (Series D USD 250M, company blog, 27 Jan 2026), humans& (seed USD 480M, TechCrunch citing the NYT), HoneyBook (Series E USD 250M,
+    Nov 2021; it qualifies on ARR of USD 140M stated to TechCrunch in Mar 2025), Aira (EUR 150M equity, Aug 2025 = USD 165M at 1.10).
+ 2. Totals I added myself from rounds a page lists (each round is in value_orig): Acceldata 8.5 + 35 + 50 + 10 = USD 103.5M from the company's newsroom; if the USD 10M 'Series C addition' sits inside
+    the 50M it is 93.5M (Route B range): the nearest to the line in this file, please check. Rothy's 35 + 5 + 200 = USD 240M (Wikipedia; the USD 275M Alpargatas share purchase is secondary and not added).
+    Goat Group 100 + 195 = USD 295M (Wikipedia; it qualifies on the 2021 valuation of USD 3.7bn). Kr Space: stated total 'just over $137 million' after Jan 2018 plus RMB 1bn in May 2019 = about USD 277M.
+ 3. DISA Uranium: the USD 105M is a private placement described as COMMITMENTS on its news page (4 Aug 2026); closing not read. Earlier DISA Technologies rounds are listed separately with usd_m empty.
+ 4. Old or weak evidence, lowest confidence: Goat Group and Rothy's rest on Wikipedia figures from 2018-2021; One Team Partners on a press estimate of Sept 2022 (valuation about USD 1.9bn, EBITDA about
+    USD 200M; the parties disclosed no terms); Kr Space on a 2019 article that also records lease defaults and a lawsuit, and nothing later could be read (its site 503): whether it still operates is NOT confirmed.
+ 5. Aira's revenue entry is a RUN-RATE (EUR 200M, Aug 2025), kind 'estimated': not a year's result. Its earlier rounds (Series B EUR 145M, extension EUR 63M) were seen only in search summaries and are not recorded.
+ 6. Guangdong Xinjuneng (AccoPower): the 'over RMB 700M' equity round of July 2026 is shared with sister company 芯粤能; usd_m 98 is the joint amount. Route C, not funding.
+    Xinjie Energy: Series A given only as 'several hundred million yuan': no usd_m. Route C is thin for both.
+ 7. Castle Trust: the fin entry is profit before tax (GBP 9.4M, year to 30 Sept 2025), filed as net_income; it is not EBITDA and meets no route.
+ 8. COMPLIANCE, for the user's decision: Perfumeo. Its own website states revenue USD 92.5M, funding USD 105.5M and a USD 450M valuation, but the same page solicits investment (a promised '2.6x' return in
+    ten months, USD 25K minimum, a 'targeted' Nasdaq listing), names no investor or round and shows two contact domains. Nothing independent was found. It is on WATCH with usd_m left EMPTY on purpose so
+    that the self-stated figures do not qualify it. Recommend keeping it off every list.
+ 9. Subsidiaries: Slichem (wholly owned by Chengzhi Co., SZ000990, own brand), Fosun Kite / Fosun Kairos (subsidiary of Fosun Pharma), Navvis (part of Surround Care), OGD (part of BBTG): all on WATCH,
+    parents named; owners of Surround Care and BBTG not read. Rothy's: Alpargatas took 49.9% in Dec 2021 (Wikipedia); current stake and Alpargatas' listing not read on a page.
+10. Name notes: Kainova Therapeutics is the former Domain Therapeutics (check.py POSSIBLE against master 'Domain': a different company). Fosun Kite now presents itself as Fosun Kairos (复星凯瑞).
+    Fujian Deer Technology calls itself Fujian Dell Technology in English (福建德尔科技). Slichem is 石家庄诚志永华显示材料. Su Yingshi is INSNEX (苏映视).
+11. Sector: every lead came as 'Diversified & Other'; MAIN records and page-opened WATCH records carry a proper sector; no-page records keep the lead's sector unless the name makes it plain.
+12. Signals: news pages were read for 17 of the 20 MAIN companies (signals_checked 'yes'); not for Goat Group (site empty) and Kr Space (site 503). Questel has 'no': its own site refused, only the investor page was read.

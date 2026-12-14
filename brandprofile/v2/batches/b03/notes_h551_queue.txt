@@ -1,0 +1,66 @@
+NOTES h551_queue (queue mode), researched 14 December 2026. INPUT v2/batches/b03/in_h551.jsonl: 80 lines, all worked through.
+All 80 leads came from the Crunchbase cross-check (found_by cb_equity_100m_private_active); discovery_source 'Crunchbase cross-check'. No crunchbase.com page was fetched.
+MAIN 17, WATCH 55, DUPS 8 (17 + 55 + 8 = 80; every input name appears once; every line parses as JSON).
+check.py was run on every name with and without its website, and on aliases, former names and English forms (Fyllo, Rejuveron, Jixing, MoneyDesktop, Yimaiche,
+Virtual Kitchen Co, 8 Rivers Capital, TTPai, 猪八戒, 天天拍车, 美中宜和, 华创新材, Drimage, Pavilion Collection, IXOPAY ...): all NEW except the cases under DUPS.
+WebSearch: 6 of 6 used (Chestnut Carbon, MX, Armadin, Flock Freight, Tiantian Paiche, Orca Bio). A figure seen only in a search summary was NOT written as a figure;
+each figure in the files was read on a page that I opened.
+
+RESEARCHED: MAIN (17)
+ Route A (9): RapidSOS, Chestnut Carbon, MX Technologies, Armadin, Orca Bio, Groupe Premium, AdvanCell, Corgi (lead 'Corgi Insurance'), Flock Freight.
+ Route B (1): Sarenza.
+ Route C (7): Sermo, Emergent Cold LatAm (lead 'Emergent Cold'), Codemao, Tiantian Paiche, Tongyu Automotive, 160 Driving Academy, Zhubajie.
+
+RESEARCHED: WATCH, a page opened but no route shown (36)
+ Honey Insurance, Vita Dynamics (Vbot), United Aircraft Group, 8 Rivers, ABCS Insights, Curbio, Gunzilla Games (own site: name only; Wikipedia redirect), Alien Technology,
+ MindRank AI, eGenesis, Watney Robotics, Aily Labs, Centenara Labs, 华创新材 (lead 'Huaxin Materials'), Superstate, TokenEx (now IXOPAY's tokenisation platform),
+ Pillar Biosciences, Pavilion (lead 'Stakeholders VR'), Tidesquare, MapleMark Bank, 章鱼动力 (lead 'Octopus Power'), Enzen Global Solutions, eStyle (site: eStyle Central),
+ SideGuide, Four Thirty Three (lead '4:33 Creative Lab'), Addition Therapeutics, Afero, AlixaRx, Alys Pharmaceuticals, Amcare Healthcare, Amplified Music Rights,
+ Ankon Medical Technologies (title only), Ant Bank (Hong Kong) (name only), Assembled Brands Capital, Augment Risk, Bluewing Midstream.
+
+
+NO PAGE: written to WATCH with the lead's figure marked unverified (19; field "no_page")
+ Alfa Medical Group (host does not resolve), CORXEL Pharmaceuticals (corxelbio.com 403), Cleave Therapeutics (503 twice), Innoterra (did not resolve, three attempts),
+ Komli Media (503 twice; Wikipedia 404), Bivision (request aborted three times), Beequip (429), Dianwoda (host does not resolve; Wikipedia 404),
+ Virya Renewables (no website in the lead; guessed domain does not resolve), YIAUTO (503 twice), 5 Point Medical (parked domain), Advise Insurance (redirects to another site's sign-up page),
+ AiRWA Exchange (no website in the lead), Allied Health Clinics (host does not resolve), Blend360 (403; Wikipedia 404), BlueJack Energy Solutions (503 twice),
+ All Day Kitchens (page shows only the name), CYGNUSEMI (title only: 上海星思半导体股份有限公司), Hybe IM (redirects to drimage.com, title only).
+ For these nothing but the database row is known. Their fit is not rated (zeros, category 3 as in earlier files).
+ Rule 6 (two alternatives) was met only in part: with six searches for 80 companies I tried Wikipedia or one other address where I could guess one; no search was spent on these.
+
+LEFT OUT: DUPS (8)
+ Part of a master, delivered or F1-partner company (3): AuthenticID ('now part of Incode'; Incode Technologies IN MASTER), Aquent Scout (product of Aquent, ALREADY DELIVERED b02),
+   Greenbacker Group ('now part of MN8 Energy'; MN8 Energy is F1 PARTNER in check.py).
+ Not a separate company (3): Semasio ('now part of Samba'), Jvion (jvion.com redirects to Lightbeam Health), blu eCigs (a brand of ITG Brands / Fontem, 'transitioning' in the US).
+ Closed (1): Spot Runner (defunct 2011, Wikipedia).
+ Russian (1): B2B-Center (from the lead's .ru address; no page opened).
+NOT RESEARCHED: none.
+
+REFUSED SITES (final; not requested again by any tool): corxelbio.com (403), blend360.com (403), beequip.com (429), fiercepharma.com (403).
+Other failures (not refusals): 503 from cleavetherapeutics.com, komli.com, yiautos.com, bluejackenergy.com, amcare.group; hosts that do not resolve in this session:
+www.alphagroupegypt.com, www.dianwoda.com, www.emergentcold.com, alliedhealthclinics.co.za, viryarenewables.com, www.innoterra.com. This is a report, not a request to change settings.
+maplemarkbank.com was read once more with curl's declared research-client agent (nothing had refused) to check one line: see point 6.
+
+POINTS FOR THE BUILD (please read before scoring)
+ 1. Each funding line says whether it is a page-stated total or one round. Nothing I added myself is a figure, with ONE exception: Sarenza (rounds of about EUR 6M, 3M, 3M
+    and 74M listed on French Wikipedia, added to about EUR 86M = USD 94.6M; rule 3 allows adding rounds; kind 'estimated'). Route B there rests on weak support
+    (ownership by Groupe Beaumanoir, which is IN MASTER): the reviewer may prefer WATCH.
+ 2. Page-stated totals: RapidSOS 'over USD 250M' (Wikipedia, Oct 2022; old), MX USD 475M 'across three rounds' (KSL, Jan 2021; it CONTAINS the USD 300M round recorded
+    beside it: do not add), Armadin 'roughly USD 445M' (SecurityWeek, 1 Oct 2026; its listed rounds add to about 469, unexplained), Chestnut Carbon Series B USD 250M
+    (Pulse 2.0; the USD 210M facility is debt and recorded as debt_funding), Orca Bio USD 250M of new equity across Series E and F (Pulse 2.0; not a lifetime total).
+    Single company-stated rounds: AdvanCell USD 315M Series D (15 Jul 2026), Corgi USD 106M Series B1 and USD 2.6bn valuation (undated on its site), Flock Freight USD 215M Series D (Oct 2021).
+    If the scorer takes the LARGEST equity figure, MX gives 475 (right) and none of the others double counts.
+ 3. Old figures: MX (Jan 2021, incl. the USD 1.9bn valuation), Flock Freight (Oct 2021), RapidSOS (Oct 2022), Sarenza (2014).
+ 4. FORMULA 1 TIE TO CHECK: chestnutcarbon.com shows the Mercedes-AMG Petronas F1 Team logo under 'We Work With' (beside Microsoft, JPMorgan, Shopify). The page does not
+    say what the relationship is; check.py does not list Chestnut Carbon as an F1 partner. Recorded in customer_overlap and category_conflict; a fact check should decide whether
+    this is a team partnership (then it comes off) or a supplier relationship.
+ 5. Route C records rest on the company's own site only (conf low): Sermo, Codemao (the TIME ranking is its own claim), Tiantian Paiche (GMV is cumulative, not revenue),
+    Tongyu, 160 Driving Academy, Zhubajie (two measures of one marketplace: may count once). Emergent Cold LatAm has three indicators (conf medium).
+    Zhubajie's LISTING STATUS IS NOT CONFIRMED on a page. Tiantian Paiche's owner is not confirmed: search summaries name Autohome (listed) as investor.
+ 6. MapleMark Bank: the page reader reported a footer line 'an affiliate of The Bank of Nova Scotia'; a second read did not find it. Treated as NOT confirmed.
+ 7. Subsidiaries: Tidesquare 'joins Japanese listed company Adventure Group' (its own headline, 3 Dec 2026; stake not stated); Sarenza (Groupe Beaumanoir, private);
+    Ant Bank (Hong Kong): probably a same-brand unit of Ant Group (IN MASTER), ownership not read on a page: the reviewer should take it off if so.
+ 8. Leads for the register that nobody has researched: Samba TV (owner of Semasio), Lightbeam Health Solutions (Jvion), IXOPAY (TokenEx), Groupe Premium's asset managers
+    (Flornoy Ferri, Sanso Longchamp AM, Gemway Assets), Kindle Energy (8 Rivers' project partner). All NEW in check.py; not written to any DISC file (queue mode has none).
+ 9. Compliance notes for the user's decision, none confirmed on an official list: United Aircraft Group (unmanned helicopters with public-security uses; US-list status not checked).
+10. signals_checked 'yes' where a dated news list or dated items were read (22 records); RapidSOS's newsroom address answered 404 and MX's news list was not read: both 'no'.
