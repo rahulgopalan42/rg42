@@ -1,0 +1,36 @@
+NOTES h612_queue (queue mode), 14 December 2026. Input: in_h612.jsonl, 80 lines, all worked through.
+Counts: MAIN 9, WATCH 51, DUPS 20. No lead came from a held source. check.py run on every name with and without website, without legal suffix and under trading / former names (scratch_h612/check1.txt).
+
+MAIN (9)
+Route A: Universa Investments (AUM USD 19.1bn at June 2022, Wikipedia citing P&I: old, an estimate); Siparex (AUM EUR 4.6bn on its own home page = USD 5.06bn at the fixed rate: just over the line, undated; the lead named one of its management companies, Rhône-Alpes PME Gestion, which the group page does not mention: the record is for the group, lead name kept as alias).
+Route B: Olimpo Seguridad (revenue COP 344.1bn, about USD 84M, La República 16 Apr 2026; no fixed COP rate in the brief, the lead's implied rate used; support = top-ten sector rank and the lead's COP 4.9bn profit, which I did not re-open; no company page).
+Route C: Unitel Mongolia (one Wikipedia article with a promotional-content flag; staff figure 2014); QuickChek (150+ stores; 'Official Sub of the New York Giants'; subsidiary of listed Murphy USA with its own brand); Europe Asia Pipeline Company (thin: infrastructure scale + state ownership; compliance history noted: environmental convictions, Iran arbitration, state secrecy decree); TradeIndia (11.4M users, 10+ countries; Clay revenue and staff unverified); Viacredi (R$ 19bn assets, 1.1M members); VLCC (310 locations, 11 countries; Carlyle current since Dec 2022).
+News page read (signals_checked yes) for 3 of 9: QuickChek, Siparex, Viacredi.
+
+TO CHECK / DECIDE
+- dotData (WATCH): its own page states USD 75M funding to date (Series B, April 2022) = exactly the Route B floor; no supporting strength on a page, so WATCH. Move to MAIN (B) if support is found.
+- Mobility Service Danmark (WATCH, no page): a search result gives revenue DKK 1.11bn for 2025 (USD 163M, Route A if confirmed) and owner HICO Group ApS; marked 'estimated, search snippet'. It appears to be the Danish SIXT franchise operator (SIXT secondary names per search result), so no brand of its own.
+- Siparex: confirm the date of the EUR 4.6bn and that the AFG entity belongs to it.
+- EAPC: compliance items are from Wikipedia only.
+- Turkish Technology (WATCH): looks like the in-house technology arm of Turkish Airlines; owner not stated on a page.
+- Create Fertility (WATCH): subsidiary brand of IVI RMA, which is already delivered (b02).
+- Coefi: researched as Clessidra Factoring (rename from search results, not read on a page); the EUR 459M is factoring volume, entered as operating_budget for want of a better metric, not revenue.
+- Pinduoduo holding: DUPS as listed PDD Holdings on the strength of the name; the listing was not re-read (investor site 403).
+- Advance Terrafund: DUPS as a passive farmland REIT; its exchange listing is not stated on the IFC page.
+- Showcase Cinemas (Argentina): DUPS as national unit of Paramount Skydance's Harbor Lights; owner from Wikipedia infobox.
+- Demenego is Italian (lead said France, the investor's country). Nextbite's old domain now carries an unrelated Thai games site.
+
+WATCH 'no page' (10): Nutripure (site 403), Chuffed (site 403), Dematra (Waterland page 404, no site), Mobility Service Danmark (companydata.dk 403, largestcompanies.com 503 twice, proff.dk held and not opened), Cooperativa d'Apotecaris (elEconomista page 410), ARPU (SnappCloud) (name only on Polaris list), Nextbite, WiniaMando (name only on Wikipedia's Affinity article), Triveni Supermarkets (domain does not resolve), Grupo AD Felipe Pariente (domain does not resolve; name only on AEEF list).
+Other WATCH (41): South City Hospital, Arphie, American Construction Source (Clearlake: realised, buyer unknown), Atomic Data, Optomany (lead 'CR7'; Livingbridge realised), Fronnt, PrimaKu, dotData, Biostate AI, Maritime Industrial Services (2006 entry only), Justos (rounds added: USD 2.8M + 35.8M + R$ 92M = about USD 55M), Nexad, Winche, Codestone, Total Atacado, Plaza Azteca, Cisive, Orquest, Grupo Serra, Turkish Technology, Pingluo Binhe Silicon Carbide, American Dental Partners, Create Fertility, FTAPI, Nutris, Prime Life Science, double jump.tokyo, Bitespeed, CIM, Masrawy, Kala, Kim-Fay East Africa, Gerber Childrenswear, Demenego, Advans Banque Congo, Sizzler, Clessidra Factoring, Pluckers, CITCO Water, OTIV, Richelieu Invest.
+
+DUPS (20)
+Listed: Pinduoduo holding (PDD), QVC Group (relisted on Nasdaq after Chapter 11, 6 Aug 2026), Southeast Bank (DSE), Value Partners (806.HK), Viyash Life Sciences (merged into SeQuent, now listed Viyash Scientific).
+Already delivered / on master: KBL European Private Bankers (= Quintet Private Bank, b03), UPC Polska (merged into Play, b03), Perdigão (BRF brand), QuikStop (EG America banner), Elementary (joining Boomi).
+Not a separate company: Amazon Netherlands, Amazon Services, Amazon.fr, SKF Latin Trade (SKF: listed, Ferrari partner), Perrier (Nestlé brand; F1 partner), Showcase Cinemas Argentina.
+Merged away: Genovique (redirects to Eastman), Attivo Networks (redirects to SentinelOne).
+Other: KHI Solar One (single-project vehicle), Advance Terrafund (passive land REIT).
+
+ACCESS: sites that refused (final, not retried by any tool): nutripure.fr 403, chuffed.org 403, nestle.com 403, perrier.com 403, investor.pddholdings.com 403, companydata.dk 403, southeastbank.com.bd (human-verification challenge). Unavailable, not refusals: advansgroup.com 503 (twice), amdpi.com 503, largestcompanies.com 503 (twice), balloonfestival.com 503, dsebd.org 410, ranking-empresas.eleconomista.es company page 410. Hosts that did not resolve (guessed domains or dead sites; reported, nothing to change): olimposeguridad.com, trivenisupermarkets.com, adgrupofelipepariente.es (plus one mistyped host of mine). proff.dk appeared in search results and was not opened (held source). crunchbase.com not fetched. bebeez.it article is paywalled past its opening: only the open part was used.
+WebSearch: 6 of 6 used (QVC status, Viyash merger, Justos rounds, Mobility Service Danmark, Olimpo Seguridad, Coefi). Figures seen only in a search result are marked kind 'estimated', source 'search snippet of ...' (Mobility Service Danmark 2025 revenue) or stated as such in the note (QVC ticker, Viyash rename dates, Coefi rename).
+Wikipedia opened normally this run (9 articles).
+Scratch: scratch_h612/ (check1.txt, w1.py, m.py, w.py). All lines parse as JSON; each input name appears once.
