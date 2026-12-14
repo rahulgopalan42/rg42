@@ -1,0 +1,45 @@
+NOTES h614_queue (queue mode, 14 Dec 2026). Input: 80 lines of in_h614.jsonl, all worked through. Files were empty at the start.
+
+RESEARCHED: MAIN 11, WATCH 52, DUPS 17 (total 80, no name twice).
+MAIN (route): Aoyama Seisakusho (A, revenue JPY 213.9bn 2025, own outline page); Åhléns AB (A, about SEK 4.3bn, own page, year not stated);
+ Crew Clothing Co. (A, GBP 150.89M 2025, FashionUnited report of the accounts); Oesía (A, EUR 321.6M 2025, El Español 24 Mar 2026);
+ Uzmobile / Uzbektelecom (A, UZS 10.6tn 2025, kun.uz; NOT converted: UZS is not in the rate table); Vestar Capital Partners (C);
+ Sri Lanka Insurance (C); Zup Innovation (C, 2019 indicators, Itaú subsidiary); Arabian Bemco Contracting (C; site stale since 2020);
+ C.I. Importex (B) and Laboratorios La Santé (B): revenue is the lead's Supersociedades figure, not re-opened; support = 2024 profit.
+
+TO CHECK BEFORE A BUILD
+- Uzmobile: listing NOT resolved. The kun.uz article speaks of ordinary and preferred shares, dividends and the T+2 settlement cycle:
+  Uzbektelecom's shares may trade on the Tashkent exchange. If so it is listed and must come off.
+- Åhléns: the Clay description says Axel Johnson owns it; the company's own page names Ayad Al-Saffar as main owner and CEO (used).
+- Thermo-Transit (WATCH): unit of Girteka, which was delivered in batch 1; revenue DKK 707M is in the B band with no support shown.
+- Philip Morris USA (WATCH): tobacco; subsidiary of Altria (on the older sheet).
+- Authy (WATCH): believed to be a Twilio product, not confirmed on a page. Uchumi (WATCH): may be a listed Kenyan company.
+- Sri Lanka Broadcasting Corporation (WATCH): probably a public broadcaster (not a commercial prospect); its site gave only a title.
+- Appelou, Aquivino: Crunchbase revenue range "USD 10bn+" is not credible; no page exists for either.
+- Leads whose country or sector was wrong: Aoyama Seisakusho (HQ Japan, not Indonesia), Zup (Brazil, not Bosnia), Cronofy (software), Crew Clothing (apparel).
+
+LEFT OUT (DUPS 17): listed 4 (RWE, Victory Capital, Asahi Holdings = ARE Holdings, PubGame); master / delivered / F1 partner 6 (KLM, Keytrade,
+ Grupo Armando Álvarez, Synopsys Sweden, Corporacion Acciona Eolica, Kangu = Mercado Libre); not a separate company 5 (Saint-Gobain Germany,
+ 7-Eleven GSC India, Corteva Spain, Pete & Johnny's, Grupo Amorim holding); merged away 1 (Augtera, redirect to nvidia.com);
+ not a commercial prospect 1 (Arab Authority for Agricultural Investment and Development). No lead came from a held source.
+
+NO PAGE (written to WATCH with the lead's information marked unverified): Tu Alteza, Port of Subs, City Line Distributors, Roce Capital,
+ Appelou, Aquivino, UTel, Americus Dental Labs (name only on Advent's list), Dynaptico, Blendit Studios (not attempted), Advantage China
+ Holdings (not attempted), Snooze Eatery, Uchumi Supermarkets, CJX, Arsia Therapeutics (name only), Authy, Føvling,
+ Sri Lanka Broadcasting Corporation (title only).
+
+SITES THAT REFUSED (403; not read again by any tool): portofsubs.com, zup.com.br, saint-gobain.com, grupooesia.com, snoozeeatery.com,
+ businesswire.com, hendrickmotorsports.com, daryo.uz.
+Other failures (not refusals): hosts that did not resolve in this session (tualteza.com, appelou.com, fovling.com, utel.co.ug, uchumi.com,
+ citylinedistributors.com); 404 on guessed addresses (unquote.com article, aquivino.com, axcel.com/companies/foevling, twilio Authy page,
+ keytradebank.be, welldynerx.com/about, uztelecom about page); 503 rocecapital.com; globalelitegroup.com is a domain-sale page;
+ the page reader's safety check was rate-limited several times (ahlens.se and 1stphorm.com opened on a later single try;
+ saint-gobain.com then answered 403). anheuser-busch.com newsroom page loaded without its article text.
+
+SEARCHES: 6 of 6 used (Oesía, Crew Clothing, 1st Phorm, Uztelecom, Zup, Wakanow). Figures seen only in a search summary were NOT used:
+ each figure in MAIN was read on the page named. For 1st Phorm the Anheuser-Busch partnership, the Hendrick Motorsports deal and the
+ St. Louis police report are search summaries only (pages refused) and are in `outstanding`, not in signals or sponsorships.
+
+NOT DONE: news pages for most WATCH companies; owners of Aoyama Seisakusho, Crew Clothing, Oesía, Importex, La Santé, Arabian Bemco;
+ Wikipedia was not used. check.py was run on every name with and without website, without legal suffix and under trading names
+ (scratch_h614/args.json). The old venv python is gone; system python3 -I ran check.py without trouble.
