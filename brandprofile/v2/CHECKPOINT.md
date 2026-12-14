@@ -1,6 +1,25 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 14 Dec 2026 04:30 UTC: RESEARCH RESUMED (newest; read this first)
+## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (newest; read this first)
+
+At about 05:45 UTC every researcher stopped: "You've hit your Fable limit · resets Dec 21, 4am (UTC)". The run of 14 Dec
+(04:25-05:45) finished 89 files (h514 to h633; 1,339 MAIN, 4,258 WATCH, 1,387 DUPS lines, before the build's checks). The
+cut-off keys h566 and h634 to h647 are at the head of `batches/b03/pending.txt` (h566, h635, h636 have all 80 lines; h640, h641,
+h645, h646, h647 none), then h648 to h660 (queued, tier 1). Check-in trig_01B8BXpGHB5fyxZ7KoPr4y1V fires 21 Dec 04:15 UTC to
+resume. Continuing earlier on another model (the session's own Opus 5.5, or Sonnet) draws on the allowance this session runs on:
+the user's decision, asked at 05:50. Launch nothing until they answer or the reset.
+Restored the same morning (all committed): the k27b korcham hold (`scratch_final/HELD_k27b_korcham_rows.jsonl`, 33 rows; the 32
+already researched names in hold_extra.txt); `requeue_cnpp.jsonl` (cnpp.cn leads wrongly set aside, re-queued in h631).
+New holds for the user [USER DECISION] in hold_extra.txt: Sikder Group, Europe Asia Pipeline Company, AVIC, Afghanistan
+International Bank, Alimentos Mary, Yemen Mobile, Yemen 4G, YOU (Yemen), ChemChina. Apollo 24/7 out (same-brand unit).
+Before the next build, also check: Vodafone Egypt, Zain Iraq, UQ Communications (same-brand rule); Zelis, Lendbuzz, Wallace,
+Uzmobile, Anadolu Grubu, SASCO, XOX (listing); Celtic Bank, WideOpenWest (part-year figures); Starwood Hotels, Draxton,
+CSM Ingredients, Zhangmen (duplicate review); the "Yes" (Malaysia) website. Researchers reported three access slips (a second
+request after a refusal; nothing read or used): terraco2.com, lamoda.ru, manuport-logistics.com. The h647 launch wording adds
+"not even once to re-check" and a running list of refused hosts.
+Still open with the user: carry-over vs re-research of the lost records; reinstalling openpyxl/xlrd (no build until then).
+
+## STATE AT 14 Dec 2026 04:30 UTC: RESEARCH RESUMED
 
 Running since 04:25: h514, h515, h516 (keep lines already written), h547 to h556, z14_final_checks, z15_final_checks (z15 keeps
 items 1, 2, 4, 6). `batches/b03/pending.txt` holds h557 to h566; `tools/qh.py 567 <n>` writes more (needs the venv).

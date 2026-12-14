@@ -419,6 +419,13 @@ Standing points from it:
   Alex Albon and is ranked); Nielsen's revenue is FY2021 (no later figure on a page). Not done: 60 ranked rows below the Top 100
   have no independent check; McLaren, Ferrari and Cadillac partner pages could not be read (Rakuten's reported Ferrari deal from
   2027 is unverified; Rakuten Advertising is left out); a researcher fetched crunchbase.com/robots.txt once (nothing used).
+- RESEARCH STOPPED again on 14 Dec 2026 at about 05:45 UTC: the researchers' model hit its weekly limit ("resets Dec 21, 4am
+  (UTC)"), after 89 files in about 80 minutes at fifteen at once. Cut-off keys at the head of `batches/b03/pending.txt`; the
+  check-in is set for 21 Dec 04:15 UTC; the state is at the top of `brandprofile/v2/CHECKPOINT.md`. Continuing earlier on another
+  model draws on this session's own allowance: the user's decision (asked 14 Dec 05:50). Also learned that morning: the k27b
+  korcham hold had been lost with the old container (restored and committed); a researcher launched before a wording change acts
+  on the old wording (cnpp.cn leads set aside as held: re-queued); three researchers re-requested a site once after its refusal
+  (nothing read): the launch wording now says "not even once to re-check" and asks for a running list of refused hosts.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.
