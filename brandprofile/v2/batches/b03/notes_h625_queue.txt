@@ -1,0 +1,57 @@
+NOTES h625_queue (14 Dec 2026). Input 80 lines; all 80 accounted for: MAIN 11, WATCH 53, DUPS 16.
+check.py was run on every name with and without website, without legal suffix, and on trading/former names
+(Kushki, M-KOPA, Hiive, Telecom Egypt, ComPsych, CSI, Sienna Investment Managers, Calpine, Genertec, etc.).
+
+RESEARCHED - MAIN (11)
+Route A: Harbourfront Wealth Group (AUA over CAD 22bn, valuation CAD 1.775bn; Berkshire Partners page), DQS (revenue EUR 154.6M 2023,
+Wikipedia), Agilus Diagnostics (INR 1,605 crore FY22: older than three financial years, flagged; Fortis subsidiary with own brand),
+Courir (EUR 725.8M 2023; JD Sports subsidiary with own banner), Computer Services / CSI (USD 1.6bn take-private Nov 2022: older than
+three years, flagged), Sienna Gestion (Sienna Investment Managers, about EUR 36bn AUM at 30 June 2026).
+Route B: Finout (USD 85M stated total; support thin: recurring model, named customers), Clarity formerly Hiive (valuation USD 850M in a
+secondary tender, revenue reported above USD 100M: one outlet, BetaKit), EDEMSA (COP 317.8bn revenue and COP 56.5bn net result 2024:
+both from the lead's regulator ranking file, not re-read on a page).
+Route C: ComPsych (200+ countries, named enterprise customers; no revenue counted: database figures in search summaries range from
+USD 50M to 4.1bn), Econnect Energy (projects in four countries, named customers Equinor/Shell/Yara/Naturgy; list turnover NOK 1,061M
+with no year).
+For the reviewer: Finout, EDEMSA, ComPsych and Econnect are the weakest qualifications; say so if they are ranked.
+
+RESEARCHED - WATCH with a page (43): Wateen Telecom, Appriss, Bambee (USD 65M total, below threshold), Decision Tech, PEKAES (investor page only),
+Fermentek, Saints & Sages, Enflow, Cortical Labs (about USD 11.6M added rounds), Myth AI, Petuum (USD 93M 2017; operating status doubtful),
+Kitano Hotels, Country Style Cooking (1,145 stores in 2021: one indicator), Radio Classique (LVMH), Zunbao Pizza, Serafina, PolicyMe,
+Champion Energy Services (Calpine), CMC (Genertec), The Sangbad, Qingdao Yihangdao, Wynnefield Capital, Rödl Energie, Appriss Insights,
+Bang Er Medical, Decora, GPE Group, Pelico, Saiqiao Biotech, Cortisonic, NASS e-Payment, PhotoniCare, Harvard Drug Group, Dracula,
+Agrivision Africa, Orchard Hotels, Raffles Hotels (brand inside listed Accor: possibly not a separate prospect), Ópticas Lux,
+Shakey's Pizza Parlor, POM, Building Net (Kyoritsu Maintenance), Claims Recovery Financial Services, Clearnetworx.
+
+NO PAGE (WATCH, lead's figure marked unverified where there was one): Boxs, Brainbase, La Zarza (investor list pages did not show them),
+Grupo Isern (503), Limelco (503), Engain (503), Grupo La Despensa (503), Loc Maria Biscuits (503), Browniemall (host did not resolve),
+Edificio Goya 63 (no address known).
+
+LEFT OUT - DUPS (16)
+on the master: Kushki Pagos, M-kopa Uganda. Russian: Russneft. merged away: Asthmatx (Boston Scientific 2010), Astrix (site redirects to Cisco).
+rights holder: Goodlive (festival promoter). not a separate company: Broadcom Software, China Gezhouba Perú, CP Kelco Japan ApS,
+Econocom Semic, WE Egypt (Telecom Egypt, listed), Bunge Biofuels, Bunge Loders Croklaan. same prospect as another line: Sienna AM France.
+not a commercial prospect: Building cleaners (Berlin trade guild). single-project vehicle: Mabani Seven.
+No lead in this file came only from a held or quarantined source.
+
+SITES THAT REFUSED (final; not requested again by any tool): dqsglobal.com (403), courir.com (403), csiweb.com (403).
+HTTP 503 to the page reader (treated as not available, not read another way): grupoisern.com, limelco.be, engain.co.kr, locmaria.fr,
+grupoladespensa.com, zjbanger.com.
+Hosts that did not resolve in this session (they may not exist, or are outside the session's network settings; reported only):
+www.appriss.com, www.pekaes.pl, www.agilusdiagnostics.com, www.browniemall.co.za, www.zunbao.com, www.jacmar.com.
+404: several guessed Wikipedia and company addresses (Pekaes, ComPsych, Computer Services, Courir fr, CP Kelco, Loders Croklaan, Appriss,
+Kyoritsu Maintenance, finout.io/about-us, pelico.ai/company, sienna-im.com/en/about-us, dectech.co.uk/about).
+wateen.com and bambee.com/about returned only a title or a loading shell.
+crunchbase.com was not fetched. No search engine results page was fetched.
+
+WEBSEARCH: 6 of 6 used (Courir, CSI, ComPsych, Bambee, Finout, Clarity). Figures seen only in a search summary were NOT used:
+the pages were opened for Courir (theindustry.fashion), CSI (privateequitywire.com), Finout (insightpartners.com), Clarity (betakit.com),
+Bambee (dot.la). ComPsych database figures (search summary only) are mentioned in exception_note and not counted.
+
+NEWS / SIGNALS: signals_checked yes for 8 of 11 MAIN (Harbourfront: news page showed no items, timeline on About used; DQS and Agilus:
+Wikipedia history; Finout, Clarity, Sienna, ComPsych, Econnect: own or investor pages). No for Courir and CSI (sites refused) and EDEMSA
+(site under renovation). No sponsorship was found on any page opened.
+
+OPEN POINTS: owner of DQS (Montagu carve-out vs DIN/DGQ/UL on Wikipedia); owner of Sienna (not on the page read); whether the SEC-filing
+borrowers "Compsych Investments" and "Computer Services" are ComPsych and CSI (assumed from the names, not confirmed in the filings,
+which were not opened); Harbourfront's figure is assets under administration.
