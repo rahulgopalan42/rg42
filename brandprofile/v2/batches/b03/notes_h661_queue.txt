@@ -10,3 +10,38 @@ REFUSED / UNREACHABLE HOSTS (not requested again):
 - wsp.com : HTTP 403
 - init.dk : HTTP 403
 - www.nocnoc.com : host does not resolve (ENOTFOUND)
+- knipperhealth.com : HTTP 503 (not retried)
+- largestcompanies.com (company page) : HTTP 503 (not retried)
+- intactfc.com : HTTP 405
+- grupbaucells.com : "page temporarily disabled"
+- dsn.ca, novoagro.com : parked / for-sale domains
+- norfund.no investment overview : needs cookies or a spreadsheet download (not done)
+- 404s (wrong address, not refusals): ores.be/a-propos-ores, post.lu (two guesses), usfintech.com/about, bigeye.com/about-us, cequence.ai/company, unquote.com (lead page for Drumag), thyssenkrupp.com press detail page, ldc.co.uk (two guesses)
+- Hosts that did not resolve (www.thyssenkrupp-industries-india.com, www.nocnoc.com) may be outside the session's allowed network domains or may not exist; reported only, no setting was changed.
+
+RESEARCHED: 80 input lines, every one has a line.
+MAIN (6): Cequence Security (A, equity funding USD 100M stated total, Dec 2021); POST Luxembourg (A, revenue EUR 985M FY2025, state-owned); Init (A, revenue EUR 143m per Axcel, year not stated); Overseas Distribution Company (A, turnover EUR 284.3M FY2025 per companyweb.be); ORES Assets (A, turnover EUR 1,191M FY2025; regulated municipal grid monopoly, flagged: reviewer may set it aside as not a commercial prospect); Radionor Communications (B, NOK 1,003M list figure + DN Gazelle 2025; one source for the figure, conf low).
+WATCH (50): no route shown. Mostly early-stage portfolio companies with no figure on a page.
+DUPS (24):
+ - listed / part of a listed group or a division: Valero, Valero Energy, Intel Labs, Intel AI, Intel Network Builders, Intel Open Source Technology Center, Intact Insurance, TRIBE Hotels, Trebor Bassett, WSP Danmark, Bharat Serums and Vaccines (in voluntary liquidation, business succeeded by Mankind Pharma)
+ - national entity / part of a group already known: Grunenthal Pharma (Grünenthal delivered b02), Transparent Value (Guggenheim Partners on master), Pentagon North Europe AS (Pentagon Freight Services Plc)
+ - already delivered: Attero Recycling (b02 as Attero)
+ - POSSIBLE repeats of master names, NOT confirmed on a page (please verify): DSM Sinochem Pharmaceuticals (-> Centrient Pharmaceuticals), Fishawack Health (-> Avalere Health)
+ - rights holder: PFL Africa
+ - product of another company: Codecov
+ - not a commercial prospect: Instituto de Emprendimiento (Tec de Monterrey)
+ - same company as another input line: Dealer Services Network
+ - could not be identified: Insights.VC, PEPT II, Novoagro
+No lead had a held source as its only source (the three cnpp.cn leads are ordinary ranking articles and were researched).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): nocnoc, Tribeca Digital Assets, Grup Baucells Alimentació, IntelCore Technologies, Trident Technologies, TVS Next, Knipper Health (investor listing only), BedRock Systems (investor listing only), Dealer Service Network (SEC filing index only).
+
+POINTS FOR THE REVIEWER:
+- Pentagon North Europe AS: the lead's list figure (NOK 998.5M) does not match the registry aggregator (NOK 59.8M operating revenue 2025). Parent Pentagon Freight Services Plc is NEW per check.py and was not researched (not an input name).
+- thyssenkrupp Industries India is no longer a thyssenkrupp subsidiary (sold 2024 to Paharpur Cooling Towers, which is on the master, and Protos Engineering).
+- Eurotab joined McBride (31/07/2026 per its site); the lead said LBO France.
+- Cequence sits exactly on the USD 100M line with a 2021 total; search summaries mention later money (not read on a page).
+- HQ country left blank where no page stated it (Juganu, SmartMessage, Stebby, Standard AS).
+- Cacaolat: owners not read on a page; Damm (master) and Cobega (delivered b03) should be checked as owners.
+- Wikipedia not used. WebSearch: 6 of 6 used (Pentagon, ODC, Cequence, ORES, POST Luxembourg, thyssenkrupp India). Figures seen only in search summaries were not used unless read on a page afterwards (ODC, Cequence, POST, ORES were read on pages; ORES from the IFRS report PDF the fetch tool stored, text extracted locally).
+- F1 ties: check.py only; no input name returned F1 PARTNER (Intel carries check.py's McLaren note).
