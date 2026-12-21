@@ -129,6 +129,9 @@ Mandiri (listing from search results only), h727. Vandemoortele (the page-read f
 in a snippet: under the part-year rule nothing counts; decide), Vanden Avenne Commodities and Vanden Avenne-Ooigem (one group? pair
 review), Foundation Consumer Healthcare (USD 1.045bn is a sale price of brands: signal only), h729. Bilprovningen (TÜV Rheinland
 unit, parent delivered: own brand, marked), Mission Mars (USD 151M, just over), Group Avows and Grupo TECDATA (own-site claims), h731.
+Groupe Crystal (2022 figures, owner unread), Chaos Labs (at the USD 75M Route B floor), Hestra (Route B, profit not stated: weakest),
+four Telefónica / GBfoods entities put with DUPS without a page, h730. HTDS (EUR 150M undated; database snippets say 115-133M:
+probably below Route A), Journey Beyond (Wikipedia only), r-pac (low), h728.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
