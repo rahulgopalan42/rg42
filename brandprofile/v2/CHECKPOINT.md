@@ -31,7 +31,9 @@ researcher's own knowledge, h659; K3 Advisory (FY May 2022 figures), h658. Dress
 Russian operations: fact check the Russian link), betaNXT (2021-22 figures), h660. Ardian leads set aside by h660-h667:
 `tools/requeue_ardian.py` collects them in requeue_ardian.jsonl (append to an unlaunched in_ file when all eight are done).
 ORES (h659) and ORES Assets (h661) one company; Radionor (h661) rests on the lead's list figure; DSM Sinochem / Centrient and
-Fishawack / Avalere renames not confirmed on a page (h661 DUPS). Access: h645 sent two trendstop.levif.be pages in one parallel call,
+Fishawack / Avalere renames not confirmed on a page (h661 DUPS). Echomarketing (nine-month figure; delisting after the Bain take-private not
+confirmed), GI Innovation (may be KOSDAQ-listed), Neptune Medical (USD 97M only in a snippet), h666. Duplicate review: Urbanrise (Alliance Group), Grupo Embotellador Atic
+(AJE), h662. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
