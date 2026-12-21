@@ -1,0 +1,52 @@
+NOTES h659_queue (21 Dec 2026). Input 80 names; every name has a line: MAIN 8, WATCH 47, DUPS 25.
+
+REFUSED HOSTS (final, not requested again by any tool): huasengheng.com (403), nazca.es (bot check), tagmotorsports.com (403),
+pitango.com (bot check), spindox.it (403), tallyenergy.com (bot check), paymob.com (403), openlane.eu (403), mining.com (403),
+sunlight.io (403). Not requested because refused to another researcher in this session: unquote.com (429).
+Not fetched at all: crunchbase.com, any search results page.
+Server errors, not retried: vr-ep.de (503), unitedpacific.com (503), uno-terra.com (503). 404 pages: beambenefits.com/about,
+npm-capital.com former-investments/infinitas, ores.be governance and financial pages, huaan.com.cn about page, hsbc.co.uk/about-us,
+affidea.com/en/about-us, wagenborg.com office page, en.wikipedia Zain_Iraq and HuaAn_Funds. Pages that loaded empty: europarcs.nl,
+europarcs.com, yokohama-atg.com (placeholders only).
+Hosts that do not resolve from this session (reported, nothing changed): tiviocapital.com.br, sundayinsholdings.com,
+ictdumaguete.org, igires.com, hyperbotstudio.com, granjavirgendelrosario.com.
+WebSearch: 6 of 6 used (Paymob, Teamtailor, Sunday, Beam Benefits, Hua Seng Heng, EuroParcs). A figure seen only in a search
+summary is not used as a figure; it is mentioned in `outstanding` as such.
+check.py run on every name, with and without website, and on aliases and parents (python3 -I; the scratchpad venv does not exist).
+
+MAIN (8)
+- Hua Seng Heng (Thailand): Route A revenue, THB 2.66 trillion for 2024 on a Thairath page (gold trading turnover; baht rate 0.029
+  is mine, the brief's table has none). Owner not read on a page. Own site refused.
+- Paymob (Egypt): Route B, "over $90 million since its inception" (Techpoint Africa, Sept 2024); support: profitable in Egypt, 6x
+  revenue growth. Series B total USD 72M on Wamda. Own site refused, so no news page.
+- Beam Benefits (US): Route A, company-stated total funding "over $160 million" (March 2021). Its site now says the Beam insurance
+  entities are wholly owned by Principal Financial Group: old funding, now a subsidiary with its own brand. Parent listing not read.
+- Icomera (Sweden; Equans / Bouygues): Route C (30+ countries, 28,000 vehicles; long contracts with named rail operators).
+- Teamtailor (Sweden): Route C (offices in 12 countries; 13,000 customer companies). No revenue or owner on a page.
+- Grano (Finland; Panostaja 55%): Route C (707 staff, 20 sites); revenue EUR 119.6M for a 14-month period.
+- ORES (Belgium): Route C on weak ground (1.3 million customers; Trends Top rank from the lead, not re-opened). Regulated grid
+  operator, owners not read: may be judged not a commercial prospect.
+- Infinitas Learning (Netherlands): Route C on modest indicators (ten operating companies in 3+ countries; three acquisitions in
+  autumn 2026). Owner and revenue not found.
+
+WATCH (47), of which 'no page' (nothing about the company itself could be read; the lead's figure stays unverified):
+TAG Motorsports, Tally Energy Services, Dr Neuberger, Granja Virgen Del Rosario, Uno, United Oil, Sichuan Dingchengyazhu
+Construction Engineering, Sichuan Dongmao Construction Engineering, Sichuan Dongci New Energy (ranking line only), Spindox (investor
+page only), Sunlight (investor page only), Kel-Tech (investor page only).
+To check before use: Zain Iraq (may itself be listed in Iraq; same brand as its listed parent), Spindox (may still be listed),
+ATC Tires / Alliance Tire Group (probably now inside a listed tyre group), Sichuan Dongci (possibly a plant of DMEGC), Taiho Oncology
+(US arm of Taiho Pharmaceutical / Otsuka), T MARKET (Maxima link not confirmed; Maxima's site now shows the Baltics only),
+Kel-Tech (may have been sold and absorbed), HuaAn Fund Management (AUM not read: would qualify on AUM), EuroParcs (revenue not read).
+Clay brackets kept as estimated and unverified: Synzent, SysTechCorp, T MARKET, TAG Motorsports, Taiho Oncology, Tailored
+Management, Tally Energy Services, Teamtailor. Crunchbase ranges (USD 10bn+) are not used for any company.
+
+DUPS (25): listed 4 (Issta, Exel Composites, Option N.V., FDM UK); merged away 4 (FC Business Intelligence, benefitexpress, Cloud,
+Dreamcommerce); not a separate company 6 (HSBC UK, OPENLANE Europe, Wagenborg Shipping Sweden, IBM Research [F1 partner], Tom Ford
+Beauty, Techstars Iowa Accelerator); on the master under another name 1 (Euromedic International = Affidea, rename from my own
+knowledge, not confirmed on a page); could not be identified 10 (Gpg Mexico, Castle Technologies, Daylight Beta, iCelebrate, Ivy,
+Kelley Manufacturing, DCA, ICT DGTE, Igi Resources Inc, Hyperbot). No lead in this file came only from a held source (the three
+cnpp.cn leads are an ordinary ranking article). No rights holders.
+
+Statements resting on my own knowledge and flagged as such in the lines: Euromedic = Affidea; Dreamcommerce = former name of
+Shoper; Spindox and Zain Iraq possibly listed. None is used as a figure.
+Not done: news pages for companies whose sites refused or loaded empty; sponsorship searches (search allowance spent on figures).
