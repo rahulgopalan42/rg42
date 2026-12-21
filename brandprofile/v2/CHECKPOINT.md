@@ -66,7 +66,8 @@ K. Hartwall (weak Route B, loss-making), Wallester (Route C), h688 (sec.gov 403 
 Safran Aero Boosters (Safran brand, 67% owned: not the wholly-owned case, review as Millennium bim), Mapa Group Travel (owner
 unconfirmed), St Michel Biscuits (only a 2019 figure), Dezerv (funding only just over USD 100M), h689. Euramax Coated Products
 (directory-page figure: unverified), National Carwash Solutions (owner and revenue unconfirmed), Belaruski Narodny Bank held
-[USER DECISION] (Belarus; WATCH anyway), h690.
+[USER DECISION] (Belarus; WATCH anyway), h690. CareCentrix (owner Sycamore seen only in a search summary), SEC Jewellery (own
+undated "USD 8B turnover" claim: fact check), Valency (FY2022), BetterPlace and i247 (thin Route C), h692.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
