@@ -1,0 +1,26 @@
+NOTES h686_queue (queue mode, 21 Dec 2026). Input 80 names: MAIN 7, WATCH 50, DUPS 23. Every input name has one line.
+
+RESEARCHED - MAIN (7)
+Route A: Mend.io (stated total equity funding USD 121.2M, last round Apr 2021, company newsroom); France Valley (AUM EUR 5.9bn at 30 Sep 2026, own site).
+Route C (indicators only, no page-stated revenue): Rotarex (1,800 staff, 10 factories, 20+ countries); Framna (500+ staff, 6 countries, named enterprise clients; news not read);
+AssureSoft (500+ engineers, 10 countries); AIT / Astha.IT (500+ staff, 3 countries; own claims on one page, low confidence); Grupo Procesa / Procesa Chiapas (about 2,000 staff, five own vessels).
+RESEARCHED - WATCH (50): see file. Closest to a route: Juustoportti (EUR 120M revenue on its site; 2025 profit seen only in a search summary, finder.fi page gave no text -> not counted);
+Montway (volume indicators only; revenue only in databases); Eidsvaag / Vidar Eidsvaag Holding (NOK 948M list figure, list page 503); Canto, MemVerge, EarthDaily (no page-stated figure; EarthDaily's known capital is a loan).
+
+LEFT OUT (DUPS 23)
+Listed: Persada (IDX), Royal BAM Group, Plains.  In master: PlayStation (Sony Interactive Entertainment).
+Not a separate company: Voxtel (Orange Moldova), Alstom Transport AB, TPS Dar es Salaam, TPS Rwanda, Phillips Petroleum Company, Pine Needle LNG, ATA IT, Baobab Mali, Baobab Microfinance Bank Nigeria, Transaction Capital Business Solutions.
+Merged away / closed: Cyvera, Calltech Communications, HeleCloud, WattBuy (site redirects to EnergySage), Laundry Systems Group (search summaries only).
+Not an operating company: Baobab Investments Limited.  Could not be identified: Meet Founders' Needs (a page heading), Eagle Rock Capital, East River.
+No lead in this file came only from a held source.
+
+NO PAGE (written to WATCH with what the lead gave, unverified): Ativa Investimentos, Long Xiang Exportacion Importacion, Low World Travel, Bluebirds, Gajiku, HNH Group, Daffy (investor page only), Viralwave (site forwards to another company).
+
+REFUSED HOSTS (not requested again): baobab.com (403), helecloud.com (429), ativainvestimentos.com.br (403), ir.plains.com (403), aeainvestors.com (bot check "request is being verified").
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, crunchbase.com.
+Errors that are not refusals: largestcompanies.com 503; bluebirds.ai 503; 404 on single pages of moneysolver.org, getvish.com, phillips66.com, canto.com, montway.com, axcel.com, lsvp.com, williams.com, earthdaily.com; wattbuy.com/about 410; empty text from orange.md, daffy.org, acvcap.com, finder.fi.
+
+WebSearch used: 5 of 6 (Mend funding, Montway, EarthDaily, Laundry Systems Group, Juustoportti). Figures seen only in search summaries are marked as such and not counted (Juustoportti 2025 result; Montway and EarthDaily database figures).
+check.py: run on every name, with site, without suffix and under alternative names. POSSIBLE answers read and judged different companies: Primero AI/Primer, Eshgro/ESH Group, Canto/Cantor Fitzgerald and Canton, Weber Automotive/Weber, Mend/Mendix. "LSG" ALREADY DELIVERED is LSG Group, not Laundry Systems Group.
+Open points: Yibin Jimi Optoelectronics may be a plant of listed XGIMI (name only); Baobab Group (parent, France) is NEW in check.py and not in this input; Framna's owner and Rotarex's ownership are not stated on their own sites; parent_listed for PGP International (Associated British Foods) not read on a page.
+check.py on the names as written: "AIT" answers LISTED? (AIT Corporation, a different, listed company; the record here is the former Astha IT, ait.inc). "Shape" answers IN MASTER as Shape Corp, a different company from the Danish app studio Shape that became part of Framna; "Framna" and "Bontouch" are NEW.
