@@ -1,0 +1,45 @@
+NOTES h727_queue (21 Dec 2026). 80 input names, each has one line.
+
+RESEARCHED: MAIN 6 / WATCH 62 / DUPS 12.
+MAIN: Van Genechten Packaging (A, net sales EUR 500M on its own page, year not stated); Galapagos Capital (A, AUM over BRL 40bn in one
+  press article of 24 Sep 2026, kind estimated; company site refused); Host Europe (A on the 2017 GoDaddy purchase of Host Europe Group,
+  EUR 1.69bn: old and for the whole group, conf low, flagged); MEDIFOX DAN (B, ResMed purchase price USD 997.5M in Nov 2022 plus 700
+  staff and 8,000 customers; ResMed is listed); Hoyer Motors (B, EUR 98M revenue on the Polaris page, Polaris-backed since 2025);
+  Fundrise (C, 385,000 active investors and USD 7bn+ portfolio value; equity under management USD 2.87bn is below the AUM line).
+  News page read for Van Genechten, MEDIFOX DAN (none dated), Galapagos (article); not for Fundrise, Hoyer, Host Europe.
+
+LEFT OUT (DUPS): listed: Fusemachines (NASDAQ: FUSE), Mandiri Group (flagship IDX: MCOL, from search results only). Not a separate company:
+  GalaFLEX by BD, Tamoil España (Tamoil already delivered b01), Territorium Life (same as Territorium). Closed or merged away: Van Hool
+  (bankrupt April 2024, now VDL), Northworks Software (Travian Games 2010), Cerexa (Forest Laboratories 2007), Gallus BioPharmaceuticals
+  (Patheon 2014, lead's own text), Qualitor (investor exit 2004, domain parked). Could not be identified: Forward currency contracts
+  (not a company), rise (lead joins two different companies).
+  No lead came from a held source.
+
+WATCH worth a second look once a page-stated figure is found: Convergeone / C1 (search gave only database estimates, USD 244M to 1.6bn),
+  Quicken (Aquiline-owned, no revenue on a page), Fortis Solutions Group (Harvest Partners, 15 sites, no figure), Epax (NOK 860M lead
+  figure unverified; part of Pelagia), Finnair Kitchen and Hd Construction Equipment Norway (may be units of listed groups: not confirmed).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Vamix, Van Parys Léon, Finnair Kitchen Oy, Hd Construction Equipment
+  Norway AS, Centralize, Rimon Winery, Komunal, Gothaer Fahrzeugtechnik, Foreside Financial Group, Continuity, Gaotime, Contractsafe,
+  Nova Austral, Tes América, Grazper, Gene Universal Inc., Grand Vision Optics (only an uninformative one-page site).
+  Investor page only (own site not opened): Genocury Biotech, Korvan Chemical, Notion Systems, 10%, 12point5, RiseUp, Ceramic.
+
+REFUSED HOSTS (not requested again): galapagoscapital.com (403), contractsafe.com (403), vandemoortele.com (403), quicken.com (403 on a
+  second page after the about page had opened; nothing further read), vanparys.be (bot check), altor.com (bot check), accel-kkr.com
+  (bot check), mandiricoal.co.id (bot check). Not requested at all, as instructed: unquote.com, businesswire.com, trendstop.levif.be,
+  sec.gov, viola-group.com, finsmes.com, crunchbase.com, linkedin.com.
+OTHER FAILURES (not treated as go-ahead for another tool; left alone): 503 from largestcompanies.com, grazper.com, foreside.com,
+  genocury.com, korvanchem.kr, centralize.com, gaotime.com, notion-systems.com; 502 rimonwinery.com; 500 continuity.net; 404 on guessed
+  addresses (hoyermotors about page, pelagia about page, finnair.com, hyundai-ce.com, acaglobal.com, epax news, geneuniversal about,
+  onec1 about, vanhool about); empty page from hosteurope.de and riseup.co.il; hosts that did not resolve in this session:
+  finnairkitchen.com, vamix.be, komunalgroup.com, gothaer-fahrzeugtechnik.de, tes-america.com, novaaustral.cl. One WebFetch safety
+  check was rate-limited (geologicai.com); a single later attempt worked. No curl was used for any web page.
+
+WEBSEARCH: 6 of 6 used (C1; Quicken; Fortis; MEDIFOX DAN / ResMed; Mandiri Group; Galapagos Capital and Host Europe / GoDaddy were the
+  5th and 6th). Figures seen only in search summaries were not written as fin entries unless the page itself was then opened
+  (ResMed release, Folha de Pernambuco, onlinedomain.com were opened). Mandiri's listing rests on search results only and says so.
+
+check.py: every name run with and without website and without legal suffix. False matches noted in the records: "Northworks" -> North,
+  "Ceramic" -> Ceramica Cleopatra, "Notion Systems" -> Notion, "Connectiva Systems (India)" -> Hamdard Laboratories (India), "Hoyer" ->
+  HOYER Group (German logistics, a different company from Hoyer Motors of Denmark).
+Scratch: scratch_h727/ (check output and the small writer scripts). No web pages saved. No git.

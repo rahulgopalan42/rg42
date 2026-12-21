@@ -1424,3 +1424,4 @@ launched: h739_queue | finished: h722 (MAIN 8: Next Kraftwerke (Shell unit, own 
 launched: h740_queue | finished: h725 (MAIN 7, all Route C on indicators, Sorli low; WATCH 53 incl. Marktlink Capital marked (group brand a Dutch GP supporter); DUPS 20; no page for Fivepo, Tecnovax, Kokomo Games)
 - 21 Dec 05:31 UTC: qh.py 751 15 --tier1 (h751-h765, queue left 14,576); pending reordered oldest first (h741-h765); held-host scan of in_h751-h765: 0.
 launched: h741_queue | finished: h726 (MAIN 7: Nordic Tyre Group, Genesis Digital Assets (compliance not checked), Syneox Rail, Tohmo, nShift, Cimcorp and Eitech (weak, largestcompanies figures); WATCH 49, DUPS 24; Homair = European Camping Group on master)
+launched: h742_queue | finished: h727 (MAIN 6: Van Genechten Packaging, Galapagos Capital (AUM), Host Europe (GoDaddy 2017 purchase, old), MEDIFOX DAN (ResMed purchase price), Hoyer Motors, Fundrise; WATCH 62 (17 no page), DUPS 12)
