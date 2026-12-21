@@ -67,7 +67,11 @@ Safran Aero Boosters (Safran brand, 67% owned: not the wholly-owned case, review
 unconfirmed), St Michel Biscuits (only a 2019 figure), Dezerv (funding only just over USD 100M), h689. Euramax Coated Products
 (directory-page figure: unverified), National Carwash Solutions (owner and revenue unconfirmed), Belaruski Narodny Bank held
 [USER DECISION] (Belarus; WATCH anyway), h690. CareCentrix (owner Sycamore seen only in a search summary), SEC Jewellery (own
-undated "USD 8B turnover" claim: fact check), Valency (FY2022), BetterPlace and i247 (thin Route C), h692.
+undated "USD 8B turnover" claim: fact check), Valency (FY2022), BetterPlace and i247 (thin Route C), h692. Scabel (EUR 6bn
+revenue with 38 staff, owner not found: probably a purchasing vehicle, review), Momentis Surgical, WorldStrides, S-Kreditpartner
+(figures from search summaries or a database total, marked estimated: they should not count), Valency International (MAIN in
+both h691 and h692: the build merges), Saipa held [USER DECISION] (Iran), h691. Launch wording from h707 adds aeainvestors.com
+to the do-not-request list (refused h686 and h691).
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
