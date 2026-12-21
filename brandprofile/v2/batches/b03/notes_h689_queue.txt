@@ -1,0 +1,31 @@
+h689_queue, 21 December 2026. Input 80 names; every name has a line.
+
+RESEARCHED
+MAIN (6): Gestala (A, funding: company states nearly RMB 900M in total), Dezerv (A, funding: over INR 850 crore in total, USD 102M at the fixed rate, only just over the line), Windoria (A, revenue nearly USD 4bn; La Doria plus Winland Foods), Mapa Group Travel (A, revenue EUR 200M for 2023; owner not confirmed on a page), Safran Aero Boosters (A, revenue EUR 895M 2024; FLAG: Safran-branded, 67% Safran (listed), 33% Belgian public shareholders: the build decides whether it is a separate prospect), St Michel Biscuits (A, but the only page-read revenue is EUR 440M for 2019; family-owned; sponsors a cycling team).
+WATCH (58): no route shown. Closest: Horbury Group (turnover over GBP 80m, about 1,000 staff; exceptional band, no support found), Kuntokeskus Liikku (70+ gyms, 90,000+ members), Metropoline (no figure; buying Tnufa), Wildix, Wintics, Dealpath, VUZ (funding not on its site), etm (500+ staff in 2020, nothing later), Rausanne and Lars Berland Holding (ranking figures of about USD 89M that could not be re-read).
+
+LEFT OUT (DUPS 16)
+not a separate company: Safran Aircraft Engine Services, Mann-Hummel Iberica, Frontmatec (Fortifi, already delivered), BEA Mountain Mining (single mine, Aureus Mining), RBC Wealth Management, Axians Data & AI (Axians already delivered), Zahroof Valves (Atlas Copco), B3 Consulting Poland
+listed: Beijing ChinaSoft International (Chinasoft International, Hong Kong)
+closed or merged away: Uganda Microfinance (Equity Bank Uganda, 2008), ETX (OvalX), BAEMIN Vietnam, Minerva Labs (Rapid7)
+could not be identified: Reliancejbjb, FSI, Proteus
+lead from a held source: none in this file.
+
+NO PAGE (in WATCH with only the lead, marked unverified)
+Lars Berland Holding AS, Holiday Autos, UAP Properties Limited, Kajavalta Kapital Oy, AYMAXTM, Medisize Oy, Manohay Dental, Capturi, Voltfox, Nakan, Edblox, Resansil, Revo360, RipTV, Carbon Underwriting, DFM Foods.
+Guesses NOT confirmed on any page and written only as open questions: Holiday Autos a CarTrawler brand; Medisize Oy the Finnish company of Phillips Medisize (Molex, on the master); Manohay Dental the Spanish company of Straumann; Nakan now part of Westlake; DFM Foods' owner and listing status.
+
+REFUSED HOSTS (not requested again)
+403: safran-group.com, axians.nl, gruppoladoria.it, straumann.com, yourstory.com, foodbusinessnews.net, westlake.com
+bot check ("request is being verified"): aymax.fr, stmichel.com, minatx.com, 212.vc, winlandfoods.com, resansil.com, optibus.com, edblox.com
+503 (left after one answer): largestcompanies.com, dfmfoods.com, capman.com, dealengine.com, carbonunderwriting.com
+Not requested at all, as instructed: unquote.com, businesswire.com, trendstop.levif.be, finsmes.com, companydata.dk, crunchbase.com.
+Did not resolve or answer (reported only; nothing to change): nakan.com, revo360.vn, riptvapp.com (timeout).
+404 on guessed addresses (other pages of the same site were then read, or the company left as no page): avsystem.com/about-us, wildix.com/company, dezerv.in/about, frontmatec.com/en/about-frontmatec, holidayautos.com, kakkonen-yhtiot.fi, several English Wikipedia titles.
+
+SEARCHES: 6 of 6 used (Dezerv funding, Windoria revenue, etm, St Michel, Metropoline, Mapa Group Travel). Figures seen only in search summaries were not used as figures: St Michel EUR 450M for 2023 (directory), Mapa's owner (Wamos / Travel Live), Metropoline staff. They are named in `outstanding`.
+
+CHECK.PY: all 80 names run with and without website and without legal suffix; also Fortifi (ALREADY DELIVERED), Axians (ALREADY DELIVERED), CarTrawler (ALREADY DELIVERED), Molex (IN MASTER), MANN+HUMMEL (POSSIBLE, master), Chinasoft International / Atlas Copco / Straumann / Safran (LISTED?), La Doria (NEW, older sheet), Winland Foods, Mapa Group Travel, St Michel Biscuits, Bon Tour, Travel Live, Wamos (NEW). No F1 partner match.
+
+NOT DONE
+News pages read for Gestala, Dezerv, Windoria only (signals_checked yes); not for Mapa Group Travel, Safran Aero Boosters, St Michel Biscuits. Corrections to leads: Gestala is in Chengdu and Shanghai, not Hong Kong; Blume is a skincare brand, not healthcare services; Deal Engine is travel software, not pharma; the Crunchbase "USD 10bn+" rows (ReBoard, Resansil, Revo360, RipTV, Reliancejbjb) are not credible.
