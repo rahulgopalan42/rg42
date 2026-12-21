@@ -1,0 +1,54 @@
+NOTES h726_queue (queue mode), 21 Dec 2026. Input: 80 names (in_h726.jsonl). Every name has one line.
+
+RESULT: MAIN 7, WATCH 49, DUPS 24.
+
+MAIN (route): Nordic Tyre Group (A revenue, SEK 4bn+ on its own site; Axcel majority owner); Genesis Digital Assets, becoming SWI Digital
+(A equity funding: only the USD 125M equity round of July 2021 is counted; the USD 431M round of Sept 2021 is not called equity on the
+page read; compliance NOT checked, founders and HQ unreadable); Syneox Rail (C: 600 engineers, 30 countries; part of Cobra IS); Tohmo,
+formerly Zeplug / ChargeGuru (C: 100,000+ charging points, six countries; the EUR 240M from ICG Infra is of unstated type and is NOT
+counted as equity); nShift, successor of Consignor (C: 500+ staff, 20,000 customers, 1bn shipments; owner not stated); Cimcorp (B: EUR
+74.3M ranking figure + Murata Machinery backing); Eitech (B: SEK 859M ranking figure + VINCI Energies backing).
+The two Route B records rest on a largestcompanies.com list figure with no year that I could not re-open (503): weak; treat as to verify.
+
+WATCH: 49. Most are small start-ups from investor portfolio pages or Clay rows whose bracket (25M-75M) nothing supports
+(Forestown Global, foryouandyourcustomers, Funavry, Frontida, Forex Japan look far smaller than the bracket).
+Goiko: revenue EUR 109M (2025) is in the Route B band but it is loss-making (EUR -36.4M) and its lender Capza took control: no route.
+Dansk Auto Logik: DKK 559M ranking figure, in the Route B band, no supporting strength found: no route.
+Nordic Trustee: own brand, subsidiary of Ocorian (IN MASTER): kept on WATCH with the parent marked.
+Martin Audio: own brand, part of Focusrite (check.py: listed).
+
+NO PAGE (WATCH, lead figure unverified): Maapohjola Oy (503), Majalis Oy (did not resolve), Supra Gamboa (did not resolve),
+Forbes Global Properties (403), Franklin Street (404), Fulton Grace Realty (403), Yubo (403), Golderos, Maderas Pacenses (bot check),
+Gennao Bio (503), Konec (503; listing status NOT checked, may trade on KOSDAQ), Golfino (404), KOKORONO Company (one investor line),
+GOD (identity rests on site redirects to Hyand / HyPlus).
+
+DUPS: on master or delivered: HOMAIR (brand of European Camping Group, IN MASTER), Footprint International (ALREADY DELIVERED as
+Footprint), Norsk Gjenvinning (largest company of NG Nordic / NG Group, ALREADY DELIVERED), Vaillant Group Belgium (national entity,
+Vaillant Group on master). Listed: Swedish Orphan Biovitrum, CompareAsiaGroup (now MoneyHero, NASDAQ: MNY; rename not stated on a page
+read), Condor Gold (AIM per the 2014 IFC page; current status not read), 'Company Name Pending' (listed Bangladeshi insurer, IFC).
+Merged away or closed: Retalix, Rewire, Mashery, Flixster, Hornschuch, Home and Furnitures, Flink. Not separate: UPS Europe, USG
+Public-Sourcing. Single-project vehicle: Compania de Gerenciamiento de Activos. Could not be identified: FLS, Footco 40, Foreigner
+(sec.gov borrower names), Contact East, Centra Software, Connexys.
+No lead came only from a held source.
+
+REFUSED HOSTS (not requested again): altor.com (bot check page), europeancampinggroup.com (403), forbesglobalproperties.com (403),
+yubo.live (403), fultongrace.com (403), protos-group.it (bot check page), maderpa.com (bot check page).
+Not requested at all (launch list): unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com,
+pitango.com, sec.gov, viola-group.com, crunchbase.com.
+Server errors, not refusals, left after one try: maapohjola.fi (503), gennao.com (503), konecauto.com (503), condorgold.com (503),
+largestcompanies.com Sweden list (503). Did not resolve: www.majalis.fi, www.supragamboa.com (guessed addresses; I stopped guessing
+domains after the second). 404 on a first address: cimcorp.com/en/about-us, franklinst.com/about, golfino.com, moneyhero.com.hk/about,
+several Wikipedia titles, nordictyregroup.com/news, youtrust.com/about, forbesmiddleeast.com/about-us.
+No curl, no script fetches, no search-engine pages. Wikipedia answered normally (5 articles read, 6 titles 404).
+
+WEBSEARCH: 6 of 6 used (Footprint funding; Genesis Digital Assets; European Camping Group / Homair; Goiko; Zeplug / Tohmo; Syneox Rail).
+Facts seen only in a search summary are NOT in the records as facts: Goiko's and Tohmo's figures were then read on the article pages;
+'Cobra IS belongs to VINCI' and 'Syneox Rail formerly Cobra Instalaciones y Servicios' were not read on a page and are marked so.
+
+check.py: run on all 80 names, with website where given, without legal suffix, and on successor and parent names (European Camping
+Group, NG Group, Footprint, Ocorian, Murata Machinery, Webull, Focusrite hits used above). POSSIBLE hits Celonis, Marti Holding, Front,
+Konecta, Centauro Rent a Car are different companies. brief_check.md not available; no F1 partner hit from check.py.
+
+OPEN FOR THE MAIN SESSION: (1) Genesis Digital Assets / SWI Digital needs a compliance and ownership look before it is used;
+(2) Tohmo moves to Route A if the EUR 240M is shown to be equity; (3) Konec's listing status; (4) year and scope of the three
+largestcompanies.com figures (Cimcorp, Eitech, Dansk Auto Logik).
