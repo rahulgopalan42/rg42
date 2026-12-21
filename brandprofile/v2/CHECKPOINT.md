@@ -6,7 +6,7 @@ The 14 Dec check-in fired at 04:15; no message from the user since 8 Dec, so res
 cut-off keys h566 and h634 to h647 (keep lines already written), model fable, launch wording of h647 dated 21 Dec, fifteen at
 once. h566, h634, h635, h636 finished first (all lines were already there except Artegic in h634); h648 to h651 launched in their
 place. `tools/qh.py 661 15 --tier1` queued the next files (scan the new in_ files for held hosts before launching them).
-Autosave loop: a background Bash loop commits research files every two minutes. Check-in trig_0111PKeBikngBekof6jD36GM at 05:20
+Autosave loop: a background Bash loop commits research files every two minutes. Check-in trig_016DrsHJZg8EcBXQAZk3kuCu at 06:21
 UTC (send_later; re-arm it each time). Before the next build, add to the checks below: NBCUniversal, ITW GSE, SAIC General Motors
 (MAIN rows in h634 that are units of listed groups: same-brand rule or parent marking); Ashley Stewart (Chapter 11, h637);
 Ecovis DCA (possible duplicate, h637); IFAD Autos (probably listed, h639 WATCH); Meine Radiologie
