@@ -1,0 +1,56 @@
+NOTES h729_queue (queue mode, 21 Dec 2026). Input 80 names: MAIN 5, WATCH 65, DUPS 10. Every input name has one line (field input_name).
+WebSearch used: 6 of 6 (Vandemoortele, Plexus Tech, Vanden Avenne, Goodnotes, Foundation Consumer Healthcare, Tecnoconfort).
+check.py run on every name with and without website, and on short and trading names; found.py on the group and parent names.
+
+MAIN (5)
+- Plexus Tech (input "Tecnologias Plexus"): Route A, EUR 285M revenue 2025, stated on its own site; 5,000+ staff, 15 countries. Owners and HQ city not read.
+- Goodnotes: Route C (25M monthly active users, 300+ staff in 30+ countries, Apple and Google awards; company press page). No revenue or funding on a page.
+- Vandemoortele (input "Vandemoortele Europe"; "Vandemoortele Lipids" in DUPS as the same group): Route A on revenue. FOR THE BUILD: the page-read figure
+  is a HALF-YEAR (H1 2026 revenue EUR 1.01bn, adj. EBITDA EUR 116.5M, ESM Magazine 18 Sep 2026): do not treat it as a year. The full-year 2025 figure
+  (EUR 2,215M) was seen only in a search summary of a PDF on vandemoortele.com, which refused the request, so it is marked estimated / search snippet.
+  Ownership and listing status were not read on a page.
+- Vanden Avenne Commodities (Kortrijk): Route A, turnover EUR 1.28bn (companyweb.be, registry accounts). About 25 staff: a trader. Low fit.
+- Vanden Avenne-Ooigem (Wielsbeke): Route A, turnover EUR 425.6M 2025 (companyweb.be). POSSIBLE SAME GROUP as Vanden Avenne Commodities: no page read says
+  so; a duplicate reviewer should decide whether the two are one prospect.
+
+WATCH (65). With some page read: The Urban Haus, Rancho BioSciences, HUNAULT, Maripol & Royal, GlobalXperts, Glorium Technologies, Chamber Cardio (USD 60M
+Series A, Feb 2026), GIVAX, Message Direct, Kukka, RapidAir, GO ROCK IT, Foundation Consumer Healthcare, Sanco Holding, Tecnoconfort, Tecopsa, Corestream,
+Cornhill, NRC Media, Sayurbox (input "Kulawarga Asia"), Revelo (input "Contratado LLC"), Laku6, FOXO, Foxy, Fraazo, Tienda Pago, Hydrasun, HydraWell, Groku,
+Groupe ABF, Aerow, FragilePAK, Martinex, Marva Group, Martínez Somalo, Goaco, Goognu, Champ AI, Chameleon, Global Talent Track, Metomic, Numaferm,
+40 South Energy, RyCarma, Language Confidence, Raybestos Powertrain, Convergence Communications, Core Pharmsanoat, Good Doctor Cloud Health, Metpro,
+Nutwork, 4books, KURASERU.
+NO PAGE (written to WATCH with the lead only, nothing verified): Scala Eiendom, Åsen & Øvrelid, Gritit, 3P Biopharmaceuticals, Run, Glycogene, GO Concept,
+GoFeast, S. Horowitz & Co., TiendaMIA, Foundational Education Group, Lanxiao Aviation. (KURASERU, 40 South Energy and Cornhill have an investor listing only.)
+
+DUPS (10): Vandemoortele Lipids (same group); ContourGlobal Togo (unit of ContourGlobal, IN MASTER); Tiaxa (site redirects to bemobi.com); Hydro Holding
+(site redirects to a Danfoss product page); Cosential (acquired by Unanet per JMI); Ready Pac Produce (product brand, corporate links go to Bonduelle);
+Google Artificial Intelligence (part of Google, F1 partner); Foursquare Labs (already researched, h556_queue); Global Retail & Consumer Insights and Good AI
+(could not be identified: LinkedIn lead only, no site).
+No lead in this file came from a held source.
+
+Points for whoever reviews
+- Foundation Consumer Healthcare: the USD 1.045bn sale to Prestige Consumer Healthcare (March 2026) is the price of the brands it SOLD; it is recorded as
+  a signal, not as a financial figure. Size of the remaining Plan B business unknown. Owners (Kelso, Juggernaut) from a search summary only.
+- Hydrasun is a D2Zero company; D2Zero was researched in h422_queue. Kept in WATCH as a subsidiary with its own brand and the parent marked.
+- Laku6: Golden Gate lists it as an exit and its site links to Carousell (ALREADY DELIVERED): owner not confirmed.
+- NRC Media: current owner not read; check whether it is Mediahuis (IN MASTER) before any use.
+- Good Doctor Cloud Health sits inside Good Doctor Pharmaceutical Group (China): the group was not researched and may be the better lead.
+- Unanet (acquirer of Cosential) is on the discovery register, not researched.
+- Plexus: a search summary reported the purchase of a majority of BI4ALL (Aug 2025) and "more than 4,000 professionals"; the article answered HTTP 500,
+  so neither is in the record.
+- Chamber Cardio: only the USD 60M Series A is on a page; any earlier round would have to be added by a later look.
+
+REFUSED OR FAILED HOSTS (not requested again; nothing read from them)
+403: vandemoortele.com, tiendamia.com, gofeast.io
+bot check ("Please wait while your request is being verified"): tecnoconfort.com, scalaeiendom.no, hydrawell.com, tlv.partners, p101.it, s-horowitz.com, gttconnect.com
+page reader could not fetch (its own check): mediahuis.com
+HTTP 503: gritit.com, 3pbio.com, glycogene.com, fortil.group, largestcompanies.com; HTTP 500: econews.pt
+did not resolve (guessed or listed addresses; reported only, no setting asked for): groupe-abf.com, vandenavenne.be, marva.fi, kuraseru.co.jp, 40southenergy.it, foxy.in
+404 on the address tried: run.ai, ranchobiosciences.com/about/, raybestospowertrain.com/about-us, plexus.es/sobre-nosotros, foundationch.com/news/,
+sanco.no/about-us/, martinezsomalo.com/empresa/, en.wikipedia.org/wiki/Vandemoortele, chaindrugreview.com article, corp.corestream.com/about/
+Not requested at all (instruction): unquote.com, sec.gov, trendstop.levif.be (lead sources of 12 input names), crunchbase.com, linkedin.com.
+martinex.fi returned an empty page; aoas.no is another company (Arve Opsahl AS).
+
+Not done: news pages for most WATCH companies (one or two fetches per company); owners of Plexus Tech, Vandemoortele and both Vanden Avenne companies on a page;
+pages 2+ of the Gobi portfolio for Lanxiao Aviation; the Endeavor list for The Urban Haus / TiendaMIA details.
+Scratch: scratch_h729/ (add.py, w1.py, w2.py, w3.py, args.txt). No web pages saved. Git not run.
