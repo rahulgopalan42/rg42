@@ -1427,3 +1427,4 @@ launched: h741_queue | finished: h726 (MAIN 7: Nordic Tyre Group, Genesis Digita
 launched: h742_queue | finished: h727 (MAIN 6: Van Genechten Packaging, Galapagos Capital (AUM), Host Europe (GoDaddy 2017 purchase, old), MEDIFOX DAN (ResMed purchase price), Hoyer Motors, Fundrise; WATCH 62 (17 no page), DUPS 12)
 - 21 Dec 05:33 UTC: altor.com refused h726 and h727: added to the do-not-request list of the launch wording from h743.
 launched: h743_queue | finished: h729 (MAIN 5: Plexus Tech, Goodnotes, Vandemoortele (page figure is H1 2026), Vanden Avenne Commodities and Vanden Avenne-Ooigem (one group? pair review); WATCH 65 (12 no page), DUPS 10)
+launched: h744_queue | finished: h731 (MAIN 6: Grupo Agroponiente, Grupo IAN, Mission Mars (USD 151M), Bilprovningen (TUV Rheinland unit, parent delivered), Group Avows and Grupo TECDATA (Route C own-site claims); WATCH 65 (18 no page), DUPS 9)

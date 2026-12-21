@@ -1,0 +1,35 @@
+NOTES h731_queue (21 Dec 2026). 80 input names, every one has a line.
+
+RESEARCHED
+MAIN 6: Grupo Agroponiente (A revenue, EUR 515M FY2025/26, freshplaza), Ian = Grupo IAN / Industrias Alimentarias de Navarra (A revenue, about EUR 280M 2025, Alimarket), Mission Mars (A revenue, GBP 116.5M = USD 151M at the fixed rate: barely over), Svensk Bilprovning / Bilprovningen (B: revenue SEK 857M from a list + sold to TUV Rheinland for SEK 1.2bn; parent is ALREADY DELIVERED b01), Group Avows (C: own-site claims of 1000+ staff, 6 countries), Grupo TECDATA Engineering (C: 550+ staff, 5 countries, named customers).
+WATCH 65: 47 with at least one page read, 18 with no page (below).
+
+LEFT OUT (DUPS 9)
+listed: Tobii AB, Cosmo Films (now Cosmo First)
+merged away: Vedior (Randstad 2008), Samanage (SolarWinds 2019)
+not a separate company: VDL Bus & Coach (VDL Groep is on the master), Totalenergies Marketing Espana
+not a non-public prospect: Regency (= Regency Energy Partners, former NYSE-listed MLP, Harvest realized 2013)
+not a commercial prospect: Growth Awards GR (awards programme of Eurobank and Grant Thornton)
+could not be identified: FS Squared
+No lead came only from a held source.
+
+NO PAGE (WATCH line written, lead unverified): LedgerOwl, Groupe MC3, Matka Makela Oy, Mattvest Oy, Tk Accelis Materials Iberica, Trans X Tar, Groupe Panhard, Grove Bay Hospitality Group, Groves Capital, GSL Healthcare Services, Ablute, About Aqua Food, OceansApart, COVINOC SA, Lenddo, Craegmoor, Mitrefinch, Sansa Security.
+Also thin (only the investor listing read): GovPort, Legit, Topster, LacuS, lamp, Grand Charter, Gr4vy, Levur, RegEd, Frinks.ai, FreshMenu. Groupe Saint Aubin: search summaries only (figure marked estimated, 'search snippet of ...').
+
+REFUSED HOSTS (final; not requested again): grupoagroponiente.com (bot check), altor.com (bot check on the second page asked; the first page had answered), portugalventures.pt (bot check), mattvest.fi (bot check), grovebaygroup.com (403), grovescapital.com (403).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com, sec.gov, viola-group.com, mergr.com. No crunchbase.com page fetched.
+Safety check rate-limited once for growin.com and grgmea.com; the single later WebFetch attempt worked for both (no curl used).
+503 (left, not retried): missionmars.co.uk, vdlbuscoach.com, matkamakela.fi. 404 on guessed addresses: several (bilprovningen /om-oss, correoargentino /institucional, argentina.gob.ar, solarwinds, oneadvanced news, janes, lenddoefl, lablup/about, ablefy/about-us, gr4vy/about, reesscientific/about, anderapartners, three Wikipedia titles). idmarket.com: redirect loop. grupoian.com, covinoc.com, frinks.ai, reged.com/about, freshmenu.com: page came back with a title or tagline only.
+Hosts that did not resolve in this session (reported only, nothing to change): www.ledgerowl.com, www.panhardgroupe.fr, www.groupe-saint-aubin.fr, www.gsl-healthcare.com, www.topster.com.br (the first, second and third were guessed addresses).
+curl was not used. WebSearch: 6 of 6 used (Agroponiente, IAN, Mission Mars, Grunt Style, Groupe Saint Aubin, Frontgrade).
+
+OPEN POINTS FOR THE BUILD
+- Mission Mars: USD 151.45M at GBP 1.30; the financial period is not stated on the page read (a search summary said year to 28 Sep 2025).
+- Ian: current owner unknown (Portobello page says 'Divested', buyer not named).
+- Bilprovningen: subsidiary of TUV Rheinland (already delivered) under its own brand: keep-or-drop is the usual subsidiary question.
+- Frontgrade Technologies, FS WhiteWater (WhiteWater Express, 150+ sites), Frontline Road Safety (50+ locations), Refresh Mental Health (200+ locations, Kelso exited, new owner not on a page), Correo Argentino (state postal operator, 18,000 staff in 2018) probably meet a route but no current page-stated figure or second indicator was found: WATCH.
+- Charta Health: only a USD 55M Series B is stated; total equity unknown.
+- Corporacion Supermercados Unidos: only a 1998 IFC disclosure; present existence and owner not confirmed.
+- Input sector wrong and corrected for: Correo Argentino, Miracle Design & Play, Corporacion Supermercados Unidos, Samotics (Dutch, not Israeli), Levur (levur.com is another company).
+- F1 ties (check.py): Vedior -> Randstad (Racing Bulls partner); 'Mission Mars' POSSIBLE MISSION (Alpine) is a different company; cplace names Mercedes-Benz Group, Volkswagen Group and BMW Group as customers.
+Scratch: scratch_h731/ (helper scripts only; no web pages saved). git not run.
