@@ -1,3 +1,52 @@
-NOTES h651_queue (21 Dec 2026) - in progress
-REFUSED HOSTS (final, not requested again): transtrack.co (403), unquote.com (429), altor.com (bot check page), waterton.com (403), azaleahealth.com (403)
-Would not open (server error, not retried): iddinkgroup.com (503), ranheim.com (503)
+NOTES h651_queue (queue mode, 21 Dec 2026). Input 80 names; every name has one line.
+
+COUNTS: MAIN 12, WATCH 47, DUPS 21.
+
+MAIN (route): ScioTeq (C), Plat4mation (C), pme Familienservice (C), Dimoldura (C; part of Arbonia), TIMOR GAP (A state backing, low confidence),
+Babylist (A revenue USD 400M, press headline on its own About page), Equiom (C, 400+ staff / 11 locations, low confidence),
+Waterton (A, about USD 10bn real estate assets per trade press), PrimeIT (C; lead was PrimeIT España, group recorded),
+Keyes, formerly NRB Group (C; lead was Network Research Belgium), Gestair (B, sale of about EUR 100M in May 2025 plus doubled revenue),
+ENVIEM (A, turnover "1400000000" on its site, currency not stated; lead was its TinQ brand).
+
+WATCH (no route shown): Iddink Group, HyperGuest, TransTRACK, Four Nines, ChefKart, Earth AI, Roma Plastik, Moonflow, Groupe Novamed,
+Hidro Balear, Warburg Invest, InterDent, ERBC, Secret Food Tours, Ranheim Paper & Board, 山东省人民药业, 山东瑞祥医药销售, Cadence Neuroscience,
+Ideal of Sweden, Scoro, Iantrek, Tron Future, Earthodic, Ruya.ai, Moons, Interface Performance Materials, ERE, Securdia,
+Hierros y Aceros de Mallorca, Prime Health Services, Backbone Systems, Azalea Health, Calamu, Equipsme, Trytry Global, Free Standard,
+Chocolate Finance, EasyParcel, Sabbar, MoradaUno, Social Interior, plus the 'no page' rows below.
+
+NO PAGE (written to WATCH with the lead only, nothing confirmed): Socra AI (Vision Fund page names no companies), Direct Gap (site 403,
+Unquote 429), Fuji Kanko Kaihatsu (bot check), FUJICO (503 twice), Idean Enterprises (CapMan page 503), Nyama World Malawi (Norfund page
+shows no investees), Ranheim Paper & Board (both pages 503; lead figure kept).
+
+DUPS (21): listed or LISTED? 4 (Arab Insurance Group, NSIA Banque Côte d'Ivoire, Arab International Hotels, Seco);
+not a separate company 10 (Talisker, Fox Interactive Media, Fresenius Medical Care APAC, Plug and Play Friday Pitch Session, Nestlé Belgilux,
+Gerdau Gtl Spain, Axxerion, Tambrands, Pollfish, Schibsted Products & Technology); not a commercial prospect 1 (Frölunda Specialistsjukhus);
+merged away 1 (Chillr); former name of a delivered company, rename not confirmed on a page 1 (Fuji Xerox);
+could not be identified 4 (CT Technologies, CTA, FRD, Identify).
+No lead in this file came only from a held source (the two cnpp.cn leads are an ordinary article and were researched).
+
+REFUSED HOSTS (final; not requested again by any tool): transtrack.co (403), unquote.com (429), altor.com (bot check page), waterton.com (403),
+azaleahealth.com (403), directgap.co.uk (403), fujikanko.co.jp (bot check page), seco.com (403).
+Server errors, not refusals (left; kfjc.co.jp tried a second time later, still 503): iddinkgroup.com, ranheim.com, largestcompanies.com,
+iantrek.com, nsiabanque.ci, capman.com, interfacematerials.com (all 503). schibsted.com: the page reader could not fetch it.
+fujixerox.co.jp does not resolve. Several 404s on guessed about pages (hyperguest, equiom, warburg-fonds, gestair, idealofsweden, enviem news).
+nrb.be now redirects every address to keyes.eu.
+
+WEBSEARCH: 6 of 6 used (NRB/Keyes revenue; Ideal of Sweden; Waterton; Gestair; CT Technologies; Ranheim).
+Figures seen only in a search summary and marked 'search snippet of <url>', kind estimated (they count for nothing until a page states them):
+Keyes revenue EUR 645M (2025); Waterton USD 10.1bn (31 Mar 2026); Gestair revenue EUR 182M (2023, not on the article when opened).
+Ranheim's owner (Fundermax) and 290 staff also came only from a search summary and are labelled so.
+
+POINTS FOR THE BUILD / REVIEW:
+- ENVIEM: turnover has no currency or year on the page (taken as EUR); owner not stated. Recorded as the group, TinQ as alias.
+- Keyes: parent Ethias was delivered in batch 3 ("An Ethias Company" in the footer): a subsidiary with its own brand, kept and marked.
+- Dimoldura: "integrated within the Arbonia group" (check.py: Arbonia LISTED?): subsidiary with its own brand, kept and marked.
+- TIMOR GAP: Route A rests on the wording "national oil and gas company ... on behalf of the nation"; no figure. Low confidence.
+- Waterton: figure is gross real estate assets from trade press (Sept 2024), not regulatory AUM; a search summary mentioned an unconfirmed
+  aggregator claim that TruAmerica bought Waterton: check before use.
+- Equiom: 400+ staff is under the 500 guide (accepted as a finance firm); owner not found.
+- Babylist: revenue is a June 2024 press headline carried on the company's own page.
+- Fuji Xerox: I could not confirm on a page that it is the former name of FUJIFILM Business Innovation; the DUPS line says so.
+- Fresenius APAC, Gerdau Gtl Spain, Schibsted Products & Technology, Frölunda: left out on the name and the lead alone (no page opened).
+- check.py POSSIBLE for Moons (Moonshot AI, Moonstar) and Seco (Second Cup ...) were other companies.
+- Wikipedia used once (Fox Interactive Media). crunchbase.com not fetched. No git. Scratch: scratch_h651/ (helper scripts and check output only).
