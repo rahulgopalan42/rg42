@@ -50,7 +50,8 @@ off limits; read about it another way or tell the user), Velvet CARE (owner not 
 RATP Group (RATP Dev already delivered: pair review), North American Bancard (check.py "F1 PARTNER as North": probably Google's
 North, confirm), Zenith and FlaktWoods (put with DUPS on unconfirmed master matches: review), Handysoft (listing not checked),
 Nikka Home, brillen.de, DuBois (weak Route C), h679. Novant Health and Northwestern Memorial HealthCare (non-profit health systems,
-same open question as Mercy), Sundry Foods (low confidence), h680.
+same open question as Mercy), Sundry Foods (low confidence), h680. NorSea, intive, Burroughs, Metro Vein Centers, Smartvatten
+(Route C, mostly low confidence: fact check), h682.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
