@@ -1,0 +1,32 @@
+NOTES h691_queue (21 December 2026). Input 80 names; every name has one line.
+
+RESEARCHED
+MAIN 7: WorldStrides (C), Nations Roof (A, press revenue estimate), G&O Maritime Group (B), S-Kreditpartner (C), Momentis Surgical (A on an unverified funding sum), Valency International (A, press revenue FY2022; C also holds), Scabel (A on filed-accounts figures from a company-data site).
+WATCH 59 (no route shown).
+DUPS 14: RUSAL (Russian), S&P Global Ratings, Bean Group, Model 9 (BMC, already delivered), Listan (be quiet!, already delivered), Human Native (joining Cloudflare), Morecome (sold to Liberate), Desktone (exit), S-ryhmä (S Group, in master), Samsonite Europe, Saint-Gobain Africa, Saint-Gobain Performance Plastics, Saipa (Iran: compliance, for the user's decision), Livewords (now Acolad, already delivered).
+
+POINTS FOR THE BUILD / REVIEW
+- Scabel: meets revenue on paper (EUR 6.07bn 2025, 38 FTE, profit EUR 0.25M) but looks like a purchasing vehicle; owner not found on a page. Decide whether it stays.
+- Momentis Surgical: only the USD 96M Series D (Apr 2021) is itemised; USD 31.8M before it is a Crunchbase total quoted by TechCrunch. Site not updated since 2022.
+- WorldStrides: revenue (USD 580M, FY2017) and a July 2020 bankruptcy headline were seen only in a search summary; present owner not confirmed.
+- S-Kreditpartner: staff (747) and loan book (EUR 11.4bn, 2024) seen only in search summaries of DSGV PDFs (one 404, one unreadable binary); marked estimated.
+- Nations Roof: usd_m 450 is my reading of 'approaching half a billion dollars'.
+- TVT Asunnot: EUR 113M revenue (2025) but a City of Turku landlord; kept on WATCH, could be treated as not a commercial prospect.
+- Saipa: no page read (503); left out as an Iranian company, for the user's decision.
+- Eurochef: eurochef.it is a different company (Modena fryer maker), not the ready-meal firm of the lead.
+- Derive Systems: check.py POSSIBLE 'Deriv' is a different company.
+- DUPS lines for S&P Global Ratings, Samsonite Europe, the two Saint-Gobain units and Desktone rest on the name and the lead's address: the parent's page could not be read (see refused hosts).
+
+NO PAGE (WATCH with the lead's figure unverified)
+Ryono Factory, Samir Gems, Mascato, Cardiovascular Provider Resource, Beepi, Behringer Harvard Residential, Åkers AB, Maskomo, Cardon Outreach, Derive Systems, Digital Signage Networks, Gmeelan, Eurochef (the ready-meal company), Maspalomas Resort, Bee Engineering ICT, Bekudo, Kasanen Capital Oy (name on a member list only), Bohola (name on an investor list only).
+
+REFUSED HOSTS (not requested again)
+mam.co.jp (403; ryono-f.co.jp redirects there), mascato.com (bot check), aeainvestors.com (bot check), spglobal.com (403), saint-gobain-africa.com (403), derivesystems.com (bot check).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com. crunchbase.com was not fetched.
+OTHER FAILURES (not refusals; left after one try): bee-eng.pt 503, saipacorp.com 503, maskomo.com 503, largestcompanies.com 503 (two pages), 404 on worldstrides.com/press-room, nationsroof.com/about, s-kreditpartner.de/investor-relations, a-lehdet.fi About page, zidai-inc.co.jp/company, ui-investissement Galalitum page, DSGV Marktaufstellung PDF; DSGV Finanzbericht 2025 PDF came back as unreadable binary. lipocalyx.de redirects to an unrelated host (not followed).
+Hosts that did not resolve (guessed or dead addresses): forsstrom.fi, bhres.com, akers.se, plastics.saint-gobain.com, bekudo.com, ypv.lt.
+
+HELD SOURCES: no lead in this file had a held source as its only source (the three Yibin leads come from the cnpp.cn article, which was read).
+WebSearch: 6 of 6 used (WorldStrides, Nations Roof, Momentis, S-Kreditpartner, Valency, Scabel / Samir Gems).
+check.py: every name run with and without website; parents and alternative names also run (S Group IN MASTER; BMC Software, be quiet!, Acolad ALREADY DELIVERED; Rakuten F1 PARTNER, parent of Hunglead per a 2015 headline, noted in its record).
+Wikipedia was not used. No git. Scratch: scratch_h691/w.py (helper only).
