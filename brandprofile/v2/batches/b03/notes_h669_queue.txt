@@ -1,0 +1,50 @@
+NOTES h669_queue (queue mode), 21 December 2026. Input: in_h669.jsonl, 80 names; every name has one line.
+
+RESEARCHED
+MAIN (3): Minera Las Bambas (Route A: revenue US$4,447.0M and EBITDA US$2,831.2M for 2025, read in MMG's 2025 management discussion PDF; 62.5% MMG, own brand);
+  HS Financial Technologies (formerly HedgeServ; Route C: 2,500+ staff, 14 offices, about USD 900bn under administration, own site; owner not found);
+  ISMAYA GROUP (Route C: 163 venues in Indonesia + 3 in Dubai / "200+ outlets", three festivals, own pages; owner not found).
+WATCH (49): 35 with a page read, 14 with no page (below).
+DUPS (28).
+
+LEFT OUT (DUPS), by reason
+- on the master / delivered, or part of such a company: Link Snacks (Jack Link's, master), Hancock Iron Ore (Hancock Prospecting, master), Ilunion Hotels (ILUNION b03),
+  YX Energi (Reitan / Uno-X b03; see caveat), Zenex (Engen b03), Minera Chinalco Perú (Chinalco b03).
+- listed or a same-brand unit of a listed parent: LG Hausys (LX Hausys), Hyundai Motor America, LG HVAC USA, LG Solar USA, Lincoln Motor Company, Legal & General Retirement America,
+  JW Marriott Marquis Hotel Dubai (single hotel), BANCA INTESA AD BEOGRAD.
+- merged away: Leaseplan Australia, Cloudant, Openlayer, Kryon, BluePay, CloudCoreo, Kyma, Lanka Electricity.
+- not a commercial prospect / fund / vehicle: Legions (American Legion), Linguistic Data Consortium, Schulze Global Ethiopia fund, Balikatan Housing Finance (single-project vehicle).
+- could not be identified: DG Investment, Desert Star 2026.
+
+CAVEATS TO READ BEFORE THE BUILD
+- YX Energi: yx.no says Reitangruppen bought all shares in 2006 and that YX Norge merged with Best in 2024 into a dealer-run ("selveierkjede") chain called the only
+  nationwide Norwegian-owned one; it does not name today's owner. I filed it as a duplicate of Uno-X / Reitan; if YX Norge is now independent of Reitan it would be a
+  new candidate (270+ stations) and needs one more look.
+- LG Hausys: the rename to LX Hausys was not read on a page (lxhausys.com shows the LX name only; lghausys.co.kr 503). check.py gives LISTED? for LX Hausys.
+- Kryon: acquirer not read on a page (Vertex says "exited"; kryon.io does not resolve).
+- GIRASOL ENERGY (WATCH): Global Brain files it under exit type "IPO"; its own site states no listing. Listing to verify; it is on WATCH so nothing rides on it.
+- Volcan de mi Tierra (WATCH): part of Moët Hennessy, which check.py gives as F1 PARTNER; marked in category_conflict.
+- EF Kids & Teens (WATCH): only a July 2020 Permira announcement was read; USD 1.5bn valuation seen in a search summary only (not counted).
+- Search-summary-only facts, none counted as figures: Farmalíder revenue EUR 29.2M (2021); KEO 1,400 employees (2006) and ENR rank 96 (2020), Kuwait HQ;
+  Ismaya investors (Falcon House, East Ventures); HedgeServ AUA of 450bn / 700bn in job adverts.
+- Lead corrections: Fresh Tandartsen is a Dutch dental group (lead: UK software); Farmol is Italian (lead: Spain); Scanwater is Norwegian (lead: Uganda);
+  Yilong Hengye is oilfield services (lead: software); Bevel is healthcare; Tier3Tech now trades as MATA365; Leaseplan Australia redirects to SG Fleet.
+- Clay brackets shown wrong by pages: Las Bambas 25M-75M (actual revenue USD 4.4bn), HSFT 5M-10M, KEO 0-500K.
+
+NO PAGE (WATCH with the lead marked unverified)
+EES For Schools; Visiona Tecnologia Espacial; The Cool Company; Innovaciones Disras, S.L.; Inquiba; Brg Entreprenør AS; Byggservicegruppen i Göteborg AB;
+Ids Construccion Y Desarrollos; Pluimveehandel Haerinck; Sichuan Yibin Huimeixianye; Baltic Malt Sp. z o.o.; Bluehornet; Vocollect; Expert360.
+Brg Entreprenør (NOK 978M) and Byggservicegruppen (SEK 980M) are each about USD 93M on the lead's ranking: Route B band if a page later shows supporting strength.
+
+REFUSED HOSTS (final; not requested again by any tool)
+unquote.com (HTTP 429); visionaespacial.com.br (403); embraer.com (403); expert360.com (403); bancaintesa.rs (403); trendstop.levif.be (403);
+farmalider.com (bot check page); inquiba.com (bot check page).
+HTTP 503 (unavailable, not retried): bluehornet.com, lghausys.co.kr, largestcompanies.com, ylhyoil.com, thecoolcompany.ai (a guessed address).
+Did not resolve (guessed addresses, or outside the session's network): pluimveehandelhaerinck.be, byggservicegruppen.se, balticmalt.pl, kryon.io, eesforschools.org, brgentreprenor.no.
+404s: hsft.com/about, keo.com/about, several guessed Wikipedia titles, mmg.com media-release guess, nintex.com blog guess, logicmonitor.com press guess.
+Too large to open: the New Mountain Finance SEC filing (DG Investment lead), over 10 MB. crunchbase.com was not fetched.
+
+HELD SOURCES: no lead in this file had a held source as its only source (cnpp.cn pages are ordinary articles; the Marlin site map is one of the kept v02 site maps).
+
+SEARCHES: 6 of 6 used (HSFT owner; Las Bambas results; EF Kids & Teens; KEO; Farmalíder; Ismaya). check.py run on every name, with website, and on parent, former and English names.
+Scratch: scratch_h669/ (w.py, gen.py only; no web pages saved; the MMG PDF went to the tool's own results folder, not the project).
