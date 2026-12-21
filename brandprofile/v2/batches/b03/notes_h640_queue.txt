@@ -1,0 +1,54 @@
+h640_queue (queue researcher, 21 Dec 2026). INPUT in_h640.jsonl: 80 lines, all handled (every name has one line).
+Result: MAIN 8, WATCH 57, DUPS 15. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix,
+under English / trading / parent names. F1 ties checked with check.py only (brief_check.md not available): one hit, DHL.
+
+MAIN (8)
+ Deutsche Leasing (A: documented backing by the savings banks; economic result EUR 207m, new business EUR 11.4bn, 3,200 staff, FY2024/25)
+ RCF Group (A: revenue EUR 265m FY2024, company sustainability report; Investindustrial)
+ Omnia Technologies (input Della Toffola; C: 2,300-2,800 staff, 40+ production units; Investindustrial; no revenue on a page)
+ Regal (input Regal.Ai; B: USD 78.5m = Series A 38.5m Sep 2022 + 40m Oct 2024, summed by me from the company page; support: Deloitte Fast 500 2025 rank 104, growth 912%)
+ VIEW Group (input View Group Holding AS; C: 1,100 staff, 40+ offices in four countries; the NOK 1,042m list figure not re-read, marked estimated)
+ Huge (C: 14 hubs, named enterprise clients; owner AEA Investors NOT read on a page; low confidence)
+ EidosMedia (C: offices in eight countries, named publishers; owner not confirmed; thin, low confidence)
+ Medi-Market Group (input Medi-Supply Internet; C: about 200 points of sale, five countries; the link between the input legal entity and
+   Medi-Market is NOT confirmed on a page (same postcode and activity only): please check before it is listed)
+
+WATCH (57): no route shown. Worth a second look:
+ Medibel Belgium: turnover EUR 177.5m (2025, Companyweb from filed accounts) meets Route A on paper, but 8.5 FTE, an agency activity code and
+   no owner or site found: looks like a trading entity; held on WATCH until the owner is known.
+ Which Wich: only old figures (USD 486m 2021 on Wikipedia, basis unknown; USD 222m system sales 2018) and a chain shrunk to 132 units.
+ Wings and Rings, Covercraft (owner Audax only in search results), Hemink (Gimv, 370 staff), Hufcor, SIKORA (Dover / MAAG), Simco-Ion (ITW),
+ Terrano Capital (USD 1,134m raised 2021-25, PERE Credit 100), ELE Advanced Technologies (GBP 25m), UTP (Intercorp, 15 campuses), UPC.
+ Small or early companies with a page read: hema.to, Spēs, Fanfare, Candid, Magnar (USD 8m Series A), Mustard Capital Partners, Pearl Semiconductors,
+ Deinzer, Hakola, inFeedo, Foener Energía (Grupotec), Fontestad, Steil Energie, Steingass Mineralöle, Avant-garde Health, Atma Sciences, Elasmogen,
+ Relevi, GraphiteRx, StableLab, Farm8, Capgrid, Denteric, Performly, Retorio (EUR 9m Series A), Remora Robotics, DH Associates, Innovative Driven,
+ Innovative Livestock Services, INTEGRITY Global Security, Blue Labs, Blooom (site does not resolve; QED lists it as active).
+ no page (WATCH with the lead only, nothing of their own read): Rongqing Logistics Supply Chain (rokin.cn refused; ranking row read),
+ Ruima Group and Ruida Xinkong Capital Management (ranking rows read on cnpp.cn, nothing else), The BlackChamber Group (PERE 200 row only),
+ Avamar, Avarra (lsvp.com/portfolio answered 404), Delivereat (Gobi list paginated), Blue Frontier, MaqTec, Elk - geen gedoe, Atmosfera,
+ Hakonen Solutions (both sites 503), Infojini (307, no body).
+
+DUPS (15)
+ listed: Die Vienna Insurance Group, Aminex PLC, Mutandis, Ret (= Retty, code 7356)
+ F1 partner: DHL Express US
+ in master: INDEVCO Packaging Solutions (INDEVCO Group)
+ not a separate company: Statoil (under license), ELIXIA (SATS Group brand), Scanfil Åtvidaberg AB, Deutsche Bank Securities,
+   Amlak Finance & Real Estate Investment (Egyptian unit of listed Amlak Finance, same brand)
+ merged away: Astech (GKN, 2002), Granulate (site redirects to intel.com)
+ could not be identified: Covert, Dezzele
+ No lead in this file came only from a held source.
+
+REFUSED HOSTS (final; not requested again by any tool)
+ bot verification page: aeainvestors.com, whichwich.com, hufcor.com, bluefrontierac.com, pearlsemi.com, elasmogen.com, maqtec.com, mutandis.com,
+   relevi.it, clynemedia.com; rokin.cn (human-verification puzzle)
+ HTTP 403: trendstop.levif.be, mergr.com, mediapost.com, theshopmag.com; HTTP 402: dezzele.com; sign-in wall: campaignasia.com (headline only, not used)
+Not refusals, no content: largestcompanies.com, terranocapital.com, hakonen.fi, kuljetushakonen.fi, viewgroup.com, grupotec.es (503);
+ infojiniconsulting.com (307); rcf.it/en/company (redirect loop); blooom.com and ele-advanced.com did not resolve (a researcher's report, not a request
+ to change settings); deinzer.eu and hl.com returned empty pages; speschina.com returned one word.
+Tools: WebFetch throughout. One curl with a declared research-client agent for the RCF Group sustainability report PDF (15 MB, too large for
+ WebFetch; rcf-group.it had answered normally); the copy was deleted after reading. Three ranking PDFs (PERE Credit 100, PERE 100/200, Deloitte
+ Fast 500) were read from the copies WebFetch saved. lsvp.com's page text pointed to a site search address and a .md listing: not used.
+Search-result summaries were not used as facts: Covercraft's owner (Audax), VIEW Group's owner (Explore Equity Partners) and group revenue,
+ Huge's sale date and the Hero Digital merger are marked as not read on a page.
+Not done: news pages for WATCH companies (only where the page opened showed them); Trends Top and elEconomista figures for the Belgian and
+ Spanish leads; owner checks for the three Chinese names.
