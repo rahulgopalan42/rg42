@@ -1317,3 +1317,4 @@ launched: h648_queue | finished: h566 relaunched 21 Dec: all 80 already had line
 launched: h649_queue | finished: h635 relaunched 21 Dec: all 80 already had lines (MAIN 5 WATCH 54 DUPS 21); notes only
 launched: h650_queue | finished: h636 relaunched 21 Dec: all 80 already had lines (MAIN 6 WATCH 48 DUPS 26); notes only
 launched: h651_queue | finished: h634 relaunched 21 Dec: complete 80/80 (MAIN 11 WATCH 49 DUPS 20; only Artegic was missing, to WATCH). Notes flag MAIN rows NBCUniversal, ITW GSE, SAIC General Motors as listed-group units: same-brand check before build
+- 21 Dec 04:22 UTC: qh.py 661 15 --tier1 wrote h661-h675 (80 each; queue left 21,906); held-host scan of the new in_ files: 0 lines. Pending reordered h652-h675.
