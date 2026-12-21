@@ -1,0 +1,71 @@
+NOTES h683_queue (21 Dec 2026)
+
+RESULT: 87 input names, 87 lines. MAIN 7, WATCH 64, DUPS 16. WebSearch used: 6 of 6 (Reynaers turnover, Buyers Edge funding, Bnode / Staci, MetroStar, the Ardian names, LETI Pharma). No curl, no script fetches: WebFetch only.
+
+REFUSED (final; not requested again by any tool):
+- e-emphasys.com 403; prescrypto.com 403; bicec.com 403; etechgroup.com 403; orientalmotor.eu 403 (where orientalmotor.de redirects)
+- 3i.com 403; morganstanley.com 403; businesswire.com 403; rubrik.com 403
+- micropoise.com HTTP 429
+- bot verification page: meyra.com, teknopower.fi, jovira.es
+NOT REQUESTED because an earlier run met a refusal there: ardian.com (403 for the v17 sweep on 29 Nov), unquote.com (429 for h667), nazca.es (bot check for h667).
+  So the seven Ardian-portfolio leads were researched from the companies' own sites and other pages, not from Ardian's page.
+WOULD NOT OPEN (not a refusal; left alone): originalfilm.com 503, bhbf.bf 503, valetagroup.com 503, portaleducacao.com.br 502;
+  did not resolve: www.forexfinance.fr, virtualarts.fun (after the second one I stopped guessing domains);
+  empty or one-word page text: rexel.be, vais.ai, herp.co.jp, freshket.co (tagline only);
+  parked for sale: tacna.com, datos.io, vinartis.com.
+  404 (page gone, site answered): metrostar.com/about, opaeducacao.com.br/home, harnham.com/about-us, eplansoft.com/about, reynaers.com/about-us/reynaers-group,
+  leti.com/en/about-us, harperjames.co.uk/about-us, formeld.com/en/company, takeda.com/nb-no, lear.com/locations, openstudioapp.com, foxglove.dev/blog/series-b,
+  koronainvest.fi/en/portfolio, norfund.no/investments/texplast-industries, buyersedgeplatform.com/news, nl.wikipedia Reynaers_Aluminium, en.wikipedia Datos_IO.
+Wikipedia answered (en: Reynaers Aluminium, Optimizely, Matomy Media, BIAT, Ontario Health; de: Formel D, Meyra).
+
+MAIN (7)
+- Paxon (input: Staci), Route A revenue: EUR 784M "Turnover 2025" on staci.com; Staci "is now Paxon", Bnode's 3PL brand (Sep 2026). Bought by bpostgroup from Ardian on 1 Aug 2024
+  (press.bnode.com). Parent listing NOT read on a page (check.py matches Bpost as listed). EUR 1.3bn enterprise value seen in search summaries only (marked estimated, 'search snippet of').
+  Judgement for the build: a subsidiary of a listed group under a brand of its own, renamed three months ago.
+- Formel D, Route A revenue: EUR 348M (2023) from the German Wikipedia infobox, marked estimated; 6,899 staff on its own site; 3i main shareholder since July 2017 per Wikipedia (3i.com refused).
+- Reynaers Aluminium, Route A revenue: EUR 386.7M (2025) for Reynaers Aluminium NV, read on busibee.be (an accounts page naming KBO, NBB and the Official Gazette as sources), not on the filing;
+  group: 100% family owned, 2500+ staff, 70 countries (reynaersgroup.com). FACT CHECK the figure against the NBB filing; the 2025 net profit of EUR 154.5M looks like a one-off.
+- Buyers Edge Platform, Route A funding: USD 425M preferred equity, 8 Apr 2024 (generalatlantic.com). Caveat in exception_note: preferred equity from credit / tactical funds, and Bregal Sagemount
+  exited in the same deal, so part may be a buy-out. Falls back to Route C (1,000+ staff, USD 60B+ aggregated spend volume). On the user's older sheet per check.py (allowed).
+- Andover Properties, Route C: 180+ properties / 15M sq ft, USD 1.7B+ equity deployed since inception, nearly 400 staff (own site). No AUM or revenue published.
+- Appsfactory, Route C (low end): 450+ staff, 11 offices in six countries, named enterprise clients (Mercedes-Benz AG, RTL, TARGOBANK, Condé Nast).
+- Apptunix, Route C on two self-reported indicators (700+ engineers, offices in four countries): weakest of the seven.
+signals_checked "yes": Paxon, Formel D, Reynaers, Andover. "no": Buyers Edge (news page 404), Appsfactory, Apptunix.
+
+WATCH (64), with a page: Foxglove (USD 40M Series B only), MetroStar (Veritas; USD 52.6M prime-contract revenue; merging with Steampunk, USD 205M obligations: re-check the combined size),
+  Vault Wealth (USD 1.29B under advice), LETI Pharma (family-owned; no revenue on a page), Meyra (H.I.G.; 270 staff 2022), FrankieOne, Virtusize, Valeo Health, Harnham, Harper James, VETRO,
+  Verantos, Vestberry, Formance, CubicPV, BlockCypher, CUE Labs, BW Events Tech, e-PlanSoft, opcyc (unit of mVISE AG), apsolut (part of listed All for One Group since 2026), EPH Elektronik (Valeta Group),
+  Synergie Cad Group (Ardian Semiconductor since Jan 2025), T2O, SPMR (fuel pipeline operator), Epic Autokoulu (127 sites), Bodegas José L. Ferrer, Jot Works, Kupando, HerLifeLab, VIVERTA (Lekcha),
+  Praso, Dawaai, Freshket (tagline only), Texplast Industries, Prescrypto (investor line only), OPA Educação, Orange Impex (OIPL), Osaka Special Alloy, Anicalls, Appian Infotech, Applied Biologics,
+  Apptivo, AppZime, Materialspace (stealth; investor line only), Yibin Chenzhu Construction Engineering and Yibin Dekang Food (cnpp.cn ranking line only; an ordinary article, not a held source).
+  Virtusize has named customers and three countries but nothing showing its own scale: kept on WATCH by judgement.
+NO PAGE (WATCH, everything unverified; 18): VAIS, Portal Educação, Terramar, Virtual Arts, Forex Finance, Banque de l'Habitat du Burkina Faso, e-Emphasys, BICEC, Open Studio, Original Film,
+  Teknopower (lead figure EUR 83.1M, exceptional band, no support found), Vinartis (domain for sale), HERP, Prescrypto (own site refused; investor line read), Micro-Poise, E Tech Group, Jovira,
+  Oriental Motor (Europa) (by its name the European arm of Oriental Motor of Japan; not confirmed).
+
+DUPS (16)
+- on the master: Blockchain (= Blockchain.com), Episerver (= Optimizely), OptumRx (POSSIBLE Optum)
+- listed: BIAT (Bourse de Tunis, per Wikipedia)
+- not a separate company: Rexel Belgium, Takeda AS, Lear Corporation Pontevedra (these three on check.py's match and the name; listing not read on a page), Kumovis (site redirects to 3D Systems, an F1 partner per check.py)
+- closed or not operating: Matomy Media Group (shell since Dec 2019), Datos IO (domain for sale)
+- not a commercial prospect: Ontario Health (Crown agency)
+- rights holder: The Malachite Group (event organiser: Afro Nation)
+- could not be identified: Villa Emiliani, Sword, Tacna, Store (Ardian-portfolio names with no country or description; reading Ardian's page would settle them, which I did not do: see above)
+No lead in this file had a held source as its only source. The Deloitte Fast 500 PDFs, the SEC filings, the IFC pages and the Norfund spreadsheet named as lead sources were not opened by me and are not in `sources`.
+
+Crunchbase and Clay rows: every "USD 10bn+" Crunchbase range in this file was wrong for the company (a teacher-training site, a 50-person agency, a call-centre software unit); kept as an
+  estimated fin entry marked as a database row, never counted. discovery_source 'Crunchbase cross-check' for those leads. crunchbase.com was not fetched.
+
+Renamed in the record (input name kept in `input_name` and aliases): Staci -> Paxon; Buyers Edge -> Buyers Edge Platform; José L. Ferrer -> Bodegas José L. Ferrer; Opa -> OPA Educação;
+  Orange Digital -> Orange Impex (OIPL); Valeo Wellbeing -> Valeo Health; Vault -> Vault Wealth; Frankieone -> FrankieOne; Epic Driving School -> Epic Autokoulu; Viverta -> VIVERTA;
+  Leti Pharma -> LETI Pharma; Meyra Group -> Meyra; T2O media -> T2O; SPMR -> Société du Pipeline Méditerranée-Rhône (SPMR); Synergie Cad -> Synergie Cad Group; Vetro -> VETRO;
+  herp -> HERP; E-Tech Group -> E Tech Group; legal suffixes dropped (Teknopower, Jot Works, Applied Biologics, Apptivo, Appian Infotech, apsolut, Texplast Industries added).
+Sector corrected from the lead where the page showed another business (Harnham, Harper James, Praso, Anicalls, EPH, Osaka Special Alloy, SPMR, T2O, Synergie Cad and others filed 'Diversified & Other').
+
+Open points for the caller:
+1. Whether ardian.com may be read with the page reader (v07 read it normally; v17 met 403). I treated it as refused. Four Ardian names stay unidentified because of that.
+2. Reynaers: confirm EUR 386.7M on the NBB filing; Formel D: confirm revenue and current owner on a company or owner page.
+3. Paxon / Staci: parent listing to confirm; decide Paxon versus Bnode as the prospect.
+4. Buyers Edge: whether USD 425M of preferred equity with a simultaneous investor exit counts as equity funding (Route C holds either way).
+5. Oriental Motor (Japan), the likely parent of the 'Europa' lead, is in no file: a lead for a later queue.
+6. Yibin Dekang Food may belong to the Dekang agriculture group (ranks 76 and 78 are also Dekang companies): parent and its listing not checked.

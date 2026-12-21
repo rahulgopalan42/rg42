@@ -1,0 +1,37 @@
+NOTES h685_queue (21 Dec 2026). Input 80 lines; every line has a record: MAIN 8, WATCH 52, DUPS 20.
+
+MAIN (8): Foxway (C), Parker's Kitchen (C; input "Parker"), Verto (C), Tallberg Group / Oy Julius Tallberg Ab (A revenue, EUR 174M on its site, year not stated),
+Riou Glass (C; the EUR 270M revenue was seen only in a search summary and is marked estimated), Blue Nile (A revenue, 2021 figure, subsidiary of Signet with its own brand),
+FPEE (A revenue, EUR 180M per Le Journal des Entreprises, year not stated), Penn State Health (C; legal status not confirmed: see its compliance note; may be judged "not a commercial prospect").
+
+WATCH (52), no route shown. With a page-stated figure below the thresholds or in the exceptional band without support:
+LAP (EUR 69.6M, 2025), Cora Health (input Healthshare; GBP 56.2M for six months, loss-making), Blue Water Autonomy (USD 50M Series A only),
+Ericsson Services Italia (EUR 45M, 2019), Esa Kuokka (EUR 22M, 2017).
+no page (lead figure kept, marked unverified): Parker & Company (503), Ove Skår AS, Sambus AB (503), Peace Cable (503), Aroon Aviation Services (500),
+Eagle Infrastructure Services, Eagle Midstream Canada (SEC filings too large to open), Deepfence (403), Money Mailer (403), Arteria Technologies (redirect to a bot check),
+Healthcare Knowledge International (only the Inflexion list line), want.jp (503; investor list only), Futureverse (503; investor list only), HISHOH Biopharma (investor list only).
+The rest of WATCH had a company page but no figure of scale.
+
+DUPS (20): listed 2 (Banvit, Robertet); F1 partner 1 (Pepsi); already delivered / in master as a national entity 2 (Logicalis Spain, Arvato Systems Malaysia);
+not a separate company 7 (Foxway IX, Rio Tinto Diamonds, PayPal - Russia, Payroll.Intuit, Logista Freight, Baobab Banque Madagascar, PERFORMANCE Foodservice);
+merged away 2 (Winterbotham Darby -> believed The Compleat Food Group, IN MASTER; Cyphort -> Juniper); fund or single-project vehicle 3 (BanyanTree Growth Capital II,
+Tororo Solar North, Eagle Point Trinity Senior Secured Lending); not a commercial prospect 1 (Pangyo Techno Valley); could not be identified 2 (FutureHub, Arsheen Nasir ...).
+(Count by line: 20.) No lead came from a held source. No rights holder in the input.
+
+REFUSED HOSTS (not requested again): trendstop.levif.be (403), sumeruequity.com (403), compleatfood.com (bot check), pitango.com (bot check),
+bluenile.com (bot-manager redirect), deepfence.io (403), moneymailer.com (403), finessart.ai (bot check), mergr.com (403).
+Would not open, not refusals: largestcompanies.com (503, twice, then left), parkerandcompany.com (503), sambus.se (503), peacecable.com (503), futureverse.com (503, twice),
+want.jp (503), touax.ma (503), aroonaviation.com (500), bwa.com (503; the company's site is blw.ai), sec.gov filings (over the reader's size limit),
+lejournaldesentreprises.com article 2129109 (empty text), capiton.de LAP page (image only); 404s: banvit.com/en/investor-relations, nordiccapital.com/portfolio/foxway,
+bloomscape about, verto.co/about-us, riouglass.com/en/group, corahealth about-us, junttan about-us, preyproject about, pennstatehealth facts page, Wikipedia Simform and Penn State Health,
+logista transport page, performancefoodservice about-us. Hosts that did not resolve (my guessed domains, probably non-existent; reporting only): www.oveskaar.no, www.juliustallberg.fi.
+The Inflexion portfolio PDF was saved by the page reader itself in its tool-results folder; I read one line of it with pdftotext and saved nothing.
+
+WebSearch: 6 of 6 used (Parker's Kitchen, FPEE, Riou Glass, Eagle Infrastructure Services, Blue Nile, Cora Health). Figures seen only in a search summary are not recorded as page figures
+(Riou Glass EUR 270M is marked 'search snippet of'; Parker's third-party revenue estimates and Eagle Infrastructure's are left out).
+
+check.py: run on every name, with website, without legal suffix and in other forms (output in scratch_h685/check1.txt). Leads for the register seen on the way: Baobab Group (NEW),
+Simform (NEW, combined with Armakuni), Building Energy (NEW), Connect Health / Cora Health (NEW).
+
+To verify later: Tallberg's EUR 174M revenue (year and composition; high for 30 properties and 13 staff); Penn State Health legal status and revenue; Riou Glass and FPEE revenue on a
+company or accounts page; Blue Nile current sales; Foxway revenue in its 2025 annual report (not opened); Verto funding total.
