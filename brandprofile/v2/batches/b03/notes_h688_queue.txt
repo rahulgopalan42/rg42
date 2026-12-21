@@ -1,0 +1,54 @@
+NOTES h688_queue (queue mode), 21 December 2026. Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (6): Xage Security (A, equity funding: USD 155M total stated by the company, per The Next Web; last round USD 65M, 9 Dec 2026);
+  Dewpoint (A, equity funding: rounds added from its own About page, 60 + 77 + 150 = USD 287M, last round 2022);
+  S.A. Corman (A, revenue EUR 590M on its own site, year not stated; subsidiary of listed Savencia since 1990);
+  Etanco (A, revenue about EUR 258M to Sept 2021, a deal note: OLDER than three financial years, kind estimated; sold by ICG to Simpson Manufacturing,
+    completion and the parent's listing not read on a page; conf low);
+  K. Hartwall Oy Ab (B, revenue EUR 105.2M FY2025 from Asiakastieto, +22.4%; but operating losses 2023-2025: weak Route B; its line of business was
+    not read on any page because its own site is behind a bot check, so sector is "Diversified & Other" and needs a look);
+  Wallester (C, indicators only: 200+ staff, 11M cards, 3.1bn transactions, three countries, growth rankings; no financial figure).
+WATCH (46): no route shown. Closest to a route: myKaarma (1,500+ dealerships, H.I.G.; needs one more indicator or a figure), Island Offshore (18 vessels;
+  lead's NOK 942M ranking row could not be re-read), Kim Johansen (lead's DKK 606M row), Let's Go Fitness (49 studios / 600 staff, undated), Frendy (350 staff),
+  AVRAMAR (large producer, ownership contested), Madrid Eco Platform and Mafriges (elEconomista shows a rank but no revenue figure), VRIFY (USD 30M raised).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, per brief_b04):
+  Aventus Security LLC. (site: bot check); Vizera (212.vc and vizera.com: bot check); Mspark (mspark.com bot check, globenewswire.com 403; Court Square page empty);
+  Eszet Handelsgroep (lead source unquote.com is refused; De Hoge Dennen site names no holdings); K&R Riihola Oy (name only on the member list);
+  Wiismile (wiismile.fr 403; Eurazeo page empty to the reader); Houstep (houstep.co.kr did not resolve); Yoriso (yoriso.com 403; portfolio listing only);
+  ETLB (unquote.com refused; not on Montefiore's page); Hofmann (Hg page shows 16 of its companies; hofmann-menue.de 503).
+
+LEFT OUT (DUPS, 28)
+  listed: hope (HOPE, INC., code 6195), Trustco Group Holdings, Basic Petroleum International (NASDAQ per a 1996 IFC page; status today unknown).
+  not a separate company: MSD Performance Products (brand), Pringles (brand), Progressive Agent, Prudential Annuities, Quicken Loans (trademark of Rocket Mortgage),
+    RBC Bank, RBC Global Asset Management, Bayan Rongxing Village & Township Bank (Harbin Bank), Bazian Cement (Lafarge plant company).
+  merged away or closed: MetaSight (Guardant Health), Capsule Tech (Qualcomm), Datometry (Snowflake), Lessor Group (now Paychex Europe), Capsilon (exited, site gone),
+    Metrodan Beersheba (shut 2016).
+  single-project vehicle: Tsemex Hotels and Business Plc.  not a commercial prospect: RAG-Stiftung (foundation; page 404, not read).
+  Russian: RAO Energy System of East (not researched).
+  could not be identified: Metalink, EB Development, EBS, Eclipse (SEC filing borrower names), Westendcarree, Punch Your Friends, Bluetrain Mobile.
+  Held sources: no input lead had a held source as its only source.
+
+REFUSED HOSTS (not requested again after the refusal; none read by another tool)
+  aventussecurity.com (bot check); procuritas.com (bot check); 212.vc (bot check); mspark.com (bot check); savencia.com (bot check); k-hartwall.com (bot check);
+  vizera.com (bot check); wiismile.fr (403); yoriso.com (403); seafoodsource.com (403); globenewswire.com (403); fishfarmermagazine.com (pay wall; only the
+  headline was shown and nothing from it is used as a fact); pringles.com (405); sec.gov (WebFetch: file over the reader's size limit; then ONE curl with a declared
+  automated-client agent answered 403, which I treat as a refusal: nothing was read and sec.gov was not requested again. EB Development, EBS and Eclipse are
+  therefore unidentified).
+  Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, crunchbase.com.
+  Did not resolve from this session (reporting only, no change asked): houstep.co.kr, www.saukkogroup.fi, www.datablanket.ai, www.capsilon.com, www.westendcarree.de.
+  503 or 404, not refusals: largestcompanies.com (503), george-medicines.com (503 twice), letsgo-fit.ch (503), hofmann-menue.de (503), rag-stiftung.de and rbcgam.com (404 on the path tried).
+
+WEB SEARCHES: 6 of 6 used (Xage funding; Etanco; Avramar; Mspark; K. Hartwall; Yibin Libao). Figures seen only in a search summary were NOT recorded as facts:
+  Etanco's 800 employees and EUR 725M / USD 818M sale price; Mspark's 2024 sale to Creekstone; Cooke's purchase of Avramar; Xage's USD 155M was then read on The Next Web's page.
+
+CHECK.PY: all 80 names NEW except Prometeo (POSSIBLE Prometeon Tyre Group: different company) and Dextr AI (POSSIBLE Dextra Group: different company);
+  Kellanova (Pringles' owner per the lead's context) is IN MASTER; Harbin Bank LISTED?. No F1 PARTNER answers.
+
+OPEN POINTS FOR THE BUILD
+  - Etanco: revenue older than three financial years and from a press deal note; parent listing "requires verification".
+  - K. Hartwall: Route B rests on growth while the company is loss-making; products unknown.
+  - Corman: EUR 590M has no year on the page.
+  - S.W.D.E. is a public water utility: possibly "not a commercial prospect"; left on WATCH.
+  - Signals: news pages read for 4 of 6 MAIN (not Corman: no news page; not K. Hartwall: site refused).
