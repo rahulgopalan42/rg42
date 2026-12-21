@@ -3,3 +3,16 @@ REFUSED HOSTS (never request again): unquote.com, businesswire.com, companydata.
 REFUSED during run: olmfoods.com (verification screen), synchronybank.com (403), aeainvestors.com (verification screen); treated as refused, not retried: largestcompanies.com (503), jackwills.com (503)
 Not resolved (network): www.intekbio.com (reporting only)
 404 (not a refusal): npm-capital.com former-investments/medux, wisesgr.com/en/portfolio, taiko.co.jp/news
+More refused or left alone: cocos.capital (403), codecrafttech.com (verification screen), joeandsephs.co.uk (403), runahr.com (403); 503 and not retried: specialfruit.be, pescadosvidela.com, bjornkraft.se; signumi.com 410, fruitnet.com 405 (left); not resolved: www.bremia.se, www.codworkx.com, www.johnsonsaggregates.co.uk; empty text: hipvan.com
+(A researcher's note that hosts "have to be allowed in network settings" is the tool's wording: reporting only, nothing to change.)
+
+RESULT: 80 input names, 80 lines. MAIN 6, WATCH 48, DUPS 26. WebSearch used 6 of 6 (Medux, Group of Butchers, Fimo, OW FS Offshore, Solvus, Special Fruit).
+
+MAIN (6): Taiko Trading (A revenue JPY 71.6bn FY2025, company profile page; 100% Kajima), Medux (A revenue EUR 771M FY2023, registry extract on liza.nl; NPM Capital), Special Fruit (A revenue EUR 207M FY2025, companyweb.be; owner not read on a page), Group of Butchers (C: 4,250 staff, three countries; old EUR 280M forecast for 2020), FIMO Group / Fi.Mo.Tec (B: about EUR 100M pro forma, press Nov 2023; low confidence), Hnry (A sponsorship only: naming rights of Wellington Regional Stadium; value not published: borderline, for the build to judge).
+WATCH (48): no route shown. Of these, 'no page' (lead figure unverified): Hipvan, Cocos, Cod Workx, BjörnKraft AB, Fastighets AB Bremia, Pescados Videla, Joe & Seph's, Runa, CodeCraft Technologies, Intekbio (investor page only).
+DUPS (26): already known 3 (H - AI = H Company in master, unconfirmed on a page; Takeaway.com and Solvus delivered in b03 under the parent name); listed 2 (Zhongshan Huali, enGene); not a separate company or vehicle 6 (Synchrony Bank, Tradeka-sijoitus, Taiwan Yuandong / Far Eastern Group, OW FS Offshore, Takeda Canada, Kusinkapital); merged away or closed 5 (Rumi, MeinProspekt, Elastica, TargetSolutions, Codeship); not a commercial prospect 2 (Swiss National Bank, SPGE); could not be identified 8 (SUtalk, Chatterbox, Chelford Group, Innovo Therapeutics, Elastifile, Engage Debtco, Omega Acquisition Corporation, Runni).
+No lead in this file came only from a held source (unquote.com and trendstop.levif.be leads were researched through other pages; those two sites were not requested).
+
+Figures seen only in a search summary (not counted, marked so in the record): Special Fruit 2024 turnover (signumi), Group of Butchers 'revenue near EUR 1bn' and sale process (article 404), Fimo HQ, Medux/SHV link, OW FS Offshore and Solvus identity.
+Leads for a later run: Vector Solutions (owner of TargetSolutions; NEW in check.py), Ocean Winds (NEW in check.py; EDPR/ENGIE joint venture), Medux's UK brand Medequip.
+To check: Hnry's sponsorship-only qualification; Taiko's sales to its parent; Synchrony Bank and Takeda Canada were set aside without a page read (site refused / obvious national entity).
