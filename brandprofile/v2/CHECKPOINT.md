@@ -101,7 +101,10 @@ Europe/Bahco (Snap-on ownership not page-confirmed), Space Norway (group revenue
 only from a search summary, marked estimated: should not count), IVIM (listing unconfirmed), Enzene (parent unconfirmed), h709.
 Launch wording from h723 adds viola-group.com (refused h697 and h709). stow Group (directory-row figure: should not count;
 Blackstone ownership unread), Toyotomi Kiko (FY2022), Ergotron (WATCH: would qualify, only summaries seen), h708. TXU Energy
-(Vistra) and Krüger A/S (Veolia) own brands, marked, h710.
+(Vistra) and Krüger A/S (Veolia) own brands, marked, h710. UPMC (non-profit, as Mercy), Carvajal (listing not read),
+Pellera Technologies = Converge Technology Solutions on the master (renamed after going private in April 2025; DUPS), h711.
+PeopleShare and Medadom (Route C, low confidence), h712. CAMP4 Therapeutics (listing not confirmed: check), Odaseva (USD 90M+,
+WATCH), h715.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
