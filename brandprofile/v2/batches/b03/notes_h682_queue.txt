@@ -1,0 +1,54 @@
+h682_queue - queue researcher, 21 Dec 2026. INPUT in_h682.jsonl: 80 lines, all handled (6 MAIN, 55 WATCH, 19 DUPS).
+A record written under a different name than the input carries "input_name" (the input line it answers).
+
+RESEARCHED
+MAIN (6): Yonderland (A revenue EUR 642.5M, EBITDA EUR 91.9M, RetailDetail 15 Jul 2026; PAI Partners; input "Retail Concepts" - the link
+  between the two rests on the Hoboken address and sector, not on a page statement), NorSea (C; input "NorSea Denmark A/S"; part of
+  Wilh. Wilhelmsen), Burroughs (C, low; own statements only), intive (C; input "Ammeon (now intive)"; 1,700+ staff, 14 countries),
+  Metro Vein Centers (C, low; 81 clinics in 9 states), Smartvatten (C, low; input "Envera": envera.fi now shows Smartvatten).
+WATCH (55): OfficeSmart, Ameridial, Amicorp Group, Amit Pollak Matalon, Yibin Benxin / Boxiang / Boyang (ranking only), Blidz,
+  Createrna, Happy Days, Verlat Energy, MarketMan, Hellomarket, Datamotive, Forever Network, Ureed, Pobre Juan, Virgio, Metalprint
+  (MPJ Group, bought by "HUG" in Jul 2026), Fontenille Collection, Bankers Petroleum Albania, Enra Specialist Finance, Dynamic NC
+  Aerospace, Ventrata, JORA Holding, Ohio Edison, AmpleLogic, AMUS Hiring, Overhalla Gruppen, Lanzal, Bliq, Burst Media, Harley
+  Haddow, KSK Diagnostics, MARS Security (input Marssec), Heodak Market, DataWeave, Foundry Lab, UserGuiding, Virool, VenueScanner,
+  Joremi, Omnicom Consulting Group, OneTaste, Andea, Andiamo, Reuse Trading, Restel (input Restel Ravintolat Oy), Blixt,
+  Butterflies AI, Cadent (input Cross MediaWorks), KUBO, Vetraco, Maskit, Hepalys Pharma (input Heparis Pharma).
+
+LEFT OUT (DUPS 19)
+Not a separate company: ODP Business Solutions (division of ODP / Office Depot, delivered b03), Lactalis Food Service Iberia,
+  Oji Paper, Olympus Corporation of the Americas, Retail Partners Colruyt Group, Lear Corporation Asientos.
+Listed: Crinetics, Banque Centrale Populaire (Casablanca, stated on the IFC page).
+Merged away: Kriya (Allica Bank, Oct 2025), Harmoni (Care UK, 2012), Datorama (Salesforce, an F1 partner).
+Single-project vehicles: Tamba Solar SAS, Tema LNG Terminal Company, Vespucio Norte Express and Tunel San Cristobal.
+Not a commercial prospect: Ontario (government), ANDI (business association).
+Could not be identified: Poke (Colombia), Footwork (Sagard), E-Discovery AcquireCo.
+Thin basis, said in each line: Oji Paper, Retail Partners Colruyt, Lear Asientos and Vespucio Norte were decided on the name, check.py
+  and the lead, because their pages returned 404 / 500 or did not answer; ANDI on the lead's own description.
+
+NO PAGE (WATCH, lead kept as unverified): Amicorp Group (HTTP 522 twice), Happy Days (happydays.ie did not resolve; Livingbridge
+  list shows 12 names), Verlat Energy (no site found; Ardian list shows 6 names), Dynamic NC Aerospace (dynamicnc.com is another
+  company; facts only from search summaries), Lanzal (HTTP 503 twice), Burst Media (host does not resolve), Heodak Market (host does
+  not resolve), OneTaste (403), Butterflies AI (402).
+
+REFUSED HOSTS (not requested again): theodpcorp.com (403), unquote.com (429), businesswire.com (403), onetaste.us (403),
+  butterflies.ai (402), vetraco.com (verification screen).
+Server errors, not refusals (left after a second try): amicorp.com (522), lanzal.es (503), ojipaper.co.jp (500).
+Did not resolve from this session (reported, nothing to change): happydays.ie, verlat-energy.com (a guessed address),
+  heodakmarket.com, burstmedia.com. Timed out: vespucionorte.cl. Too large to open: the SEC filing naming E-Discovery AcquireCo.
+No crunchbase.com page was fetched. No lead in this file came only from a held source (cnpp.cn and the Ardian page are ordinary pages).
+
+POINTS FOR THE BUILD OR A CHECKER
+- Restel and Overhalla Gruppen sit in the Route B revenue band (about USD 91M each on a list) and were kept on WATCH because no page
+  states supporting strength; Restel's two operating units together are about USD 153M only in search summaries (marked estimated,
+  "search snippet of"). A page-stated group figure would move Restel to MAIN.
+- Bankers Petroleum Albania has two indicators but its owner and the owner's listing today were not found on a page: WATCH.
+- OneTaste: compliance to check before any use (my recollection of press reports of a US criminal case; no page read).
+- Omnicom Consulting Group is a small independent consultancy, not Omnicom Group: the Crunchbase USD 10bn+ row is wrong for it.
+  Same for OfficeSmart and Ohio Edison (FirstEnergy's figure).
+- Bliq: the lead describes a gig-worker app; the site now sells remotely driven driverless cars.
+- venuescanner.com carried text addressed to automated readers; it was treated as page content and ignored.
+- signals_checked "yes" on 14 records; most company sites showed no dated news page.
+
+WebSearch used 6 of 6: ODP / Atlas, Restel, Dynamic NC, Yonderland, Ventrata, E-Discovery AcquireCo.
+check.py run on every input name with and without website, without legal suffix, and on the names found (Yonderland, NorSea, intive,
+Smartvatten, Cadent, Hepalys, MPJ Group, Restel, KUBO ...): all NEW except those in DUPS; Cadent POSSIBLE Cadent Gas (different company).
