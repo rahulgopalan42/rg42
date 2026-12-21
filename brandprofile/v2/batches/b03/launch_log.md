@@ -1340,3 +1340,4 @@ launched: h667_queue | finished: h653: complete 80/80 (MAIN 8 WATCH 47 DUPS 25).
 launched: h668_queue | finished: h652: complete 80/80 (MAIN 5 WATCH 53 DUPS 22). Tujia figures 2017; Sescom listing and Iguazio owner unconfirmed
 launched: h669_queue | finished: h654: complete 80/80 (MAIN 4 WATCH 51 DUPS 25). Immunic probably listed; Carbon Engineering probably owned by a listed group; Terrazas de los Andes (LVMH, marked)
 launched: h670_queue | finished: h657: complete 80/80 (MAIN 6 WATCH 48 DUPS 26). Software Mind nine-month revenue only (part-year); Gonvarri already delivered
+launched: h671_queue | finished: h655: complete 80/80 (MAIN 5 WATCH 60 DUPS 15). TP Petrol under concordat to Apr 2027 (distress); Grupo SLC mostly listed SLC Agricola (listing check)
