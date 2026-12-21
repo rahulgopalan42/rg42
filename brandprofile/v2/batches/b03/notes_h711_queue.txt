@@ -1,0 +1,59 @@
+NOTES h711_queue (queue mode, 80 input lines, researched 21 Dec 2026)
+
+RESULT: MAIN 6, WATCH 46, DUPS 28. Every input name has one line.
+
+MAIN (6): Carvajal (A revenue, COP 3.9 trillion FY2024; foundation-owned; loss-making 2024), UPMC (A revenue USD 34bn CY2025; NONPROFIT hospital
+system and insurer: user may prefer to leave it out), Freeland (A revenue EUR 410M 2025), Taché (A revenue EUR 487M FY2025, diamond trading
+turnover, 37 staff), Kids Planet Day Nurseries (C: 9,000 staff, 350+ nurseries, second-largest UK operator), DeepIntent (B: USD 637M Vitruvian
+investment Sept 2025; recorded as a transaction because the primary/secondary split was not read).
+
+WATCH (46), with a page read (30): Daversa, Decerto, Delane SI, Dellent, Bassini 1963 (input Fratelli Bassini), Laitex, Taché Securities, C14,
+CleanDesign, EurekaBio, MiP Pharma (input MIP), J2H Biotech, Ergos, Infinity Fincorp Solutions, Sette, Leader Insurance, Lalola1947, miRdetect,
+Madbox, JAPAN AI, Infiscale, HoneyCoin, HUB2, Lewis Industrie, Celhart Stambolijski, Evriholder, Roca Grup Carni (input Roca 1927), Cache,
+ClearJet, Matawan, Nihon Cyber Defence (input Japan Cyber Defense), Everstage, INKR, Sharpi.
+Nearest to a route: Infinity Fincorp (equity rounds add to about USD 69M; Partners Group majority deal about USD 230M, July 2025; needs a loan
+book or profit figure), Leader Insurance (EUR 65M revenue, just under Route B), Cache (USD 2.65bn assets), Sycava (see below).
+
+'no page' (WATCH with the lead's figure marked unverified, 12): DataScraps (503), Dealsh (bot check), Sycava AB (largestcompanies.com 503,
+ratsit.se 403; SEK 943M group turnover seen only in a search summary, marked estimated / search snippet), Locala (503), Holged Group (africa50.com
+bot check), Everalbum (no site found), SFA Cebar (bot check), Freshcut Foods (unquote off limits; Perwyn address 404; guessed domain parked),
+Lammin Betoni (503), Ever Cars (eclipse.capital returned no text), Panjaya (403; viola-group.com bot check), Panoramic Power (83north.com bot check).
+
+DUPS (28):
+- IN MASTER under a former name: Pellera Technologies = Converge Technology Solutions (master row), taken private by H.I.G. in April 2025, merged
+  with Mainline and renamed; about USD 4bn pro forma 2024 revenue. The user's master row carries the old name: worth telling them.
+- listed: Studsvik AB (Nasdaq Stockholm), United Continental Holdings (now United Airlines Holdings, Nasdaq UAL).
+- not a separate company: Ulthera (Merz Aesthetics brand), UPM / UPM Specialty Papers / UPM Timber (UPM group), UPMC Enterprises (arm of UPMC),
+  Decathlon Deutschland (Decathlon IN MASTER), Robert Bosch España Fabrica Aranjuez (plant), Rhenus Air & Ocean (Rhenus Logistics on master),
+  TD SYNNEX Belgium, Vard Interiors (Vard / Fincantieri), Davivienda Corredores (Davivienda brand; parent not read on a page).
+- merged away or closed: Peacock Foods (Greencore 2017, Hearthside 2018), EVEN Financial (MoneyLion), Cabana, Clearent (now Xplor Pay),
+  kidsunlimited (Bright Horizons), Kinapse (Syneos Health 2018), Mita-Teknik (Emerson), PandoLogic (Veritone Hire), Evariant (domain dead).
+- not a commercial prospect: Unity Enterprise (Scottish charity), UNRWA (UN agency).
+- holding vehicle: CB Transportes S.A. (1998 railway holding).
+- could not be identified: GROUPE LCD (not on the Naxicap page today; one search found nothing), Events Software (a borrower name only).
+No lead in this file came from a held source.
+
+LEADS SEEN BUT NOT RESEARCHED (not in the input; check.py NEW): Merz Aesthetics (owner of Ultherapy), Xplor Technologies (successor of Clearent;
+check.py POSSIBLE Xplore, a different delivered name), Mainline Information Systems (now inside Pellera).
+
+REFUSED HOSTS (final; not requested again by any tool): ir.united.com (403), dealsh.net (bot check), viola-group.com (bot check), africa50.com
+(bot check), panjaya.ai (403), 83north.com (bot check), ratsit.se (403), ir.davivienda.com (403), sfacebar.com (bot check).
+Not requested at all, as instructed: unquote.com, trendstop.levif.be, businesswire.com, companydata.dk, finsmes.com, aeainvestors.com,
+pitango.com, crunchbase.com.
+HTTP 503 (server unavailable, one request each, not retried): datascraps.com, locala.com, largestcompanies.com, lamminbetoni.fi.
+Outside the session's network (DNS failure, reported only): orientacapital.com.
+404 on guessed addresses: carvajal.com/inversionistas, kidsplanet /news, axcel.com/companies/mita-teknik, everstage.com/about-us, vard.com
+interiors page, paravision.ai/about, perwyn.com/portfolio, the DeepIntent release address. Pages that returned only a title: upm.com (two
+pages), j2hbio.com, upmc.com/media/news.
+
+WEB SEARCHES: 6 of 6 used (Groupe LCD; Pellera / H.I.G.; Carvajal revenue; Taché turnover; Sycava; Bassini / Orienta). Every figure used in MAIN
+was then read on a page; the Sycava 2025 figure was not and is marked as a search snippet.
+
+THINGS TO KNOW
+- Carvajal: USD conversion uses about COP 4,170 per USD (my rate: the brief has none for the peso). The 9M 2025 revenue and EBITDA entries are
+  part-year and labelled so; FY2024 is the year figure. Whether Carvajal S.A. shares trade was not read (it files as a securities issuer).
+- Taché: turnover read on companyweb.be (aggregator of the filed accounts), not on the accounts themselves; falling since 2023.
+- DeepIntent: if the USD 637M is mostly new equity it meets Route A on funding; the release itself returned 404.
+- Kids Planet: BGF is named only in the lead; Fremman Capital (Dec 2021) is on Fremman's page.
+- J2H Biotech: listing status (KONEX / KOSDAQ) not read; check before any use.
+- signals_checked "no": UPMC (news page did not render) and all 'no page' and investor-page-only WATCH records.
