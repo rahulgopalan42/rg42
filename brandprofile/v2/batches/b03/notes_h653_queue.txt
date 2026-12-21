@@ -1,0 +1,50 @@
+NOTES h653_queue (queue mode), written 21 Dec 2026. Input: in_h653.jsonl, 80 names. Every name has one line.
+
+RESEARCHED: MAIN 8, WATCH 47. LEFT OUT (DUPS) 25.
+
+MAIN (8)
+- ILVA (input "ILVA / IDdesign"): Route A revenue DKK 1.72bn, but the year is 2022 and the page is Danish Wikipedia. Parent Lars Larsen Group
+  (POSSIBLE on the master; JYSK IN MASTER): a separate retail brand of the same owner, for the duplicate reviewer.
+- Sevetys: Route C (260+ clinics, 2,000+ staff). Revenue not found. Eurazeo's portfolio page no longer shows it.
+- Specialist Risk Group: Route C (GBP 2bn+ premiums placed, six countries, 40+ acquisitions). Revenue only in a search summary (marked so).
+- DJH (input "DJH Mitten Clarke"): Route C (950+ staff, Top 30 UK firm, three countries).
+- Ardshinbank: Route C (largest direct taxpayer in Armenia 9M 2026, 60 branches, 1,089 staff as of 2019). Old balance-sheet figure. Weak fit.
+- MoveEdu: Route C on the company's own home page only (1,200+ units, 6M students trained). Low confidence.
+- Top Oil (input "TOP"): Route C (200+ fuelling locations, 20 depots). Owner Irving Oil seen only as a footer copyright; Irving Oil is ALREADY DELIVERED.
+- Rashmi Metaliks: Route C on two statements in the site's page title (2.4 Mt capacity, "world's 2nd largest DI pipe manufacturer"); the page body
+  did not render. Sister company Rashmi Cement is on the master (Capacity To Confirm): duplicate reviewer to decide. Compliance not checked.
+
+WATCH (47), of which 'no page' (nothing about the company itself could be opened; lead figure kept as unverified):
+  Qineqt, BalconyTV, B&W Tek, Ecoinno, Sfinc, Fukurou Labo, OH Ecosystems, DMC Canotec, Shoparize, Päiväkumpu, Reverse Mortgage Solutions,
+  Nirmana Retail, Barsebäck Kraft, Shandong Weiao International Trading, Shandong Yanxitang Pharmacy Chain (ranking page only for the last two).
+Closest to a route among WATCH: Iron Bow Technologies (H.I.G.-owned; revenue USD 603M is a craft.co database figure seen in a search summary only:
+  a page-stated figure would make it Route A); Island Energy Services (majority sold by One Rock in July 2025; own site bot-checked);
+  Imbox (Altor: turnover above EUR 50M); Esoft (EUR 43M, 850+ staff); WERTGRUND / WohnSelect (AUM EUR 2.3bn, fund gated since 15 Jan 2026);
+  Canoe Intelligence (now owned by Bloomberg L.P., which is POSSIBLE on the master).
+Possible duplicates left in WATCH because no page confirmed them: B&W Tek (if Metrohm's unit: Metrohm IN MASTER); Barsebäck Kraft (if the
+  decommissioning plant company of a listed utility).
+
+DUPS (25)
+- listed: Vow ASA (Oslo Børs), Sensofusion (Nasdaq Helsinki, 2026), RentoMojo (NSE/BSE 17 Sep 2026), Argentex Mining (TSX-V).
+- not a separate company: Generali France, Generali Hong Kong, Gestamp Vigo, Gervais Danone Group, Raymond James Investment Management,
+  Nipro Medical Europe, Televisa Argentina, Gft It Consulting, Shandong Shunfengsuyun (SF Express Shandong; SF Group delivered).
+- on the master or delivered: Off-grid Electric Tanzania (ZOLA Electric), Cyara AcquisitionCo (Cyara), Axpo Finland, Getnet Platforms Services,
+  GISI (holding group of STO Building Group, IN MASTER: my judgement, the reviewer may prefer to keep GISI as the parent record).
+- merged away: IKIDO (PTC), Caption Health (GE HealthCare), Topaz Energy (Circle K since 2018).
+- not a commercial prospect: General Staff of the Polish Armed Forces, Gestore Servizi Energetici, Ginzton Lab.
+- could not be identified: "Cyber".
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS (final; not requested again by any tool):
+  generali.com.hk (403), shoparize.com (403), ethon.com (bot check), bloomberg.com (403), backbone.com (403), salusmental.com (bot check),
+  islandenergyservices.com (bot check), imelbiotx.com (bot check), unquote.com (429), bwtek.com (bot check), uniper.energy (403),
+  trendstop.levif.be (403), tofler.in (403), reinsurancene.ws (403), realassets.ipe.com (405).
+Answered 503 (tried at most twice, then left; not read by another tool): rjinvestmentmanagement.com, rmsnav.com, paivakumpu.fi, canotec.co.uk,
+  dmcplc.co.uk, sfinc.be, vlightv.com, veervr.com. postonline.co.uk and insuranceage.co.uk returned a "required part of this site couldn't load"
+  page (nothing read). imbox.com did not resolve (probably not the company's domain). Wikipedia answered for some articles; several guessed
+  article names were 404.
+
+WebSearch: 6 of 6 used (Specialist Risk Group, Iron Bow, RentoMojo, Sevetys, Rashmi Metaliks, Island Energy Services). Figures seen only in a
+  search summary are marked kind "estimated", source "search snippet of <url>" (Specialist Risk Group revenue, Iron Bow revenue).
+check.py run on every name with and without website, without legal suffix, and on parents and trading names.
+Not done: news pages for most WATCH names; sanctions checks; Chinese-language pages for the two Shandong companies.
