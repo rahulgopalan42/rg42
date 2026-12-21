@@ -1,0 +1,34 @@
+NOTES h712_queue (21 Dec 2026). Input 80 lines; every name has one line. MAIN 5, WATCH 52, DUPS 23. WebSearch used: 6 of 6.
+
+RESEARCHED, MAIN (5)
+- Mistertemp'Group: Route A, revenue EUR 540M for 2025 stated on mistertemp-group.com. News page not found (two addresses 404): signals_checked "no".
+- Penhall: Route C (1,300+ staff, 30+ branches, ENR Top 600 logo); owner H.I.G. Capital since 2023 (own page).
+- Excel Fitness: Route C (180+ Planet Fitness clubs, 1,000,000+ members); owner Olympus Partners since April 2022. Brand belongs to the franchisor.
+- PeopleShare: Route C (40 offices, 4,000+ on assignment), "PeopleShare by PROMAN"; parent PROMAN is ALREADY DELIVERED (b03) as its own row. Low confidence: both indicators from its own home page.
+- Medadom: Route C (Next40 2026; 12M+ teleconsultations, 2,000+ doctors). No funding or revenue amount on a page: low confidence.
+
+RESEARCHED, WATCH with a page read (no route shown): Groupe Lindera, Celsol (Optima Energia), Delta Exchange, Dempton, Dental Wings (Straumann unit), Aarstiderne (DKK 576M 2025, Route B band, no support), CacheCash, Evodia Bio, Kingsbridge, Mitigant, Panorays, Inquisitive, Shinkansen, Ignitia, Frisse Blikken, Landfruit, Deqode, Desai Hotel Group (title only), Adserballe & Knudsen (now Per Aarsleff), Frimex (VDK Groep / EMK Capital), Cal.com, Clearwave, Exent (investor listing only), Kinnu (USD 9M), MMSports, Metron, Japan M&A Incubation (investor listing only), Inspace, Ilara Health, Perricone MD (THG footer), Groupe Louis Tellier (EUR 20M), CESSA (1996 IFC page only), Langh Group, DevaCurl (Henkel brand), devicenow, Romauto Grup, Caladan, Expressable, Kinomica, mo:re, Parter, JCCL, Expand My Business (EMB Global), Inspigo.
+
+NO PAGE (WATCH, lead unverified, nothing confirmed): Lamminranta Oy (site bot check), VideoNova Production (host did not resolve), EWC Growth Partners (503), ParallelM (host did not resolve; 404; pitango.com off limits), Friulair (429), DevelopX (empty page), Alviksgården Lantbruks (parked domain; largestcompanies 503), Cleversoft (503).
+
+LEFT OUT (DUPS 23)
+- listed: US Bank (U.S. Bancorp; ticker not on the page opened), Japan Emergency Assistance (TSE 6063), Vistra Energy (NYSE: VST).
+- F1 partner unit: Visa Research.
+- already delivered: Groupe LOU-TEC.
+- not a separate company: Veolia Water Maroc, TD SYNNEX TS Europe, TE Connectivity Belgium, Vinci Construction International Network (these four by name, no page opened), Roldan (Acerinox plant company), Romacar Abs (subsidiary of Romauto Grup, same file), Excel Fitness Consolidator (same as Excel Fitness), Celtel Malawi (former name; current operator's site refused).
+- merged away: Clearleap (IBM), EverString (site redirects to ZoomInfo), Sieve (B2W Digital).
+- not a commercial prospect: Verband öffentlicher Versicherer (association), Veterans Affairs (government department), Techniques d'Avant Garde (family holding vehicle; check.py's F1 match is TAG Heuer, a different company).
+- could not be identified: Veg, Deutschland, Evolv, Shiva.
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS (not requested again): lamminranta.fi (bot check page), louistellier.fr (403), airtel.mw (403), friulair.com (429).
+Not requested at all, per instruction: unquote.com, trendstop.levif.be, pitango.com, companydata.dk, proff.dk, crunchbase.com.
+HTTP 503 (not read; veg.de tried twice, the others once): veg.de, largestcompanies.com, capman.com, roldan.es, romauto.es, ewcgrowthpartners.com, vistraenergy.com, cleversoft.com.
+Hosts that did not resolve in this session (reported only, no setting changed): animation.videonova.ua, www.sieve.com.br, www.parallelm.com, www.romacar.es.
+Redirects not followed: jmai.co.jp -> fullerene.co.jp; expandmybusiness.com -> a domain-sale page; everstring.com -> zoominfo.com (used only as evidence of the absorption).
+
+FIGURES AND CAVEATS
+- Search-summary-only facts are marked as such in the records: Roldan's ownership by Acerinox, Frimex's Moordrecht base, Romacar's sites, Romauto's sector rank 58. Aarstiderne's figures were read on the lex.dk page itself.
+- Not read on a page: that THG, Henkel and Per Aarsleff are listed (parent_listed says "requires verification" for the first two; noted in outstanding for the third).
+- Lead sectors corrected: Kingsbridge (insurance broker), Kinomica (diagnostics), Expressable (healthcare services), Celsol (energy services), Evodia Bio (flavour ingredients; Denmark).
+- helper script: scratch_h712/w.py, t1.py, t2.py, t3.py (records as written).
