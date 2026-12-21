@@ -1,0 +1,45 @@
+NOTES h648_queue (run 21 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED
+MAIN (6): Multipharma (A revenue: over EUR 700M 2025, EUR 549.7M 2024, trade press reporting results); Northwood Investors LLC (A AUM: about USD 6.5bn at 31 Dec 2025, own page);
+  Integrated Global Services (C: 560+ people, 30+ countries, 28 offices; American Securities 2025); NFQ (C: 600+ staff, 9 countries; owner not found);
+  Centre For Sight (C: 95+ centres, 350+ specialists, ChrysCapital up to Rs 830 crore in 2024; FY24 revenue Rs 515 crore is unofficial and below threshold);
+  Scaled Agile Inc (C on its own about page only: 20,000 enterprises, 500+ partners, 110+ countries; owner not read on a page: weakest of the six).
+WATCH (48): with a page read: Trysilhusgruppen (revenue NOK 1,119M 2025 = USD 106M, in the Route B band, operating profit only about NOK 18M: no supporting strength, kept on WATCH),
+  Didriksons, Diamorph, Varenne Capital Partners (EUR 1-3bn AUM band), Azra Games (USD 68M raised, below band), Höfer Chemie (EUR 48.63M), TESSOL, Integrity Partners Group,
+  Sidero Labs (Yardi since Jul 2026), Apollo Health and Lifestyle (same brand as listed parent: see its 'outstanding'), Celon Labs, NMA Sanders, EODev, enviolo, RemotePass,
+  Remedial Health, Durianpay, Sharebite, Hourly, Hypros, Reme-D, Scandinavian Reach Technologies, NorCal Cannabis (cannabis: compliance note), Nomanini, Diatech, Breathe,
+  Thorough Future, Tiangua, Flow Solutions, Mi Empeño, Centricity, Share Treats, Avisium, Breezy.
+no page (WATCH, route none, lead figure unverified): North Coast Ventures, Garcia Riera, Shandong Jinwanshan International Trading, Shandong Jitu Supply Chain (name carries J&T Express's
+  Chinese brand; ownership not read), Sateco, Honigman & Sons, Mi Aguila, Integrated Prescription Management, Crowdtap, Vatel Capital, Helkone Group Oy, EOS Corrugated, Durioo,
+  Entier (BGF page read: acquired by Aramark in 2025).
+
+LEFT OUT (DUPS 26)
+not a separate company / brand / division: Sprite, Fayetteville Express Pipeline, MSD Belgium, Starbucks Coffee At Home, FedEx SmartPost, Gartner España, Visma Enterprise AS,
+  nVenia, NPS Prism (Bain), FAW Vehicle Manufacturers (division of FAW), Helkama-Auto Oy (Helkama delivered in b03)
+merged away: Tesoro, MetaMap (Incode), Envidan (Ramboll, May 2026), Azteca Systems / Cityworks (Trimble), Axeda (PTC), Fluenty (M&A exit)
+listed: Scanway (Warsaw main market since 27 Mar 2026)
+not a commercial prospect: Federal Aviation Administration, FICCI
+fund or single-project vehicles: APF-II India Holdings, Nokeng Fluorspar Mine, APM Terminals Quetzal
+could not be identified: fb.me/HPDoctorsonDemand, Cronos Crimson, Duit Pintar (domain redirects to roojai.co.id)
+No lead in this file came only from a held source. No rights holder among the names.
+
+REFUSED HOSTS (final; not requested again by any tool)
+entier-services.com (bot check page), sharetreats.com (403), epiris.co.uk (403), businesswire.com (403)
+OTHER FAILURES (not refusals; not retried): unquote.com lead pages 404 (Didriksons, Diamorph); multipharma.be subpages 410; vatelcapital.com, helkone.fi, honigman.co.il 503;
+  sateco.fr redirect loop; garciariera.com, ipmrx.com, eoscorrugated.com, colonialchemicalsolutions.com did not resolve; scaledagile.com/newsroom, celonlabs.com/news,
+  apolloclinic.com/about-us, sharebite.com/about, eurazeo.com/en/portfolio/scaled-agile 404; northcoast.vc, crowdtap.com empty pages; sagard.com portfolio shows only 'Loading'.
+  crunchbase.com was not fetched. No curl, no search-engine pages.
+
+WEBSEARCH: 6 of 6 used (Didriksons, Scaled Agile, Diamorph, Multipharma, Centre for Sight, RemotePass). Figures seen only in a search summary are NOT in fin; they are named in
+  'outstanding' as unverified (Didriksons about SEK 500M; Scaled Agile USD 300M deal 2021 and owner Eurazeo; Diamorph 300 staff 2019; RemotePass USD 17.4M Series B).
+  The Multipharma and Centre for Sight figures were then read on the pages themselves.
+
+CHECK.PY: run on every name, with website, without legal suffix, and on parents and aliases. POSSIBLE answers judged different companies: North Coast Ventures / NorthC,
+  Northwood Investors / North (F1 partner), RemotePass / Remote, TESSOL / Tessolve, FAA / Federal Group, Azteca / Aztec, Mati (MetaMap's old name) / Matillion.
+
+CAVEATS
+- Signal dates: where a page gave only a year the date field holds the year and the text says so (IGS, Diamorph, RemotePass, Entier); Integrity Partners' acquisition notice is undated.
+- Multipharma revenue is from RetailDetail's reports of the group's results (11 Jun 2026 and 13 Jun 2025), not the annual report.
+- Scaled Agile and NFQ are Route C on company-stated indicators with low confidence: worth an owner check before they are ranked.
+- Apollo Health and Lifestyle and Entier are subsidiaries of listed groups (Apollo Hospitals, Aramark): the same-brand rule may take AHLL off.
