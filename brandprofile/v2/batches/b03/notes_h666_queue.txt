@@ -1,0 +1,36 @@
+NOTES h666_queue (21 Dec 2026). Input 80 lines; every name has a line.
+
+RESEARCHED: MAIN 4, WATCH 50. DUPS 26.
+MAIN: Huevos Guillén (revenue EUR 273.4M FY2023, Valencia Plaza); Echomarketing / Eco Marketing (KRW 321bn in nine months of 2025; Bain Capital take-private; DELISTING NOT CONFIRMED on a page: share exchange was due June 2026); Targa Telematics (EBITDA about EUR 30M, revenue EUR 125M FY2025, trade article); @properties Christie's International Real Estate (Route C; subsidiary of listed Compass with its own brand).
+
+LEFT OUT (DUPS 26):
+- already delivered / master: Incarlopsa (b02), Azure Power India (b03 as Azure Power), Phoenix Pharma Belgium (PHOENIX Pharma SE on master)
+- listed: KBC Bank & Verzekering, Kia Worldwide, Azonto Petroleum (ASX per IFC page, present status unknown)
+- not a separate company: ZYNLO Bank, Advantage Technical, Palfinger Marine Norway, Kinder Morgan Interstate Gas Transmission, Holcim Investments (Spain), Kotak Neo, Mertens (Malam Team), Ungava Gin, Unison Engine Components, Demakes FinanceCo
+- merged away / closed: Citus Data (Microsoft 2019), Rift Valley Railways Uganda (defunct 2017), Wilsons Gas Stops (Couche-Tard 2023)
+- not a commercial prospect: KBB (federal cultural body), Union Fidelity Life Insurance (GE run-off insurer)
+- could not be confirmed as existing: Teede REV-2 (BaltCap investment 1998-2003 only)
+- could not be identified: Blue Mesa, Tilly, Berry Health, knsnox
+- held-source leads: none in this file.
+
+NO PAGE (WATCH, lead unverified): Delta GT, Weinmayr Energie, Ber Sarai Labs (Yupp), Blue Mountain Quality Resources, Industrial Química Riojana, Kobelco (Compressors America), AF Construction.
+
+FLAGS FOR THE BUILD / REVIEW:
+- GI Innovation (WATCH): may be KOSDAQ-listed; not confirmed either way on a page. Check before use.
+- Koch Ag & Energy Solutions (WATCH): parent Koch Industries is on the master and it trades under the Koch brand.
+- Kobelco (WATCH): probably a same-brand unit of listed Kobe Steel.
+- Neptune Medical (input 'GI Pathfinder', WATCH): USD 97M Series D seen only in a search summary -> kind estimated, 'search snippet of'.
+- Huevos Guillén FY2024 (EUR 262.6M) and the January 2025 closing of the Compass / @properties deal were seen only in search summaries and are not used as figures.
+- Echomarketing revenue is a nine-month figure (already above USD 150M).
+- Crunchbase 'USD 10bn+' rows were wrong for every company checked: Kida Flour Milling (JPY 4.1bn on its own page), Keefer, KitchenPC, KBB.
+- Lead corrections: Onda is Mexican (not Chile); GI Pathfinder is a US product of Neptune Medical (not Korean); OneSkin is US-based; Incyma is a Badajoz consultancy (incyma.com is an unrelated Swiss firm); ecoclean-services.fr is a different company from Ecoclean Services (Paris).
+- Possible new lead, not researched: Unison Industries (GE Aerospace unit with its own brand; check.py NEW).
+- StreamPay: check.py POSSIBLE 'Stream' on the master; looks like a different company, not confirmed.
+
+REFUSED HOSTS (final; not requested again by any tool):
+yupp.ai (429); kotakneo.com (403); malamteam.com (403); msps.nl (bot check); wilsons.ca (bot check); l4asrl.it (bot check); viola-group.com (bot check); koch.com (bot check); avia-international.com (bot check); accel-kkr.com (bot check); targatelematics.com (403 on the press-release page after the home page had answered; nothing more read); therobotreport.com (403); wsgr.com (403).
+Server errors, not read: kobelcocompressors.com (503, twice), weinmayr-energie.de (503), onda.cl (503), aref.es (503), iqr.es (400, twice), gi-innovation.com stock page (500). Empty pages: sykescottages.co.uk. Too large: the Ares Capital 10-Q on sec.gov.
+Did not resolve in this session (reported, no settings change asked): afconstruction.ae, bluemountainqr.com, ecomarketing.co.kr.
+No curl, no search-engine pages, no crunchbase.com. WebSearch used: 6 of 6 (Huevos Guillén, Eco Marketing, Forest Holidays, Targa Telematics, Neptune Medical, @properties).
+
+NOT DONE: sponsorship searches; news pages for Huevos Guillén and @properties (signals_checked no); Targa's Sponsorship section; full-year 2025 revenue for Echomarketing.

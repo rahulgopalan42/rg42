@@ -1349,3 +1349,4 @@ launched: h675_queue | finished: h664: complete 80/80 (MAIN 7 WATCH 46 DUPS 27; 
 launched: h676_queue | finished: h660: complete 80/80 (MAIN 9 WATCH 50 DUPS 21; 2 Ardian leads set aside, collected). Dresselhaus: Jan 2020 figure and Russian operations in the article (fact check)
 launched: h677_queue | finished: h665: complete 80/80 (MAIN 11 WATCH 54 DUPS 15; 2 Ardian leads set aside, collected). John Middleton, U.S. Smokeless Tobacco held [USER DECISION] (tobacco, as Juul); Dellner Couplers now Wabtec-owned (marked)
 launched: h678_queue | finished: h661: complete 80/80 (MAIN 6 WATCH 50 DUPS 24). ORES Assets also as ORES in h659 (merge); Radionor rests on the lead's list figure
+launched: h679_queue | finished: h666: complete 80/80 (MAIN 4 WATCH 50 DUPS 26). Echomarketing nine-month figure and delisting unconfirmed; GI Innovation may be KOSDAQ-listed; @properties a Compass unit (marked)
