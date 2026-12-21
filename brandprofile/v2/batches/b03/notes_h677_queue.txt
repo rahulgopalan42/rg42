@@ -1,0 +1,51 @@
+NOTES h677_queue (queue mode), 21 December 2026. Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (7): Firian (A revenue, EUR 246mn 2025, DBAG page); First Camp (A revenue, SEK 1,580.8M FY2025, year-end report; LTM pro forma SEK 2.1bn);
+  Unisport Group (A revenue, but the figure is the owner's EXPECTATION of "over EUR 200 million" for 2024, kind estimated; no reported figure found);
+  Berlingske Media (B revenue, DKK 621M 2024 in a JFM press release; support = subscriptions and Amedia/JFM ownership; profit seen only in a search summary, not counted);
+  Matrix42 (C: >600 staff, 4,300+ customers, offices in 8 countries); Trio Mobil (C: 65 countries, 2,000+ sites, named enterprise customers, 250+ staff);
+  Starsight Energy (C: 235MW installed, 7 countries).
+WATCH (43): Firmable, Curri, LinearB, Unispectral, Spartan SME Finance, UnderTheDoormat Group, Adaptive & Co, Advance Solutions, lizo.ai, Trevo (GTRIIP), Cybrilla,
+  First AML, kiutra, Upstream Tech, Uniquesec, Jacoliva, Advanced Management Group, Aeologic, Aevion, Wuzhong Tongda Coal Chemical, PayForm, PayMon, United Clinics,
+  Convey (formerly Message Broadcast; NOT the project44 Convey), Elvia Electronics (EUR 68M = USD 74.8M, just under Route B), Goals, Kivu Bioscience (USD 92M Series A
+  is in the Route B band but no supporting strength: 8 staff, Phase 1), Convergent Therapeutics, Bradford Airport Logistics, Five Good Friends, H2 Corporation, Perhaps,
+  Gordian Software, ADS Dental System, Bank Bai-Tushum, ]init[, Dr. Scholl's (lead "DRS"), WPLG Local 10, Wyborowa, Quatra, Loadmill, and the 'no page' names below.
+
+NO PAGE (written to WATCH with the lead's information marked unverified)
+Urbanitae (urbanitae.com 403); Jacinto Redondo (jacintoredondo.com 503); Cygni (cygni.com bot check); Bank Andara (bankandara.co.id 403; only the 2008 IFC page read);
+Joaquim Alberti (not on the ranking page given; only the La Selva brand page read).
+
+LEFT OUT (DUPS, 30)
+Listed parent, same brand / not a separate company: Bangkok Mass Transit System PCL (BTS Group), Jc Decaux España, NatWest Bank, NCSOFT Games, NEC Enterprise Solutions,
+  Radisson Hospitality Belgium (Radisson Hotel Group delivered b02), WorkBook Software (Deltek delivered b01), Xiamen Swire Coca-Cola Jinjiang branch (Swire Coca-Cola in master),
+  Bemis Valkeakoski Oy (Amcor plant), Marshfield DoorSystems (absorbed into Masonite), Matrixx Initiatives and Matrixx (one company; sold to Church & Dwight 2020).
+Merged away: TreasuryXpress (Bottomline 2021; Bottomline delivered b03), Bradco Supply (site redirects to ABC Supply), Utilight (acquired, per Bosch Ventures).
+Rights holder: Drone Racing League. Not a commercial prospect: National Confectioners Association, National Philanthropic Trust.
+Could not be identified: United Entertainment (Innova exit 2000), First Services (Norvestor exit 2001), Trendtech (Turkven 2005-2011), Bitium, Bitski, Grood,
+  Nano Track, Special Ice Company (Ghana), DT1.
+No lead in this file had a held source as its only source.
+
+REFUSED OR UNAVAILABLE HOSTS (not requested again after the answer shown)
+unisport.dk 405; jacintoredondo.com 503 (Retry-After a day); largestcompanies.com 503; nec-enterprise.com 503; berlingskemedia.dk and berlingske.dk (page reader unable to fetch);
+cygni.com bot check; urbanitae.com 403; bankandara.co.id 403; companydata.dk 403; trendstop.levif.be 403; wyborowa.com 503; bitium.com 503; unquote.com 404 then 429 on a
+second address (my slip: the second request was to the full article address from the lead after the truncated one gave 404; nothing was read);
+sec.gov NMFC 10-Q over the page reader's 10 MB limit (not a refusal; not read).
+Not resolving (guessed addresses, probably do not exist): elvia-group.com, joaquimalberti.com, bradfordlogistics.aero. Parked domains: convergenttx.com, bradfordlogistics.com.
+Not opened at all: crunchbase.com, linkedin.com, proff.dk, any search engine page. No curl used. WebSearch used 6 of 6.
+
+FIGURES SEEN ONLY IN A SEARCH SUMMARY (not counted, recorded in 'outstanding' or notes)
+Berlingske Media 2025 revenue DKK 646.7M and net result DKK 63.0M (companydata.dk); Elvia about 420 employees and "2024" as the year of the EUR 68M; Goals GBP 42.6M revenue
+(a database profile, undated); Unisport new CMO; First Camp EUR 33M bond plan.
+
+CHECK.PY
+Run on every name, with website where given, and on short, English and parent forms (v2/batches/b03/scratch_h677/check1.txt). POSSIBLE answers judged different companies:
+LinearB (Linear), Curri (Currie & Brown etc.), Advance Solutions (AdvancedMD etc.), Starsight (The Stars Group), Matrix42 and Matrixx (Matrix, Alpine partner),
+Marshfield (Marsh). Notes recorded: Pernod Ricard and Berkshire Hathaway own current F1 partner brands (Wyborowa, WPLG).
+
+POINTS FOR THE REVIEWER
+- Unisport Group qualifies only on an expected figure; if expectations do not count, it belongs on WATCH (alt indicators: 475 staff, 20+ markets, 12m followers).
+- First Camp Group AB has bonds in issue (Cision releases); its shares do not appear to trade: confirm.
+- Matrix42's owner (Corten Capital) comes from the lead's headline only.
+- Records carry an extra field "input_name" (the name as it stood in the input file).
+- Page text on firmable.ai addressed automated agents ("agent storefront"): treated as page content and ignored.

@@ -4,3 +4,22 @@ REFUSED also: www.passeidireto.com (WebFetch "unable to fetch": the session's ch
 Did not answer (not refusals): largestcompanies.com company page HTTP 503; www.witte-pumps.com does not resolve (a guessed address).
 REFUSED also: www.jaakko-tuote.fi (bot check), adactin.com (HTTP 403)
 Did not answer (503, not requested again): www.finesoundsgroup.com, cat.nyu.edu
+REFUSED also: www.nazca.es (bot check), tpaymobile.com (403), ehryourway.com (bot check), adaptiq.co (bot check), coverager.com (403), www.insurancetimes.co.uk (405)
+Did not answer: largestcompanies.com (503 twice: list page and company page; left), curofy.com does not resolve (the lead's own address; the page reader says such a host "has to be allowed in the session's network settings" or does not exist: reported only, nothing to change).
+No request was repeated to a refused host; no curl, no search-engine pages. WebSearch used: 6 of 6.
+
+RESULT: 80 input names -> MAIN 8, WATCH 57, DUPS 15.
+MAIN (route): ManyPets (input "Bought By Many"; A, equity USD 476.4M, four rounds added, last June 2021; valuation 2021 flagged old), manroland Goss web systems (C), Nanjo Sobi Kogyo / NANJO Auto Interior (C; revenue JPY 20.5bn FY2025), graniph (C; revenue JPY 13.4bn, loss-making; Tohoku Shinsha subsidiary since 2026), DrinkPAK (C), Solevo Group (C), Renmans / Quality Meat Renmans (C; ~4,000 staff, 330+ shops), Kinshofer Group (C; Lifco subsidiary).
+  News page read for: ManyPets, graniph, DrinkPAK, Solevo, Kinshofer. Not read (page not found): manroland Goss, Nanjo, Renmans.
+DUPS: PSA Antwerp and Q8 Belgium (regional entities of master companies), MSD (listed Merck & Co), Finnomena (IPO on SET, first trading day 23 Dec 2026), Viaplay Group Norway, MUFG Investor Services, GlobalData Healthcare, Control4 (not separate companies), Inversora de Infraestructuras (holding vehicle), Global Reach Group (absorbed into Corpay), KINAXO (Evotec 2011), kinkaa (not identifiable today), Unipost (closed 2018), MPowered Entrepreneurship and N.Y.U. Center for Advanced Technology (not commercial).
+  No lead in this file came from a held source.
+WATCH 'no page' (nothing readable beyond the lead): Trønder Taxi, Weifang Taihe Property, Weitai (Jinjiang) Industrial, Weiyi Supply Chain Management, Curie, Adactin, Jaakko-Tuote, Passei Direto, Fine Sounds Group, Witte Pumps, Bird Buddy, Boxwise, Grinergy, Curofy, Patagonia Biotecnología, Adaptamed, Adaptiq.
+Points for the caller:
+ - All 9 Crunchbase 'revenue USD 10bn+' leads were wrong: 2 not commercial, MSD listed, MUFG unit, and five small or unverifiable companies. MRX Global Holding claims USD 73.1bn revenue on its own site with no independent support: on WATCH, treated as not established.
+ - Finnomena is put in DUPS because its shares start trading on 23 Dec 2026; until then it is formally unlisted (9M 2026 revenue THB 695M, AUA THB 89bn: below thresholds anyway).
+ - Nakakita Yakuhin (Nagoya drug wholesaler, founded 1726) is on WATCH only because its profile page values did not load; it deserves one more look at its accounts.
+ - Tribanco: current accounts and a Fitch report are PDF files on its site (not opened); on WATCH with 2009-2011 figures only.
+ - Alfred Berg and Trønder Taxi: the lead's turnover figures (about USD 91-92M) could not be re-read; marked estimated / unverified.
+ - Banco Pyme Los Andes ProCredit: only a 2003 IFC record; current existence not confirmed (WATCH).
+ - Woodinville Whiskey: LVMH Maison; parent holds the F1 deal (WATCH, category conflict established).
+ - Figures seen only in search summaries were not used (ManyPets tracker totals, DrinkPAK revenue estimates, Lifco segment sales, Alfred Berg / Carneo sale).
