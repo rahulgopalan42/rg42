@@ -1,4 +1,44 @@
-NOTES h734_queue (21 Dec 2026)
-REFUSED HOSTS (not requested again): quironsalud.com (403), sumeruequity.com (403), accel-kkr.com (bot verification page)
+NOTES h734_queue (21 Dec 2026). 80 input names; every name has a line.
+
+RESEARCHED
+MAIN (8 records, 6 input names + 2 group records):
+  In-Out (In&Out / Zanzar, Italy; Route A, EUR 227M sales on the 21 Invest page, year not stated)
+  HN Services (France; Route A, EUR 172M revenue 2025 on its own site) - written under the group name; input "HN Services Portugal" is in DUPS as its national entity
+  Acrelec (Route C; wholly owned by listed GLORY since Nov 2025, own brand)
+  Guardian Early Learning (Australia; Route C: 170+ centres, 3,000+ staff; current owner not confirmed)
+  HelloWork (France; Route C: 600 staff, orders EUR 135M 2025 - orders, not revenue) - group record; input "Hellowork recruteur" is in DUPS
+  HemoCue AB (Route B; Danaher unit; list revenue SEK 840M, year unknown, list page 503 today)
+  Lounea Oy (Route B; EUR 77.4M 2025, operating profit 6.6M; LISTING STATUS NOT CONFIRMED: about 16,000 owners)
+  Onited (Netherlands; Route B, EUR 97M on the Egeria page, year not stated; weak support)
+WATCH: 51 (38 with a page read, 13 with lead data only).
+
+LEFT OUT (DUPS 23)
+  listed: Crystal Crop Protection (NSE/BSE, screener.in), Crusader Resources (ASX per IFC page)
+  merged away: Custom House (Western Union 2009), Sealights (Tricentis 2024), REVShare (Cannella 2016), Secdo (Palo Alto 2018), SecuredTouch (Ping Identity 2021)
+  not a separate company: Victaulic Europe, Chubbies (Solo Brands), Hisense Kibris, HoganTaylor Talent, Moelven Våler AS, HN Services Portugal, Hellowork recruteur
+  not a commercial prospect: Vivaqua, Vlaams Energiebedrijf
+  could not be identified: Cybercity, MORI, GSCM Group, GSRI, G-3 Apollo, G-3 Chickadee, G-3 Frax
+  No lead in this file came only from a held source.
+
+NO PAGE (WATCH, lead data only, figure unverified): Lelele, LENZO, ActiveEon, Addvolt, Adeci, Cybera, METALURGIAS TORRENTS, Vehinter, Usp Instituto Dexeus (only the Dexeus Mujer clinic site was read).
+Name-only on the investor's page (WATCH): Tryoop, Tuilux, Literal, Circe Biomedical.
+
+REFUSED HOSTS (each left after the first refusal, not requested again):
+  quironsalud.com (403), sumeruequity.com (403), accel-kkr.com (verification page), activeeon.com (403), torrens.com (verification page),
+  zanzar.it (verification page), portugalventures.pt (verification page), frenchweb.fr (403)
 Not requested at all (launch instruction): unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com, sec.gov, viola-group.com, mergr.com
-Server errors (not refusals): largestcompanies.com 503, advenn.fr 503
+Server errors or dead links, not refusals: largestcompanies.com 503, advenn.fr 503, cybera.com 503, vehinter.com no DNS, finder.fi and gritfinancial.org empty page; several guessed About addresses 404.
+
+WEB SEARCHES: 6 of 6 used (HelloWork, Crystal Crop, Metroauto, Guardian, Acrelec, In&Out). Figures seen only in a search summary were NOT recorded as facts:
+  Metroauto Oy revenue about EUR 135.9M (finder.fi; recorded kind estimated, source "search snippet of ..."), HelloWork revenue EUR 94M 2022,
+  Acrelec USD 157M (database estimates), Guardian "$110 million-a-year" and sale / merger talk, In&Out acquisitions 2022-23 and revenue above EUR 160M.
+  A Dealroom search result carried text addressed to AI models; it was ignored.
+
+OPEN POINTS FOR THE BUILD
+  - Lounea Oy: confirm whether its share trades on an exchange or over the counter before it goes on a list.
+  - Valencia Distribuidora Angal Automocion: rank 971 in elEconomista, between EUR 245.98M and 245.84M; revenue is inferred (kind "inferred"), business not identified.
+  - The elEconomista ranking has moved since the sweep: Vehinter, Venta Peio and Usp Instituto Dexeus are no longer on the cited pages.
+  - HemoCue and KL Industri figures are the lead's reading of the Largest Companies list (page 503 today; year not stated).
+  - Guardian: Partners Group ownership rests on a 2016 company announcement.
+  - check.py POSSIBLE answers for Gale, Lens Inc, Cybera, MORI were different companies.
+  - News page read (signals_checked yes): Acrelec, HemoCue, Lounea, Onited, HN Services. Not read: In-Out (site refused), Guardian, HelloWork.
