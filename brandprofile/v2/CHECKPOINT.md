@@ -73,7 +73,10 @@ revenue with 38 staff, owner not found: probably a purchasing vehicle, review), 
 both h691 and h692: the build merges), Saipa held [USER DECISION] (Iran), h691. Launch wording from h707 adds aeainvestors.com
 to the do-not-request list (refused h686 and h691). Senon (SECOM) and LOGSTOR (Kingspan; FY2020) own brands, marked; iamproperty
 (two revenue figures disagree), Sentara Health (non-profit, as Mercy), Elastic Path (USD 120M+ total, equity not confirmed),
-h693.
+h693. Seqens (restructuring completed Dec 2026: read the distress note), Shipt (Target, own brand, marked), LS Retail,
+NextPharma, GBNA Santé, Lokaltog (probably publicly owned) (owner or figures weak), Shanghai Rural Commercial Bank (WATCH, probably
+listed in Shanghai: check), Septentrio (owned by Hexagon, an F1 partner per the researcher: review), master "EMS" possibly
+Electronic Merchant Systems (review), h694.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user

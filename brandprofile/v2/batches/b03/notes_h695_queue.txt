@@ -1,0 +1,39 @@
+h695_queue (queue researcher, 21 Dec 2026). INPUT in_h695.jsonl: 80 lines, all handled.
+Result: MAIN 4, WATCH 49, DUPS 27. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix and under English / brand / parent names (system python3; the venv path in the briefs no longer exists).
+
+MAIN (4): SERFIM (Route C: 3,000 staff, national multi-subsidiary contractor; revenue EUR 520M seen only in a search summary, marked estimated),
+ Molgas Energy (Route C: 16 countries, 140+ stations, seven bunkering vessels; InfraVia-backed; no revenue on a page; Spanish entity's 2025 result negative),
+ Matkahuolto (Route B: EUR 98.5M turnover 2025 on its own page; support is weak: growth and "profitability improved clearly", no profit figure; owners not read),
+ BlueStacks / now.gg (Route C: 500+ staff in 20 countries, 100M registered users; funding total not on a page).
+
+WATCH (49): Dipole Labs, Independent Forgings and Alloys (input IFA), Adikteev, Neebula Systems, idecca, Dot & Line, GoZayaan, Xfolio, Quero Educação, nextSource, GEA Invest, WSBP, sideNOW,
+ Blue Ops Partners, blueBriX, BlueOptima, two Yibin companies (宜宾祥鑫新能源技术开发有限公司 rank 44, 宜宾新青年电子商务有限公司 rank 65), Boxever, Catalyst International, Dispatch Goods, Ilchester Cheese,
+ Lupine, NeoLogic, Dozee, Gradability, YallaCompare, Nivel, EWERK Group, Xeal, Kiviranta Group, BMAT, Bolsa de Valores de Lima, Moncalieri Investments, Brale, DLAB, Imagesound, LuxSci, Agryco,
+ Dpanda, Grana, Yallakora, Qulture.Rocks, Nonni's Bakery, Gecape Sud, Excell Group, Xiphera, Klinkmann, SkillsRight.
+
+no page (WATCH with the lead's data marked unverified): Neebula Systems (pitango.com bot check), idecca (idecca.com bot check), sideNOW (503), Boxever (503), Ilchester Cheese (ilchester.co.uk 503; norseland.co.uk did not resolve),
+ Gradability (investor page has placeholder text only), Dpanda (investor page: name, seed 2022 only), Qulture.Rocks (page reader could not fetch), Excell (source unquote.com off limits; cambridgenetwork bot check),
+ Agryco (agryco.com HTTP 406), DLAB and Bolsa de Valores de Lima (own sites returned only a title).
+ Things I recall but did NOT read on a page, written only as items to verify in `outstanding`: Neebula / ServiceNow, Boxever / Sitecore, Ilchester / Norseland Ltd (TINE, on the master), Biosev / Raízen.
+
+Left out (DUPS 27):
+ merged away or closed: LUPHOS (AMETEK 2014), Catalyst Repository Systems (OpenText 2019), Neosec (site redirects to Akamai), Gebrüder Tobler AG (sold to an industrial company 2003), Signal International (Chapter 11 2015, assets sold),
+   Evolutions TV (administration Dec 2025).
+ listed: SES S.A. (Euronext Paris / Luxembourg), Silverline Technologies (own investor-relations section; exchange code NOT read, site corrupted by spam: verify), Biosev (listed per the 2014 IFC page; later status not read).
+ not a separate company: Simplii Financial (division of CIBC), Oslo Børs (Euronext Oslo Børs), ietty (service of SYLA Co., Ltd.), BIMI (1998 investment-bank unit of Banco Internacional de Moçambique), Agriconomie (= Agryco, written once).
+ vehicles: Virtuo Finance (Scatec project-bond issuer), BioCarbon Group (Macquarie investment vehicle).
+ not a commercial prospect: VisionFund International, VisionFund Microfinance Institution (Ethiopia), Singapore Semiconductor Industry Association, Sivil Havacılık Genel Müdürlüğü.
+ Russian: Sinara Group.
+ could not be identified: Elevation NewCo, Elevation Services, Elevator (borrower names in lender filings), Kiinteistöneuvos (a Finnish honorary title), Quinoa, if lifetime ventures.
+No lead in this file had a held source as its only source.
+
+Lead errors found: IFA's lead website (grupoifa.com) and its "USD 10bn+" range belong to the Spanish retail group IFA (already delivered, b02); the lead is Independent Forgings and Alloys, Sheffield. xeal.com now redirects to another company (istarusa.com): the company site is xealenergy.com.
+ Agriconomie and Agryco are one company (two input lines).
+
+REFUSED HOSTS (not requested again): agryco.com (HTTP 406), ssia.org.sg (bot check), pitango.com (bot check), idecca.com (bot check), cambridgenetwork.co.uk (bot check), qulture.rocks (page reader unable to fetch).
+ Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, crunchbase.com.
+ Temporary errors, left after one try: boxever.com, ietty.co.jp, sidenow.com, ilchester.co.uk (503); kiinteistoneuvos.fi (DNS); norseland.co.uk (host did not resolve in this session).
+ 404 on guessed addresses (other pages of the same site opened normally): serfim.com, matkahuolto.fi, molgasenergy.com, adikteev.com, nextsource.com, blueoptima.com, bmat.com, luxsci.com, meiertobler.ch, silverlinetechnology.com, businesscoot.com, wikipedia (Biosev).
+ The Kelso, Livingbridge, Endeavor and Incubate Fund portfolio pages were too long or paged, so the lead's investor is recorded "per the lead" for Nivel, Imagesound, Quero, Quinoa.
+
+Gaps: news page read for only 6 companies (SERFIM, Molgas, Matkahuolto, IFA, LuxSci; BlueStacks not); sponsorships not searched (search allowance spent on figures and ownership); no figure found for any WATCH company.
