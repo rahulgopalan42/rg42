@@ -7,3 +7,6 @@ REFUSED / UNREACHABLE HOSTS (not requested again):
 - tribeca.world : redirects to a GoDaddy domain-for-sale page (parked)
 - intelcore.com : HTTP 503 (server error; not retried)
 - intactinsurance.com : redirects to intactspecialty.com, which redirects to a malformed address (not followed further)
+- wsp.com : HTTP 403
+- init.dk : HTTP 403
+- www.nocnoc.com : host does not resolve (ENOTFOUND)
