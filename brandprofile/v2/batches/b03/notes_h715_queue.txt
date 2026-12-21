@@ -1,0 +1,42 @@
+NOTES h715_queue (queue mode), 21 December 2026. Input 80 lines; every line has an output line.
+
+COUNTS: MAIN 4, WATCH 61, DUPS 15.
+
+MAIN (route met on a page opened):
+- PlainID: Route A, equity funding "raised over $100M" stated on the company page (stated total; rounds and last-round date not given there).
+- Lane Clark & Peacock (LCP): Route A, income GBP 232M (consultancy.uk, 7 Aug 2025). GBP 254M for 2025/26 seen only in a search summary (marked estimated). Outside investor not confirmed on a page.
+- Groupe Sphère (SPHERE): Route A, turnover nearly EUR 814M in 2025 (company press release, 7 Sep 2026). Family-owned per its site. Equistone exited in 2010.
+- Pexco: Route C, 12 North American facilities and 500-1,000 employees (company site). Owner and revenue not confirmed (AEA site not requested).
+
+WATCH, worth a second look:
+- Odaseva: "$90M+" total funding on the company page (Route B range) but no supporting strength read on a page; the French Tech 120 PDF came back empty. May include non-equity money (not confirmed).
+- Mountain Top: sold by Axcel to RealTruck (L Catterton) Oct 2023; about 350 staff, four countries; revenue not given; own brand under RealTruck not confirmed.
+- phData (Gryphon, 2024): no revenue or headcount on a page.
+- Dragonfly: AUM not on its site. Dentego: figures only in search summaries.
+- Kronsteingruppen AS and Lovisenberg Omsorg AS: list revenue about USD 84M (Route B range), no supporting strength.
+- CAMP4 Therapeutics: LISTING NOT CONFIRMED (its investor site refused); if listed it is a duplicate. Please check before any build.
+- justase (justincase.jp, exit M&A per Global Brain) and justInCase Technologies (justincase-tech.com, Coral Capital) are probably related; kept as two lines.
+
+NO PAGE (WATCH with the lead only, unverified): Clinical Pathology Laboratories, Invivo Wines, Kronsteingruppen AS, isBIM, Futura Retail Solutions, DMAC Security,
+Sala De Desfer I Magatzem Frigorific J Viñas, Joys Inc, iPID, Cloud 9 Software, MPT Sweden, Dentego, WorkPoint 365.
+
+DUPS (15): Whiting Turner (master); Wharton Global Consulting Practicum, Wharton Real Estate Center (not a commercial prospect); Tesla Belgium, Thales Belgium,
+Thales Nederland, Orica Sweden AB, WM Healthcare Solutions, Wrigley (Mars is on the master), dotMobi (Identity Digital, already delivered) (not separate companies);
+Farapulse (acquired by Boston Scientific); Woogene B&G (listed); EZ SMBO, Falcon Top, dlinkroutersupport (could not be identified).
+The four national-entity lines (Tesla Belgium, Thales Belgium, Thales Nederland, Orica Sweden AB) were decided on the name alone; no page was opened for them.
+
+REFUSED HOSTS (final; not requested again): cpllabs.com (403), cfnews.net (403), invivowines.com (bot check), kronstein.no (bot check), accel-kkr.com (bot check),
+investors.camp4tx.com (403).
+Not requested at all, as instructed: unquote.com, aeainvestors.com, trendstop.levif.be (lead sources of Futura Retail Solutions, Fuxtec, Dentego, Pexco, Tesla Belgium, Thales Belgium).
+HTTP 503 (tried at most twice, then left): mountaintop.com, dentego.fr, sakurauto.es, woogenebng.com, workpoint365.dk, futura4retail.com, capman.com, dmacsecurity.net.
+Did not resolve in this session: gcp.wharton.upenn.edu, dlinkroutersupport.com (reported only; nothing to change).
+404: pexco.com/about, pipl.com/about, dollskill.com/pages/about-us, odaseva.com/press, axcel.com/companies/mountain-top, wm.com healthcare page, businesscoot.com Dentego page.
+Empty: the lafrenchtech.gouv.fr 2025 PDF; ccxi.com.cn/en gave only the company name; inflexion.com portfolio list did not load.
+
+WEB SEARCHES: 6 of 6 used (LCP revenue; Sphere revenue; Mountain Top; Dentego; EZ SMBO / Falcon Top; Woogene B&G). Figures seen only in search summaries are marked
+kind "estimated", source "search snippet of <url>" (LCP 2025/26 income, Dentego EBITDA).
+
+NOT DONE: news pages were read only for PlainID, LCP, Sphere, Pexco and FGE NexantECA (signals_checked yes); the BDC filings for EZ SMBO, Falcon Top and Facts Global
+Energy were not opened (very large documents); IFC page for Chengxin not opened; later pages of the Phoenix Court, Incubate Fund and Summit lists not paged.
+Each record carries "input_name" (the name as it stood in the input file) where the researched name differs. Python: system python3 (the venv path in the briefs no longer exists).
+check.py: 'SPHERE' answers POSSIBLE - Sphere Entertainment (F1 partner): a different company (Groupe Sphère is the French household-packaging maker, sphere.eu). 'Invivo Wines' POSSIBLE InVivo: different (French co-operative).
