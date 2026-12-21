@@ -1,0 +1,41 @@
+NOTES h637_queue (queue mode). Two runs: 14 Dec 2026 (cut off after 38 names: 7 MAIN, 31 WATCH) and 21 Dec 2026 (the other 42 names).
+The first run left no notes; what follows about its 38 names is read from its files only.
+
+RESEARCHED: MAIN 7 (Corewell Health, Maxeda DIY Group, Speedway, The Family Butchers, Mayoly, Cority, Sycomore Asset Management), all from the first run.
+WATCH 54 (31 first run, 23 second run). Several records carry a better-known name than the input; the input name is in `aliases`
+(Maxeda DIY Supply Chain, H. & E. Reinert, Mayoly Spindler, Cority Software, Quanzhou Zhanzhigangcai, Yousuf Dewan Companies, C2i, Miro Forestry Developments,
+Ekkia Sport, Weigel's Stores, Decarice, Autone, HCD Healthcare Diagnostics GmbH, Wesco/Champlain Farms -> Champlain Farms, Raven Connected Inc.,
+Symbiotics France SA -> Symbiotics, H. G. Paloheimo Oy).
+
+LEFT OUT (DUPS 19, all second run):
+- already delivered or on the master: Esteve Pharmaceuticals (Esteve, b02), WorldLink (b03), Alvoar Lacteos (b03), KLM Colombian branch (KLM on master), Coriant Oy (Infinera on master)
+- listed: ALUAR (Buenos Aires: ALUA, read on its investor page)
+- not a separate company: GlobeSt.com (Arc network site), Seagram's 7 Crown (Diageo brand), Seagram's Gin (Pernod Ricard brand), CRH Americas, Cummins Power Generation, CVSPharmacy
+- merged away: Grayson Mill Energy (Devon, Oct 2024), BitFusion (VMware), Blackbird (Raytheon), Deci (site redirects to nvidia.com), LoveMondays (site redirects to Glassdoor)
+- could not be identified: Quartier 21 (not on Ardian's page today), Calista Technologies (not on Lightspeed's page today)
+No rights holders and no leads from held sources in the 42.
+
+NO PAGE (WATCH, figure or facts unverified): Go Networks (lead page refused), Speedy Q (own site empty), Hoover Container Solutions (only the investor's bare listing),
+Corium (own site and two press pages refused), Asentinel (no longer on Marlin's page).
+Facts seen only in search summaries are labelled so in the record and count for nothing: Ashley Stewart's 2024 buyer (Kinbow), Hoover CS location and staff,
+Speedy Q owner, Corium's owners and the USD 655.6M Azstarys sale (which is in any case an asset Corium sold, not its size).
+
+POINTS FOR THE BUILD / REVIEW:
+- Ashley Stewart: Wikipedia reports a third Chapter 11 in December 2025; kept on WATCH with the distress note, outcome not found.
+- Autone: its own site says RELEX acquired it (no date); kept on WATCH with RELEX as parent rather than dropped.
+- Ecovis DCA is an Irish firm (lead said United Kingdom), separately owned, using the Ecovis name; Ecovis itself was delivered in b03. Reviewer may prefer to treat it as a duplicate.
+- Wesco/Champlain Farms is the Vermont chain (41 stores), not Wesco Inc. of Muskegon, Michigan (57 stores).
+- Rapid Liquid Print is in Charlestown, Massachusetts (lead said Germany).
+- CVS Health's own listing was not read on a page; the duplicate reason rests on CVS Pharmacy being the parent's own brand.
+- signals_checked is "yes" only where a news page or dated history was read (Ashley Stewart, Ecovis DCA, Ekoscan, DCK, Truluck's, Raven Connected, Symbiotics, Paloheimo).
+
+REFUSED HOSTS (second run; none was requested again or by another tool):
+gowesco.com (bot check), corium.com (bot check), pitango.com (bot check), cummins.com (403), businesswire.com (403), workstream.us (403),
+fiercepharma.com (403), chainstoreage.com (403), glassdoor.com.br (403).
+Did not resolve (guessed addresses, probably wrong; not a refusal): hooverferguson.com, ecovisdca.com, misrhytech.com. 404: ashleystewart.com/pages/about-us,
+bgf.co.uk/portfolio/ecovis-dca/, hoovercs.com/about-us/, tangoe.com/about-us/, en.wikipedia.org/wiki/Grayson_Mill_Energy. speedyq.com returned an empty page.
+crunchbase.com was not fetched. No curl or scripts were used for web pages; WebFetch only.
+
+WEBSEARCH: 6 of 6 used (Ashley Stewart, Hoover CS, Corium, Wesco, Ecovis DCA, Speedy Q).
+check.py: run with python3 (the venv named in the briefs no longer exists) on every remaining name with and without website, without legal suffix and under trading names.
+NOT DONE: no second source for any WATCH company's revenue; owners of Eyedentity Games, Truluck's, Raven Connected, Symbiotics and Champlain Farms not confirmed on a page.
