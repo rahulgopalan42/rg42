@@ -1,0 +1,47 @@
+NOTES h725_queue (queue mode, 21 December 2026). Input: in_h725.jsonl, 80 names. Every name has one line.
+
+RESEARCHED: MAIN 7, WATCH 53. LEFT OUT (DUPS) 20.
+
+MAIN (all Route C, two indicators each; none has a page-stated qualifying financial figure):
+Voltalis (500 employees, 8 countries, 1.5M devices), Professional Physical Therapy (180-225 clinics, 630+ therapists),
+CellCarta (input HistoGeneX: merged with Caprion in 2019; 750+ staff, 8 labs), Sorli / Superficies de Alimentación (109 supermarkets
++ ranking band; LOW confidence: the ranking position is the sweep's reading, the company was not on the ranking page today),
+TECSAÚDE (500+ staff, 180,000 devices managed), HMY (8 factories, 50+ sales offices; part of ITAB Group), Confirma Software
+(540 staff, 25,000 customers, 4 countries; figures from the investor's page only).
+
+WATCH worth a second look: Cellino (equity USD 96M = 16M seed 2021 + 80M Series A 2022, added from its own site; exceptional band
+but no supporting strength stated, so no route); Marktlink Capital (EUR 3.8bn committed capital = about USD 4.2bn, below the AUM
+route; part of the Marktlink Group, whose brand check.py lists as a Dutch Grand Prix Event Supporter: kept and marked, user's
+decision); Marioff (Inflexion bought it in 2026; 70+ countries; no revenue on a page); AquaGen (NOK 858M, parent EW Group is on the
+master); Backahill (SEK 868M); Gallatin AI and Flagler Health (USD 50M rounds each).
+
+DUPS (20): not a separate company 9 (Tactyc/Carta, Flexport Capital, Unilever Belgium, Andritz Hydro AS, UPS Belgium, nora systems/
+Interface, Kokam/SolarEdge, Gem Security/Wiz, Flogas Enterprise/DCC); listed 3 (KoBioLabs, Coteminas, GAUSH Medical:
+for each the exchange was NOT read on a page, see the why text); duplicates inside this file 2 (Nooteboom Textiles = Nooteboom;
+Confirm_fka_learningpool = Confirm); could not be identified 6 (Cell Pathways, Cellular Research, Folium Biosciences, Global Partner,
+Global Technical Group, restless). No lead in this file had a held source as its only source.
+
+NO PAGE (in WATCH with the lead marked unverified): Fivepo (fivepo.com 404), Tecnovax (site verification screen), Kokomo Games
+(host did not resolve). Thin, one investor or project page only: Hipp Technology, CIBRASEC (1998 IFC page), CCI SA (1999 IFC page),
+Kismet, Kita, Flecks Labs. Flinn Scientific's site returned only page titles.
+
+REFUSED HOSTS (not requested again): 83north.com (verification screen), tecnovax.com (verification screen), ltcapital.fr
+(verification screen), optionfinance.fr (403), lechotouristique.com (403), frenchweb.fr (403), phocuswire.com (403).
+Not requested at all, as instructed: unquote.com, businesswire.com, trendstop.levif.be, sec.gov, viola-group.com, pitango.com,
+crunchbase.com. A wp-json address of group.voltalis.com appeared in search results and was not opened.
+Hosts that did not resolve in this session (reported, nothing asked): www.hipp-technology.de, www.kokomogames.co.kr,
+www.cibrasec.com.br. 404s: abris-capital.com/portfolio/, inflexion.com/news/, voltalis.com/a-propos, wemaintain.com/fr/a-propos,
+marioff.com/en/news-and-articles, kobiolabs.com/eng/, professionalpt.com/about-us/.
+
+SEARCH-SUMMARY ONLY (marked kind "estimated", source "search snippet of ..."): Voltalis debt EUR 91M and Meridiam ownership;
+WeMaintain total raised about EUR 38.8M and the Otis takeover; Worldia EUR 25M Series B and investors.
+WebSearch used: 6 of 6 (MAP/Inflexion, Voltalis, Worldia, WeMaintain, Superficies de Alimentación, Sunbulk Shipping).
+
+CORRECTIONS TO LEADS: 'Nooteboom' is the textile wholesaler, not the trailer maker; Teachy is education software, not a utility;
+Focaloid and ForaSoftware are Indian companies; 'MAP' is Mittelstands-Assekuranz-Partner (German insurance broker launched 2026);
+Florida Food Products now trades as Vibrant Ingredients; Learning Pool now trades as Confirm; Sunbulk's ranking position is now
+1,015 and Superhiber's 2,116 (the leads said 965 and 2,001).
+
+NOT DONE: news pages were read only where the first page linked one (signals_checked "yes" on 11 records); no sponsorship searches
+(search allowance spent on identification and figures); owners marked "requires verification" where no page names them.
+The inflexion portfolio PDF was read from the copy the page reader saved by itself; scratch holds only write.py and check.txt.
