@@ -1,0 +1,50 @@
+NOTES h566_queue (queue mode). INPUT v2/batches/b03/in_h566.jsonl: 80 lines, all Crunchbase cross-check leads (equity_funding USD 203.6M-211.4M).
+WHO WROTE WHAT: every record line was written on 14 December 2026 by the researcher who was cut off before writing this file.
+ This notes file was written on 21 December 2026 by a second run, which found a line for all 80 input names, so it did NO research:
+ no web page was opened, no search was made, check.py was not re-run, and no record line was added or changed. What follows is read
+ off the three output files and the scratch folder (scratch_h566/: b1.py, b2.py, add.py, check1.txt), not from memory of the research.
+MAIN 22, WATCH 54, DUPS 4 (22 + 54 + 4 = 80; every input name appears once; no name twice; every line parses as JSON).
+check.py: scratch_h566/check1.txt holds the 14 Dec answers. POSSIBLE answers the records decide as different companies:
+ Silk vs Silk Way West Airlines; ScienceLogic vs Science Corporation; AKASA vs Akasa Air; KHAT (see its line).
+
+MAIN (22)
+ Route A (13): CytoVale (USD 184M, own news page), HotSpot Therapeutics (210, own news), Sunbit (revenue 440, kind "estimated": the record asks
+   whether 'sales' means revenue), Cerevance (183, own site), Neomorph (100, own news), Blitzy (200 raised, valuation 1,400, siliconangle.com),
+   Nuvig Therapeutics (161, own site), Goodfire (200, own site), YuLife (206, prnewswire release), AAVantgarde Bio (141, sofinnovapartners.com),
+   Savvy Wealth (AUM 10,000 and equity 100, own site), Asimov (204.7, own site), Draig Therapeutics (205, own site).
+ Route C (9): KOS Group (subsidiary of listed CIR, own brand), Raise (page-stated equity only 63), Tongjia Hongrui Technology, Shoplazza, Spreetail,
+   Orvibo, Bjelin Group (operating_budget 220), Exiro Nickel Company (operating_budget 200), FreeTech.
+
+WATCH (54), route "none" on every line
+ A page opened, no route shown (37): Silk, SynOx Therapeutics (equity 92 + debt 35), Tensordyne, Maisheng Medical, Reputation, Smartron, ScienceLogic,
+   Affinia Therapeutics, JOINN Biologics, Richmond National, K1x, TemperPack, Autobahn Therapeutics, LootMogul, Truvian Sciences, Gladly, Shumei
+   Technology, Tendo, Citla Energy, Metabolon, Apprentice.io, Arexera Therapeutics, Flexion Energy, Whistle, waresix, MycoTechnology, Offshore
+   Merchant Partners, Federated Wireless, M2X Energy, AgDevCo, AKASA, Flyhomes, Sonablate, Epic Sciences, GeneMind Biosciences, SON KIM LAND,
+   Virogin Biotech (and see the records' "outstanding" fields).
+ NO PAGE, the lead's figure kept as unverified (17): BBTREE (domain for sale), Ymatou (name only), Coolcharmgold Mining (503), Feidee (title only),
+   Goldfinch Biopharma (503), Roark Aerospace (did not resolve), United Wind (domain now an unrelated blog), Jiuding Group (503), Three Gorges Life
+   Insurance (503), KHAT (503), Xiaoying Financial (403: refused), vXchnge (domain now unrelated articles), Belief BioMed (did not resolve),
+   Soterea (title only), Mogu Zhixing (503), 51zhaoyou.com (did not resolve), Lattice Power (name only).
+   (37 + 17 = 54, counted from the records' own 'NO PAGE' marker.)
+
+DUPS (4)
+ On the master (1): Modalku (= 'Funding Societies | Modalku').
+ Not a separate company (2): NetDragon Education (merged into NYSE-listed Mynd.ai, Dec 2023), Bigfoot Biomedical (site redirects to abbott.com).
+ Insolvency, single-plant vehicle (1): Sinnar Thermal Power.
+NOT RESEARCHED: none (but see NO PAGE).
+
+SITES THAT REFUSED, as recorded in the lines (do not request again by any tool): blitzy.com (403), aavantgarde.com (403), xiaoyingjinrong.com (403).
+ Answered 503 on 14 Dec (recorded as no page, not read another way): coolcharmgold.com, goldfinchbio.com, www.jiuding-group.com, www.tg-life.com.cn,
+ www.khat.cc, www.zhidaohulian.com. Did not resolve: www.roark-aerospace.com, beliefbiomed.com, www.51zhaoyou.com.
+ The first researcher left no running list of refused hosts, so this list is only what the records mention: it may be incomplete.
+ WebSearch use on 14 Dec is not recorded anywhere I can read. The 21 Dec run used no WebSearch, WebFetch or curl.
+
+POINTS FOR THE BUILD (not checked on 21 Dec; read before scoring)
+ 1. Every record also carries the Crunchbase row as a second equity_funding entry, kind "estimated", source "Crunchbase cross-check (database row,
+    unverified)": it must count for nothing.
+ 2. waresix: its page carried text formatted as instructions to the reader; the record says it was treated as page content.
+ 3. Bjelin Group and the Bigfoot, Sinnar lines mention search results that were not opened: those statements are unread.
+ 4. Epic Sciences' only figure (85.5) is from Wikipedia. Citla Energy's USD 200M is kind "estimated" (form of the investment unclear).
+ 5. Maisheng Medical: relation to Mevion Medical Systems (on the master) not stated on a page. AgDevCo may be a publicly funded body.
+ 6. Xiaoying Financial may be the lending brand of a listed group (h560 put 'Xiao Ying Licai' with the duplicates as a platform of X Financial).
+ 7. Tongjia Hongrui, FreeTech, GeneMind, Orvibo: listing status not confirmed on a page.

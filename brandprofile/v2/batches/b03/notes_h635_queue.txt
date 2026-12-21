@@ -1,0 +1,42 @@
+NOTES h635_queue (queue mode). Written 21 Dec 2026 by the researcher who took over after the cut-off of 14 Dec 2026.
+
+STATE FOUND ON 21 Dec: in_h635.jsonl has 80 lines; the three output files left by the earlier researcher (last written 14 Dec 05:43-05:45 UTC)
+ already hold one line for every one of the 80 input names (matched on name / input_name; nothing missing, no broken line). As instructed, NO
+ further research was done on 21 Dec: no page fetched, no search made, no output line added or changed. This file is the only thing written.
+ Everything below is read from the existing lines and from the earlier researcher's scratch scripts (scratch_h635/), not checked again by me.
+
+COUNTS: MAIN 5, WATCH 54, DUPS 21 (total 80). All records are dated verified 2026-12-14.
+ The number of WebSearch calls the earlier researcher used is not recorded anywhere I can read: unknown.
+
+MAIN (5):
+ Highridge Medical (Route A, revenue: about USD 400M for 2023 from a press report at the sale closing; kind 'estimated'; the figure predates the
+   June 2025 sale of the bone healing division; private equity-backed; conf medium).
+ Stoneshield (Route A, AUM: more than EUR 8bn per a press article on the Fund IV close; kind 'estimated'; conf medium).
+ Hiller (Route C, indicators only, no figure; private equity-backed; conf medium).
+ Esergui Disteser (Route C, indicators only, no figure; ownership 'requires verification'; news not read).
+ Navtor AS (Route B, revenue NOK 1,050,206k from a largestcompanies.com industry list, year not stated; the record says the ranking could not
+   be reopened (safety check rate-limited, then 503), so the figure is the lead's, not re-read; conf low; news not read).
+ Weak ones to look at before they count: Navtor (figure not re-read on a page), Esergui Disteser (owner unconfirmed, no figure), Highridge and
+ Stoneshield (figures marked 'estimated', i.e. press-reported, so the build may treat them as unverified).
+
+WATCH (54): no route shown for any.
+ Every record's name is the input name itself (none renamed).
+ No page read (lead figure unverified): Stenoil Ks, JUAN D. HOYOS DISTRIBUCIONES, CoreRx, CoreTrust Purchasing Group, ConEdison Solutions,
+ Grupo Visibel, Sully Patrimoine Gestion, Biosphere (the Lowercarbon Capital link in the lead may be a different Biosphere).
+ BioRegen: an investor-relations stock page did not open, so whether its shares trade is NOT confirmed.
+
+DUPS (21): not a separate company 9 (CommInsure, Company Kitchen, Compass Group Careers, Compass Group UK, Compass Group USA, MasterCard Europe
+ [Mastercard: current F1 partner per check.py], Savanna Cider [Heineken brand; current F1 partner], Eagle Rock, Futurity First Greater
+ Northeast); listed 3 (Western Marine Shipyard, Alliances Developpement Immobilier, Allana Potash: listed when last documented, 2011);
+ already delivered 1 (Prosol Group - Grand Frais, batch 2 as Grand Frais); merged away or gone 3 (Geniez, Dathena, Artisoft); not a commercial
+ prospect 1 (Water and Power Development Authority); single-project vehicle 1 (Concesionaria Rutas del Valle); could not be identified 3
+ (FXUNIONHUB MARKETS, EFD, Eagle Eye Innovations). No rights holder and no held-source lead among them.
+
+REFUSED HOSTS recorded by the earlier researcher (final for those sites; do not request again):
+ 403: businesswire.com, fiercebiotech.com, virginhotels.com, thepalm.com, callipo.com
+ 429: coretrustpg.com, biosphere-corp.com
+ Safety check rate-limited and/or 503 (left, not read by another tool per the records): largestcompanies.com (Navtor ranking), the Stenoil
+ site, the CoreRx site, conedsolutions.com, meetfuturity.com, the Authzed blog, and guessed sites for Juan D. Hoyos, Grupo Visibel and
+ Sully Patrimoine Gestion. crunchbase.com: not fetched, per the records' sources.
+
+NOT DONE / OPEN: nothing re-verified on 21 Dec; signals_checked is 'no' on Esergui Disteser and Navtor; the records with no page above.

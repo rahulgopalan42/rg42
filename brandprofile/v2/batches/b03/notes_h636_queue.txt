@@ -1,0 +1,42 @@
+NOTES h636_queue (queue mode). Written 21 Dec 2026 by the researcher who took over after the cut-off of 14 Dec 2026.
+
+What this second run did
+- All three output files already held lines from the first researcher (cut off 14 Dec about 05:45 UTC, before a notes file).
+  Compared them with in_h636.jsonl: 80 input names, 80 lines, every input name has exactly one line, no name in two files,
+  every line parses. So no company was researched in this run: no page fetched, no web search used, check.py not re-run.
+  The existing lines were kept unchanged. Everything below is read off those lines, not re-verified.
+- The first researcher's own running notes (refused hosts, search count, check.py results) did not survive; the refused
+  hosts listed here are only those named inside the records.
+
+Counts
+- Input 80 (Independent web research 68, Crunchbase 6, Clay 6).
+- MAIN 6: Route A 2 (Geronimo Power, transaction value; SWEN Capital Partners, AUM), Route C 4 (Biscuit International,
+  4Service Camps / 4Service Landanlegg, Matexi, Walk-On's Sports Bistreaux).
+- WATCH 48 (conf low 30, medium 18; 7 with no page opened; news page read for 4 only: signals_checked "yes" on 4 of 48,
+  and on 4 of the 6 MAIN lines: not on 4Service Camps and Matexi).
+- DUPS 26: not a separate company 9 (one of them, Essendi Hospitality Spain, a unit of a parent already delivered), merged away 9,
+  closed 2, listed 1, could not be
+  identified 5 (Somaliland National oil Company, ZTV, Early, Pyramides, Global Data Center).
+
+Weak MAIN lines to check before they count
+- Matexi: the turnover figure was seen only in a search summary (the Trends Top page answered 403); it rests on two
+  indicators from the company's own pages; ownership "requires verification", conf low.
+- 4Service Camps: recorded as subsidiary of a listed group (Compass); completion of the purchase seen only in a search
+  summary; conf low. If Compass owns it and it trades under its own brand it stays marked; otherwise it may come off.
+- Walk-On's: franchisor revenue not published; system sales figure is behind a pay wall and was not read.
+- Geronimo Power: qualifies on the 2025 transaction value only; the revenue bracket is an unverified Clay row.
+
+Refused hosts named in the records (stay off limits)
+- compass-group.com (bot challenge)
+- the Trends Top site (403; host name not recorded in the lines)
+- 3m.com (403)
+- micross.com (403)
+- Technomic (pay wall)
+Not refusals, as recorded: 404 on dayta.ai, a ZET-Mobile Wikipedia article, a Giltner about page and a 3M filing address;
+503 on a guessed address for Matières Premières Diffusion; the ConnecTech att.com host did not resolve.
+
+Held sources
+- No input lead in this file has a held source as its address (checked the "source" field of all 80 against the held list).
+
+Not done
+- News pages for 44 of the 48 WATCH companies and 2 of the 6 MAIN; no fact check of the first researcher's lines; the 7 no-page WATCH rows.
