@@ -1,0 +1,30 @@
+NOTES h732_queue (queue mode), 21 Dec 2026. Input 80 names; every name has one line.
+MAIN 7 (all Route C, indicators only, no revenue on a page): Trafilea, Reliant Rehabilitation, ILPEA, Ohpen, GVA, HAHN Automation Group, Crothall Healthcare.
+WATCH 63. DUPS 10.
+
+RESEARCHED, MAIN: see above. Weakest: Trafilea (all three indicators are its own site's statements) and GVA (distress NOT checked; USD 10bn is cumulative deal value).
+Crothall: parent Compass Group inferred from header links only. HAHN: owner RSBG SE / RAG-Stiftung read on its facts page; staff 1,200 vs 1,600 on the same page.
+
+LEFT OUT (DUPS): CPFL Energias Renovaveis (arm of CPFL Energia, own shares listed per IFC page); FTAI Infrastructure (Nasdaq: FIP); lancers (TSE badge on its site);
+Verenigde Nederlandse Uitgeverijen (renamed Nielsen 2007; Nielsen already delivered b02); Savvy Security (site redirects to sailpoint.com);
+Veolia Environmental Services BE and Wsp Norge AS (national entities under the parent brand; parent sites refused, so parent listing not read);
+Creative Energy Resources (2008 holding vehicle, not an operating brand); Creative Multimedia and Frontera (could not be identified).
+
+NO PAGE (WATCH, lead figure unverified): Mnzl, Abyssal, Maxjas Oy, Guardian Group Fund, Transportes Grupo Caliche, Graphitic Energy, Traive, Grupo Barna, Grupo EDT, FSK Pallet,
+Mazapanes de Soto Segura, Transportes Mazo Hermanos, Haiyi Hotels, Hakeren Laschirim, Tsi Plus. Near-empty pages: Sayata, Scala-bio, Modulz, Acatus (domain now an unrelated site), Renaissance Mark.
+
+REFUSED HOSTS (not requested again): maxjas.fi (bot check), veolia.be (403), wsp.com (403), portugalventures.pt (bot check).
+Not requested at all (told beforehand): unquote.com, sec.gov, trendstop.levif.be and the others on the launch list; crunchbase.com; linkedin.com.
+Server errors, not refusals (tried at most twice): abyssal.eu 522; grupocaliche.com, graphitic.com, mazapanesdesoto.com, haiyi-hotels.com 503.
+Did not resolve: guardiangroup.info, ftaiinfrastructure.com, transportesmazo.com, fskpallet.com, tsiplus.com, modulz.app, corp.lancers.co.jp; traive.com and mnzl.com (temporary DNS failure). Reported only; no setting was changed.
+WebFetch safety check rate-limited once (nexxus-iberia.es); one later attempt worked.
+
+WEB SEARCHES: 6 of 6 (Ilpea revenue: nothing; HAHN owner and staff; Chef Robotics funding; Lhoopa funding; Ohpen funding and owner; Fulfil funding).
+Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>": Ohpen (about EUR 40M equity), Lhoopa (USD 20M equity), Chef Robotics (USD 38.8M equity). None qualifies a company.
+
+FUNDING NOTES: Furientis USD 30M = pre-seed 5M + seed 25M (rounds added, company site). Graphon USD 35M Series A (company site). Fulfil USD 60M Series B (company site link). All below thresholds.
+Route B band revenue without stated support (WATCH): Axess Logistics (NOK 847M), BJS Group (SEK 847M), Washington Mills AS (NOK 854M, Norwegian unit of the US family group).
+
+NOT DONE: news pages for most WATCH companies (one fetch each was the pace); owner of Ohpen, Trafilea, GVA, BJS Group, Axess Logistics; revenue for all seven MAIN records;
+F1 ties checked with check.py only (all NEW; Compass Group and RAG-Stiftung not flagged). Grupo Barna and Grupo EDT identities need the deal pages, which refuse automated reading.
+Scratch: scratch_h732/h.py (record writer). No web pages saved.

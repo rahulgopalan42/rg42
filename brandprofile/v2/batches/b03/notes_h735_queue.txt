@@ -1,0 +1,26 @@
+NOTES h735_queue (21 Dec 2026). Input 80 lines; every name has one line.
+
+RESEARCHED
+MAIN (6): VodafoneZiggo (A, revenue USD 4,518.5M FY2025, Liberty Global release); Gainwell Technologies (A, transaction value USD 5bn, 2020: older than three financial years; no current revenue on a page); RJW Logistics Group (C: 2,100 staff, 15.5M sq ft, Berkshire Partners); ROI CX Solutions (C: 5,500+ staff, seven countries; owner not confirmed); Oral Care (A, revenue EUR 195m on Axcel's page, year not stated); Inherent, the former Adista (A, revenue over EUR 400m on its site, year not stated; owner not named).
+WATCH (55), of which 19 'no page' (below).
+DUPS (19): merged or part of a group 7 (Risk Strategies -> Brown & Brown; CSMC Fab2; CSRC Ma'anshan; Veolia Servicios Norte; Veolia Spain; Vertex Spain; Nordisk Film Biografer -> Nordisk Film, delivered); possible duplicate of a delivered name 2 (Indas -> Attindas, parent only indicated by the site's theme: please check; CUNA Mutual Group -> TruStage, rename not stated on the page read); closed or merged away 3 (VLM Airlines, Letterfan, CyberShift); not a commercial prospect 1 (Hospitais Proadi-SUS); could not be identified 6 (Letara, Gamestock, G702, Gankster, Gale Aviation, HPC Semiconductor LLC).
+No lead in this file had a held source as its only source.
+
+NO PAGE (WATCH, lead's figure unverified): Holisticon Poland, Homepage Realty, Gadget Guard, Lewkin, Gaugau, Gan AI, Adfamilies, Mhares Sea Club, Metsä-Multia Oy, Uatt?, Unima, Uhma, LocalIntel, Moshi, Cirrus Therapeutics, CyberTron Telekom, Seebo, Gundlach Automotive Corporation, Industrial Aftermarket Group. Also without a page of their own: Märsta Förenade Åkeriföretag and Royal Ravintolat (ranking rows only; both figures unverified, Märsta's contradicted by a search summary).
+
+REFUSED HOSTS (not requested again): vodafoneziggo.nl (403), homepagerealty.com (403), morphsuits.co.uk (403), gadgetguard.com (403), veolia.es (403), lewkin.com (403), holisticon.pl (429), portugalventures.pt (bot check), abef.es (bot check), metsamultia.aidia.fi (bot check), auctus.com (bot check on the detail page after the list page opened).
+Not requested at all, as instructed: unquote.com, businesswire.com, sec.gov, aeainvestors.com, viola-group.com, mergr.com, trendstop.levif.be, crunchbase.com. Search results listed unquote and mergr addresses; none was opened. The VodafoneZiggo report on a cloudfront address was not opened either (same company as the refused site).
+SERVER ERRORS (503/522/404, not refusals; not pursued further): roadsafetyservices.com, mfa.se (twice), largestcompanies.com, nordiskfilmbiografer.dk, noho.fi (twice), seebo.com, gundlach-automotive.com, gan.ai (522), avcj.com lead address (404), housinganywhere.com/press and gruve.ai/newsroom (404, guessed addresses), trustage.com/about (404).
+Did not resolve: gaugau.in (the lead's address), galeaviation.com (my guess). Reported only; nothing to change.
+One fetch was a mistake of mine (financialcontent.com home page, nothing used).
+
+WEB SEARCHES: 6 of 6 used (VodafoneZiggo revenue; Gainwell revenue; Gumtree owner; Guardian Hygiene; Oral Care; Märsta). Figures seen only in a search summary are NOT in fin: VodafoneZiggo EUR 4.0bn and the 18 Feb 2026 agreement for Liberty Global to buy Vodafone's half; Gainwell USD 5.4bn (IBISWorld estimate); Guardian enterprise value about USD 100M (2022); Oral Care EUR 76m (2022); Gumtree NOK 674M (2020); Märsta 72,888 (2024, unit unclear).
+
+POINTS FOR THE BUILD OR A CHECKER
+- VodafoneZiggo: if Liberty Global completes the purchase of Vodafone's 50%, it becomes a wholly owned unit of a listed group (own brands Ziggo and Vodafone). Own site refused, so sponsorships and news were not read.
+- Gainwell: qualifies only on a 2020 transaction value; a current revenue figure on a page would make it firm.
+- Misana (Picnic restaurants): check.py says 'Picnic' is ALREADY DELIVERED (b03); by my reading that is another company of the same name (not confirmed).
+- Gruve: partner and investor Cisco is a current F1 partner per check.py.
+- Gumtree: parent 58.com is ALREADY DELIVERED (b03); kept on watch as a subsidiary with its own brand.
+- News pages read (signals_checked yes): Gainwell (undated items), RJW, SecuriThings, CSquared. Not read for Oral Care, Inherent, ROI CX, VodafoneZiggo.
+- check.py was run on every name with and without website, without legal suffix, and on parents and aliases (python3; the venv named in the briefs does not exist in this container).

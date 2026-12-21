@@ -1431,3 +1431,4 @@ launched: h744_queue | finished: h731 (MAIN 6: Grupo Agroponiente, Grupo IAN, Mi
 launched: h745_queue | finished: h730 (MAIN 8: Groupe Crystal (2022 figures), AGON Electronics, Mi Hub, RealManage, Groupe Karavel, Suvoda, Chaos Labs (Route B floor), Hestra (weak); WATCH 47, DUPS 25 (4 Telefonica/GBfoods decided without a page))
 - 21 Dec 05:35 UTC: vanparys.be refused h727 and h730: added to the do-not-request list from h745.
 launched: h746_queue | finished: h728 (MAIN 7: HTDS (EUR 150M undated; databases say 115-133M), Radancy, r-pac (low), Journey Beyond (Wikipedia only), HTL Biotechnology, Chalk, Glitch Productions; WATCH 48, DUPS 25)
+launched: h747_queue | finished: h732 (MAIN 7, all Route C: Trafilea (own site only), Reliant Rehabilitation, ILPEA, Ohpen, GVA (distress unchecked), HAHN Automation, Crothall Healthcare (Compass Group, inferred); WATCH 63 (15 no page), DUPS 10)
