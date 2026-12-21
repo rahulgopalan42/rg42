@@ -1350,3 +1350,4 @@ launched: h676_queue | finished: h660: complete 80/80 (MAIN 9 WATCH 50 DUPS 21; 
 launched: h677_queue | finished: h665: complete 80/80 (MAIN 11 WATCH 54 DUPS 15; 2 Ardian leads set aside, collected). John Middleton, U.S. Smokeless Tobacco held [USER DECISION] (tobacco, as Juul); Dellner Couplers now Wabtec-owned (marked)
 launched: h678_queue | finished: h661: complete 80/80 (MAIN 6 WATCH 50 DUPS 24). ORES Assets also as ORES in h659 (merge); Radionor rests on the lead's list figure
 launched: h679_queue | finished: h666: complete 80/80 (MAIN 4 WATCH 50 DUPS 26). Echomarketing nine-month figure and delisting unconfirmed; GI Innovation may be KOSDAQ-listed; @properties a Compass unit (marked)
+launched: h680_queue | finished: h662: complete 80/80 (MAIN 7 WATCH 53 DUPS 20; 1 Ardian lead set aside, collected). Urbanrise (Alliance Group) and Grupo Embotellador Atic (AJE) may be master duplicates
