@@ -1,0 +1,44 @@
+NOTES h654_queue (queue mode), written 21 Dec 2026. Input: in_h654.jsonl, 80 names; every name has one line.
+
+COUNTS: MAIN 4 | WATCH 51 | DUPS 25 | WebSearch used 6 of 6.
+
+RESEARCHED, MAIN (4)
+- MPOWER Financing (input "MPower"): Route A funding, USD 100M equity round of Jul 2021 read in one press article; exactly on the line, low confidence; company site refused.
+- J.S. Held: Route C (1,500+ professionals; offices in ten or more countries). Harvest Partners page confirms a Sept 2024 investment.
+- Banyan Software: Route C (130+ software businesses; Deloitte Fast 500; acquisitions in Canada and the UK). No figure on a page.
+- S.i. Systems: Route C ("Canada's largest IT staffing company" and nine offices, both from the investors' 2022 release). Weakest of the four: the Clay bracket is unverified and a search summary gave conflicting staff and revenue numbers.
+
+RESEARCHED, WATCH (51): no route shown. Of these, with a page read: Bandana, Carbon America, Eucon, immersight, Santechture, Viewtrix Technology, VINNO Medical, Vision Pro, Clarisights, Edrolo, Spendflo, IWCO, Espaces Atypiques, Cycle Gear, ShopThing, Wormser Frères Gestion (AUM EUR 800M, below the route), Hollming, Shandong Yongfeng International Trading, Shandong Zhongdi (ranking only), Carbon Crusher, Immunic, Siodemka, FULL KAITEN, Edukasyon.ph, Sawt, Médica Santa Carmen, Okra Solar, Spiritus, Groupe Estémi, Dobrobut, Terrazas de los Andes, Yomoni, Hormort Baleares, Saturn Cloud, Securital, Seeking Alpha, Basebuild, Carbon Engineering, ImmunOs Therapeutics, FullStem.
+
+NO PAGE (WATCH, lead figure unverified): Impala AI, ImVision, Incredo, Backstage, European Braking Systems, Showpass, GlobalStar Travel Management, Sancho BBDO, Novandino Belgium, European LifeCare, Skyline Renewables.
+
+LEFT OUT (DUPS 25)
+- listed: Total, TotalEnergies (Euronext Paris), Goddard Enterprises (Barbados Stock Exchange).
+- already delivered / master / F1 partner: SIACI Saint Honoré (delivered as Diot-Siaci), Gkn Driveline Vigo (GKN Automotive on the master), GM Canada (General Motors, Cadillac), Global Business Travel Spain (Amex GBT).
+- not a separate company: Total South Africa, Backlotcars (OPENLANE), Termobahia, Glencore Australia, SANY America, NLMK Sales Europe (also Russian), Bewi Packaging Norway, Bharat Forge Kilsta, Good Neighbor Pharmacy.
+- single-project or special-purpose vehicles: Oiltanking MOGS Saldanha, Armenia Hotel Complex, Ascendancy Caribbean I.
+- merged away or not operating: Ballista (ICE, 2011), Grabbd (domain for sale).
+- could not be identified: Full Commit Partners, Claimhealth, DMC Group, Daintree.
+Several of these rest on the name and the lead's row only (marked "[... no page opened]" in the why).
+
+THINGS TO CHECK BEFORE A BUILD
+1. Immunic (WATCH): I believe its shares trade but no page read says so (imux.com 503). If listed it must come off.
+2. Carbon Engineering (WATCH): owner not on its site; I believe a listed oil company bought it in 2023. If confirmed with a deal value of USD 1bn+, it meets Route A as a subsidiary of a listed group.
+3. Terrazas de los Andes (WATCH): an LVMH maison; LVMH and Moët Hennessy are current F1 partners. Kept and marked, pending the user's open decision on such subsidiaries.
+4. Santechture lists an office in Damascus, Syria: compliance note in the record.
+5. Diot-Siaci (already delivered): pages read today give revenue of EUR 1bn (FCC Singapore copy of the Aug 2025 ownership release; year not stated) and Siaci Saint Honoré EUR 480.4M for 2019 (fr.wikipedia). A search summary gave EUR 1.31bn gross revenue for 2025 and Burrus 47% / Ardian 45% / management 8% from reinsurancene.ws, which refused (403): NOT read on a page.
+6. Lead sources that may be held ones (not on the list in my instructions, so researched; the caller should decide): European Braking Systems came from a BGF portfolio site map (bgf.co.uk/portfolio-sitemap.xml); SIACI Saint Honoré and Skyline Renewables came from the Ardian portfolio (CLAUDE.md names an Ardian site map as quarantined; these leads cite the portfolio page). Neither produced a MAIN record.
+7. kdm.group, which I opened looking for Securital's parent, is an unrelated Moscow IT company: nothing from it was used. Securital's parent is "KDM. Group" of Malta per securital.mt; its owners were not found.
+8. Search-summary-only items, not used as facts: MPOWER database totals (USD 500M to 819M, debt mixed in) and a USD 100.5M debt round of Oct 2025; J.S. Held majority owner Kelso (2019); Banyan "USD 2.6bn raised"; S.i. Systems staff 400 or 6,000 and ZoomInfo revenue USD 58M; Seeking Alpha audience and revenue estimates.
+
+REFUSED HOSTS (final for this run; none was requested again or by another tool)
+- 403: totalenergies.com, backstage.com, showpass.com, gm.ca, trendstop.levif.be, reinsurancene.ws
+- bot check page: viola-group.com, pitango.com
+- 405: mpowerfinancing.com
+- 503 (treated as would-not-open, not retried): bandana.co, wormsergestion.com, globalstartravel.com, sanchobbdo.com.co, imux.com, wx-visionpro.com, dauntless-energy.com, europeanbrakingsystems.co.uk (a guessed address)
+- did not resolve in this session (reported, nothing changed): backlotcars.com, comoto.com, yunyinggu.com, europeanlifecare.com, basebuild.com, fullcommit.co.jp
+- error page, no content: diot-siaci.com
+- 404 on guessed paths (not refusals): several company sub-pages; the root page was read instead where it opened.
+No curl, no search-engine result pages, no crunchbase.com or linkedin.com fetches. Wikipedia opened twice (en TotalEnergies, fr Siaci Saint Honoré).
+
+GAPS: news pages were read for only 2 of the 4 MAIN records (J.S. Held, whose list shows no dates, and Banyan); MPOWER and S.i. Systems have signals_checked "no". Peak XV, HgCapital, Ardian and Incubate Fund portfolio lists are long or paged, and the names were not found in the parts read. check.py was run with python3 (the venv path in the briefs no longer exists).

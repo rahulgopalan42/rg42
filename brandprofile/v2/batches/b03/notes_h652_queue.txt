@@ -1,0 +1,49 @@
+NOTES h652_queue (queue mode), 21 December 2026. Input: in_h652.jsonl, 80 lines; every line has an output line.
+
+RESULT
+MAIN 5: Tujia (Route A, equity round of USD 300M in Oct 2017 and a USD 1.5bn valuation, both 2017: old, low confidence);
+  Trans-Oil Group (input name Aragvi Holding International Limited; Route A, revenue USD 2.17bn, year to 30 June 2025, Moldovan press);
+  Invio Automation (Route C: 500+ staff, 8 facilities, 400+ customers; Arsenal Capital);
+  International Aerospace Coatings (Route C: 11 facilities, three countries, H.I.G. Capital since 2026);
+  Bank WIR (input name WIR Bank Genossenschaft; Route B: gross interest income CHF 75.6M, profit CHF 17.7M, 2025 press release).
+WATCH 53 (no route shown). DUPS 22.
+
+LEFT OUT (DUPS)
+- already known: Direkt Gruppe (now Skaylink, delivered b03), B W Loudspeakers (Bowers & Wilkins, delivered b03), Dixon Hospitality (now
+  Australian Venue Co, on the master), Tom Thumb (brand of EG Group, on the master), International Schools of Europe (part of Inspired,
+  delivered b02), Calimmune (bought by CSL in 2017; CSL Behring delivered b02), Tecate (Heineken brand; Heineken is an F1 partner).
+- not a separate company: Product Hub by MMR, Gestamp Metalbages, Gestamp Servicios, Nexans Benelux, GE Healthcare Europe, Segments.ai (Uber).
+  The two Gestamp names, Nexans Benelux and GE Healthcare Europe were judged from the name and the lead; no page was opened for them.
+- merged away or closing: Identiq (Incode), Solstice (Perch Energy), PureSoftware (site redirects to Happiest Minds), GasTerra (wind-down), Bakpax (acquired).
+- Russian: Gazprom Neft. Not a commercial prospect: VAV Asunnot (City of Vantaa housing).
+- could not be identified: "Current tax expense on realized gains" (not a company), "CVP" (three letters from a lender's filing).
+- No lead in this file came only from a held source. The two cnpp.cn leads (Shandong) were researched: the page gives names and ranks only.
+
+NO PAGE (WATCH, lead figure or position marked unverified)
+Newpharma, Tirex, Himos-Yhtiöt, Hinausautokeskus, Vedena, FUEL.
+
+REFUSED HOSTS (not requested again, by any tool)
+newpharma.be (403); tirex.md (403); nazca.es (bot check); himos.fi (bot check); bridgestoneamericas.com (403); finews.com (bot check).
+Server errors, not refusals: accent-bio.fr (503 once), sescom.eu (503 twice), hinausautokeskus.fi (503 twice), largestcompanies.com (503 once).
+Did not resolve in this session: www.fuelgr.co.jp (the address on the Global Brains page), www.vedena.se (a guessed address, may not exist). Reported only.
+404 on guessed addresses: secureflag.com/about, seprotec.com/en/about-us, pythian.com/company, ilionx.com/over-ilionx, wir.ch/de/ueber-uns,
+  transoilcorp.com/investors, tatesbakeshop.com/pages/our-story, colruytgroup.com/en/our-brands/newpharma, usmile.com/brand.html,
+  en.wikipedia.org/wiki/CTI_Foods and /Iguazio, the unquote.com and avcj.com lead addresses (truncated in the input).
+crunchbase.com was not fetched. No search engine page was fetched.
+
+WEBSEARCH: 6 of 6 used (Tujia, Trans-Oil, CTI Foods, WIR Bank, usmile, Equitybee). Figures seen only in search summaries were NOT counted:
+they are named as unverified in exception_note (CTI Foods revenue estimates, Equitybee total of about USD 83M, usmile sales).
+The WIR press release PDF was read with pdftotext from the copy the page reader saved outside the repository.
+
+OPEN POINTS FOR THE BUILD OR A CHECKER
+- Tujia: both figures are from October 2017; current owner (Trip.com stake) and status not confirmed. Earlier rounds not read, so not added.
+- Sescom: listing status in Warsaw not confirmed (investor page silent, company site 503). Leave out if its shares trade.
+- Iguazio: owner not confirmed on a page. Eschenbach: its site links to Inspecs Group plc (matches a listed company); the Equistone lead looks out of date.
+- Equitybee: one round read on a page (Series B USD 57M per the company; press says USD 55M, September 2021). The company post carried the date
+  stamp "December 8, 2026", which does not fit the press date: the date of the round is not confirmed.
+- Tate's Bake Shop (Mondelez), Azuga (Bridgestone), Tecnored (Vale): own-brand subsidiaries of listed groups with no figure of their own.
+- OCS Groupe (Morocco) is not the OCS Group on the master. Gardner Inc., Camus Energy and Circle Store: check.py POSSIBLE matches are other companies.
+- CTI Foods: one indicator on a page (six plants); owner and size unconfirmed.
+- check.py was run on every input name, with its website where given, without legal suffix, and on trading or new names found.
+- Signals: news read for the five MAIN records except Tujia (home page has no news; signals_checked "no").
+Scratch: scratch_h652/ (w.py helper, args.txt). No web pages saved in the repository. git not run.
