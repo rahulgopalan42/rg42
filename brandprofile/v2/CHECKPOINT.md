@@ -87,7 +87,8 @@ be part of listed Purcari: unread), h699. BON BNPP Consumer Finance (six-month r
 Paribas brand: same-brand review), Aprilice (parent Sonepar on the master, marked), ITG (Route C, no page revenue), Sony Life
 and Southern Power (DUPS as same-brand units; Sony Life's parent link not read on a page), ImmuneOncia (WATCH, probably listed),
 h698. Ekwateur (snippet figure: should not count), CFL (Luxembourg state railway), SEGE (owner not found), E2E Rail (listing
-inferred), Stadtwerke Köln (left out as the holding of RheinEnergie, which is on the master), h700.
+inferred), Stadtwerke Köln (left out as the holding of RheinEnergie, which is on the master), h700. Sofinord (year not stated),
+NWN (snippet figure, marked), Energy Pool (weakest Route C), Nervacero and Neinor Sur (DUPS without a page), h701.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
