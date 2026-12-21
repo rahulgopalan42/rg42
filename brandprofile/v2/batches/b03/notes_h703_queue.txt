@@ -1,0 +1,49 @@
+NOTES h703_queue (queue mode, 21 Dec 2026). Input 80 lines; every line has an outcome: MAIN 3, WATCH 51, DUPS 26.
+
+MAIN (3): Solucious (Colruyt foodservice, EUR 366M FY2025/26, group annual report; subsidiary of a listed group with its own brand);
+Tapojärvi Oy (EUR 236.5M group revenue 2025, 1,117 staff, own annual report page); Gojob (EUR 200M revenue end 2024, press figure;
+Persol's EUR 120M of Oct 2025 bought existing stakes, so it is recorded as a transaction, not equity funding; Persol's stake not stated).
+
+WATCH (51), of which NO PAGE (11): CivilGEO (civilgeo.com bot check), Clark Nuber (429), RMES Analytics (bot check), AFG Assurances (503),
+Kuljetusliike Taipale (bot check), Classic VentCare (host did not resolve), Smidmek Eslöv (list page 503; smidmek.se is another company),
+Hey You (403), Kumiapu (503 twice), Closer Consulting (503 twice), Green Envelope (auctus.com bot check).
+Closest to a route: Oil Changers (180+ locations, one indicator only; owner after Greenbriar's exit unknown); Filiassur (600 staff and 5 countries,
+but both from a 2018 release and nothing later opened); BTS Torres (2015 plan of about USD 125M equity, not a confirmed total; site now forwards
+to ATP); Smidmek Eslöv (lead SEK 911M, not re-read); FH Gruppen (NOK 1bn+ deal in 2018, nothing recent).
+
+DUPS (26): listed 1 (Solvay S.A.); not a separate company 6 (CJ BIO America - Fort Dodge, Opmobility C-Power Spain, Zhangninghongshishuini =
+长宁红狮水泥 of Hongshi [delivered], Solvay Chemicals International, Optimum Media Direction, Gleamer [bought by RadNet Mar 2026, being
+integrated into DeepHealth]); regional entity of a master company 1 (SuperGas = SHV Energy India); merged away 6 (Brocade, Changepoint,
+J&B Recycling, Bromium, Eidos Therapeutics, ElasticBox); closed 1 (FFX, in administration); not an operating company 1
+(Grand Angle, an office building); not a commercial prospect 4 (Seure, SunCat, Superior Court of Pennsylvania, SURF Stanford US-Russia Forum);
+rights holder 1 (Brodie Sports Group, adult rec league); could not be identified 5 (Endurance, Energy Labs, Supportal, Orbe Travel Club Spain,
+Chase Federal Bank; Energy Labs and Endurance are bare borrower names in BDC filings too large for the page reader).
+Four DUPS reasons rest on the name alone, with no page (said in the why): Opmobility C-Power Spain, Solvay Chemicals International,
+Optimum Media Direction, Zhangninghongshishuini (Chinese name read on the CNPP page; group link judged from the name).
+
+REFUSED HOSTS (not requested again): civilgeo.com (bot check), clarknuber.com (429), rmesanalytics.com (bot check), taipale.fi (bot check),
+viola-group.com (bot check), heyyou.com.au (403), altor.com (bot check), auctus.com (bot check), cfnews.net (403), clearwatercf.com (403),
+mergr.com (403). Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com;
+crunchbase.com; linkedin.com.
+HTTP 503 (server error; kumiapu.fi and closer.consulting tried twice, others once, then left): changepoint.com, largestcompanies.com,
+afgassurances.com, filiassur.com.
+Hosts that did not resolve (reported only; no setting was changed or asked for): energylabs.com, classicventcare.com, fhgruppen.dk, orbetravelclub.com.
+Too large for the reader: the SEC filing bcsf-20260930.htm (Endurance).
+The Colruyt annual report PDF came back as binary; the reader saved its own copy outside the project and I read the Solucious page of it with
+pdftotext (nothing saved in the batch folder).
+
+WEB SEARCHES: 6 of 6 used (Gojob, Oil Changers, Gleamer, Solucious, Filiassur, FH Gruppen). No figure was taken from a search summary: each
+one used was read on a page; the FH Gruppen turnover (NOK 912M, 2017) appeared only in a summary and is mentioned as such in "outstanding".
+
+HELD SOURCES: no lead in this file had a held source as its only source (cnpp.cn pages are ordinary articles).
+
+NEW LEAD seen, not in the input: Ceban Pharmaceuticals (Breda, Netherlands; parent of Medsen; turnover EUR 140M on the Bencis case page;
+check.py NEW). Not researched.
+
+CHECKS: check.py run on every name with and without website, without legal suffix and in English form. POSSIBLE hits read as other companies:
+Edra (Edra-Axial), Information Service Force (Infor), Endurance (Endurance Energy), Clearlink Partners (Clear), Acorn (Acorns), SURF (Surfshark),
+ElasticBox (Elastic). "BLS" is ALREADY DELIVERED (b03) under that short name: compare with Building Logistics S.A before any use. "Clever"
+(delivered b02) is another company than Clever Real Estate.
+FOR THE USER / COMPLIANCE: BTA Bank (Kazakhstan; sold a Russian port operator in Dec 2021 per Wikipedia; status unconfirmed) is on WATCH only.
+Acorn's site carried unrelated gambling links (possibly compromised).
+NOT DONE: no news page for most WATCH companies (signals_checked "no"); Wikipedia used three times (Brocade, BTA Bank, Bromium).
