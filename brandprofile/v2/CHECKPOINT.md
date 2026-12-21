@@ -127,7 +127,8 @@ Galapagos Capital (Route A on assets under management: AUM is not revenue, revie
 group purchase price: old, and the brand may be retired), MEDIFOX DAN (ResMed unit, own brand; Route B on the 2022 purchase price),
 Mandiri (listing from search results only), h727. Vandemoortele (the page-read figure is H1 2026, EUR 1.01bn; full year 2025 only
 in a snippet: under the part-year rule nothing counts; decide), Vanden Avenne Commodities and Vanden Avenne-Ooigem (one group? pair
-review), Foundation Consumer Healthcare (USD 1.045bn is a sale price of brands: signal only), h729.
+review), Foundation Consumer Healthcare (USD 1.045bn is a sale price of brands: signal only), h729. Bilprovningen (TÜV Rheinland
+unit, parent delivered: own brand, marked), Mission Mars (USD 151M, just over), Group Avows and Grupo TECDATA (own-site claims), h731.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
