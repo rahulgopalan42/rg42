@@ -35,7 +35,8 @@ Fishawack / Avalere renames not confirmed on a page (h661 DUPS). Echomarketing (
 confirmed), GI Innovation (may be KOSDAQ-listed), Neptune Medical (USD 97M only in a snippet), h666. Duplicate review: Urbanrise (Alliance Group), Grupo Embotellador Atic
 (AJE), h662. Coosea Smart (applied to list in Hong Kong June 2025: confirm still unlisted),
 Flytoget (service ends December 2027), Paul Boyé (FY2021), Genofocus and Genome & Company (listing not checked), h663. Thirty Madison (acquired September 2025 per a search summary only),
-Alpayana (revenue only in a snippet), h667; YX Energi (owner of YX Norge today unconfirmed), h669. Access: h645 sent two trendstop.levif.be pages in one parallel call,
+Alpayana (revenue only in a snippet), h667; YX Energi (owner of YX Norge today unconfirmed), h669. Compartamos Banco (one quarter's interest income: part-year; parent
+listed Gentera), Oyu Tolgoi (Rio Tinto majority: marked), h670. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
