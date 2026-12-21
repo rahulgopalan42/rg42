@@ -104,7 +104,9 @@ Blackstone ownership unread), Toyotomi Kiko (FY2022), Ergotron (WATCH: would qua
 (Vistra) and Krüger A/S (Veolia) own brands, marked, h710. UPMC (non-profit, as Mercy), Carvajal (listing not read),
 Pellera Technologies = Converge Technology Solutions on the master (renamed after going private in April 2025; DUPS), h711.
 PeopleShare and Medadom (Route C, low confidence), h712. CAMP4 Therapeutics (listing not confirmed: check), Odaseva (USD 90M+,
-WATCH), h715.
+WATCH), h715. Perspective Financial Group (assets under advice, not managed assets: review), Expereo (snippet revenue; also h696),
+h713. Fibe (IPO prospectus filed 30 June 2026: check whether it has listed), owners unconfirmed for Haizea Wind Group, PLZ Corp,
+Fetch Pet Insurance, Emerald Clinical, h719. Launch wording from h729 adds mergr.com.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user

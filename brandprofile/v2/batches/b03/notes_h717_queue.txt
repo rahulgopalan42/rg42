@@ -1,0 +1,30 @@
+NOTES h717_queue (queue mode, 21 Dec 2026). Input 80 names; every name has one line (field input_name = the name as given).
+MAIN 7: Zongshen Industrial Group (A, revenue), Zhejiang Hengyi Group (A, revenue RMB 451.8bn on the 2025 private-enterprise 500 list),
+  LeMieux (B, GBP 59.1m, +17%), Findigs (B, USD 80M total funding stated by the company), Troldtekt (B, DKK 573M, Kingspan subsidiary),
+  SDG Group (C, 2,000 consultants, 5 countries; input name was its Spanish entity), Tiense Suikerraffinaderij (C, Südzucker subsidiary; second
+  indicator is the lead's Trends Top rank, not re-read).
+WATCH 52 (no route shown). DUPS 21: listed 1 (China Water Affairs); not a separate company 8 (Cloudsense, ZF Openmatics, three Zurich units,
+  Schaeffler Iberia, Ticketmaster Belgium, Firebase); merged away 5 (Pinkerton, Cloudvirga, Smartbill, Tibotec, PowerDsine);
+  could not be identified 7 (Multivision, Ebuxe, GRS Ventures, Smartkids, FC DOLMANS, FCG, Featherstone). No lead came only from a held source.
+
+NO PAGE (WATCH line with nothing confirmed): East 57th Street Partners (empty page), Jatri (403), ZTT International (lead address does not
+  resolve), EazyDiner (403; figures only from search summaries, marked estimated / search snippet). MoPhones: own site did not resolve,
+  Novastar page read. Grupo CTC and ClubReady: own sites refused, investor pages read.
+
+REFUSED HOSTS (not requested again): grupoctc.com 403; clubready.club 403; 3i.com 403; eazydiner.com 403; jatri.co 403;
+  deutsche-startups.de 403; thebusinessdesk.com pay wall (article cut off; only owner/date seen, nothing from it used as a figure).
+  Not requested at all, as instructed: unquote.com, businesswire.com, trendstop.levif.be, crunchbase.com, linkedin.com.
+Other failures (not refusals): hengyi.com/en 404; troldtekt/lemieux/garmont/easyecom about pages 404; ngi.no about page 500, annual reports 404;
+  canvas.build 503; openmatics.com 503; fin3.tech 404; pixelle.com/news 404; ZF aftermarket page 404; mophones.co.ke, zttgourp.com and
+  zttcable.com did not resolve (reported only; no settings change asked); SEC filing over 10 MB; lafrenchtech.gouv.fr and e57partners.com
+  returned empty text; sagard.com and partechpartners.com lists did not load the names.
+WebSearch used: 6 of 6 (Pixelle, Hengyi, Garolla, GartenHaus, EazyDiner, FarMart). Figures seen only in search summaries were not counted.
+
+For the reviewer:
+- Zongshen and Hengyi are unlisted group parents whose main businesses are listed subsidiaries (Zonsen Power, Loncin; Hengyi Petrochemical).
+- NGI is a research foundation: possibly "not a commercial prospect".
+- Chindex: IFC (2007) calls it Nasdaq-traded; present status not confirmed. China Yaohua Glass: only a 2008 page.
+- FarMart: equity read on a page USD 37.8M; USD 500M gross order value; EBITDA-profitable per the company; reported revenue may meet Route A.
+- check.py matched "Zurich Services (Hong Kong) | zurich.com.hk" to Citybus (Hong Kong): a false match.
+- French Tech 120 criteria (PerfectStay, Pharmedigroup, Pixmania) are programme thresholds, not company figures: not counted.
+Scratch: scratch_h717/ (w.py helper, args.json). No git run.
