@@ -1,0 +1,36 @@
+NOTES h649_queue (21 Dec 2026). Input 80 names: MAIN 8, WATCH 47, DUPS 25. WebSearch used: 6 of 6.
+
+MAIN (8): Vega Investment Solutions (AUM EUR 92.1bn at 30 Sep 2026, own site; owner not stated on a page, Natixis logo only);
+Fibrebond (Eaton paid USD 1.4bn, April 2025; now "Fibrebond by Eaton": same-brand question for the build);
+Onitsuka Tiger (JPY 136.5bn sales 2025 per Wikipedia citing Reuters; brand inside listed ASICS until the OT GROUP subsidiary takes it over on 1 Jan 2027);
+N.M.B.S. / SNCB (state railway, EUR 2.72bn revenue 2023, Wikipedia infobox); Onward Energy (Route C: 6.2 GW, 55 projects, 21 states);
+Azuria (ex Aegion, New Mountain; Route B on a USD 963M 2021 take-private plus 7,000 staff); Scanmed (Route C; owned by American Heart of
+Poland / Gruppo San Donato, the latter already delivered); Delinea (recorded for input name Centrify, which merged into it in 2021; ARR about USD 400M, TPG).
+
+WATCH worth a second look: First National Bank Of Omaha (meets Route C on size; held because its holding company is quoted over the
+counter, ticker FINN: the open OTC question); EQOM (EUR 212M revenue 2022 seen only in a search summary).
+
+No page (WATCH with the lead's figure marked unverified, or no figure): Bilfrakt Bothnia AB, Gasib, Shandong Jiuzhoushangye Group and
+Shandong Juliangyinqingxinxijishu (ranking page only), e27, Reprai, Mibo, OREL IT, Eporta, Miroculus, Skurt, Otipy.
+Shandong Juliangyinqingxinxijishu: the Chinese name contains the name of ByteDance's ad platform (Ocean Engine); ownership not confirmed.
+
+DUPS (25): brands or units of listed or registered groups (Storyliving by Disney, Texaco, Strongbow, Suze, Mutoh Europe, Fidelity Labs,
+Fidelity fund, Norplats, Intelius, Owler); merged away or closed (Houseparty, Fond, Epolia, Hybris, FirstEnergy Solutions); master
+(Crowe Advisory, Crumbl); not commercial (Fidelity Charitable); could not be identified (Fidatto, Filefly, Finder, CRS Texas,
+Integrity Solution Services, Axia, Chaitanya).
+
+Leads met on the way, not researched: PeopleConnect (owner of Intelius, Classmates, TruthFinder), HMI Medical (parent of Eagle Eye Centre),
+Redarbor (parent of OCC; about EUR 120M business volume 2024 per elceo.com), APS Holding, Reward Gateway. All NEW in check.py.
+
+REFUSED HOSTS (final; not requested again by any tool): occ.com.mx (403), scanmed.pl (403), eaton.com (403), belgiantrain.be (403),
+crowe.com (403), businesswire.com (403), e27.co (403), orelit.com (bot check), 212.vc (bot check).
+Unavailable (503, not retried): bilfrakt.se, largestcompanies.com, owler.com, mibo.mx, tingsn.com, otipy.com.
+Did not resolve: gasib.es, catchfilefly.com, www.brenigtherapeutics.com (the right address was brenigther.com). 404: several guessed
+addresses, the SEC filing address of the CRS Texas lead, Wikipedia articles for Fibrebond, One Mount, OCCMundial, Otipy, Miroculus.
+Redirects to domain-for-sale pages (fidatto.com, integritysolutionservices.com) and jiuzhou.com.cn to an unrelated host were not followed.
+crunchbase.com was never fetched. No held-source leads were in this input (cnpp.cn is an ordinary ranking page).
+
+Limits: about one to two fetches per company; news pages read for Brenig, Azuria, Onitsuka Tiger (Wikipedia), Delinea (Wikipedia), EQOM,
+One Mount; signals_checked is "no" elsewhere. Figures seen only in search summaries (EQOM revenue, One Mount charter capital, Onward's
+2022 solar purchase) are marked as such or left out. Long portfolio pages (Blume, BMW i Ventures, Endeavor, Phoenix Court) were read
+only in part. check.py was run with python3 (the venv path in the briefs no longer exists).

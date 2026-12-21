@@ -1,0 +1,39 @@
+NOTES h642_queue (queue mode). Second researcher, 21 Dec 2026; the first was cut off on 14 Dec after 25 DUPS lines (kept unchanged).
+Input 80 names: MAIN 4, WATCH 48, DUPS 28 (25 earlier + 3). Every input name has one line; all lines parse as JSON; no name twice.
+check.py (python3 -I; the old venv path in the briefs no longer exists) run on every remaining name, with website, without suffix, and on parents/aliases: all NEW except Energizer (F1 PARTNER, owner of the IDQ brands), Esteve (ALREADY DELIVERED b02, owner of Riemser), Televisa (LISTED?, parent of Sky México).
+
+RESEARCHED - MAIN (4)
+Halton Ventures Oy (Halton Group; revenue about EUR 340M 2025, own site; Route A)
+Sky México (satellite revenue Ps.12,397M 2025 in Televisa's 6-K; Route A; QUESTION: Televisa says Cable and Sky were integrated into one business - if Sky no longer has its own management it is a division of a listed company and should come off)
+FastFive (revenue KRW 150bn 2025 and second profitable year, Korean press reports of the company's announcement; Route B)
+Nawiri Group Ltd. (Asilia, Go2Africa; 1,300 staff, 17 camps, offices in three countries; Route C on indicators only, no revenue)
+
+RESEARCHED - WATCH (48, all written today)
+Maskota, Ridepanda, Emalec, Ancheng P&C Insurance, Dental Care Group, Wood Ranch BBQ & Grill, Cpacket Networks, Responsum, IT Capital, Eleven Sports Media, Mastermaq (now Keevo), Dentstore, Tobam (AUM USD 1.9bn Dec 2024, below threshold), AnVa Industries, Sanfu Group, Blue World Technologies, Het Gastenhuis, GreenSun Energy, Sunny Dental Clinic, Care Nutrition, Dexibit, Promake, IGM Resins, EMG, Andalusia Arabian Holding, Dental Direkt, Yum Yum Donut Shops, Retailhub, Town Lane, HAM-RE, Jeune Afrique, Jingoal - Volli.io, JustCall, Astrup AS, Freshroyal, Shandong Chengyongwuzi, Aunetic, Elite Dynamics, GrowthSpace, Sunyur, FastLabel, Care24, Dgraph, Proteinea, Matria, Robust Motion, Impetus Wellness Group, Eminence.
+Worth a second look (a figure is probably published somewhere I could not read): IGM Resins (sale to a Tianjin Jiuri-led consortium agreed Nov 2026; revenue not on a page), Astrup AS and AnVa Industries (lead turnover about USD 98M each, Route B band, no support found), Freshroyal (rank 1,399 in Spain, amount hidden), Eminence (owner since 2018 not confirmed), JustCall (funding not on its site), Blue World Technologies (rounds only in search summaries).
+
+LEFT OUT today (DUPS)
+IDQ: not a separate company (brands are trademarks of Energizer Auto; Energizer is an F1 partner per check.py).
+Riemser: merged away (renamed Esteve Pharmaceuticals 2021; Esteve already delivered).
+Avici Systems: closed (Soapstone Networks dissolved 2009, SEC 10-Q; the Avici-to-Soapstone renaming seen only in search headlines).
+
+NO PAGE (written to WATCH with the lead's information marked unverified)
+AnVa Industries AB (anva.se bot check; ranking page 503), Sunny Dental Clinic (own site 503; investor page description only), Care Nutrition (portfolio page returned its title only), Promake (212.vc bot check), EMG (Waterland list page 1 of 16 only; detail page 404), Impetus Wellness Group (aeainvestors.com bot check), FastLabel (pages returned a title line only).
+
+REFUSED HOSTS (final; not requested again by any tool)
+elevensportsmedia.com (403), fastfive.co.kr (403), hetgastenhuis.nl (bot check), 212.vc (bot check), anva.se (bot check), unquote.com (429 on the third article; the two articles read before it are used, Dental Direkt's was not read), jeuneafrique.com (403), aeainvestors.com (bot check), astorg.com (429), specialchem.com (403), siliconcanals.com (403), convergedigest.com (403).
+Other failures (not refusals; not retried): largestcompanies.com 503, riemser.com 503, sunnydental.com 503, en.wikipedia.org 404 for two guessed article names, one IFC page timed out once and opened on a second try, www.freshroyal.es did not resolve (reported only; no settings change asked for).
+No search engine page was fetched. No browser user agent, no feed or API. A downloaded PDF (TOBAM Article 29 report, public ADEME hub) was read with pdftotext from the tool's own saved copy.
+
+WEBSEARCH: 6 of 6 used (Televisa/Sky results; TOBAM AUM; Blue World funding; IGM Resins sale; Avici/Soapstone; FastFive results). Figures seen only in a search summary are labelled so and not counted (Blue World rounds, IGM headcount and 2018 EBITDA, FastFive cumulative funding, TOBAM older AUM and the Amundi stake).
+
+HELD SOURCES: none of the remaining leads had a held source as its only source (checked against scratch_final QUARANTINED_/HELD_ files by name). Riemser's lead was the Ardian portfolio page, not its site map.
+
+NOT VERIFIED / OPEN
+- Sky México: ownership after AT&T's exit not confirmed complete on a page; no Sky news page read.
+- Halton: owner family name and profit not on the pages opened.
+- FastFive: audited accounts not read; figures are the company's announcement as reported.
+- Nawiri: Norfund stake not read (overview needs a cookie choice); country in the lead (Tanzania) differs from the offices on its site.
+- Sanfu: that sanfu.com is the Jinjiang-listed 三福（中国）集团 rests on the name.
+- Care24: its site says it joined Japan's MICS in 2022; that owner's listing status not checked.
+Scratch: scratch_h642/ (w.py from the first researcher, a1.py to a3.py). git not run.
