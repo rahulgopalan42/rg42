@@ -1,0 +1,31 @@
+NOTES h655_queue (21 Dec 2026). Input 80 lines; every name has a line.
+
+RESEARCHED
+MAIN 5: TP Petrol Dağıtım (Türkiye Petrolleri) [lead TPPD; Route A revenue ~TRY 99bn 2024, BUT under concordat to 13 Apr 2027];
+  BambooHR (Route C: 30,000+ customers in 190+ countries; presenting sponsor of SHRM through 2027);
+  Hubexo [lead Docu Nordic; formerly Byggfakta Group, delisted 23 May 2024; Route C: 25 countries, 50k customers];
+  Grupo SLC (Route A on '8.6 bilhões' on its site, currency not stated; CAUTION: most of it is SLC Agrícola, believed listed: decide whether it is a holding of a listed company);
+  OmniRetail (weak Route C: 4 countries, 160K+ retailers; own-site figures only).
+WATCH 60 (no route shown). Worth a second look: Everflow (GBP 188M turnover 2024 seen only in a search summary; the article page refused: confirm at Companies House, would be Route A);
+  DECIEM / The Ordinary (Estée Lauder; deal value not found on a page); Vytalogy Wellness (Jarrow Formulas + Natrol, New Mountain); doctari group; Jadex; Dane Street; ZBI Gruppe (AUM not found); ESTYA.
+no page (WATCH, lead only): Navegg, SehaTech, TTN Commerce, OMEGA SmartBuild, Global Game Machine Corporation, Global Noria, Fun & Cool Ventures, Barometerit, Zenith Asset Management,
+  Skynet Technology (investor page only), Vistel/Vistal (investor page only), Clean Electric (title only), Simpa Networks (server-down notice), Signal 8 Security Malta (title only),
+  Shandong Zhongxingqiye and Shengsheng Group (cnpp.cn rank only).
+
+LEFT OUT (DUPS 15)
+in master: Group of Musketeers (Les Mousquetaires). listed: GROUP 1 (Group 1 Automotive, NYSE GPI, own site); Grupo Dia (NOT confirmed on a page).
+not a separate company: Grupo Carrefour Brasil, Olam Cocoa Processing Côte d'Ivoire, The Glenlivet, Novartis Pharma (BE), Danske Invest Rahastoyhtiö, Gemalto Oy, SK hynix memory solutions America, ASEC Algeria Cement.
+merged away: Indegy (Tenable), Carbyon (Airhive, Jul 2026). same company twice in input: Estya (formerly Eris) = ESTYA. could not be identified: Group Zaeb.
+Judged from the name only, no page: Novartis Pharma, Danske Invest, Gemalto Oy, Grupo Dia, Grupo Carrefour Brasil (their pages refused): a reviewer may want to confirm.
+
+REFUSED HOSTS (final; not requested again): navegg.com 403; diacorporate.com 403; trendstop.levif.be 403; avia-international.com bot check;
+  sehatech.org 403; unquote.com 429 (a second unquote address had been sent in the same parallel batch before the 429 was seen; it returned 404, nothing read);
+  theglenlivet.com 403; magzter.com 403; ri.grupocarrefourbrasil.com.br 403.
+Server errors, not refusals: barometerit.com 503 (twice), vistel.cn 503, largestcompanies.com Hubexo page 503.
+Did not resolve (do not exist or not reachable from this session; reported only): estya.eu, zenith-am.fr, ggmc.es, zulfikarlarholding.com.tr, globalnoria.com, ttn.bg, groupzaeb.com, omegasmartbuild.com, skynetitaly.com.
+No crunchbase.com page fetched. No held-source leads in this input (cnpp.cn pages are ordinary articles). Two leads came from site maps (BGF: Eventmaster, Everflow; Marlin: Barometerit): researched from ordinary pages; say if those maps are held.
+
+WebSearch: 6 of 6 used (doctari, Byggfakta/Hubexo x2, BambooHR, Everflow, TP Petrol). Figures seen only in search summaries are marked 'search snippet of' (Everflow revenue) or left out (BambooHR revenue estimates, Hubexo consortium).
+check.py near matches judged different companies: Clarityapp vs Clari; Clear Ballot vs CLEAR (Red Bull partner); OMEGA SmartBuild vs Omega; NeoAssist vs Neo Group; TPPD vs Türkiye Petrolleri (TPAO, on master). Zenith AM vs master 'Zenith': not resolved.
+Records carry an extra field lead_name (the input name) where the record name differs.
+Not done: news pages for most WATCH companies (signals_checked 'no'); Wikipedia not used (rate-limited).
