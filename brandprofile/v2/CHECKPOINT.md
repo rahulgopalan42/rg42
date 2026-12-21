@@ -96,7 +96,8 @@ Persol's stake not stated), h703. ADIT (company expectation for 2024: guidance, 
 (sale to Assemblin Caverion agreed 14 Dec 2026; the buyer was delivered in b03: review), MOBILITAS/AGS, BUTEC, Commit (Route C,
 low confidence), h705. Käyttöauto (year not stated), Candela (EUR 155M stated total, equity not all confirmed), National Gas
 Company of Trinidad and Tobago (state-owned, Route C), CAPEX S.A. (listing unconfirmed), h706. Launch wording from h720 adds
-sec.gov to the do-not-request list (refused h688 and h706).
+sec.gov to the do-not-request list (refused h688 and h706). C2MAC Group (estimated figure; also in watch_h328), SNA
+Europe/Bahco (Snap-on ownership not page-confirmed), Space Norway (group revenue not page-confirmed), h707.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
