@@ -1,0 +1,57 @@
+NOTES h663_queue (queue mode), 21 December 2026. Input: in_h663.jsonl, 80 names. Every name has a line.
+
+RESEARCHED: MAIN 10, WATCH 56. DUPS 14.
+
+MAIN (10)
+- Coosea Smart (酷赛智能) [input "Sichuan Kusai Technology"]: Route A, revenue RMB 2.717bn FY2024 (USD 380M) from its Hong Kong listing application as reported by DoNews and itiger.
+  CHECK BEFORE USE: it applied to list in Hong Kong on 25 June 2025; searches found no listing since, but no page confirms it is still unlisted.
+- Koozie Group: Route A, revenue USD 304M for 2024 (PPAI). Sold by H.I.G. to Garyline / Mill Point Capital, April 2025. Own site refused.
+- Flytoget: Route B on paper (NOK 1,019.1M FY2024, profitable) BUT merged into Vy (decided April 2025) and the service is to cease in December 2027: poor prospect, said in `distress`.
+- Paul Boyé Technologies: Route B, revenue EUR 134.4M FY2021 (Wikipedia table; OLDER than three financial years, flagged), profitable. Own site HTTP 500.
+- Evolutio, ICI PARIS XL, iQmetrix, Suanfarma, BirchStreet Systems, Evergen: Route C on two page-stated indicators each, no revenue figure on a page (they will rank on indicators alone, no tier).
+  ICI PARIS XL is a subsidiary of A.S. Watson, which is IN MASTER (kept and marked, as the open question with the user stands).
+
+WATCH (56): no route shown. Notable:
+- Kora Saúde: off B3 since April 2025, but in extrajudicial recovery (R$ 2.7bn debt, May 2026): kept on WATCH.
+- ITW Universe (India): a sports marketing agency that SELLS sponsorships (competitor/intermediary), kept on WATCH although it has two indicators.
+- TULA Skincare (Procter & Gamble brand), Bitly (Spectrum Equity; no revenue on a page), ComboCurve (USD 60M funding stated, below the band),
+  Kongsberg PCS, Dunlop Protective Footwear, DECA Dental, Kavim (UN settlements database note), Veirano (600+ people, one indicator).
+- Genofocus and Genome & Company: LISTING NOT CHECKED (sites 503); they may be KOSDAQ-listed. Confirm before any use.
+- Grid Solutions Oy: name suggests the Finnish entity of a multinational; not confirmed.
+- Steepsoft: 'a RebelDot company' (RebelDot = F1 PARTNER, Racing Bulls, per check.py).
+
+NO PAGE (WATCH with the lead's figure marked unverified; 14): Veritas Funding, Believer, Columnar, Soum, DecksDirect, Stirista, Vinformax,
+Grid Solutions Oy, Hersamotor, CIMCON Lighting, Flooid, Souqalmal, EVOLUTIS, Stock Republic. (Tactile Mobility, Genofocus, Genome & Company, Tanp:
+own site not read, only the investor's portfolio entry.)
+
+LEFT OUT (DUPS 14)
+- not a separate company / part of a listed group: TSheets (Intuit), Tulsa Winch (Dover; not read on a company page), ITW Brands (Illinois Tool Works),
+  Sichuan Kubitongxinshebei (四川酷比, subsidiary of Coosea, which is in MAIN)
+- duplicates: Checkout (= Checkout.com, POSSIBLE on the master/48-tab), Ilunion Lavandería Franco (ILUNION already delivered b03)
+- holding with its main brand on the master: Investors Management Corp (Golden Corral IN MASTER)
+- not a commercial prospect: Ireland Health Service Executive (public body), Ikorni Invest (family office), Avigo (a PE fund vehicle)
+- could not be identified: H Santos D, Vickers, itsDark, Jackson Enterprises
+- no lead had a held source as its only source (the cnpp.cn pages are ordinary articles); no rights holder among the names.
+
+LEADS NOT IN THE INPUT, found on IMC's page, all NEW in check.py, not researched (for the discovery register):
+Fleet Feet (300+ stores, 6,000+ employees), RiseMark Brands / Right at Home (550+ locations, 40,000+ employees), Taco Bamba (16 locations),
+Arcadia Beverage (50M+ gallons a year), Arbour Specialty, Southern Trust. Also Garyline / Mill Point Capital (new owner of Koozie), Cogent (parent of Velocity).
+
+REFUSED HOSTS (final; not requested again by any tool):
+vfund.com 403; iciparisxl.be 403; believer.gg 403; aswatson.com 403; soum.sa 403; kooziegroup.com 403; decksdirect.com 403; stirista.com bot check;
+cimconlighting.com bot check; nazca.es bot check; ri.korasaude.com.br 403; dovertwg.com 403; tanp.jp 403;
+suanfarma.com: About page read, then a bot check on the news page (site left after that).
+NOT AVAILABLE (server errors, WebFetch tried again once later where noted, never by another tool): tactilemobility.com 503 x2; stockrepublic.com 503 x2;
+vinformax.com 503 x2; souqalmal.com 503 x2; flooid.com 503 x2; capman.com 503; genofocus.com 503; genomecom.co.kr 503; largestcompanies.com 503;
+paulboye.fr 500; itsdark.net 522; premiergroup.co.ke 530 (a guessed address); eleconomista company page 410 (guessed address).
+No curl or script was used to read any site; no search-engine page was fetched; crunchbase.com was not fetched.
+
+WEBSEARCH: 6 of 6 used (Coosea listing x2, Evolutio revenue, Suanfarma revenue, Koozie revenue, Kora Saúde listing). Figures seen only in a search
+summary were NOT recorded as figures (Preqin's EUR 500M for Suanfarma, the Natixis sale mandate for Evolutio, SuanNutra sale): they are named in
+`outstanding` / `exception_note` as unverified.
+
+check.py: run on every name, with website where given, without legal suffix, and on English / trading names (scratch_h663/check1.txt).
+Python: the venv named in the briefs does not exist in this container; system python3 -I was used for check.py.
+
+NOT DONE: news pages for Paul Boyé, Evolutio, ICI PARIS XL, BirchStreet, Evergen (signals_checked "no"); marketing heads mostly not identified;
+no sponsorship search (search allowance spent on figures and listing status).

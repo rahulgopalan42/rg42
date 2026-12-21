@@ -1351,3 +1351,4 @@ launched: h677_queue | finished: h665: complete 80/80 (MAIN 11 WATCH 54 DUPS 15;
 launched: h678_queue | finished: h661: complete 80/80 (MAIN 6 WATCH 50 DUPS 24). ORES Assets also as ORES in h659 (merge); Radionor rests on the lead's list figure
 launched: h679_queue | finished: h666: complete 80/80 (MAIN 4 WATCH 50 DUPS 26). Echomarketing nine-month figure and delisting unconfirmed; GI Innovation may be KOSDAQ-listed; @properties a Compass unit (marked)
 launched: h680_queue | finished: h662: complete 80/80 (MAIN 7 WATCH 53 DUPS 20; 1 Ardian lead set aside, collected). Urbanrise (Alliance Group) and Grupo Embotellador Atic (AJE) may be master duplicates
+launched: h681_queue | finished: h663: complete 80/80 (MAIN 10 WATCH 56 DUPS 14). Coosea Smart HK listing application Jun 2025 (unlisted not confirmed); Flytoget service ends Dec 2027; Paul Boye FY2021; Genofocus, Genome & Company listing not checked
