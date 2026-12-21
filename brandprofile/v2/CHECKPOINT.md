@@ -14,17 +14,22 @@ Holding (low confidence, 2021 data, h646); Sky Mexico (integrated into listed Te
 h642); Fibrebond (now "Fibrebond by Eaton": own brand, so stays with parent marked unless the page shows the Eaton brand
 only, h649); Onitsuka Tiger (a division of listed ASICS until 1 Jan 2027, not yet a separate company, h649); Vega Investment
 Solutions (owner unconfirmed, h649); First National Bank of Omaha (WATCH: OTC-quoted holding, the open OTC question).
-From h641-h650: DL Chemical out (same-brand, as DL Construction); Sudapet and TeleportDAO held [USER DECISION]; Roncaglia
-held (ardian.com lead, access to be checked); Fast Campus / Day1 Company (listing on KOSDAQ unconfirmed); emagine (revenue
+From h641-h650: DL Chemical out (same-brand, as DL Construction); Sudapet and TeleportDAO held [USER DECISION]; (Roncaglia
+was held at 04:31 and released at 04:40: v07 read the Ardian portfolio page normally); Fast Campus / Day1 Company (listing on KOSDAQ unconfirmed); emagine (revenue
 only in a search summary, marked estimated); Matrix Energia (six-month revenue: part-year figure); Deutsche Fachpflege (FY2020);
 Axios (parent Cox Enterprises on the master: kept and marked); weak Route C rows to fact-check: Carzonrent, Cashflo, Mensajeros
 Urbanos (h645), Enreach, Herzog Fox & Neeman, MSC PSA European Terminal, Mirante, MPC Cloud Consulting, Valor Real Estate
 Partners (h647); Thorntons (parent bp is an F1 partner: kept and marked); SNCB in h649 and h650 (merge); Schustermann &
 Borenstein filed as BestSecret without a page (h650). Medi-Market Group (link to the input Medi-Supply Internet not confirmed, h640);
-Keyes, Waterton, Gestair (figures only in search summaries, h651). Access: h645 sent two trendstop.levif.be pages in one parallel call,
+Keyes, Waterton, Gestair (figures only in search summaries, h651). Duplicate review: Rashmi Metaliks (sister Rashmi
+Cement on the master), ILVA (Lars Larsen Group), h653. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
+Found 04:40: v07 read Cathay Innovation, United Ventures and Seaya with the page reader after 403 to curl (as tech.eu): feedq.py
+rule v07_fetch_after_403 (class C), 110 discovery rows quarantined, Fourthline (watch_h526) held by the build. Tell the user with
+the next file if Fourthline was in one they have. h660-h667 were launched with ardian.com wrongly on their held list: re-queue the
+Ardian-portfolio leads they set aside (DUPS "held source") once they finish.
 
 ## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (read this next)
 

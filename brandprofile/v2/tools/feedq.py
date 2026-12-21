@@ -24,6 +24,7 @@ SRC = [  # key, class, discovery files, pattern on the row's source, what was re
     ('nikkei_datafiles', 'C', ['v10_japan_korea'], r'nikkei\.com', 'Nikkei NEXT Unicorn data files behind a pay wall'),
     ('techeu_api_x10', 'C', ['x10_audit_funding_europe_israel'], r'tech\.eu', 'tech.eu Funding Explorer API (the site challenges scripted requests; treated as refused)'),
     ('inc5000_listdata', 'C', ['y09_bootstrapped_champions'], r'//(www\.)?inc\.com', 'Inc. 5000 list data and profile pages (the site refuses automated requests)'),
+    ('v07_fetch_after_403', 'C', ['v07_france_south_cee'], r'cathayinnovation\.com|unitedventures\.com|seaya\.vc', 'Cathay Innovation, United Ventures and Seaya portfolio pages read with the page reader after they answered 403 to curl (found 21 Dec; treated as refused, as tech.eu)'),
     ('sitemaps_v17', 'C', ['v17_pe_megafunds'], r'hf\.com|stonepoint\.com|vistaequitypartners\.com|ardian\.com', 'site maps of four firms whose pages answered 403 or a challenge'),
     ('radical_sitemap', 'C', ['v04_canada'], r'radical\.vc', 'Radical Ventures site map after the portfolio page answered 403'),
     ('battery_sitemap', 'C', ['v02_us_growth_pe_tech'], r'battery\.com', 'Battery Ventures site map after the portfolio page answered 403'),
