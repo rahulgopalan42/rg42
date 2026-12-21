@@ -90,7 +90,8 @@ h698. Ekwateur (snippet figure: should not count), CFL (Luxembourg state railway
 inferred), Stadtwerke Köln (left out as the holding of RheinEnergie, which is on the master), h700. Sofinord (year not stated),
 NWN (snippet figure, marked), Energy Pool (weakest Route C), Nervacero and Neinor Sur (DUPS without a page), h701. Hnry
 (qualifies only on a stadium naming deal, value unpublished: borderline), FIMO Group (2023 press pro forma, low confidence),
-h704 (H - AI matched to master "H Company" without a page: fine if the same French AI company).
+h704 (H - AI matched to master "H Company" without a page: fine if the same French AI company). Gourmet Italian Food (lower
+bound of a band), Edge Delta (weak Route B), Viktor Lenac (WATCH; Zagreb listing unchecked), h702.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
