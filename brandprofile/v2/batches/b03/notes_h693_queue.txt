@@ -1,3 +1,46 @@
 NOTES h693_queue (21 Dec 2026)
 REFUSED HOSTS (never requested, per launch text): unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com
 REFUSED HOSTS (met in this run):
+nazca.es (bot check), eis-inc.com (403), whitson.com (403), mainsailpartners.com (bot check), idrlaw.co.uk (403),
+ranking-empresas.eleconomista.es (429), forbes.com (403), fasken.com (403). None was requested again.
+Not refusals, but no content: largestcompanies.com (503 twice, two different list pages), elogos.es (503), schrauwen.be (503),
+i3system.com and best-inc.com (empty page), seamade.be (DNS error), zyla.in and quan.to (did not resolve in this session),
+bestinc.investorroom.com (site expired), several 404s (axcel.com company pages, usbl.no report and news addresses, logstor.com news,
+elasticpath.com press, nas.com about).
+
+RESULT: 80 input names. MAIN 10, WATCH 53, DUPS 17. WebSearch used: 6 of 6. check.py run on every name with and without website,
+without legal suffix and in English form; parents checked too.
+
+MAIN (10): BEST Inc. (lead name Best Logistics Technologies; revenue RMB 8,315.8M FY2023; left the NYSE March 2025), Senon (SECOM
+group; JPY 41.6bn FY Mar 2026), LOGSTOR (Kingspan; DKK 1,817M FY2020, old figure, flagged), 52 Entertainment (Route B, EUR 102M,
+HLD), iamproperty (Route B; two revenue figures that do not agree, GBP 76M expected FY Oct 2023 and an undated GBP 61.2M),
+Sentara Health (Route C; not-for-profit, see its compliance note: could equally be filed 'not a commercial prospect'),
+Netexial (Route C, H.I.G.), Usbl (Route C, co-operative; lead revenue not confirmed), Isabel / Conservas Garavilla (Route C on
+dated indicators; parent Bolton Group is on the master), Elastic Path (funding 'over USD 120M' stated total, but equity versus
+debt not stated: marked unverified as equity).
+
+DUPS (17): listed or part of a listed group under the parent's brand: Bioeasy USA (Shenzhen Bioeasy 300942), ibj (TSE 6071),
+Sekisui Heim Kinki (Sekisui Chemical), Digital Surgery (Medtronic); already delivered: Maxamcorp Holding (MAXAM), SD Worx People
+Solutions (SD Worx; entity status by name, not confirmed on a page); merged away or closed: Bonnet (OVO), LOEWI, Net Trans,
+Digitalsmiths, Gardman, Cashedge, DIMENSION; single-project vehicle: Žvirgždaičių energija; not a commercial prospect: Seirei
+Social Welfare Corporation; could not be identified: Eurolab, BioSense Medical Devices.
+
+WATCH (53), no route shown. Of these, 'no page' (lead kept, marked unverified; nothing confirmed on a page): Schrauwen Sanitair en
+Verwarming, Élogos, i3system (LISTING NOT CHECKED), Veolia Norfund Africa Platform, EIS Legacy, Whitson, Mayorista De Viajes,
+Cash Management Solutions, Ideal Shopping Direct, Nas.io, Dome Systems, Verde Beef Processing, Zyla Health, Wireless P2P
+Technologies, Khuan Choo Group, SeaMade, CarlGustav Holding Torsby, Mb Motors, Quantum Talent, Vertical Agro; the three Yibin
+companies were read only on the ranking page (cnpp.cn), which gives no figure.
+Other WATCH: small or early-stage companies with a page read (dltHub USD 8M, Good Heat EUR 2M, BioEngine RMB 300M+ Series C,
+doola, Bookkeep, GoodWork.ai, Quansa, Wellbees, ZUZU, Ichirou, WhiteHelmet, GoPlay, Quanto, Wayne Hills, BIScience, BioTRUST,
+Bioplastics International, BiofuelCircle, IDR Law, Kemas, Naot, Nateev Express, Bhartiya Samruddhi Finance, Service Central Auto,
+Select Group), subsidiaries with their own brand and no figure (BLÜCHER / Watts, lead revenue USD 88M not confirmed; Eurolyser /
+Mars; Bonsai / Zoom; Loopia / team.blue; Casa Reha / Korian, 2012 figure only).
+
+Crunchbase leads (6): the 'USD 10bn+' ranges were wrong for all of them (Senon JPY 41.6bn; Sekisui Heim Kinki JPY 53.8bn; Select
+Group and Service Central Auto small; Seirei and Sentara non-profit). crunchbase.com was not fetched.
+Lead corrections: Select Group is Indian, not US; BioEngine is in Shanghai, not US; Loopia is Swedish; Eurolyser's site says it is
+an affiliate of Mars (the lead said ARCHIMED).
+Figures seen only in a search summary and NOT used as page-read: Logstor completion June 2021 and staff of about 1,260;
+52 Entertainment EUR 17M / 140 staff; Elastic Path database totals (USD 126M to 149M).
+No held-source lead in this file. The LDC, Mainsail and BGF leads came from site maps (not in the held list given to me); the
+company facts used were read on ordinary pages.
