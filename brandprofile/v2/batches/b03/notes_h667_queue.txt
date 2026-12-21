@@ -7,3 +7,30 @@ REFUSED / WOULD NOT OPEN (not requested again):
 - axcel.com/companies/isadora : 404 (page gone; site not refused)
 - telgani.com : 404 on home page
 - swisseducation.com/en/about-us : 404 page (footer read only)
+- iberdrola.com : HTTP 403
+- woodside.com : HTTP 403
+- mccarthy.ca : HTTP 429
+- thirtymadison.com/news : HTTP 403 (home page gave only a title)
+- giftmall.co.jp : HTTP 403
+- foureyesinsight.com : bot verification page
+- iro.nl, faberfrance.fr, kyowa-shigyo.com : HTTP 503
+- sgh-group.com : host did not resolve
+- driv.com, iiyuma.com, barchart.com story : empty page text
+- 404s (page gone, site not refused): dominionlending.ca/about-us, dlcg.ca/investors, atlasnextwave.com/about(-us), isoplus.group subpages, several guessed Wikipedia titles
+No refused site was requested again or read by another tool. No curl used. Wikipedia answered (Woodside, Diligent, Quiksilver, Best Doctors).
+
+RESULT: 80 input names, 80 lines. MAIN 7, WATCH 46, DUPS 27. WebSearch used: 6 of 6.
+MAIN: Diligent (A, ARR; analyst/Wikipedia figures plus company-stated USD 200M ARR of 2018), InFamily Foods (A, revenue EUR 700M on The Family Butchers page, undated),
+  Thirty Madison (A, funding USD 210M total stated in trade press 2021; a search summary says it was acquired in Sep 2025 with Remedy Meds named - NOT read on a page, check before use),
+  ISOPLUS (C), Alpayana (C; USD 500M+ revenue seen only in a search snippet, marked so), Emirates Leisure Retail (C; subsidiary of Emirates Group, which is on the master: kept and marked),
+  Suzuki Garphyttan (B; SEK 990M, support = Nippon Steel backing and six countries; year of the figure not stated).
+WATCH with a figure in the exceptional band but no supporting strength found: Sophus Fuglsang Export-Maltfabrik (DKK 637M), AH Industries (DKK 635M).
+NO PAGE (WATCH, everything unverified): Iber Steel, Telgani, Kyowa Paper Industry, Wozani Berg Gasoline, Four Eyes, Faber France (portfolio listing only).
+DUPS: listed 2 (Woodside, Dominion Lending Centres - exchange not read on a page), merged away / not operating 5 (Wintershall Dea, Clementia, Blue Ocean Software, Best Doctors, Legacy Ryt-way),
+  not a separate company 12 (Komatsu Mining, Koch Pipeline, KONE Austria, KONE Elevator India, Bosch Hungary, Pioneer Europe, Pittsburgh Corning Europe, Valleylab, Yeelion, Boardriders [Beaumanoir IN MASTER], DRiV, Iberdrola x2 = 13 with both),
+  single-project or passive vehicle 2 (Riverblade, Infinit Capital), could not be identified 5 (Denali, Denali 2, Koolyoom, FAAC / Groupe ADOA, gi-next).
+No lead in this file had a held source as its only source (cnpp.cn pages are ordinary ranking articles; the Deloitte Fast 500 PDFs were not opened).
+Renamed in the record (input name kept in `input_name` and aliases): Better Life Health (Thirty Madison) -> Thirty Madison; Education Group -> Swiss Education Group; Isoplus -> ISOPLUS; Tokyo 307 -> Tokyo307;
+  BAIT AL-BATTERJEE MEDICAL CO. LTD -> Bait Al-Batterjee Medical Co.; Convosight (fka Bd Parenting) -> Convosight; and legal suffixes dropped (Suzuki Garphyttan, AH Industries, Sophus Fuglsang, Latite Roofing, BACS, ECOstyle).
+Open points: Thirty Madison's current owner; Isoplus owner after Egeria's 2024 exit; Alpayana revenue on a page; whether Emirates Leisure Retail should stay given its parent is on the master;
+  Bait Al-Batterjee vs the listed Middle East Healthcare Company; pages listed as lead sources but not opened by me are not in `sources`.
