@@ -54,7 +54,15 @@ same open question as Mercy), Sundry Foods (low confidence), h680. NorSea, intiv
 (Route C, mostly low confidence: fact check), h682. Rotarex, Framna, AssureSoft, AIT (Astha.IT), Grupo Procesa (Route C on
 indicators only), h686. BloomTech held [USER DECISION] (CFPB order April 2024), Laiteries H. Triballat (Lactalis in exclusive
 talks to buy it), Actus Nutrition, Eagle Foods, Lluch Essence, Aquanow (Route C without page-stated revenue), h684 (access slip: two
-unquote.com pages in one parallel call, 404 and 429, launched before the 04:52 wording; nothing read).
+unquote.com pages in one parallel call, 404 and 429, launched before the 04:52 wording; nothing read). Paxon (formerly Staci;
+parent Bnode's listing not read), Formel D (Wikipedia figure), Reynaers Aluminium (figure from busibee.be, not the filing),
+Buyers Edge Platform, Andover Properties, Appsfactory, Apptunix (Route C), h683; of the seven re-queued Ardian leads, Villa
+Emiliani, Sword, Tacna, Store could not be identified. Blue Nile (Signet, own brand, marked; FY2021 figure), Penn State Health
+(non-profit, as Mercy), Riou Glass (snippet figure, marked), Tallberg (year not stated), h685. Royal Schiphol Group (Dutch
+Wikipedia figure), Eastern Western Motor Group (undated), Easy Ice (thin Route C), h687; LESSON: check.py said NEW for "Royal Van
+Oord" though "Van Oord" is on the master: a prefix such as Royal, Koninklijke, Groupe or Grupo defeats the exact check, so the
+duplicate review should strip them. S.A. Corman (Savencia, own brand, marked), Etanco (to Sept 2021, press, low confidence),
+K. Hartwall (weak Route B, loss-making), Wallester (Route C), h688 (sec.gov 403 to a declared agent; nothing read).
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
