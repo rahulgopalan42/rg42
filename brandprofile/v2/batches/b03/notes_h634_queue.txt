@@ -1,0 +1,43 @@
+NOTES h634_queue (queue mode). Written 21 Dec 2026 by the second researcher; the first was cut off on 14 Dec 2026 after 79 of 80 input names.
+The 79 earlier lines were kept unchanged; this run researched only the one name with no line (Artegic). The first researcher left no notes,
+so the lists below for the 79 are read from the output files, not from a record of how the pages were reached.
+
+TOTALS: input 80 | MAIN 11 | WATCH 49 | DUPS 20 | every input name has a line.
+
+RESEARCHED - MAIN (11): Highbourne Group (C), Qmerit (C), ITW GSE (C), Société Nationale des Pétroles du Congo (A), Carboquímica (B),
+Stonelake Capital Partners (A), Wagh Bakri Tea Group (A), NBCUniversal (A), Zamani Telecom (C), The Human Bean (C), SAIC General Motors (A).
+To look at before a build (not changed by me): NBCUniversal, ITW GSE and SAIC General Motors are units of listed groups (Comcast, Illinois Tool
+Works, SAIC Motor / General Motors); the same-brand subsidiary question is open with the user.
+
+RESEARCHED - WATCH (49): no route shown; names are in watch_h634_queue.jsonl. Many are Crunchbase revenue-range rows ("USD 10bn+") that are
+plainly not the company's own figure; they are marked unverified in the record.
+
+LEFT OUT - DUPS (20):
+ already delivered or possible master match: Vila Galé Hotels; Alice Operator Ltda (POSSIBLE match to Alice on the 48-tab sheet).
+ not a separate company: Comcast Business, McKinsey & Company Service AB, Sohio (BP), the SF Express Jinjiang branch, Fifth Avenue Financial
+   (MassMutual), ColoCSX (CSX), comdirect (Commerzbank), Martinair (KLM), Salobo Metais (Vale), Around The Block (Ultra PRO).
+ not an operating company: All AsiaCapital Growth Venture BVI - I, Zain Syria.
+ closed, insolvent or merged away: EV Motors Japan, Hamm Reno, Higher Gear Group, BioPhero (FMC), Listopro and Buyerassist (both "requires
+   verification": decided from a redirect, target not opened).
+ held-source leads: none in this file. Rights holders: none.
+
+THIS RUN - Artegic (lead: main.nl company site map, a kept source). WATCH.
+ Read: main.nl/company/artegic/ (Bonn, founded 2005, invested 10-01-2017, status Realized) and Deloitte Legal's note (sold by Main Capital to
+ UNITED Marketing Technologies, part of DuMont Mediengruppe; only growth rates, no figure, terms undisclosed).
+ check.py: Artegic, artegic AG, "Artegic | artegic.com", ELAINE, UNITED Marketing Technologies: NEW. "DuMont": ALREADY DELIVERED (b03), so the
+ parent is already on the list; artegic is kept as a WATCH row with the parent named. No F1 tie found by check.py.
+ Not confirmed on a page: the 75.1% stake (seen only in a search summary of a Bird & Bird note); whether DuMont's shares trade
+ (parent_listed "requires verification"); current trading name; staff, customers, revenue. News page not read (signals_checked "no").
+ A search summary also showed a Mergr entry naming another buyer ("Entirely"): not read, not used.
+
+REFUSED HOSTS (this run; none requested a second time, none read by another tool):
+ artegic.com   - WebFetch "unable to fetch" (safety check / fetch failure)
+ dumont.de     - WebFetch "unable to fetch"
+ twobirds.com  - HTTP 402
+ finsmes.com   - HTTP 403
+ Not opened because of that: elaine.io (appears to be a second address of the same company, so not used as a way round artegic.com).
+ crunchbase.com not fetched.
+
+NO PAGE: none in this run (two independent pages opened for Artegic).
+NOT RESEARCHED: none.
+WebSearch used this run: 1 of 6. No git run. Scratch: scratch_h634/ (w.py helper of the first researcher, reused).
