@@ -121,6 +121,8 @@ figures are the lead's (largestcompanies.com 503: count for nothing), CIB Egypt 
 (FY2018 revenue, sale to CVC DIF and JT closing unconfirmed: probably WATCH), h724. Next Kraftwerke (Shell unit with its own brand;
 Shell is a Ferrari partner: kept and marked), Power Home Remodeling (revenue in a search summary only: WATCH, right), h722.
 Marktlink Capital (WATCH; its group brand supports the Dutch GP: marked), seven MAIN rows on indicators only (Sorli low), h725.
+Genesis Digital Assets (bitcoin miner, Kazakh roots: compliance not checked, review before it goes on a file), Cimcorp and Eitech
+(Route B on largestcompanies figures not re-opened: weak), Tohmo (EUR 240M of unstated type not counted), Konec (listing), h726.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
