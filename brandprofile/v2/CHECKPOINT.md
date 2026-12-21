@@ -1,6 +1,17 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (newest; read this first)
+## STATE AT 21 Dec 2026 04:20 UTC: RESEARCH RESUMED AFTER THE WEEKLY RESET (newest; read this first)
+
+The 14 Dec check-in fired at 04:15; no message from the user since 8 Dec, so research resumed as planned. Relaunched the 15
+cut-off keys h566 and h634 to h647 (keep lines already written), model fable, launch wording of h647 dated 21 Dec, fifteen at
+once. h566, h634, h635, h636 finished first (all lines were already there except Artegic in h634); h648 to h651 launched in their
+place. `tools/qh.py 661 15 --tier1` queued the next files (scan the new in_ files for held hosts before launching them).
+Autosave loop: a background Bash loop commits research files every two minutes. Check-in trig_0111PKeBikngBekof6jD36GM at 05:20
+UTC (send_later; re-arm it each time). Before the next build, add to the checks below: NBCUniversal, ITW GSE, SAIC General Motors
+(MAIN rows in h634 that are units of listed groups: same-brand rule or parent marking). Still no build or send until the user
+answers carry-over and venv.
+
+## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (read this next)
 
 At about 05:45 UTC every researcher stopped: "You've hit your Fable limit · resets Dec 21, 4am (UTC)". The run of 14 Dec
 (04:25-05:45) finished 89 files (h514 to h633; 1,339 MAIN, 4,258 WATCH, 1,387 DUPS lines, before the build's checks). The

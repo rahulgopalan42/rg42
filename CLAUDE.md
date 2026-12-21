@@ -426,6 +426,9 @@ Standing points from it:
   korcham hold had been lost with the old container (restored and committed); a researcher launched before a wording change acts
   on the old wording (cnpp.cn leads set aside as held: re-queued); three researchers re-requested a site once after its refusal
   (nothing read): the launch wording now says "not even once to re-check" and asks for a running list of refused hosts.
+- RESEARCH RESUMED on 21 Dec 2026 04:15 UTC after the weekly reset (no message from the user since 8 Dec): the 15 cut-off keys
+  relaunched, fifteen at once on the researchers' model, autosave loop running, check-ins re-armed with send_later. Still no build
+  or send until the user answers carry-over and venv. State: top of `brandprofile/v2/CHECKPOINT.md`.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.
