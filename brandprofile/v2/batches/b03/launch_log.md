@@ -1361,3 +1361,4 @@ launched: h685_queue | finished: h668: complete 80/80 (MAIN 8 WATCH 44 DUPS 28).
 launched: h686_queue | finished: h671: complete 80/80 (MAIN 11 WATCH 55 DUPS 14). Access slip: two unquote.com pages in one parallel call, 429 (nothing read) despite the new wording
 - 21 Dec 04:52 UTC: launches from h686 also name sites that refused several researchers today, so they are not requested at all: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com.
 launched: h687_queue | finished: h672: complete 80/80 (MAIN 6 WATCH 50 DUPS 24). Poppies Bakeries also in h671 (merge)
+launched: h688_queue | finished: h673: complete 80/80 (MAIN 5 WATCH 62 DUPS 13). Mercy is a non-profit Catholic health system (USD 10.2bn revenue): commercial-prospect question
