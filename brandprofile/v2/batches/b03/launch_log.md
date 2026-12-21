@@ -1347,3 +1347,4 @@ launched: h673_queue | finished: h658: complete 80/80 (MAIN 4 WATCH 52 DUPS 24).
 launched: h674_queue | finished: h659: complete 80/80 (MAIN 8 WATCH 47 DUPS 25). Hua Seng Heng THB 2.66tn revenue (check units: gold trading turnover); Beam Benefits now owned by listed Principal
 launched: h675_queue | finished: h664: complete 80/80 (MAIN 7 WATCH 46 DUPS 27; 2 Ardian leads set aside under the wrong wording, collected in requeue_ardian.jsonl). FluidOne names McLaren as a client
 launched: h676_queue | finished: h660: complete 80/80 (MAIN 9 WATCH 50 DUPS 21; 2 Ardian leads set aside, collected). Dresselhaus: Jan 2020 figure and Russian operations in the article (fact check)
+launched: h677_queue | finished: h665: complete 80/80 (MAIN 11 WATCH 54 DUPS 15; 2 Ardian leads set aside, collected). John Middleton, U.S. Smokeless Tobacco held [USER DECISION] (tobacco, as Juul); Dellner Couplers now Wabtec-owned (marked)

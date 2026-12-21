@@ -1,0 +1,36 @@
+NOTES h665_queue (21 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 11 / WATCH 54. DUPS 15.
+MAIN (route): Dellner Couplers (C; now owned by Wabtec, USD 960M deal closed Feb 2026), Goodvalley (input name AXZON; C; revenue only from a search snippet,
+ marked estimated), Kailuan Group (C; state-owned, no group revenue read on a page), Xtreme Security (C; own-site claims only), Zemoso (C),
+ Jorie AI (C), Zimperium (B; USD 525M transaction of 2022 + 53% ARR growth), Nordion Energi (B; SEK 991M list figure, regulated network revenue),
+ Elovade (input name Ebertlang; C), John Middleton Co. and U.S. Smokeless Tobacco (C; Altria subsidiaries with own brands; tobacco, sponsorship barred: fit 0).
+ Weakest MAIN records, for a checker to look at first: Kailuan, Goodvalley, Xtreme Security, Jorie AI, Elovade, Nordion (all conf low).
+WATCH that a page-stated figure could move to MAIN: Ohalo (founder's "a little over USD 100M" raised, seen only in a search summary), Yael Group
+ (2,400 staff, one indicator), RayLab, Yangteng Group, KRACO, FOD Mobility Group.
+
+LEFT OUT (DUPS): held source 2 (T2O media, Tacna: ardian.com); in master 1 (Keter Plastic = Keter Group); listed 1 (Kidoz, TSXV);
+ not a separate company 6 (TX Whiskey, Lantmännen Unibake Finland, Philip Morris Benelux Services, Kawasaki Engines, Contractbook, Holbah Santander);
+ merged away 3 (IPlytics -> LexisNexis, TigerEye -> Lennar 2026, GeoSpock M&A); could not be identified 2 (Axon Vagyonkezelö: 1998 IFC project only;
+ WDTVS Fuel Xpress).
+
+NO PAGE (written to WATCH with the lead only, figure unverified): Confluera, Oculos Shop, Blue Cloud Pediatric, Exercite, EC4U Expert Consulting,
+ Delphinus, Imto, Kaiser Companies, Zorro Networks, Benny, Blue Danube System, Foondamate.
+
+REFUSED HOSTS (final, not requested again): dellner.com (bot check page), delphinusmt.com (bot check page), companydata.dk (403).
+Server errors, not refusals, not worked around: kailuan.com.cn (503, then empty page), largestcompanies.com company page (503), ec4u.com (503),
+ geospock.com (503), imto.es (503), kraco.com (523 twice).
+Hosts that did not resolve (probably gone; reporting only, no settings change asked): zorronetworks.com, kaisercompanies.com, confluera.com,
+ bennyapi.com, pgm-precision.com (the right site is pgmprecision.com, read), exercite.de.
+404s on guessed paths: several (waterlandpe, bgf, greathill, benchprep about/newsroom, zimperium about/newsroom, nordion owners, eqt current-portfolio,
+ en.wikipedia Ohalo_Genetics).
+
+WebSearch: 6 of 6 used (Kailuan revenue, Dellner, Zimperium, Goodvalley, Yael Group, Ohalo). Figures seen only in a search summary are marked
+ kind "estimated", source "search snippet ..." (Goodvalley revenue DKK 2.51bn; Kailuan subsidiary H1 2025; Ohalo funding). Dellner's ~USD 250M 2025
+ revenue appeared only in a search summary and is NOT recorded as a figure.
+crunchbase.com was not fetched. No git. Python: system python3 (the venv in the briefs no longer exists); check.py run on every name, with site and
+ without suffix: flags were Keter (IN MASTER), Lantmännen (IN MASTER), UST (unrelated IT firm), Delphinus~Delphi, TigerEye~Tiger Corp, Kawasaki Motors.
+
+NOT DONE: news page read for only part of MAIN (signals_checked "no" on Goodvalley, Kailuan, Xtreme, Jorie, Nordion, Middleton, USSTC);
+ renames inferred from redirects only (Ebertlang->Elovade, Tierra->Revr, Kaiser Consulting->Acclarity, Cala->Mercer is stated on the page);
+ Axzon = Goodvalley rests on matching description and owner, not a page stating the rename.
