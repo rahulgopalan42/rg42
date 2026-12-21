@@ -1353,3 +1353,5 @@ launched: h679_queue | finished: h666: complete 80/80 (MAIN 4 WATCH 50 DUPS 26).
 launched: h680_queue | finished: h662: complete 80/80 (MAIN 7 WATCH 53 DUPS 20; 1 Ardian lead set aside, collected). Urbanrise (Alliance Group) and Grupo Embotellador Atic (AJE) may be master duplicates
 launched: h681_queue | finished: h663: complete 80/80 (MAIN 10 WATCH 56 DUPS 14). Coosea Smart HK listing application Jun 2025 (unlisted not confirmed); Flytoget service ends Dec 2027; Paul Boye FY2021; Genofocus, Genome & Company listing not checked
 launched: h682_queue | finished: h669: complete 80/80 (MAIN 3 WATCH 49 DUPS 28). Las Bambas majority-owned by listed MMG (marked); YX Energi owner unconfirmed
+- 21 Dec 04:48 UTC: the 7 Ardian-portfolio leads that h660-h667 set aside under the wrong wording (SPMR, Staci, Sword, Synergie Cad, T2O media, Tacna, Store; requeue_ardian.jsonl) appended to in_h683.jsonl (87 lines), launched next.
+launched: h683_queue | finished: h667: complete 80/80 (MAIN 7 WATCH 46 DUPS 27). Thirty Madison acquired Sep 2025 per a snippet; Alpayana revenue snippet only; Emirates Leisure Retail parent Emirates on master (marked)
