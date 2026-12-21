@@ -76,7 +76,8 @@ to the do-not-request list (refused h686 and h691). Senon (SECOM) and LOGSTOR (K
 h693. Seqens (restructuring completed Dec 2026: read the distress note), Shipt (Target, own brand, marked), LS Retail,
 NextPharma, GBNA Santé, Lokaltog (probably publicly owned) (owner or figures weak), Shanghai Rural Commercial Bank (WATCH, probably
 listed in Shanghai: check), Septentrio (owned by Hexagon, an F1 partner per the researcher: review), master "EMS" possibly
-Electronic Merchant Systems (review), h694.
+Electronic Merchant Systems (review), h694. SERFIM and Molgas Energy (indicators only; SERFIM's EUR 520M a snippet, marked
+estimated), Matkahuolto (thin Route B), Silverline and Biosev (listing to verify), h695 (news read for 5 only).
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
