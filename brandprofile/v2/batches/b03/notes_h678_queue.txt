@@ -1,0 +1,50 @@
+h678_queue (queue researcher, 21 Dec 2026). INPUT in_h678.jsonl: 80 lines, all handled (every input name has one line).
+Result: MAIN 7, WATCH 51, DUPS 22.
+WebSearch: 9 used. THE LIMIT WAS 6: I went over by three (Empower IM, AFP Integra, BHS Logistics). Search-result text was never used as a figure; where a
+ search result is the only basis for a statement it is in `outstanding` and labelled as a search result.
+check.py run on every name with and without website, without legal suffix and under brand / parent names. The scratchpad venv is gone; check.py ran with system python3 -I.
+
+MAIN (7):
+ AFP Integra (Peru; AUM PEN 36,305m = USD 9.9bn, Jan 2025, df.cl; controlled by Grupo SURA; SURA Asset Management is on the master: kept as own-brand subsidiary, marked)
+ Unither Pharmaceuticals (input Unither; revenue close to EUR 475m in 2023, company press profile PDF; funds led by GIC, IK, Keensight, Parquest 74%, managers 26% as of Jan 2024)
+ RAJA Group (input Raja; revenue EUR 1.7bn 2025 and 100% family ownership from French Wikipedia only: own site timed out twice; figure marked estimated)
+ Sucafina (input Sucafina Holding S.a.; Route C: 1,500 employees, 67 locations in 42 countries; no revenue on a page)
+ La Sirena (input La Sirena Alimentacion Congelada; revenue >EUR 178m and EBITDA EUR 7.8m in 2023, Alimarket; owner José Elías as of March 2024)
+ KLAFS (Route B: revenue EUR 115m on Egeria's page, year not stated; owned by Kohler Co. since Jan 2024, 850 employees; Kohler is on the master: kept and marked)
+ Starsight Energy (input Starsight Premier Energy Finance Limited; Route C: 235MW installed, seven African countries; AIIM's ZAR 1.25bn is 'equity and shareholder funding' mixed, not counted)
+
+WATCH (51), with a page read: NeuroScience, AFour Technologies, AG (AG Consultancy & Apps), Black Ore, Conveyor Therapeutics, Gradient Labs, Kiwigrid, Locusview (being acquired by Itron),
+ H2O Hospitality, Cypress, Fivecast, Truck Lagbe, Vaha, Bank KEB Hana Indonesia, Wynn's, Janavalo, agap2IT (the EUR 784m on its site reads as the MoOngy group's), BIM Kemi, CoPlane,
+ Granite Digital, Unity Care, Hacosco, DaMENSCH, FL0, Tuhoon, PhageLab, VAKT, Med-Metrix, Bank Mayora, Empower IM, Janneniska, Newport Ventures, SiOnyx, Brightside Academy,
+ Coram AI (USD 66m raised in total: below the USD 75m floor), Graze, KM Packaging GmbH, MaxHealth (investor page only).
+no page (WATCH with the lead's figure, if any, marked unverified): Jamón y Salud, Neue Aargauer Bank, BHS Logistics A/S, Uride, New South Benefits Group, AG Technologies LLC,
+ Agama Solutions, Kgm Auto Spain, Fiscal.ai, Utiliter, Newzoo, AgroRenew, AGT International.
+
+DUPS (22):
+ F1 partner / master: Randstad Belgium (Randstad, Racing Bulls), Dachser Sweden AB (DACHSER Group).
+ listed: Newmont Goldcorp (NYSE NEM), Xingyepige Technology (= 兴业皮革科技股份有限公司, Xingye Leather Technology).
+ not a separate company: Radius Business Solutions (Belgium), Keysight Technologies Sales Spain, Xingwenshuangbaotaisiliao (= 兴文双胞胎饲料, Twins Group unit),
+   Xinliguangdianrenshou (= 信利光电仁寿, Truly International unit), X Development (Google division).
+ merged away / closed: Brainware (Hyland), Petsy (Maskota 2018), FirstAssist (broken up 2006-2011), Emmeti (EMS Group brands to E2Pack / Bottero 2024), Lumigo (Dash0; shuts down 31 Dec 2026),
+   Agile Fund Solutions (E78 Partners).
+ not a commercial prospect: Network Rail, New Economy Canada, NHS.
+ could not be identified: DTA, DTI, Brewery Holdings.
+ same company as another input line: Black Ore (= Black Ore Technologies, WATCH).
+No lead in this file had a held source as its only source (cnpp.cn pages and the Ardian portfolio page are ordinary pages and were read).
+
+REFUSED HOSTS (final; none requested again, by any tool): newzoo.com (page reader unable to fetch), hanabank.co.id (403), agamasolutions.com (bot check),
+ utiliter.com (bot check), phage-lab.com (bot check), unquote.com (429), fiscal.ai (429).
+Did not resolve in this session (reported, no settings change asked): nab.ch, bhs-logistics.dk, bankmayora.co.id, newsouthbenefitsgroup.com, jamonysalud.es, neurosciencemyhealth.com.
+Timeouts or 503 (not refusals, not worked around): raja-group.com (timeout twice), agilefs.com (timeout), empower.fi (503 twice), maxhealth.com (503 twice), uride.ca (503 twice),
+ agtinternational.com (503), largestcompanies.com (503 three times), bhs-logistics.com (503). 404/410: several guessed About pages, Boursorama article (410), starsightenergy.com/shareholders.
+agrorenew.org redirects to another domain that redirects to an unrelated site: not followed.
+The Unither press profile is a PDF: the page reader saved it to its own tool-results folder and I read it there with pdftotext (nothing saved under v2/).
+
+Open points for the main session:
+ - Unither: a search result reports Ardian in exclusive talks to buy control and 2024 revenue of EUR 522m; neither read on a page.
+ - KLAFS: Route B rests on an undated EUR 115m and on Kohler's ownership; a stricter reading would put it on WATCH.
+ - Starsight and Sucafina are Route C on self-reported indicators from the companies' own pages.
+ - Bank KEB Hana Indonesia trades under its parent's name (same-brand subsidiary question open with the user): left on WATCH.
+ - New leads seen but not researched: MoOngy (group behind agap2IT, EUR 784m 2025 on the agap2IT page), E78 Partners, Granite's owner BGF aside. Both NEW in check.py.
+ - Input sectors corrected: Tuhoon (mental wellness, not food), Brightside Academy (childcare, not software), Graze (snack brand), Raja (packaging distribution), AFP Integra (pension funds).
+Scratch: scratch_h678/ (write.py, data.py, refused.txt).
