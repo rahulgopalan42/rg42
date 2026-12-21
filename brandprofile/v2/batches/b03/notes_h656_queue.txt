@@ -1,0 +1,49 @@
+NOTES h656_queue (queue mode, 80 input lines, 21 Dec 2026)
+
+RESULT: MAIN 5, WATCH 58, DUPS 17. Every input name has one line.
+
+MAIN (route met)
+- Datavant (C: customer base, three countries, record volume; New Mountain Capital majority, KKR/Neuberger minority Sept 2026; no figure on a page)
+- Henan Energy Chemical Group (A revenue, but the only page-stated figure is FY2019, USD 26.2bn, Fortune: flagged as old; now a wholly owned subsidiary of China Pingmei Shenma per one trade article)
+- HMB Construction AB (B: SEK 1,199M 2024 on its own page; 70% AF Gruppen, listed)
+- Dodoni (B: transaction about EUR 205M per the buyer's law firm via just-food; sold by Vivartia/CVC to Hellenic Dairies, completed Nov 2025; own revenue not found)
+- Everlight Radiology (C: 800+ radiologists, four countries, NHS clients; owner and listing status NOT confirmed)
+
+WATCH worth a second look (figure or owner missing, not weakness)
+- Heesung Catalysts Corporation: revenue KRW 1,175bn seen ONLY in a search summary (catch.co.kr answered 403): marked estimated / search snippet. Joint venture of Metivo (ex-BASF catalysts) confirmed on metivo.com. Would be Route A if a page states the revenue (DART audit report).
+- Nutricia: 100+ countries; Danone link only implied on the pages opened; Danone's EUR 9.3bn is the division, recorded with usd_m null so it cannot set a tier.
+- Care.com: 45M+ users, three countries; owner (IAC per the lead) and listing status not confirmed, so held on WATCH.
+- Spencer Ogden, Jon-Don, Turmöl (Doppler Holding), ETAVIS (VINCI), Southbay (Nike distributor, Grupo Regency), Nuscience (Royal Agrifirm; parent Agrifirm is IN MASTER, kept and marked), Baxter Planning, Softheon, Etimex (only a 2002-06 figure).
+
+DUPS (17)
+- listed: Tullow Oil (LSE)
+- IN MASTER under another name: Nuon Energy (Vattenfall), HealthNow New York (Highmark Health)
+- same-brand unit or brand of a listed parent: The Sebel (Accor), The Singleton (Diageo), The UPS Store (UPS), Henkel Adhesive Technologies (Henkel), Heidelberg Materials Prefab Norge (Heidelberg Materials), HCA Florida Healthcare (HCA Healthcare; NOT confirmed on a page, site answered 429)
+- not a separate company: Dolciaria Acquaviva (brand of Vandemoortele Europe NV)
+- merged away: CardioKine
+- vehicles: Global Portfolio Investments (holding), Oreon EPI (vehicle for Emzor), Asia Power (single 51 MW plant)
+- not a commercial prospect: Guaranteed Irish (membership licence scheme)
+- could not be identified: HCA (Crunchbase 'Healthcare Anywhere', placeholder site), Startup Events (LinkedIn page only)
+No lead had a held source as its only source. No rights holder among the names.
+
+NO PAGE (written to WATCH with the lead unverified)
+Dataguise, DataServ Integrations, Hanley Investment Group, Solco Healthcare US (only the Prinston page that links to it), GPI Flexibles AB, Inferize, Efinix (snippet only), Hotel Playa Esperanza, G-Philos, Clearing, Shezlong.
+
+REFUSED HOSTS (final; none requested again, by any tool)
+hanleyinvestmentgroup.com 403; solcohealthcare.com bot check; battleface.com 403; tokenfactory.nebius.com 403 (inferize.ai redirects there);
+hcafloridahealthcare.com 429; shezlong.com 403; globenewswire.com 403; axios.com 403; ir.people-incorporated.com 403 (iac.com redirects there);
+catch.co.kr 403; pkware.com bot check.
+Server errors (503/504), left after one try: dataguise.com, healthnowny.com, g-philos.co.kr, jondon.com, turmoel.at, largestcompanies.com, hotelplayaesperanza.com, hnecgc.com.cn.
+Did not resolve: dataservintegrations.com, gpiflexibles.com (reported, not a request to change settings).
+crunchbase.com was not fetched. No curl, no search-engine pages. All reads by WebFetch.
+
+WebSearch: 6 of 6 used (Datavant, Efinix, Henan Energy, Heesung Catalysts, Dodoni, Jon-Don). Figures seen only in search summaries are marked 'search snippet' (Heesung, Efinix) or left out (Datavant USD 7bn valuation, Hellenic Dairies).
+
+check.py: run on every name, with and without website and suffix, and on parents and Chinese names. POSSIBLE answers judged different companies: Clearfeed and Clearing (not CLEAR), Simplycure (not Simply/JoyTunes), NETA (not NetApp, Netafim, Netatmo), APU (not Godiva Asia-Pacific).
+
+NOT DONE / LIMITS
+- Rule 6 (two alternatives when a site will not open) was applied only to the larger names; small leads with no page got one try.
+- News or home pages read for signals on 20 records (signals_checked yes); most small sites have none.
+- Wikipedia answered 404 for several guessed titles (Efinix, Henan Energy, HealthNow, Turmöl); not chased.
+- Lead caveats: nuscience.com is an unrelated US company (the Belgian Nuscience was read on agrifirm.com); 'Shichanghechengge' is 世昌（福建）合成革有限公司; 'Shijijinbang Group' is 世纪金榜集团股份有限公司 (listing status not checked on a page); VR Medical is 昆山韦睿医疗科技有限公司.
+- Compliance: nothing found; Henan Energy is a Chinese provincial state coal group (no list checked).
