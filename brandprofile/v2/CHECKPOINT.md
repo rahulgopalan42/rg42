@@ -113,7 +113,9 @@ companies (DIH, Webcash, Perfecto, SAG Manufacturing, GPI Systems ...), h714. EC
 take-private has closed: check), PLIXXENT (2019), Les Fils Dreyfus (AUM only in a snippet), h718. ENTERSOFTONE (Hg deal just over
 EUR 1bn: check it is the company's own valuation), Nedac Sorbo Mascot (undated, low), h720. FDH Aero (lead link is the
 researcher's reading), Zen-Noh Global (co-operative unit), Beijing Xinfadi Market (low fit), Yunnan Yuntianhua (listed per
-check.py only), h716.
+check.py only), h716. Tropical Marketing Associated (Route A with 4 staff, owner unknown: review), FinThrive (debt unverified),
+h721. ACCESS SLIP h721: after equashield.com answered 403 the researcher requested equashield.co.il once (did not resolve,
+nothing read, nothing used); from h736 the launch wording spells out that a company's other domains are covered by its refusal.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
