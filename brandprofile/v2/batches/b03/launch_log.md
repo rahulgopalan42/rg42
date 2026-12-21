@@ -1358,3 +1358,4 @@ launched: h683_queue | finished: h667: complete 80/80 (MAIN 7 WATCH 46 DUPS 27).
 launched: h684_queue | finished: h670: complete 80/80 (MAIN 5 WATCH 50 DUPS 25). Compartamos Banco figure is one quarter (part-year; parent listed Gentera); Oyu Tolgoi majority Rio Tinto (marked)
 - 21 Dec 04:52 UTC: qh.py 691 15 --tier1 wrote h691-h705; held-host scan of the new in_ files: 0 lines. Pending reordered h685-h705.
 launched: h685_queue | finished: h668: complete 80/80 (MAIN 8 WATCH 44 DUPS 28). Kramer 2021, Terratest 2018 figures; EEF filed DUPS via Grand Frais website match but separate (review); Gigalane listing unconfirmed
+launched: h686_queue | finished: h671: complete 80/80 (MAIN 11 WATCH 55 DUPS 14). Access slip: two unquote.com pages in one parallel call, 429 (nothing read) despite the new wording

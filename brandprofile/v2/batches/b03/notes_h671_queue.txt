@@ -1,0 +1,40 @@
+NOTES h671_queue (queue mode), 21 December 2026. 80 input lines, every one has a line.
+
+RESEARCHED: MAIN 11, WATCH 55. DUPS 14.
+MAIN (route): Importaco (A revenue: more than EUR 1,000M in 2025, page-stated on financialfood.es), Splice / Distributed Creation (A funding: "total raised now stands at over $155m", Music Business Worldwide, Feb 2021; last round Feb 2021),
+  Madison Industries (C: 20,000 employees, 340 facilities in 42 countries), Sunset Hospitality Group (C: 114 venues, 27 countries), Sigma Software (C: about 2,000 staff, 21 countries),
+  LoneStar Group (C: 1,200+ staff, sites in 9 countries), Poppies Bakeries (C: 1,400+ staff, 13 bakeries), Banco Cuscatlán (C: 4,000+ staff, second-largest bank in El Salvador, three countries),
+  W&W/AFCO Steel (C: 20 production facilities, MSG Sphere and other named projects), Felss Group (C: 1,000+ staff, named automotive customers), Federation Studios (C: ranking, offices in seven countries, named customers).
+  All Route C rows rest on the company's own pages (or Wikipedia for Banco Cuscatlán): no revenue figure found for any of them.
+
+LEFT OUT (DUPS): in master 1 (Banco Cooperativo Sicredi = Sicredi); already delivered 1 (Sheppard = Sheppard Mullin); listed 1 (Sociedad Minera Cerro Verde, BVL);
+  not a separate company 5 (Plukon Mouscron, BoardEffect, TELUS Agriculture & Consumer Goods, Macy's Merchandising Group, Subaru of America);
+  merged away 2 (LayerX Security into Akamai; Town & City into News Outdoor Group, 1999); repeat inside this file 1 (Creditvidya/ Cred);
+  could not be identified 3 (Boca Research, Display, Inventive Ventures Oy). No lead came only from a held source.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified, per brief_b04): Yuanxin Insurance, Portare 1 AB, Big Data Federation, Johan Bauer Education, FagerDala, OXXEAN, Trioscope, Eiffel, Mandaley, Big Sur AI,
+  Leaba Semiconductors, Ozono Producciones, Wachs (only ITW's subsidiary list read).
+
+REFUSED HOSTS (final, not requested again): cerroverde.pe (bot check), beijingyuanxin.com (403), ehwachs.com (403), unquote.com (429 on the second and third page; the first page, EinzelNet, had opened), pitango.com (bot check), inventive.fi (bot check).
+  My mistake: I sent two unquote.com pages in one parallel call after one page had answered; both got 429 and nothing was read from them.
+SERVER ERRORS, not retried: largestcompanies.com (503), tap.company About page (500), torf.pl (503), oxxean.com (500), diarivalencia.cat (410). Did not resolve in this session: club.mandaley.fr, www.bigsur.ai.
+404 on guessed addresses (other pages of the same site then opened, or the site was left): axcel.com company pages, lvmh.com Vuarnet page, felss.com/en/company, madison Wikipedia, riveancapital.com/portfolio, subaru.com about pages, trioscopestudios.com.
+No curl, no search-engine page, no crunchbase.com page was fetched. git not run.
+
+WEBSEARCH: 6 of 6 used (Madison Industries, Sunset Hospitality, Eichholtz, Importaco, Tap Payments, Splice). Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>"
+  (Sunset's Goldman Sachs private credit USD 25M + 35M = debt, not equity; Importaco EUR 1,012M and 2,549 staff; ZoomInfo USD 4.2bn for Madison mentioned in a note only).
+
+POINTS FOR THE REVIEWER
+- Splice: the legal name Distributed Creation Inc. was matched to Splice in a search summary, not on a page. Funding is a stated total (not rounds added); nearly six years old.
+- Madison Industries: its unit Madison Air listed on the NYSE in April 2026 (Madison's own home page) while its About page still says "We are not publicly traded"; the holding stays private, but the listed unit may be the real brand.
+  Chicago as HQ comes from a search summary only.
+- Sigma Software: the lead's HQ "United Kingdom" is not confirmed; owner is Sigma Group / Danir AB (private, Sweden).
+- Sinebrychoff (lead: Sinebrychoff Supply Company Oy): Carlsberg's Finnish brewer with its own brands; WATCH, because the only figure (EUR 84.5M) is for one legal entity. The same-brand-subsidiary question open with the user does not quite apply (own local brands), but Carlsberg is listed.
+- Vuarnet: parent LVMH is a Formula 1 global partner; WATCH, no figure.
+- MSEDCL: site carries a notice dated 2 Dec 2026 about a draft IPO prospectus; state monopoly utility; WATCH, revenue not read (the Crunchbase range is a database row).
+- MA Packaging: company page text was mis-encoded; revenue "about JPY 11.3bn" and the name need a clean read. The Crunchbase "USD 10bn+" range is wrong for MA Packaging, Mainstreet and (probably) Mandaley.
+- Creditvidya: domain redirects to Prefr (Hyderabad); link to CRED not confirmed on a page. If it is part of CRED it is a duplicate of a delivered name.
+- Yuanxin Insurance: Qiming lists it separately from Yuanxin Technology (delivered, b03); could be the same group's insurance arm: not confirmed (site refused).
+- Federation Studios: a 16 Nov 2026 item says it is strengthening its financial and capital structure (text cut off): possible distress, not assessed.
+- LoneStar Group (AEA), W&W/AFCO (Berkshire Hathaway), Vuarnet (LVMH): the owner comes from the lead's source page, which I did not re-open; the companies' own sites name no owner.
+- News pages read for 9 of 11 MAIN rows (signals_checked "yes"); none found for W&W/AFCO and Felss; LoneStar's and Poppies' news pages show no dates.

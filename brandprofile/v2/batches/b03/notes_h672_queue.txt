@@ -1,2 +1,24 @@
 NOTES h672_queue (21 Dec 2026)
 REFUSED HOSTS (final, not requested again): uem.com.br (HTTP 403); trojanholding.com (bot-check page "Please wait while your request is being verified" on /about); maspro.co.jp (same bot-check page); 1847financial.com (same bot-check page)
+  also refused: trecobat.fr (403); bancamia.com.co (403); bancoadopem.com.do (bot check); pitango.com (bot check); alphadhabi.com (bot check); meiun.co.jp (403); mcity.umich.edu (403); 3bmg.com (bot check, reached by redirect from 3ballentertainment.com)
+  server errors, not refusals (503/502, tried at most three times): winco.no, irinox.com, inleit.es, postnl.be, largestcompanies.com, favful.com
+  did not resolve in this session (reported only; nothing to change): tejarrtech.com, www.baosteel-tailoredblanks.com
+  404: unquote.com article (Ekaf Cellini), mars.com brand page, jb.de/unternehmen
+
+RESEARCHED: 80 input lines, every one has a line. check.py run on every name (with site, without suffix): all NEW except near-name hits that are other companies (poppi, WinCo Foods, Ledger).
+MAIN 6: Junge Die Bäckerei (A revenue EUR 274M, Egeria page); Trecobat (A revenue EUR 181M FY Aug 2025, Le Journal des Entreprises); 29th Street Capital (C); Poppies Bakeries (C; input name Poppies Bakeries Supply kept as alias); Losberger De Boer (C; input name Losberger); Trojan Construction Holding (C, low confidence: no page-stated revenue, own site and Alpha Dhabi's site both showed bot checks).
+WATCH 50, of which 'no page' (nothing about the company could be opened): IP Growth Oy, U&M Mineração e Construção, LeaFix Medical, 1847Financial, Winco AS, Inleit Ingredients, Favful, Irinox, Meito Transportation, 3 Ball Entertainment, Innovacion Verde Inver, BondDesk Group (name on Advent's list only), Banco Adopem and Bancamía (only the BBVA Microfinance Foundation home page, no per-bank figures).
+DUPS 24: listed 3 (Volcan, Global Networks = Meatbox Global, Maruti Udyog = Maruti Suzuki); not a separate company 12; merged away 3 (Garrison, ClusterK, Ekon); IN MASTER 1 (2bcloud = Sela); single-project vehicle 1 (Shokeir Wind); not a commercial prospect 1 (Mcity); could not be identified 3 (CRI, Diversified Financial Services, Diversified Packaging). No lead came from a held source.
+
+POINTS FOR THE REVIEWER
+- Maspro Denkoh is on WATCH, not MAIN: private since the 2011 buyout, but its only page-stated revenue (JPY 44.8bn) is for the year to March 2011.
+- Teknisk Bureau Engros: turnover NOK 982.7M (2024) seen only in a search summary of largestcompanies.com (page 503): marked estimated / search snippet. It is NOT the TESS group.
+- Suining Shengxin Lithium: probably a plant of the Shengxin Lithium group (not confirmed on a page): owner check needed before it could ever be ranked.
+- 29th Street Capital: 'USD 5.1B total capitalization' recorded as transaction value, not AUM; qualifies on indicators only.
+- Junge: its site calls it a family business while Egeria lists it (entry 2025, stake not stated): ownership left 'requires verification'.
+- Trecobat: Ardian's stake not confirmed (the page of Ardian's list read did not show it).
+- Coren (Spanish co-operative food group, parent of Frigolouro) was not in this input and check.py does not know it under that name: a possible lead.
+- Walker & Co. Brands and FEP are small brand units of listed groups (P&G, Amphenol): on WATCH with the parent named.
+- es.wikipedia's Volcan article also says 'listed in London as HOC', which looks like an error on that page; the Lima listing is what the DUPS line rests on.
+WebSearch used: 6 of 6 (Teknisk Bureau Engros, Meatbox / Global Networks, Maspro, Trojan, Trecobat, U&M). Wikipedia opened once (es, Volcan).
+Not done: news pages for Losberger De Boer and Trojan; sponsorship searches; funding totals for the venture start-ups beyond what their own or their investors' pages state.
