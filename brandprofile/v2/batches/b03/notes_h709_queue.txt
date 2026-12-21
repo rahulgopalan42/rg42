@@ -1,0 +1,46 @@
+NOTES h709_queue (queue researcher, 21 Dec 2026). Input 80 lines; every input name has one line.
+
+RESEARCHED
+MAIN 6: Cubic3 (Route B, valuation over EUR 900M at SoftBank's 51% purchase; own site refused), Milarex (Route C; revenue EUR 467m seen only
+  in a search summary, marked estimated/unverified), Recalvi Parts (Route C), Quadis (Route C; input name "Quadis Dream Bcn" taken as a
+  dealership entity of Quadis from its name: input_name kept in the record), Le Collectionist (Route C), Groupe Grimaud (Route C: 950
+  staff and company-stated EUR 130M turnover and royalties, just under Route A, no Route B support stated).
+WATCH 56 (no route shown). Of these, 'no page' (nothing about the company could be opened; lead only, figure unverified):
+  Forensic Access, Essential Services, TTE O&M, Ecolean AB, Sempre Agtech, Lagerblad Foods Oy, Custom Medical Supplies, CxBiogen LLC,
+  LeHibou, Oversi. Read on the investor's or a list page only: Sekure, Floatpays, Franc, FreshSource, Buywander, Overcut, EP Industries,
+  ImageBrief, ixyas, Buzzer, Midel Photonics, KCA Holdings, Keenan Recycling, Midoco, Pacur, Groupe Frio, Groupe Emeraude, Streamworks.
+
+LEFT OUT (DUPS 18)
+listed: ttb bank (check.py), Cuatroochenta (BME Growth).
+not a separate company: Travelers Syndicate Management, DHL Global Forwarding (Finland), Cargills Quality Foods, Europcar Mobility Group
+  Denmark, Red Electrica Internacional, TVA Economic Development, Caribe Hospitality SA (hotel development vehicle).
+already delivered: Eternal Aus (= InvoCare, b03).
+closed or merged away: CISA (now CIBanco, licence revoked Oct 2025, in liquidation), Outsense (Kohler 2022), Eris Innovations (CME),
+  Kelvin Hughes (now HENSOLDT UK), Sentinel Peru (site redirects to Experian Perú).
+rights holder: Truist Arena.
+could not be identified: Twangu (domain for sale), Tvede Radgivende Ingeniorer (site error page).
+Held-source leads: none in this input.
+
+REFUSED HOSTS (not requested again): cubic3.com (403; cubictelecom.com redirects there), milarex.com (403), ecolean.com (403),
+  lehibou.com (403), forensic-access.co.uk (bot check), viola-group.com (bot check), thetruistarena.com (405).
+Not requested at all (told beforehand): unquote.com, trendstop.levif.be, businesswire.com, finsmes.com, crunchbase.com.
+Server errors, left alone: largestcompanies.com (503), custommedicalsupplies.com (503), keenanrecycling.co.uk (503), tvede.nu (PHP error).
+Hosts that do not resolve from this session (reported, nothing asked): tteom.ae, lagerblad.fi, cxbiogen.bio, sempreagtech.com, streamworks.lu.
+404s: lecollectionist.com/en/about-us, en.wikipedia.org/wiki/Ecolean, grimaud.com/en/the-group/, ikpartners.com/portfolio/,
+  limerstoncapital.com/portfolio, ecipartners.com/investments/kelvin-hughes, travelers.co.uk/about-travelers, fotofinder.com/about-us,
+  group.softbank press URL guessed. lafrenchtech.gouv.fr programme page came back empty.
+
+WEB SEARCHES: 6 of 6 used (Cubic3/SoftBank, Milarex, Eternal Aus Bidco, Ecolean, Essential Services Holding, CIBanco). Figures seen only
+  in a search summary are marked as such (Milarex revenue; Cubic3 co-shareholders; Essential Services = TurnPoint link; Milarex closing date).
+
+CHECK.PY: run on every name with and without website, and on short and parent forms. POSSIBLE answers judged different companies:
+  Streamworks/Stream, Claravine/Clara, Franc/Franck Muller etc., Tiense/Tiens Group, Sentinel/Sentinels, Cargills/Cargill (unrelated
+  Sri Lankan group). Pon Holdings is IN MASTER: matters if it is confirmed as Pacific Cycle's owner (not on a page opened).
+
+OPEN POINTS FOR A CHECKER
+- Cubic3: route rests on 'over EUR 900 million' (USD 990M at the fixed rate): Route B, or Route A if parent backing by listed SoftBank counts.
+- IVIM Technology: listing status not established (possible KOSDAQ listing): check before use.
+- Enzene Biosciences: parent not confirmed on a page. Keenan Recycling: now part of Biffa, own brand not confirmed.
+- Transformco: no news on its site after Jan 2022; Crunchbase USD 10bn+ row unverified.
+- News page read (signals_checked yes) for 13 records; 'no' elsewhere.
+- Keenan Recycling: its buyer Biffa is ALREADY DELIVERED (b02); if Keenan no longer trades under its own name it is a duplicate of Biffa.
