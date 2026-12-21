@@ -1,0 +1,33 @@
+h710_queue notes (21 Dec 2026). Input 80 names. MAIN 2, WATCH 53, DUPS 25. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (2): TXU Energy (Route A, paid sponsorships: American Airlines Center since 2001, Mavericks, Stars, Rangers / Globe Life, Texas Live!; subsidiary of Vistra; its own revenue not published); Krüger A/S (Route B, revenue DKK 626M 2025 from lex.dk table; Veolia subsidiary; own site refused).
+RESEARCHED - WATCH (53): see watch file. Mostly seed or small companies from investor portfolio pages with no figure, Clay rows whose bracket nothing confirms, and three with revenue in the Route B band but no supporting strength found (Nordic Brass Gusum, Norrecco; Dagens Industri's 2017 figure is below it).
+
+LEFT OUT (DUPS 25):
+ listed: Syensqo, Séché Environnement
+ not a separate company: Uber India, UberRUSH, Syensqo Specialty Polymers Belgium, Renault Retail Group Valencia, Repsol Directo (the last two judged from the name, no page opened)
+ not a commercial prospect: U.S. Tire Manufacturers Association, CyManII, UCLA, UCSF cancer centre, UC San Diego office, UC Davis club
+ check.py: ByteDance logo (F1 PARTNER), Clarience (ALREADY DELIVERED as Clarience Technologies), Ethena Labs (IN MASTER as Ethena)
+ merged away / closed: eSilicon (Inphi 2020), Ozcode (Datadog), Clayton Holdings (Radian 2014, Covius 2020), Gro Intelligence (shut down 2024), Franke Water Systems (KWC Group, sold in parts 2024-25)
+ held source: Genesis Group (Actis portfolio)
+ could not be identified: Red Universal De Marketing Y Bookings Online, EVDR, Epsagon
+
+NO PAGE (in WATCH with nothing or only the lead confirmed): GROUPE HASLER, Servi-All, Lifen, Dasmen Residential, Clavis Insight. Thin (investor page only): Pacegenix, Equilibrium, GROUPE JANVIER, Peachtree Business Products, IzumoBASE, Bzaar, Indotrading, Ethris, Senzai, J-CAT.
+
+REFUSED HOSTS (not requested again): kruger.dk (403), syensqo.com (406), lifen.fr (403), ethris.com (403), groupe-seche.com (403), indotrading.com (403), igpcapital.com (verification page), serviall.cl (verification page), accel-kkr.com (verification page), www.di.se (page reader unable to fetch).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com; also crunchbase.com and linkedin.com.
+Did not open for other reasons: hasler-group.com and www.hasler-group.com (did not resolve), oz-code.com and epsagon.com (did not resolve), dnmediagroup.no, logitravelgroup.com and bzaar.com (503), SEC filings for EVDR / Eutecma / Eurofins Digital Testing (one tried, too large), Segulah press PDF (binary, unreadable), equistonepe.com news item (redirected to home), several guessed sub-pages (404).
+
+FIGURES SEEN ONLY IN A SEARCH SUMMARY (marked estimated / 'search snippet of'): Francks Kylindustri (SEK 450M in 2019; 650+ staff and IK Partners investment Dec 2025); Vistra's NYSE listing for TXU Energy's parent; United ISD and University of Houston deals of TXU (not recorded as signals).
+
+POINTS FOR THE BUILD / REVIEW:
+ - Krüger A/S: check.py answers IN MASTER for the bare name 'Krüger' (as Kruger Inc., the Canadian paper group): a different company. The lex.dk article text says 'about DKK 1bn' for 2023 while its table says 523M: table used.
+ - Dagens Næringsliv: parent NHST Holding says it is unlisted but quoted on the Norwegian NOTC list (the open OTC question).
+ - Dagens Industri: parent Bonnier is on the master; kept in WATCH and marked.
+ - Panaya: Infosys subsidiary per Wikipedia; the lead also names IGP Capital (site refused): owner to confirm.
+ - Key Travel: site says 'By Trip.Biz' (Trip.com Group's corporate travel brand); ownership not explained on the page.
+ - Eurofins Digital Testing International LUX: probably today's Resillion (Stirling Square, Dec 2022) but no page read says so.
+ - UI Bakery: Crunchbase 'USD 10bn+' range is contradicted by the company's own USD 1M ARR.
+ - GreenPath Food: Novastar's header says Ghana, its text Ethiopia; the company domain now redirects elsewhere (not followed).
+ - Kencko: web shop paused (distress note).
+ - Servinformación: three own-site indicators (2,500 customers, 11 countries, Google Cloud partner award); one independent indicator would make Route C.
