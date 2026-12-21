@@ -6,7 +6,7 @@ MAIN (7): Firian (A revenue, EUR 246mn 2025, DBAG page); First Camp (A revenue, 
   Berlingske Media (B revenue, DKK 621M 2024 in a JFM press release; support = subscriptions and Amedia/JFM ownership; profit seen only in a search summary, not counted);
   Matrix42 (C: >600 staff, 4,300+ customers, offices in 8 countries); Trio Mobil (C: 65 countries, 2,000+ sites, named enterprise customers, 250+ staff);
   Starsight Energy (C: 235MW installed, 7 countries).
-WATCH (43): Firmable, Curri, LinearB, Unispectral, Spartan SME Finance, UnderTheDoormat Group, Adaptive & Co, Advance Solutions, lizo.ai, Trevo (GTRIIP), Cybrilla,
+WATCH (46): Firmable, Curri, LinearB, Unispectral, Spartan SME Finance, UnderTheDoormat Group, Adaptive & Co, Advance Solutions, lizo.ai, Trevo (GTRIIP), Cybrilla,
   First AML, kiutra, Upstream Tech, Uniquesec, Jacoliva, Advanced Management Group, Aeologic, Aevion, Wuzhong Tongda Coal Chemical, PayForm, PayMon, United Clinics,
   Convey (formerly Message Broadcast; NOT the project44 Convey), Elvia Electronics (EUR 68M = USD 74.8M, just under Route B), Goals, Kivu Bioscience (USD 92M Series A
   is in the Route B band but no supporting strength: 8 staff, Phase 1), Convergent Therapeutics, Bradford Airport Logistics, Five Good Friends, H2 Corporation, Perhaps,
@@ -16,7 +16,7 @@ NO PAGE (written to WATCH with the lead's information marked unverified)
 Urbanitae (urbanitae.com 403); Jacinto Redondo (jacintoredondo.com 503); Cygni (cygni.com bot check); Bank Andara (bankandara.co.id 403; only the 2008 IFC page read);
 Joaquim Alberti (not on the ranking page given; only the La Selva brand page read).
 
-LEFT OUT (DUPS, 30)
+LEFT OUT (DUPS, 27)
 Listed parent, same brand / not a separate company: Bangkok Mass Transit System PCL (BTS Group), Jc Decaux España, NatWest Bank, NCSOFT Games, NEC Enterprise Solutions,
   Radisson Hospitality Belgium (Radisson Hotel Group delivered b02), WorkBook Software (Deltek delivered b01), Xiamen Swire Coca-Cola Jinjiang branch (Swire Coca-Cola in master),
   Bemis Valkeakoski Oy (Amcor plant), Marshfield DoorSystems (absorbed into Masonite), Matrixx Initiatives and Matrixx (one company; sold to Church & Dwight 2020).
@@ -28,8 +28,8 @@ No lead in this file had a held source as its only source.
 
 REFUSED OR UNAVAILABLE HOSTS (not requested again after the answer shown)
 unisport.dk 405; jacintoredondo.com 503 (Retry-After a day); largestcompanies.com 503; nec-enterprise.com 503; berlingskemedia.dk and berlingske.dk (page reader unable to fetch);
-cygni.com bot check; urbanitae.com 403; bankandara.co.id 403; companydata.dk 403; trendstop.levif.be 403; wyborowa.com 503; bitium.com 503; unquote.com 404 then 429 on a
-second address (my slip: the second request was to the full article address from the lead after the truncated one gave 404; nothing was read);
+cygni.com bot check; urbanitae.com 403; bankandara.co.id 403; companydata.dk 403; trendstop.levif.be 403; wyborowa.com 503; bitium.com 503; unquote.com: 404 on a shortened address (not a refusal), then 429 on the full address: refused from then on;
+nothing was read from it;
 sec.gov NMFC 10-Q over the page reader's 10 MB limit (not a refusal; not read).
 Not resolving (guessed addresses, probably do not exist): elvia-group.com, joaquimalberti.com, bradfordlogistics.aero. Parked domains: convergenttx.com, bradfordlogistics.com.
 Not opened at all: crunchbase.com, linkedin.com, proff.dk, any search engine page. No curl used. WebSearch used 6 of 6.

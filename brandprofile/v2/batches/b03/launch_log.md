@@ -1365,3 +1365,4 @@ launched: h688_queue | finished: h673: complete 80/80 (MAIN 5 WATCH 62 DUPS 13).
 launched: h689_queue | finished: h674: complete 80/80 (MAIN 8 WATCH 57 DUPS 15). HI-LEX ACT (ex Mitsui Kinzoku ACT): same-brand check; Element Logic revenue snippet only; G&T Continental listing unconfirmed
 launched: h690_queue | finished: h675: complete 80/80 (MAIN 9 WATCH 59 DUPS 12). Millennium bim carries listed parent BCP's brand (majority, not wholly owned: review); ProUnity, KILROY figures are gross volumes
 launched: h691_queue | finished: h676: complete 80/80 (MAIN 8 WATCH 57 DUPS 15). Finnomena DUPS (lists on SET 23 Dec 2026); graniph loss-making
+launched: h692_queue | finished: h677: complete 80/80 (MAIN 7 WATCH 46 DUPS 27). Unisport qualifies only on an owner's expectation for 2024 (guidance, not a result)
