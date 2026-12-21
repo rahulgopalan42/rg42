@@ -99,7 +99,9 @@ Company of Trinidad and Tobago (state-owned, Route C), CAPEX S.A. (listing uncon
 sec.gov to the do-not-request list (refused h688 and h706). C2MAC Group (estimated figure; also in watch_h328), SNA
 Europe/Bahco (Snap-on ownership not page-confirmed), Space Norway (group revenue not page-confirmed), h707. Milarex (revenue
 only from a search summary, marked estimated: should not count), IVIM (listing unconfirmed), Enzene (parent unconfirmed), h709.
-Launch wording from h723 adds viola-group.com (refused h697 and h709).
+Launch wording from h723 adds viola-group.com (refused h697 and h709). stow Group (directory-row figure: should not count;
+Blackstone ownership unread), Toyotomi Kiko (FY2022), Ergotron (WATCH: would qualify, only summaries seen), h708. TXU Energy
+(Vistra) and Krüger A/S (Veolia) own brands, marked, h710.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
