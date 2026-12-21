@@ -1,4 +1,50 @@
-NOTES h679_queue (21 Dec 2026)
-REFUSED HOSTS (final; not requested again):
-(none yet)
-PAGES THAT DID NOT OPEN (not refusals): cargus.ro/despre-noi (404), north.com/about (404), handysoft.co.kr (HTTP 500), geomatikk.no/om-oss (404)
+NOTES h679_queue (21 Dec 2026). 80 input names, every one has a line: MAIN 8, WATCH 52, DUPS 20.
+
+REFUSED HOSTS (final; not requested again by any tool):
+bankofpalestine.com (403), mehtagroup.com (403), unquote.com (429 on the third request; two earlier pages had opened or 404'd), flowerstore.ph (403),
+cellebrite.com (403), profit.ro (403), sameday.ro (403), romania-insider.com (429), zenith-watches.com (403).
+DID NOT RESOLVE (not refusals; guessed or lead addresses): aitalentgpt.com, nomadicscooter.com.
+PAGES THAT DID NOT OPEN (404 / 500 / 503, not refusals): cargus.ro/despre-noi, north.com/about, handysoft.co.kr (HTTP 500 twice), geomatikk.no/om-oss,
+dtiq.com/about-us, ratpgroup.com key-figures, corediagnostics.in/about-us, flowaccount.com/en/about, zealoptics.com (503 twice), endclothing.com/gb/about-us,
+nikka-home.co.jp/company, valencesecurity.com/company/newsroom, etteplan.com share-information, nordea.com business-area page, en.wikipedia.org/wiki/Handysoft,
+uwill.com/press (image only), uprent.eu (empty), pinkfarms.com.br (title only), sagard.com/portfolio (list did not render).
+The page reader saved one PDF by itself (Inflexion portfolio list) in its own tool-results folder; I read the Griffin Global line from it and saved nothing in the repository.
+WebSearch: 6 of 6 used (North American Bancard, END., RATP, DuBois, Great Rail Journeys, Cargus). Figures seen only in a search summary are marked
+kind "estimated", source "search snippet of ..." (Cargus 2025 turnover) or left in `outstanding` (END. loss for the year to March 2025).
+
+RESEARCHED - MAIN (8):
+RATP Group (A, revenue EUR 7.9bn FY2025, state-owned; NOTE its subsidiary RATP Dev was delivered in batch 3: one prospect or two is a build decision)
+END. (A, revenue GBP 212.7M to March 2024; loss-making, restructuring, now owned by Apollo)
+North American Bancard / North (C; indicators from Wikipedia only; check.py says 'F1 PARTNER (as North)' for the trading name: the roster's 'North' sits
+  among units of partners' owners (Humane, Smartisan, Ring, Nuvia, Nest Labs in newsec/known.json) and is by my reading Google's North, not this company - to confirm)
+cunova, formerly KME Special Products (C: about 1,200 staff, 11 sites; Paragon Partners)
+Great Rail Journeys (C: total transaction value about GBP 175M, Vitruvian buyout May 2025)
+Nikka Home (C, weak: 125 showrooms and an own 'No. 1' claim; owner and listing status not read)
+brillen.de (C, weak: 5 million customers and 500 partner opticians, both own claims)
+DuBois Chemicals (C, weak: 15,000 customers (2019), 32 acquisitions; Altas Partners since 2019)
+Weak Route C records (Nikka Home, brillen.de, DuBois) rest on the company's own counts; a reviewer may prefer WATCH.
+
+RESEARCHED - WATCH (52), no route shown: Unolab Manufacturing, HAKKI AFRICA, Dimension Labs (input Dashbot), Turan, Picaio, SCOUL, Valence Security,
+Mosai (input Medalogix), Fittingbox, DTiQ, Utopi, Japasur, Nooxit, Aidaly, AirHelp, Airoverse, Laboratorio Aldo-Unión, Sincetech (input Xintai Technology),
+Blackbird Labs, CORE Diagnostics, Uprent, Lutris Pharma, Turbo Law, Pier, VaultN, Fizimed, Zeal Optics, Uwill, Jari-Pekka, NorthGate, Akash Systems,
+Geomatikk, Laboratorios Alter, Xuechuan Liupanshan Food, Griffin Global, KODIAK, Cargus (input Urgent Cargus), Lyfegen, Dashverse, Tweeq, Pink Farms,
+Veego, Medical Specialties Distributors, Dumpsters.com, Vacuumlabs.
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 says): Emresa, Nomadic Scooter, Handysoft (LISTING NOT CHECKED), FlowAccount,
+ENA Guss Albbruck, AITalentGPT, Flowerstore.
+
+LEFT OUT - DUPS (20):
+listed: Bank of Palestine (Palestine Stock Exchange, IFC page).
+not a separate company: Bank of Africa Côte d'Ivoire, Bank of Africa Ghana, Xbox, Etteplan Sweden AB, Sumec Clean Energy International, Nordea Asset Management,
+  Akademia Craftware, Ravago Distribution Center (Ravago IN MASTER), Sun King Financing (Sun King IN MASTER).
+IN MASTER by name: Zenith Watches (master 'Zenith', identity not confirmed), FlaktWoods (FläktGroup; identity by my reading, not confirmed on a page).
+same company as another input: Blackbird.xyz (= Blackbird Labs), Dashtoon (= Dashverse).
+merged away or closed: Luminate (Symantec), Medfinders (sold 2007), Corellium (site redirects to Cellebrite), FlexOS (platform ended).
+could not be identified: Brilliant Manufacturing (Advent list, name only), Harmonia (Incubate Fund).
+No lead in this file had a held source as its only source (the cnpp.cn pages and the TCV and ECI site maps are not held).
+
+LEADS NOTICED, NOT RESEARCHED: Craftware (Warsaw IT consultancy, check.py NEW, no figure); Vacuum Group (parent portfolio of Vacuumlabs);
+Sameday (buyer of Cargus, backed by eMAG; sameday.ro refused).
+
+CHECKS NOT DONE: news pages were read for the 13 MAIN or WATCH companies marked signals_checked "yes"; for Nikka Home, brillen.de and DuBois (MAIN) no news page
+was read. The SEC filings behind the three direct-lending leads (DTiQ, DuBois, Dumpsters.com) were not opened. Listing status rests on the pages opened and
+check.py; for Handysoft, Nikka Home, Geomatikk and Metropolis Healthcare (owner of CORE Diagnostics) it was not confirmed on a page.

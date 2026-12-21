@@ -2,3 +2,43 @@ NOTES h680_queue (21 Dec 2026). Queue researcher, 80 input names.
 REFUSED HOSTS (final; not requested again by any tool):
 - hags.com (HTTP 403)
 - akriviahcm.com (bot verification page "Please wait while your request is being verified")
+- playpower.com (bot verification page)
+- medusind.com (HTTP 429)
+- bankrespublika.az (HTTP 403)
+- jiikoo.fi (bot verification page)
+- gymbox.com (HTTP 403)
+- mobihealthnews.com, fiercehealthcare.com, beckershospitalreview.com (HTTP 403)
+Server errors, not treated as refusals but left after one or two tries: yake.com.cn (503 twice; address was my guess), corteriapharma.com (503; my guess),
+medisolve.com (503), ordesa.es (503 twice), mabaya.com (503), alpha-team.co.il (503), itwconstruction.dk (503; my guess), capman.com/portfolio (503),
+jayahind.com (522), alphasilicon.com (526), veretek.com (no answer in 30 s).
+Did not resolve in this session (reported only; nothing to change): www.uemedical.ae, www.komas.fi (both guessed addresses), thermal.nrg.com (the lead's
+address), www.umrahme.com (lookup failed).
+Too large to open: the two SEC filings naming Dunlipharder (Barings BDC) and Duraco (Bain Capital Specialty Finance) as borrowers.
+nm.org audited statements: the PDF is copy-protected and came back unreadable; not read by other means. (The page reader saved a copy of that PDF in
+its own tool-results folder; I did not save pages.)
+
+RESULT: 80 input names, 80 lines. MAIN 5, WATCH 51, DUPS 24.
+MAIN: Novant Health (A, revenue USD 8.3bn 2023, Wikipedia); Cortica (A, Series D USD 115M stated total, Oct 2023; a further USD 80M raise of Nov 2024 not
+counted because its type is not stated); Northwestern Memorial HealthCare (C: 11 hospitals, 5,400+ physicians; revenue not read on a page);
+Buildertrend (C: 20,000+ builder customers; about a million users in 100+ countries per a 2020 release); Sundry Foods (C, low confidence: 200+ outlets and a
+staff counter of '40000+' on its own page, which also says 'about 100 outlets').
+WATCH (51): no route shown. In the exceptional revenue band without support: Laboratorios Gebro Pharma (EUR 113M, own site), HAGS (SEK 958M, list),
+Hatteland Technology (NOK 955M, list). Possible re-look: Valeo Health (four Gulf GP countries, Deloitte EMEA Fast 500 rank 9, no figure),
+Laboratorios Ordesa (Blemil; no figure read), Jaya Hind Industries (parent of listed Force Motors; site down), Medisolve (H.I.G.; 900+ staff), UEMedical.
+'no page' (own site refused, down or unknown; lead kept, unverified): Akrivia HCM, HAGS, Yake (China), Corteria Pharmaceuticals, AlloFresh (404, may be
+closed), Komas, Umrahme, Bank Respublika (check Baku listing), Jii-Koo Oy, Alpha Silicon, Alpha-Team, Gymbox, Blackthorn Therapeutics (name on an
+investor list only), Asia Cable Group and Yibao (Fujian) Polymer Materials (city ranking only).
+DUPS (24): merged away 8 (Norway Royal Salmon, Brud, AlienVault, Mabaya, Zoomin Software, Blameless, KonTEM, GTreasury now Ripple Treasury);
+not a separate company 9 (Northrop Grumman Aerospace Systems, NRG Gas Development, NRG Thermal, NTT Facilities, Nucor-Yamato Steel, Regus,
+Laboratorios Grifols, ITW Construction Products ApS, and the description line that is Druva, IN MASTER); listed 1 (Bank of Syria and Overseas);
+not a commercial prospect 1 (Regional Investment Company of Wallonia); could not be identified 5 (Dunlipharder, Veciana, Flyoro and Alpha vBox whose
+domains are for sale, and none of them with any figure). No lead came only from a held source.
+Corrections to leads: MEDISOLVE on H.I.G.'s page is an Italian and Spanish clinical-engineering group, not the US software company; FleetPro is a Swiss
+passenger ship manager (fleetpro.com is an unrelated US firm); Lynx (lynx.md) redirects to Latica; 'Zenlen' is researched as the brand Native (P&G);
+Reazn Belgium is written as REAZN; Flight Jerez as FTEJerez; Yazhoudianlan = 亚洲电缆集团有限公司; Yake = 雅客（中国）有限公司; Yibaogaofenzicailiao = 易宝（福建）高分子材料股份公司.
+Statements resting on the lead or on a redirect rather than a page text are marked in each record's 'outstanding' or in the DUPS reason
+(Blameless, NRG units, ITW BYG, AlienVault, SRIW merger). Veretek: the page reader gave the buyer as 'Hearst Corporation'; unconfirmed.
+check.py: every name run with and without website; variants and parents run too (Ripple and Druva IN MASTER, Dapper Labs IN MASTER, Salesforce F1 PARTNER,
+LevelBlue ALREADY DELIVERED, NTT IN MASTER, Nucor / Yamato Kogyo / Illinois Tool Works / Force Motors LISTED). The POSSIBLE 'North' answers for
+Northrop Grumman and Northwestern are a name-prefix match, not the same company.
+WebSearch: 6 of 6 used (Cortica funding, Northwestern revenue, Dunlipharder, Ordesa, Buildertrend, Brud). No git. Scratch: scratch_h680/w.py only.
