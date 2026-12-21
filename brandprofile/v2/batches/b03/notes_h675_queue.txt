@@ -1,0 +1,51 @@
+NOTES h675_queue (queue mode, 21 Dec 2026). Input: in_h675.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN 9: BANCO INTERNACIONAL DE MOCAMBIQUE (Millennium bim; Route A revenue, MZN 19,229m operating income FY2025),
+  Biomodal (A funding, USD 146M stated total, last round Nov 2021), KILROY (A revenue, DKK 1,532m turnover 2025, gross travel sales),
+  ProUnity (A revenue, EUR 455m "2025 revenue" on its own site, probably gross pass-through), Lightrun (A funding, USD 110M stated by Globes),
+  Wing Aviation (C; Alphabet subsidiary), Momentus Technologies (C), Monex Europe (C; now trades as Monex Global, indicators are the group's),
+  Doxim (C; weakest: no financial figure on any page).
+WATCH 59 (no route shown). Of these, NO PAGE of the company's own could be read (lead figure marked unverified):
+  The Luxury Closet (site 403; investor page read), Parfin (site 403; investor page read), MMC RYOTEC (domain does not resolve),
+  Mobil Tech (domain does not resolve), Mobile Car Care (site 403), Curatio Healthcare (site 503; not seen on the Peak XV page),
+  Parkimovil (site 503 twice), BOS Solutions (guessed domain does not resolve; name only on Advent's index).
+  Thin records (one line on an investor or ranking page only): Biolex, FINAXO INDUSTRIE, ZSHK Lab, Glide, Wanshengtongxun Industrial,
+  Weifang Hengxin Construction Group, Curelink, Gosan Tech, Sodigaz, BiPar Sciences.
+  Oljibe AB: revenue about SEK 1,300m on its own site (Route B band) but no supporting strength found, so WATCH.
+  Kautex Maschinenbau: "over EUR 100m" on capiton's page is 2018 or earlier; current owner not confirmed, so WATCH.
+DUPS 12: listed 3 (Wangyi = NetEase per the cnpp.cn table and check.py; Prosus; Odfjell Drilling AS as part of listed Odfjell Drilling Ltd);
+  merged away 2 (LightCyber into Palo Alto Networks; Coin Metrics into Talos, July 2025); not a separate company 2 (OBOS Kärnhem
+  Bostadsproduktion = OBOS, already delivered; Windhoek Lager = Heineken brand, F1 partner parent); not a commercial prospect 1
+  (Interbiak Bizkaia, public in-house company by its legal form; its site gave 503, so not confirmed on a page); single-project vehicle 1
+  (Tuuleenergia); could not be identified 3 (Boredm, Mobile Innovations Ltd., DP Flores).
+check.py: all 80 names NEW (run with and without website and legal suffix; scratch_h675/check1.txt). No lead came from a held source.
+
+REFUSED HOSTS (final; not requested again by any tool)
+  ir.netease.com 403; theluxurycloset.com 403; parfin.io 403; mobilecarcare.com.au 403; findis.fr 403;
+  fiveelms.com bot check ("request is being verified"); bronmetal.com bot check; mspark.com bot check;
+  unquote.com HTTP 429 on the second article requested (the first, on Elite Electronic Services, had been read before the 429; Ellis
+  Gourmet Burger's article was not read and no further request was made).
+SERVER ERRORS (not refusals; no workaround tried): interbiak.bizkaia.eus 503; parkimovil.com 503 (tried twice, some minutes apart);
+  gosan.kr 503; windhoekbeer.com 500; unilogo.com 503; hengxin.cn 503 (a guessed address); curatiohealthcare.com 503.
+  Empty or loading-only pages: glacier.co.uk, tutore.eu, accumn.ai. Several 404s on guessed sub-pages.
+DID NOT RESOLVE (reported only, nothing to change): ryotec.co.jp, www.mobiltech.it, www.interimaire.es, www.curelink.in, www.bos-solutions.com.
+TOO LARGE: the Ares Capital 30 Sep 2026 filing on sec.gov (over the 10 MB reader limit), so Doxim's and DP Flores's loan lines were not read.
+PDFs: three PDFs returned by the page reader were read as text with pdftotext from the reader's own saved copy (Millennium bim press
+  release of 12 Mar 2026, Kilroy Group annual report 2025, Inflexion portfolio list); nothing was saved by me.
+
+WEBSEARCH: 6 of 6 used (Lightrun, biomodal, Doxim, ProUnity, Millennium bim, KILROY). No figure was taken from a search summary: each
+  counted figure was then read on a page. Seen only in search summaries and therefore NOT used as figures: Millennium bim shareholding
+  (BCP África 66.69%, State 17.12%), Doxim revenue and staff estimates, Kilroy parent-only turnover on proff.dk (held source, not opened).
+
+POINTS FOR THE REVIEWER
+- Millennium bim carries its listed parent's "Millennium" brand (majority-owned, not wholly owned per the search summary): the
+  same-brand subsidiary question is the user's. USD conversion uses my working rate of about 0.0157 per metical (MZN is not in the
+  fixed-rate table).
+- ProUnity's EUR 455m and KILROY's DKK 1,532m are gross volumes of an intermediary; both are stated as revenue/turnover by the company.
+- Monex Europe: monexeurope.com redirects to monexglobal.com; the prospect is really Monex Global (part of Monex S.A.P.I. de C.V.).
+  check.py answers "Monex: LISTED? Monex Group" for the bare name; that is the Japanese Monex Group, a different company.
+- HeadFirst Group (ProUnity's parent, revenue "more than EUR 1.6 billion" in its 2022 release) is on the discovery register, not researched.
+- Talos (acquirer of Coin Metrics; USD 150M Series B, about USD 1.5bn valuation per its own site) was not an input name: check.py not run on it.
+- Lead sectors were wrong for Giggling Squid (restaurants), Coin Metrics, BiPar Sciences, Biolex; corrected where a page showed the business.
+- Signals: news or results page read for 7 of 9 MAIN records; not for Momentus Technologies (news page 404) and Monex Europe.
