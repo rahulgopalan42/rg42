@@ -2,3 +2,21 @@ NOTES h645_queue (queue mode, 80 input lines, run of 21 Dec 2026)
 check.py run on every name, with and without website, and on alternative / parent names.
 
 REFUSED HOSTS (final; not requested again by any tool):
+axios.com (403) | melian.com (403) | taomee.com (403) | casaone.com (402) | 212.vc (bot check page) | trendstop.levif.be (403; two pages were requested in the same parallel call, none after the refusal)
+unquote.com (429 on the Detectortesters record; one Unquote news page about Deutsche Fachpflege had been read BEFORE that and is used) | hollywoodreporter.com (redirect to a toll page for automated readers; not followed)
+HTTP 503, treated as final and not re-requested: twentytwo-im.com (with a one-day Retry-After), solarislaser.com, fruitscmr.com, innocorinc.com, largestcompanies.com, qrambo.com, hcg.fi (wrong guess; healthconnector.fi opened)
+Not opened on purpose: ardian.com (the feed audit says it refused earlier sweeps), crunchbase.com, api.mziq.com document addresses (Matrix Energia statements seen only in a search summary; not used).
+Hosts that did not resolve (guessed domains or outside the session network; nothing changed, nothing retried): energy21.cz, emix-jsr.co.jp, mobis-parts.eu. One stray request to a mistyped, unrelated host (afl-lichtenberg.de) did not resolve; nothing read.
+distil.market returned HTTP 525 (not re-requested).
+
+RESULT: 80 input lines -> MAIN 9 | WATCH 50 | DUPS 21.
+MAIN (route): Deutsche Fachpflege (A revenue, FY2020 figure, old) | Matrix Energia (A revenue, six-month figure in sponsored content; shareholders not found) | Axios (B transaction USD 525M + parent backing, 2022 figures; parent Cox Enterprises is IN MASTER; own site refused) | Healthee (B funding about USD 89.5M = stated total 109.5M less 20M stated debt) | Frutas Esther (C; part of Citri&Co) | The New Forests Company (C; Tanzania and Rwanda input lines are one group; revenue only 'tens of millions') | Mensajeros Urbanos (C, self-reported) | Cashflo (C, self-reported) | Carzonrent (C, self-reported).
+The four Route C records on self-reported indicators (New Forests, Mensajeros Urbanos, Cashflo, Carzonrent) are weak: a reviewer may prefer WATCH.
+WATCH: see file. Near a route but not shown: Hätälä (EUR 89M turnover in the Route B band, no supporting strength on a page), Rydoo (ARR EUR 20M+), Docquity (USD 57.5M stated total), TandemAI (USD 57M: two rounds added), Longmark (AUM USD 2.0B).
+NO PAGE (WATCH with the lead's figure marked unverified): Twentytwo Investment Management, Elastomix, LoanStream Mortgage (title only), Location Services LLC, Fruits Cmr, CasaOne, Innocor (investor list line only), Taomee, Qrambo, Filix.
+DUPS: listed: Emerson Electric, Hamashbir Lazarchan, Hatehof (now Carmor), fisco, Antares Minerals, elg (Electrolux Group) | already delivered: Elliott Management (as Elliott Investment Management, b01) | not a separate company: Sofitel (Accor), Electrabel (ENGIE), Mobis Parts Europe, Mondelez Belgium, Indorama Ventures Hygiene Denmark, Hprobe (Mycronic), New Forests (Rwanda) (same group as the Tanzania line) | possible master match: Enfinity (Enfinity Global) | not commercial: CREST Exeter Street Solar 2004-1 | could not be identified: Creek, Emersion, Autobase, BNI Video, Roncaglia.
+Decided by name without a page: Mondelez Belgium, Indorama Ventures Hygiene Denmark, CREST vehicle, Creek.
+Held sources: no input line had one of the held sources as its only source. Two leads came from investor site maps (BGF: Enhanced Genomics; Level Equity: Aventri) and one from the Ardian portfolio page (Roncaglia): they are not on the held list given to me; flagged here for the reviewer.
+F1 ties: check.py printed no F1 PARTNER. 'Matrix Energia' prints POSSIBLE Matrix (Alpine partner): judged a different company by name, not confirmed on a page.
+Searches: 6 of 6 used. Figures seen only in search summaries were not written as figures (Matrix full-year 2025 revenue, Deutsche Fachpflege 2018 staff, Axios staff).
+Signals/news page read for: Deutsche Fachpflege, Matrix Energia (home page only), Healthee (press coverage; its press page 404), TandemAI, Rydoo, Unigestion, Inhance, Sekal, Docquity, First Biotherapeutics. Not read for the other MAIN records (signals_checked "no").

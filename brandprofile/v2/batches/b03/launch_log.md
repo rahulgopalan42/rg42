@@ -1324,3 +1324,4 @@ launched: h654_queue | finished: h639 relaunched 21 Dec: complete 80/80 (MAIN 11
 launched: h655_queue | finished: h646 relaunched 21 Dec: complete 80/80 (MAIN 7 WATCH 48 DUPS 25). Meine Radiologie Holding low confidence, 2021 data; Innophos 2021 figure; Avetta, AVI-SPL press/Wikipedia estimates
 launched: h656_queue | finished: h643 relaunched 21 Dec: complete 80/80 (MAIN 6 WATCH 46 DUPS 28). TruAmerica AUM Dec 2021 (old); CR Fitness to DUPS as Crunch Fitness (on master)
 launched: h657_queue | finished: h648: complete 80/80 (MAIN 6 WATCH 48 DUPS 26)
+launched: h658_queue | finished: h642 relaunched 21 Dec: complete 80/80 (MAIN 4 WATCH 48 DUPS 28). Sky Mexico integrated into Televisa cable: check separate management
