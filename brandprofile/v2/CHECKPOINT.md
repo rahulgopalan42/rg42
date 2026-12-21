@@ -39,7 +39,8 @@ Alpayana (revenue only in a snippet), h667; YX Energi (owner of YX Norge today u
 listed Gentera), Oyu Tolgoi (Rio Tinto majority: marked), h670. Kramer (2021 figure), Terratest (2018, low confidence), EEF (put with
 the duplicates because check.py matched Grand Frais by website, though a separate company: review), Gigalane (listing
 unconfirmed), h668. Mercy (non-profit Catholic health system, USD 10.2bn revenue: check how earlier
-non-profit health systems were treated), h673. Access: h645 sent two trendstop.levif.be pages in one parallel call,
+non-profit health systems were treated), h673. HI-LEX ACT (formerly Mitsui Kinzoku ACT: if wholly owned by listed HI-LEX,
+same-brand rule), Element Logic (revenue only in a snippet), Banco G&T Continental (listing unconfirmed), h674. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
