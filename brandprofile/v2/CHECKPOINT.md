@@ -25,7 +25,9 @@ Keyes, Waterton, Gestair (figures only in search summaries, h651). Duplicate rev
 Cement on the master), ILVA (Lars Larsen Group), h653. Software Mind (nine-month revenue only, h657); Immunic (probably listed), Carbon
 Engineering (probably owned by a listed group), h654. TP Petrol Dağıtım (concordat to April 2027: distress);
 Grupo SLC (mostly SLC Agrícola, listed), h655. Henan Energy Chemical Group (FY2019 figure only), Everlight
-Radiology (owner and listing unconfirmed), h656. Access: h645 sent two trendstop.levif.be pages in one parallel call,
+Radiology (owner and listing unconfirmed), h656. Hua Seng Heng (THB 2.66 trillion 2024 revenue: check the unit and that it is
+the company's own turnover), Beam Benefits (now owned by listed Principal: parent marking), Euromedic = Affidea from the
+researcher's own knowledge, h659; K3 Advisory (FY May 2022 figures), h658. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
