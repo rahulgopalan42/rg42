@@ -45,7 +45,9 @@ owned, so not the wholly-owned case: review), ProUnity and KILROY (figures are g
 Thai exchange on 23 Dec 2026: candidate for the public check), h676. Unisport Group (only the owner's expectation of over EUR 200M for 2024:
 guidance, not a result; should not count), h677. RAJA (figure from Wikipedia only), KLAFS (undated EUR 115m; Kohler-owned:
 stricter reading is WATCH), Sucafina and Starsight Energy (Route C on self-reported indicators: fact check), h678 (it used 9 searches
-of 6; no snippet figure used). Access: h645 sent two trendstop.levif.be pages in one parallel call,
+of 6; no snippet figure used). FMG (an FMA "misleading statements" release of Feb 2026 not read: fma.govt.nz refused, so it stays
+off limits; read about it another way or tell the user), Velvet CARE (owner not on a page), Habit Health (weak Route C), h681.
+Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
