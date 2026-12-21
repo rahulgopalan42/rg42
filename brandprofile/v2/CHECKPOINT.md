@@ -41,7 +41,11 @@ the duplicates because check.py matched Grand Frais by website, though a separat
 unconfirmed), h668. Mercy (non-profit Catholic health system, USD 10.2bn revenue: check how earlier
 non-profit health systems were treated), h673. HI-LEX ACT (formerly Mitsui Kinzoku ACT: if wholly owned by listed HI-LEX,
 same-brand rule), Element Logic (revenue only in a snippet), Banco G&T Continental (listing unconfirmed), h674. Millennium bim (carries listed Millennium BCP's brand; about two thirds
-owned, so not the wholly-owned case: review), ProUnity and KILROY (figures are gross volumes, not revenue), h675. Access: h645 sent two trendstop.levif.be pages in one parallel call,
+owned, so not the wholly-owned case: review), ProUnity and KILROY (figures are gross volumes, not revenue), h675. Finnomena (put with the duplicates because it lists on the
+Thai exchange on 23 Dec 2026: candidate for the public check), h676. Unisport Group (only the owner's expectation of over EUR 200M for 2024:
+guidance, not a result; should not count), h677. RAJA (figure from Wikipedia only), KLAFS (undated EUR 115m; Kohler-owned:
+stricter reading is WATCH), Sucafina and Starsight Energy (Route C on self-reported indicators: fact check), h678 (it used 9 searches
+of 6; no snippet figure used). Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
