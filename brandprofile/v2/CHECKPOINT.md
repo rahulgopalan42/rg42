@@ -29,7 +29,9 @@ Radiology (owner and listing unconfirmed), h656. Hua Seng Heng (THB 2.66 trillio
 the company's own turnover), Beam Benefits (now owned by listed Principal: parent marking), Euromedic = Affidea from the
 researcher's own knowledge, h659; K3 Advisory (FY May 2022 figures), h658. Dresselhaus (January 2020 figure; the article lists
 Russian operations: fact check the Russian link), betaNXT (2021-22 figures), h660. Ardian leads set aside by h660-h667:
-`tools/requeue_ardian.py` collects them in requeue_ardian.jsonl (append to an unlaunched in_ file when all eight are done). Access: h645 sent two trendstop.levif.be pages in one parallel call,
+`tools/requeue_ardian.py` collects them in requeue_ardian.jsonl (append to an unlaunched in_ file when all eight are done).
+ORES (h659) and ORES Assets (h661) one company; Radionor (h661) rests on the lead's list figure; DSM Sinochem / Centrient and
+Fishawack / Avalere renames not confirmed on a page (h661 DUPS). Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
