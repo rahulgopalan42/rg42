@@ -1,0 +1,43 @@
+NOTES h694_queue (21 Dec 2026). Input 80 names: MAIN 7, WATCH 53, DUPS 20. Every input name has one line.
+
+RESEARCHED
+MAIN (7): Seqens (Route A, revenue EUR 1bn on its own page; just out of a financial restructuring, completed Dec 2026),
+  European Cargo Services = ECS Group (C), GBNA Santé (C), LS Retail (C, owner not confirmed), Shipt (C, wholly owned by Target, own brand),
+  NextPharma (C on 10 sites in 5 countries only: weak), Lokaltog A/S (C; probably publicly owned: if so not a commercial prospect).
+WATCH (53): no route shown on a page. With some evidence: Acheel (800,000 insured; premium figures only in search summaries),
+  Bizneo HR, Idwal, NewRocket, Dinari (USD 22.7M-30.2M raised), Workwize (USD 13M), Bizom (USD 15.5M), Gault & Frémont (CA >EUR 65M),
+  Fraktkedjan Väst, Hab Construction, Bhilwara Energy, Europin (now Jecture), Electric Equipment & Engineering (HKW, July 2025),
+  Septentrio (owned by Hexagon, an F1 partner: marked in category_conflict), Casino Cash Trac, Addguests, IEG Group and the small start-ups.
+
+LEFT OUT (DUPS 20)
+ already delivered: Megasa Siderurgica. Listed: Shanghai Pharmaceutical; Icure Pharmaceutical (site has a stock information section; exchange not read).
+ merged away / closed: Cashstar (Blackhawk), Dimension Therapeutics (Ultragenyx), Nexidia (NICE), Castle Pines Capital (Wells Fargo), Wisest (merged into Big Medya 29/12/2025).
+ not a separate company: SG Zertifikate, Biz2X (Biz2Credit platform), Shinhan Bank America. Russian: Sibur.
+ not a commercial prospect: three Finnish 'Kiinteistö Oy' property companies; Viridian (Alexandra Fraser Consulting, FMO EUR 0.15M). Single-project vehicle: Bhote Koshi Power.
+ duplicate input: NectinTx (= Nectin Therapeutics). Could not be identified: Blacksor (template site), Elements Finco (finance vehicle).
+
+NO PAGE (WATCH, lead figure unverified): BIT Research Alliance, SenseGlove, Medimotors Premium, Mogauto, Loviisan Lämpö, Electronic Merchant Systems,
+  Workamo AB, Shanghai Rural Commercial Bank (CHECK LISTING before any use), blinkbox, Bliss Applications, SF Pay (site title only), Botanical Labs (investor list line only).
+
+REFUSED HOSTS (final; not requested again): bit-biomed.com 403; senseglove.com bot check; kurvpay.com 403 (emscorporate.com redirects there);
+  workamo.com 403; septentrio.com 403; blissapplications.com bot check; vertice.co.za bot check; frenchweb.fr 403; argusdelassurance.com 403;
+  lesechos.fr (fetch tool refused). Not requested at all: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, crunchbase.com, linkedin.com.
+OTHER FAILURES (not refusals; left after a second try): capman.com 503 x2; srcb.com 503 x2; largestcompanies.com 503 x2 (Swedish and Norwegian lists);
+  medimotors.es 503 x2; mogauto.es 503; SEC filing bbdc-20260930.htm too large for the reader; blinkbox.com does not resolve; several guessed
+  addresses 404 (axcel.com/companies/ls-retail, lafrenchtech page came back empty).
+  No curl was used; WebFetch only. No held-source leads in this input (the Ardian/cnpp pages are ordinary pages; FTV sitemap leads are kept per the audit).
+
+WEB SEARCHES: 6 of 6 used (ECS/Naxicap; Europin; Seqens restructuring; Shipt/Target; Acheel; Electric Equipment & Engineering).
+ Figures seen only in search summaries are NOT counted: Acheel premiums (EUR 79M-130M for 2022, about EUR 200M-250M later) and its EUR 29M round
+ (recorded as kind estimated, 'search snippet of ...'); Seqens lenders taking majority and EUR 225M new financing; EEE merger with Endpoint (Jan 2026);
+ Shipt revenue USD 1.0bn 2018 (Wikipedia, citation needed).
+
+POINTS FOR THE BUILD / REVIEW
+ - check.py: all 80 NEW except Megasa (ALREADY DELIVERED as Megasa); Boon and DOSS POSSIBLE matches are other companies (Boon Rawd Brewery, Dossen Group);
+   'EMS' matches a master entry (Clay Leads) that was not treated as Electronic Merchant Systems: worth a look.
+ - Crunchbase 'USD 10bn+' revenue rows for ServiceTarget, POP Fashion (Shanghai Yishang Yunlian) and SF Pay are plainly wrong and were not recorded as figures.
+ - Boon: getboon.ai is a construction AI product, the Redpoint lead described fleet software: may be two companies.
+ - Europin now trades as Jecture GmbH (merger with Acti-Med); Jecture is NEW in check.py.
+ - Lokaltog, LS Retail, NextPharma: owner not confirmed on a page. Seqens: new majority owners not read on a page.
+ - Bhutan National Bank and Shanghai Rural Commercial Bank: listing status not confirmed either way.
+ - Text in pages addressing AI models: none met.
