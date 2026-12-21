@@ -1319,3 +1319,4 @@ launched: h650_queue | finished: h636 relaunched 21 Dec: all 80 already had line
 launched: h651_queue | finished: h634 relaunched 21 Dec: complete 80/80 (MAIN 11 WATCH 49 DUPS 20; only Artegic was missing, to WATCH). Notes flag MAIN rows NBCUniversal, ITW GSE, SAIC General Motors as listed-group units: same-brand check before build
 - 21 Dec 04:22 UTC: qh.py 661 15 --tier1 wrote h661-h675 (80 each; queue left 21,906); held-host scan of the new in_ files: 0 lines. Pending reordered h652-h675.
 launched: h652_queue | finished: h637 relaunched 21 Dec: complete 80/80 (MAIN 7 kept; WATCH 31+23; DUPS 19). Notes: Ashley Stewart Chapter 11; Ecovis DCA possible duplicate
+launched: h653_queue | finished: h638 relaunched 21 Dec: complete 80/80 (MAIN 12 WATCH 48 DUPS 20; today MAIN 1 Uno Pizzeria weak Route C)

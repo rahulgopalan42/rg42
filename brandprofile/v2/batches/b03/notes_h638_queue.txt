@@ -1,0 +1,54 @@
+NOTES h638_queue (queue mode). Second researcher, 21 Dec 2026: the first was cut off on 14 Dec after 37 of 80 input names and left no notes file.
+These notes cover the 43 names done on 21 Dec; the first 37 lines were kept as written (their refusals are only in the records:
+daawat.com 403; amenbank.com.tn and ltgroup.in 503).
+
+TOTALS (whole file): MAIN 12, WATCH 48, DUPS 20 = 80 input names, one line each, all lines parse, no name twice.
+Done on 21 Dec: MAIN 1, WATCH 36, DUPS 6.
+
+RESEARCHED 21 Dec
+MAIN (1): Uno Pizzeria & Grill (Route C: 100 restaurants in 20 states, sites in Honduras, Qatar, India, Saudi Arabia on its own page;
+  Technomic rank 253. Weak: no revenue, owner not on a page, the count on its page may be old; news page 404, signals_checked no).
+WATCH with a page read (24): Smartmi, CallSign, Lumni, MK Holding UPM, ReadyCode, Ekstend, DCW Editions, Searchlight Pictures,
+  Tupelo Honey Southern Kitchen & Bar, Coronado Aesthetics, Rayqube Furture, Daito Iron Plate Co., Hanhai Investment, Feiraco Lacteos,
+  Ava Protocol, Blind, Heidelberg Epignostix, SMTP Healthcare (investor page only), Fabrictime, Calyx Global, Deep Principle, Partment,
+  Lupeon, High River Resources.
+WATCH, 'no page' (12): MOVILGAS, Declout, ParcaDeposu, H. Kemper, Daido Castings, Jones Group Sweden AB, Sprint,
+  Goldfarb Levy Eran Meiri & Co., De Waal Staal, RDC Partner, H. Liljeroos Oy, DataZone. The lead's figure is kept and marked unverified.
+DUPS (6): Fablic (merged into Rakuten Rakuma), Daido Industrial Bearings Japan (100% Daido Metal, same brand), Hanwha Energy USA
+  (US arm of Hanwha Energy, already delivered), Seedlip (Diageo brand), Mobisol Gmbh (insolvent 2019, bought by Engie; search
+  summaries only), Daqing Oilfield (unit of CNPC / PetroChina; NOT confirmed on a company page).
+
+POINTS FOR THE BUILD / FOR A CHECK
+- Closest to a route without reaching it: Daito (JPY 15.3bn = USD 102.5M, FY to Feb 2025, page-stated; Route B band but no supporting
+  strength, 22 staff); Tupelo Honey (a USD 100M 2024 projection seen only in a search summary); CallSign (a USD 172.5M total is a
+  CB Insights row seen in a search summary; only the USD 35M Series A of 2017 is in press, also search summary only);
+  MOVILGAS (COP 306.2bn, lead figure) and Jones Group Sweden (SEK 1,044M, lead figure): both Route B band, nothing read on a page.
+- Figures seen only in a search summary are marked kind 'estimated', source 'search snippet of <url>' (CallSign, Tupelo Honey, Uno).
+- Feiraco belongs to the co-operative CLUN (check.py: NEW): CLUN itself is the possible prospect and was not researched.
+- MK Holding UPM: 8,000 students on the Helios page; one scale statement, so WATCH, not Route C.
+- Judgement calls a reviewer may overturn: Searchlight Pictures kept on WATCH (a Disney label with its own brand) while Seedlip went
+  to DUPS (site is '© Diageo'); Daqing Oilfield to DUPS without a company page; Declout kept on WATCH although its domain is for sale.
+- Crunchbase rows: discovery_source 'Crunchbase cross-check' for Daido Castings, Daito, DataZone; crunchbase.com was not fetched.
+  The 'USD 10bn+' range on Sprint belongs to another website (computerstrategies.co.uk).
+- No lead in this half came from a held source (icra, crisil, Hurun, iso500, tech.eu, Inc. 5000 and the like).
+
+REFUSED HOSTS (final; not requested again by any tool)
+- unquote.com: HTTP 429 (leads DCW Editions, De Waal Staal: articles not read)
+- goldfarb.com: HTTP 403
+SERVER ERRORS, requested once and left (503, not a refusal, but not retried or read another way):
+  d-cast.jp, sprint-tank.de, dqyt.cnpc.com.cn, tpmedical.com, kemper.de, rdcpartner.com, largestcompanies.com (company page)
+DID NOT RESOLVE (reported only; no setting was changed or asked for): parcadeposu.com, dewaalstaal.nl, jonesgroup.se,
+  kehrasaari.fi, movilgas.com.co, engie-energyaccess.com
+404: callsign.com/about-us, tupelohoneycafe.com/about/, unos.com/news/, daido.co.jp group page, a rajahtannasia.com deal page.
+Parked: declout.com (for sale). Redirect not followed: pv-magazine.com Mobisol article (redirect to http).
+datazone.io returned a page with one word.
+Wikipedia: one page read (Daqing Oil Field); no rate limit met.
+
+WEBSEARCH: 6 of 6 used (Callsign funding; Uno owner and sales; Tupelo Honey; Movilgas; Mobisol; DeClout).
+check.py: run on all 43 names with and without website, without legal suffix, and on aliases and parents (python3; the venv is gone).
+Hits: Hanwha Energy ALREADY DELIVERED; CNPC ALREADY DELIVERED; Rakuten F1 PARTNER; Daido Metal, Daido Steel, PetroChina LISTED?.
+POSSIBLE answers judged different companies: Kemper / KemperSports, Jones Group / Jones Day and Jones Capital, CLUN / Clune
+Construction, Daito / Daito Giken, Université Privée de Marrakech / 'Univers'.
+
+NOT DONE: news pages for most WATCH names (small companies, one or two fetches each); owners of Uno, Tupelo Honey, Daito, Ekstend
+(Siparex stake); nothing at all for the twelve 'no page' names. No git was run.

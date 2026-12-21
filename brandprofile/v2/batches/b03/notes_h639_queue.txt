@@ -1,0 +1,41 @@
+NOTES h639_queue (queue mode). Two runs: the first was cut off on 14 Dec 2026 after 35 of 80 input names; this run (21 Dec 2026) did the other 45 and kept the earlier lines unchanged.
+
+TOTALS (80 input names, each has one line): MAIN 11, WATCH 54, DUPS 15.
+  First run (14 Dec): MAIN 8, WATCH 18, DUPS 9. This run (21 Dec): MAIN 3, WATCH 36, DUPS 6.
+  Records carry "input_name" where the company's name differs from the input spelling.
+
+THIS RUN, MAIN (3):
+  ResearchGate - Route A funding: TechCrunch (28 Feb 2017) states a total of "over $100 million" (a stated total, not added; last round Series D USD 52.6M, closed Nov 2015). Press-stated and old: kind "estimated", confidence medium. Site refused, news not read.
+  PayCore (input "Paycore") - Route C on two indicators from one 2020 PYMNTS article (60% of Turkish card transactions and 1M+ POS terminals on its software; footprint of 12+ countries). Weak: one old source. Site refused.
+  PayOne - Route C on indicators only (offices in Amman, Riyadh, Dubai; bank and hotel logos; Forbes Middle East Fintech 50 2025 no. 34). Scale unproven; HQ country (Jordan) is my reading of the first office listed, not stated.
+
+THIS RUN, WATCH (36), no route shown:
+  with a page read: Horizon Care Services, Quanzhou Zukang Shoes (泉州足康鞋业, ranking only), Availink, Edgescan, Gornitzky & Co., SoopahGenius, CAN Capital, Serapian (Richemont maison; own brand, no figure), Urban Plates, Tailor Asset Management, Grain, Splinterlands, Famitra, Canary Mail, Dekoruma, Magnamed, Resort & Co., American Plast, Wahlburgers, Redhill Games, Talence Patrival (AUM about EUR 2bn, below threshold), Hakaniemen Metalli (High Metal Group), Dentalum, IFAD Autos, IGP, Linnea Invest, Transportes Vigia (lead figure only).
+  'no page' (nothing about the company could be opened; lead kept, marked unverified): Star Africa Commodities & Minerals, Heliair Sweden, DeepBrain Chain (site returned only a title), House of Design (name on the THL list only), White Oak Station, Del Waste Management Company, Delhi Startup Network, Avaki (name on the Polaris list only), MoPo.
+
+THIS RUN, DUPS (6): Demerara Distillers (listed, Guyana Stock Exchange, per its own site); Seven Seas (P&G brand, not a separate company); Starvin' Marvin's (defunct); Cost, faeger 2, Elevation (could not be identified).
+
+POINTS FOR THE BUILD / REVIEWER:
+  - IFAD Autos PLC is PROBABLY LISTED (the Clay row says public limited company with a market capitalisation); no page read states the exchange, so it is on WATCH with the warning in exception_note, not in DUPS. It should not be ranked before the listing is checked.
+  - American Plast: every fact is from a 1999 IFC disclosure, which says the minority shares then traded in Buenos Aires. Current status unknown.
+  - Linnea Invest Oy: the credit-register page gives EUR 42.9M for 2025, about half the lead's EUR 90.0M (year not stated); one employee.
+  - Hakaniemen Metalli: the EUR 6.8M group turnover was seen only in a search-result summary (marked kind estimated, source 'search snippet of ...').
+  - The three Crunchbase "USD 10bn+" revenue rows (Del Waste, Delhi Startup Network, Dentalum) and Demerara's are plainly not the companies' own figures; not entered as fin.
+  - No F1 tie found for any name (check.py). Serapian: parent Richemont owns IWC (current F1 team partner), noted in category_conflict.
+  - No lead in this run came only from a held source. Quanzhou Zukang's source is the ordinary cnpp.cn article.
+
+REFUSED HOSTS (final for the site; not requested again):
+  researchgate.net - HTTP 403
+  paycore.com - bot verification page ("Please wait while your request is being verified")
+  transportesvigia.com - bot verification page
+ERRORS, not refusals (left alone after the error; capman.com tried twice):
+  capman.com/portfolio - HTTP 503 (twice); largestcompanies.com - HTTP 503; delwastemgt.com - HTTP 500; dsebd.org company page - HTTP 410;
+  gornitzky.com/about-us, dekoruma.com/about-us, cancapital.com/about - HTTP 404 (home pages opened instead, except Dekoruma);
+  dentalum.com, magnamed.com.br, splinterlands.com, deepbrainchain.org, grainfinance.com - returned a title only (script-rendered).
+DID NOT RESOLVE (guessed or lead domains; reported, not a request to change settings): thehouseofdesign.com, delhistartupnetwork.com, www.talencepatrival.com, www.hakaniemenmetalli.fi.
+PARKED OR REDIRECTED TO UNRELATED SITES: whiteoakstation.com, heliair.se, mopo.io.
+Wikipedia: one list page read (automotive fuel retailers); no rate limit met.
+
+WEBSEARCH: 6 of 6 used (ResearchGate, PayCore, Dentalum, Talence Patrival, Linnea Invest, Hakaniemen Metalli). Figures seen only in search summaries were not used unless the page was then opened (exception marked above).
+
+NOT DONE: news pages for most WATCH companies (signals_checked "no" unless the home page itself carried dated news); the nine 'no page' names; owners of PayOne, Edgescan, IGP, Wahlburgers, Urban Plates; the first run's 35 lines were not re-checked.
