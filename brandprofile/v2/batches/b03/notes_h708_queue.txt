@@ -1,0 +1,39 @@
+NOTES h708_queue (21 Dec 2026). Input 80 names: MAIN 6, WATCH 54, DUPS 20. Every input name has one line (field input_name = the input's name).
+WebSearch used: 6 of 6 (Jimmy funding; stow Group; Ergotron; eShipping; Proclinic; ERC). check.py run on every name, with website, without legal suffix, and on trading/English names (scratch_h708/check1.txt).
+
+RESEARCHED - MAIN (6)
+Tokan Kogyo (A revenue, JPY 67.0bn FY to Mar 2026, own outline page; subsidiary of Toyo Seikan Group Holdings)
+Toyotomi Kiko (A revenue, JPY 54.0bn fiscal 2022, own page: figure older than three years; owner not stated, "member of the Toyota group"; lead's country "United States" is wrong: Anjo, Japan)
+M&G Group (input "MG Group"; A revenue, EUR 149m on the Egeria page, year not stated; 857 FTE)
+stow Group (input "Stow International"; A revenue, EUR 547.7M 2025 for Stow International SA on the directory companyweb.be: marked estimated / unverified; Blackstone as owner seen only in a search summary)
+Crossmedia (C: 500+ staff, offices in four countries, USD 1bn+ billings, all company claims)
+Butlr (B funding: "$80M+" total stated on its About page; support = strategic backers; rounds and last-round date not found)
+
+RESEARCHED - WATCH with a page (38)
+Meyn (subsidiary of CTB Inc., which is already delivered; no figure), Jimmy (equity "over EUR 60M" = about USD 66M, below the floor; the EUR 80M of March 2026 is half state support), Kiln, Ottopia (USD 34M), Iceberg Quantum, Flextock, Educatly, Energetic Capital, KareHero, enVerid, CrowdFarming, Cross Border Talents, Laakkonen (now a property company), Laattapiste-Pukkila, Aalborg Energie Technik (lead figure USD 85M, Route B band, no support stated), Circle Graphics, L'Echelle Europeenne, Groupe Deschaumes, Laboratoire Destaing, Business Intelligence Advisors, Orvida Pharma, Ciraden, CrazyHR, Creeno, Crownsoft, iStore iSend, First Circle (Carabao Capital), Eksab, eShipping (Greenbriar bought it, Jan 2026), P&B Intermodal, La Vendita Natural, Toray Construction (Toray-brand subsidiary; sponsors the parent's Toray Arrows volleyball teams), Bustle Digital Group, Stork, Overland Solutions, Middle Peak Medical, EnVerv, Isuzu Glass, Proclinic (only page figure is 2014).
+
+NO PAGE (16; WATCH with the lead's figure marked unverified)
+Ergotron (search summaries only: Sterling Group, about USD 650M in 2022, revenue about USD 293M in 2021 - a page would qualify it), Toyota Transportation, Seedz, Kahun, Enrich Salons, Vimpu Intressenter Ab, Pulsa Media Consulting, Food Innovations Baking Group, Engrave Awards, Ideally, SEG Ingenieria, Seinco, Istopica, KB Associates, Hyper Anna. (Proclinic's own site also refused; it has one old press page.)
+
+LEFT OUT - DUPS (20)
+listed: Capital Bank of Jordan, Cargills Bank, Prosegur, Enjoei
+already delivered: Circet Groupe
+not a separate company: Tokio Marine Asia, CRIF India (CRIF delivered in b02), Stora Enso Langerbrugge, Stora Enso Packaging AB, TOTAL Germany, TotalEnergies en Belgique, Toyota Motor North America, Toyota Mobility (Tokyo dealer company; shareholder not stated on its page - caller may overrule; it has about 7,800 staff and 197 outlets), Crow Creek, Ox Engineered Products (now Amrize Building Envelope)
+merged: Klaxoon (Wrike, 2025)
+could not be identified: ERC, Forecast, Oshi, Criptomoneda YTC
+No lead in this file had a held source as its only source (the sitemap lead for KB Associates is ecipartners.com, not on the held list).
+
+REFUSED HOSTS (not requested again by any tool)
+toyotayusou.co.jp (403), altor.com (bot check), ergotron.com (403), seedz.ag (403), storaenso.com (403), toyota.com (403), proclinic.es (405), eshipping.biz (403), blackstone.com (403), pitango.com (bot check), sterling-group.com (bot check), engraveawards.com (402), empresite.eleconomista.es (429: eleconomista.es left alone after that).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com. crunchbase.com and linkedin.com never fetched.
+Server errors, not refusals (left after one or two tries): stork.com 503, cargillsbank.com 503, enrichsalon.com 503, kahun.com 503, seg.com.uy 503, seinco.com.uy 503, hyperanna.com 503, largestcompanies.com 503, mg-group.com 500, tcbmag.com timeout.
+Hosts that did not resolve (guessed addresses, probably wrong; this is a report, not a request to change settings): www.deschaumes.fr, www.kbassociates.ie, www.ideally.co.nz.
+Empty pages: tokiomarineasia.com, tokiomarine.com/sg.
+
+THINGS TO KNOW
+- Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>" (Ergotron both figures; Proclinic 2025 band).
+- stow Group's About page counters read "81 production plants" and "600 countries": not used.
+- Tokan: a group company (Nippon Tokan Package) had a Japan Fair Trade Commission recommendation in March 2026 (in compliance).
+- Kiln's site carries a banner about an infrastructure issue and validator exit (in distress).
+- Same-brand subsidiaries of listed parents written as records, for the caller's rule: Toray Construction (WATCH), Tokan Kogyo (own name, MAIN).
+- signals_checked "yes" only where a news page or dated news list was read.
