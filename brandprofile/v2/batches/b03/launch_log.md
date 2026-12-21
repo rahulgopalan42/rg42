@@ -1432,3 +1432,5 @@ launched: h745_queue | finished: h730 (MAIN 8: Groupe Crystal (2022 figures), AG
 - 21 Dec 05:35 UTC: vanparys.be refused h727 and h730: added to the do-not-request list from h745.
 launched: h746_queue | finished: h728 (MAIN 7: HTDS (EUR 150M undated; databases say 115-133M), Radancy, r-pac (low), Journey Beyond (Wikipedia only), HTL Biotechnology, Chalk, Glitch Productions; WATCH 48, DUPS 25)
 launched: h747_queue | finished: h732 (MAIN 7, all Route C: Trafilea (own site only), Reliant Rehabilitation, ILPEA, Ohpen, GVA (distress unchecked), HAHN Automation, Crothall Healthcare (Compass Group, inferred); WATCH 63 (15 no page), DUPS 10)
+- 21 Dec 05:36 UTC: portugalventures.pt refused h731 and h732: added to the do-not-request list from h747.
+launched: h748_queue | finished: h735 (MAIN 6: VodafoneZiggo, Gainwell Technologies (2020 sale only), RJW Logistics, ROI CX Solutions, Oral Care, Inherent ex-Adista (undated); WATCH 55 (19 no page), DUPS 19)
