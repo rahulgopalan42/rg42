@@ -8,7 +8,8 @@ once. h566, h634, h635, h636 finished first (all lines were already there except
 place. `tools/qh.py 661 15 --tier1` queued the next files (scan the new in_ files for held hosts before launching them).
 Autosave loop: a background Bash loop commits research files every two minutes. Check-in trig_0111PKeBikngBekof6jD36GM at 05:20
 UTC (send_later; re-arm it each time). Before the next build, add to the checks below: NBCUniversal, ITW GSE, SAIC General Motors
-(MAIN rows in h634 that are units of listed groups: same-brand rule or parent marking). Still no build or send until the user
+(MAIN rows in h634 that are units of listed groups: same-brand rule or parent marking); Ashley Stewart (Chapter 11, h637);
+Ecovis DCA (possible duplicate, h637). Still no build or send until the user
 answers carry-over and venv.
 
 ## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (read this next)
