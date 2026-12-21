@@ -1,0 +1,54 @@
+NOTES h705_queue (21 Dec 2026). Input 80 names: MAIN 7, WATCH 54, DUPS 19. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (7)
+ADIT (Route A, revenue: "over EUR 480 million in 2024" on its own page, worded as expected; 2,000 staff, 130 countries)
+Standaard Boekhandel (Route A, revenue EUR 182.6M FY2025 and profit EUR 6.8M via Companyweb; own site refused)
+Aqualande (Route A, revenue EUR 150M, press figure of about 2022; 1,100 employees; co-operative owner)
+GK Gruppen (Route C; input was GK Sverige AB; SALE PENDING: Karlsen family agreed on 14 Dec 2026 to sell GK to Assemblin Caverion,
+  which is already delivered in b03: when the deal closes GK stops being a separate prospect)
+MOBILITAS Group (AGS) (Route C: 103 countries, 380 locations; input "GROUPE AGS"; NOT the AGS / PlayAGS delivered in batch 2)
+BUTEC (Route C: 21 countries, ENGIE Africa units with 1,500+ staff; low confidence, no revenue on a page)
+Commit (Comm-IT) (Route C: 700 engineers, five countries, 1,000+ client organisations; low confidence; includes COMMIT Offshore)
+
+RESEARCHED - WATCH with a page (38): Kuusamo Hirsitalot, Kytola Instruments, Zibo Shangsha, Bug Labs, Elementl Power, Jola, HomeExchange,
+Intelon Optics, ElectricPe, HonestDocs, ARC Ride, OnCore Manufacturing, Butterfly Marketing, Findel, The Baltimore Sun,
+Collier & Associates, GoCollective, Builder.io, Ching Kuang Chemical, Joloda Hydraroll, Mentaal Beter, Interscope, Elivaas, Hoops,
+salaUno, Autochek, CMS Computers, First Advisory, Buildforce, ChiroHD, Eli, Mercator Marine Group, Hublo, Inventerapharm,
+Elixiir Foods, HotDoc, Sallve, Meneba.
+Closest to qualifying: GoCollective (EUR 130M revenue per Mutares, Route B band, no supporting strength stated);
+Mentaal Beter (1,000+ staff and 100+ sites on a former investor's page, but its own site gave HTTP 500 so status today is unconfirmed);
+Zibo Shangsha (rank 10 of Shandong's private services top 100, no revenue on a page); HomeExchange (EUR 33M revenue 2024 seen only in
+a search summary, marked estimated / search snippet; Verlinvest round of Sept 2026 confirmed, amount undisclosed).
+
+NO PAGE (16, in WATCH with the lead's figure marked unverified): Kyykky, CODETRU, Codiant, Cognitia Tech Solutions, Cheqroom, OpenEyes,
+SaferTaxi, Coldwell Banker Tomlinson, Elementus, Hoppen, Opsys, Commtech Asia, Pinsagro, Jumba, Optibase, Finantix.
+
+LEFT OUT - DUPS (19)
+listed: TCLTech, Tenet (Tenet Healthcare)
+not a separate company: TD Securities, SPIE Belgium, Phd Media Spain, Tech Data Canada, Telekom Erleben, Tencent America, Tencent Games,
+  SQM Europe, Pierre Fabre Iberica (parent delivered b01), IFS Norge (parent is an F1 partner), onSolve (now Crisis24 / GardaWorld),
+  Common MS (site redirects to Globant), COMMIT Offshore (unit of Commit)
+already delivered: Entact
+could not be identified: Team Automation, Engineered Products, Enkindle
+No lead came only from a held source. Three leads cite unquote.com (refused site, not opened): Finantix, Findel Education, First Advisory
+were researched from other pages.
+
+REFUSED HOSTS (not requested again): codiant.com (bot check), standaardboekhandel.be (403), groupeaqualande.com (bot check),
+homeexchange.com (403), commtechasia.com (403), cbboise.com (403), cheqroom.com (403), hoppen.care (bot check), pitango.com (bot check),
+83north.com (bot check), lechotouristique.com (403), etenet.com (403). Not requested at all: unquote.com, businesswire.com,
+companydata.dk, trendstop.levif.be, finsmes.com, crunchbase.com, manutan.com (named as refused in the project notes).
+Server errors or no address (not refusals; tried at most twice, then left): codetru.com (500), mentaalbeter.nl (500 twice),
+meneba.com, finantix.com, pinsagro.com (503 twice), intelonoptics.com and a guessed Optibase address (503), cognitiats.com, kyykky.fi,
+elementus.io, inventerapharm.com (did not resolve). The SEC filing behind "Engineered Products" was too large for the page reader;
+the second filing (Enkindle) was not tried. Several guessed sub-pages returned 404 (ADIT news, Mobilitas newsroom, Commit blog,
+GK news index was read).
+
+NOT DONE / TO CHECK
+- Signals: a news page was read only for GK, Standaard Boekhandel (M&A article), GoCollective, HomeExchange, Hublo, Kuusamo;
+  signals_checked is "no" on ADIT, Mobilitas, Aqualande, BUTEC and Commit.
+- Owners not confirmed on a page: ADIT (beyond UI Investissement), Standaard Boekhandel, Mobilitas, Commit, Aqualande after 2023.
+- Aqualande's revenue figure is about four years old; ADIT's is a company-stated expectation for 2024.
+- BUTEC: database revenue estimates (USD 300M+) appeared only in search results and were not used. No sanctions list read.
+- TCLTech and the Tencent / Telekom / Tech Data / SPIE / PHD / SQM units were classed from their names and check.py, without a page.
+- check.py: all 80 names run with and without website and suffix; answers other than NEW are in the DUPS reasons
+  (AGS = PlayAGS, a different company; Hublo vs Hublot, different company; ADIT vs Aditya Birla, different company).

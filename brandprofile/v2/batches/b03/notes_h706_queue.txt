@@ -1,0 +1,43 @@
+NOTES h706_queue (21 Dec 2026). 80 input names, every one has a line: MAIN 5, WATCH 58, DUPS 17. WebSearch used: 6 of 6.
+
+MAIN (5)
+- Stanley/Stella (Belgium): turnover EUR 181.7M FY2025, profit EUR 16.8M (companyweb.be, filed accounts summary). Route A revenue. Owner not read on a page.
+- L-Fashion Group / Luhta Sportswear Company (Finland): net sales EUR 155.8M FY2025, operating profit EUR 4.8M (asiakastieto.fi). Route A revenue. Sales falling since 2022. Family ownership not read on a page.
+- Käyttöauto Oy (Finland): about EUR 360M turnover, 600+ staff, family company (own page; year not stated). Route A revenue. Sponsors biathlete Otto Invenius.
+- Candela Technology AB (Sweden): EUR 155M raised since founding (Electrek, 17 Dec 2026, stated total) / EUR 129M to March 2026 (company release, stated total). Route A funding. Neither page says all of it is equity (IFC's EUR 8M is).
+- The National Gas Company of Trinidad and Tobago: state-owned; Route C on indicators from its own page (asset base over USD 6bn, 1,000 km network, group of 30+ companies, S&P BBB-). No revenue figure read; the Crunchbase bracket counts for nothing.
+
+WATCH (58): no route shown on a page. Of note:
+- FirstPort (UK): one page-read indicator (6,000+ developments, over one million residents). Owner (Emeria, per search summaries) and 3,800 staff not read on a page: one more page would make Route C.
+- Pankas A/S (Denmark): lead DKK 587.8M not re-read; Route B band if confirmed with the 2025 result.
+- ilek (France): activities taken over by GazelEnergie at end 2025; revenue EUR 180M (2024) seen only in a search summary.
+- iPrice Group, OpenRoad Collision, Azura Power, Metallwarenfabrik Gemmingen: one indicator each.
+- Three Spanish ranking names (Pinsos Sant Antoni, Pln Distribucion, Pontevicus): elEconomista pages show rank only, no revenue.
+- Crunchbase "USD 10bn+" rows for FaverGray, The Simons Group (lead misspelt "Simmons"), NRI Nation: database rows, plainly wrong for these small firms.
+- Cashi: Sudan-based, compliance note written.
+- Sanii: the Valor page labels it "IPO" (looks like an error); listing not confirmed.
+- CAPEX S.A.: the IFC page behind the lead is a 1996 San Jorge / Bolland project; whether Capex S.A. is listed was NOT confirmed (its site refused). Check before any use.
+
+no page (WATCH, lead figure unverified): Kingsrød AS, Optimal+, Optonol, Inzen Studio Pte Ltd, Entomo Brands, Contrader, Fixage, The NRI Nation, Inotrem, GROUPE BAUDAIRE, CAPEX S.A., Fleischwaren Bautzen.
+
+DUPS (17)
+- already delivered / alias of delivered: Northwestern Mutual (b01), Start People (RGF Staffing, b03).
+- not a separate company: Bank of South Australia (division of Westpac), Live Nation Sweden AB, ConvergeHEALTH by Deloitte (Deloitte is an F1 partner).
+- merged away: Choice (Liberty Global), Jumpstart (ABGI / Visiativ, 2019), MessengerPeople (Sinch), Convergex (Cowen, per the lead itself).
+- listed: Stellantis (not re-read on a page: stellantis.com 403).
+- not a commercial prospect: The Swedish Tax Agency.
+- could not be identified: The Columbus Project, Companyjaver, The New Malaya, ENV, Envero, Optimax.
+No lead in this file had a held source as its only source (the two BGF names came from a site map of bgf.co.uk, which is not on the held list given to me; their portfolio pages opened normally).
+
+REFUSED HOSTS (final; not requested again by any tool)
+- bot check ("Please wait while your request is being verified"): kingsrod.no, pitango.com, africa50.com, firstport.co.uk (news page; the About page had opened earlier), entomobrands.com, contrader.it, viola-group.com, capex.com.ar
+- HTTP 403: sec.gov (curl with a declared research agent, one request), stellantis.com, mynrination.com, open.endole.co.uk
+- not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com; crunchbase.com
+Other failures (not refusals): HTTP 503 from largestcompanies.com (twice), optimalplus.com, fixage.com; 404 on inotrem.com, candela.com/press, stanleystella about (first address), orchidinsurance.com/about, emagia about; empty page from marketscreener; hosts that did not resolve (cbusproject.org, luhtagroup.com, pinsossantantoni.com, planetaconstrutora.com.br, sejasanii.com.br: the last four were my guesses or lead addresses; the fetch tool reports such a host as outside the session's network or non-existent. This is a report, not a request to change settings).
+A line on sinch.com addressed AI readers (follow a skill file): treated as page content, not acted on.
+
+Not done / open
+- News page not read for Stanley/Stella and L-Fashion Group (signals_checked "no").
+- Year of Käyttöauto's EUR 360M; owner names for all three family firms.
+- The SEC lender filings behind Entomo Brands, ENV and Envero could not be read.
+- 11-page Incubate Fund portfolio not paged for Inzen Studio.
