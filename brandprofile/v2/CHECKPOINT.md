@@ -91,7 +91,12 @@ inferred), Stadtwerke Köln (left out as the holding of RheinEnergie, which is o
 NWN (snippet figure, marked), Energy Pool (weakest Route C), Nervacero and Neinor Sur (DUPS without a page), h701. Hnry
 (qualifies only on a stadium naming deal, value unpublished: borderline), FIMO Group (2023 press pro forma, low confidence),
 h704 (H - AI matched to master "H Company" without a page: fine if the same French AI company). Gourmet Italian Food (lower
-bound of a band), Edge Delta (weak Route B), Viktor Lenac (WATCH; Zagreb listing unchecked), h702.
+bound of a band), Edge Delta (weak Route B), Viktor Lenac (WATCH; Zagreb listing unchecked), h702. Gojob (press figure;
+Persol's stake not stated), h703. ADIT (company expectation for 2024: guidance, as Unisport, should not count), GK Gruppen
+(sale to Assemblin Caverion agreed 14 Dec 2026; the buyer was delivered in b03: review), MOBILITAS/AGS, BUTEC, Commit (Route C,
+low confidence), h705. Käyttöauto (year not stated), Candela (EUR 155M stated total, equity not all confirmed), National Gas
+Company of Trinidad and Tobago (state-owned, Route C), CAPEX S.A. (listing unconfirmed), h706. Launch wording from h720 adds
+sec.gov to the do-not-request list (refused h688 and h706).
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
