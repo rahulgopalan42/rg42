@@ -1,0 +1,36 @@
+NOTES h698_queue (queue mode), 21 December 2026. Input 80 names, every one has a line.
+
+RESEARCHED: MAIN 5, WATCH 51. DUPS 24.
+MAIN: Bold (Colombia; USD 130M total equity stated by the CEO, TechCrunch Feb 2024; last round Feb 2024),
+  GHD GesundHeits GmbH Deutschland (Route B; entity revenue EUR 124.9M FY2025 from its filed statement in the Bundestag lobby register; Nordic Capital),
+  BON BNPP Consumer Finance (Bank of Nanjing / BNP Paribas JV; H1 2026 revenue CNY 3.22bn is a SIX-MONTH figure from a press article; carries both parents' names: same-brand question for the reviewer),
+  ITG Inspired Thinking Group (Route C: 2,000+ staff, named enterprise clients; Bridgepoint; no revenue on a page),
+  Aprilice (Route B; SEK 1,398M 2025 per Syna; a Sonepar company: Sonepar is IN MASTER, kept as own-brand subsidiary and marked).
+check.py notes: bare 'GHD' answers IN MASTER (GHD Group, a different company). Borçelik with its website answers ALREADY DELIVERED (b03): DUPS.
+
+LEFT OUT (DUPS): not a separate company 7 (Duo/Cisco, Byzzer, SJM Coordination Center, Air Liquide Danmark, Skechers EDC, Sony Life, Southern Power);
+  already delivered 1 (Borçelik); Russian 1 (Sony Russia); single-project vehicles 2 (Weza Power, Winch IPP); not commercial 1 (WIC Capital);
+  merged away 1 (NLT); not confirmed operating 2 (Rebus, CaaStle: domains redirect to unrelated sites, not followed);
+  could not be identified 9 (SokMig.dk, Solution Genesis, Cdb Infotek, EMB, Brewster, Cedar Capital, Dubbing AI, Northern China German Automotive, Giles).
+JUDGEMENT CALLS to review: Sony Life and Southern Power put out under the same-brand subsidiary rule (Sony Life's parent link NOT read on a page);
+  SJM Coordination Center, Air Liquide Danmark and Skechers EDC decided from their names (source sites not readable);
+  ImmuneOncia is on WATCH but is probably listed (IR disclosures and a new-share pricing notice on its site; no exchange named).
+
+NO PAGE (WATCH, lead figure unverified or none): Certideal, RDA Renting, Elucent Medical, N. 9895 Agricola Perichan, Nagarmur, Solideo, Recorrido.cl, Factum.
+  The two elEconomista ranking pages no longer show Perichan or Nagarmur at the lead's ranks.
+
+REFUSED HOSTS (not requested again): certideal.com (403), drivetrain.ai (429), glilotcapital.com (bot check), magazino.eu (bot check),
+  elucentmedical.com (bot check), aeainvestors.com (bot check), northernbiogas.com (bot check), madeindesign.com (403), sonyfg.co.jp (403),
+  sony.com (403), lbbonline.com (403), rdarenting.com (bot check).
+  Not requested at all, as instructed: unquote.com, businesswire.com, trendstop.levif.be, finsmes.com, companydata.dk, crunchbase.com.
+SERVER ERRORS (not refusals; left after one or two tries): largestcompanies.com (503 twice), sonylife.co.jp (503), argos.wityu.fund (503),
+  adiuva-capital.com (503). Empty text: solideos.com, recorrido.cl, bold.co (title only), lafrenchtech.gouv.fr pages.
+  sokmig.dk and solutiongenesis.com did not resolve in this session (reporting only).
+Domains redirecting to unrelated sites, not followed: caastle.com, rebustech.io.
+A PDF of GHD's annual statement was saved by the page reader in its own tool-results folder (not by me, not in the repository); its text was read with pdftotext.
+
+WebSearch: 6 of 6 used (Borçelik, GHD, Bold, ITG, BON BNPP, Aprilice). Figures seen only in search summaries were not used
+  (GHD EUR 590M 2022 from a database; ITG GBP 140M / USD 340M; Elektroskandia buying Aprilice; BON BNPP figures were then read on the article page).
+No news page could be read for Bold, BON BNPP, ITG and Aprilice (signals_checked "no"); GHD's history page was read.
+F1 ties: check.py only (Cisco flagged for Duo). No held-source leads in this file (cnpp.cn is an ordinary ranking article).
+Scratch: scratch_h698/write.py (the script that wrote the three files).

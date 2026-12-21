@@ -1,0 +1,62 @@
+h699_queue (queue researcher, 21 Dec 2026). INPUT in_h699.jsonl: 80 lines, all handled.
+Result: MAIN 4, WATCH 60, DUPS 16. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix,
+and on brand, parent and renamed forms (python3: the brief's venv path no longer exists). No lead came only from a held source
+(skeyes' lead was trendstop.levif.be, not requested; FairConnect's was unquote.com, not requested). No git. Scratch: scratch_h699/write.py.
+
+MAIN (4):
+ Ginger (input "Ginger CEBTP", its geotechnical subsidiary; record is the group) - A: revenue about EUR 470M on its own site, year not
+   stated; 4,300 staff. Owner NOT confirmed (a search summary of cfnews.net says Sagard; the page answered 403).
+ Snef - A: SNEF SA revenue EUR 786M (2025) on manageo.fr, a registry-data page that is inconsistent in places (a text block says
+   EUR 542.6M); 8,800 staff and 80 agencies on snef.fr. That is the operating company, not consolidated group accounts. Owner not found.
+ Zenzero - B: revenue GBP 66.9M (year to March 2025, +79%, 75% recurring) on IT Channel Oxygen; Macquarie Capital majority; 850+ staff.
+ intelliflo - C: 29,000+ advice professionals, over half of UK advice firms, GBP 505bn assets under advice (platform, not AUM); sold by
+   Invesco to Carlyle for up to USD 200M (announced Aug 2025; completion not read). Carlyle is a current Red Bull Racing partner (noted).
+
+WATCH (60), of which "no page" (nothing but the lead; figure unverified): Spartan Invest, Dubotech Digital, Refinancia,
+ Spectrum Health Companies, Cendyn, Malte Månson, DuploCloud, Refurbi, FairConnect, Emerald Technologies AcquisitionCo, Care/of,
+ BridgePoint Medical (name on the Polaris list only), Imophoron (investor list only), Skytech (Wikipedia table only).
+ Researched, no route: Cahero Capital, Cake, Calii, Boligbeton, Yibin Zongguanxian Technology, Bridge Neurotech, Cemplicity, Dutch,
+ make.tv, NMC Music, ImmunoForge, Hacktiv8, Zbooni, XSML Capital, Northern Wholesale Supply, Gillet Group, Bostavan Wineries,
+ Fair Go Finance, Emerald Cloud Lab, Konttorityö, SportLocker, Callstack, Capital Ale House, Capstone Real Estate Investments, dv01,
+ IDX (was Investis Digital), DriiveMe, Notal Vision, Immunosens, Zenda, Yalelo Uganda, Zircon Tree, Konwell, ATS Stats, Sprint Logistyka,
+ Cardinality.ai, CashKaro, Yinchuan Jianfa Group, DVLP Medicines, Marco Vasco, Ekimetrics, Notonthehighstreet, Dynamo AI, Hangry,
+ ZenLedger, Remessa Online.
+
+Left out (DUPS 16):
+ on master / delivered / already researched: Boston Electrometallurgical Corporation (= Boston Metal, master), Northwest Hardwoods
+   (= NWH, h34_queue), Centaur (bought by Waystone, master).
+ not a separate company: Natra Oñati (Natra, delivered), Yibin Zhongshengrenfu Automobile Services (one dealership), Spectrum Alton
+   (Charter's Spectrum), Dekra Industrial AB (DEKRA, delivered), Naturgy Distribucion Latinoamerica, Naturgy Generacion Termica,
+   Sprint Prepaid Group (T-Mobile, F1 partner), Ewii Varme A/S (EWII, h100_queue).
+ closed or merged away: Cubyn (closed, own site), Hall (bought by Tracksuit).
+ not a commercial prospect: skeyes (Belgian air traffic control, public company).
+ could not be identified: Bridgeport, IO.
+
+Points for the reviewer:
+ - Three DUPS rest on the name, not on a page, because the parent's site refused: Natra Oñati, the two Naturgy units, and the
+   Zhongsheng dealership. Say so if they are used.
+ - Bostavan Wineries: the only page is a 2007-08 IFC disclosure (which also says 75-80% of sales went to Russia before 2006). I recall
+   that the group later became Purcari Wineries, which would be listed; that is NOT read on a page (purcariwineries.com refused).
+   Check before it is ever listed.
+ - Notal Vision: one round read on a page (up to USD 60M, June 2021). A USD 25M round of 2019 and aggregator totals of USD 85M-110M
+   were seen only in search summaries: not counted. Could reach Route B if a page states them.
+ - IDX: 400+ staff and client logos including McLaren and Heineken; kept on WATCH (staff under 500, no revenue, owner unconfirmed).
+ - Zenzero revenue of GBP 66.9M first appeared in a search summary, then was READ on the IT Channel Oxygen page (counted).
+ - Cendyn: everything known is from search summaries; all three pages tried refused or failed. Likely a strong company; needs a page.
+ - Yinchuan Jianfa: the RMB 1-5bn band is my reading of the list's tier counts, marked "inferred" (counts for nothing).
+ - Lead errors: Calii prices in Mexican pesos (lead said United States); DuploCloud was filed as India / Automotive; Malte Månson as
+   Finland; Sprint Logistyka is a Szczecin haulier, unrelated to Sprint US; the Crunchbase "USD 10bn+" rows (Spartan Invest, Spectrum
+   Health Companies, SportLocker, ATS Stats, Sprint Logistyka) are not credible for these names.
+ - Signals: news pages were read for the four MAIN records (Ginger and Snef show undated items only). Sponsorship searches: none run
+   (the six searches went on figures and owners).
+
+REFUSED HOSTS (not requested again, by any tool): spartaninvest.com (bot check), natra.com (bot check), purcariwineries.com (bot check),
+ naturgy.com (bot manager redirect), cendyn.com (403), duplocloud.com (bot check), cfnews.net (403), accel-kkr.com (bot check),
+ maltemanson.com (bot check), cm.healio.com (403). Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk,
+ trendstop.levif.be, finsmes.com; crunchbase.com and linkedin.com were not fetched.
+Server errors (503/502, not refusals; one retry at most on a second page, then left): refinancia.co, spectrumhealthcos.com, capman.com,
+ groupe-cebtp.com, fairconnect.com, northernwholesale.com, skytech.be, largestcompanies.com, hospitalitynet.org (502).
+ 404: intelliflo.com/uk/about-us, emeraldcloudlab.com/about, notalvision.com/about-us, nwh.com/about-us, imophoron.com,
+ ecipartners.com/companies, ekimetrics.com/news, callstack.com newsroom and blog guesses, cemplicity.com deal page.
+ Empty text: eclipse.capital/portfolio, lafrenchtech.gouv.fr programme page, ishangry.com, sagard.com portfolio, startupbangladesh.gov.bd.
+ DNS failure: takecareof.com. Too large for the reader: the SEC filing behind Emerald Technologies AcquisitionCo.
