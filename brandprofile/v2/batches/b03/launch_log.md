@@ -1345,3 +1345,4 @@ launched: h671_queue | finished: h655: complete 80/80 (MAIN 5 WATCH 60 DUPS 15).
 launched: h672_queue | finished: h656: complete 80/80 (MAIN 5 WATCH 58 DUPS 17). Henan Energy Chemical Group on FY2019 figure only; Everlight Radiology owner and listing unconfirmed
 launched: h673_queue | finished: h658: complete 80/80 (MAIN 4 WATCH 52 DUPS 24). K3 Advisory figures FY May 2022 (old)
 launched: h674_queue | finished: h659: complete 80/80 (MAIN 8 WATCH 47 DUPS 25). Hua Seng Heng THB 2.66tn revenue (check units: gold trading turnover); Beam Benefits now owned by listed Principal
+launched: h675_queue | finished: h664: complete 80/80 (MAIN 7 WATCH 46 DUPS 27; 2 Ardian leads set aside under the wrong wording, collected in requeue_ardian.jsonl). FluidOne names McLaren as a client

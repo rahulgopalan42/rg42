@@ -1,0 +1,40 @@
+NOTES h660_queue (queue mode), 21 December 2026. Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 9, WATCH 50.
+MAIN (route): Kem One (A revenue EUR 1,024.9M FY2024, Altares via lejournaldesentreprises.com; loss-making, debt restructuring June 2026);
+European Digital Group (A revenue EUR 320M 2024, own site); betaNXT (A transaction USD 1.1bn 2022 and revenue USD 300M FY2021, both older
+than three financial years); Dresselhaus (A revenue EUR 220M from a January 2020 article: old, low confidence; 2020 article lists operations
+in Russia); Nordkalk AB (C: record describes the Nordkalk group, owned by listed SigmaRoc; input name is the Swedish entity);
+InfoCare Group (C: now trading as Onitio, identity rests on the infocare.com redirect); Tenengroup (C); Sichuan Esheng Cement (C);
+Kensing (C, weak: second indicator is the company's own "world's leading" claim).
+WATCH worth a second look: TBG (51% Petrobras, 2,593 km pipeline: accounts would very likely qualify, not read); Betterbeing / Better Being
+(Solaray and other supplement brands; HGGC marks it "Former"; no figure read); Cellino Bio (equity USD 96M by adding seed 16M + Series A 80M;
+Route B band, no supporting strength found); Kuopion Energia (revenue EUR 86.3M list figure, Route B band, no support found; owner not named);
+Superside (no figure read); The Mortgage Calculator (450+ loan originators, one indicator).
+
+LEFT OUT (DUPS 21): held source 2 (SPMR, Staci: ardian.com); listed 3 (Orange Belgium, ATRenew, Vaalco Energy); not a separate company 9
+(USA Gasoline, EUROPE ENVIRONNEMENT, Transnorm, Ikea Distribution Services Spain, IKEA Greece, ING Bank, ING Commercial Banking,
+Greenyard Fresh Spain, ORCO); merged away 1 (Benesight, Fiserv 2001); single-project vehicle of a listed company 1 (ATOME Paraguay);
+public body 1 (Indian Railways); could not be identified 4 (UTOCO, DCA Investment, Dealer, Ferly).
+Judgement calls to review: Transnorm (own product brand but site is a Honeywell subdomain: treated as not separate); IKEA Greece (treated as a
+regional IKEA entity because IKEA is IN MASTER; who operates it was not read); Indian Railways, ING Bank, ING Commercial Banking and the two
+IKEA entities were decided from the lead's own fields and check.py without opening a page; Greenyard's listing was not confirmed on a page.
+
+NO PAGE (written to WATCH with the lead marked unverified): Hyvinkään Betoni Oy, Drukarnia Embe Press, Grubarges Inversion Hotelera,
+Skillbee, GDK Cosmetics, Finanzen, Celerity Consulting (investor page only), Wowjoy and Woxiaoya (investor line only), Infrahold (investor case page only).
+
+REFUSED HOSTS (not requested again): consultcelerity.com (403); hyvinkaanbetoni.fi (bot check); corporate.orange.be (403);
+unquote.com (429 on the second article, after the Dresselhaus article had been read normally); ir.atrenew.com (403); nimbus.com (bot check).
+Server errors, not retried: capman.com (503), dresselhaus.de (503), embe.com.pl (503).
+Did not resolve in this session: www.wowjoy.cn, www.ferly.com (reported only; no settings change asked).
+Many 404s on guessed About / news addresses (beambenefits, superside, kemone, betanxt, tenengroup, EDG news, coactive, kuopionenergia key figures).
+
+SEARCHES: 6 of 6 used (Kem One, BetaNXT, Esheng cement, Gangchen stainless, InfoCare, Terno). Figures seen only in a search summary are marked
+kind "estimated", source "search snippet of ...": InfoCare 2017 net sales (EUR 90M). Kem One and BetaNXT figures were then read on the pages.
+Terno "over 130 food shops" (EMIS summary) is mentioned only in exception_note.
+
+CHECK: check.py run on every name with and without website, without legal suffix and under trading / new names (Beam Benefits, Onitio, Kincellis,
+Better Being, Hankyung, Lato Milk, Chinese names). No IN MASTER hit other than IKEA; POSSIBLE hits (Atome, Infor, Swift, Hamdard) were other companies.
+Employees on Clay rows (Tellus Power Green, Terno, Korea Economic Daily, Mortgage Calculator, Pipeline Group, Infraspeak) are the Clay figure.
+signals_checked "yes" only where a news list was actually read (homepage news counted); news pages for Tenengroup, EDG, Dresselhaus, InfoCare,
+Esheng were not read.
