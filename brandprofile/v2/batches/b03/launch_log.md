@@ -1356,3 +1356,4 @@ launched: h682_queue | finished: h669: complete 80/80 (MAIN 3 WATCH 49 DUPS 28).
 - 21 Dec 04:48 UTC: the 7 Ardian-portfolio leads that h660-h667 set aside under the wrong wording (SPMR, Staci, Sword, Synergie Cad, T2O media, Tacna, Store; requeue_ardian.jsonl) appended to in_h683.jsonl (87 lines), launched next.
 launched: h683_queue | finished: h667: complete 80/80 (MAIN 7 WATCH 46 DUPS 27). Thirty Madison acquired Sep 2025 per a snippet; Alpayana revenue snippet only; Emirates Leisure Retail parent Emirates on master (marked)
 launched: h684_queue | finished: h670: complete 80/80 (MAIN 5 WATCH 50 DUPS 25). Compartamos Banco figure is one quarter (part-year; parent listed Gentera); Oyu Tolgoi majority Rio Tinto (marked)
+- 21 Dec 04:52 UTC: qh.py 691 15 --tier1 wrote h691-h705; held-host scan of the new in_ files: 0 lines. Pending reordered h685-h705.
