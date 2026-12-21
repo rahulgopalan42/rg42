@@ -47,6 +47,10 @@ guidance, not a result; should not count), h677. RAJA (figure from Wikipedia onl
 stricter reading is WATCH), Sucafina and Starsight Energy (Route C on self-reported indicators: fact check), h678 (it used 9 searches
 of 6; no snippet figure used). FMG (an FMA "misleading statements" release of Feb 2026 not read: fma.govt.nz refused, so it stays
 off limits; read about it another way or tell the user), Velvet CARE (owner not on a page), Habit Health (weak Route C), h681.
+RATP Group (RATP Dev already delivered: pair review), North American Bancard (check.py "F1 PARTNER as North": probably Google's
+North, confirm), Zenith and FlaktWoods (put with DUPS on unconfirmed master matches: review), Handysoft (listing not checked),
+Nikka Home, brillen.de, DuBois (weak Route C), h679. Novant Health and Northwestern Memorial HealthCare (non-profit health systems,
+same open question as Mercy), Sundry Foods (low confidence), h680.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
