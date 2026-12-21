@@ -1330,3 +1330,4 @@ launched: h660_queue | finished: h641 relaunched 21 Dec: complete 80/80 (MAIN 4 
 launched: h661_queue | finished: h645 relaunched 21 Dec: complete 80/80 (MAIN 9 WATCH 50 DUPS 21). Roncaglia held (ardian.com lead); two trendstop.levif.be pages 403 in one parallel call
 launched: h662_queue | finished: h647 relaunched 21 Dec: complete 80/80 (MAIN 10 WATCH 51 DUPS 19). TeleportDAO held [USER DECISION]; six weak Route C rows to fact-check
 launched: h663_queue | finished: h650: complete 80/80 (MAIN 4 WATCH 59 DUPS 17). SNCB also in h649
+launched: h664_queue | finished: h644 relaunched 21 Dec: complete 80/80 (MAIN 8 WATCH 51 DUPS 21). Frioantartic, Frigorifics Ferrer revenue inferred (counts for nothing); Les Echos parent LVMH (F1 partner, marked)
