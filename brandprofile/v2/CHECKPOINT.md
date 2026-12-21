@@ -1,6 +1,17 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 21 Dec 2026 04:20 UTC: RESEARCH RESUMED AFTER THE WEEKLY RESET (newest; read this first)
+## STATE AT 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT (newest; read this first)
+
+The researchers' model hit its weekly limit at about 05:37 UTC ("resets Dec 28, 4am (UTC)"), after 102 files finished today
+(h566, h634-h732, h734, h735). Cut-off keys are at the head of `batches/b03/pending.txt`: h733 (33 lines written), h736 (62),
+h737 (13), h742 (18), h738-h741 and h743-h748 (none), h749 (never launched); then h750-h765 (31 keys in all; the queue holds
+14,576 more leads; next qh.py number 766). Relaunch them with the launch wording in `launch_log.md` (its do-not-request list
+now ends "altor.com, vanparys.be, portugalventures.pt"). Autosave loop stopped after a last commit. Check-in
+trig_012VELDuXxKiiViiTRQJRGWr at 28 Dec 04:15 UTC (the 06:21 one was deleted). Continuing earlier on another model draws on
+this session's own allowance: the user's decision (asked 14 Dec, unanswered). Still no build or send until the user answers
+carry-over and venv. The flags below (down to h735) are the pre-build check list.
+
+## 21 Dec 2026 04:20 UTC: RESEARCH RESUMED AFTER THE WEEKLY RESET
 
 The 14 Dec check-in fired at 04:15; no message from the user since 8 Dec, so research resumed as planned. Relaunched the 15
 cut-off keys h566 and h634 to h647 (keep lines already written), model fable, launch wording of h647 dated 21 Dec, fifteen at
@@ -131,7 +142,13 @@ review), Foundation Consumer Healthcare (USD 1.045bn is a sale price of brands: 
 unit, parent delivered: own brand, marked), Mission Mars (USD 151M, just over), Group Avows and Grupo TECDATA (own-site claims), h731.
 Groupe Crystal (2022 figures, owner unread), Chaos Labs (at the USD 75M Route B floor), Hestra (Route B, profit not stated: weakest),
 four Telefónica / GBfoods entities put with DUPS without a page, h730. HTDS (EUR 150M undated; database snippets say 115-133M:
-probably below Route A), Journey Beyond (Wikipedia only), r-pac (low), h728.
+probably below Route A), Journey Beyond (Wikipedia only), r-pac (low), h728. Crothall Healthcare (Compass Group parent inferred
+from header links; own brand), Trafilea (own-site statements only), GVA (distress unchecked), h732. VodafoneZiggo (50/50 joint venture
+of Vodafone and Liberty Global, both listed; Vodafone España and VodafoneThree were delivered: same-brand question for the user's
+subsidiary decision), Gainwell Technologies (only the 2020 USD 5bn sale), Oral Care and Inherent (undated revenue), h735.
+HemoCue (Danaher unit, own brand; its figure and KL Industri's are the lead's reading: count for nothing), Lounea (listing not
+confirmed; about 16,000 owners), Angal (revenue inferred from a rank: counts for nothing), HN Services and HelloWork (written under
+the group name), h734.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user

@@ -429,6 +429,9 @@ Standing points from it:
 - RESEARCH RESUMED on 21 Dec 2026 04:15 UTC after the weekly reset (no message from the user since 8 Dec): the 15 cut-off keys
   relaunched, fifteen at once on the researchers' model, autosave loop running, check-ins re-armed with send_later. Still no build
   or send until the user answers carry-over and venv. State: top of `brandprofile/v2/CHECKPOINT.md`.
+- RESEARCH STOPPED on 21 Dec 2026 at about 05:37 UTC on the researchers' weekly limit ("resets Dec 28, 4am (UTC)"), after 102
+  files in about 80 minutes. Cut-off keys h733, h736 to h749 at the head of `batches/b03/pending.txt`; autosave stopped; check-in
+  28 Dec 04:15 UTC. The do-not-request list of the launch wording grew to altor.com, vanparys.be and portugalventures.pt.
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.
