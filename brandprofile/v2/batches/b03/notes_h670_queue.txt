@@ -1,5 +1,51 @@
-NOTES h670_queue (21 Dec 2026)
-REFUSED HOSTS (final, not requested again):
-- imasa.com (bot check page "Please wait while your request is being verified")
-- investors.beyondmeat.com (403)
-OTHER FAILURES: cooreman.be 503 (server error, not retried); frosunda.se/om-oss 404; npm-capital former-investments/jeco-energies 404
+NOTES h670_queue (21 Dec 2026). Input 80 lines; every line has a record: MAIN 5, WATCH 50, DUPS 25.
+
+REFUSED HOSTS (final; not requested again by any tool):
+- imasa.com (bot check page)                 - investors.beyondmeat.com (403)
+- lightspeedfs.com (bot check page)          - efectoled.com (403)
+- viola-group.com (bot check page)           - jobleads.com (403)
+- plukon.com (bot check page)                - meininger.de (403)
+- rubrik.com (403)                           - matrimony.com (403)
+- trendstop.levif.be (403)
+Server errors or dead addresses (not refusals; not retried): cooreman.be 503, credflow.in 503, fantinigroup.com 503,
+largestcompanies.com 503, miura.partners 503, liquidtechsolutions.com 503 (guessed address), several 404s on guessed paths.
+Hosts that did not resolve (reported only; no settings change asked): sebafoods.com, givertakeall.co.jp, grupoimasa.com,
+humanetics.humaneticsgroup.com (all guessed addresses).
+No held source among the leads. crunchbase.com not fetched. No curl used; WebFetch only. WebSearch used: 6 of 6.
+A PDF from bmv.com.mx (Compartamos Banco 1T26 report) was kept by the page reader in its own results folder and read there; nothing saved by me.
+
+MAIN (5)
+- RÖDL (Rödl & Partner): Route A, revenue EUR 785.3M FY2025 on its own press page (18 June 2026).
+- Compartamos Banco: Route A, interest income Ps. 9,306M in 1T26 alone (bank's quarterly report); subsidiary of Gentera.
+  The figure is ONE QUARTER as reported; I did not add the four 2025 quarters. Gentera's listing not read as a ticker on a page.
+- Oyu Tolgoi LLC: Route C (about 17,000 employees; fourth largest copper mine by 2030; USD 1.6bn procurement in 2024). Rio Tinto 66%,
+  Government of Mongolia 34%. No annual revenue read on a page. Single-mine JV managed by Rio Tinto: the build may judge it not separate.
+- Thermory: Route C (12 production units, 60+ countries, 'world's largest producer of thermally modified wood'). Owner since 2020 unknown.
+- Miracle Software Systems: Route C on the company's own claims (2,500+ employees; 44 of the Fortune 100). Low confidence; owner not stated.
+
+WATCH with a page read, no route shown (37): BluePearl (Mars unit; Mars is on the master), Frösunda, Jeco Energies, Laguna Health,
+Yixintong, Extraordinary Money, OPI Analytics, TradeGo, LightSpeed Fleet Services, Fantini Group (ex Farnese; no revenue on a page),
+Token Terminal, Inrialsa, imesAPI (parent not stated on its page: check for a listed owner), Lama AI, You'A Technology,
+Coins.ph (input name Global Commerce Technologies), Creditmate (looks like a Paytm unit), Facet Amtech, Tailwind Capital
+(USD 2.3bn committed, below the AUM threshold), Tradify ('an Access company'), Liquid Tech Solutions, Effegilab, Lowe, LRB Media,
+PT Cipta Kridatama (ABM Investama unit), Nobis Hospitality Group (lead turnover about USD 93M, year not stated: Route B band, no support found),
+fulfilmentcrowd, JobLeads, TimeOne Group (La Poste), three Sichuan ranking names (rank only; Sichuan Yinlun may be a plant of a listed group:
+unconfirmed), Intentium Oy, bFoodie, CloudFX, Zephyr, Ziz (the last five: a name on a list only).
+
+NO PAGE (13, in WATCH with the lead marked unverified): Pluimveeslachterij Cooreman, Imasa Ingenieria Y Proyectos, Giver Take All,
+Credflow, Tactical, Seba Foods, Banco Amigo, EfectoLED, Logging and Sawmilling Journal and Timber West Magazine, Tier1Asset, Oppa,
+Traction Complete, Impala 2000.
+
+DUPS (25): listed or brand of a listed company 5 (Beyond Meat, Loblaws, Ørsted, Bharat Matrimony, Lloyds TSB Private Banking);
+on the master 1 (Neuberger); F1 partner 1 (Volkswagen Group Mobility); units of delivered or listed groups 6 (DOF Rederi, Plukon x2,
+Moelven ByggModul, SATS Norge, Volkswagen Commercial Vehicles); merged away 6 (CloudEndure, BluVector, FTSA, JeNaCell, Cloudknox,
+Laminarsecurity); single-project vehicle 1 (Selenkei); duplicate inside this file 1 (Farnese Vini = Farnese); could not be
+identified 4 (Diamond Mezzanine 24, Direct Lending 2025, the 'love spells' spam row, Bm Group).
+CAUTION for the reader: six DUPS reasons could not be re-read on a page today and say so in their 'why' (Beyond Meat and Matrimony.com
+listings, Lloyds, CloudEndure, Cloudknox, FTSA/Humanetics): the sites refused or the page was not found.
+
+Figures seen only in search summaries, NOT used as figures (mentioned in 'outstanding' only): Oyu Tolgoi projected 2026 sales USD 5.5bn
+(Mongolian Mining Journal); Fantini 2020 price EUR 170M (BeBeez); Nobis group SEK 816M and 353 employees (Ratsit); Compartamos 2025
+net income Ps. 5,739M (BMV filing not opened).
+News pages read (signals_checked yes): RÖDL, Oyu Tolgoi, imesAPI, Nobis. Not read for Compartamos, Thermory, Miracle (no dated news page opened).
+Scratch: scratch_h670/ (w.py, build.py, data.py: the record text).
