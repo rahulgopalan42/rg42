@@ -1,0 +1,45 @@
+NOTES h700_queue (queue mode), 21 December 2026. Input: in_h700.jsonl, 80 lines. Every input name has one line.
+
+RESEARCHED: MAIN 8, WATCH 42. LEFT OUT (DUPS) 30.
+MAIN: Firstup (input "Dynamic Signal"; Route A, ARR USD 100M, company blog Aug 2023), FairJourney Biologics (Route B, valuation EUR 900M press
+estimate citing the FT, with projected EBITDA EUR 44M), RelyOn (input "Falck Safety Services"; Route C), Novacore (C), Centralis (C),
+Harcourts (C, Wikipedia only), CFL (A, revenue EUR 1.073bn FY2022 on Wikipedia: old), Ekwateur (C; its revenue is a search snippet only).
+Two inputs were researched under their current names, so they have no DUPS line: Dynamic Signal -> Firstup, Falck Safety Services -> RelyOn.
+
+LEFT OUT: listed 4 (Spyrosoft, E2E Cloud / E2E Networks, Neinor Homes, E2E Rail: listing inferred from its IPO pages, exchange not named);
+not a separate company 9 (Naturgy Inversiones Internacionales, Yinchuan Longji, Yara Fertiliser Terminal Dar, Stadtwerke Köln, Naysa, Brighter,
+NPG, CEE Digital Alliance, plus GL Events Sports as a rights holder); merged or closed 4 (St. Joseph Health, Restorando, BPZ Resources,
+Bright Moments DAO); not a commercial prospect 6 (four Stanford units, SNCI, Lidköping Stadshus); could not be identified 7 (Emergency Power,
+Spyglass Digital, Now You Know, Hannah Life, Farma, EMI Porta, CEIS). No lead came from a held source.
+Judgement calls for the main session: Stadtwerke Köln is a EUR 11bn municipal group whose holding I left out because RheinEnergie is IN MASTER;
+CFL is kept in MAIN as a state company with a commercial brand; SEGE (Belgium, EUR 1.3bn turnover, 14 staff, owner not found) is in WATCH.
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): CB Insights (site 403, Wikipedia 404; figures are search snippets),
+Hovedstadens Bygningsentreprise (bot check), Eaglebrook Advisors (403), Korja-Kumi (bot check), Kortetmaa (bot check), Centillionz (503),
+IMTS (site did not resolve; investor page gives name only).
+Identity links that are my reading and not confirmed on a page: Emergy = meati; Central Security Group = Alert 360; Novacore = former NSM Insurance Group
+(not claimed in the record).
+
+REFUSED HOSTS (not requested again): nwpump.com (bot check), fjb.pt (bot check), bbs.co.bw (bot check), viola-group.com (bot check),
+korjakumi.fi (bot check), kortetmaa.fi (bot check), hbentreprise.dk (bot check), cwape.be (bot check), eaglebrookadvisors.com (403),
+cbinsights.com (403), harcourts.net (403), ropesgray.com (403), pappers.fr (403), partnersgroup.com (403).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com; crunchbase.com.
+Did not open for other reasons (not refusals): ekwateur.fr, relyon.com, nucleai.ai, the Global Ventures company page and the French Tech press-kit PDF
+returned no readable text; the Trinity Capital SEC filing was too large; korihuolto.fi, i-mts.co.kr and reservamos.tech did not resolve;
+centillionz.com and binternet.com 503; cfl.lu 500; several guessed addresses 404 (fcg.fi figures page, snci.lu, polarisequity.dk portfolio,
+en.wikipedia St. Joseph Health / BPZ Resources / CB Insights, fr.wikipedia SNCI, cazton.com/about, elicit-plant about page, LinkedIn CEIS).
+No curl was used; all reads were WebFetch.
+
+WEB SEARCHES: 6 of 6 (FairJourney deal; Ekwateur revenue; SEGE owner; RelyOn; Firstup funding; CB Insights). Figures seen only in a search summary
+are marked kind "estimated", source "search snippet of <url>": Ekwateur revenue EUR 582M (pappers.fr), CB Insights revenue and funding (getlatka.com).
+
+FUNDING: Firstup's equity entry adds four Dynamic Signal rounds listed on Wikipedia (USD 58.3M; SocialChorus rounds not read); it qualifies on ARR, not funding.
+Elicit Plant: one EUR 45M round on its news page, total not found. IFC and FMO amounts are one investor's commitment and loans are not counted as equity.
+
+CHECK.PY (python3; the venv in the briefs no longer exists): run on every name, with website where one was given, and on short, English and current names.
+Notable answers: Northwest Pump POSSIBLE 'North' (different company); 'BBS Limited' F1 PARTNER (the wheel maker, not Botswana Building Society);
+Falck ALREADY DELIVERED (former parent of RelyOn, a different company); RheinEnergie IN MASTER; Binter Canarias, Providence Health & Services and
+Arbonne ALREADY DELIVERED; GL Events, LONGi and Cigna LISTED?.
+
+NEWS PAGES READ (signals_checked yes): Ekwateur (Wikipedia history), Castra, Marinetek, Elicit Plant, Brightside. Not read for the other MAIN records
+(sites refused, empty or in error): Firstup, FairJourney, RelyOn, Novacore, Centralis, Harcourts, CFL.
