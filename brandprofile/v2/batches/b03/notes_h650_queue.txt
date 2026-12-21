@@ -1,0 +1,34 @@
+NOTES h650_queue (queue mode), 21 Dec 2026. Input 80 names; every name has one line.
+
+RESEARCHED
+MAIN 4: SNCB / NMBS (Route A, revenue EUR 2.72bn FY2023, Wikipedia); Thorntons (Route C: 200+ sites, 4,700 staff; subsidiary of bp, a current F1 partner: marked);
+  IMO Health (Route A, transaction value: press-reported 'USD 1.5B+' THL deal of March 2022, an estimate, terms undisclosed);
+  Eqwal Group (Route C: 2,700 staff, 250 agencies, 4+ countries; Naxicap).
+WATCH 59 (no route shown). Closest to a route, worth a second look:
+  Formic (USD 50M Oct 2026 = Series B + debt, split undisclosed; earlier USD 26.5M and 27.4M rounds seen only in search titles: equity may be in the 75-100M band or above);
+  AxisCare (LLR investment June 2026, 4,000+ agencies, no ARR published); Planet Depos (3,300+ reporters and staff, one indicator);
+  Fiskeby Board, Foodmark, HD Solskjerming (about USD 97M turnover each on the largestcompanies lists: Route B band, no supporting strength found);
+  VWH Capital (AUM USD 3.3bn, below 5bn); Brimstone (USD 55M Series A; DOE award is a grant); Hextar Group (private umbrella of 7 listed companies: may not be non-public);
+  Thévenin & Ducrot (family fuel distributor, no figure on any page); Schwind (owner and figures not found); Digital Space; Generación Eléctrica Peninsular (revenue inferred from rank only, about EUR 223M: counts for nothing).
+
+LEFT OUT (DUPS 17)
+  In master / delivered: Crusoe Energy Systems (Crusoe), Nederlandse Spoorwegen, Schustermann Borenstein (= BestSecret, in master; ALIAS NOT CONFIRMED ON A PAGE: please check).
+  Not a separate company: Swissôtel (Accor brand), Ford Motor Company (Ford of Canada), Ford Smart Mobility, GE Healthcare España, Generali España Holding, Systech (brand of Markem-Imaje / Dover), VZ Depotbank (VZ Group, listed), Arab Banking Corporation Algeria (Bank ABC).
+  Merged away: Equatex (Computershare, 2018).
+  Not a commercial prospect: Folding@home.
+  Could not be identified: CSHC Buyerco, FixMeUp, Forward Taiwan, Nova Scotia (Nigeria).
+  Held-source leads: none in this file. Note: the Eque2 and Equilaw leads came from investor SITE MAPS (ldc.co.uk case-study-sitemap.xml, bgf.co.uk portfolio-sitemap.xml); these two hosts are not on my held list, so both were researched (WATCH) from ordinary pages; flagging in case site-map leads are to be held.
+
+NO PAGE (WATCH with the lead's data marked unverified)
+  Axis Systems Inc (Summit page did not show it), Nouvelle Mici Embaci (Norfund page did not show it), Hyper-space (503), SmartD (bot check), Paragon Elite Trading (empty page),
+  Pioneer Fund (empty page), HD Solskjerming (list 503, site bot check), Hidex (429; only the family-business association list), Axtone (Advent list only; axtone.eu does not resolve; axtone.com is an unrelated record label), Moblife (investor list only).
+
+REFUSED HOSTS (not requested again): belgiantrain.be (403), axiscare.com (403), hidex.com (429), smartd.tech (bot check), hdsolskjerming.no (bot check), businesswire.com (403), axios.com (403), fiercehealthcare.com (403), clearwatercf.com (403), cfnews.net (403).
+UNAVAILABLE, not refusals (503 / 404 / no DNS): largestcompanies.com (503 twice), forwardtaiwan.com (503 twice), hyper-space.io (503), intellegoeducation.com (503), sncb.be (503), epeerless news host peerlesstech.com (503), fixmeupapp.com, hd-solskjerming.no and axtone.eu (do not resolve), several about pages (404).
+  This is a report, not a request to change network settings.
+
+FIGURES SEEN ONLY IN A SEARCH SUMMARY (marked estimated / not counted): Eqwal revenue 'nearly EUR 160M' (2021, cfnews); Formic's 2022 and 2024 rounds; Brimstone seed USD 5M and DOE award.
+DATABASE ROWS: all Clay brackets and the three Crunchbase 'USD 10bn+' rows are kept as estimated and count for nothing; crunchbase.com was not fetched.
+COMPLIANCE: Adritec Syria (Syria-based; WATCH, flagged). Thorntons: parent bp is an F1 partner (open question on such subsidiaries).
+check.py: run on every name with and without website, plus aliases, parents and Chinese names (lists in scratch_h650/args.json and the session). WebSearch used: 6 of 6.
+Not done: news pages for most WATCH companies (signals_checked 'no'); owners of Fiskeby, Peerless, PharmaLink, Pilot Water Solutions, Schwind.

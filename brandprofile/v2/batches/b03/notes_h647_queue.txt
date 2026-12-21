@@ -1,0 +1,40 @@
+NOTES h647_queue (queue mode), 21 Dec 2026. Input: 80 leads (in_h647.jsonl). Every input name has one line.
+
+RESEARCHED: MAIN 10, WATCH 51. LEFT OUT (DUPS) 19.
+
+MAIN (route): Apeel Sciences (A funding: USD 635M press-stated total, last round Aug 2021), CData Software (A funding: ~USD 350M
+June 2024 incl. undisclosed secondary; USD 160M earlier per TechCrunch), Cromwell Group (A revenue: >GBP 230m, press; sale Grainger ->
+Aurelius agreed Oct 2025, completion not read), Ensio (A revenue: EUR 394M 2024 on a xerfi company page; 3,500 staff per Montefiore),
+Enreach (C), Herzog Fox & Neeman (C, Wikipedia only), MSC PSA European Terminal (C; second indicator is the lead's Trends Top rank, not
+re-read), Mirante Tecnologia (C), MPC Cloud Consulting (C), Valor Real Estate Partners (C, marginal: PERE 200 rank 108 + four countries).
+Weakest MAIN lines, for the fact checker: Herzog, MPET, Mirante, MPC, Valor (Route C on own-site or single-page indicators).
+
+DUPS: listed: TC Energy, Tesco, Faurecia (Forvia), Huscompaniet (HusCompagniet, Nasdaq HUSCO), Exelon Generation (now Constellation,
+Nasdaq CEG). Not a separate company: Tesco Momentum 99 (fuel grade), Spot Whiskeys (Pernod Ricard brand), Evonik High Performance
+Polymers, Mowi Belgium, team.blue Denmark (ALREADY DELIVERED as team.blue), MSI Services Pvt Ltd (IN MASTER as MSI Surfaces), Speedline
+Technologies (ITW), Santa Monica Networks (sold to LMT 2021). Not an operating company: Nithio FI B.V. (debt fund), APF-I (Mauritius)
+(PE fund vehicle). Acquired: Setem Technologies. Not a commercial prospect: European Parliament. Could not be identified: Excellent
+Bearing (lead's site is now a betting review page), AVIP (name only on Advent's list).
+No lead came only from a held source (checked the list in the prompt against every input source).
+
+NO PAGE (WATCH lines with nothing confirmed): Di-Va, Diagnostic Healthcare, ensera, HomeThrive. Identity not confirmed: Meru (meru.com
+now leads to a dollar-account fintech), Bolt.io, Avid Anesthesiology Solutions, FLEXCEED.
+Possible national units to decide: Swedish Agro Machinery (site redirects to swedishagro.se; Danish Agro is already delivered; link not
+read on a page), Shandong Jingdong Kuaixing (name carries 京东 / JD), Santédiscount (now 'Atida | Santédiscount').
+Compliance note: TeleportDAO (domicile unknown; investor page says two co-founders studied in Iran).
+
+REFUSED HOSTS (final, not requested again): cromwell.co.uk (403), herzoglaw.co.il (bot check), aeainvestors.com (bot check),
+itweae.com (403), msc.com (403), homethrive.com (bot check), unquote.com (429), cfnews.net (403), pitango.com (bot check),
+viola-group.com (bot check). thebusinessdesk.com article was cut off by a pay wall: only the opening paragraphs shown were used.
+Did not resolve (guessed or lead domains; reporting only): g-squarecapital.com, uzesgestion.com, financiere-uzes.fr, di-va.it,
+galmacapital.com, mpccloud.com. 503: ensera.co.uk and ensio.com (twice each), bonovo-ortho.com. Too large to open: the GBDC SEC filing.
+Wikipedia opened normally (Tesco, Forvia, Constellation, Apeel, Herzog).
+
+WebSearch: 6 of 6 used (Apeel funding, CData funding, Cromwell owner, Enreach revenue, Ensio revenue, MPET ownership). Figures seen
+only in a search summary were NOT used unless the page was then opened: not used = Enreach ZoomInfo USD 406.5M, Ensio group EUR 530M
+(cfnews refused), MPET 50/50 split, Cromwell 'more than 2,000 staff', CData Tracxn USD 510M total.
+check.py run on every name with and without website, without legal suffix and under trading names (Apeel Sciences, CData Software,
+HusCompagniet, FORVIA, Atida, Danish Agro, MSI Surfaces ...). No F1 PARTNER hit; MSC flagged as owner of a partner (noted on MPET).
+signals_checked = yes for: Apeel, CData, Enreach, Safegrid, Bonsai, DTStack, FLIGHTS, NauticStar; no for the other MAIN lines
+(Cromwell, Ensio, Herzog: own sites refused or down; MPET, Mirante, MPC, Valor: news page not read).
+Scratch: scratch_h647/ (helper w.py, batches b2/b3.jsonl, refused.txt, args.txt).

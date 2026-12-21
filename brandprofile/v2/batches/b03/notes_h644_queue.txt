@@ -1,0 +1,23 @@
+NOTES h644_queue (queue mode), completed 21 Dec 2026 by a second researcher; the first was cut off after 7 DUPS lines, which were kept.
+Input 80 names. Output: MAIN 8, WATCH 51, DUPS 21 (7 earlier + 14). Every input name has one line. "Destiny" is written under its current name Dstny (field input_name = "Destiny").
+Python: the scratchpad venv named in the briefs no longer exists; check.py was run with the system python3 -I.
+
+RESEARCHED - MAIN (8)
+Dstny (input: Destiny) A revenue ~EUR 250M (company page); Energima A revenue ~NOK 1.8bn (adviser BDO's deal page, estimate);
+Les Echos A revenue EUR 400M but FY2019, Wikipedia (old, flagged; parent LVMH is an F1 partner); Energreen B revenue EUR 116M (investor page) with PE backing;
+Frioantartic and Frigorifics Ferrer A revenue marked kind "inferred": their own cell on elEconomista's ranking is hidden and the figure is bracketed by the two neighbouring rows (expect both on Verification Required);
+Gnotec Sweden AB C (800+ staff, 3 countries; SEK 1.03bn for the Swedish entity from the lead's list); Industrial Electric Mfg. (IEM) C (1.5M sq ft, USD 200M plant investment, named customers; USD 1.5bn continuation vehicle on one trade page, not counted as funding).
+RESEARCHED - WATCH (51): start-ups and small firms with no figure near a threshold, plus Rollon (Timken unit, one indicator only), MCK Hospitality (USD 132M is brand system sales, not revenue), Fruca Marketing (one indicator read), Auto Alert, Industrial Controls, Twenty First Capital (AUM EUR 3.4bn, below USD 5bn).
+
+NO PAGE (written to WATCH, figure or lead unverified): Guardoc Health, Turgot Asset Management, New Africa Power, DetailM, Linea Alimentos, Loan Resolution Corporation.
+Read off a list only (WATCH): the three Shandong companies (cnpp.cn ranking table, no figures), Swifty and Tanka (Wikipedia list), Harmonia Life Oy (site shows only the name).
+
+LEFT OUT - DUPS (14 new): F1 partner: Rodilla (Colaborador Madring on madring.com). Listed: Anima Holding. Not a separate company / brand of a listed group: Smirnoff, Syncrude, Mitsui & Co Benelux, Heidelberg Materials Precast Abetong, Auroraxmp. Merged away: BlueTalon (Microsoft), Encore Tickets. Regional entity of a master name: EDEKA Minden-Hannover, EDF Energy, MMS Online Belgium (not confirmed on a page). Holding vehicle: Edizione. Could not be identified: CRCI Longhorn.
+Judgement calls the main session may overturn: EDEKA Minden-Hannover (EUR 12.43bn revenue, but a regional company of EDEKA under the same brand); Edizione (investment holding; NAV EUR 14.1bn); Smooth Ambler kept on WATCH as an own-brand unit of Pernod Ricard; Les Echos kept in MAIN although its parent is an F1 partner; Gnotec may belong to Frauenthal Automotive (its news page carries Frauenthal CEO announcements) - owner not stated.
+No lead in this file came only from a held source.
+
+REFUSED HOSTS (not requested again): nazca.es, pitango.com, aeainvestors.com, procuritas.com (bot check "request is being verified"); verbund.edeka, trendstop.levif.be, ri.animaeducacao.com.br, smoothambler.com (403); unquote.com (429 on the second article; the first article had been read normally before); lesechosleparisien.fr (the session's fetch was refused).
+Other failures (not refusals, not retried except detailm.de once for a temporary DNS error): 503 from turgot-am.fr, turgot-am.com, harmonialife.fi, frioantartic.com, frioantartic.es, lineaalimentos.com.br, loanresolution.com; no DNS for frigorificsferrer.com, swiftyoil.com (guessed addresses), detailm.de; the SEC filing for CRCI Longhorn exceeds the fetch size limit; two PDFs (IEM company brief, Norwegian competition filing) came back as unreadable binary and were not used. No host was added to network settings and none needs to be.
+Read once: lsvp.com/companies.md and /companies/axiom-trust.md, the text version of Lightspeed's Companies page that the site itself points to (the /portfolio/ address returned 404); used only for Axiom Trust (WATCH). Say if such text versions should be treated as feeds.
+WebSearch: 6 of 6 used (IEM, Frioantartic, Frigorifics Ferrer, Fruca Marketing, MCK Hospitality, Energima). Figures seen only in search summaries were NOT written as figures; they are mentioned in `outstanding` as unread.
+News page read (signals_checked yes): Dstny, Energreen, Les Echos (Wikipedia), Frigorifics Ferrer (Alimarket), Gnotec, IEM; not for Energima (press room not found) and Frioantartic (no site).
