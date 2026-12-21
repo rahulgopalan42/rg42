@@ -71,7 +71,9 @@ undated "USD 8B turnover" claim: fact check), Valency (FY2022), BetterPlace and 
 revenue with 38 staff, owner not found: probably a purchasing vehicle, review), Momentis Surgical, WorldStrides, S-Kreditpartner
 (figures from search summaries or a database total, marked estimated: they should not count), Valency International (MAIN in
 both h691 and h692: the build merges), Saipa held [USER DECISION] (Iran), h691. Launch wording from h707 adds aeainvestors.com
-to the do-not-request list (refused h686 and h691).
+to the do-not-request list (refused h686 and h691). Senon (SECOM) and LOGSTOR (Kingspan; FY2020) own brands, marked; iamproperty
+(two revenue figures disagree), Sentara Health (non-profit, as Mercy), Elastic Path (USD 120M+ total, equity not confirmed),
+h693.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
