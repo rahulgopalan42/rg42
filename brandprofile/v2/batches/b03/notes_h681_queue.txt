@@ -1,0 +1,77 @@
+NOTES h681_queue (queue mode), 21 December 2026. Input: in_h681.jsonl, 80 names. Every name has a line.
+
+RESEARCHED: MAIN 6, WATCH 59. DUPS 15.
+
+MAIN (6)
+- FMG (New Zealand rural mutual insurer): Route A, insurance revenue NZD 709.2M FY2025/26 (USD 425.5M at 0.60; NZD is not in the brief's rate table),
+  net profit NZD 69.3M, company results release of 18 Aug 2026. Pays for the FMG Stadium Waikato naming right (Wikipedia).
+  CHECK BEFORE USE: a search result shows a Financial Markets Authority release of 9 Feb 2026, "FMG admits to making misleading statements";
+  fma.govt.nz refused (403), so it was NOT read. It is in `compliance`.
+- Velvet CARE (Poland, tissue): Route A, EUR 419.5M group turnover 2025 (own site), about 1,300 staff. Owner NOT on a page: Abris exited March 2024;
+  a search summary names Partners Group (EU case M.11404); partnersgroup.com refused and the EU PDF did not come through as text.
+- Crealis (input "Enoplastic", now a brand of Crealis): Route C: about 1,200 employees, 13 production sites, customers in 70+ countries. No revenue on a page.
+  Owner Cobepa only from the lead's Unquote headline (unquote.com refused). "Crealis" is on the older 48-tab sheet (allowed). An April 2026
+  "global transformation" release was read by title only: possible restructuring.
+- Meridian Adhesives Group: Route C: 25 locations incl. 15 plants, sites in 9 countries. Agreed in Nov 2026 to sell its Electronics business to Qnity: smaller after closing.
+- AlphaGrep (India, quant trading): Route C: 400+ staff, 10 offices on three continents, 30+ exchanges (release of 19 June 2025). AUM about USD 1.0bn (below the AUM route).
+  Own site: bot check, not read.
+- Habit Health (New Zealand): Route C, WEAK: 125 locations and "2,500+ clinicians across our team and network" (network included), both from one company page.
+  The lead placed it in the UK (the investor's country). Owner per its site: Pacific Health Group; Livingbridge not confirmed.
+The four Route C records have no page-stated revenue: they will rank on indicators alone, with no tier.
+
+WATCH (59): no route shown. Worth a second look:
+- DwyerOmega (Dwyer Instruments): NO PAGE (own site 403). Database estimates of USD 540M-730M revenue and owner Arcline seen only in a search summary:
+  not counted. Would meet Route A if a page states it.
+- Lendo (NOK 954M on a ranking list, owner Clar, three Nordic countries) and Meira Oy (EUR 82.6M on a ranking list): inside the Route B band, but no
+  supporting strength found, so no route. Meira's owner was not read: if it is Massimo Zanetti Beverage Group (IN MASTER), check for a duplicate.
+- Lacer (Spain): appears to belong to Italfarmaco (IN MASTER; logo only, not stated): kept and marked.
+- BKT (Albania): wholly owned by Çalık Holding (ALREADY DELIVERED b03): kept and marked. Forage: part of EAB (ALREADY DELIVERED b03): kept and marked.
+- Ágora Investimentos: Bradesco's brokerage (Bradesco listed; "Bradesco Seguros" on the master): kept and marked; own page came back empty.
+- Duro Dyne: bought by Lennox (listed) with NSI's HVAC division in 2025: kept as an own-brand subsidiary, low fit.
+- Mersive: management buyout in December 2025 (no longer OpenGate). Uqudo: 36 geographies, Visa and Mastercard named as partners; one indicator.
+- Jobint (input "Bumeran"), Blavity, Coverdash, Kooi (EUR 31M), FMA Assurances (EUR 31M; 21 Invest lists 2026 as disinvestment year), MegaGroup (300+ staff, 7 countries),
+  T2S Group, Vehis, Buildout (USD 8M stated), Databook, DataHub, Bland, Via Science, Kranus Health, Cafés Folliet (input "FOLLIET-TROPICO"; name link not confirmed).
+- Small or early: Magneto, Magnisity, Plaza and PleIQ (both tagged "exit" by Magma, buyer unknown), HEADLIGHT, Uno, Tagaddod, Vietcetera, Verkter, VAUNT,
+  ValStream, Ventiq (makes ship valves, not SaaS as the lead said), Village Baby, Foremark, Hedgehog MedTech, Alphabridge, Alterra / Sepulsa, Ambivida,
+  Laboratorios Rubió, JMB Kiinteistöt, Jokioisten Leipä, UPayments, Plaza Logística, the two Yibin companies.
+
+NO PAGE (WATCH with the lead marked unverified; 13): Dwyer Instruments, Meira Oy, REO Veiling, American Vision Group, American Property Guard (APG),
+Healthwell Medical, Mapa, Eniro Polska, Enmac, Jocer Oy Ab, FMS (investor list entry only), Yibin Aojitong and Yibin Bangtai (ranking article only).
+Ágora: only Bradesco's SEC subsidiary list.
+
+LEFT OUT (DUPS 15)
+- already delivered: Bankaool (b03)
+- listed: Reinet Investments (Luxembourg, Euronext Amsterdam, JSE)
+- not a separate company: NYK Europe (NYK Group), Nvidia Inception (Nvidia programme), Takoradi International Company (single power-plant vehicle, 90% TAQA)
+- merged away: Covacsis (site redirects to Infinite Uptime), DataFleets (site redirects to LiveRamp, listed)
+- not a commercial prospect: NYU Entrepreneurial Institute, NYU Future Reality Lab, NYU Game Center, NYU Langone Health (academic health system; as Northwell in h327),
+  Numeum (trade body by its name; site bot check, NOT read on a page)
+- could not be identified: Halo Technology (Inflexion PDF not readable), Durare (a borrower name only), Bank Wlasnosci Pracowniczej (only a 1998 IFC project)
+- no lead had a held source as its only source (cnpp.cn is an ordinary article); no rights holder among the names.
+- check.py false matches set aside: "American Property Guard (APG)" = ALREADY DELIVERED as APG (the Dutch pension investor; a different company, researched);
+  "Mapa" POSSIBLE Mapa İnşaat / Mapal (other companies); "Meridian" LISTED? Meridian Corporation (another company); "Agora" LISTED? Agora, Inc. (another company).
+
+LEADS NOT IN THE INPUT (NEW in check.py, not researched; for the discovery register):
+Infinite Uptime (took over Covacsis), Jobint (researched under Bumeran), Pacific Health Group (NZ, owner of Habit Health), Clar (owner of Lendo),
+American Vision Partners (Arizona, H.I.G. Capital, 60+ locations per a search summary), Cafés Folliet, Qnity Electronics (buyer of Meridian's electronics arm; listing not checked),
+Meira Nova Oy (Finland, food-service wholesaler, EUR 394.5M revenue 2025 per a search summary of asiakastieto.fi).
+
+REFUSED HOSTS (final; not requested again by any tool):
+unquote.com 429; numeum.fr bot check; alpha-grep.com bot check; infinite-uptime.com bot check; meira.fi bot check; dwyeromega.com 403;
+alpha-maven.com 403; partnersgroup.com 403; fma.govt.nz 403; durare.com HTTP 445; schibsted.com (the page reader would not fetch it).
+NOT AVAILABLE (server or name errors; never read by another tool): reo.be 503 x3; jocer.fi 503 x2 (guessed address); americanpropertyguard.com 503;
+enmac.fi 503 (guessed); eniro.pl 503 (guessed); pacifichealthgroup.co.nz 503 (guessed); fmg.co.nz/about redirect loop (the news page on the same site opened);
+hwm911.com and americanvisiongp.com did not resolve; mapa.co.il did not resolve x2; habit.health/news 404; americanvisiongroup.com is a parked domain;
+folliet.com is an unrelated cameraman's site; lereta.com/about returned an image; the EU merger PDF and the Inflexion portfolio PDF came back as unreadable binary;
+bvp.com portfolio page showed no company list.
+No curl or script was used to read any site; no search-engine page was fetched; crunchbase.com was not fetched.
+
+WEBSEARCH: 6 of 6 used (FMG revenue, DwyerOmega, Meira, Velvet CARE owner, AlphaGrep, American Vision Group). Figures seen only in a search summary were
+NOT counted: DwyerOmega's database estimates (written as kind "estimated", source "search snippet of ..."), AlphaGrep's "INR 1,000+ crore" registry range,
+Arcline's USD 525M purchase of Omega Engineering, Meira Nova's figures.
+
+check.py: run on every name, with website where given, without legal suffix and on English / trading / parent names (scratch_h681/check.txt and later calls).
+Python: the venv named in the briefs does not exist in this container; system python3 -I was used for check.py.
+
+NOT DONE: news pages for AlphaGrep and Habit Health (signals_checked "no"); marketing heads not identified for any company; no sponsorship search
+(the search allowance went on figures and owners); own sites of Magneto, Magnisity, Plaza, PleIQ, HEADLIGHT, Verkter, FMA, Tagaddod not opened (investor pages only).
