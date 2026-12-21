@@ -1,6 +1,49 @@
-NOTES h646_queue (21 Dec 2026)
-REFUSED HOSTS (final; not requested again):
-engie.co.uk (403)
-emersonsolutions.com (bot check page "Please wait while your request is being verified")
-energy-uk.org.uk (same bot check page)
-NOT RESOLVING (outside the session's network or gone; not retried): www.engie-ineo.fr, www.eurogarages.com
+NOTES h646_queue (21 Dec 2026). 80 input names, every one has a line: MAIN 7, WATCH 48, DUPS 25.
+
+REFUSED HOSTS (final; each requested once, not requested again by any tool):
+engie.co.uk (403); emersonsolutions.com (bot-check page); energy-uk.org.uk (bot-check page); mercuryz.com (bot-check page);
+nordvalls.se (bot-check page); businessnc.com (403).
+NOT RESOLVING in this session (outside the session's network or gone; not retried, no settings changed):
+www.engie-ineo.fr, www.eurogarages.com, www.fitpet.co.kr, www.enoragroup.com.
+503 (unavailable, left): getmayfair.com, deutsche-radiologie.de.
+crunchbase.com and linkedin.com were never requested. No search-engine results page was fetched. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (7)
+AVI-SPL (Route A, revenue USD 1.6bn+ 2024, a Wikipedia infobox figure: estimate; 26North owner since Aug 2025);
+Avetta (Route A, transaction value USD 3bn per EHS Today; EQT's own release says terms not disclosed: estimate);
+Innophos (Route A on 2021 sales of USD 725M via The Deal / Moody's: older than three financial years; 1,500 staff, nine plants);
+Crete United (Route C: 4,000+ employees, 36 operating companies in 21 states; no revenue on a page);
+Meine Radiologie Holding, the lead's "Deutsche Radiologie" (Route C on one 2021 article: 600+ staff, 37 practices; conf low; today's name and size not read);
+Urner Kantonalbank (Route C: total assets CHF 4.05bn, canton-owned with state guarantee; 104 staff, weak fit);
+Tanzania Petroleum Development Corporation (Route C: state national oil company; no revenue on a page).
+
+RESEARCHED - WATCH (48), no route shown
+Clay rows with a modelled bracket and nothing on a page: Mavlers, Mayfair, McMichael & Gray, MechMaxx, MedLearn Vision, Mercury Z, Meritco Services.
+Crunchbase rows whose "USD 10bn+" is not theirs: Emerson Solutions, eSports.ch, eterpro.
+Investor-portfolio names with no qualifying figure read: Axle Energy, Bobyard, Enotria&Coe, HQ Pack, Saaswedo (unit of EPSA, which is already delivered), Hear, TBDx,
+Fitpet, Doogether, QuickBus, Quotabook, Niche Confectionery, Sensoro, Enhesa, Anyou, Ayoh, Bodo, ENSEK, Teahouse Finance, Cavli Wireless (USD 10M Series A 2023),
+Dovetail, Nile, Sentera (John Deere bought it in May 2025; still sells under its name), Innovative Medical Device Solutions, Enora Group, Direct Healthcare Group.
+Ranking or list rows: three Shandong companies (cnpp.cn page read: Chinese names, no figures), Rufruf, Sadeem, Unofi, Heino, Heirol, Maillefer (revenue EUR 89.4M in the
+Route B band, no supporting strength read), Nordvalls Etikett (SEK 1,036M, same), Montagut, Tas'helat.
+No page ("no page" list, lead's figure kept and marked unverified): Emerson Solutions, Mayfair, Mercury Z, Nordvalls Etikett, Fitpet (only a logo on LB Investment's page),
+Tas'helat (only a Wikipedia list entry), Doogether (its address now shows an unrelated French web agency).
+
+LEFT OUT - DUPS (25)
+On the master, delivered or F1: Moneygram International, MercadoLibre.com, Sammontana Italia, Gallina Blanca (GBfoods), Galenicum Health, Monnoyeur, Euro Garages (EG Group).
+Not a separate company: MAXIMA Eesti, Mercedes-Benz.io, ENGIE Ineo, ENGIE Solutions, ENGIE UK & Ireland, Luotea FM AB, Spal, Spectrum Plastics Group (now DuPont Spectrum), ANZ Bank (Lao).
+Listed: flect (code 4414). Closed or merged away: Merqueo (dissolved 2025), Fuentes Fertilizantes (address redirects to ICL Growing Solutions), HQ plus (redirects to Lighthouse).
+Not a commercial prospect: Energy UK, Entrepreneurship Clinic (University of Michigan Law School).
+Could not be identified: Catalyst (Premji Invest), Crewline, HeraCure.
+No lead came from a held source.
+
+POINTS FOR THE REVIEWER
+- ENGIE Ineo: owner not read on a page (host did not resolve); left out as an ENGIE-named unit; if it now trades inside Equans it is covered by Equans (delivered b03).
+- Euro Garages = EG Group rests on the name; the host did not resolve.
+- Davis-Standard (parent of Maillefer) is NEW in check.py and not in this input: a possible lead.
+- Niche Cocoa Industry (parent of Niche Confectionery, 90,000 t capacity per FMO) and Lighthouse (hotel software, on the older sheet) are possible leads too.
+- Meine Radiologie Holding: EQT Infrastructure bought the radiology group blikk at the same time (2021); whether the two now trade under one new name was not read.
+- Avetta: a projected 2024 EBITDA of USD 125M (Verdantix) and Crete United's owner detail in BusinessNC were seen only in search summaries and are NOT in the records as figures.
+- Sentera's staff count (50) likewise appeared only in a search summary.
+- check.py POSSIBLE matches judged different companies: Dovetail vs Dovetail Games; Montagut vs Monta; Nile (nile.ag) vs Nile on the older AI sheet.
+- Signals: a news page was read for AVI-SPL, Innophos, Crete United, Urner Kantonalbank, TPDC, ENSEK, Sentera; Avetta's newsroom address answered 404.
+Scratch: scratch_h646/ (helper scripts only; no web pages saved). Git not run.
