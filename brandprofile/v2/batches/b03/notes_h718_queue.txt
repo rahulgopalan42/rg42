@@ -1,0 +1,51 @@
+NOTES h718_queue (queue mode, 21 Dec 2026). Input: 80 names. Every name has a line: MAIN 4, WATCH 54, DUPS 22.
+WebSearch used: 6 of 6. check.py run on every name with and without website, without suffix and under trading names.
+
+MAIN (4)
+- ECN Capital: Route A on transaction value (USD 1.4bn take-private closed 24 Apr 2026, legal adviser's page). Own site refused.
+- PLIXXENT: Route A on revenue, but the figure (about EUR 230M) is from June 2019: older than three financial years, flagged.
+- Fencing Supply Group: Route C (1,100+ staff, 83 locations in 50 states, largest US fencing distributor by its own claim).
+- Les Fils Dreyfus & Cie (Dreyfus Sons & Co, Basel): Route C (about 200 staff, six offices, 2026 private-bank award). AUM of about
+  CHF 25.7bn was seen only in a search summary (finews.ch refused): marked estimated / search snippet.
+
+WATCH worth a second look
+- Resilience Care: equity rounds add to USD 74.5M at the fixed euro rate (EUR 5M 2021 + EUR 40M 2022 + USD 25M 2024), USD 76M at the
+  dollar amounts the articles state. Borderline Route B; left on WATCH because the threshold is not loosened. The caller decides.
+- Chongho Bridge (CD Finance): revenue of 3.18bn yuan seen only in a search summary; two databases disagree on funding. A Hong Kong
+  listing application is mentioned: check whether it listed. Own site 503, thebambooworks.com 403, avpn.asia bot check.
+- Player One Amusement Group: now owned by GENDA Inc. (listed), one scale indicator only.
+- Eke-Finance (EKE Group): lead revenue EUR 75.2M sits in the Route B band, no supporting strength on a page. Site has a Russian version.
+- Sarbacane (now Positive / Positive User): revenue about EUR 27M (2022) from a search summary only.
+- Grupo Lío, GCDS, Guntermann & Drunck: fit is real (hospitality, fashion collaboration, control-room technology) but no figure.
+
+WATCH with no page (lead figure unverified): Seijas Y Otero, Gastronomica Roscio, Sekai Corporate Travel, Fastfox, GS Star,
+Li-Plast Kiinteistöt Oy, Lingumi, Napier, JobGetter (investor's 'historic' list only), NowPay (site returned its title only).
+Investor page only (own site refused or unreachable): Sodtrack, Flipside Crypto, Lightfoot, Fashor, Plastic Fabricating Company.
+
+DUPS (22): already delivered 1 (Jiwa Group = Kopi Janji Jiwa); listed 2 (TomTom, Gas Natural Fenosa = Naturgy); not a separate
+company 3 (Weber-Stephen Nordic, Duferco Danish Steel, ecosio); merged away or closed 12 (TiGenix, CMOSIS, Nanda Technologies,
+TNT Express, CAPMAC Holdings, Coconstruct, Codiscope, Fliptop, Prompt Security, Capriza, Okra, Grupo Euro56); not a commercial
+prospect 1 (Kansong C&D); could not be identified 3 (FEH Group, Precise, Fego.ai). No lead came from a held source.
+
+REFUSED HOSTS (final; not requested again by any tool)
+ecncapitalcorp.com (bot check, reached by redirect from ecncapital.com); plixxent.com (bot check); sodtrack.com (429);
+hicapitalize.com (403; it also turned out to be a different company from the lead); 83north.com (bot check); lightfoot.co.uk (403);
+auctus.com (bot check); africa50.com (bot check); sentinelone.com (429, reached by redirect from prompt.security);
+thebambooworks.com (403); finews.ch (bot check); avpn.asia (bot check); sifted.eu (403).
+Not requested at all (caller's list): unquote.com (source of three leads), businesswire.com and the others named.
+Server errors, left alone after one try: chonghobridge.com 503, gs-star.com 503, lingumi.com 503, jobgetter.com 503, capman.com 503,
+platinumdermatologypartners.com 522, cantechletter.com 410, fashor.com and one sec.gov filing (page too large for the reader).
+Addresses I guessed that did not resolve (they may not exist; no setting was changed and none is asked for): napier.fi,
+sekaicorporatetravel.com, grupbatalle.com, gastronomicaroscio.it, flipsidecrypto.xyz.
+
+CORRECTIONS TO LEADS
+- ECN Capital: lead said Switzerland; pages say Toronto (Wikipedia) and Florida-based (adviser). Taken private April 2026.
+- Capitalize (Lerer Hippeau) is capitalize.io, commercial real estate AI, not the retirement-account firm.
+- Solfium is in Mexico (lead: Uruguay). Guntermann & Drunck is German (lead: France). Eco Polymer is in Shanghai (lead: United States).
+- Flipside Crypto is blockchain analytics (lead: Pharma). Cimenterie de Lukala is cement (lead: Industrial Machinery).
+- Okra, Capriza: the domains now carry unrelated sites. Fego.ai: domain for sale.
+
+NOT DONE
+- No sponsorship search for any company (the six searches went on figures and ownership). No sponsorship was found on the pages read.
+- News pages read for 2 of the 4 MAIN records (the other two sites refused).
+- Wikipedia opened six times (TiGenix, TNT Express, TomTom, Naturgy, ECN Capital, Ams-Osram); it answered each time (a seventh address, CMOSIS, does not exist: 404).
