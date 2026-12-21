@@ -1,3 +1,68 @@
 NOTES h707_queue (21 Dec 2026)
 REFUSED HOSTS (do not request; checked before each fetch):
 - given at launch, never requested: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, crunchbase.com
+- refused during this run (one request each, not repeated, no other tool used):
+  corelifemd.com (bot check), costitright.com (403), bahco.com (403; snaeurope.com redirects there), acagp.com (bot check),
+  savant.com.ar (403), raufosstechnology.com (bot check), oribi.io (403), craincurrency.com (403), ifdesign.com (403),
+  pitango.com (bot check)
+- answered 503 (not read, not retried): kafevendingmachines.co.uk, cipres.fr, entoria.fr, franchise-delineo.fr, fonderiedimontorso.it,
+  largestcompanies.com (Space Norway page), ceramica-lapaloma.es
+- did not resolve in this session: www.wichard-group.com, www.c2mac.com, cozzera.in, www.thrombx.com
+- 404 / 410 / empty: several guessed About and news addresses; eleconomista page for Proa Rent a Car (410); lafrenchtech.gouv.fr programme
+  page (loaded empty); regjeringen.no State Ownership Report PDF (too large for the reader)
+- redirects to another domain not followed: fokusasset.dk, floressence.com (domain-sale page), outcomes.com/about (to winrx.net), climater.com
+
+INPUT 80 lines. Every input name has one line: MAIN 7, WATCH 58, DUPS 15. Each MAIN/WATCH record carries "input_name".
+WebSearch used: 6 of 6 (Raufoss Technology, SNA Europe, ITEN, Fonderie di Montorso, Groupe Deck, Space Norway). Nothing read only in a
+search summary is counted as a figure; such items are labelled in `outstanding` / `exception_note`.
+No lead in this file had a held source as its only source. Leads whose only source was a refused site (unquote.com: Floressence, Fokus Asset
+Management, Fonderie di Montorso; trendstop.levif.be: three Stellantis entities) were handled without requesting that site.
+
+RESEARCHED
+MAIN (7):
+- Groupe Climater (A): revenue "more than EUR 850 million", 3,450+ staff, about 50 subsidiaries in France, Canada, Switzerland (own site; year not stated).
+  Sagard's ownership not confirmed (its portfolio list did not load); own site says led by its founders.
+- C2MAC Group, formerly Fonderie di Montorso (A, estimate): about EUR 200M expected for FY2022, about 1,000 people, 10 plants (BeBeez, 16 Nov 2022);
+  FICC / FII 70%, Comello family the rest. Figure is a forecast and older than three financial years. NOTE: watch_h328_queue.jsonl already has
+  this company as a WATCH record without figures: same company, this record adds the page.
+- Space Norway (B): state-owned enterprise under the Ministry of Trade, Industry and Fisheries with a commercial mandate (own site); the lead's
+  NOK 903M is the turnover of the subsidiary Space Norway Satcom AS (ranking list, year not stated). Group revenue not found on a page.
+- Meyer Menü (B): EUR 123M revenue, 6 kitchens, 20 hubs, Egeria plus management since 2024 (Egeria page).
+- Out West Restaurant Group (C): 100+ Outback Steakhouse restaurants in five states, largest Bloomin' Brands franchisee (H.I.G. page; H.I.G.'s
+  investment is "realized", current owner not found; own site has a 2019 copyright). Low confidence, low fit (no brand of its own).
+- SNA Europe (Bahco) (B): SEK 908M turnover of the Swedish entity (ranking list); Bahco, Lindström, Irimo on Snap-on's brand page. Snap-on's
+  ownership of SNA Europe itself was seen only in search summaries (unverified on a page). Low confidence.
+- ITEN (B): EUR 80M round of Oct 2022 led by Bpifrance funds and Groupe SEB (Goodwin release; equity share not stated); one round only,
+  earlier rounds not read on a page and not added.
+WATCH (58): see file. Closest to a route, with what is missing:
+- Outcomes (H.I.G., invested 2026): reaches about 85% of US pharmacies; one indicator only.
+- Groupe Delineo (La Croissanterie; Gimv): 651 staff; outlet count not read (site 503).
+- Overbay Capital Partners: AUM about USD 3bn (page-stated), below USD 5bn.
+- Bunkerhill Health: one USD 55M raise (Fortune headline on its own site); total not found.
+- Raufoss Technology: list turnover NOK 910M conflicts with a directory summary (NOK 137M, 31 staff); owner not shown; site refused.
+- Issuu (Bending Spoons): 100M+ monthly visitors, no revenue.
+- Primacarne (national sales rank 1,253 in Spain, no figure), Postres Lácteos Romar (rank 2,264), Santo Tomás (22 campuses; legal nature open).
+
+NO PAGE (WATCH with the lead's data marked unverified, nothing else known):
+CoreLife Healthcare (site refused), iSupplier, Emitrr (guessed address 404), Floressence, ThrombX Medical, Just Digital, Oribi (site refused),
+Fokus Asset Management, La Paloma Cerámica y Gres (own site 503; association page only), Cozzera International, Crain Currency (site refused),
+Proa Rent A Car, Origami Logic (investor site refused), Savant Pharm (site refused), Cidco (not in the readable part of Summit's page),
+Groupe Deck (search summaries only: probably Deck Développement / Wichard).
+
+LEFT OUT (DUPS 15)
+- on the master: L. Possehl & Co. (as Possehl Group)
+- listed: Enchanted Rock (ERock, Inc., NYSE: EROC)
+- not a separate company: The Toledo Edison Company (FirstEnergy), The Trinity Group (team at Howard Hanna), Stellantis Belux,
+  Stellantis e-Transmissions, Stellantis Financial Services Belux (by name; no page opened), TMK IPSCO (lead's site is tenaris.com; not confirmed on a page)
+- same company twice in the input: Bunkerhill (= Bunkerhill Health)
+- fund vehicles: Capital Alliance Private Equity (Mauritius), II and III
+- could not be identified: "Just a moment..." (a bot-check page title), EOS Finco, Equipment Leasing Services
+
+QUESTIONS FOR THE BUILD / REVIEWER
+- "Enable AI to control your browser" is the tagline of Browser Use (the lead's country field held the name): written as Browser Use.
+- The Crunchbase "USD 10bn+" range on eight small firms (recruiter, consultancies, a biotech) is plainly wrong: counted for nothing.
+- Stellantis e-Transmissions may be a joint venture rather than a plain unit: not checked on a page.
+- TMK IPSCO: TMK is Russian; if anyone revives the lead, note the compliance point.
+- check.py: all 80 names run with and without website, plus short and English forms (scratch_h707/check_out.txt). Only Possehl was on the master.
+  "The Williams Company" answered POSSIBLE - Williams Racing: a different firm (a food-industry recruiter).
+- F1 ties: none found on any page opened.
