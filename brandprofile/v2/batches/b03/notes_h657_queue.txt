@@ -1,0 +1,54 @@
+NOTES h657_queue (queue mode), 21 December 2026. Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (6): Somos Hijolusa (Route A, revenue EUR 260M+ 2025), Software Mind (Route B: nine-month
+  revenue PLN 367M, a part-year figure; also Route C), Beauty Industry Group (Route C), Summit Broadband (Route C; Orlando Magic partner),
+  JT Thorpe (Route C, low confidence: "over 20,000 skilled craftsmen" is the company's wording), THREE (Route A on documented
+  Berkshire Hathaway backing only; no figure; low confidence).
+WATCH (48): no route shown. Includes the three Clay bracket leads with nothing behind the bracket (Stixis, Steamboat, Stone Coast,
+  StartupLanes), Summit Communications (one indicator read on a page), Pyroll and HT Laser (revenue in the Route B band, no
+  supporting strength), seed and early-stage portfolio companies with no figure, two Ningxia and one Jinjiang ranking-only companies.
+
+LEFT OUT (DUPS 26)
+ already delivered / in master: Gonvarri Corporacion Financiera (check.py with gonvarri.com: ALREADY DELIVERED in b03 as Gonvarri I Centro
+   De Servicios; the name alone answers NEW, so I had researched it: the group-level record with EBITDA EUR 335M (2025) is in
+   scratch_h657/gonvarri_record_not_delivered.jsonl in case the delivered row should carry the group name and figure), ISCAR Metalworking, Highmark (Highmark Health), Datix (RLDatix), Nyrstar Belgium (Nyrstar site)
+ not a separate company: Gonvarri Solar Steel (in the Gonvarri record), Golden Agri-Resources Iberia, Henry Schein Dental, Henry Schein
+   Practice Solutions, Hitachi in the U.S.A, Hitachi Insurance Services, Océ (Canon Production Printing), Sabre Sverige AB,
+   UNIMOT Ukraine, Thomy (Nestlé brand), Bbn (BBN, Raytheon / RTX)
+ merged away: Elastagen (Allergan 2018), STRATIM (KAR), Carmot Therapeutics (Roche, Dec 2023)
+ listed: Asian Electronics Ltd. (per a 1997 IFC disclosure; current status not checked)
+ not a commercial prospect: ASIAN LION LIMITED (closed mining fund)
+ could not be identified: UK Fuels Brand, Date Declared (both text fragments, not names), Netcomm, NetMovies (not shown on the Kaszek
+   page), Expocart (not on the Phoenix Court pages opened)
+
+NO PAGE (written to WATCH with what the investor or list page says)
+ Eudonet Group, Evolution Aqua, Hotelli Iso-Syöte, UNI Energy PLC, Streami, Gatebox, Wealth Bridge, Webcomics, EUREFI, Osead, GaSonics,
+ Just Home Healthcare Services
+
+REFUSED HOSTS (final; not requested again by any tool)
+ eudonet.com (bot check; group.eudonet.com not tried, same company), rldatix.com (403), nestle.com (403), evolutionaqua.com (403),
+ hilltophotelisosyote.fi (bot check), avia-international.com (bot check), streami.co (403), ukfuels.co.uk (403),
+ datacenterdynamics.com (403), developingtelecoms.com (bot check)
+ Other failures, not refusals: hitachi.us 503; 404 on guessed addresses (baxterplanning.com/about, isosyote.com, htlaser.fi/en/company,
+ stixis.com/about-us, nyrstar.com and golden-agri.com sub-pages, cpp.canon/about-us, gatebox.ai/en/about, playtika.com/studios,
+ en.wikipedia.org/wiki/RLDatix, one ailleron.com release); gonvarri.com/en/sustainability gave a decoding error;
+ www.justhomehc.com did not resolve (a guessed domain; one such failure only).
+ No held-source lead was in the input. crunchbase.com was not fetched.
+
+WEBSEARCH: 6 of 6 used (Gonvarri, Software Mind, Summit Communications, Beauty Industry Group, Eudonet, Hijolusa).
+ Figures seen ONLY in a search summary and therefore NOT recorded as figures: Software Mind FY2025 segment revenue PLN 511.5M and
+ the 50/50 Ailleron / Enterprise Investors split and the paused Tailwind sale; Gonvarri 8,957 employees and Jon Riberas as executive
+ chairman; Summit Towers' purchase of 2,012 Banglalink towers for about USD 100M (Dec 2023); Eudonet revenue above EUR 25M (2021) and
+ enterprise value about EUR 150M; a directory estimate of USD 76M revenue for Beauty Industry Group; Hijolusa 2023 figures.
+
+POINTS FOR THE BUILD
+ - Software Mind's only counted revenue is nine months (PLN 367M): part-year figure, flagged in value_orig and exception_note.
+ - Summit Broadband's "incremental USD 100 million" is recorded as debt_funding because the page does not say it is equity.
+ - Shizuishan Shenggang Coal Coking: revenue band is my reading of its rank (kind "inferred"), not a stated figure.
+ - Sociabble's site redirects to Poppulo; Innplay Labs' site carries Playtika legal notices: neither merger is stated on a page opened.
+ - Corrections to lead fields: Doran + Minehane is Irish (Limerick), not UK; ShipShap operates in Kenya, not the USA; StartupLanes'
+   footer says India; Clientell's registered address is in Delaware; Evoke Creative is a kiosk maker, not software.
+ - check.py POSSIBLE answers read as different companies: Electralith/Electra, Streami/Stream, THREE/ThreeBond.
+ - The scratchpad venv python named in the briefs does not exist in this container; check.py was run with the system python3 -I.
+ - Records carry an extra field "input_name" (the name as it stands in in_h657.jsonl).
