@@ -1,0 +1,35 @@
+NOTES h696_queue (queue mode, 21 Dec 2026). Input: 80 names. MAIN 10, WATCH 51, DUPS 19. Every input name has one line.
+WebSearch used: 6 of 6 (Expereo, Acacium, Rebl/Pohjois-Karjalan Kirjapaino, BPX, CCRM, Lybeck). check.py run on every name with and without website, and on parent / English / short forms.
+
+RESEARCHED - MAIN (10)
+Route A: Koja-Yhtiöt Oy (EUR 140M turnover 2025, company page).
+Route B: Botify (USD 85M total funding stated on its About page, last round 2021); Bioptimus (USD 76M "funding milestone", company news headline Jan 2025; rounds not listed on the page).
+Route C: Seyntex (EUR 410M 15-year Belgian defence clothing contract + plants abroad, customers in 20+ countries); North America Central School Bus (7,400 staff, 6,200 vehicles; facts from H.I.G.'s page); Elite Dental Partners (950 staff, 75+ practices); Plantagen (input was Plantagen Logistik AB; 1,500 staff, 90 stores); Expereo (teams in 4+ countries, Fortune 500 customers; EUR 205M revenue 2021 seen only in a search snippet = estimated); Bigblue (12 fulfilment centres in 5 countries, 24M orders 2025, French Tech 120 2026); Yolda (yolda.com redirects to Murat Lojistik: 2,000 staff, 3,500 vehicles; relation between the two not stated: low confidence).
+Weakest MAIN calls, for the reviewer: Elite Dental Partners, Bigblue, Yolda (Murat Lojistik), Seyntex (no revenue or staff figure on a page for any of them).
+
+RESEARCHED - WATCH (51): no route shown on a page. Likely to qualify once a figure is found: Acacium Group (input Independent Clinical Services; Onex-owned; only a USD 1.5bn press valuation in a search snippet), CCRM Fertility (40+ clinics; owner Unified Women's Healthcare per ta.com), Brave Health (rounds on its press page add to USD 59M), R2 (5 countries, no funding figure on a page), Watu (10 countries; input was its Ugandan company), Grupo Cataratas (input Cataratas do Iguaçu), Doceree, Eleven Software.
+Researched under the group or current name (input_name keeps the lead's name): Plantagen, Acacium Group, CCRM Fertility, Grupo Cataratas, R2, Watu, Yolda (Murat Lojistik), Grow Inc, Yamy Studio, NorPaper Avot-Vallée, the three Yibin companies (Chinese names from the cnpp.cn list pages).
+
+NO PAGE (WATCH with the lead's data, unverified): Lybeck (lybeck.fi did not resolve; capman.com 503 x3); XS2Event (site returns only its name); Smart Office Solution (404); Motor Pacifico Premium (dead address); Motorauto Leganes (bot check); Movento Sarsa Valles (movento.com and sarsa.es 503); Expedial (403; unquote not requested); R2 Energy Solutions (only a past-portfolio line at Linzor).
+
+LEFT OUT - DUPS (19)
+On the master: Birla Estates Private Limited.
+Listed: Pohjois-Karjalan Kirjapaino Oyj (now Rebl Group, Nasdaq Helsinki REBL), iid (TSE Growth 6038), Showroomprivé Group (check.py; corporate site 503), BPX (NewConnect per its own history page; current status not confirmed - if delisted it is a Route C candidate).
+Not a separate company: Birla Carbon China (Jining) (plant company), Cath Kidston (Next plc; from the redirect only), SGS Belgium (by name), Scandinavian Service Partner AB SSP (by name), Grove Mill (Foley winery brand), Independent Living Services (part of Mears).
+Merged away / acquired: QVO (to Kushki 2018), Dreamer (CapitalG: ACQUIRED).
+Not a commercial prospect: Skirball Institute (NYU), SLAC National Accelerator Laboratory, Vitens-Evides International.
+Could not be identified: Neura (Pitango page refused), iKasa (not on the Incubate Fund page read), brightONE Poland (lead domain is an unrelated Chilean firm).
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS (not requested again): next.co.uk (403), pitango.com (bot check), expedial.fr (403), sgs.com (403), northamericacentral.com (bot check), motorauto.es (bot check). Not requested at all: unquote.com, trendstop.levif.be, crunchbase.com, businesswire.com, companydata.dk, finsmes.com, and the held-source sites.
+Temporary errors, not refusals (left after one or two tries): capman.com (503), corporate.showroomprive.com (503), movento.com (503), sarsa.es (503), ssp.se (503), gonnagrow.com (503), dreamvu.com (503), lybeck.fi (DNS). 404 on guessed sub-pages of several sites.
+Wikipedia: one request (Expereo, 404); not used otherwise.
+
+FIGURES SEEN ONLY IN SEARCH SUMMARIES (marked kind "estimated", source "search snippet of ..."; they count for nothing): Expereo EUR 205M revenue 2021 (mergr); Acacium USD 1.5bn valuation (Bloomberg, Nov 2023); CCRM 560 employees (old announcement); BPX PLN 244.6M revenue 2025 (bizraport, in the DUPS note only).
+CRUNCHBASE LEADS (7): the "USD 10bn+" revenue range is wrong for all of them (two research institutes, four small software firms, one unreadable site); discovery_source written as "Crunchbase cross-check".
+
+QUESTIONS FOR REVIEW
+- Bolt.Earth: the master has "Bolt" under EVs & New Mobility; Bolt.Earth (India, bolt.earth) looks like a different company; WATCH either way.
+- m2p-labs (WATCH): HTGF lists it as an exit without naming the buyer; if absorbed by a larger group it should move to DUPS.
+- Yibin Yuandong Cable (宜宾远东电缆): the name suggests a plant of the listed Far East Smarter Energy group; not confirmed.
+- Signals: news pages read for Koja, Botify, Bioptimus, Expereo, Bigblue, Seyntex (undated items) among MAIN; not for North America Central School Bus (site refused), Elite Dental Partners (no news on site), Plantagen, Yolda.

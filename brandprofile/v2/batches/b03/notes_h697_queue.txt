@@ -1,0 +1,36 @@
+NOTES h697_queue (21 Dec 2026). 80 input names, every one has a line: MAIN 4, WATCH 56, DUPS 20.
+
+REFUSED HOSTS (never requested, per launch text): unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com
+REFUSED HOSTS (met in this run, not requested again by any tool):
+  northitalia.com (bot check), valedopartners.com (bot check), viola-group.com (bot check), insidepublicaccounting.com (bot check), zaincash.iq (403)
+NOT REACHED (not refusals): 503 from btgpactual.cl, advertising.yahooinc.com, smart-solutions.com, fabriweld.com, kokkolannahka.fi (twice), largestcompanies.com;
+  521 from machalke.com; name lookup failed for taubatkompaniet.no, welight.africa, bungzie.com, bsbstaffing.com (reported only; no settings touched);
+  finder.fi page came back empty; NILIT 2023 report PDF too large; sagard.com, bvp.com, norfund.no portfolio lists do not render as page text (their data views were not used).
+No crunchbase.com page was fetched. No held-source lead in this file. WebSearch used: 6 of 6.
+
+MAIN (4)
+  North American Partners in Anesthesia - Route C (5,000+ clinicians and staff; 400+ facilities, 22 states; American Securities, current). No revenue on a page.
+  HalpaHalli (Kokkolan Halpa-Halli Oy) - Route C (about 1,250 staff; 35 stores and own logistics centre). Revenue about EUR 275M seen ONLY in a search summary of finder.fi: marked estimated / search snippet.
+  Sibelga - Route C (1,200 staff; sole Brussels grid operator, 500,000+ connections; EUR 116M investment 2025). Shareholders and turnover not read. Low fit (regulated monopoly).
+  Bump (bump-charge.com) - Route C (22,000 charging points; 1,000+ business clients incl. Nestlé, DHL, La Poste). Funding not read on any page. Note: Kima's page also lists a different 'Bump' (bump.sh, API tools).
+
+WATCH with a page read (27): NILIT (one indicator; third-party revenue estimates conflict), Elliott Davis (FY24 revenue USD 189-194M and the Flexpoint Ford deal of June 2025 seen only in search summaries: would be Route A once a page states it),
+  MAAS Aviation (EUR 42M, Egeria), Yodeck, InfoSum (a WPP company), NAEHS, North Italia (owner not confirmed), Germicopa (Florimond Desprez), Genuine Coconut, getquin, DrinkPrime, Brellium, Bravo Sierra, bsport, Inoapps,
+  Campings.com, Bukovel, BNI Madagascar, Elite Sportswear (GK Elite), upGrad GSP, R5, Rapiboy, immedio, Grw AI, IMEDICOM, EXteam, Exxellence (site redirects to xxllnc), WB Africa, Yarado, Youpret, Kolster, Smart-Services, SMARTMD,
+  SmartSystem, Brisa Technologies, BrightSide Medical Supplies, Bruno Vision Care, Yuppo, ZainCash Iraq (Forbes list only), Taubåtkompaniet (register entry only), three Yibin list companies (rank only).
+no page (WATCH, lead unverified): Smart Solutions, bsbstaffing.com, Bungzie, Movilnorte, Mts Incoming, Kokkolan Nahka, Machalke, Fabriweld, WeLight, Westgass Green Fertilizers, nilos, Dreeze, Brenig.
+
+DUPS (20)
+  on master / delivered: SOK (S Group, IN MASTER), Sioen (Sioen Industries, delivered b03)
+  listed: Blue Bird (IDX; ticker not read on a page), Signaux Girod (Euronext Growth ALGIR), CCT Telecom Holdings (now CCT Fortis, HKEX 00138), Blue Financial Services (JSE AltX per a 2007 IFC page; current status not read)
+  not a separate company: BrightRoll (Yahoo), Sodexo Live, Société Générale Produits de Bourse, Mowi Iberia, Wihlborgs A/S, SmartCompany (Private Media title), DTx Pharma (Novartis, July 2023), BTG Pactual Chile (by name; site 503), DSSD (per the lead's own note; not confirmed)
+  not a commercial prospect: Social Fund of the Kyrgyz Republic
+  not an operating company: Valedo Partners Fund II AB (by name; site refused)
+  could not be identified: CCS (Advent), Ccs Southwest (Marlin), Elk (loan schedule)
+
+QUESTIONS FOR REVIEW
+  - The five Crunchbase 'USD 10bn+' rows (Smart Solutions, Smart-Services, SmartCompany, SMARTMD, SmartSystem) are small firms or a news title: the bracket is wrong for all that could be read.
+  - check.py answers POSSIBLE - North [F1 partner] for the three 'North ...' names and ALREADY DELIVERED 'Brisa' for Brisa Technologies: different companies in each case.
+  - Mts Incoming may be the incoming agency of World2Meet (delivered b02): not confirmed. GSP is upGrad GSP; upGrad was delivered in b02.
+  - Decisions made without a confirming page, flagged in the why text: BTG Pactual Chile, DSSD, Valedo Partners Fund II, Blue Financial Services (current listing).
+  - News pages: read for NAPA, Sibelga, NILIT, MAAS, Inoapps, Bukovel, Yodeck, Elliott Davis (home page items, mostly undated); not read for HalpaHalli and Bump (signals_checked no).
