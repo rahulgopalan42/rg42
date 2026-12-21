@@ -1343,3 +1343,4 @@ launched: h670_queue | finished: h657: complete 80/80 (MAIN 6 WATCH 48 DUPS 26).
 launched: h671_queue | finished: h655: complete 80/80 (MAIN 5 WATCH 60 DUPS 15). TP Petrol under concordat to Apr 2027 (distress); Grupo SLC mostly listed SLC Agricola (listing check)
 - 21 Dec 04:40 UTC: qh.py 676 15 --tier1 wrote h676-h690 (queue left 20,594; the 110 v07 rows now quarantined are not in it); held-host scan of the new in_ files: 0 lines. Pending reordered h672-h690.
 launched: h672_queue | finished: h656: complete 80/80 (MAIN 5 WATCH 58 DUPS 17). Henan Energy Chemical Group on FY2019 figure only; Everlight Radiology owner and listing unconfirmed
+launched: h673_queue | finished: h658: complete 80/80 (MAIN 4 WATCH 52 DUPS 24). K3 Advisory figures FY May 2022 (old)
