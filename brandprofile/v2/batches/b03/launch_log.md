@@ -1325,3 +1325,4 @@ launched: h655_queue | finished: h646 relaunched 21 Dec: complete 80/80 (MAIN 7 
 launched: h656_queue | finished: h643 relaunched 21 Dec: complete 80/80 (MAIN 6 WATCH 46 DUPS 28). TruAmerica AUM Dec 2021 (old); CR Fitness to DUPS as Crunch Fitness (on master)
 launched: h657_queue | finished: h648: complete 80/80 (MAIN 6 WATCH 48 DUPS 26)
 launched: h658_queue | finished: h642 relaunched 21 Dec: complete 80/80 (MAIN 4 WATCH 48 DUPS 28). Sky Mexico integrated into Televisa cable: check separate management
+launched: h659_queue | finished: h649: complete 80/80 (MAIN 8 WATCH 47 DUPS 25). Fibrebond by Eaton and Onitsuka Tiger (ASICS division until 1 Jan 2027): same-brand check; First National Bank of Omaha WATCH (OTC holding: open user question); Vega owner unconfirmed
