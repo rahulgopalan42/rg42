@@ -1,0 +1,33 @@
+NOTES h723_queue (21 Dec 2026). Input 80 names; every name has a line.
+MAIN 3: Premia Holdings (input "Premia Re"; Route A, USD 500M+ capital raised at 2017 launch, stated on its news page; the page says "capital", not expressly equity),
+  Nissens (Route A revenue about USD 260M per the July 2024 deal announcement as reported by The Fly/TipRanks; subsidiary of listed Standard Motor Products, own brand),
+  Fitness Ventures (Route C: 123 Crunch Fitness gyms in 30 states, close to 1M members; both indicators from its own home page; franchisee of Crunch Fitness, which is on the master as a separate company).
+WATCH 61 (no route). With a page: 48. 'no page' (lead only, marked unverified): 13.
+DUPS 16: held source 1 (Skyline, Actis portfolio); could not be identified 4 (First-lien debt investments, Five Star, GHG, Casap);
+  listed 3 (Facephi on BME Growth; Commercial Bank of Iraq on the Iraq Stock Exchange per IFC; Nimbus Boats = brand of Nimbus Group AB);
+  merged away 2 (FutureAdvisor into BlackRock; COMS Interactive into PointClickCare 2018); not a separate company 5 (TUI Belgium, TUIfly Belgium, TUI fly Netherlands, FactSquared, Feedback Loop by DISQO); same company twice in the input 1 (Raziel = Raziel Therapeutics).
+
+no page (WATCH, unverified): Umiami (site 503), Verley (site 503), Software Product Creation (candidate site 503), Soluciones De Renting Y Movilidad, Solutia Innovaworld Technologies (no site known; ranking gives no figure),
+  Gianetti, Gimel (only source unquote.com, refused; gimel.it bot check), FabriQate (domain parked, for sale), Fardos.dev (no DNS), Stämm (bot check), Catch&Release (403), Kindling (AirTree list page 1 of 3 only), Fireglass (lsvp.com/portfolio 404).
+
+REFUSED HOSTS (not requested again): stamm.bio (bot check), catchandrelease.com (403), altor.com (bot check), gimel.it (bot check), cbz.co.zw (403).
+Not requested at all, as instructed: unquote.com, sec.gov, viola-group.com, trendstop.levif.be, businesswire.com, crunchbase.com.
+Errors, not refusals (not retried): largestcompanies.com 503, umiami.com 503, verley.com 503, spcnet.es 503, m247.com 530, cibeg.com (empty pages), 404s at facephi.com investor paths, kitchenhouse.jp/company, lsvp.com/portfolio, axcel.com/companies/nissens, bgf.co.uk/portfolio/mach42, reasonlabs.com/about, nissens.com about path, hessnatur.com corporate path, ui-investissement groupe-anvi.
+Hosts that did not resolve from this session (reported, nothing to change): fardos.dev, www.henri-raffin.fr, www.feedbackloop.com, www.primeriskpartners.com.
+Wikipedia: not requested.
+
+WebSearch: 6 of 6 used (Nissens, hessnatur, Veesion, Firefly Health, M247, ReasonLabs).
+Figures read only in a search summary and marked kind "estimated", source "search snippet of ...": Firefly Health funding (about USD 57M), hessnatur revenue (EUR 72.4M FY2024/25). Not used as figures: modelled ReasonLabs estimates; M247 ownership change (Moco Bidco, Dec 2025) noted in exception_note only.
+Lead figures I could not open myself (largestcompanies.com 503) kept as the lead's: Purac AB, SDK Shipping A/S, Pohjola Rakennus Oy Uusimaa (all about USD 83M, Route B band, no supporting strength: WATCH).
+
+Points for the reviewer:
+- Commercial International Bank (CIB, Egypt) is in WATCH only because no page confirmed its listing (IFC page: "several public offerings"; cibeg.com came back empty). It is very probably listed: check before any use.
+- SDK Shipping: ultimate parent United Shipping & Trading Company (USTC) is IN MASTER; its parent SDK FREJA agreed on 17 Dec 2026 to sell FREJA Transport & Logistics to Kuehne+Nagel.
+- NileDutch: NPM sold in 2021; the buyer is not named on the page opened; if it was absorbed by a listed line it should go to DUPS.
+- Compusearch: acquired by ABRY Partners per JMI; current name and owner not checked.
+- hessnatur: sale by Capvis to Wourth Group (Verdane-backed) announced 2026, closing not confirmed.
+- Premia: the Elevation Re sidecar (USD 265M+ third-party commitments) and "managed capital over USD 1bn" are not the company's equity and were not added to the USD 500M.
+- Firefly Health: the lead said India; Premji Invest's page says US.
+- Leads from investor pages that turned out exited or stale: Kitchen House (JAFCO, M&A exit, buyer unknown), Pressed Petals (H.I.G., status unknown), Combustibles Ecologicos Mexicanos (IFC 2001), Commercial Bank of Zimbabwe (IFC 1998).
+- check.py: every name NEW, or POSSIBLE with a different company (Skyline, SOKO, Kinde, Spark, Premier Forge, Prime Risk); no F1 partner hit.
+- Scratch: scratch_h723/ (helper scripts only; no web pages saved).

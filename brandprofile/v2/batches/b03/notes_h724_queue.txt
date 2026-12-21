@@ -1,0 +1,49 @@
+NOTES h724_queue (21 Dec 2026). Input 80 lines; every name has one line.
+
+RESEARCHED
+MAIN (2): Lácteas García Baquero (Route A: Grupo García-Baquero sales EUR 515M, 2024, Mercasa table citing Alimarket; estimate);
+  Manx Telecom (Route B: revenue GBP 81.47M is FY2018, older than three financial years, flagged; sale to CVC DIF and JT agreed 24 Oct 2025,
+  closing not confirmed). Manx Telecom is a weak B: reviewer may prefer WATCH.
+WATCH (55): 40 with a page read (FieldAssist ARR USD 8M; Finch; Fides; First Star Logistics; FISEC Global; Fire Point; FireFlink; Makers;
+  Noa Noa; Virtuo Technologies; KK Fund; Fittr; Tangelo; Suplyd; Priority Solutions; Commercial International Life Insurance;
+  Ginefiv; concept3d; GAIN Credit; Mandata; node.energy; Visiperf; Reeco; Klleon; Kinoxis Therapeutics; Tanya Moss; Sure Chill; Pro-Pet;
+  Highberg Group; GKN Wheels & Structures; Causal Labs; Volta Medical; Refineintelligence; Fixmycurls; Swypex; Hild (EUR 103M,
+  2016 or earlier); Länsilinjat; Stratesys Technology Solutions).
+NO PAGE (in WATCH, unverified, 15, plus 2 name-only): Ubaldi; Concardis; G2RL; hg medical; Fifth Element Agro; FireGen Biomedicals; FiveStars; Lácteos Martínez;
+  Suni Oy (ranking row EUR 75.8M only); Stern Motor; Nonna Group; Taxflow; Global Attractions SPI; Unibind; Celequest; Kinosec and Kinsyn
+  (investor list gives a name only).
+
+LEFT OUT (DUPS 23)
+already delivered / in master: Flexera Software (Flexera, b03); Confie Seguros (Confie, master).
+listed: Cathay Industrial Biotech (STAR Market 688065).
+not a separate company: Signode Sweden AB (Crown Holdings); Sika Sverige AB; Spark Foundry Agencia De Medios and Starcom Mediavest Group Iberia
+  (Publicis Groupe); UCB Biopharma and UCB Developed Brands (UCB); Wilhelmsen Chemicals AS (Wilh. Wilhelmsen); Fieldwire by Hilti (Hilti, in
+  master); Condeco (rebranded Eptura Engage).
+merged away / acquired: RedBend (Harman, 2015); Findly / Symphony Talent (Harver, Sep 2026); Causal (Lucanet); Fiduciaria de Occidente
+  (business spun into Aval Fiduciaria, 1 Jan 2026); klout / Kauli (DNX: acquired); Galera (Obsidian Therapeutics, Apr 2026); Process Sensing
+  Technologies (DwyerOmega, Nov 2024: read in search summaries only).
+not a commercial prospect: the two COMASEL rural electrification concession vehicles in Senegal (wholly owned by Morocco's ONE).
+could not be identified: FL Hawk; Flash Charm (borrower names from SEC filings; sec.gov not requested).
+held-source leads: none in this input.
+
+REFUSED HOSTS (not requested again): ubaldi.com (403); ucb.com (403); astorg.com (429); dwyeromega.com (403); processsensing.com (bot check on
+  second page); automation.com (403); movento.es (403; sternmotor.es redirects there); suni.fi (bot check); nonna.fi (bot check);
+  peleman.com (bot check); articulo14.es (403). Not requested at all, as instructed: unquote.com, businesswire.com, sec.gov,
+  trendstop.levif.be, aeainvestors.com, pitango.com, crunchbase.com.
+Did not resolve (DNS; not a site refusal, nothing changed): fiduoccidente.com, fifthelementagro.com, firegenbm.com, surechill.com.
+503: lacteosmartinez.com (twice), unibind.com. basalt.com redirects to an unrelated host (not followed).
+Wikipedia answered normally (UCB, Manx Telecom, Red Bend); several articles do not exist (404).
+
+WEB SEARCHES: 6 of 6 used (Fiduoccidente; Process Sensing Technologies; Stratesys - returned only Stratasys; García Baquero; GAIN Credit;
+  Manx Telecom). Facts seen only in a search summary are marked so in the records (PST acquisition; Manx 2019 price; García Baquero
+  president, 400M / 65 countries and hotel entry: not used as facts).
+A PDF from mercasa.es (public, one page) was read with the file reader after WebFetch returned it as binary; nothing saved to the batch folder.
+
+LEADS SEEN, NOT RESEARCHED (check.py NEW): Eptura (11,000 customers, 25M+ users); DwyerOmega (Arcline); Harver (Rubicon Technology
+  Partners); Lucanet; Aval Fiduciaria (Grupo Aval unit, about COP 201 billones under management; same brand as a listed parent);
+  moveero; Zinobe; Ginemed; Mercasa 2024 dairy table: Queserías Entrepinares 645, Schreiber Foods España 508, Grupo TGT 467.2, Iparlat 425,
+  Industrias Lácteas Asturianas (Reny Picot) 860, Capsa Food 867.1, Calidad Pascual 880 (EUR M; not checked with check.py).
+
+NOT DONE: news pages for WATCH records (only MAIN records and where the page was at hand); Tangelo's link to Zinobe; whether moveero is the
+  renamed GKN Wheels & Structures; Concardis, FiveStars, Celequest status (no page opened; nothing written from memory).
+check.py run with python3 -I (the venv named in the briefs no longer exists) on every name, with site, without suffix, and on parents.
