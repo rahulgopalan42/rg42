@@ -1,0 +1,55 @@
+h692_queue (queue researcher, 21 Dec 2026). INPUT in_h692.jsonl: 80 lines, all handled.
+Result: MAIN 10, WATCH 52, DUPS 18. WebSearch used 6 of 6. check.py run on every name with and without website, and on brand, parent and
+short forms (python3: the brief's venv path no longer exists). No lead came only from a held source.
+
+MAIN (10): Scholt Energy (A, revenue EUR 1.885bn 2024 from a registry-data site), Valency International (A on FY2022 revenue USD 630m, old;
+ also C: 2,600 staff, 22 countries; input was its Ivory Coast entity), Eurofeu (C: 2,500 staff, 50 agencies), BETWEEN Group (C: 1,300 staff,
+ six countries), Nelson Global Products (C: 3,500 staff and 23 plants, 2021 figures), CareCentrix (C: 22m members, Forbes midsize-employer
+ list), BetterPlace (C: six countries, named enterprise customers), SEC Jewellery (A only on its own site's undated "$8B turnover" claim),
+ Neptune Retail Solutions (C: ten named retail chains, bought Quotient for USD 430m), i247 (C: 1m vehicles managed, six named leasing majors).
+WATCH (52): Dinii, Gokuai, Walking on Earth, Puppis, Ziener Technology, Naturpak, Gamasonic, Belorusski Bank Malogo Biznesa, Eurodommages,
+ EHE Health, Whalebone, Kaso, Sasaki Reika, BOLDLY (SB Drive), BestPeers, Betty Blocks, Matadero Frigorífico Avinyó, Matadero Frigorífico
+ del Cardoner, Yibin Shunmao, Yibin Songrong, Hybrid, Lockbox, Zetcom, Hydroleap, Diri Care, Golden Bay Air, Warwick Capital Partners,
+ Purple Metrics, Zimplistic, Gamo, Whisker Labs, Keele Oy, SC Machinery, Beyond, BigStep, Bonfire Studios, CarWise, locr, Zunibal, NanoGhost,
+ Hylium Industries, Good Food Technologies, WASK, QuadMinds, Velogic, Ziyun, Gandi, Eurofiere, Whistlelink, Kekäle, Bio Care Dental Implant,
+ Biocartis.
+
+Left out (DUPS 18):
+ on master / delivered: Eide Bailly Advisory (Eide Bailly, master), SEBN (delivered b03), Scania BeNeLux (Scania, master).
+ listed: Santen (Tokyo; stock code not shown on the page opened), Akastor ASA (Oslo Børs).
+ not a separate company: Air Products AS (Norwegian unit of Air Products).
+ closed or merged away: Bolster (wound down 2025), Dicerna (Novo Nordisk; from the lead only), MyInterview (Radancy), Digital Assets Data (NYDIG 2021).
+ vehicles: Varcando Limited (feasibility-study vehicle), Bereby-Finances (holding of SOGB).
+ not a commercial prospect: SBK Augsburg office, SCARE.
+ Russian: Schenker Russija AG.
+ could not be identified: Ditto AI, Einstein, Belvedere Nursing Home.
+
+Points for the reviewer:
+ - CareCentrix owner: a search summary says Sycamore Partners (standalone since Aug 2025, after Walgreens Boots Alliance). Not read on a page
+   (businesswire.com is off limits, mergr.com 403), so ownership is "requires verification" and the signal is marked inferred, source 'search snippet'.
+   The USD 1.5bn revenue seen in database summaries is not used.
+ - SEC Jewellery: the only figure is the home page's "$8B" annual turnover, undated and unaudited (bullion trading). conf low; needs a second source.
+ - Valency: revenue is FY to March 2022 (older than three financial years). BII equity USD 15m (2023) is one round, not a total.
+ - Neptune: the USD 430m is the price of Quotient, which it bought; recorded as transaction_value with that wording, not as Neptune's size.
+ - BetterPlace and i247 are thin Route C cases (no staff or revenue on a page for BetterPlace; i247 has 270 staff). QuadMinds, with a similar
+   profile but no sign of offices or funding, was left on WATCH.
+ - The two Matadero records carry revenue only by ranking position (the elEconomista page hides their figures): kind "inferred", WATCH.
+ - EHE Health (Consello Capital, 200+ network clinics) and Warwick Capital Partners (AUM not published) are the WATCH names most likely to
+   qualify with one more figure. Hybrid's parent EAB was delivered in b03.
+ - Einstein: the lender's description ("SaaS collaborative work management software") fits a holding-company name; if it is Smartsheet, that is a
+   current F1 partner (McLaren) per check.py. Not confirmed on a page.
+ - Belorusski Bank Malogo Biznesa: Belarus; sanctions exposure not checked. Gamo: air guns, category normally barred.
+ - Clay and Crunchbase figures were kept only as "estimated" fin rows (BETWEEN's Clay bracket of 500K-1M is plainly wrong for 1,300 staff).
+
+no page (lead kept, unverified): Naturpak, Eurodommages (frame page only), Keele Oy, Hylium Industries, Good Food Technologies, Eurofiere (empty page),
+ Bio Care Dental Implant; no page of their own (investor or ranking page only): Ziener, Zetcom, Velogic, Zimplistic, Lockbox, locr, Yibin Shunmao,
+ Yibin Songrong, both Mataderos, i247.
+
+REFUSED HOSTS (not requested again): given at launch and not requested: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com.
+ Met in this run: nazca.es (bot check), naturpak.com (bot check), hylium-industries.com (403), goodfoodtechnologies.com (403), velogic.net (403),
+ mergr.com (403). Each was requested once.
+Server errors or missing pages (not refusals): largestcompanies.com 503, zienertech.com 503 (not retried), 404s on sub-pages of kaso.fi, scholt.com,
+ nelsongp.com, bettyblocks.com, betterplace.co.in, biocartis.com, gandi.net, wask.co, rotimatic.com, sc-m.jp.
+Hosts that did not resolve (reported only; probably do not exist): www.keele.fi, biocaredentalimplant.com, www.zetcom.lv, www.matadero-avinyo.com.
+Not opened: crunchbase.com, linkedin.com, the two Deloitte Fast 500 PDFs, the two SEC lender filings, innoforest.co.kr, Wikipedia.
+Leads for later runs: Consello Capital portfolio; Radancy (MyInterview's owner); Intercultures / SOGB (Ivory Coast rubber).
