@@ -1,3 +1,50 @@
-NOTES h674_queue (21 Dec 2026)
+NOTES h674_queue (21 Dec 2026). Input 80 names: MAIN 8, WATCH 57, DUPS 15. Every input name has one line (field input_name in MAIN/WATCH).
+check.py run on all 80 names, with website where given, and on about 140 alternative, English and suffix-free forms (system python3: the brief's venv no longer exists).
+check.py answers that needed a decision: "DOXA" = ALREADY DELIVERED is the Swiss watchmaker Doxa, a different company (DOXA Insurance researched);
+"EssenceMediacom" ALREADY DELIVERED (Swedish entity -> DUPS); "NCC" matched NCC Holding of Abu Dhabi, a different company (NCC Property Development Oy -> DUPS as a unit of the NCC group);
+"MGM Resorts" F1 PARTNER (MGM Grand -> DUPS); "Hi-Lex Corporation" LISTED? (HI-LEX ACT is its subsidiary with its own name: kept, parent marked).
+No lead came only from a held source.
+
 REFUSED HOSTS (final, not requested again by any tool):
 - bancofibra.com.br (403)
+- banbif.com.pe (403)
+- prikentik.be (403)
+- doverfuelingsolutions.com (403)
+- dovercorporation.com (403)
+- m-chemical.co.jp (403)
+- gideon.ai (home page opened; /news answered 403: nothing further requested)
+- aaravsolutions.com (bot check page)
+- empresasfamiliares.pt (bot check page; this is the lead page for Ivens)
+HTTP 503 on two tries, then left (not read by any other tool): waukeshabearings.com, act.mitsui-kinzoku.co.jp, www4.miyajidenki.com, aaaglobaltech.com, goodtcells.co.kr, propigs.be. insyte.es answered 503 once and opened on the second try.
+Did not resolve in this session (reported, no settings change asked): tech-anastasia.com, interatlanticfish.com, proost.be. donovanfoodbrokerage.com (guessed) answered 521.
+Too large for the page reader: the Fidus SEC filing (Donovan Food Brokerage lead).
+Wikipedia opened normally today (about 12 requests).
+
+WebSearch: 6 of 6 used (Element Logic revenue; Giacom revenue; Trovata funding; Ubitus funding; Mitsui Kinzoku ACT sale; A&E Real Estate).
+Figures seen ONLY in a search summary and marked kind "estimated", source "search snippet of ...", or kept out of fin:
+- Element Logic revenue EUR 578M (2025) / EUR 549M (2024): not found on the company pages opened. In MAIN on Route C indicators only; needs the annual report page.
+- A&E Real Estate: default on a USD 506M CMBS loan, stake sold at about six cents on the dollar, 10,000 to 15,000 apartments: in distress/outstanding as unverified, not in fin.
+- Ubitus: database total of about USD 169M including a grant: not used.
+- HI-LEX ACT: the seller's loss on the sale: in distress as a search summary.
+
+MAIN (8): Giacom (A, revenue GBP 417.5M FY Mar-2024); HI-LEX ACT, formerly Mitsui Kinzoku ACT (A, revenue JPY 95.8bn FY2024; sold to listed Hi-Lex in 2025);
+Banco G&T Continental (A, revenue GTQ 5,707M 2023 from Wikipedia; GTQ is not in the rate table, converted at the rate the same page implies; listing status not confirmed: low confidence);
+CTERA (A, USD 100M stated total as of 2018 on Wikipedia: exactly at the threshold, estimate); Trovata (B, USD 80M stated total, July 2025; support: growth rankings and bank investors);
+Zhongneng Lianhe / 众能联合 (C: 2,000+ staff, 350,000+ machines; its "6bn+ cumulative financing" has no currency or equity split and is NOT counted as equity);
+Electropoli (C: about 1,230 staff as my sum of six site figures, 4 countries, named customers; owner not found); Element Logic (C; see above).
+
+WATCH, researched on a page (44): DOXA Insurance Holdings, Fibus, Avery Weigh-Tronix (input "Weigh-Tronix"), TTSP HWP, A&R Group, Thawani Pay, Banco Fibra, Ubitus, Academy Securities, MagnaCare,
+Cohda Wireless, Gideon, FH Ortho, DMC (Dollfus-Mieg), evasys (Electric Paper), 5 Star Nutrition, A&E Real Estate, Biodock, Cofactor Genomics, KapitalKontroll (Norway, not Denmark), Levation Pharma,
+Life Therapeutics, GOKKO, Pantys, SOCAPURSEL, TwoDots, Truckzter, Trueflaw, A-List Therapy Group, ABM Pharma, Fifth Domain, The Fashion Kingdom (site looks dormant), FILAB, Kappa optronics,
+Ismael Andrés, Zion Healthcare, Parco, Biographer, Maillis Group (maillis.com redirects to fromm-metals.com: may have been absorbed), ISP, Mitsubishi Rayon (existence as a separate company not confirmed),
+Tuoan Construction, Wanda Guomao (first on a Shandong provincial list: worth a second look), Boost Insurance.
+
+no page (13, in WATCH with the lead's figure unverified): Waukesha Bearings, Wayne Fueling Systems, Mianyang GiaStar Magnetic Material (site shows only the name), A Tech / Anastasia Technologies,
+Prik & Tik, Proost, Interatlantic Fish, Propigs, Miyaji Electric, AAA Global Technologies, Good T Cells, Aarav Solutions, Donovan Food Brokerage.
+
+DUPS (15): listed 1 (BanBif, Lima); not a separate company 4 (MGM Grand, EssenceMediacom Sweden, NCC Property Development Oy, Insyte); merged away 1 (Boomtown);
+single-project vehicle 2 (Túnels Barcelona Cadí, SOCOPRIM); not a commercial prospect 3 (MTA, Michigan Nanotechnology Institute, Michigan Restaurant & Lodging Association);
+could not be identified 4 (Crowdamp, Fenfenriji, Mixtails Media, Ivens).
+
+Not done / weak points: news page read for 18 of the 65 MAIN and WATCH records (signals_checked "yes"); sponsorship searches not run (search limit); the Crunchbase "USD 10bn+" ranges on seven leads are group
+or erroneous figures and count for nothing; owners of Electropoli, MagnaCare, Maillis, Kappa optronics and DOXA not confirmed; Michigan Nanotechnology Institute and Mixtails Media were decided without opening a page.
