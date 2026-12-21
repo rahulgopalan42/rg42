@@ -116,6 +116,11 @@ researcher's reading), Zen-Noh Global (co-operative unit), Beijing Xinfadi Marke
 check.py only), h716. Tropical Marketing Associated (Route A with 4 staff, owner unknown: review), FinThrive (debt unverified),
 h721. ACCESS SLIP h721: after equashield.com answered 403 the researcher requested equashield.co.il once (did not resolve,
 nothing read, nothing used); from h736 the launch wording spells out that a company's other domains are covered by its refusal.
+Premia Holdings (USD 500M+ capital raised: confirm equity), Nissens (Standard Motor Products, own brand, marked), three h723 revenue
+figures are the lead's (largestcompanies.com 503: count for nothing), CIB Egypt (WATCH, probably listed), h723. Manx Telecom
+(FY2018 revenue, sale to CVC DIF and JT closing unconfirmed: probably WATCH), h724. Next Kraftwerke (Shell unit with its own brand;
+Shell is a Ferrari partner: kept and marked), Power Home Remodeling (revenue in a search summary only: WATCH, right), h722.
+Marktlink Capital (WATCH; its group brand supports the Dutch GP: marked), seven MAIN rows on indicators only (Sorli low), h725.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
