@@ -109,7 +109,11 @@ h713. Fibe (IPO prospectus filed 30 June 2026: check whether it has listed), own
 Fetch Pet Insurance, Emerald Clinical, h719. Launch wording from h729 adds mergr.com. Zongshen Industrial Group and Zhejiang
 Hengyi Group (private parents of listed companies), Tiense Suikerraffinaderij (Südzucker, own brand, marked), h717. Grupo
 Safamotor (revenue inferred by the researcher: counts for nothing), eight WATCH rows possibly listed or units of delivered
-companies (DIH, Webcash, Perfecto, SAG Manufacturing, GPI Systems ...), h714.
+companies (DIH, Webcash, Perfecto, SAG Manufacturing, GPI Systems ...), h714. ECN Capital (TSX-listed unless its
+take-private has closed: check), PLIXXENT (2019), Les Fils Dreyfus (AUM only in a snippet), h718. ENTERSOFTONE (Hg deal just over
+EUR 1bn: check it is the company's own valuation), Nedac Sorbo Mascot (undated, low), h720. FDH Aero (lead link is the
+researcher's reading), Zen-Noh Global (co-operative unit), Beijing Xinfadi Market (low fit), Yunnan Yuntianhua (listed per
+check.py only), h716.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user

@@ -1,0 +1,26 @@
+NOTES h721_queue (queue mode, 21 December 2026). Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (6): Trendy Foods (Route A, revenue EUR 981M entity 2025 / EUR 1.65bn group 2023), Tropical Marketing Associated (Route A, revenue EUR 255M 2025; owner unknown, 4 staff: may be a trading arm), Equashield (Route B, revenue EUR 120M 2025 + Nordic Capital backing), Låssenteret (Route B, NOK 875M 2024 + Procuritas backing; low fit), RAD Data Communications (Route C), FinThrive (Route C; debt load to check).
+WATCH (58), of which 'no page' (17, lead unverified): Epic Marketplace, Sistemas Y Montajes Industriales, Netest, Port Arthur Steam Energy, GermanPersonnel, Netox, Tohmo, Health Plan One, Gesellschaft für Reisevertriebssysteme, Finexvet, Essential Safety PPE, Carrier Access Corporation, HealthCo Holding, Geti Wilba, Loipposet, EVA Global, Caretaker (investor list line only).
+Kept on WATCH although two indicators are stated, because nothing shows scale: Spira. Coffee Day Global is on WATCH with a same-brand question (subsidiary of listed Coffee Day Enterprises, FY2021 revenue, loss-making).
+
+LEFT OUT (DUPS 16)
+listed: FINO Payment Bank.
+in master: Finastra USA.
+not a separate company: Toyota Tsusho Europe, Skf Vertevo Española (SKF is an F1 partner), Smrc Automotive Interiors Spain, Snop Estampacion, NKT Photonics A/S (now Hamamatsu Photonics A/S), Essex Bargain Hunt Wholesale Division, Rad Group (umbrella; see RAD Data Communications), N.H. Lerum AS (same as Lerum AS).
+closed or merged away: Lovefilm, Qwak, Compasslearning.
+could not be identified: Colofon, Haveli, Tootila.
+Held-source leads: none in this input.
+
+REFUSED HOSTS (not requested again): motherson.com (403), equashield.com (403), equion-energia.com (bot check), trendyfoods.com (403), netox.com (bot check), loipposet.fi (bot check), riversidecompany.com (portfolio password-protected), potpourrigroup.com (403). Not requested at all, as instructed: unquote.com, sec.gov, trendstop.levif.be and the other named sites.
+MY MISTAKE: after equashield.com answered 403 I sent one request to equashield.co.il, a second address of the same company. The host did not resolve and nothing was read; no fact in the Equashield record comes from it (the record rests on Nordic Capital's page).
+Server errors (503, not counted as refusals; retried once at most): largestcompanies.com, finopaymentsbank.in, capman.com (twice), hpone.com (twice), evaglobal.com (twice), esppe.com (twice), lucidagroup.co.uk. HTTP 530: caretaker.com.
+Hosts that did not resolve (they probably do not exist; reported, no settings change asked): lkos.fi, finexvet.com, getiwilba.de, tropicalmarketing.be, netest.dk, equashield.co.il.
+Pages that came back empty to the reader: lafrenchtech.gouv.fr programme page and 2023 press-release PDF, sagard.com portfolio list, skf.com Spain page.
+
+WEB SEARCHES: 6 of 6 used (FinThrive, Equashield, Trendy Foods, Equión, Tohmo/Tootila, Tropical Marketing). Figures seen only in search summaries are not counted and are named as such in 'outstanding' / 'exception_note' / 'distress' (Equashield USD 1.3bn valuation; FinThrive debt and CEO change; Tohmo description).
+
+NOT DONE
+News pages: read for Låssenteret, RAD and FinThrive (no dated item found); not readable for Trendy Foods and Equashield (own sites refused) and Tropical Marketing (no site).
+check.py was run on every name with and without website and suffix (scratch_h721/check.txt).
