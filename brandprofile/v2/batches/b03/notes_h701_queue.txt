@@ -1,0 +1,34 @@
+NOTES h701_queue (queue mode, input in_h701.jsonl, 80 names). Researched 21 December 2026.
+
+RESULT: MAIN 6, WATCH 52, DUPS 22. Every input name has one line (records carry "input_name" where the company is written under its current name).
+
+MAIN (route met)
+- Sofinord (France; ARMONIA, ICTS Europe, Aeria, LMB): Route A revenue, EUR 1.7bn stated on sofinord.com (year not stated, page copyright 2021); 35,000 staff, 28 countries.
+- Brasil Olhos Participacoes S.A. = Vision One (Brazil, eye hospitals): Route A revenue, "over BRL 1 billion" in IFC's 2026 disclosure; controlled by XP Private Equity; IFC put in USD 50M in July 2026.
+- Fairmat (France, recycled carbon fibre): Route B funding, equity EUR 69.1M = USD 76M, rounds ADDED by me from the company's own release (seed 8.6 + Series A 34 + Series B equity 26.5; the EUR 25M EIB venture debt left out). Bought Bonna Sabla in Dec 2026.
+- NWN (US, IT and cloud communications; American Securities): Route C (1,000+ staff, 14 US sites, 5,000 enterprise customers). The "over USD 900M gross revenue" figure was seen only in a search summary: marked estimated, source 'search snippet of ...'.
+- Ourvita (input name Farmaceutici Procemsa; Investindustrial): Route C (nearly 3,000 staff, 15 plants in 7 countries). Ourvita's site says the first Procemsa Group business was Farmaceutici Procemsa (Turin, 1939) and that Ourvita was formed in 2024; it does not use the words "formerly Procemsa".
+- Energy Pool (France, electricity flexibility): Route C (8 GW under operations, about ten countries); weakest of the six: no revenue, staff or owner on a page; low confidence.
+
+WATCH (no route shown): 52, see file. Several have one scale indicator only (Brigit 15M users, Channel Talk 256,574 customer companies, ChowNow 22,000 restaurants, Cin7 8,500 customers, Checkmk users in 50 countries, Zamara 8 countries, Revelo 2,500 clients).
+'no page' (no page about the company opened; lead figure unverified): CentoSquare Uk (host did not resolve), Chend Healthcare solutions (HTTP 503), Eazypg (HTTP 503), FoodFlow (no website known; French Tech page returned empty text), Ecocem (own site 403; figures only in search summaries of database profiles), Kotanen Logistic Oy (bot check; member list only), Kotiranta Property Oy (member list only), Incubate Fund India, Empower Financial (empower.me did not resolve; tilt.com opened as a possible successor brand but the link is NOT confirmed), Zyp Technologies (investor page only), Yinfeng Investment Group and Yingshubao (ranking page only).
+
+DUPS (22)
+- not a commercial prospect: nine Stanford University units (Crunchbase revenue-range rows carrying the university's figure); Sofico (Walloon infrastructure body).
+- listed: York Timbers (JSE: YRK).
+- not a separate company: Sodexo Belgium, Lightera Denmark ApS (Lightera already delivered), Mindshare Sweden AB (WPP), Neinor Sur (by name; not confirmed on a page).
+- merged away or closed: Earn.com (Coinbase), Octalica (Broadcom), mbmSystems (HTGF exit 2012), Retargetly (site redirects to Epsilon).
+- already delivered: Centro (= Basis Technologies, per FTV Capital's page).
+- could not be identified / confirmed: EDDA (Vision Fund address names no companies), Nervacero (probably Celsa Group's plant, Celsa is IN MASTER; celsagroup.com refused, so not confirmed).
+
+check.py: all 80 names NEW except Empower Financial (POSSIBLE Empower retirement services: a different company). Extra checks: Lightera ALREADY DELIVERED; Basis / Basis Technologies ALREADY DELIVERED; Celsa Group IN MASTER; Coinbase F1 PARTNER; Upbound Group and WPP LISTED?; "Channel Corporation" POSSIBLE Channel 4 / Channels Television (other companies). Ourvita, Vision One, Sofinord, NWN, Fairmat, Energy Pool, Darize: NEW with and without website. No F1 tie found for any MAIN company.
+
+Held sources: no lead in this file had a held source as its only source (the unquote.com and trendstop.levif.be leads were researched from other pages; those two sites were not requested).
+
+REFUSED HOSTS (not requested again): kotanen.fi (bot check), visionone.com.br (bot check), favillini.it (bot check), celsagroup.com (403), ecocemglobal.com (403), channelfutures.com (403), investor.upbound.com (403), thebusinessdesk.com (pay wall after the opening lines; only those lines used). Not requested at all: unquote.com, businesswire.com, trendstop.levif.be, crunchbase.com, linkedin.com.
+Other failures (not refusals): empower.me, centosquare.uk, www.harvestb.com.au did not resolve (reported only; nothing to change); www.procemsa.com DNS error twice; eazypg.in, chendhealthcaresolutions.com, yinfeng.com.cn HTTP 503; several 404s (sofinord news, nwn.ai/news, neinorhomes investor page, investindustrial portfolio, revelo /about, cin7 /about); lafrenchtech.gouv.fr and breakthroughenergy.org portfolio addresses returned no usable text.
+
+WebSearch: 6 of 6 used (NWN revenue; Ecocem; Sofinord; Façades & Glazing Solutions; Procemsa; Yinfeng). Figures seen only in search summaries are marked kind "estimated", source "search snippet of <url>" (NWN revenue, Ecocem revenue and funding).
+
+Not done / to verify: year of Sofinord's revenue and its owner; Vision One's revenue year and news (site blocked); signals_checked is "yes" only for Fairmat, Ourvita, NVision, Globeteam, Ebb Carbon, Obligo, glueckkanja, Enboarder, Kotivara, ChowNow; news pages for Sofinord, NWN, Vision One and Energy Pool did not open or carried no dates. Globeteam appears to have become Darize after Norvestor's exit (redirect only; not stated). Façades & Glazing Solutions is no longer on CoBe Capital's site: current status unknown. BRAC Afghanistan Bank and Brasilfactors rest on IFC pages from 2006 and 2011.
+Scratch: scratch_h701/ (helper scripts only; no web pages saved). Git not run.

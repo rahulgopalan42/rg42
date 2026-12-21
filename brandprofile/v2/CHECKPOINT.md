@@ -77,7 +77,17 @@ h693. Seqens (restructuring completed Dec 2026: read the distress note), Shipt (
 NextPharma, GBNA Santé, Lokaltog (probably publicly owned) (owner or figures weak), Shanghai Rural Commercial Bank (WATCH, probably
 listed in Shanghai: check), Septentrio (owned by Hexagon, an F1 partner per the researcher: review), master "EMS" possibly
 Electronic Merchant Systems (review), h694. SERFIM and Molgas Energy (indicators only; SERFIM's EUR 520M a snippet, marked
-estimated), Matkahuolto (thin Route B), Silverline and Biosev (listing to verify), h695 (news read for 5 only).
+estimated), Matkahuolto (thin Route B), Silverline and Biosev (listing to verify), h695 (news read for 5 only). Botify and
+Bioptimus (Route B with funding under USD 100M: the build decides), Elite Dental, Bigblue, Yolda, Seyntex (weakest Route C),
+Expereo (no page-stated revenue), h696. Sibelga (Brussels grid operator owned by municipalities: public body?), HalpaHalli
+(snippet figure, marked), four DUPS decided without a page (BTG Pactual Chile, DSSD, Valedo Fund II, Blue Financial
+Services), h697. intelliflo (no F1 deal of its own, check.py NEW; its buyer Carlyle is a Red Bull Racing partner: the open question
+of companies whose owner holds an F1 deal, kept and marked), Snef (EUR 786M from a registry-data page: check which site), Ginger CEBTP (owner unconfirmed), Bostavan Wineries (may
+be part of listed Purcari: unread), h699. BON BNPP Consumer Finance (six-month revenue: part-year, should not count; BNP
+Paribas brand: same-brand review), Aprilice (parent Sonepar on the master, marked), ITG (Route C, no page revenue), Sony Life
+and Southern Power (DUPS as same-brand units; Sony Life's parent link not read on a page), ImmuneOncia (WATCH, probably listed),
+h698. Ekwateur (snippet figure: should not count), CFL (Luxembourg state railway), SEGE (owner not found), E2E Rail (listing
+inferred), Stadtwerke Köln (left out as the holding of RheinEnergie, which is on the master), h700.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
