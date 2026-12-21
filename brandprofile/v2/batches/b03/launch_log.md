@@ -1341,3 +1341,4 @@ launched: h668_queue | finished: h652: complete 80/80 (MAIN 5 WATCH 53 DUPS 22).
 launched: h669_queue | finished: h654: complete 80/80 (MAIN 4 WATCH 51 DUPS 25). Immunic probably listed; Carbon Engineering probably owned by a listed group; Terrazas de los Andes (LVMH, marked)
 launched: h670_queue | finished: h657: complete 80/80 (MAIN 6 WATCH 48 DUPS 26). Software Mind nine-month revenue only (part-year); Gonvarri already delivered
 launched: h671_queue | finished: h655: complete 80/80 (MAIN 5 WATCH 60 DUPS 15). TP Petrol under concordat to Apr 2027 (distress); Grupo SLC mostly listed SLC Agricola (listing check)
+- 21 Dec 04:40 UTC: qh.py 676 15 --tier1 wrote h676-h690 (queue left 20,594; the 110 v07 rows now quarantined are not in it); held-host scan of the new in_ files: 0 lines. Pending reordered h672-h690.
