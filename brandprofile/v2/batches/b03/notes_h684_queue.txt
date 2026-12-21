@@ -1,0 +1,67 @@
+NOTES h684_queue (21 Dec 2026). Input: in_h684.jsonl, 80 names. Every name has one line.
+
+COUNTS: MAIN 6, WATCH 51, DUPS 23.
+
+REFUSED HOSTS (final; not requested again by any tool):
+- www.medinol.com (bot check "request is being verified")
+- www.mileskimball.com (HTTP 403)
+- www.bloglovin.com (HTTP 403)
+- www.unquote.com (HTTP 429 on the Epista page). MY SLIP: I sent two unquote.com pages in one parallel call before knowing the site
+  answered (one returned 404, the other 429). Nothing was read from the site and it was not requested again.
+- www.businesswire.com (HTTP 403), www.foodbusinessnews.net (HTTP 403), bakingbusiness.com (HTTP 403)
+Did not answer (not refusals; not requested again): groupe-triballat.com (503), www.largestcompanies.com company page (503),
+arhs-digital.com (503), www.fristads.com history page (redirect loop), www.saastamoinen.fi (a guessed address; did not resolve).
+404: axcel.com/companies/kwintet, actus.com/news/, www.lluche.com/about-us/, en.wikipedia.org/wiki/Medinol, ozam.jp/company/,
+unquote.com Equipe page. Parked or empty domains: viatura.no, viruelektrivorgud.ee. koumobility.com redirects to an unrelated site.
+The Inflexion portfolio PDF was returned by the page reader as a file; I read one line of its text (Harrington Brooks, July 2012).
+data.brreg.no (the Norwegian register's official open-data service) was read once for Viatura AS.
+
+WebSearch: 6 of 6 used (Medinol, Eagle Family Foods, Viatura AS, Actus Nutrition, Equipe Cerámicas, Kwintet). A figure seen only in a
+search summary is marked kind "estimated", source "search snippet of <url>" (Actus USD 1.5bn, Eagle USD 235M, Equipe EUR 79.8M).
+
+MAIN (6)
+- Laiteries H. Triballat (Rians): Route A, revenue EUR 365M (2025) from the French Wikipedia infobox (EUR 238M for 2024). Lactalis in
+  exclusive talks to buy all of it since July 2026: if closed, it is a subsidiary of a private group.
+- Actus Nutrition (input: Milk Specialties): Route C (1,400+ staff, 16 US plants, exports to 45+ countries). Owner Butterfly Equity.
+  No page-stated revenue.
+- Eagle Foods (input: Eagle Family Foods Group): Route C (eight national grocery brands; USD 610M purchase of Helper and Suddenly Salad
+  in 2022 under Kelso). No page-stated revenue of its own; the lead itself is a loan (debt).
+- Lluch Essence: Route C (company-stated income above EUR 100M; clients in 75+ countries). Owner not found.
+- Aquanow: Route C (USD 130B+ volume, 500+ clients, licences in Canada, US, UAE, six offices). No funding or revenue on a page.
+- Bloom Institute of Technology (BloomTech, formerly Lambda School): Route A on rounds I added myself (Jan 2019 USD 30M + Aug 2020
+  USD 74M Series C = USD 104M; the 2018 seed not added; the stated total of "over USD 48M" predates the Series C).
+  COMPLIANCE, FOR THE USER'S DECISION: CFPB order of April 2024 (deceptive practices, ban from consumer lending), earlier California
+  actions, and four rounds of layoffs. The brief leaves out companies with established serious compliance problems; I recorded it
+  with the facts rather than drop it silently. Suggest holding it.
+
+WATCH (51): no route shown. Largest or most notable:
+- Terra Patris (EUR 83.1M list turnover, no support found), Viatura AS (NOK 956M consolidated; a holding for shares and property,
+  subsidiaries not identified), Equipe Cerámicas (Italcer subsidiary; Italcer is ALREADY DELIVERED b03 and its sale to Wienerberger
+  was announced Feb 2026), Medinol (2017 press estimate without a number), Fosbel (figures from 2004 and 2011), Max Brenner (US arm in
+  Chapter 11 since Feb 2026), Pihlakodu / Viru Haigla (441 staff), Headland, Epista Life Science, VFX Financial, Viilu.
+- Three Yibin companies from the cnpp.cn list (an ordinary ranking page): no figure per company. Yibin Gaoce New Energy may be a
+  plant of a larger, possibly listed, Gaoce group by its name: not confirmed.
+- Kõu Mobility Group: its own domain now points to an unrelated site; status unclear.
+- Venture portfolio names with only the investor page and, where it opened, the company site: Bloglovin', Curegenix, Hexabase, Dazzl,
+  Frntlne, Velents, Prestadero, Vivident, Blomma, HikariQ Health, dCortex, Fugu Carbon, Veloxia, Prestamype, VOA Health, Curvance,
+  HireRoo, Deconstruct, Functionly, Verix, Previta, waaq, C2 Education, La Comtoise, Vipex, Viru Elektrivõrgud, IMM Graduate School.
+- Clay leads (bracket 25M-75M, unverified): Arcana, ARCON, Arcova, Areterna, Kõu.
+- Crunchbase leads (range "USD 10bn+" is plainly not the company's own): Otelsondakika, Ozam.
+No page (lead kept, unverified): Jukka Saastamoinen Oy (association member list only); Miles Kimball and Bloglovin' (own site refused,
+investor page only); Medinol (own site refused, one 2017 article); Viru Elektrivõrgud (investor page only).
+
+DUPS (23)
+- On the master or delivered: Letsdeel Spain (Deel), OTTO inside (Otto Group), Pacific Mutual Life Insurance (Pacific Life, b01),
+  Ridley Bikes (b03), Liberty Iberoamerica (Liberty Seguros / Liberty Mutual; by name only, no page).
+- Merged away or renamed into a listed owner: RHJ International, Banque Saradar, Medingo (Roche), Curious AI (Apple), VP Securities
+  (Euronext Securities Copenhagen), ARHS Digital (Arηs Group, bought by Accenture), Pacific Gas and Electric Company (subsidiary of
+  PG&E Corporation under the same brand; the exchange was not stated on the page opened).
+- Single-project vehicle: Tobene Power. Not a commercial prospect: Osher Center (UCSF).
+- No longer trading under the name or not confirmed as current: Harrington Brooks, Kwintet (search summaries only), BANSEFI AFORE, C Mac.
+- Could not be identified: Eagan, Hawksmere, Four Rivers, Cable Management Ireland, TMP (Telecom Management Partner).
+No lead in this file came only from a held source. No sports rights holder in the file.
+
+NOT DONE / GAPS
+- News pages: read for 23 records (signals_checked yes); the rest had no news page or only an investor page.
+- No sponsorships found for any company. F1 ties checked with check.py only (Juhan Auto sells Toyota; Toyota Gazoo Racing is a Haas partner).
+- Owners not established: Lluch Essence, Fosbel, Miles Kimball, Arcova, Aquanow, IMM Graduate School, Viatura's subsidiaries.
