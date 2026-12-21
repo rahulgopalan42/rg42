@@ -1,0 +1,47 @@
+NOTES h641_queue (queue mode), 21 December 2026. Input: in_h641.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (4): Hendrix Genetics (Route C: 2,800+ staff, 25+ countries; 50% Paine Schwartz), emagine (Route C: 1,300+ staff, 13 countries; Axcel;
+  revenue EUR 495M for 2024 seen only in a search summary, marked estimated), Revere Plastics Systems (Route C: 1,200+ staff, 8 sites in 3 countries;
+  owner not confirmed), DL Chemical (Route A revenue: about KRW 1.6tn own products, FY2021, company site).
+  FLAG for the build: DL Chemical trades under the DL group brand (DL Construction was taken off under the same-brand rule); its figure is FY2021;
+  the parent and its listing were not on the page read. Decide before it goes on a list.
+WATCH (52): no route shown. Closest to a route, worth a second look:
+  The Davis Companies (five funds totalling USD 2.9bn raised; AUM did not render on its site; USD 5bn+ would qualify),
+  ISC Integrated Specialty Coverages (KKR to Onex, Sept 2025; premium USD 300M in 2021; no deal value found),
+  Attalon (Advent: 'formerly Coherent'; own site 503 three times), Alwex Transport (SEK 1.03bn list turnover, Route B band, no support found),
+  Saimaike Advanced Materials Ningxia (rank 50 of the Ningxia private top 100; band not stated for it), Ridango (29 countries, staff unknown),
+  Intellect, iS Clinical, InvestRes, iResearch (Clay brackets only), Fast Campus / Day1 Company (LISTING STATUS NOT CONFIRMED: check KOSDAQ),
+  Hunnebeck (Sun Capital page only), Ideal Image (current owner unknown), Foresa (probably FINSA group, already delivered: not stated on its page).
+  Sudapet: Sudanese state oil company, sanctions history, country at war: compliance note written; hold for the user's decision.
+
+LEFT OUT (DUPS 24)
+  listed: Dominion Energy (NYSE: D), Avenzo (Nasdaq: AVZO since 23 Nov 2026, reverse merger with Rallybio).
+  not a separate company: Simply Beverages (Coca-Cola), Dignity Health (CommonSpirit, delivered), Disney Media Networks, Melexis Technologies,
+    Zaptec Charger AS, Desty (now Mekari Desty), Isuzu Philippines, Mercedes-Benz Belgium Luxembourg (also F1 partner brand).
+  merged away or closed: The Children's Mutual, CapriCoast (HomeLane), rideOS (Gopuff), Dennis Publishing, Hertel (Altrad).
+  duplicate of a delivered name: Ananta Apparels (Ananta Companies, b02).
+  could not be identified: farmerie, Stork, Avec, Atrium Telecomunicacoes, CP Communications, Hallqvist Ab, DoggZam!, Francisco Marcos.
+  No lead in this file had a held source as its only source.
+
+NO PAGE (written to WATCH with the lead's figure or none, marked in 'outstanding'):
+  Design Crowd, Phitech, Mvuvi, Nafasi, AMRET PLC, Coyo Uprising, Hallman-Yhtiot Oy, iResearch, Site IQ, Attalon, GreenRoad.
+
+REFUSED HOSTS (final; not requested again by any tool):
+  iscmga.com (403), huennebeck.com (bot check), plasticsnews.com (403), amret.com.kh (403), zaptec.com (429), melexis.com (403), haiilo.com (403),
+  212.vc (bot check), hallman.fi (bot check), greenroad.com (bot check), igpcapital.com (bot check).
+OTHER FAILURES (not refusals): 503 from gravitonbio.com, attalon.com (three tries), bluerabbit.vet, hallqvist.fi, iresearchchina.com,
+  advansgroup.com, cpcomm.net; hosts that did not resolve in this session: siteiq.com, doggzam.com (reported only; no setting was changed);
+  futureplc.com timed out; idealimage.com/about-us served unrelated content (a football streaming site): not used.
+  norfund.no investee pages need cookie consent: not pursued, spreadsheet not downloaded.
+  crunchbase.com was not fetched.
+
+WebSearch: 6 of 6 used (emagine revenue; Avenzo funding; Avenzo listing; Ideal Image; ISC; Hendrix Genetics revenue).
+Figures seen only in a search summary and NOT used as reported: emagine EUR 495M (2024) recorded as estimated, 'search snippet of ...';
+  Hendrix Genetics EUR 340M (2014) not recorded.
+check.py was run on every name with and without website, without legal suffix and under trading or parent names.
+  POSSIBLE answers judged different companies: Wings Etc. (Wings Group), Simply (JoyTunes), Avec (AVE CZ), emagine (Emagine Theatres).
+New lead seen, not in the input: Mekari (Indonesia, owner of Desty), check.py NEW; Haiilo (if Coyo Uprising is its holding), check.py NEW;
+  Wedgewood Pharmacy, Comoto Holdings, Semplastics, Steiner Leisure (parents named on pages), all check.py NEW. None researched.
+Not done: funding totals for StairMed, Capmo, Greeneye, Graviton, Intellect (no page stating them was found within the fetch budget);
+  signals pages read for 13 of the 56 written records (signals_checked says which).
