@@ -10,7 +10,19 @@ Autosave loop: a background Bash loop commits research files every two minutes. 
 UTC (send_later; re-arm it each time). Before the next build, add to the checks below: NBCUniversal, ITW GSE, SAIC General Motors
 (MAIN rows in h634 that are units of listed groups: same-brand rule or parent marking); Ashley Stewart (Chapter 11, h637);
 Ecovis DCA (possible duplicate, h637); IFAD Autos (probably listed, h639 WATCH); Meine Radiologie
-Holding (low confidence, 2021 data, h646). Still no build or send until the user
+Holding (low confidence, 2021 data, h646); Sky Mexico (integrated into listed Televisa's cable business: separate management?
+h642); Fibrebond (now "Fibrebond by Eaton": own brand, so stays with parent marked unless the page shows the Eaton brand
+only, h649); Onitsuka Tiger (a division of listed ASICS until 1 Jan 2027, not yet a separate company, h649); Vega Investment
+Solutions (owner unconfirmed, h649); First National Bank of Omaha (WATCH: OTC-quoted holding, the open OTC question).
+From h641-h650: DL Chemical out (same-brand, as DL Construction); Sudapet and TeleportDAO held [USER DECISION]; Roncaglia
+held (ardian.com lead, access to be checked); Fast Campus / Day1 Company (listing on KOSDAQ unconfirmed); emagine (revenue
+only in a search summary, marked estimated); Matrix Energia (six-month revenue: part-year figure); Deutsche Fachpflege (FY2020);
+Axios (parent Cox Enterprises on the master: kept and marked); weak Route C rows to fact-check: Carzonrent, Cashflo, Mensajeros
+Urbanos (h645), Enreach, Herzog Fox & Neeman, MSC PSA European Terminal, Mirante, MPC Cloud Consulting, Valor Real Estate
+Partners (h647); Thorntons (parent bp is an F1 partner: kept and marked); SNCB in h649 and h650 (merge); Schustermann &
+Borenstein filed as BestSecret without a page (h650). Access: h645 sent two trendstop.levif.be pages in one parallel call,
+both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
+its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
 
 ## STATE AT 14 Dec 2026 05:50 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (read this next)

@@ -1331,3 +1331,4 @@ launched: h661_queue | finished: h645 relaunched 21 Dec: complete 80/80 (MAIN 9 
 launched: h662_queue | finished: h647 relaunched 21 Dec: complete 80/80 (MAIN 10 WATCH 51 DUPS 19). TeleportDAO held [USER DECISION]; six weak Route C rows to fact-check
 launched: h663_queue | finished: h650: complete 80/80 (MAIN 4 WATCH 59 DUPS 17). SNCB also in h649
 launched: h664_queue | finished: h644 relaunched 21 Dec: complete 80/80 (MAIN 8 WATCH 51 DUPS 21). Frioantartic, Frigorifics Ferrer revenue inferred (counts for nothing); Les Echos parent LVMH (F1 partner, marked)
+- 21 Dec 04:31 UTC: launch wording from h660 adds ardian.com to the held-source list and "do not send several pages of one site in a single parallel call before you know it answers" (h645 sent two trendstop.levif.be pages at once). Holds added: Sudapet, TeleportDAO [USER DECISION], Roncaglia (access check); DL Chemical out (manual_dups).
