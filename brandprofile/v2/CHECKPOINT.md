@@ -63,6 +63,8 @@ Wikipedia figure), Eastern Western Motor Group (undated), Easy Ice (thin Route C
 Oord" though "Van Oord" is on the master: a prefix such as Royal, Koninklijke, Groupe or Grupo defeats the exact check, so the
 duplicate review should strip them. S.A. Corman (Savencia, own brand, marked), Etanco (to Sept 2021, press, low confidence),
 K. Hartwall (weak Route B, loss-making), Wallester (Route C), h688 (sec.gov 403 to a declared agent; nothing read).
+Safran Aero Boosters (Safran brand, 67% owned: not the wholly-owned case, review as Millennium bim), Mapa Group Travel (owner
+unconfirmed), St Michel Biscuits (only a 2019 figure), Dezerv (funding only just over USD 100M), h689.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
