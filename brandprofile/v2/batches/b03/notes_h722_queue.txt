@@ -1,0 +1,45 @@
+NOTES h722_queue (21 Dec 2026). Input 80 lines; every name has one line. MAIN 8, WATCH 54, DUPS 18. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (8)
+Next Kraftwerke (A, revenue EUR 2,182M FY2025 from its annual accounts on the Bundestag lobby register; wholly owned by Shell, a current F1 partner (Ferrari): kept and marked, for the user's decision);
+SICE (C: 3,000+ staff, 30+ countries; VINCI / Cobra IS); Nijhuis Saur Industries (C: 2,000+ staff, 7,000 references; parent Saur was delivered in b03);
+Collectius (C: 1,100+ staff, 7 markets, USD 7bn debt managed); Full Circle Fiber Partners (C: 2,500 workforce, 42 locations; Mill Point Capital);
+Firefly (C: 60,000+ screens, 7 countries; equity found USD 51.5M to 2019 only); Trust International (B: about USD 100M revenue, press report; bought by NYSE-listed ACCO Brands 2026);
+Cartesia (B: USD 91M = seed 27M Dec 2024 + Series A 64M Mar 2025, rounds added by me from the company blog; no stated total).
+
+RESEARCHED - WATCH (54), no route shown
+With a page: Power Home Remodeling, New Forrest, TreeFrog Therapeutics, Kinish, Fintellix, Kata.ai, Heitz System, Maison Louis Latour, Exactpro, Exaktera, Compeat,
+Frost Methane Labs, Trusk, RADWIN, KINS Instrument, Finvolv, Storybook, SeamlessHR, Heliup, Gexcon, LST Group, ExperienceFirst, Cartwheel, Luxury for Less (Soak.com),
+Niemi Palvelut, KIPCO Radar & Aerospace, Finvu, KICKS CREW, Strade, Sendbox, Precision Repair Group, Hello Watt, GfS, First Insight, Ezoic, Fable Fintech,
+CompuDyne, FUSmobile, M Squared Lasers, Ultra Premium Direct, Kiramex, Firefly Diamonds, Kiddocare.
+NO PAGE (lead's figure, if any, marked unverified): Scanning Systems, GEV Wind Power, Ewave, Sociedad Agricola Gallega, PPC Industries, Excel Realty and Mortgage,
+Excellence Trade (Phoenix investment house), Nærbakst, Ubitransport, Otterlei Group, Casana.
+Power Home Remodeling: ownership confirmed on Harvest Partners' pages, but the USD 1.4bn revenue was seen ONLY in a search-result summary (kind estimated,
+source 'search snippet of ...'); it would be Route A once a page states it. Worth a verification pass.
+SICE: a search summary gave EUR 229.1M revenue (elEconomista); the page itself showed no figure, so no figure is recorded.
+KICKS CREW: USD 6M Series A (2022) seen only in a search summary; only the USD 15M round of Dec 2026 is on a page read.
+Trust: closing date 2 Oct 2026 seen only in a search summary.
+
+LEFT OUT - DUPS (18)
+In master / delivered: RAFAEL Armament Development Authority (master, as Rafael Advanced Defense Systems); Firmus Supercloud (delivered b03 as Firmus).
+Listed: Nurminen Logistics (Nasdaq Helsinki); Colombian Mines Corporation (TSX-V, per IFC 2013).
+Merged away or closed: Freshplum (Twitter via TellApart), Lumenisity (Microsoft 2022), Radlan (Marvell 2003), Raftt (Wiz), Comps Com (CoStar 2000), Lumesse (site redirects to Cornerstone), Truvo (bankrupt 2016).
+Not a separate company: Experis Italia (ManpowerGroup), TUI Airlines Belgium (TUI fly brand of TUI), Colony Capital Asia Pacific (fund sponsor vehicle).
+Not a commercial prospect: ACUAES (Sociedad Mercantil Estatal Aguas de las Cuencas de España).
+Could not be identified: STATUM, Luis Fernando Bastida, Kea Therapeutics.
+No lead in this file had a held source as its only source (pitango.com, unquote.com, sec.gov, aeainvestors.com, trendstop.levif.be leads: the sites were not requested; the companies were looked for elsewhere).
+
+REFUSED HOSTS (not requested again by any tool)
+Given at launch, not requested at all: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com, sec.gov.
+Refused to me today: africa50.com (bot check), ewave.co.il (403), powerhrg.com (403), kickscrew.com (403), casanacare.com (bot check), teamerm.com (bot check),
+gevgroup.com (bot check), citybiz.co (403), themuse.com (403).
+HTTP 503 (not opened; not read by another tool): largestcompanies.com, capman.com, otterlei.no (two addresses, before I treated 503 as final), compeat.com, kiramex.com, aref.es.
+Did not resolve / empty: www.naerbakst.no and www.lstgroup.fi (guessed addresses), www.soak.com, xnes.co.il (empty page), matawan.fr (domain for sale).
+404 on guessed sub-pages only (site itself open): exactpro.com, radwin.com, sice.com, gexcon.com, firstinsight.com, kata.ai, collectius.com, trust.com, treefrog.fr, tuifly.be.
+No crunchbase.com page fetched. No search-engine page fetched. curl not used for any site. One PDF (Next Kraftwerke accounts, public Bundestag lobby register) was
+fetched with WebFetch and read from the copy the tool kept; nothing saved in the project.
+
+WHAT WAS NOT DONE
+News pages not read for: Collectius (empty), Full Circle Fiber, Firefly, Trust (404) and most WATCH start-ups. Owners not confirmed for Fintellix, Exactpro, Exaktera, RADWIN,
+Gexcon, Kiramex, Soak.com. KIPCO's listing status is open (share allotment and shareholder-meeting notices). M Squared Lasers' status is open (site redirects to Novacene Photonics).
+check.py run on every name, with website, without legal suffix and under trading names (output in the session; Exactpro and Trust gave POSSIBLE matches that are other companies).
