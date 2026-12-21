@@ -1,0 +1,65 @@
+NOTES h668_queue (queue mode), 21 December 2026. Input: in_h668.jsonl, 80 names. Every name has one line.
+
+RESULT: MAIN 8, WATCH 44, DUPS 28.
+
+MAIN (route): Dentalcorp (A, transaction value: GTCR take-private, EV CAD 3.3bn, closing announced 14 Jan 2026);
+FIVE Hotels and Resorts / FIVE Holdings (A, revenue USD 589M FY2024); Grupo Aço Cearense (A, revenue BRL 7.3bn 2025, an
+executive's statement in the press); Fagundes Construção e Mineração (A, net revenue BRL 1,314.7M 2025, audited statements);
+Kramer (A on a 2021 Wikipedia revenue of USD 200M, flagged old and estimated; C also: 700 staff, 20+ countries);
+Lewis Bakeries (C: 2,000+ staff, 5 bakeries, 47 states); SAMANU (C: 1,000+ staff, 6 industrial sites);
+Terratest (C on 2018 data only: 1,400+ staff, multi-region; conf low).
+
+WATCH, researched on a page, no route shown: Tendium, Tepsivo, Bettermode, Kovrr, Sylndr, Sympl, Open Forest Protocol,
+OpenAssets, Podowell, Koverly, Yi Technology, Everywhere.id, On Vacation, SA Taxi, Toonsutra, Eduhouse, Innocampo,
+Sichuan Weibo (威玻) New Material, Sichuan Xiangcheng, Cloneable, ISPTech, Termo, Ginco, Cosmart, Evidentli, Dentologie,
+Innolux (Innojok), Gastronomica, InteLogix (GC Services), Bev, Frankham Group, The IT Channel Company, GINKAN, CoverSelf,
+Synapse Analytics, Lexington Home Brands.
+
+NO PAGE (WATCH with the lead's information marked unverified): Gigalane (site 503; believed KOSDAQ-listed, NOT confirmed:
+check before any use), Cosma Fertility (site 503; investor page only), Anmin Invest Oy (list page 503; no company page),
+Iberfruta-Muerza (site bot check), WSCO Petroleum (no site found), Yibai Health (no site; investor page only),
+Tooon (site 503; investor page only), TOYOKOH (site 403; investor page only).
+
+DUPS (28): listed: Plastivaloire, Yidianzu (易点云 02416.HK), laCaixa.es (CaixaBank). Already delivered / master: Land Rover
+(Jaguar Land Rover), EEF (check.py with grandfrais.com: Grand Frais, b02), Frank Recruitment Group (POSSIBLE Tenth Revolution
+Group; rename not confirmed on a page), Bama Storkjøkken Oslo (POSSIBLE Bama Gruppen), Idcsalud Villalba (Quirónsalud in
+master; link not re-read). Not a separate company: L&T Construction, L'Oréal (China site), Labcorp Drug Development,
+Verb Surgical, EroBrasil (Ero Copper), XTO Energy, Vicks, Baku Coca-Cola Bottlers, Plan-It (now Brico). Merged away or
+closed: Excelero, Bluegarden (Visma), Bluegill Technologies (CheckFree, 2000), Cloudability (Apptio, an F1 partner),
+LetsTalk.com (not confirmed), Sasfin Bank (banking licence surrendered 30 June 2026). Single-project vehicle: Bajradaya
+Sentranusa. Not commercial: LANFest. Could not be identified: Temple (Ardian), Faiveley (Sagard), Falken (Norvestor 1995-96).
+
+FOR THE BUILD TO DECIDE:
+- EEF (Euro Ethnic Foods) is a separate company from the Grand Frais record (PAI 60%, Bahadourian family 40%; EV about
+  EUR 1bn, revenue EUR 450M expected for 2020, Unquote 20 Nov 2020) but trades only inside Grand Frais stores: put with
+  the duplicates because check.py matches it to Grand Frais by website.
+- Gigalane: listing status unconfirmed (see above).
+- Kramer: a search summary showed a database 'exit' dated December 2025; not read on a page.
+- Lewis Bakeries: One Rock lists it as a current 2024 investment (Murfreesboro, TN) while the company page reads family-run.
+
+REFUSED HOSTS (not requested again): grupoacocearense.com.br (403), fiveglobalholdings.com (bot check), terratest.com (bot
+check), nazca.es (bot check), toyokoh.com (403), iberfruta.es (bot check), quironsalud.com (403), frankgroup.com (403),
+businesswire.com (403), arabianbusiness.com (405), finance.naver.com (fetch tool refused).
+503 answers, treated as closed for this run and not retried: cosmafertility.com, verbsurgical.com, gigalane.com,
+itchannelcompany.com, largestcompanies.com, astrogas.com, corp.tooon.jp.
+Did not resolve (reported only, nothing to change): www.plastivaloire.com, www.letstalk.com, www.termostore.it.
+404: kramerav.com/us/about-us, fagundes.com/investidores, an erocopper.com and an exxonmobil.com guess, frankham.com,
+dentalcorp.com/news. No curl, no browser agent, no search-engine pages, no crunchbase.com, no git.
+
+WEBSEARCH: 6 of 6 used (dentalcorp, FIVE Holdings, Aço Cearense, Kramer, Terratest, InteLogix). Figures seen only in
+search summaries were not recorded unless the page was then opened (dentalcorp closing via finanznachrichten.de;
+FIVE via gulfnews.com; Aço Cearense via diariodonordeste; Kramer via Wikipedia and avnetwork; Terratest via alimarket).
+Not recorded because only in a summary: InteLogix revenue (database rows), FIVE nine-month 2025 period, Kramer 2025 exit,
+Terratest 2025 exit, Aço Cearense 2025 tonnage.
+
+PDF: the fetch tool stored the Fagundes 2025 financial statements PDF in its own tool-results folder; the revenue note was
+read from it with pdftotext and the text copy was emptied. Nothing was saved under v2/.
+
+NEWS PAGE READ (signals_checked yes): Dentalcorp, FIVE, Aço Cearense, Fagundes, SAMANU (latest item July 2024), and on
+WATCH Gastronomica, InteLogix, Frankham, GINKAN, Synapse Analytics. Not read: Kramer (news list did not load), Lewis
+Bakeries, Terratest.
+
+No lead in this file came only from a held source. check.py was run on every name, with website where given, without legal
+suffix, and on aliases found (Jaguar Land Rover, Tenth Revolution Group, InteLogix, CaixaBank, Bama Gruppen, Quirónsalud,
+Ero Copper, Yi Technology, Edianyun, Grand Frais and others).
+Scratch: scratch_h668/ (rec.py and four small writer scripts).
