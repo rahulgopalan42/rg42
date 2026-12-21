@@ -29,12 +29,13 @@ Radiology (owner and listing unconfirmed), h656. Hua Seng Heng (THB 2.66 trillio
 the company's own turnover), Beam Benefits (now owned by listed Principal: parent marking), Euromedic = Affidea from the
 researcher's own knowledge, h659; K3 Advisory (FY May 2022 figures), h658. Dresselhaus (January 2020 figure; the article lists
 Russian operations: fact check the Russian link), betaNXT (2021-22 figures), h660. Ardian leads set aside by h660-h667:
-`tools/requeue_ardian.py` collects them in requeue_ardian.jsonl (append to an unlaunched in_ file when all eight are done).
+`tools/requeue_ardian.py` collected 7 in requeue_ardian.jsonl; appended to in_h683.jsonl at 04:48 (done).
 ORES (h659) and ORES Assets (h661) one company; Radionor (h661) rests on the lead's list figure; DSM Sinochem / Centrient and
 Fishawack / Avalere renames not confirmed on a page (h661 DUPS). Echomarketing (nine-month figure; delisting after the Bain take-private not
 confirmed), GI Innovation (may be KOSDAQ-listed), Neptune Medical (USD 97M only in a snippet), h666. Duplicate review: Urbanrise (Alliance Group), Grupo Embotellador Atic
 (AJE), h662. Coosea Smart (applied to list in Hong Kong June 2025: confirm still unlisted),
-Flytoget (service ends December 2027), Paul Boyé (FY2021), Genofocus and Genome & Company (listing not checked), h663. Access: h645 sent two trendstop.levif.be pages in one parallel call,
+Flytoget (service ends December 2027), Paul Boyé (FY2021), Genofocus and Genome & Company (listing not checked), h663. Thirty Madison (acquired September 2025 per a search summary only),
+Alpayana (revenue only in a snippet), h667; YX Energi (owner of YX Norge today unconfirmed), h669. Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user
 answers carry-over and venv.
