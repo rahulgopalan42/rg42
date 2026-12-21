@@ -1,0 +1,44 @@
+NOTES h643_queue (queue mode), completed 21 Dec 2026 (an earlier run on 14 Dec wrote the first 11 DUPS lines; kept).
+Input 80 names. MAIN 6, WATCH 46, DUPS 28. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (6)
+ Route A: Tristan Capital Partners (AUM over EUR 15bn, IPE profile, undated; majority Candriam, which was delivered in batch 1);
+          TruAmerica Multifamily (AUM over USD 15bn, LA Business Journal, Dec 2021: older than three years, flagged);
+          Harjavalta Oy (Finnish family group behind Puustelli, Kastelli, Lapti: group revenue about EUR 400M, 885 staff, 2025, Puustelli sustainability report).
+ Route C: Kaufman Rossin (Top 50 US firm + offices in 3 countries; own site only; Clay bracket unverified);
+          Maxtrack (3M+ vehicles monitored, named fleet contracts; own site only);
+          La Fosse (3 countries, GBP 100m turnover in 2018, 450 staff; own site only).
+ The three Route C rows rest on the company's own site and carry no current revenue: low confidence.
+
+RESEARCHED - WATCH (46): no route shown. Among them
+ - figure below threshold: Trafina Privatbank (AUM CHF 1.7bn), ENDENA (EUR 22M), BSB Industry (DKK 665M list turnover, Route B band, no supporting strength found).
+ - distress: MaxMilhas (in the 123milhas judicial recovery since Oct 2023; status in 2026 not found).
+ - 'no page' (lead only, figure unverified): Kondaur Capital Corporation, East Mountain Consulting, Frigorificos Carnicos Las Forcas, Frigorificos Unidos,
+   Ritterhof, RSQUARE, Hanskis Maskin Service Oy, Highcare, Neofresh, Easy Loans Limited Hong Kong.
+ - owner unclear, may not be separate prospects: In the Swim (site links to Leslie's), Shandong Debang Logistics (name suggests Deppon), Ellis Whittam (probably now WorkNest), Provus (Turkven exited 2013), Smashbox (Estée Lauder brand).
+ - Fastlane: the Crunchbase row's website (fastlaneus.com, Fast Lane IT training) is a different company; the IMM Investment portfolio entry is Fastlane Inc., Seoul, operator of the Yeoshin Ticket app.
+
+LEFT OUT - DUPS (28)
+ listed: e&, Duksan Techopia, ANEKA GAS INDUSTRI (now PT Samator Indo Gas Tbk, AGII), Kontrolmatik Technologies.
+ not a separate company: DVA Laboratory, Methanex Europe, Easybank Germany, Bring Cargo International AB (Posten Bring is on the master), smartwater, Heytex (now Freudenberg's MehlerHeytex division),
+   Michelin Belux, L&G Asset Management America.
+ on the master: KPMG Israel (KPMG); CR Fitness (trades only as Crunch Fitness, which is on the master: 95 clubs, 1M+ members, about 6,000 staff, North Castle and Sixth Street - the caller may prefer to keep it as a franchisee prospect).
+ merged away / no current company: Bluedata, BlueData Software, Gteko, Guardium (IBM), Aurora Diagnostics (Sonic Healthcare), Anglo Albania Petroleum (1998 JV).
+ vehicles: Nefer Minya, CPK IPCO, Cradle Lux.  no scale: Easy Cloud Solutions.
+ could not be identified: Supplied by Suncor Energy in Colorado, Provenance, Eastman, SuperTest.
+ No lead in this file came only from a held source.
+
+REFUSED HOSTS (not requested again, by any tool)
+ 212.vc (bot check); rsquare.co.kr (403); aeainvestors.com (bot check); tristancap.com (bot check); smashbox.com (403); elovate.co.uk (bot check);
+ bisnow.com (login wall: only a heading was visible and nothing from it is used).
+ HTTP 503, treated as not available and not requested again: kondaur.com, eastmtconsulting.com, provus.com.tr.
+ Did not resolve: ricoeastman.com, landg.us.com, easyloans.com.hk; guessed domains harjavaltaoy.fi, hanskis.fi, frigorificosunidos.com (do not exist or are outside the session's network list; no settings change asked).
+ 404 on a sub-page (site itself not refused): kaufmanrossin.com/about, coca-colacompany.com/brands/smartwater, intheswim.com/about-us, kumparan.com/company/about, mehlerheytex.com/about-us, carestack.com/about-us, iacacoustics.com/about-us, easterlyam.com/about, maxmilhas.com.br.
+ sagard.com and truamerica.com counters load by script: nothing read. norfund.no: investee detail is in a spreadsheet and a cookie-gated view, not read.
+ One search result page (Dealroom) carried text addressed to AI models: ignored as page content.
+ The Puustelli report is a PDF the page reader could not parse; it was read from the reader's own saved copy with a text extractor (public file, nothing refused).
+
+FIGURES SEEN ONLY IN SEARCH SUMMARIES AND NOT USED: Tristan 49%+31% Candriam stake and New York Life ownership (Bisnow, pay wall); Heytex acquired part EUR 100M sales / 400 staff (2023);
+ TruAmerica 67,000 units / USD 17bn (Wikipedia, not opened); CR Fitness 98 clubs (Sept 2026); MaxMilhas debts BRL 226M.
+
+NOT DONE: news pages for most WATCH companies (one fetch each went to identity and ownership); check.py run on every name with and without website and on parents and aliases found.
