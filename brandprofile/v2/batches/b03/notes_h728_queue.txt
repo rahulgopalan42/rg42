@@ -1,0 +1,67 @@
+NOTES h728_queue (queue mode), 21 December 2026. Input: in_h728.jsonl, 80 lines. Every input name has one line.
+
+RESEARCHED: MAIN 7, WATCH 48. LEFT OUT (DUPS) 25.
+MAIN: HTDS (Route A: revenue EUR 150M on the Abenex page, NO YEAR; search summaries of two databases give EUR 133M for 2025 and EUR 115M for
+2024, so it may be Route B or C instead: see exception_note), Radancy (C: 965 staff in 10 countries, 675+ enterprise customers; New Mountain
+Capital), r-pac International (C: 30 locations, big-retail customers; American Securities; conf low), Journey Beyond (input "Great Southern
+Rail"; B: reported AUD 600M sale in 2022 plus two acquisitions in 2026; owner and price rest on Wikipedia), HTL Biotechnology (B: revenue
+EUR 100M 2024 in Le Journal des Entreprises; Montagu), Chalk (B: valuation USD 500M in SiliconANGLE, USD 50M Series A May 2025), Glitch
+Productions (C: 24M subscribers, Netflix and Amazon deals, 250 staff; self-funded).
+Inputs researched under another name (so no DUPS line): Great Southern Rail -> Journey Beyond; r-pac -> r-pac International;
+Zeno Motos -> Zeno; 3nd -> Vino.com (3ND); Manuel Rosa Ortiz -> Grupo ROSA; Gimlet -> Gimlet Labs; ForeVR -> ForeVR Games; Forgecode -> ForgeCode;
+Gris Group -> GrisGroup; Van Raak Trading -> Van Raak; CONTABILIZEI TECNOLOGIA LTDA. -> Contabilizei; and legal-suffix forms.
+
+LEFT OUT: merged away 9 (GeoTel -> Cisco, CoreDial -> SkySwitch / BCM One, Rookout -> Dynatrace, Petroleum Technology Company -> Interwell,
+NovumIP -> Questel, Corehr -> The Access Group, GitPrime -> Pluralsight, Vanbreda International -> Cigna, rr media -> SES / MX1);
+not a separate company 5 (Parker Hannifin Manufacturing Sweden, Technip Energies Iberia, Techint Investments Internacional, ContourGlobal Hydro
+Cascade, Continental Carbon India); IN MASTER 1 (Tecnica Y Proyectos = TYPSA); same company as another input 1 (HTL = HTL Biotechnology);
+not a commercial prospect 1 (360 Digitaly: a 360 Capital fund vehicle); could not be identified 8 (Cordena Call Management, Forward Keystone,
+Forza Insurance, RSD, Meet Cute, Thais, Rounds, Formally). No listed company, no rights holder and no lead from a held source in this file.
+Leads for a later run (check.py NEW, not researched here): Interwell (Norway, bought PTC in 2022), Continental Carbon, Questel, Health Partners Group (UK).
+
+JUDGEMENT CALLS for the main session:
+- HTDS route (above). Ktown4u is in WATCH: 8 million members and 243 countries are one indicator; its revenue (KRW 121.9bn for 2025, down from
+  KRW 232bn in 2023) is a database figure seen in a search summary only.
+- Van Raak (Belgian fuel trader) is in WATCH with only a Trends Top rank of 123 and no figure (the ranking site was not requested): if a page
+  states the turnover it is probably Route A.
+- Quisitive is in WATCH: nearly 500 staff is one indicator; the deal value (about 169.1M, currency unclear) is from a search summary.
+- Continental Carbon India left out as a single-plant subsidiary trading under its parent's name; the IFC page dates from 2006.
+- Glitch Productions is a media owner (licensing fit) rather than an advertiser; Kumu's games may be real-money gambling (compliance note).
+- check.py false matches: 'Health Partners Group' -> HealthPartners (US insurer); 'API' -> Australian Pharmaceutical Industries; 'Tess' -> Tess Holdings;
+  'Lyntris' LISTED? (Forward Slope's site names both Accelint and Lyntris as parent: not resolved).
+Identity links that are my reading, not confirmed on a page: Gimlet = Gimlet Labs; Medusa = medusajs.com; Foraged = foraged.com; ForeVR = ForeVR Games;
+Van Raak Trading (2381 Weelde) = vanraak.be (B-2381 Ravels); Personalegruppen as a staffing firm (from its name only).
+The lead's country or sector was wrong for: Genevoyager (Wuhan, China, not the United States), Medigold Health and Medray (not software),
+GeoTel (not pharma), KPMI (ballistic materials), Gimlet (not machinery).
+
+NO PAGE (written to WATCH with the lead's figure marked unverified): Personalegruppen (company site and largestcompanies.com both 503),
+Getkart (empty page), Gewel (address did not resolve), KTH Asia (address did not resolve; investor page gives the name only).
+Thin pages: Chain.io (own site returned no text; investor page only), Kyklo (header only), GetGround (tagline only; QED page used),
+ForgeCode, Noxon and Kwetta (investor page only), HTDS (own pages returned menus only).
+
+REFUSED HOSTS (not requested again): p101.it (bot-check page 'Please wait while your request is being verified').
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com,
+sec.gov, viola-group.com; also crunchbase.com, linkedin.com, and pappers.fr and cbinsights.com (refused an earlier researcher today).
+Safety check rate-limited once: american-securities.com (one later attempt succeeded).
+Did not open for other reasons (not refusals): 404 on guessed addresses (medigold-health.com/about-us, r-pac.com/about and /news, radancy.com/en/company/about-us,
+coredial.com/about, typsa.com/en/about-us, journeybeyond.com/about-us, marhotels.com/en/about-us, contabilizei.com.br/sobre, htds.fr/actualites,
+en.wikipedia Rounds_(company)); 503: personalegruppen.dk (twice), largestcompanies.com, continentalcarbon.com; did not resolve: gewel.io,
+kthasia.co.kr, grisgroup.fr, formally.us; empty text: getkart.com, chain.io, eclipse.capital/portfolio; redirects not followed to a new host:
+rookout.com -> dynatrace.com, novumip.com -> questel.com (the redirect itself is the evidence). No curl was used; all reads were WebFetch.
+
+WEB SEARCHES: 6 of 6 (Quisitive deal; Ktown4u revenue; Chalk round; HTL Biotechnology revenue; r-pac revenue; HTDS revenue and owner).
+Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>": Quisitive deal value, Ktown4u revenue (thevc.kr),
+r-pac revenue and staff (Apollo row), HTDS EUR 133M / 115M (Xerfi, Pappers). Chalk's seed round (USD 10M) and 'over USD 60M' total were seen only in
+a search summary and are NOT added to its equity entry (USD 50M Series A, read on two pages). HTL and Chalk figures were then read on the cited pages.
+
+FUNDING: no company in this file qualifies on equity funding. Kreation: one round of about JPY 300M (Nov 2023) on its own news page; IFC amounts
+(Contabilizei USD 3.61M, Continental Carbon India USD 2M) are one investor's commitment. 3ND's share capital is registered capital, not funding.
+
+CHECK.PY (python3; the venv in the briefs no longer exists): run on every name, with website where one was given, and on short, English, current
+and parent names. Answers that decided a line: TYPSA IN MASTER; ContourGlobal IN MASTER; Techint, Pluralsight, The Access Group ALREADY DELIVERED;
+Dynatrace and Cisco F1 PARTNER; Parker-Hannifin and Cigna LISTED?. POSSIBLE answers read as different companies: Kula (Kula Yağ), Thais (Thai Summit),
+Personalegruppen (Persona), The Intern Group (several 'International' names). Hornblower (former parent of Journey Beyond) is ALREADY DELIVERED b03.
+Gimlet Labs, Contabilizei and Questel are on the older 48-tab sheet (allowed).
+
+SIGNALS: news or history page read for all MAIN records except r-pac (no news page found). signals_checked "yes" on 8 WATCH records.
+All lines of the three files parse as JSON; no input name appears twice.

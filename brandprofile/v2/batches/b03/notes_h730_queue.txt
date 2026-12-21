@@ -1,0 +1,39 @@
+h730_queue notes (21 Dec 2026). 80 input names, each with one line.
+
+RESEARCHED
+MAIN (8): Groupe Crystal / Laplace (A, assets administered EUR 31bn and revenue EUR 300M, both 2022 figures on its own site; owner not read),
+  AGÔN Electronics (input "Groupe Fedd"; A, EUR 210M consolidated revenue 2025), Mi Hub (A, GBP 170M turnover per the buyer's release),
+  RealManage (C), Groupe Karavel (C; business volume EUR 1bn+ is not revenue, so kept as an indicator), Suvoda (input "Greenphire LLC (now Suvoda)"; C),
+  Chaos Labs (B, USD 75M = seed 20M + Series A 55M, at the floor of the band; support = customer base tripled, stated Aug 2024),
+  Hestra (B, SEK 840M FY2023/24; support is scale and paid athlete ambassadors, NOT stated profit: weakest of the eight).
+WATCH (47): the eight records of the first write (Mini-Cam and seven Clay rows) plus 39 more; see the file.
+no page (WATCH, lead unverified): HyPlus, Vanguard Dutch Marine, Tipti, RED Global, Graystone Capital, Vanparys, Nydalen Energi, Lawpath, North Sea Shipping Holding AS.
+only the investor's list entry read: Kyowa Co, häussermann Gruppe, A Meras Annos, L&F Material, FreeUp, 77Foods, nuuEnergy, Nuuron, 8Sec.
+
+LEFT OUT (DUPS 25)
+not a separate company: Coor ILV AB, Intrum Justitia Oy, Varo Energy Belgium (VAROPreem already delivered), The Gb Foods Africa (GBfoods already delivered),
+  Telefonica España Filiales, Telefonica Hispanoamerica, Telefonica Soluciones De Outsourcing (the last four decided without a page: name plus check.py).
+merged away: Microlease (Electro Rent 2017), SafeDK (AppLovin), Safend (Wave Systems), Covario (Dentsu Aegis 2014), TiendaPet (site redirects to SuperZoo).
+not an operating company: CoreCo Central America I LP (a fund).
+could not be identified: CORPORACION NACIONAL FINANCIERA (1999 IFC project only), Cosentry, Frisbee, Freedom Advisors Group, Good Driver, Gorila, CountryBanc,
+  LawCanvas, Framebench, Todotvmedia, Mast Markkinointi Oy, SalesPredict.
+No lead in this file came only from a held source. No rights holder among them.
+
+REFUSED HOSTS (not requested again): graystone-capital.com (bot check), redglobal.com (bot check), auctus.com (detail page bot check after the list page opened),
+  vanparys.be (bot check), tipti.market (403). Not requested at all (launch list): unquote.com, sec.gov, aeainvestors.com, pitango.com, trendstop.levif.be.
+Server errors, left after one retry at most: capman.com (503 twice), largestcompanies.com (503), landfm.co.kr (503).
+404 or empty: suvoda.com/about, redcon1.com about page, freo.money/about-us, lawpath.com.au (empty home, 404 about), cifi.com/shareholders, waterland hyplus profile.
+Guessed domains that did not resolve (they may simply not exist; this is a report, not a request to change settings): cosentry.com, northseashipping.no,
+  todotvmedia.com, freedomadvisors.com, vanguarddutchmarine.com. mihub.com is a parked domain.
+
+SEARCHES: 6 of 6 used (Karavel, Chaos Labs, Suvoda, Redcon1, Mi Hub, Hestra). Figures seen only in search summaries were not counted: Karavel 2024
+  business volume about EUR 1.1bn, Hestra about SEK 700M the year before, Redcon1 database estimates, Chaos Labs third-party totals of USD 70M / 75M.
+check.py: run on every input name, with website where given, and on trading / parent / new names (AGÔN Electronics, Laplace, Suvoda, Hestra, Karavel, Minicam: NEW).
+  POSSIBLE matches that are other companies: MASCARÓ vs Mascaro Construction Co.; North Sea Shipping vs North; Vanguard Dutch Marine vs Vanguard; CIFI vs CIFI Holdings.
+
+OPEN POINTS
+- Groupe Crystal: figures are 2022 (three years old) and shareholders were not read.
+- AGÔN Electronics: rename from Groupe Fedd and the Argos Wityu ownership rest on the lead and on fedd.fr showing the AGÔN group page.
+- I-4S: the investor calls it French, the site read is a Spanish S.L.U.; not resolved.
+- News pages read for Laplace, Suvoda, Mi Hub (deal pages), Karavel (press article), CIFI, A-Cube, Masino, labbase, Metric Search, CourtReserve; not for the others.
+- ChannelEngine, Freo, GoSecure, Redcon1 may have funding or revenue that a search would find; the six searches went to the larger leads.

@@ -1428,3 +1428,4 @@ launched: h742_queue | finished: h727 (MAIN 6: Van Genechten Packaging, Galapago
 - 21 Dec 05:33 UTC: altor.com refused h726 and h727: added to the do-not-request list of the launch wording from h743.
 launched: h743_queue | finished: h729 (MAIN 5: Plexus Tech, Goodnotes, Vandemoortele (page figure is H1 2026), Vanden Avenne Commodities and Vanden Avenne-Ooigem (one group? pair review); WATCH 65 (12 no page), DUPS 10)
 launched: h744_queue | finished: h731 (MAIN 6: Grupo Agroponiente, Grupo IAN, Mission Mars (USD 151M), Bilprovningen (TUV Rheinland unit, parent delivered), Group Avows and Grupo TECDATA (Route C own-site claims); WATCH 65 (18 no page), DUPS 9)
+launched: h745_queue | finished: h730 (MAIN 8: Groupe Crystal (2022 figures), AGON Electronics, Mi Hub, RealManage, Groupe Karavel, Suvoda, Chaos Labs (Route B floor), Hestra (weak); WATCH 47, DUPS 25 (4 Telefonica/GBfoods decided without a page))
