@@ -1,0 +1,30 @@
+h851_queue NOTES (28 Dec 2026). INPUT in_h851.jsonl: 80 lines, all handled (every input name has one line).
+MAIN 5, WATCH 59, DUPS 16. Mostly small venture portfolio names with no published figure.
+
+MAIN
+- Freepik (now Magnific): Route A, ARR USD 230M (Fortune, 28 Apr 2026), profitable, owner EQT (EQT portfolio page, current). freepik.com refused.
+- The North Alliance (NoA): Route C, about 1,100 people and five countries (own site, Norvestor page). No revenue found.
+- The Space Cinema: Route A on an OLD figure only (EUR 162M sales at the 2014 exit, 21 Invest page); owner Vue per that page; Vue International is IN MASTER (Capacity To Confirm): kept and marked. Needs a current figure.
+- UnaBiz: Route B, about USD 85M added from rounds on its own page (10 + 50+ + 25); support is strategic investors only: thin, review.
+- Scimplify: Route B, "$80Mn Raised" on its own site (equity/debt split not stated); support is investor backing and 40+ countries: thin, review.
+
+DUPS (16)
+- listed: Sama Resources (TSX-V: SME), Universal Solution Systems (now INEST, TSE Standard 7111), Sacombank (STB share pages on its own site; exchange not named on the page read).
+- not a separate company / merged away: Foxintelligence (NielsenIQ product), SafetyPay (Paysafe brand), Second Measure (Bloomberg), Codegen (joined ClickUp), Meridian Systems (Trimble 2006), Microbank Software (SunGard 2001).
+- closed: Fred De La Compta (activity suspended).
+- alias: Scrut = Scrut Automation (WATCH).
+- could not be identified: Proceed Legal, Process Equipment, Procure Acquiom Financial, Procure Acquireco (borrower / vehicle names from lender filings on sec.gov, not requested), Summit Research Labs Dental (unquote lead, not requested; not on Fidelium's portfolio page).
+
+WATCH, no page (lead marked unverified): Stromberg (identity from search summaries only), Ställning Karlskoga, Sud-Ouest Lartigue et Fils, Here Not There (hntlabs.com 503 twice), Freeda (403 / host not resolving), Heygo (522 twice), Salutia (IFC page 404), MicroEdge (503 twice; probably part of Blackbaud, not confirmed), Mercurygate (host did not resolve; Summit page: to be acquired by Körber Supply Chain Software, Aug 2024; Körber and Infios ALREADY DELIVERED: possible duplicate), mFormation (Clearlake: realised; buyer not stated).
+WATCH, page read but no route: the rest (see file). Largest figures found: Cutover USD 35M Series B (total about 54M only in a search summary), Climatiq EUR 18M, Current Health USD 17M round, United Immunity JPY 2.2bn, CyDen GBP 8.01M (Beauhurst).
+Notes: Sunovion Pharmaceuticals Europe is now CNX Therapeutics (Inflexion, current; no revenue figure). Sun Smile was bought by AnyMind Group (TSE: 5027) on 1 Jan 2026. Seeds: the lead's website weareseeds.com is a different company (talent consultancy, Argentina/Chile/Mexico); the Z47 company is an Indian NBFC with no site found. Undo and UNBEREAL are marked 'M&A' exits by Global Brain (buyers not named). The Employment Group: Egeria exit 2026, new owner not found. Profile Products: owner New Mountain Capital only in a search summary.
+
+REFUSED HOSTS (not requested again): freepik.com (403), thespacecinema.it (403), sunsmile.co.jp (403), freedamedia.com (403).
+Did not resolve in this session (reported, not retried): www.mercurygate.com, corporate.freeda.com.
+Server errors, retried once only: hntlabs.com (503), microedge.com (503), fnb.pe (503), heygo.com (522); cyden.co.uk (503, used cyden.com instead, a different address of the same company after a server error, not a refusal).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com, finsmes.com. avcj.com (Sun Smile lead) not opened.
+404s: several guessed About / news addresses (currenthealth /news, scimplify /newsroom, unabiz /newsroom, helpscout about, cloudtalk about-us, microban about-us, profileproducts about-us, uncovertruth /company, siparex Texelis page, gimv Wallfashion page, lsvp /portfolio, dpe portfolio, IFC Salutia).
+check.py: all 80 input names NEW except POSSIBLE matches that are other companies (The Employment Group vs Employment Hero; NoA vs North; Universal Solution Systems vs Univers). Also run with websites, short names and new names (Magnific, CNX Therapeutics, INEST, SA Home Loans, Grandeco, UNBEREAL...): NEW.
+WebSearch used: 6 of 6 (Freepik, Cutover, Sunovion Europe, Stromberg, Profile Products, Sun Smile).
+Leads for a later run (NEW in check.py, not in my input): Nordic Access Group (Pamica), HWP Handwerkspartner Gruppe (450+ staff, family-owned), Paysafe and Trimble are on the older sheet only.
+Open questions: is a 2014 revenue figure enough for The Space Cinema; do strategic investors count as Route B support (UnaBiz, Scimplify); SA Home Loans (Standard Bank 50%, PIC 25%) has no figure on a readable page.

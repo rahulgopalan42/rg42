@@ -10,8 +10,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:56): h839-h842, h844-h854.
-Pending: h855-h870; next qh.py number 871. Finished and logged by 05:56: h793-h838, h843. Pushed 05:47 (f774fc3b). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (06:02): h852-h866.
+Pending: h867-h885; next qh.py number 886. Finished and logged by 06:02: h793-h851. Pushed 05:55 (80520f41). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -293,7 +293,15 @@ Hospitality (= Rockpool Dining Group? rename to check), Orascom lines, UpThere, 
 match only), Sfeir and Bilthouse (owners unconfirmed), new lead Arctiq, h836. LifeMiles (DUPS on an encyclopaedia only), Borqs (listing unconfirmed), h837. OpenMarket (WATCH;
 may be Infobip's, a current F1 partner), Oriental Structural Engineers (undated), new lead Inkia Energy, h835. Banking Circle (EQT owner unconfirmed), PCI Pharma Services (press valuation), SYNQA
 (may be Opn, on the master: pair review), h838. Signature Foods (press 2020, owner unconfirmed), Perk (DUPS as the F1 partner: identity
-to check), h843.
+to check), h843. Parmenion (platform assets only: counts for nothing), PathGroup (snippet valuation), Cambridge
+Mechatronics (database total), Excelsior Sciences (grant inside the total?), h840. Sharekhan (Mirae Asset Sharekhan; Mirae Asset on the master:
+same-brand check), h841. Skeidar (figure without currency or year), Scrive and Quanos (C only on the software staff
+allowance), Scanmarket (Unit4's, delivered), h839. Synchrone (sale to INGENEO?), new lead Scandza, h847. Indonesia Infrastructure Finance (A on its backing only), Piano (weak), Carcutter (implausible
+round on an investor page), h845. Point Broadband (2023 press valuation), Plaskolite (own ranking claim), Top Sun (may be listed),
+h846. MandM Direct and Sharps (one encyclopaedia article each), Pentagon Motor Group (a Motus division?),
+h842. Managed Healthcare Associates (a 2013 purchase price only, Roper unit: out?), h844. The Pink Stuff (RPM unit, own brand: marked), Precinmac (weak C), h849. Safaricom Ethiopia (parent's brand, consortium-owned: marked), Primaprix (second-hand
+figure), h850. Havenly Brands (CEO statement), Routematic, TCRI, Avonova (own claims), h848. The Space Cinema (2014 figure only; Vue unit, Vue on the master), UnaBiz and Scimplify (thin
+B), h851.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

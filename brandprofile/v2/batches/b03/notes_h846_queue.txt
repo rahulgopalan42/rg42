@@ -1,0 +1,42 @@
+NOTES h846_queue (queue mode), 28 December 2026. Input: in_h846.jsonl, 80 names. Every input name has one line (field "input_name").
+
+COUNTS: MAIN 5, WATCH 59, DUPS 16.
+
+RESEARCHED - MAIN (5)
+- Point Broadband (Route A, valuation: implied enterprise value about USD 1.25bn, The Deal, Feb 2023; a press estimate, not company-stated; merger with Clearwave Fiber closed, date not on the page)
+- Somacis (input "Somacis Graphic"; Route C: 1,700+ employees, five plants on three continents; Bain Capital release of Aug 2024; no revenue on a page)
+- Plaskolite (input "Plaskolite PPC"; Route C, weak: own claim of largest North American maker plus international footprint; no revenue or staff on a page; conf low)
+- Sushi Shop (Route B: French subsidiary revenue EUR 111.4m FY2024, 172 outlets, about ten countries; subsidiary of AmRest, whose listing was not confirmed on a page; figures from French Wikipedia)
+- jobvalley / Studitemps GmbH (Route C: about 10,000 workers on assignment monthly, 3,500 clients; revenue EUR 113.3m FY2021 seen only in a search snippet and marked estimated)
+
+RESEARCHED - WATCH (59), no route shown
+With some figure on a page: Codecademy (USD 525m purchase by Skillsoft 2022, below USD 1bn, no support for Route B), CodeSignal (USD 50m Series C only), Guru (USD 30m Series C only), Habitat Health (USD 50m+), MarketsandMarkets (USD 56m, 2017), Masttro (USD 43m), Sofinnova Partners (AUM over EUR 4bn = about USD 4.4bn, below the USD 5bn line), Surys (about EUR 100m revenue, undated, pre-2020; now inside IN Groupe), Stronger (EUR 28m), Cocoon (USD 26m; now part of TriNet), Cobalt (GBP 13.5m), Tawada Healthcare, Evermos, Pula, Pyramid Pharma, Qingdao Jason Electric, Punj Lloyd Upstream (IFC records).
+No figure: Marmic Fire & Safety (KKR), Sohonet, Softgel Healthcare (Everstone), Sunstice, Southgate Global, CARTO, Robosoft, Cobee by Pluxee, Soest Medical Group, Guild.ai, Tokenz, Rimsys, Calira (was Clustermarket), Cascade Drives, Finapp, Ringg AI, Structa, Gumroad, Finary, Tokyo Software, Causa Prima, Finegrain, Rizort, Solware Auto, PlentyONE (was plentymarkets), Gyde, Cavai, Top Sun, Caya, Rocketium, SOS Leak Detection, Habeas, CDDS, Finku, toremoro.
+
+NO PAGE (written to WATCH with nothing verified): Gumhouse, TOKYO EPIC, Caterwings, Gym Class VR, Finfrog, TOPICO, Sud Robinetterie Industrie (investor list line only).
+
+LEFT OUT - DUPS (16)
+Listed (page read): Planet Labs PBC (NYSE: PL), MARR (Borsa Italiana), ToolGen (KOSDAQ 199800), PT Medela Potentia (IDX: MDLA).
+On the master (check.py): PKF O'Connor Davies Advisory.
+Not a separate company / merged away / closed (page read): Masternaut (now Michelin Connected Fleet), Marketshare (Neustar 2015), ClusterHQ (RIP), Final (acquired, card closed), Finemedia (Pages Jaunes 2011), Rolocule (Dream Sports 2021).
+Could not be identified: Pioneer I, PLI, PMA (borrower names from SEC filings, site not requested), MAT Technologies (name only in Advent's drop-down), RiverPool (not on the Lightspeed India page).
+No lead came only from a held source; none set aside for that reason.
+
+POINTS FOR THE REVIEWER
+- Top Sun: its site's IR section (stock information, a Korea Exchange dividend link) suggests it may be listed; no page states it. Decide before it is used.
+- MARR: taken to be the Italian listed MARR S.p.A.; Advent's page gives the name only.
+- Cascade Drives is an "AB (publ)" with an IR section: possible marketplace listing not confirmed.
+- Cobee by Pluxee and Cocoon (TriNet) may be products of their parents rather than separate prospects. Skillsoft, AmRest, Pluxee, TriNet: listing not confirmed on a page opened, so parent_listed says "requires verification".
+- Tokyo Software's site redirects to Double-Ware Co., Ltd. (launched 1 Oct 2026): possible merger or renaming, not stated.
+- Sector corrections to the leads: Evermos (was Real Estate), Punj Lloyd Upstream (was Mining), Rocketium (was Aerospace), several "Diversified & Other".
+- signals_checked is "yes" only where a news page or history was read (Point Broadband, Plaskolite, Sushi Shop, Sofinnova, Tawada, Pula, Cascade Drives, CDDS); "no" for the rest, including Somacis and jobvalley (own sites refused).
+
+REFUSED HOSTS (not requested again, by any tool)
+marketsandmarkets.com (403), somacis.com (403), marr.it (403), jobvalley.com (429), deutsche-startups.de (403), fiercehealthcare.com (403), startbase.de (403).
+Never requested (launch list): unquote.com, sec.gov and the others named there; so the unquote and SEC lead pages of Soest Medical, Sofinnova, Sohonet, Solware, Somacis, SOS Leak Detection, Southgate, Pioneer I, PKF, Planet Labs, Plaskolite, PlentyMarkets, PLI, PMA, Point Broadband were not opened.
+Did not resolve or errored (not refusals): medelapotentia.com (wrong guess; medela-potentia.com opened), surys.com, plipagecards.com, finapp.cloud, sri-robinetterie.com (guessed addresses), sosleakdetection.co.uk (lookup failed twice), plentymarkets.com (503), clustermarket.com/about (522; the root redirected to calira.co), several 404s (guessed About or Wikipedia addresses). Empty pages: marmicfire.com, finfrog.fr, rocketium.com/about, topico.co.jp, play.gymclass.com, sagard.com/portfolio (list not loaded).
+crunchbase.com was not fetched. No search-engine page was fetched. No curl.
+
+WEB SEARCHES: 6 of 6 used (Plaskolite; Point Broadband; Somacis; Softgel Healthcare; jobvalley; Habitat Health). Figures seen only in search summaries were not used as reported figures (jobvalley revenue is marked estimated / search snippet; Softgel's "reported USD 125m" and Plaskolite's 635 employees are not in the records).
+
+check.py: run on every input name, with website where given, and on short and English forms (output in scratch_h846/check.txt). Python: the brief's venv is gone; system python3 -I was used.

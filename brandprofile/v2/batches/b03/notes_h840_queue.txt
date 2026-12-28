@@ -1,0 +1,52 @@
+h840_queue (queue researcher, 28 Dec 2026). INPUT in_h840.jsonl: 80 lines, all handled.
+Result: MAIN 5, WATCH 47, DUPS 28. WebSearch used 6 of 6. check.py run on every name, with website where one was found, without legal suffix,
+and on trading, parent and former names. A record whose name differs from the input name carries "input_name".
+
+MAIN (5):
+ Parmenion (A AUM: GBP 16.4bn 'assets under management' on its own About page = USD 21.3bn; UK adviser platform, so much of it is platform
+   assets; Preservation Capital 70%, AssetCo 30%; news page not read: two addresses 404).
+ Excelya (C: 900+ staff, 40+ countries, 16 offices on its own site; Eurazeo lead investor with management since Nov 2025; no revenue on a page).
+ Skolae, input 'Skolae (formerly GES)' (C: 19,000 students, 22 schools in 37 French cities; Charterhouse, unrealised; sponsor of the World
+   A.I. Film Festival 2026; no revenue on a page).
+ Smartbox Group, input 'SMART & CO' (C: about 700 staff, 11 country sites; figures are OLD: business volume EUR 390M in 2014; French
+   Wikipedia reports weaker finances since 2023; that SMART & CO is this group rests on Wikipedia, Naxicap's page did not show the name).
+ PathGroup (C: 240+ pathologists, 250+ hospitals served, own site; the USD 1.2bn valuation of 2022 was seen only in a search summary and is
+   marked 'search snippet', estimated; owner GTCR / Pritzker not read on a page). Weak F1 fit.
+
+WATCH (47): no route shown.
+ Worth a verification look: Cambridge Mechatronics (one page-stated round 'over USD 40M', Feb 2024; cumulative GBP 77.8m = about USD 101M
+   is a Beauhurst figure only; company site refused); Excelsior Sciences (USD 95M 'raised' on investor and company pages, but search
+   summaries say USD 70M Series A + USD 25M state grant: equity then below the floor; not read on a page); Passport, input 'Passport Labs'
+   (now part of Arrive; 800+ cities, USD 4B+ payments processed; database funding totals conflict and were not recorded);
+   Singular Bank, input 'Self Trade Bank' (Madrid private bank; no figure on a page); Granica (USD 60M+ raised, own site); WeaveGrid (USD 28M round).
+ Small companies with a page read: SLOTA, Goyaz, GTC Towers (input Grande Towers), Securinfor, Bone Index Finland, C the Signs, Logile,
+   Caeli Wind, BOOST Pharma, BrainZell, Exclusible, Questt AI, Wellbeam Consumer Health (input WellBeam; may be a different company from
+   F-Prime's), Westhill, Bottneuro, Exo Lab Italia, TCUBEit, QueueBuster, Sematell, Whale Imaging, Granata Bio, BVG Group (Beauhurst;
+   bvggroup.com is a different firm), Calon Cardio, Caldan Therapeutics, canVERSE, Bon Vivant, Lokavant, SmartRetur, Sentry Doors,
+   SelectScience, TDS Innovation, taskey, Polmed, Qubole (owner not stated), PNG Microfinance.
+ No page (lead facts only, marked unverified): Secure Retail, Seguin, Graft, WaveFront (lead says parent VMware), Logistics Health (TA 'Past'),
+   Platinum Bank (2007 IFC page only; whether it still exists was not established).
+
+DUPS (28):
+ In master: PNS DE COLOMBIA SA (= Alqueria, IFC page), Smile2Impress (= Impress, own site).
+ Not a separate company / merged away / closed, each on a page read: boost.ai (Automation Anywhere, 24 Nov 2026), Boundary (BMC), Wellframe
+   (HealthEdge), Logrhythm (Exabeam), Expensya (Medius), Explain Everything (Promethean), WideField Security (redirect to splunk.com),
+   Quantopian (closed 2020), Gowalla (closed 2012), GrabCAD (Stratasys), Logicblox (Predictix, then Infor), Logisticare (Providence Service
+   Corporation, 2007), PlantersBank (China Bank Savings, 2016), Podgoricka banka (CKB, 2020), Qubecell (Boku), tanomu (Infomart), Tapjoy
+   (redirect to a Unity product page).
+ Could not be identified: QUICK LINKS (a navigation heading, not a company), Pare SAS, PAS, PAS Chassis, Parkview Dental (sec.gov borrower
+   names, source off limits), SkyKnight, Tancee, ExcelRise (Reborn), Logicalware (investor pages gave no text).
+ None was a lead from a held source.
+
+Refused or failed hosts (not requested again): grabcad.com 403; cambridgemechatronics.com 403; fiercepharma.com 403; canverse.io 402;
+ bonvivant-food.com 503; graft.com 503; smartretur.com 503; capitalcroissance.com 503. Not resolving: excelsiorsciences.com, lokavant.com,
+ parkviewdentalpartners.com (a guessed address). 404 on the address tried: gowalla.com, secure-retail.com, logisticshealth.com,
+ parmenion.co.uk/news and /insights, excelya.com/news, selectscience.net/about-us, passportinc.com/about, several Wikipedia titles.
+ Not requested at all, as instructed: unquote.com, sec.gov, businesswire.com, cfnews.net, mergr.com. No crunchbase.com page fetched.
+Pages that showed only part of a list: Dell Technologies Capital (1 of 4), Incubate Fund (1 of 11), NVM (1 of 5), Sagard and Eurazeo (list not rendered).
+Searches (6): Cambridge Mechatronics funding; Skolae revenue; Excelya revenue and owner; PathGroup revenue and owner; Excelsior Sciences
+ round split; Passport and Arrive. Figures seen only in search summaries are not recorded as reported figures.
+Lead for the register, not in this input: Arrive (Charlotte; EasyPark, Flowbird, RingGo, ParkMobile, Parkopedia; 20,000 cities in 90
+ countries; owners Verdane, Vitruvian, Searchlight) per passportinc.com; check.py: only a near match to Arrive Logistics.
+Lead sector corrections: Caldan Therapeutics and Calon Cardio (not Banking), Cambridge Mechatronics (not Construction), Granica (not Retail),
+ Granata Bio (not Software), GrabCAD (not Automotive).

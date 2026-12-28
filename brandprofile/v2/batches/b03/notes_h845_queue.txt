@@ -1,0 +1,39 @@
+NOTES h845_queue (queue mode, 28 Dec 2026). Input 80 names; every name has one line under its input name.
+
+RESEARCHED: MAIN 8 / WATCH 54 / DUPS 18.
+MAIN: ZwitterCo (B, USD 97.3M equity added from three rounds on its news page; support is Ecolab's backing only); Physician Partners = Better Health
+  Group since Jan 2023 (A, revenue USD 1.2bn in trade press Dec 2023, two years old); MangoPay (C); Pico Quantitative Trading = Pico (C; the USD 200M
+  Golden Gate investment of 2022 is not confirmed as equity); Piano Software (C, weak: own About page only); Sterimed (A, EUR 350M turnover on its
+  site, period not stated); PT Bina Usaha Keluarga = holding of MBK Ventura (C: 9,087 staff, 1,008 branches); PT Indonesia Infrastructure Finance
+  (A on state and development-bank backing only, 2009 disclosure).
+DUPS: already delivered 1 (Steam Packet Company); in master 1 (GSH Continuity Partners = formerly Genuity Science, a holding vehicle); listed 3
+  (Astra International, Bank Buana Indonesia, PSL Limited: public shareholding per IFC page, exchange not named); closed 1 (Fidor Bank);
+  not a separate company / merged away 5 (Mandic, Richcore Lifesciences, carpooling.com, Marketfactory, CarThrottle); rights holder 1 (Soccerex);
+  could not be identified 6 (Fileforge, Grubwithus, GST Clinics, timepre, Phoenix Operating, Pinion).
+No lead came from a held source.
+
+NO PAGE (written to WATCH, nothing confirmed on a page): Star's Service, Steliau, Smiths Medical, SMQ, Snef Telecom, Pinnergy, STREAMDATA.IO.
+  Smiths Medical (search summary: bought by listed ICU Medical, Jan 2022), Snef Telecom (search summary: Eiffage 70%, 2022) and STREAMDATA.IO
+  (domain redirects to an Axway product page) probably belong in DUPS as not separate companies, but no page read says so.
+
+TO CHECK BY THE BUILD OWNER:
+- Carcutter (WATCH): the Prime Ventures page prints "Prime participated in Series C of $230M" (2019). Re-read twice; it is on the page, but it is
+  implausible for this company and appears nowhere else. Recorded as estimated/unverified; not used to qualify.
+- Physician Partners is recorded under the input name; the company's name is Better Health Group (check.py NEW, older sheet).
+- PT Bina Usaha Keluarga: the brand is MBK Ventura.
+- TOBE Marketing: DNX marks it "Acquired", buyer not named. Toggle Robotics: Global Brain marks an M&A exit, its own site names no acquirer.
+- Guardhat -> aatmunn.com, Smyle -> identityglobal.com, Closed Loop Medicine -> morchella.med: redirects only; the relation is not stated on the pages.
+- Mappedin names the Australian Grand Prix as a customer (customer_overlap).
+
+REFUSED HOSTS (not requested again): ir.icumed.com (403; icumed group then left alone), smiths.com (403), axway.com (403 on the product page, after
+  its About page had opened), travail-industrie.com (403), emerce.nl (browser check), app.mergerlinks.com (members-only sign-in).
+  Not requested at all (standing list): unquote.com, sec.gov, astorg.com, cfnews.net.
+SERVER ERRORS, left after one try: steliau-technology.com, clue.co.uk, genuitysci.com, uob.co.id, smq.nl, crashmediagroup.co.uk (all 503).
+DID NOT RESOLVE (domain missing or outside the session's network allowlist; not retried): stars-service.com, thefiftyapp.com, mandic.com.br.
+EMPTY OR PARTIAL PAGES: pinnergy.com, fifthingenium.com, revolvinggames.com, soccerex.com (title only), kitabisa.com/about-us, sagard.com/portfolio
+  (list did not load), nea.com/portfolio and project-a.vc/companies (lists cut short), several 404s on guessed About/News paths.
+
+WEBSEARCH: 6 of 6 used (Snef Telecom; Pico funding; Star's Service; Physician Partners; Smiths Medical; Smart Internet Media).
+check.py run on every name with and without website, without suffix and under alternative names (Better Health Group, MBK Ventura, Aatmunn, Identity
+  Global, Genuity Science, ION Group, FlixBus and others). No F1 partner among the names.
+NOT DONE: news pages for most WATCH companies (one page each was the pace); signals_checked is "yes" only where the page read carried dated news.

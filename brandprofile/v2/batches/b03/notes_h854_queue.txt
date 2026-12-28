@@ -1,0 +1,37 @@
+NOTES h854_queue (28 Dec 2026). Input: 80 names. MAIN 4, WATCH 61, DUPS 15. Every input name has one line (field input_name).
+WebSearch used: 6 of 6 (Telenco, Modenik, TriStyle, PS Operating, PSEB, Shubham). Figures seen only in a search summary are marked
+'search snippet of <url>' and kind estimated (TriStyle revenue) or left out and named in exception_note (Shubham earlier rounds).
+
+MAIN (4): Telenco (Route C: 650 staff, 19 locations, 5 plants, 70 countries; revenue ~EUR 120M is from 2020, investor page);
+Modenik Lifestyle (Route B: INR 1,224 crore FY25 = USD 146.9M, press report; Advent-backed; loss-making);
+Shubham Housing Development Finance (Route C: 3,300+ staff, 200 branches; page-read equity only INR 400 crore primary, Dec 2024);
+Doctify (Route C on its own stated reach only: 7 country sites, 150,000 experts, 50M patients; low confidence).
+
+DUPS (15): closed or merged away: Holo (assets to Greene Group Industries), Gazelle Wind Power ('RIP' on investor page), Mobilecause
+(site redirects to GiveSmart, a Momentive Software company); acquired per investor page: Mo Industries (VF Corporation 2009), VCNC
+(M&A), VECTORONE (M&A); listed: VELTRA (code 7048); not separate: Sembcorp Utilities (Sembcorp Industries, SGX); single-project
+vehicle: Segou Solaire; holding vehicle: PSEB (Eddie Bauer / PacSun, PacSun IN MASTER); could not be identified: 'Provider of
+transportation management software and', Trinity Ventures, PS Op, PS Operating, Mobi.
+
+WATCH 'no page' (20): Contorion (contorion.de 403), MJ Media Werbe, Treo, Temple Grange Partners (503), DisplayLink, Velocity Aeroworks,
+ShopSe (503), Temporary Space (parked domain), HomeFirst (identity and listing unverified), Distology (403), Copay, Mobifon, Shuttle,
+Teracom Danmark (503), Homeward Health (403), Gene Predit (only source on the do-not-request list), SiftHub (domain for sale),
+Terrats Medical (500), GeneraLife (503), Sigiq. Thin (investor page only): Veritus Agent, VH Edtech, Cortea, CONXAI, Homeis, CoScale,
+Mobile Health, Dohop, Service Lee Technologies.
+Service Lee Technologies: probably Servify (check.py: ALREADY DELIVERED b03) but no page read says so (IFC page 404; servify.com does
+not name the entity): written to WATCH with that note, not to DUPS. A reviewer should treat it as a likely repeat.
+TUJA and TriStyle: only old figures (2007; 2020/21 in a snippet), current owner unknown: WATCH.
+Worth a second look: Dorsia (hospitality fit, funding not found), Trison, PureCars, Puget Collision (66 shops), Integris Composites
+(ex TenCate Advanced Armor), Honeylove, Gemmyo, MMIT (Norstella unit; Norstella itself is NEW in check.py and was not researched).
+
+REFUSED HOSTS (not requested again): contorion.de (403), distology.com (403), homewardhealth.com (403), bii.co.uk (403),
+business-standard.com (403), rprealtyplus.com (403), mobilehealthconsumer.com (405).
+Server errors (not refusals, not retried): templegrangepartners.com, shopse.in, teracom.dk, generalife.com, tuja.de (503),
+terratsmedical.com (500). 404 on guessed addresses: lsvp.com/portfolio/, norstella.com/about, synaptics news address,
+procuritas.com/investments, ui-investissement detail, apheon long address, IFC servify address, doctify about, trisonworld about.
+Not requested at all (do-not-request list): unquote.com, sec.gov, portugalventures.pt. No crunchbase.com page fetched. No held-source
+lead in this input. textilwirtschaft.de showed a subscription prompt under a fully visible 2015 article: only the ownership facts of
+that article were used (Equistone 90% in 2015), no figure.
+check.py: run on every name, with site and with trading names (Servify, Modenik Lifestyle, Integris Composites, Seguros G&T ...).
+POSSIBLE answers were all different companies (Hologic, Prove, Tempo, MobiFone, Senior plc).
+Not done: news pages for most WATCH companies (signals_checked 'no'); IFC pages for Seguros G&T and Sekem not opened (lead figures kept).

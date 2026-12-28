@@ -1,0 +1,53 @@
+NOTES h848_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 6, WATCH 51, DUPS 23. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (6)
+Route A revenue: TDF (EUR 799M consolidated revenue 2025, tdf-infrastructure.com; owners Brookfield, APG, PSP, Arcus, Credit Agricole Assurances;
+  exclusive negotiations with Vauban announced 24 Dec 2026, headline only);
+  Havenly Brands (CEO statement 'multiple hundreds of millions' in Business of Home, 16 Oct 2024: an estimate, recorded at the USD 200M floor; conf low).
+Route B funding: Hazel Health ('at least USD 86M' per Behavioral Health Business, 14 Oct 2025; USD 112.5M appears only in a search summary and is
+  marked 'search snippet'; 11% layoffs Oct 2025; conf low).
+Route C indicators: Routematic (7,000+ vehicles, 300+ enterprise clients; funding USD 43M added from three rounds, below threshold);
+  TCRI Group = input 'TC Concept' (500 staff, 34 branches; Montefiore since 2022);
+  Avonova (Stamina Group) (166 locations, 17,000+ clients; NOK 1.3bn revenue 2017 only in a search summary; link Stamina = Avonova rests on a 2012 deal page).
+All three Route C cases rest on the companies' own claims and are low confidence.
+
+RESEARCHED - WATCH (51), no route shown. Of note:
+- MacLean Power Systems (input 'Power Grid' = Power Grid Components, merged into MPS in March 2026; Blackstone-owned; bought Indel Bauru and Delta Star
+  in 2026): no size figure on a page; very likely qualifies once one is found.
+- TravelWallet (Korea): 8M cards, 1.6M MAU, IPO started; stated valuation KRW 370bn (about USD 270M) is below Route B.
+- Transfer Data (Japan): began sponsoring the Fukuoka SoftBank Hawks in Sept 2026.
+- PPC Flex: 13 locations in four countries, bought Koen Pack (2026); one indicator only; owner not on its site.
+- Content Guru, Cora Systems, MedBridge, MDaudit, MCMTech, TCI Cutting, Takoma, T.M.I. Control Plus, McNally Industries, Spy Alarms: PE-backed, no figure on a page.
+- St Mamet: owner (Agromousquetaires) and revenue (about EUR 65M) only in a search summary.
+- Trenbe: KRW 18bn cumulative funding as of July 2020 is the only page-stated total.
+- Small venture-backed companies with no figure: Flaviar, Constructive Bio, Certivity, Flease, Rove, ChargeX, chatlyn (EUR 8M Series A), charles, Chattermill,
+  Rupifi, Converge, FlexAI, Tricog Health, trifa, Translimit, Rozana, Runable, Fleet, Flitter, Certifaction, Hatcheri, Tres alchemix, Headgum, Tricol, Flooz,
+  S4S Technologies; Respublica Student Living and Regency Hospital (IFC equity of USD 19M and USD 9M: one investor's commitment).
+
+NO PAGE (WATCH with the lead marked unverified): Renshou Village and Township Bank (IFC page 404), SR-Mecatronic, Srithai Food Group, MDeverywhere
+  (domain parked for sale), FlexDog (site 403), Rundoo (DNS failure twice), Floating Particle.
+
+LEFT OUT - DUPS (23)
+Already delivered: Meazure (= Meazure Learning, b03); Stadlbauer (= Carrera Toys, b02; Quantum lists it as Carrera Revell).
+Listed: Renaissance Services SAOG (Muscat).
+Not a separate company: ContactEngine (NICE, 2021), Conversocial (Verint, 2021), Cevinio (Serrala, Feb 2026), Tallied (FinWise Bank), Runnr (Zomato, 2017),
+  Hashboard (domain redirects to Hex), Regulus Argentina (project vehicle of TSX-V listed Regulus Resources).
+Closed: Context Scout ('RIP' on the Episode 1 page).
+Single-project vehicle / passive fund: Renewgen Environment Protection Kotte; Resurgence PE Investments (Avigo fund).
+Rights holder: Stade Malherbe Caen (football club).
+Could not be identified (9): Pound, POY, PPV, PPVA Black Elk, PPW Aero (truncated borrower names from lender filings on sec.gov, which is off limits),
+  Harmony (Lightspeed address 404), TBR (not on the Naxicap page), HDMessaging (not on the NEA page), Mecon Associates (not on the Summit page).
+
+ACCESS
+Refused (403), not requested again: havenly.com, flexdog.com, headgum.com, smcaen.fr, fiercehealthcare.com.
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, cfnews.net; avcj.com not requested (subscription site).
+Server errors (503/525, not refusals; left after one or two tries): staminagroup.se, s4stechnologies.com, tricol.jp, flooz.link, itago.es, floatingparticle.com,
+  sr-mecatronic.com, hivestcapital.com; certifaction.com opened on the second try without 'www'.
+Did not resolve (guessed domains or DNS): saint-mamet.com, ppwaero.com, hdmessaging.com, srithaifoodgroup.com, navis.com.my, rundoo.com.
+404: several guessed about-pages; en.wikipedia pages for Hazel Health, Havenly, Black Elk Energy; fr.wikipedia St Mamet; ko.wikipedia Trenbe; lsvp.com/portfolio.
+No lead came from a held source. No crunchbase.com page was fetched. Search-result pages were never fetched.
+
+GAPS
+- signals_checked is "yes" for 4 of 6 MAIN records (Havenly's site refused; Avonova's news page not reached).
+- Figures seen only in search summaries (Hazel USD 112.5M, Stamina NOK 1.3bn, St Mamet EUR 65M) are marked as such and need a readable page.
+- F1 ties: check.py on every name with and without website and under alternative names; none is an F1 partner.

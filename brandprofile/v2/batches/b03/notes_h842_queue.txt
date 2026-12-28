@@ -3,3 +3,40 @@ REFUSED HOSTS (not requested again): sharps.co.uk (403)
 REFUSED (403): epiris.co.uk, falconhq.ai
 ANSWERED 503 (treated as not answering; not retried): rdash.io, portobellocapital.es, fairglow.fr, teoul.co.kr
 404 (page missing, site not refused): paytient.com/press, xonasystems.com/news/, causaly.com/blog, sgep.com/companies/luv-car-wash, luxsci.com/about-luxsci/, IFC project 42574, en.wikipedia.org/wiki/BridgeCo
+REFUSED later (403): fintechfutures.com, mobihealthnews.com
+ANSWERED 503 later (not retried): mandmdirect.com, solions.es
+Not requested at all (standing list): sec.gov, unquote.com (the leads' own sources for 11 names).
+
+WEB SEARCHES: 6 of 6 used (Peek funding; Causaly funding; Sharps [the tool ran this query twice in one call]; Paytient funding; Siderise size). None left.
+
+RESULT: 80 input names -> MAIN 7, WATCH 54, DUPS 19. Every input name has one line (field input_name in MAIN/WATCH; name in DUPS).
+
+MAIN (7)
+- Peek (Route A, equity funding: 'more than USD 100M' stated by TechCrunch, Nov 2021). A USD 70M round of Nov 2025 was seen only in a search summary of database pages: not counted.
+- Causaly (Route B, USD 93M stated total, Jul 2023; support: 12 big pharma customers, expanding spend).
+- Sogetrel (Route C: 4,500+ staff, 100+ sites, four countries). Only revenue figure is about 2015 (EUR 249m, Equistone page). Present owner not on a page.
+- Bring! Labs (Route C: 21 million users, three countries, Swiss Post majority since 2021).
+- MandM / MandM Direct (Route C: 1,100 staff, football sponsorships, revenue above GBP 200m from an undated article title). One source only (Wikipedia); own site 503. Low confidence.
+- Pentagon Motor Group (Route C: 68 branches, 21 franchises). The site calls it 'a division of Motus Group (UK) Limited': CHECK whether it counts as a separate prospect; parent's listing is from check.py, not a page. Low confidence.
+- Sharps (Route C, weak: 600 staff, 31 showrooms, turnover above GBP 100m in 2019, all from one Wikipedia article nominated for deletion; own site and Epiris refused). Low confidence: a fact check would be useful.
+
+WATCH (54): no route shown. Worth a second look:
+- TeraWatt Technology: four rounds (Series B 2022, Pre-C 2023, Series C 2025-26) with no amounts on the page; may add up to USD 100M+.
+- Solvares Group (350+ staff, 3,000+ customers, 45 countries) and Siderforgerossi (5 plants, 70,000 t a year): borderline Route C, left on WATCH.
+- Siderise: group revenue seen only in aggregator rows in a search summary (they disagree): not recorded.
+- Paytient: funding seen only in a search snippet (USD 63M incl. debt), marked estimated.
+- Planet DDS (input 'PDDS'), PDQ, Verastance (formerly PebblePost): lender-filing leads with no figure; owners not on a page.
+no page (company site did not answer; written from the investor page or the lead only): Teoul, Solions, Fairglow, FalconHQ, CFDX, Briefcase, Rdash, Yangpu Chenxing Medicine, ReaMetrix, Terrace Mile.
+
+DUPS (19)
+- listed: Principal Capital PCL (SET), MHP (LSE), Yarrow Bioscience.
+- check.py: Lytx (IN MASTER).
+- not a separate company: Price Ventures (PriceSmart JV), Xoom (PayPal service).
+- not a commercial prospect: Proa and Proa II (private equity funds).
+- closed: GreenFuel (2009).
+- could not be identified (10): Lumen Electronics, BridgeCo, Primary Group Limited, SOLIA, PDI TA (probably PDI Technologies, ALREADY DELIVERED, not confirmed on a page), Printability, Lynx Medical Systems, Grey Rhino, Bucket, Gregor Diagnostics.
+No lead in this file came only from a held source.
+
+INPUT ERRORS noticed: Change Engine is HR software (input sector Alcoholic Drinks); Charles Owen makes riding helmets (input sector Financial Services); Luv Car Wash is a car wash chain (input Software); XpertSea's site now redirects to Kampi (shrimp-farm app); RecordGram is now Cre8tor.App; PebblePost is now Verastance; the Rdash investor page shows a USD 10M item belonging to 91Squarefeet (not used).
+Signals: news page read for 14 of 61 records (signals_checked yes); most start-up sites show no dated news.
+All lines parse as JSON; no name appears twice.

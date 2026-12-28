@@ -1,0 +1,39 @@
+NOTES h847_queue (queue mode, 28 Dec 2026). Input 80 names: MAIN 2, WATCH 52, DUPS 26. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (2): SYNCHRONE (Route A revenue: press figure 'more than EUR 150M in 2023', >1,000 staff, Naxicap majority; kind estimated);
+  T&M Gruppe (Route C: about 1,900 agents and four countries, both from the Auctus page; no revenue).
+WATCH (52): mostly seed and early-stage venture companies off investor portfolio lists, with no figure near a route. Figures found:
+  TORIHADA JPY 1.5bn cumulative (company page); Rork USD 2.8M pre-seed; Coding Bio GBP 2.85m and Communication Technology GBP 4.62m
+  (Beauhurst blog: data-provider figures, marked estimated/unverified); Sushi Yama SEK 240m (2020); Syscom Prorep / Eukleed about EUR 60M;
+  Qualitá 'over USD 100M' sales but from 2002; SPVIE EUR 42.1M (search snippet of a register-data site: database row, not counted).
+  Renamed: Flatlooker now trades as Manda (flatlooker.com redirects to manda.fr); Syscom Prorep is now the Eukleed group.
+  Congenica kept on WATCH as a SeqOne subsidiary with its own brand (acquired Sept 2025).
+  Synnøve Finden: unit of Scandza. Scandza states NOK 4bn net sales and is NEW in check.py: a lead worth queueing under its own name.
+
+NO PAGE (WATCH, lead only, unverified): Finnt, Quadric Inc, Spantech, Roposo, Coinfirm, Specops, Flash Rapid Diagnostics, Synov.
+  Harbor Global: its own pages returned only titles; the BayPine majority deal (June 2025) is from search summaries, marked inferred.
+
+LEFT OUT (DUPS 26)
+- not a separate company / merged / renamed (8): Materis (became Cromology, Nippon Paint), Symborg (Corteva), Maxwell Systems (Viewpoint
+  2014), Common Room (Zoom, closed July 2026), Harbor (redirects to BitGo), McDonnell Information Systems (now Northgate), Raiffeisen
+  banka AD (same-brand bank of the Raiffeisen group), RBS NB Uzbekistan (1996 ABN AMRO joint-venture bank).
+- vehicles (2): Rakeen Uptown Development (single project), Red Sea Energy (holding vehicle for the ENARA / CEGCO stake).
+- could not be identified (16): the seven lender-filing borrower names whose source is sec.gov, which was not requested (Polara
+  Enterprises, Policy Services, Polk, Polymer Solutions, Porcelain, Portofino Labs, Poseidon IntermediateCo); bare names on portfolio
+  lists (Maurice, MBF Cards, MC International, Hangout, Rosebud, Mca Solutions, Mck Communications); SPC Group's; town WiFi.
+- none on the master, delivered or F1 by check.py (run with and without website, without suffix, and on parents and new names).
+  check.py POSSIBLE hits were other companies (Maurice Lacroix / Maurice Blackburn, Cognita, Qualitas Energy, Harbor Freight).
+- no lead came only from a held source.
+
+REFUSED HOSTS (not requested again): finnt.com 403, cellevate.com 403, specopssoft.com 403, outpost24.com 403, condukt.co 403.
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt.
+Other failures (not refusals; not retried): 503 from materis.com, coinfirm.com, spantech.be, synov.fr, synov.com; timeout roposo.com;
+  404 on IFC pages SII/52323 (Quadric) and SPI/22570 (RBSec) and on several guessed addresses; www.trinitycapital.com and
+  www.qualita.com.mx did not resolve (may not exist or may be outside the session's network; nothing was changed).
+  sagard.com/portfolio and bvp.com/portfolio load their lists by script: nothing readable, their data feeds were not touched.
+  harborglobal.com and toypo.me returned only page titles.
+
+GAPS: no news page read for most WATCH companies (signals_checked "no"); funding totals for Happiest Baby, CEEZER, tozero, Combo,
+  Cercli, Hadrius and Halliday were not found on a page and could be checked on investor or press pages; Synchrone's 2024-25 revenue
+  and the unconfirmed report of a sale to INGENEO (Sept 2025) need a page.

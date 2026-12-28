@@ -1,0 +1,48 @@
+NOTES h852_queue (queue mode, 28 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 3 (Sykes [Route A revenue, FY to Sep 2023], TLD [Route C, Alvest group indicators], Progress Residential PM [Route C]).
+WATCH 58. DUPS 19.
+
+LEFT OUT (DUPS):
+- listed: Mind C T I (NASDAQ link on own site), Saraiva (BOVESPA per IFC page of 1997), v cube and SANASA Development Bank (both "listed (probable)":
+  own investor-relations pages, exchange line not shown on the pages read: worth a second look).
+- in master / F1: Frontapp (= Front, IN MASTER), Decibel (domain redirects to Medallia, F1 partner).
+- not a separate company / merged / closed: Microsiga (now TOTVS), Midigator (Equifax), Highfive (retired into Dialpad Meetings),
+  COMATCH (redirects to Malt), Comtravo (redirects to navan.com), TOM Vehicle Rental (administration 2018).
+- not an operating company: Santiago CDO Ltd.
+- could not be identified: Project Accelerate, Project Alliance, Project Alpha, Project Leopard, Project Potter (lender code names in
+  sec.gov filings), Milano (bare word on Advent's list).
+- no lead in this file came from a held source.
+
+NO PAGE (written to WATCH, unverified, nothing from memory): Supernatural, Hidden Leaf Games, Sent, Microsun Technologies, Datahug,
+Seventh Spark, Suvema, Combatant Gentlemen, Tolerie Jannin-Carnet (TJC), Project Frog.
+
+REFUSED HOSTS (not requested again): totvs.com (HTTP 402), malt.com (HTTP 403).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, cfnews.net and the others in the launch text.
+Unavailable, left after one answer (HTTP 503): ticketcorner.ch, cts-eventim.com, projectfrog.com, nordwindcapital.com,
+fullspeedautomation.com. 404 on guessed paths only (site otherwise answered or was left): tld-group.com/about-us, keensight.com,
+ta.com, pretium.com/single-family-rentals, shaadi.com about path, jp.vcube.com outline, mindcti.com investor path, suvema.ch,
+compeon.de/ueber-uns, pointsharp.com/en/about-us, lsvp.com/portfolio, en.wikipedia.org/wiki/Sykes_Cottages, colibriumadditive.com/about-us,
+IFC page for San Antonio Terminal (the lead's own address, twice).
+WebFetch safety check rate-limited at the end (one attempt each, not retried, not read by another tool): hiddenleaf.com, combatgent.com,
+datahug.com, suvema.com, ui-investissement.com (second request), halder.eu (second request), seventhspark.com.
+A PDF on uploads2.craft.co (said by a search result to be STI's audited report of March 2026) came back unreadable; nothing used.
+
+WEB SEARCHES: 6 of 6 used (Sykes/Forge; Millennium Health/Labcorp; Alvest/TLD; Progress Residential; Ticketcorner; STI).
+Figures seen only in a search summary are marked kind "estimated", source "search snippet of ...": Alvest group revenue (about EUR 900M;
+EUR 585.65M), Ticketcorner CHF 35M (2010), STI revenue USD 100M (undated). None is used to qualify.
+
+POINTS FOR THE BUILD / REVIEW:
+- TLD: record is the TLD brand with parent Alvest; staff, factories and countries are Alvest group figures (PAI release, 31 Jan 2025);
+  the only page-stated revenue is Equistone's EUR 309M from 2013 or earlier. PAI deal completion not read. Alvest sponsors sailing
+  (Fabrice Amedeo / Ocean Calling to 2028).
+- Sykes: revenue GBP 136.5M is the Sykes Holiday Cottages entity, year to 30 Sep 2023 (City AM, July 2024): older than the latest
+  two years; parent Forge Holiday Group (Vitruvian) lost GBP 74.6M that year. Newsroom not read (own site returned an empty page).
+- Progress Residential: parent Pretium is ALREADY DELIVERED; kept as its own consumer brand (subsidiary of private group). FTC
+  agreement 2021-2025 noted under compliance.
+- Millennium Health: Labcorp completed its purchase in Nov 2026 (USD 245M upfront + up to 130M): WATCH as a unit of a listed group.
+- Colibrium Additive is "a GE Aerospace company" (WATCH, no own figure). Davison & Associates belongs to Brown & Brown since 2023.
+- usideu, DataOps, FRVR, DaltonTx: an investor page marks them acquired / exited / past without naming a buyer.
+- COMPEON has been renamed Fynbiz.
+- TNL: country not stated on DBAG's page (assumed Germany).
+- check.py: "People Group" matches People Electric (a different company), not Shaadi.com's owner.

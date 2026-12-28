@@ -1,3 +1,28 @@
-NOTES h844_queue (28 Dec 2026). 80 input lines.
-REFUSED HOSTS (do not request again): procredit-holding.com (HTTP 571) and with it every ProCredit group site.
-Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt and the others named in the launch text.
+NOTES h844_queue (28 Dec 2026). 80 input lines, every one has a line: MAIN 3, WATCH 52, DUPS 25. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (3)
+- City and County Healthcare Group (Route C: about 14,000 care staff, 260+ locations, "UK's largest home care provider"; no revenue on a page; Beauhurst's GBP 89.7m "funds raised" kept as unverified).
+- Square Management (Route A revenue: EUR 140M for 2023 in the company's own CSR report = USD 154M at the fixed rate, just over the line; the 2025 report gives 800 staff and no revenue figure; Abenex page says "more than EUR 100 million", 670 staff).
+- Managed Healthcare Associates / MHA (Route A transaction value: USD 1.0bn paid by Roper in 2013, an old figure and flagged; the USD 95M EBITDA in the same article was a projection and is not counted; Roper's listing not read on a page; conf low).
+
+RESEARCHED - WATCH (52): mostly early-stage portfolio companies with no qualifying figure. Largest figures read: Zus Health USD 33M Series B (one round), Capalo AI EUR 11M, Calvin Risk USD 5.5M (two rounds added), Fenix Energy EUR 3.3M.
+Worth a second look: revalyu (USD 200M+ plant investment is capital spending, not a route metric; a search summary says Heraeus holds a majority, and Heraeus Group is IN MASTER, but no page read states it); Citymapper ("Citymapper joins Via" on its site; Via's listing not read); Petvisor / PetDesk (12,000+ veterinary practices, one indicator only); Stamptec (only 2004-2007 figures from Equistone, kept in alt_indicators, domain parked: may no longer exist); Pfanstiehl (PE-owned, about 80 staff in 2013).
+
+LEFT OUT - DUPS (25)
+- on the master or delivered: PROMOTORA DE CAFE COLOMBIA (Procafecol / Juan Valdez, IN MASTER); PFL MMA (Professional Fighters League, ALREADY DELIVERED b02, and a league = rights holder).
+- listed or part of a listed / larger company: Promotora de Viviendas Integrales (operating entity of BMV-listed Vinte); PROKREDIT BANKA AD and Prokredyt BANK (100% ProCredit Holding, same brand; parent's exchange not read); ZingBox (Palo Alto Networks, 2019); Zitara (now part of Fortescue's Elysia); Clavis Insights (site redirects to Flywheel); GrowthHackers (Qualaroo) (Qualaroo is a ProProfs product); Skill Pill (site redirects to Sponge, already delivered).
+- closed: Stane (activity ended, notice of 26 Oct 2026).
+- single site / single project: City Hotel Derry; Proyectos de Infraestructura S.A. (one road concession).
+- could not be identified (12): Profund Internacional, PF Atlantic, SIPM, Making Memories, Ticket Street, STANDARD DESIGN HOTEL, pH Beauty, Smart Capital Technology, Pharmacy Partners, Grove Health, Fibersight, Fiber Sensing. Several of these are real companies whose only lead source was a site not to be requested (sec.gov, unquote.com, portugalventures.pt): a later run with other sources could identify pH Beauty (Labs), Pharmacy Partners, PF Atlantic, SIPM and Fiber Sensing.
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS (not requested again after the refusal)
+- procredit-holding.com (HTTP 571); vinte.com.mx (403 on the investor page, after the home page had answered: not requested again); classcompanion.com (403); gwos.com (403); ticket.co.jp (403); ropertech.com (403); hbkworld.com (403).
+- Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt, mergr.com, cfnews.net, businesswire.com.
+Other failures (not refusals; left after one try): 503 from zingbox.com, mainstreethub.com, phbeautylabs.com, fibersensing.com; 500 from sipm.nl; 404 from the IFC disclosure address, zeroacre.com/about, pfanstiehl.com/about, and guessed press addresses at techcrunch.com, ridewithvia.com, godaddy, yellowwoodpartners.com; empty pages from candchealthcare.co.uk, mhainc.com, floodflash.co, thirdverse.io, argusmedia.com; no DNS answer for sportnature.fr, landing.grokstyle.com, makingmemories.com, smartcapitaltechnology.com, standard-design-hotel.com (reported only; no setting change wanted). Parked or hijacked domains not followed: stamptec.com, sportnature.com, pharmacypartners.com, feetmehealth.com.
+One fetch by mistake: kontakt.io (unrelated to any input; nothing used).
+The two Square Management CSR reports are PDFs that the page reader could not parse; I read the text of the copies the reader had downloaded with pdftotext (same public files, nothing saved by me).
+
+NO PAGE (company known but nothing substantive opened): GrokStyle, GroundWork Open Source, Feetme, Thunderbolt Technology (FloodFlash), Main Street Hub: written to WATCH from the investor's page only.
+Input corrections: GrowthX is a marketing-AI firm (input said automotive); Resolve360 is online physiotherapy (input said semiconductors); Zero Acre Farms makes cooking oils (input said energy); Fermlabs is based in Zug with production in Bolzano; Feel Sampa's site is a São Paulo company (input said Portugal: identity with the Portugal Ventures company not confirmed).
+check.py: all 80 NEW except Procafecol (IN MASTER), PFL (ALREADY DELIVERED) and THIRD Inc (POSSIBLE Third Point: a different company). Run with python3 because the venv named in the briefs no longer exists.

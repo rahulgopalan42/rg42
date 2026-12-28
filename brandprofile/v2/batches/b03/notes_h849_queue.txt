@@ -1,0 +1,36 @@
+NOTES h849_queue (28 Dec 2026). Input 80 names: MAIN 9, WATCH 52, DUPS 19. Every input name has one line (records carry "input_name").
+WebSearch used: 6 of 6 (Mediq revenue; Stella Fietsen; Star Brands / Pink Stuff; RPM and The Pink Stuff; PPX Hospitality; Precinmac).
+
+MAIN (9)
+Route A: Team Olivia (EUR 260M 2024, owner Procuritas' page; being broken up: Norway to Humana, part of Sweden to Attendo, Denmark sold);
+  Star Brands / The Pink Stuff (net sales about GBP 150M in 2024, trade press page; now a unit of listed RPM International through Rust-Oleum: kept and marked as a subsidiary with its own brand, user's decision).
+Route B: Tefcold (EUR 135M per owner Polaris, year not stated; backing: Polaris Fund VI since 2026).
+Route C (no revenue on a page; staff, countries, sites): Mediq (2,500+ staff, 13 countries, Advent since 2013), Steliau Technology (1,200 staff, 16+ countries),
+  PracticeTek (700+ staff, 16 software brands), Empower Brands (input "Premium Franchise Brands": renamed Lynx Franchising 2019, Empower Brands 2022; Jan-Pro 10,500 franchisees, 9 countries),
+  PPX Hospitality Brands (input "PPX": Legal Sea Foods and Smith & Wollensky; the only revenue figure, USD 100M, is from Feb 2020 and is not used to qualify),
+  Precinmac (eight plants, 1.7M sq ft, fifteen companies, two acquisitions in 2026; owner and revenue not on a page; weakest of the nine, conf low).
+
+WATCH (52): mostly seed and early-stage start-ups from investor portfolio pages with no figure; details in each record's "outstanding".
+No page (lead only, marked unverified): Followprice, Star Service, Steindl Group, Precision Concepts Canada, Precision Ultimate, Premier Imaging.
+Lead-only description from the investor page: FOCUS Trainr, Flyer Tech Srl - Transactionale, Healthex, Health Universe.
+
+DUPS (19)
+On the master or delivered: Headspace Health (Headspace), Covariant.ai (Covariant), TECHNICIS (= Acolad, delivered), TeachTown (part of Everway, delivered), Staxs (now a CWS brand; CWS delivered).
+Listed: RUCHI SOYA (now Patanjali Foods), Sai Advantium Pharma (Sai Life Sciences, listed 2024; the old-name link is my reading, the page names Advantium only as its 2006 investor).
+Merged away: Medical Science & Computing (Dovel 2016), Medspring Urgent Care (Fresenius 2014), Mediaq (NVIDIA 2003), Hearsay Social (Yext), Cibando (Zomato), Saveo (CureBay).
+Not a separate or commercial company: RIO TINTO SIMFER SA (project vehicle of Rio Tinto), Romania Gas Holding (holding vehicle), Romanian-American Small Business Lenders (lending SPV).
+Could not be identified: MEDIAN (name only on the Advent index; probably MEDIAN Kliniken, delivered), Trioar (logo only), ChicChickClub (gone from the Point Nine page; site does not resolve).
+
+Corrections to the leads: ROCH S.A. is oil and gas, not mining; Crimson is an IT consultancy, not real estate; Tecmaplast is a plastics moulder, not education;
+"BIMBO" in "Star Brands BIMBO" is the deal type; MHK (ex MedHOK, Hearst Health) is not the MHK Group delivered in batch 2 as far as I can tell (check.py matched the name: verify).
+Stella Fietsen: a search summary reports a bankruptcy in Nov 2024 and a restart in March 2025; the article refused (403) and was not read, so it is recorded as unconfirmed distress.
+
+REFUSED HOSTS (not requested again): transactionale.com (403), mtsprout.nl (403).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com.
+HTTP 503, left after one try: steinhgs.de, msc-inc.com, steliau-technology.com, precisionconcepts.com, nasdaq.com (one press-release page).
+Did not resolve (reporting only): star-service.fr, teamoty.com, premierimagingmedical.com, star-brands.co.uk, steindl-group.com, focusdigitaltrainer.com, chicchickclub.com, followprice.co (lookup error).
+404: IFC pages for Reval Hotel Group and Ruchi Soya; checkyeti.com/about (410); several guessed About pages.
+Portfolio pages that are paged or cut off, so the entry itself was not seen: Sagard (TeachTown), Nexus list (Saber read on its own page), WestBridge (Sai), Siparex (Tecmaplast), UI Investissement (Technologistique), NEA (Hearsay), General Catalyst list (HealthEx read on its own page).
+Signals: news page read for Team Olivia, PracticeTek, Mediq, Precinmac, Star Brands (brand site), Staria, Trove, Ciloo, Trim, TYFFON; not for Tefcold, Steliau (news list did not load), Empower Brands, PPX.
+Not done: no second source for most WATCH start-ups (one or two fetches each); funding totals not found for any of them except Cord (USD 17.5M), Crezco (USD 12M Series A), Healthleap (USD 38M).
+check.py was run with the system python3 (-I): the scratchpad venv named in the briefs does not exist in this container.

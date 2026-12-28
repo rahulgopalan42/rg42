@@ -1,0 +1,61 @@
+NOTES h856_queue (queue mode), 28 December 2026
+Input: 80 names (in_h856.jsonl), nearly all bare names from investor portfolio lists, IFC disclosures, unquote.com records and lenders' filings, with no qualifying figure. Every name has a line under its input name.
+MAIN 4: Hungryroot, United Initiators, Qualus Power Services, Motion Recruitment Partners
+WATCH 65 (route none); DUPS 11.
+
+MAIN, how each qualifies and the caveats
+- Hungryroot: Route A, net revenue USD 700M for 2025 (+55%), company release of 19 Feb 2026 (unaudited), "another year of growth and profitability". HQ from the release dateline. Funding total not read.
+- United Initiators: Route C. More than 800 employees and 9 plants + 2 warehouses (Triton release, 7 Aug 2026); 13 locations in 7 countries and "world's largest manufacturer fully focused on peroxide-based specialty chemicals" (own site). No revenue on a page (EUR 236M for 2015 only in a search summary of a do-not-request site: not recorded as a figure). New owner Triton since Oct 2026.
+- Qualus Power Services: Route C on indicators only: 28 offices in 19 US states and Canada (own site); "largest employer of Protection & Control engineers and technicians in the U.S." (New Mountain page); sale to Clearlake announced 25 Mar 2026 with Apollo and Goldman financing. The USD 1.7bn value (Bloomberg, unnamed sources) was read only in the public preview of a PAY-WALLED article: recorded as estimated / unverified, must not count; the main session may prefer to void it or move the row to WATCH.
+- Motion Recruitment Partners: Route B on transaction value: Kelly bought it for USD 425M plus up to USD 60M earn-out (completed 3 June 2024; Staffing Industry Analysts), supported by a top-15 US IT staffing ranking. It is now a wholly owned subsidiary of Kelly Services (check.py: LISTED?) trading under its own brands (Motion Recruitment, Sevenstep, TG Federal ...). No revenue on a page. Main session decides whether a subsidiary of a listed group that qualifies only on the price paid for it stays.
+
+DUPS 11
+- Monte Carlo Data: IN MASTER as 'Monte Carlo' (check.py with montecarlo.ai; the bare input name answered only POSSIBLE). For the record: USD 135M Series D at USD 1.6bn, 24 May 2022 (TechCrunch).
+- Monsido (redirects to acquia.com), Crossengage (Tealium 2022, now Spotler DACH), UNIWARE (redirects to alten.fr), Crosser (acquired by AVEVA, now CONNECT Flows): merged away.
+- Shanghai Fosun Pharmaceutical: listed (600196.SH, 02196.HK).
+- Sks Microfinance: renamed Bharat Financial Inclusion, merged with IndusInd Bank (Wikipedia).
+- SHANGHAI INTERNATIONAL BANKING AND FINANCE INSTITUTE: not a commercial prospect (training-institute joint venture of a non-profit academy and a university, 2003).
+- QPE Alpha, QPE7 SPV1, TNP: could not be identified.
+
+Things for the main session to decide or follow up
+- Quip NYC (WATCH): confirmed equity about USD 20M (2018). A USD 100M round from Cowen Sustainable Investments (2021) was seen only in a search summary (dentistrytoday.com refused): if a page confirms it, summed equity is about USD 120M = Route A. Strong consumer brand; on the older sheet, not the master.
+- Ticketer (WATCH): UK's largest bus ticket-machine supplier outside London, 8bn tickets, First Bus 4,000+ machines; no revenue. Might reach Route C on a second look.
+- Tifco (WATCH): almost 3,000 hotel bedrooms in Ireland; owner not on its site. The lead said United Kingdom: it is Dublin.
+- Urban Mining Group (WATCH): nearly 5M tonnes a year, Auctus-backed; Upheads (WATCH): about 400 staff, 2,000 customers, Norvestor; Todays Dental (WATCH): 700 people, 135,000 patients. One indicator each.
+- SHWE TAUNG CEMENT (WATCH): Myanmar; sanctions status of company and owners NOT checked on an official list.
+- Gility (WATCH) joined Etjca Group in Aug 2026; Hustle (WATCH) says it is now employee-owned (2026).
+- Skydo (WATCH): the lead's 'USD 10bn+ revenue' Crunchbase row is not credible for a 2022 start-up; USD 1bn+ is payment volume.
+- Humane Genomics, Sixsense, vivid garden, VividQ, Duna, Crowd, CTRL, Hustle, Unlimited Footwear Group: check.py POSSIBLE matches are other companies.
+- Wrong lead sectors corrected: HumanSignal (was Pharma), Hungryroot (was Software), several 'Diversified & Other'.
+- HQ country left empty where no page read states it (Humanly, HumanSignal, Hume AI, Motility, Hustle, Motivity, Easol, Eatron, TimeEdit, Vizcab, Ginjer AI, Duna, GetMint).
+
+No page (WATCH with nothing confirmed beyond what is said):
+  - Thor Shipping (thorshipping.com 503 twice; lead on unquote.com)
+  - QED Technologies International (qedmrf.com served an empty page; lead on sec.gov)
+  - GetSocial (getsocial.im 404; getsocial.io did not resolve; lead on portugalventures.pt)
+  - Shanghai F-Road Commercial Service (IFC page 404)
+  - SHENZHEN LONGGANG GUO AN VILLAGE AND TOWNSHIP BANK (IFC page 404)
+  - Humans Anonymous (General Catalyst list served one page of 26)
+  - Monte de México, Moulin International Holdings (name only on Advent's investments list)
+  - vivit (Incubate Fund list served one page of 11)
+  - CrossLend GmbH (Earlybird page 404; crosslend.com 503)
+  - Gfycat (gfycat.com did not resolve; not in the served part of Partech's list)
+  - UPFRONT GROUP (Auctus detail page returned an image only)
+  - Motion Picture Licensing Company (mplc.org and us.mplc.com served empty pages)
+  - Motility Software (pages served titles only)
+  - VMP Co, Voicetep (one-line investor listing only)
+  - DYFNE (dyfne.com 503 twice)
+  - Urios (UI Investissement list cut off before U)
+  - R.F. Fager (rffager.com refused 403; lead on sec.gov)
+  - Skillenza (own site did not resolve; Blume listing read)
+
+WebSearch used: 6 of 6 (Monte Carlo funding; United Initiators revenue; Hungryroot revenue; Motion Recruitment Partners; Qualus; quip funding). Figures seen only in a search summary are marked so and not counted.
+
+REFUSED HOSTS (final; not requested again): rffager.com 403, hpcwire.com 403 (redirect target of datanami.com), huntscanlon.com 403, dentistrytoday.com 403, news.bloomberglaw.com pay wall (preview only; its figure marked unverified).
+Do-not-request list respected: unquote.com, sec.gov, portugalventures.pt, mergr.com, businesswire.com were never requested. crunchbase.com never requested.
+Did not resolve (not retried; reported only, not a request to change network settings): skillenza.com (temporary DNS failure), getsocial.io, gfycat.com.
+Server errors (tried twice, then left): thorshipping.com 503, dyfne.com 503; once: crosslend.com 503.
+404: getsocial.im, earlybird.com/companies/crosslend-gmbh, IFC pages for F-Road and Shenzhen VTB, triton-partners.com/portfolio/united-initiators, monterro.com/portfolio/timeedit.
+Empty pages to the reader (JavaScript sites): qedmrf.com, mplc.org, us.mplc.com, tenzing.pe/portfolio/ticketer, motilitysoftware.com.
+Long list pages read only in part: kimaventures.com/portfolio, blume.vc/startups, jafco.co.jp/portfolio (second part read), wakaze.jp, generalcatalyst.com/portfolio, partechpartners.com/companies, incubatefund.com portfolio, fpecapital.com/portfolio, ui-investissement.com.
+Scratch: scratch_h856/ holds only my three writer scripts (w.py, a1.py to a3.py); no web pages saved.

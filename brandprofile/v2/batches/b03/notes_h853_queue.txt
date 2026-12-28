@@ -1,0 +1,20 @@
+NOTES h853_queue (queue mode, 28 Dec 2026). Input: 80 names, every one has a line.
+MAIN 6: Mission Wealth (A, AUM USD 17B+ on its own home page), GA Smart Building (A, revenue EUR 300M per Le Journal des Entreprises 17 Apr 2026, year not given, kind estimated), Tedom (C: 1,000+ staff, 55+ countries, 10,000 units; majority-owned by Yanmar, which is IN MASTER: kept as own-brand subsidiary, parent marked), Prophix Software (C: 3,000+ customers, 100+ countries; ARR and valuation seen only in search snippets, marked so), Shipsy (C: 30+ countries, 150+ named enterprise customers, 300+ staff; Clay bracket only for revenue), Protective Industrial Products (C: global footprint + completed USD 1.325bn purchase of Honeywell PPE; the price PAID is recorded as transaction_value and NOT counted as PIP's size; no revenue on a page).
+  The three Route C rows rest on the companies' own statements: a checker may prefer to move Shipsy and PIP to WATCH.
+WATCH 56. DUPS 18.
+DUPS reasons: listed (Saudi Home Loans); IN MASTER / delivered (Validus Investment Holdings = Validus; Mitel Networks = Mitel; Propio LS = Propio Language Services); merged away or not separate (Shieldsquare -> Radware; Conject -> Aconex; Technical Fire Safety -> svt Group; Hired -> LHH, IN MASTER; Demyst -> Feedzai, IN MASTER; vasily -> ZOZO group; Promptcare Infusion -> AOM Infusion, Nov 2026); could not be identified (Sarajevo Privatization Venture, Project Ruby Ultimate, T&T Consulting, Prospero SAS, Prospire Technologies, Protego, Trema).
+no page (WATCH, figure unverified): VARIETAS, Miracle Garden Care, MIS Implants Technologies, Fyde, TOUT POUR L'EAU, SBI GLOBAL FACTORS LIMITED, Hireguide, Transports René Madrias, Tegor Group, HitchPin, Shop101; Contiamo (investor page only).
+Flags for a checker:
+- Vaxcell-Bio (WATCH): its site carries shareholder notices; probably listed, exchange not named on the page read. Leave out if confirmed.
+- Tangle Teezer (WATCH): owner not confirmed (sale to BIC not read on a page).
+- Hiro (WATCH): identity of the General Catalyst lead not confirmed (portfolio page showed only A to C).
+- Hipcamp (WATCH): one USD 57M round read on a page; database totals of USD 94M to 99M (Route B band) seen only in search snippets.
+- Mitchell International (WATCH): now a brand of Enlyte Group; no figure on a page.
+- Promptcare Infusion: follow-up leads not researched here: AOM Infusion (check.py NEW) and the PromptCare respiratory business kept by Waud Capital.
+- SBI GLOBAL FACTORS: if a wholly owned SBI unit under the SBI brand, it is not a separate prospect.
+Refused hosts (final; not requested again): us.pipglobal.com (403, so no further pipglobal address was requested), axios.com (403). Not requested at all, per the launch list: unquote.com, sec.gov, portugalventures.pt, stonepoint.com, cfnews.net, businesswire.com, mergr.com.
+Server errors or missing pages (not refusals, left alone): corporate.bic.com (500 twice), demyst.com (503 twice), toutpourleau.fr (503), yanal.sa (404), several 404 pages on IFC disclosures (projects 10786 and 10191), deepscribe.ai/news, shipsy.ai/newsroom, levelequity.com/portfolio, dentsplysirona.com brand page.
+Hosts that did not resolve (guessed addresses; nothing asked of settings): www.sbiglobal.in, www.hireguide.com, www.transports-madrias.fr.
+WebSearch used: 6 of 6 (PIP, Prophix, Hipcamp, PromptCare, Enlyte, GA Smart Building). Figures seen only in search snippets are marked kind estimated, source 'search snippet of <url>'.
+No crunchbase.com page fetched; no lead in this file came from a held source.
+Not done: second sources for most WATCH companies (funding totals for DeepScribe, HiHello, FYLD, Definely beyond the one round stated); sponsorship searches (none run; no sponsorship found on any page read); news page not opened for PIP (refused) and Shipsy (404).

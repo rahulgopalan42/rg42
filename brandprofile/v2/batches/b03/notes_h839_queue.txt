@@ -1,0 +1,31 @@
+NOTES h839_queue (28 Dec 2026)
+REFUSED HOSTS (not requested again): britepayments.com (403), 3i.com (403), scanmarket.unit4.com (429), verdane.com (403), sebeto.com (403), rossopomodoro.it (403), financecommunity.it (403), tadano.com (403).
+Not requested at all (launch list): unquote.com, sec.gov, mergr.com, cfnews.net and the others named in the launch text; crunchbase.com.
+Server errors, left alone (not refusals): locatiqs.com (503 twice), persianasgroup.com (503 twice), ewings.com (503), bmobilized.com (500), centre-inffo.fr article (503), paramountglobalsurfaces.com (525), evolyenergy.com (redirect error). Did not resolve: tacoms.co.jp (the company is at tacoms-inc.com), opcapita.com. 404: IFC pages for projects 8722 (Patagonia Fund) and 7700 (PIIF Solander), evidose.co, gooddog.com/about, ex-nihilo-paris.com/pages/our-story, vitruvianpartners.com/portfolio/scrive, lochbridge.com/about. Empty text: lochbridge.com, dmi-inc.com, eclipse.capital/portfolio, tablecheck.com/en/company. pype.ai is a parked domain.
+WebSearch used: 6 of 6 (Evernex revenue; Scrigno revenue; Parcel2Go revenue and owner; Loftware / Seagull; Paramount Global Surfaces; Skill & You).
+
+RESULT: 80 input names -> MAIN 7, WATCH 61, DUPS 12.
+MAIN:
+- Skeidar (A, revenue 'ca. 2 milliarder' on its own page = about USD 190M; currency (NOK assumed) and year NOT stated; family-owned, 50 stores, Norway only).
+- Evernex (A, revenue EUR 180M FY2020 from Le Monde Informatique, older than three financial years; also about 1,000 staff, 45 countries in 2021 and 165+ countries, 340+ locations in 2026; owner 3i).
+- Scrigno (B, revenue EUR 78.1M and EBITDA EUR 15.3M FY2020 from BeBeez; old; owner PAI). The 2021 'over EUR 100M' was a forecast and 'over EUR 130M' was only in a search summary: neither is counted.
+- SITES / Everenn group (C: 600 staff; named contracts with EDF, VINCI Autoroutes, CNR, Riyadh metro). Weak Formula 1 case.
+- Scrive (C: 250 staff, 14,000 customers in 80 countries, 100M transactions a year; majority owner Vitruvian).
+- Loftware (C: 'over 500 industry experts', named customers 3M, GE, General Mills, P&G, 75bn labels a year; Accel-KKR; agreed in Nov 2026 to buy Seagull Software).
+- Quanos, formerly SCHEMA Group (C: 300 staff, 1,400 customers; owner not on a page).
+TO CHECK BEFORE A BUILD:
+- Scrive and Quanos reach Route C only through the brief's allowance for software companies with fewer than 500 staff. If that reads as too generous, both go to WATCH.
+- Skeidar: confirm the figure is NOK and its year (annual accounts).
+- Evernex and Scrigno rest on FY2020 figures.
+- Scanmarket is in WATCH, not DUPS, because no page was read: its site redirects to scanmarket.unit4.com (refused with 429). Unit4 is ALREADY DELIVERED (b01); if Unit4 owns it, it is a duplicate.
+- Panoche Energy Center is in WATCH with no page read; by its name it is a single power plant (a single-project vehicle would go to DUPS).
+- Tadano Utilities is in DUPS on JAFCO's page (exit by M&A, name now Tadano); the acquirer itself is not named on the page.
+- BRINC: brinc.io is a Hong Kong accelerator; the Index Ventures lead may mean the US drone maker BRINC, which was not researched.
+- Skill & You: EUR 115M (2020) was seen only in a search summary and is marked estimated / search snippet; page-stated: EUR 65M and 541 staff at 2018.
+DUPS: on the master 1 (GoodData = GoodData.AI); acquired by a listed company 3 (Vurb / Snap, Quandl / Nasdaq, Warmly / HubSpot); vehicles of others 2 (Peak African Minerals / ASX-listed Peak Resources; Plantation Timber Products Holdings, a 1997 special purpose holding company); same-brand unit of a listed group 1 (Tadano Utilities); could not be identified 5 (Pushpins, Blue Circle, Pamlico Avant, Papilio, Taled).
+NO PAGE (WATCH, lead only, unverified): Locatiqs, Lochbridge, Ex Nihilo, Sebeto, Scanmarket, PATAGONIA ON LINE, PIIF Solander (Pacific), Panoche Energy Center.
+THIN (investor page only, company site not read or not found): Brite Payments, Pype AI, Evidose, BTRT, Good Dog, Wanhu Healthcare, bMobilized, Evoly, eWings.com, TAIGA PRODUCTION, Qiz Security, Local Media, Petrotesting Colombia, PR Savings Bank, Persianas (IFC disclosures of 2006 to 2013).
+Funding found (all below threshold): Logcomex about USD 42.9M (rounds added: BRL 55M+ in 2021 and USD 33M in Nov 2023), Tailor USD 37M Series A, Voya Energy USD 35M Series A, Quanfluence USD 10M, Boardy USD 8M, Qbeast USD 7.6M, Evidose EUR 0.5M.
+Identity notes: kineticsolutionsgroup.com redirects to an unrelated AI venture studio (ksgai.com), not SCX's parent; check.py POSSIBLE answers for Build (Buildots), Voya (Voyah) and Paramount Global Surfaces (Paramount+) are different companies; lock8 is Lock 8 Partners, an investment platform.
+Not done: news pages for most WATCH companies; second looks worth making: Skin Tech Pharma Group (Charterhouse buyout, 80 countries), Ex Nihilo, Parcel2Go (owner and accounts), Paramount Global Surfaces (revenue), Bryter (funding total), Sebeto.
+Scratch: scratch_h839/write.py and data.py (the script that wrote the three files).

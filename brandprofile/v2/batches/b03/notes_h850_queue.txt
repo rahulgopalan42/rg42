@@ -1,0 +1,45 @@
+NOTES h850_queue (28 Dec 2026). Python: /usr/local/bin/python3 -I (the brief's venv path does not exist). 80 input names, each has one line.
+Each record carries the INPUT name in "name"; the fuller or trading name is the first alias.
+
+COUNTS: MAIN 4, WATCH 55, DUPS 21. WebSearch used 6 of 6.
+
+MAIN
+- SAFARICOM TELECOMMUNICATIONS ETHIOPIA PLC (Route A): Safaricom PLC equity USD 1.22bn to 31 Mar 2026; FY2026 revenue KES 17.36bn; EBITDA loss. It
+  trades under its listed parent's brand but is a consortium company, not wholly owned: the caller decides whether it is a separate prospect.
+  KES is not in the brief's rate table (used about 0.0077).
+- PrimeFlight (Route C): 250+ airports and locations on six continents; GAT (about 6,000 staff) bought Feb 2026; owners The Sterling Group and
+  Capitol Meridian. No revenue on a page. Revenue USD 5-5.9bn seen only in search summaries of database sites: not used.
+- Primaprix (Route A): EUR 350m revenue FY2024, second-hand (franchise guide citing Cinco Días); 348 stores on its own site. Owner not found.
+- Stragen Pharma (Route B, weak): about EUR 70m sales in 2020 with double-digit growth (law firm deal note, June 2021); older than three
+  financial years; ArchiMed owner as of 2021. If an old figure should not carry Route B, move it to WATCH.
+
+WATCH with something read: Heaviside, Cripps Barn Group, Circly, Foodomarket, U-MAP, SB Constantia JV, Televida, Pricelabs Revenue, Crosby,
+Foodvisor, Ubifly Technologies, Telio, Stockspot (AUM AUD 650m in 2023), Crossflow Energy, Cirql One, UEI Solutions, Scalekit, Tema Home,
+S.C. TEAMNET INTERNATIONAL SA, Hedra (USD 42m: two rounds added), Membersy, Crowdcube, TEP Etanchéité, Heeler, Clarium (USD 27m round),
+Formality (EUR 8m), Termomeccanica, SAB SAS, Straits Orthopaedics (EV USD 240m, 2023), Mercury Network, Ctrl Alt, Clee Medical SA,
+Forth Therapeutics, UMed, Schmooze, Tersedia, Strandberg Guitars, CurrencyFair, Cleverly, FOSSA Systems, Scholarden, Tethys,
+SAFCO Venture Holdings Limited, HelloTech.
+
+NO PAGE (WATCH, lead unverified): RURAL MICROFINANCE DEVELOPMENT CENTRE LTD, STG Braunsberg, Meetingplay, Prime AE Group, FootAR, Uhsuite,
+S.G.I. Africaine de Bourse S.A., Mercury Healthcare, Cryptosense, Height, Strapharm.
+
+DUPS (21): already delivered: SBI GI. Listed: Primo Water / Triton Water (Primo Brands, NYSE PRMB). Not a separate company: Circula (Personio),
+HEAVY.AI (Nvidia, 2025, per Wikipedia), Memberclicks (Momentive), STP (Septeo), Forcemanager (Sage), Mercury Security (HID Global),
+RVR INVESTMENTS (holding vehicle). Merged away: Mercury Payment Systems (Vantiv, now Worldpay). Could not be identified: Premium Invest, Medvind,
+Heavy, Scanpay, Prime Power Solutions, UKABU, Schematik, Helion, UMIAILE, Claimer, Principal Amount Outstanding (a column heading).
+
+REFUSED HOSTS (403; not requested again): theheaviside.com, crowdcube.com, uhsuite.co.kr.
+Not requested at all (do-not-request list): sec.gov, unquote.com, portugalventures.pt.
+503 (left after one answer, not retried): heavy.ai (two pages), primeflight.com, height.app, meetingplay.com.
+404 (page missing, not a refusal): IFC projects 29011, 8254 and 49097 (and 31102 once, then it opened), dbag.de/en/portfolio, hello.pricelabs.co/about,
+levelequity.com/portfolio, stp.one/en/company, strandbergguitars.com/about, procuritas.com/portfolio, hellotech.com/about, amadeuscapital.com/portfolio,
+silverlake.com/portfolio/mercury-healthcare, lsvp.com/portfolio, lightspeed.com/companies/helion and /schematik, project-a.vc/companies/claimer,
+abenex.com/fr/participation/tethys, m80partners.com/portfolio, safaricom.et/about-us (empty).
+Did not resolve: sb-cflex.com, schmooze.tech (reported only; no settings change asked).
+Blank page: primeeng.com/about; primeae.com is another firm (PrimeTek).
+
+FIGURES SEEN ONLY IN SEARCH SUMMARIES (not written as facts): PrimeFlight revenue and headcount (ZoomInfo, LeadIQ, CAPA), PrimeFlight new CEO
+(Nov 2026), Hedra valuation about USD 200m and total USD 43-44m, HEAVY.AI total USD 92m, Stragen EBITDA EUR 7-10m.
+
+GAPS: news pages were read for few companies (signals_checked "yes" on 11 records); most WATCH companies are small start-ups with one investor
+page read. Owners not confirmed for Primaprix, Tema Home, Televida, Mercury Network, CurrencyFair, SAB SAS, TeamNet.
