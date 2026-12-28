@@ -436,7 +436,7 @@ Standing points from it:
   (UTC)"), after h733 and h736 to h948 (about 200 files in three hours). Twelve cut-off keys at the head of `batches/b03/pending.txt`;
   check-in 4 Jan 04:15 UTC (`trig_01P2vyggaYyrnzKW5m944xTa`). The register's tier 0 and tier 1 leads are used up: from h949 the
   queue holds leads with no figure or source (`tools/qh.py <n> <files> --all [--min-like N]`). The commit and push were refused
-  by the session's auto-mode check after 06:16 (35f3ccd3) and were not worked around: never use `nx.sh` or the autosave loop for
+  by the session's auto-mode check from 06:16 (35f3ccd3) until the stop (then pushed, 91e97d1d); never worked around: never use `nx.sh` or the autosave loop for
   it (both commit). The launch wording grew (all in `launch_log.md`): one page of a new site first, every company of the same
   group and the owner's site after a refusal, secondary shares are not new equity, a figure's months, AUM alone is not MAIN,
   operating profit is not EBITDA, Beauhurst and TipRanks are database rows, a redirect is not proof of a takeover. Asked the

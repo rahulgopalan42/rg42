@@ -10,8 +10,8 @@ the head of batches/b03/pending.txt, then h954-h960. The register's tier 0 and t
 only 167 names): h949-h950 are the 96 likelier tier 2 names, h951-h960 the first 800 of 1,777 at likelihood 0 (no figure, no
 source; about 70 of them Crunchbase revenue-search rows, mostly units); the rest: tools/qh.py 961 N --all (qh.py gained --all and
 --min-like at 07:04). Check-in trig_01P2vyggaYyrnzKW5m944xTa at 4 Jan 2027 04:15 UTC (the 07:26 one was deleted). The commit of
-everything since the 06:16 push (35f3ccd3) was refused by the auto-mode check at every attempt since: the logs, flags and research
-files of h865 onward exist only on this disk until a push is allowed. nx.sh and the autosave loop stay unused (both commit). Still
+everything since the 06:16 push (35f3ccd3) was refused by the auto-mode check until the run had stopped; the commit at the stop
+went through (91e97d1d, pushed about 09:38 UTC after a worker restart), so all of it is in the repository. nx.sh and the autosave loop stay unused (both commit). Still
 no build or send until the user answers carry-over and venv; asked again this morning: MasOrange (batch 2) is now Orange Espana,
 wholly owned by Orange: remove it? Mercuryo added to hold_extra.txt (owner and origin unknown).
 
