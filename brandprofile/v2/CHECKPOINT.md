@@ -10,8 +10,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:36): h818, h819, h821, h823-h834.
-Pending: h835-h855; next qh.py number 856. Finished and logged by 05:36: h793-h817, h820, h822. Pushed 05:28 (65beb6f4). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:45): h827, h830, h833-h845.
+Pending: h846-h855; next qh.py number 856. Finished and logged by 05:45: h793-h826, h828, h829, h831, h832. Pushed 05:43 (e92a707f). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -276,7 +276,18 @@ unconfirmed), h822. MoonLake Immunotherapeutics (WATCH; probably listed: drop if
 (2019), h817. Superluminal Medicines (merge with the h564 WATCH record), Ranger Marketing (owner Ströer, listed, or
 Waterland: check), Ramón Sabater (FY2021 trade press), h821. Stand (one trade-press page), Mibanco (WATCH; owner and listing unconfirmed),
 Meghmani / Epigral (rename not page-confirmed), h819. IBMG (2021 only), Motorway (2021 valuation), Cantiere del Pardo (Oniverse unit,
-parent on master: marked; parent backing only), Raute (exchange not read), h818.
+parent on master: marked; parent backing only), Raute (exchange not read), h818. Sportscape Group (2022 statement, low), h825; ACCESS: the h825 researcher requested
+sportpursuit.com once after its sister site privatesportshop.com refused (403, nothing read or used). Nintex (2020 ARR) and Jacuzzi Group (2018): old, Punch Pubs & Co (owner on the lead only), Pensando
+(WATCH; may be the AMD unit), h828. Organic India (Tata Consumer unit, own brand: marked; parent backing only), Repasa (DP World
+unit), siiibo (now Metaplanet Securities), PM Plastic Materials (under Hager), h823. Nelipak (sale to listed DuPont agreed 22 Dec 2026, not closed), Poonawalla Housing Finance
+(figures from the Grihum site, sameness not page-confirmed), Xplor Technologies (owner not on a page), h824. SBB Telemach (MAIN on a 2014
+sale price: counts for nothing), Kereis (snippet revenue), Gull New Zealand (delivered b03; merged into NPDGull July 2026: rename), h831. Octave Health Group (WATCH; check.py answers F1 PARTNER as Octave, Racing Bulls: probably a
+different company), IskayPet (parent of Kiwoko: a lead), Rekom Group (FY2022), h832. Generali Central Life (Generali majority under its brand, not wholly owned: kept, marked),
+Rocky Mountaineer and Freemans (WATCH; second look), h826. Held-host scan for in_ files now matches any 'hurun' (h826 had 5 leads
+from a Hurun India 500 PDF that the hurun.net pattern missed; the researcher set them aside). Nature Home (listing and owner not on a page), NMI (link inferred), Jane Software (currency
+unstated), h829. isolved (a continuation fund's size) and Prospitalia (purchasing volume): both count for nothing,
+Milani Cosmetics (press figure), Rotom Group (May 2022), h827. General Matter (C on a USD 900M government contract: an award is not size), Hunter St.
+Hospitality (= Rockpool Dining Group? rename to check), Orascom lines, UpThere, Olive Partners, Senior Living Group (fact check), h834.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

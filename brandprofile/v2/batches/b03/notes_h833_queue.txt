@@ -1,0 +1,37 @@
+NOTES h833_queue (queue mode, 28 Dec 2026). Input: 80 names (in_h833.jsonl). Every name has one line.
+
+MAIN (2)
+- Gamma (gamma.app): Route A, valuation USD 2.1bn and ARR over USD 100M at the Series B of 10 Nov 2025 (SiliconANGLE article of the company's announcement; gamma.app itself refused). Not the same company as Gamma Technologies (delivered b03).
+- Odyssey Behavioral Healthcare: Route A on an EBITDA ESTIMATE (about USD 55M adjusted earnings, Mergermarket as cited by Behavioral Health Business) plus 60+ centres in 12 states; owner JLL Partners since Nov 2024. Low confidence: the figure is a press estimate at second hand.
+
+WATCH (52), no route shown
+- researched on a page (43): Backhouse Housing, Azumuta, Srush, PlushCare, NSL Renewable Power, Game Jolt, u.Life Solutions, Bad Wolf, B2X, Pocket Aces, GamerXSociety, Uhnder, BallerTV, Babyshop Group, Empatica, Polymerize, SD Fiber, Retail Insight, GameStrong, Baseimmune, Enchanted Tools, Standard Energy, SDS Business Services, Revolgy, Upper Biotech, Bardo, Endeem, Standigm, Gandeeva, Baresquare, Endless West, Star Festival, Portainer, Rhétorès Finance, Okami Medical, Gardens Interactive, Upswing, BCB Group, Baselayer, Endoron Medical, Star Signal Solutions, Portea Medical, SELAGIP.
+- NO PAGE (9; lead figure kept and marked unverified, nothing about the company read): Republic M!, Pamir Energy, Ogee, Ocimum Biosolutions, Laboratorio LKM, Labormed, Rhys Davies Logistics, Omnium Chimique et Cosmétique (Cosmivoire), ON Telecomunicações.
+- Closest to a route, for a second look:
+  * Uhnder: the two rounds on its own site add to USD 95M (Series C USD 45M Dec 2020, Series D USD 50M Feb 2024); Series A and B are not on the page. A stated total or the earlier rounds would make it Route A on funding. No news on its site since April 2023.
+  * Portea Medical: Entrackr quotes about USD 123M raised "according to TheKredible" (a database; other databases say USD 72.5M to 96M). Revenue FY25 INR 160 crore (about USD 19M), loss-making. Needs a page-stated total or the round list.
+  * Babyshop Group: SEK 1.2bn revenue is a 2017 figure; Gimv left in 2024 and the buyer was not found.
+  * Rhétorès Finance: AUM EUR 3.5bn (below USD 5bn).
+  * BCB Group: GBP 48.3M equity (about USD 63M), below Route B.
+  * Standigm: only one USD 10M round read on a page; whether it listed in Korea was NOT confirmed (its site refused).
+
+DUPS (26)
+- in master: Tyto (TytoCare); Occidental Royal Holdings (holding vehicle; Occidental is a Barceló brand, Barceló Group in master)
+- being absorbed into a master company: Emmi AI (Mistral AI agreed to acquire it, 19 May 2026; completion not read: if the deal fell through it is a WATCH name)
+- listed: Scribona (became Catella AB, Stockholm)
+- merged away: Score (Sodexo 2008), Emos (GL Trade 2006), Staked (Kraken 2021), Kvs (Veritas 2004), Poncho (Dirty Lemon), Baselime (Cloudflare), Ponder (Snowflake), Laborchart (Procore 2021), Upskill (TeamViewer 2021)
+- not a separate company: Kore Software (Two Circles, delivered b03), BBN Technologies (RTX BBN, unit of RTX), Omni Bridgeway MENA Servicer (JV vehicle of ASX-listed Omni Bridgeway), Seisa Medical (site redirects to TekniPlex; inferred from the redirect only), ResearchBods (STRAT7 Researchbods), Unbxd (Netcore Unbxd)
+- could not be identified: Kooky Courage, st booking, OEI, OGH, OHCP V TC COI, Back, Secode
+No lead in this file came from a held source. Twelve leads have unquote.com or sec.gov as their source: those sites are on the do-not-request list (not held sources), so the companies were researched from other pages.
+
+New names seen that check.py answers NEW and that nobody in this file researched (leads for a later run): Netcore Cloud (owner of Unbxd), STRAT7 (owner of Researchbods), TekniPlex (seisa.com redirects there), Saregama (listed; parent of Pocket Aces), Accolade (owner of PlushCare; its own owner not read), JLL Partners.
+
+Corrections to the input: Score's website score.org is unrelated (the lead is a French caterer sold in 2008); Bad Wolf is TV production, not financial services; Polymerize is materials R&D software (Singapore entity), not Indian food; Gandeeva is drug discovery, not utilities; Portea is home healthcare, not food; Baresquare's site gives a London address (lead: Greece); SD Fiber is Swiss (lead: Germany); 'Backhouse' at backhouse.co.uk is an unrelated insurance broker; Upswing's site is a student-support company, which does not fit the lead's investor (QED, fintech): possibly another company of that name.
+
+REFUSED HOSTS (not requested again, by any tool): ogee.com (403), gamma.app (403), standigm.com (403), verdane.com (403).
+Never requested (standing list): unquote.com, sec.gov, businesswire.com and the others in the launch text; crunchbase.com.
+Other failures (not refusals): 503 from pamirenergy.com (twice), rhysdavies.co.uk (twice), nslpower.com, songdoulife.com; hosts that did not resolve (guessed names): backhousehousing.co.uk, babyshopgroup.com, ocimumbio.com, republicm.nl; empty page from backhousehousing.com; 404 from all three IFC disclosure pages tried (pamir, nsl, and by extension the others were not retried), from the Advent detail pages (they show other companies), from several Wikipedia titles (Scribona en, PlushCare, Pamir Energy, Portea, Occidental, Standigm, Omni Bridgeway, On Telecom pt, NTT Security, Barceló), plushcare.com/about-us, azumuta.com/about, empatica.com/about, bcbgroup.com/about, bad-wolf.com/about-us, laborchart.com, lsvp.com/portfolio, pocketaces.in/news, odysseybehavioralhealth.com/news, pointnine.com/companies/back, an AKDN page. Redirects followed by hand: odysseybh.com, koresoftware.com, unbxd.com, researchbods.com, bhbusiness.com (http); not followed: seisa.com (the target page was read separately), srush.co.jp/company to srush.biz, sifca.ci (target read).
+Nothing was read with curl; all pages through WebFetch. WebSearch: 6 of 6 used (Gamma, Odyssey, Portea, Babyshop, Standigm, NSL Renewable Power). Figures seen only in search summaries are named as such in exception_note and are not counted.
+
+Not done / gaps: news pages read for only part of the WATCH names (signals_checked says which); no sponsorship searches; IFC disclosure pages could not be read at all (five IFC leads rest on the lead's figure); the nine no-page names; funding totals for Uhnder, Portea, Standigm, Empatica, Portainer, Game Jolt not found on a page; current owner of Babyshop, SD Fiber, SDS Business Services, B2X not found; Accolade's ownership and listing status not read.
+check.py run on every name, with site, without suffix and in alternative forms: output in scratch_h833/check.txt.

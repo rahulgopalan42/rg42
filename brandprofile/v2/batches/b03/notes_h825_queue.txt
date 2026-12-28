@@ -1,0 +1,39 @@
+NOTES h825_queue (queue mode), 28 December 2026. 80 input lines, every one has a line.
+
+RESEARCHED
+MAIN (4): Eptura (lead: iOffice; Route C), Netwrix (lead: "Netwrix And Concept Searching"; Route C), MS Pharma (Route C),
+  Sportscape Group (lead: Privatesportshop; Route A on a 2022 merger statement of "more than EUR 200M sales": old and unverified, conf low).
+WATCH (56): no route shown. Almost all are seed or early-stage portfolio names with no figure on any page.
+  Worth one more look: iProov (funding not confirmed on a page), Quid (owner and size unknown), Cadrex (lead: Tenere; owner and revenue unknown),
+  Riverly (550 boats, 7 countries, no revenue figure).
+DUPS (20):
+  already delivered: Preving (= Vitaly, b03).
+  listed: MR. D.I.Y. Holding (Thailand) (SET: MRDIYT), MTN Nigeria (NGX), AMCC (NASDAQ per Accel page), iPayment (IPO 2003 per Summit page; today's status not read).
+  not a separate company: Primo Japan (Primo Global Holdings, TSE 367A), Alpha Technologies (EnerSys), iPay Technologies (Jack Henry),
+    Teradici (HP Inc.), TeleSense (UPL), Priden Engineering (TVS Interfleet), Araris Biotech (Taiho acquisition announced 17 Mar 2025).
+  could not be identified: NeoxCo, Nephele, Net, "Net realized gain on forward currency contracts", "Net unrealized appreciation on investments"
+    (the last three are lines of a fund's financial statement, not companies), RLD, Architect, Doppio.
+
+NO PAGE (written to WATCH with the lead marked unverified): RIVALEN, Ipanema Solutions, Prime Health, Yueshi Robot.
+Thin (one investor line only): Flipside, Doobop, Palo, Pankhuri, Alpine Eagle, Tendfo, Yummy Corp, Paraglide, Papaya Pay, Slash B Slash.
+Only old pages (2008 to 2015): Mriya (IFC 2010), Kartuku (IFC 2014), MTI Environment (IFC 2014-15), Robinia (Equistone 2006-08), Primetals Technologies France (Mutares 2020).
+
+REFUSED HOSTS (final; not requested again): privatesportshop.com (403), sportpursuit.com (403), bridgepointgroup.com (challenge page),
+  minkabu.jp (403), slashbslash.com (403), pe-insights.com (403), dcadvisory.com (403).
+  MY ERROR: sportpursuit.com was requested once AFTER privatesportshop.com had refused; the two are units of one group (Sportscape), so that
+  request should not have been made. It returned 403 and nothing was read or used.
+Not requested at all (standing list): unquote.com (source of 6 leads), sec.gov (7 leads), portugalventures.pt (1 lead).
+Did not resolve in this session (not refusals): primojapan.co.jp, mriya.ua.
+Server errors or not found (not refusals; not retried): doobop.com 503, kartuku.com 503, primehealth.co.uk 503, tendfo.com 502,
+  yummycorp.com 404, avcj.com article 404, guessed profile addresses on netwrix.com, iproov.com, eptura.com, bvp.com, marlinequity.com, apposite-capital.com 404.
+Pages that showed only part of a list: gobi.vc/portfolio (page 1 of 9 only; the ?page=9 address returned page 1 again), sagard.com/portfolio
+  (script-loaded), ui-investissement.com (cut before R), marlinequity.com/portfolio (S to U only), bvp.com/portfolio (script-loaded).
+
+WEB SEARCHES: 6 of 6 used (Vitaly/Preving; Netwrix; Private Sport Shop; Eptura; Primo Japan; Primetals Technologies France).
+Search-summary-only statements NOT used as facts: Netwrix "fivefold ARR since 2020"; Clecim rename and Foure Lagadec offer (recorded only in
+  `outstanding`); Primo Japan as the operating subsidiary (the DUPS line rests on the stockanalysis.com quote page for the I-PRIMO brand).
+
+check.py: all 80 input names NEW except POSSIBLE for Slash B Slash (Slash), Palo (Paloma Rheem), Alpine Eagle (Alpine): all different companies.
+  Alternate names: Vitaly ALREADY DELIVERED; Primetals Technologies ALREADY DELIVERED (the French unit left that group, kept on WATCH);
+  Mr D.I.Y. and Primo Global Holdings LISTED?; Eptura, Netwrix, MS Pharma, Sportscape Group, Cadrex, Quid, Living Models NEW. No F1 tie found.
+Input sector corrections are noted in each record's `outstanding`.

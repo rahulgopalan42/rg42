@@ -1,0 +1,53 @@
+NOTES h830_queue (queue mode), 28 December 2026. Input: 80 names (in_h830.jsonl). Every name has one line.
+
+RESEARCHED
+MAIN 7: RAFI (Route A: revenue EUR 464.3M FY2023, about EUR 450M 2024, operating EBITDA just under EUR 50M; owner Oaktree;
+  source Schwäbische Zeitung 17 May 2025, full text open), Kaleris (C), Kcs = Kerridge Commercial Systems trading as Klipboard (C),
+  Rameder (C), SAPIAN (C), Sanfil-GHC (C, weak fit), Trackonomy (C; funding NOT confirmed).
+WATCH 60 (no route shown). Worth a second look from independent sources: NorthStar Medical Technologies (large financings, but only
+  seen in search results; equity total unknown), Atolls (site refused), Santiane (one indicator: 180,000 members), NxtGen
+  (site shows only a title), Tradier, Freed, Katalyst, Trashie.
+DUPS 13: ALREADY DELIVERED 1 (NEWGLOBE SCHOOLS INC, by check.py's answer for 'NewGlobe'; identity of the two not read on a page),
+  merged away 2 (Frame Technology -> Adobe; Pingsafe -> SentinelOne), not a separate company 1 (Trachte -> nVent, NYSE: NVT),
+  listed 1 (NICO Holdings, Malawi Stock Exchange), could not be identified 8 (Nova Women's Health, Nova Women's Health Partners,
+  Notorious, Northwinds, Egide Tech, Specialist Doctors, NewPath Ventures LLC, Ascendx).
+No held-source leads in this file.
+
+NO PAGE (written to WATCH with the lead's figure unverified, or with nothing): Net Servicos de Comunicacao S A, Free & Clear,
+  Frictionless Commerce, Transave, Kaidara, Egg Electronics, Spark BioPharma, NFD Agro Limited, Next Generation Broadcasting Ghana Ltd,
+  NEXTGEN TECHNOLOGY PTE LTD (NxtGen), Eggtronic, Atolls, Spacedata, Pitstop. Several of these (Net Servicos, Free & Clear,
+  Frictionless Commerce, Transave, Kaidara, Kaye Group, Sandcastle Care) are probably no longer separate companies, but no page
+  I read says so, so they are NOT in DUPS: check before any use. Net Servicos in particular may now be part of Claro (F1 partner).
+
+REFUSED HOSTS (final; not requested again): nvent.com (403), fprimecapital.com (403), atolls.com (403), transaera.com (403),
+  kaiyo.com (403 block page), eggtronic.com (403), ascendx.com (bot check), fiercepharma.com (403),
+  logipharmaeu.wbresearch.com (403), fsncapital.com (403), radiologybusiness.com (403 challenge), hugedomains.com (challenge, reached
+  by a redirect from a guessed domain), en.wikipedia.org (HTTP 429).
+  Wikipedia: one page answered 200 (only its menu text was printed; nothing used), then a 429; three more requests already queued
+  in the same command also returned 429. Nothing was read from Wikipedia and it was not requested again.
+  Not requested at all, as instructed: unquote.com, sec.gov, businesswire.com, portugalventures.pt, mergr.com and the others listed.
+DID NOT RESOLVE OR RESPOND (not refusals; reported only): www.apparray.biz, sparkbio.kr, getpitstop.com, pitstop.co.in, pitstop.in,
+  nfdagro.com, nfd-agro.com, egg-electronics.com, egide.tech, santislab.com, kaidara.com, specialist-doctors.com/.co.jp,
+  sparkbiopharma.com. 404s: several guessed About pages; IFC project page; lsvp.com/portfolio.
+HOW PAGES WERE READ: WebFetch, and curl with the agent string "research-client/1.0 (automated research; not a browser)" piped
+  through a text filter (scratch_h830/g.py, t.py); no page saved by me. WebFetch itself stored one PDF it fetched (Rameder press
+  notice of 23 June 2025) in its tool-results folder; I read its text from there with pdftotext. The startupbangladesh.gov.bd
+  and a16z.com portfolio text sits inside the page's own HTML (script payload of the same document), not a separate feed.
+  No search-engine result page fetched. No crunchbase.com page fetched.
+
+WEB SEARCHES: 6 of 6 used (Trachte/nVent; NorthStar funding; Trackonomy funding; Rameder; RAFI; Atolls).
+  Figures seen only in search results are marked kind "estimated", source "search snippet of <url>" (Trackonomy funding,
+  NorthStar financing) and count for nothing.
+
+POINTS FOR THE MAIN SESSION
+- Trackonomy: search results disagree on funding (about USD 50M on two databases; a sponsor page claims USD 250M+; none read).
+  It is in MAIN on indicators only (offices in 4 countries, Delta Cargo and Georgia-Pacific, two acquisitions).
+- Trashie: Congruent's link for Trashie points to 'For-Days'; check.py says 'For Days' = ALREADY DELIVERED (as FORDAYS). Not
+  confirmed that the delivered FORDAYS is this company, so Trashie is in WATCH with a warning.
+- Atlantic Money now runs under 'Deel Payments UK Ltd' (its own site); Deel is IN MASTER. Kept in WATCH with the parent named.
+- Kcs: Accel-KKR's portfolio entry 'KCS' carries the Kerridge logo; kerridgecs.com redirects to klipboard.com, whose footer reads
+  'Kerridge Commercial Systems Ltd – Trading as Klipboard'. Whether Accel-KKR still owns it was not read.
+- Sanfil-GHC, SAPIAN: Route C on staff and sites, but domestic and low fit; RAFI's sustainability-report revenue (EUR 498M, 2023)
+  appeared in a search result only.
+- Lead sectors corrected where the page showed otherwise (Tradier, Aslan, Atlantic Money, Ekona Power is Canadian, etc.).
+- Signals: news pages read for the 7 MAIN records and for ArthurAI, NorthStar, Santiane; not for most WATCH records.

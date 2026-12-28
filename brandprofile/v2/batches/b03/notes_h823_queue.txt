@@ -1,0 +1,52 @@
+NOTES h823_queue (queue mode), 28 December 2026. Input: 80 names. Every name has a line.
+
+RESEARCHED
+MAIN (4): Restaurant Company Europe (Route A revenue: about EUR 150M turnover on the Waterland page, year not stated);
+  Organic India (Route A parent backing: Tata Consumer Products, listed; own revenue Rs 374 crore FY2025, loss-making; the
+  Rs 1,900 crore deal value was read in a search summary only and is marked estimated); Displate (Route C indicators; revenue
+  estimates are modelled database rows and count for nothing); Intri Plex Technologies (Route C indicators; an MMI company).
+WATCH (68): 60 with at least one page read, 8 with no page (below).
+
+LEFT OUT (DUPS, 8)
+already delivered: MINTIFI PRIVATE LIMITED (as Mintifi, b03).
+not a separate company: REMP AG (remp.com redirects to Azenta, listed).
+merged away: Intygral (redirects to Zywave), Agile Software (Oracle, 2007), Intuitive Manufacturing (exited to Consona),
+  Pluradent (taken over by dental bauer; name not continued).
+could not be identified: Navigator Acquiror (acquisition vehicle name in a lender filing), Dioranews.
+
+NO PAGE (WATCH with the lead only, unverified): REMINISCENCE, RESERVE NATURELLE, National Express Wash, Pleiger Thermoplast,
+  Sider, Natural Partners, Intuitive Health; plus apheros AG, Xbed and Orion Edutech (investor list or lead only; own site gave nothing).
+
+POINTS FOR THE BUILD / REVIEW
+- Tandem PV: its About page says "supported by $100 million in funding"; its March 2025 release says USD 83M total "in venture
+  capital, debt, and government funds". Equity share not stated anywhere read, so WATCH. A page splitting equity would decide Route A/B.
+- Repasa = P&O Repasa, "a member of the DP World Group" (DP World is a current F1 partner, McLaren). Written to WATCH with the
+  parent marked; may be better treated as part of DP World.
+- siiibo is now Metaplanet Securities (formerly Siiibo Securities). Owner not stated on the page; if Tokyo-listed Metaplanet owns
+  it, it is a same-brand subsidiary and should come off.
+- PM Plastic Materials = PM FLEX s.r.l., directed by Hager Italia Partecipazioni; Hager Group is IN MASTER.
+- Intrinsiq = IntrinsiQ Specialty Solutions, part of Cencora (listed). Tagnos is part of Sonitor.
+- Natural Partners: I believe it is the business that merged with Fullscript (IN MASTER) but no page confirmed it; not written as fact.
+- InverCap Holdings: AUM USD 7.958bn is a 2012 figure seen only in a search summary (fundssociety.com timed out): marked estimated,
+  'search snippet of ...'. Current status of Afore InverCap not established.
+- Organic India: deal value Rs 1,900 crore seen only in a search summary (theprint.in showed a bot check): marked estimated.
+- National HME owner (New Mountain Capital) is from a search summary of aggregator pages: not written as fact.
+- check.py POSSIBLE answers that are different companies: Synop (Synopsys), Flai (Flair Airlines).
+- Orbitshift: the Stellaris company is orbitshift.ai; orbitshift.com is an unrelated consultancy.
+- Several IFC leads (Minsheng Shipping 2004, Mixta 2008, MNT 2012, Mobinets 2011, MAICO 1998) rest on old lender disclosures only.
+
+ACCESS
+Refused (not requested again): mintifi.com (403), nationalhme.com (403), theprint.in (bot check).
+Answered 503 once, not retried: pluradent.de, intuitivehealth.com, apheros.com, reserve-naturelle.com, discopharma.com,
+  mobinets.com, pleiger-thermoplast.de, naturalpartners.com, reminiscence.com, dental-bauer.de.
+Timed out: fundssociety.com. Empty or placeholder: invercap.com.mx, repasa.es (parked), orionedutech.com, ahauz.com, xbed.com.
+Did not resolve from this session (may not exist or may be outside the allowed network; nothing was changed):
+  www.oromoney.com, orko.pk, www.nationalexpresswash.com, www.mixtaafrica.com, sider.review.
+Not requested at all, per instruction: unquote.com, sec.gov, portugalventures.pt (lead sources of 13 names), crunchbase.com.
+No held-source lead in this file. Wikipedia answered three of four requests (Displate, Agile Software, Wētā Workshop).
+WebSearch: 6 of 6 used (Tandem PV, Displate, Organic India, Pluradent, InverCap, National HME).
+Python: system python3 -I (the venv path in the briefs does not exist). No git, no rm. Scratch: scratch_h823/ (helper scripts only).
+
+NOT DONE
+News pages read for only part of the list (signals_checked "yes" on 14 records); profitability found for one company;
+marketing heads not identified; portfolio pages beyond page 1 (Gobi, General Catalyst, Blackbird, Project A, Naxicap) not paged.

@@ -1,0 +1,51 @@
+NOTES h834_queue (queue mode, 28 Dec 2026). Input: 80 names. MAIN 2, WATCH 56, DUPS 22. Every input name has one line.
+
+RESEARCHED
+MAIN (2): General Matter (Route C: USD 900M DOE HALEU contract, DOE sites at Paducah and Hanford, EXIM-backed export deal; page-stated
+  equity only about USD 50M; a USD 500M raise at about USD 2bn was seen in a search summary only and is marked estimated / unverified);
+  Hunter St. Hospitality (input name Rockpool Dining Group; Route C: 2,000+ staff, 40+ venues; no revenue; the rename and the Quadrant
+  ownership are NOT stated on the pages opened: please fact-check before it is listed).
+WATCH (56): mostly seed and early-stage portfolio names with no figure, or with funding far below the thresholds (GC Therapeutics USD 75M
+  total but pre-clinical with no supporting strength; EnginZyme about USD 42M added from rounds; Enthera EUR 35M; General Translation
+  USD 27M; STRACT JPY 2.62bn; Enso USD 16.5M; Utila about USD 40M to 53M in search summaries only).
+
+LEFT OUT (DUPS 22)
+merged away / closed: Portkey (Palo Alto Networks), Lakepharma (Curia), Bellco (Medtronic), Layered Technologies (Datapipe),
+  Valor Performance (Mursion), Valtix (Cisco), BehavioSec (LexisNexis), Laird (broken up by Advent), UpThere (see below).
+listed: Urbanise (ASX), Selmer (listed in Oslo at Norvestor's exit in 1998), Orascom Construction Industries (Orascom Construction PLC),
+  Orascom Projects and Touristic Development (see below).
+not a separate company: Orange Moldova (same-brand unit of listed Orange), Ophir Thailand (unit of Ophir Energy, bought by MedcoEnergi).
+could not be identified: One Software, Onex Baltimore, Onward Acquireco (borrower names from lender filings on sec.gov, not requested),
+  Lande Wellpappen, LBS Hygiene, Latin America Soccer Investments, Latin American Airport Holdings (names only in Advent's filter list).
+
+FOR A FACT CHECK (DUPS or WATCH lines whose reason is not fully read on a page)
+- UpThere: upthere.com redirects to a Western Digital support article; the article answered 401 and was not read.
+- Orascom Projects and Touristic Development: the tie to today's listed Orascom Development is not read on a page (check.py LISTED? only).
+- Orascom Construction Industries SAE: orascom.com confirms the PLC is listed; the SAE-to-PLC link is not on a page read (IFC page 404).
+- Olive Partners (WATCH): search summaries say it holds about 37% of listed CCEP for Cobega (already delivered); a holding vehicle, to leave
+  out once a page confirms it.
+- Senior Living Group (WATCH): search summaries say sold to Medica in 2013 and now Korian Belgium (Clariane, listed); to leave out once confirmed.
+- Riri (WATCH): now "Oerlikon Riri", part of listed Oerlikon since 1 Mar 2023; may fall under the same-brand subsidiary rule.
+- Ridgewall: ridgewall.co.uk redirects to Innovaro EMEA; OnePath: 1path.com redirects to RedHelm; neither rename is stated on the page.
+- Sensas: taken to be the French fishing-tackle brand (name and region match); not confirmed on the investor page.
+
+NO PAGE (WATCH with the lead only): SENIOcare (seniocare.ch 503 twice; Waterland entry returned an image), Energysquare (503; not in the
+  loaded part of the Partech list), Stemore (503; IMM list entry only), StoreHero (not on the first page of the Incubate Fund list),
+  Powerplay (not in the readable parts of the Peak XV list), Baze (not on the b2venture portfolio page), Olive Partners, Senior Living Group.
+
+REFUSED HOSTS (not requested again): onsitego.com (403), wnn.world-nuclear.org (403), ir.cocacolaep.com (403), clariane.com (403),
+  support-en.wd.com (401). Not requested at all (do-not-request list): unquote.com, sec.gov, portugalventures.pt and the others named
+  in the launch text; crunchbase.com.
+Server errors or missing pages (not refusals): energysquare.co, stemore.co.kr, seniocare.ch (503); IFC project pages 27318 and 30974,
+  tesi.fi/portfolio-yritys/bcb-medical, urbanise.com/investors, orascom.com/about-us, orascomdh.com/en/about-us, adventinternational.com/?p=9735,
+  appositecapital.com/portfolio (404); eclipse.capital/portfolio and the Euronext notice came back with no text; www.onesoftware.com did
+  not resolve (reported only; no settings change is asked for).
+
+WEB SEARCHES: 6 of 6 used (General Matter funding; Olive Partners; Latin American Airport Holdings; Laird; Senior Living Group; Utila funding).
+  Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>" (General Matter valuation, Utila funding).
+
+NOT DONE: news pages were read for 16 records (signals_checked yes); the rest have no news page or no site. The IFC page for Onsurity was
+  not opened (figure as given by the lead). Annual reports on poshn.co were not opened. No held-source leads were in this file.
+check.py: all 80 input names run with and without website; alternative and parent names run as well (Cisco F1 PARTNER; VINCI Airports and
+  Cobega ALREADY DELIVERED; Orascom Construction, Orascom Development LISTED?). "stock", "Bedrock" and "Senior Living Group" POSSIBLE
+  matches are different companies.

@@ -1,0 +1,65 @@
+NOTES h832_queue (queue mode), 28 December 2026
+Input: 80 names (in_h832.jsonl), mostly bare names from investor portfolio lists with no figure. Every name has a line.
+MAIN 3: TS Conductor, Turntide Technologies, Rekom Group
+WATCH 60 (route none): Spir, Plenful, Friends With Benefits (FWB), Keystone Automotive Operations, Avidicare, Elium, SPLYZA, Redstor, Nuzoa, Fyto, Kinetiq, AutoRek, Aviloo, Elmubas Petfoodgroup, SPMed, Schild, Fyxer AI, Kipu Health, Twingate, Avrea, Elum Energy, Spoon Radio, Gabit, Kiwoko, Twin1 AI, Galadyne, Knight Energy Services, Avrios, Aylight, Embla, SPORTS BULL, Plotline, Sciris, NOSSA Seguros, Render Networks, Galileo Health, Typewriter Therapeutics, Leep Group (formerly B2W Group), Azowo, Emma, Sprocket, Gambit, KnowledgeLake, Octave Health Group, reisenthel, Plexistor, Redhall Networks, Plexxi, Pliant Technology, Avoltra, Plobal Apps, Knowland, NOVICA, ReportOne, SCOB, SCID BARSAN, SPMTalos, Aveillant, Pluro, North American Software, S.A.P.I. de C.V.
+DUPS 17:
+  - Scan Geophysical: listed (Oslo Axess, 2009): Norvestor's page says its investment of 2005 ended with the company's listing on Oslo Axess in 2009; current status not confirmed
+  - Scanpesca: could not be identified: Norvestor's page says only that it invested in October 1996 and that the company was sold in January 2002; no description, country or buyer
+  - NIS Restructuring Facility, L. P.: could not be identified: the name is a restructuring facility limited partnership (an investment vehicle, not an operating brand) and the IFC page returned 404
+  - NLB BANKA: not a separate company: part of NLB Group (nlb.rs: NLB Banka AD Beograd merged with Komercijalna banka in April 2022 and trades under the NLB brand of its Slovenian parent bank)
+  - NTI Connect: not a separate company: part of TTI (nticonnect.com redirects to tti.com/transportation; TTI, Inc. is ALREADY DELIVERED in b02). The TTI page itself refused (403)
+  - Turbonomic: not a separate company: part of IBM (turbonomic.com redirects to ibm.com/products/turbonomic)
+  - NORTHERN ARC CAPITAL LIMITED: listed (NSE: NORTHARC, BSE 544260, per screener.in read 28 Dec 2026)
+  - Schneider Versand: closed: schneider.de redirects to a page of the promotional-products dealer Hach which says Schneider products are no longer available; Equistone held it 2005 to 2010
+  - RegTech: could not be identified: generic name from an unquote.com record (do-not-request list) about Nordic Capital; if it is the former BearingPoint RegTech, now Regnology, check.py answers IN MASTER for Regnology (not confirmed on a page: regnology.net returned server errors)
+  - Nvest: could not be identified: bare name from a lender's filing on sec.gov (do-not-request list); several unrelated companies use it
+  - OAC I: could not be identified: borrower vehicle name from a lender's filing on sec.gov (do-not-request list)
+  - Oak Funding: could not be identified: borrower name from a lender's filing on sec.gov (do-not-request list)
+  - Oakline: could not be identified: bare name from a lender's filing on sec.gov (do-not-request list)
+  - NORIEGA Y ESCOBEDO, A.C.: could not be identified: the name is a Mexican civil association while the IFC project behind the lead is called 'wavecatcher'; its apparent domain redirects to an unrelated site (not opened)
+  - Autopaid: closed: Episode 1's portfolio page marks Autopaid (invoice finance for SMEs) as RIP; autopaid.com is a placeholder
+  - Avnio: merged away: avnio.com redirects to loopio.com (the Loopio page read does not describe the deal)
+  - Elum: duplicate inside this file: Kima Ventures' entry 'Elum' links to elum-energy.com, the same company as Elum Energy (written to WATCH)
+
+WebSearch used: 6 of 6 (Keystone/LKQ; Rekom; Twingate funding; Fyxer funding; Turntide funding; Kipu owner). Figures seen only in a search summary are marked so and not counted.
+
+MAIN, how each qualifies and the caveats
+- TS Conductor: Route B, equity USD 85M = my sum of two rounds on its news page (about 25M in 2021 + 60M in July 2024); the USD 100M Starwood JV is not counted. Support: USD 134M South Carolina plant opened May 2026.
+- Turntide Technologies: Route A on equity; page states USD 400M total to July 2021 INCLUDING a USD 225M convertible note; I count 175 (400 less the note). Old funding; wsgr.com (said by a search summary to state USD 485M) refused. On the user's older sheet, not the master.
+- Rekom Group: Route A on FY2022 revenue DKK 2.2bn (press article); OLDER than three financial years. Later figures (2025 DKK 1.13bn, losses) only in a search summary of companydata.dk (do-not-request list): marked estimated / search snippet. Low confidence; needs verification before any use.
+
+Things for the main session to decide
+- Octave Health Group (WATCH): check.py says F1 PARTNER for 'Octave' (Racing Bulls). The therapy company's page shows no F1 tie; not confirmed which Octave the team's partner is.
+- Kiwoko (WATCH): 180+ stores; part of Grupo IskayPet. The group is the better prospect and probably qualifies once a revenue page is read.
+- Avrios (WATCH) now sits under Shiftmove; Redstor (WATCH) under CyberSentriq: the parents may be the prospects.
+- B2W Group is now Leep Group (redirect). NLB Banka written to DUPS as a same-brand subsidiary of NLB Group (balance sheet over EUR 5.5bn per nlb.rs; the parent's listing was not read on a page).
+- Schild (WATCH): only a 2010 Equistone record; may no longer exist as a company.
+- Plexxi, Pliant Technology, Aveillant, Plexistor: probably acquired or gone, but no page read says so; kept in WATCH with that note rather than DUPS.
+- Fyxer AI: ARR USD 17M in Aug 2025 and growing fast; re-check later.
+
+No page (WATCH with nothing confirmed): 
+  - AutoRek (about page 404)
+  - Redhall Networks (redhallnetworks.com returned server errors twice; the lead's unquote.com page is on the do-not-request list)
+  - Plexxi (plexxi.com returned a server error; not on the Lightspeed page read)
+  - Pliant Technology (pliant.io did not resolve; not on the Lightspeed page read)
+  - Avoltra (not found on the Project A companies page as served; no site known)
+  - Plobal Apps (plobalapps.com returned 502 twice; not on the Bessemer page as served)
+  - Knowland (knowland.com refused (403))
+  - NOVICA (novica.com refused (403); IFC page not tried after other IFC pages returned 404)
+  - ReportOne (report-one.com returned server errors twice; the lead's unquote.com page is on the do-not-request list)
+  - SCOB (the UI Investissement list is cut off before S as served; no site known)
+  - SCID BARSAN (not on the Naxicap buyout list as served; no site known)
+  - SPMTalos (spmtalos.com did not resolve; IMM Investment's page gives the name and link only)
+  - Aveillant (aveillant.com now redirects to an unrelated gambling site, not opened)
+  - Pluro (pluro.com returned a server error; not on the Bessemer page as served)
+  - North American Software, S.A.P.I. de C.V. (IFC page returned 404; nasoft.com is a domain for sale)
+
+REFUSED HOSTS (final; not requested again): knowland.com 403, northernarc.com 403, tti.com 403, joinembla.com 403, novica.com 403, wsgr.com 403, sportsbull.jp (fetch tool unable).
+Did not resolve (not retried): www.rekom.group, www.spmtalos.com, www.pliant.io. These are reported, not a request to change network settings.
+Server errors (tried twice, then left): redhallnetworks.com 503, report-one.com 503, schild.ch 503, regnology.net 503, nasdaq.com press release 503, plobalapps.com 502; once: plexxi.com 503, pluro.com 503.
+404: redstor.com/about, rendernetworks.com/news, avrios.com/en/about-us, autorek.com/about-us, shiftmove.com/about-us, cybersentriq.com/about, en.wikipedia.org Northern_Arc_Capital, elmubas.com/en/about-us, IFC disclosure pages for NIS and North American Software.
+Redirects to unrelated sites, not opened: aveillant.com, noriegayescobedo.com.mx, nasoft.com (domain for sale).
+Do-not-request hosts were not requested (unquote.com, sec.gov, companydata.dk, finsmes.com, mergr.com): leads whose only source was one of them were researched from other pages or written as not identified.
+Investor pages cut off by the page reader before the name: bvp.com portfolio, project-a.vc, ui-investissement.com, naxicap.com, waterlandpe.com, lsip.com.
+
+Not done: news pages for most WATCH companies (signals_checked 'no'); sponsorship searches; second sources for owners named only by the lead.

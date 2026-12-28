@@ -1,0 +1,36 @@
+NOTES h829_queue (queue mode), researched 28 December 2026. Input: 80 leads (investor portfolio lists, IFC disclosures, unquote deal records, loan borrower names from BDC filings, one Wikipedia list). None came from a held source.
+
+RESULT: MAIN 7, WATCH 51, DUPS 22 (every input name has one line). Records carry "input_name" (the lead's wording) and "name" (the brand as found).
+
+MAIN (7)
+- Nimlas (lead: QMG): Route A revenue, MEUR 334+ on nimlas.fi (year not stated); 2,000 staff, 63 companies. qmg.fi redirects to nimlas.fi but the page does not name QMG; owner (KLAR per the lead) not read on a page.
+- TORL BioTherapeutics (lead: Torl Bio): Route A equity funding USD 412M, rounds added from the company's news list (158M Apr 2023, 158M Apr 2024, 96M Oct 2025).
+- Jane / Jane Software (lead: Jane): Route A ARR 100 million (currency not specified; converted as CAD = USD 73M), co-founder's statement reported by BetaKit; valuation 1.8bn in a SECONDARY sale (estimate, not equity funding). Outside equity raised is under 10 million, so not a funding qualifier.
+- Neon (lead: Neon Payments Limited): Route A equity funding, USD 423M stated total (Global Venturing, Feb 2022, after BBVA's USD 300M Series D). The article's own Series C figure (USD 300M, 2020) does not reconcile with that total; only the stated total is used. kind "estimated" (press).
+- NMI (lead: NMI AcquisitionCo): Route C on company-stated indicators (USD 700bn+ payment volume, 1.2M merchants, 6,000 partners). That the borrower name is this NMI is MY INFERENCE: the filing is on sec.gov (not requested). conf low.
+- Japan Wellbeing Corp.: Route C (1,100+ care locations, about 110,000 users a month; Advent press release of 25 June 2026). Closing of the Advent purchase not confirmed on a page.
+- Nature Home / 大自然家居: Route C (about 5,000 authorised stores; company-claimed No. 1 flooring sales on Tmall/JD). LISTING STATUS AND OWNER NOT CONFIRMED on a page: check before use. conf low.
+
+WATCH (51), no route shown
+With a figure below the routes: aTENSION.life (USD 3M seed), Fourthwall (over USD 25M raised, 2023), Atlas Metrics (EUR 12.2M round, 2024), Quimi Romar (85 million combined turnover, 2019), Salter (GBP 24M, 2004), NEOgas do Brasil (IFC equity USD 20M, 2013), Northern & Shell (only disposal values).
+Indicators but not two independent ones, or identity not confirmed: Safe Metal (lead: SAFE formerly AFE; nine plants, named customers, but the link to Sagard's SAFE is not confirmed and no headcount), Queue-it (85 staff in 2020, 1,000+ organisations), R2B2 (46 countries, one page), J.G. Wentworth (lead: JGWPT Holdings; JLL Partners; no figure), JobRouter, Fracta (Kurita unit), Sotas (67 staff), SOZOW, Soundable Health, souco, Pice.
+No figure at all: Perceptyne, Arondite, Arctoris, FOSSA, Asynchronics, Tokensoft, Arca, ecoworks, Sahar, Jether Energy Research, Athenian, Ed.ai, Topaz Therapeutics, Edgee, SoVa, SAIP, Atlas Bio, Phyllo, Salfarm (30 staff), QuinScape (site redirects to Dataciders), Jobdigger, Educ-up, Fragment, Perpule, Atla.
+NO PAGE (lead kept on WATCH, nothing confirmed): Soomgo (soomgo.com 403), Qlocktwo (qlocktwo.com 403; BWK shows only a logo), Quadriga (quadriga.co.uk 403), Percolate (no page found), Echolight (site returned no text), Space Quarters (site returned only a title), PerroMart (name only on the Peak XV list), Edisun (domain for sale).
+Status doubtful, not confirmed on a page: Perpule (perpule.com now an unrelated gambling page), Athenian (site redirects to GitHub), Atla (Creandum 'Exited', site 503), Atlas Metrics (Cherry 'EXIT', site links to Novata), Edisun, Percolate, JobRouter (Main 'Realized', buyer not named).
+
+DUPS (22)
+- On the master: Together (= Together AI), Nephrocare Health Services (= NephroPlus).
+- Listed: Saga / Acromas (Saga plc; exchange not named on the page read).
+- Merged away or closed: Saime (ResMed 2005), Topaz Pharmaceuticals (Sanofi), Arbor Software (Hyperion 1998, Oracle 2007), Arcot Systems (CA 2010), ArrowPoint (Cisco 2000), PernixData (Nutanix 2016), Jinfonet (Logi Analytics 2019), Trace (Paylocity), Foundation (platform offline for good).
+- Not a separate company / vehicle: NeoPhotonics (China) (Lumentum), Nepal Water and Energy Development (single-project vehicle), Foundry Management (a16z / Atlas Holdings programme).
+- Could not be identified: NM YI, NMC Skincare, North Haven Fairway, North Haven Stack, North Haven Ushc (borrower names from sec.gov filings, not requested), Foundry Therapeutics 1, Nedbank Investment Bank (Namibia).
+
+REFUSED HOSTS (not requested again, no other tool used): soomgo.com (403), qlocktwo.com (403), jgwentworth.com (403), quadriga.co.uk (403), fasken.com (403), produtos.neon.com.br / neon.com.br (403 after redirect).
+Never requested (standing list): unquote.com (7 leads), sec.gov (6 leads), crunchbase.com.
+Not refusals: 404 on guessed addresses (queue-it.com/about-us, fossa.com/company/about, fourthwall.com/about, several Wikipedia titles, an IFC disclosure, bwk.de/en/portfolio, a Nedbank path, grocapital.dk/portfolio/queue-it); atla-ai.com 503 (not retried); mimirgroup.com and edisun.com redirect to a domain-sale page (not followed); sagard.com portfolio list did not load in the reader (no feed used).
+Large portfolio pages read only in part (a16z, NEA, Nexus page 1 of 4, Marlin, Point Nine, Lightspeed): Foundation / Foundry Management / Phyllo / Pice were then read on their own sites.
+
+WEB SEARCHES: 6 of 6 used (Jane, Neon, Fourthwall, Queue-it, J.G. Wentworth, Quimi Romar). Figures seen only in search summaries were NOT used as read: Jane (C$ wording, 50,000 clinics), Neon (R$ 3.7bn, CB Insights total), J.G. Wentworth (1,000+ employees, Ottopay purchase), Quimi Romar (EUR 109.0M 2024 on an elEconomista ranking; new name Romar Global Care; Acon / DeA Capital 2024). They are noted as unverified in the records.
+
+SIGNALS: news or press page read for the seven MAIN companies except Neon (own site refused; signals_checked "no"). No paid sports sponsorship was found for any company.
+OPEN POINTS: Nature Home listing status; NMI and Safe Metal identity; Jane currency; current owners of Nimlas, Queue-it, JobRouter, Quimi Romar; Kurita's listing (Fracta) not read on a page.

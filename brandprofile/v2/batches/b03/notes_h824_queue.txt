@@ -2,3 +2,17 @@ NOTES h824_queue (28 Dec 2026)
 REFUSED HOSTS (not requested again): investcloud.com (403)
 Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt and the others named in the launch text.
 REFUSED: sixty-percent.com (403). No answer / not a refusal: rg-safety.com and dogami.com do not resolve; rhm-kliniken.de 502; oustlabs.com is a parked domain; polisfondi.it returned an empty page.
+REFUSED (added): medavita.it (403), aziendabanca.it (403). Server errors, left alone: pradagroup.com (503), righini.fr (503), rhm-kliniken.de (502). 404: xplor.com/us/about-us, flickplay.co, lsvp.com/portfolio/, adventinternational.com/?p=671. Did not resolve: rg-safety.com, dogami.com, ioeducation.com, kcsltd.co.kr, posservice.nl. Empty text: polisfondi.it, premierpark.co.uk, xysense.com, raja-group.com, acvcap.com Xurya profile.
+WebSearch used: 6 of 6 (Rino Mastrotto; Xplor owner; Nelipak; RG Safety; RHM Kliniken; Polis Fondi).
+
+RESULT: 80 input names -> MAIN 4, WATCH 52, DUPS 24.
+MAIN: Rino Mastrotto Group (A, revenue EUR 299.0M FY2025 from its annual consolidated report; loss-making 2025); Nelipak Healthcare Packaging (A, USD 1.62bn sale to DuPont agreed 22 Dec 2026, not closed; revenue about USD 550M projected, estimate); Xplor Technologies (C: 3,000 staff, 72+ countries, USD 21bn payments; owner NOT confirmed on a page); Poonawalla Housing Finance (B, USD 473M TPG deal of Dec 2022; conf low).
+TO CHECK BEFORE A BUILD:
+- Poonawalla Housing Finance: the link to Grihum Housing Finance (whose site gave the branch, staff and loan-book figures) was NOT stated on any page read. If the link cannot be confirmed, the Grihum figures must come out and the record goes to WATCH.
+- Xplor: owner (search summaries say Advent International, which is IN MASTER as an investor) and listing status not on a page read. check.py answers POSSIBLE "Xplore" for the bare name: a different company.
+- Nelipak: will become a subsidiary of DuPont when the sale completes (expected second half of 2027).
+- Rino Mastrotto: the annual report PDF was fetched with WebFetch and its text read locally with pdftotext from the copy the tool saved.
+DUPS: listed 2 (Modern Dairies, Aprila Bank); merged away or not separate 13 (Inverid, Investor Management Services, Aptomar, Aimbrain, RG Safety = Groupe RG, RHM Kliniken, Taris, TCT Medical, Teleo, Oust, IOD, Risdon Pharma, TechPro Power Group, Mossel Jamaica, Nelipak European Holdings); closed 1 (Moser Baer); not a commercial prospect 1 (Korea Mortgage Corporation); could not be identified 5 (NAW, Ncp Helix, NCP-MSI, NDC: sec.gov borrower names; Io Concepts).
+NO PAGE (WATCH, lead only, unverified): Investcloud, Polis Fondi, Pool Service, Pos Service Holland, RIGHINI, Premier Park, SKCS, FlickPlay, XY Sense, OZi; thin (investor page only): SIXTYPERCENT, Dogami, IO Education.
+Notes on identity: FlexPoint is LendARR Inc. (getflexpoint.com), not Flexpoint Sensor Systems; alba.health is an unrelated Mexican clinic (the company is albahealth.com); Equistone's RHODIUS is the wire-mesh and airbag-component maker GDW Rhodius KMS, not the abrasives maker; Mossel (Jamaica): Digicel link rests on the sponsor named by IFC.
+Not done: news pages for WATCH companies; company sites of Mozark and Outzidr; TechPro's acquirer IPS (NEW in check.py) is a possible lead for a later file.

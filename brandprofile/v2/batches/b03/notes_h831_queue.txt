@@ -1,2 +1,36 @@
-NOTES h831_queue (queue mode, 28 Dec 2026) - working notes, final summary at the end
-Refused / not answering hosts (do not request again): novipax.com (404 on /about/), keeleyteton.com (503), atlar.com (404 on /about)
+NOTES h831_queue (queue mode, 28 Dec 2026). Input: 80 names. Output: MAIN 6, WATCH 60, DUPS 14. WebSearch used: 6 of 6.
+check.py was run on every name, with and without website, and on trading / group names (results in the records).
+
+MAIN (6)
+- Triana Bio (TRIANA Biomedicines, US): Route A funding: USD 120M Series B, 3 Dec 2025, read on the press release at biospace.com (one round; earlier rounds on no page, the "USD 295M over 6 rounds" is a database row seen in a search summary). Clinical-stage biotech: weak fit.
+- Kereis (France, insurance broker): Route C: about 1,700 employees, seven countries, 17M contracts (Advent International release, 28 May 2025: exclusive talks to buy it from Bridgepoint; closing not read). Revenue "about EUR 400M" only in a search summary of cfnews.net (not requested): marked estimated / search snippet. Signal: combination with Santiane, Oct 2026. Its site has a Sponsoring section (not read).
+- Satys Electric (France, cable assemblies): Route C: 700 employees and sites in five countries, both from its own page. Owner not stated.
+- Attest (UK, consumer research software): Route B funding: "USD 85M+ raised" on its About page, undated. Supporting strength is thin (named global customers, subscription software): the build should decide.
+- AttackIQ (US, security validation): Route B funding: USD 79M total as stated by TechCrunch, 13 Jul 2021 (last round then). Same caution on supporting strength; funding is old.
+- SBB Telemach (Serbia / Slovenia, pay TV): Route A transaction value: sold to KKR in 2014 for over EUR 1bn (MidEuropa page): TWELVE years old. Believed to be today's United Group B.V., but no page read states the link or the current owner: low confidence, confirm before use.
+
+WATCH (60): no route shown. Worth a second look:
+- Novvia Group (Kelso-backed packaging distributor, many acquisitions; no size on any page that opened), Savio (textile machinery, part of Vandewiele; no figure), Rapid Circle (400+ staff, 3 countries: just under Route C), Elevara Medicines (USD 70M Series A, Oct 2025: just under Route B), Autogen AI (Series B with Salesforce Ventures, amounts not stated), Kev Group (28,000 schools), KEEPS, Rayonnance (EUR 36M revenue).
+- Identity not confirmed: Pivotal Health (the Wisconsin house-call firm found may not be Bessemer's company).
+- Ketra: Stripes lists it as exited without naming the buyer; believed to be part of Lutron (already delivered): not confirmed on a page.
+- Key2Act: written as "WennSoft (formerly Key2Act)" (renamed, bought by Volaris Group per LLR's page).
+no page (WATCH with the lead marked unverified): Keeley Asset Management, Novvia Group (one-line trade item only), Trekker Group (site returned no text), Fudo, Spicecode (name only), SAULAS, TriggerMesh, Spicus, Rasselstein Raumsysteme, RC Concept, RCR, Red Ocean Technology, Redeem, Nidera B.V., Ningxia Darong Chemicals And Metallurgy, Nirdhan Utthan Laghubitta.
+  Nidera B.V. is believed absorbed into COFCO International and Nirdhan Utthan is believed listed on the Nepal Stock Exchange: neither confirmed on a page, so they are in WATCH, not DUPS.
+
+DUPS (14)
+- listed: AUT01 (= AUTO1 Group, Frankfurt, per Cherry's page), Niko Resources Ltd (TSX per the IFC page of 2013-16; present status not confirmed)
+- closed: Eleos (Indico: 'RIP'), Playdom (Disney shut it in 2016)
+- already on the master / delivered: NSCALE SERVICES UK (entity of Nscale, IN MASTER), NPDGull (Gull New Zealand, delivered in b03, merged with NPD in July 2026: the delivered row needs the new name), Kela (POSSIBLE Kela Technologies on the master; taken as the same company, no website on the master row to confirm)
+- could not be identified: NPM Investments 28, NSG, NSI (names from lenders' filings on sec.gov, not requested), Spica, SPICY CINNAMON PTE. LTD, Future Trash, FrontRow (names not found on the part of the investor page that could be read)
+- held-source leads: none in this file.
+
+Refused or failing hosts (not requested again):
+- 403: npd.co.nz, nirdhan.com.np, spicus.com, cofcointernational.com
+- 503: keeleyteton.com, menthacapital.com
+- did not resolve: rasselstein-raumsysteme.de, rc-concept.com (guessed addresses; may not exist)
+- 404 on the addresses tried (site may exist): novvia.com (two addresses), fu.do/en/, kelso.com/portfolio, bwk.de/portfolio/, rcrindustrialflooring.com/en/, kereis.com/le-groupe/, planetspark.in/about-us, attackiq.com/about/, atlar.com/about, avassa.io/about/, kevgroup.com/about/, two IFC project pages (34737 Nidera, 10420 Darong)
+- 500 once, then answered: trustcloud.ai
+- never requested, as instructed: unquote.com, sec.gov, businesswire.com, cfnews.net (their content appears only as leads or search summaries, marked as such).
+Wikipedia: one page read (Playdom).
+
+Gaps: sponsorship searches were not run (6 searches spent on Kereis x2, NPDGull, Triana, AttackIQ, Novvia). News page read for the MAIN companies except SBB Telemach. Most WATCH companies are seed or early-stage start-ups from investor portfolio lists with no figure on any page.

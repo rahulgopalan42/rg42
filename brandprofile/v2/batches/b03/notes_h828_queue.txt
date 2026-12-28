@@ -1,0 +1,53 @@
+NOTES h828_queue (queue mode), 28 December 2026. Input: 80 lines. Every input name has one line.
+
+RESEARCHED
+MAIN (6): Italtel (Route A, revenue EUR 273.3M FY2025, company release); Punch Pubs & Co (A, revenue GBP 337.9M FY2025, Morning Advertiser report of
+  the results; net loss GBP 29m); Nintex [input "Nintex USA"] (A, ARR "over USD 200M", but the figure is from October 2020: flagged old);
+  Jacuzzi Group (A, revenue about USD 500M, but fiscal 2018: flagged old); Jackson Hewitt Tax Service (C: 5,100+ locations, about 2 million
+  customers a year); SAF Aerogroup (C: 70+ mission aircraft, entities in six countries; both from its own site, confidence low).
+WATCH (59): no route shown. Most are early-stage venture companies whose pages state no funding or revenue.
+  Worth a second look: Thoropass (investors named, no total on a page; newsroom 404); RxSense / SingleCare (300+ staff, 40M card users, national TV
+  advertising, all from one 2022 article; own site refused); Arbor (12,500 schools; part of The Key Group); Réponse (EUR 85M revenue, but 2016 or earlier);
+  National Printing Company SAE (USD 73.8M revenue, but 2008); Forum Mobility (USD 15M equity; the USD 400M is a joint-venture commitment, filed as
+  debt_funding for want of a better metric label: it is project capital, not debt and not equity).
+  Units of other companies, kept and marked: Fordefi (Paxos, unconfirmed; Paxos IN MASTER), Solestial (York Space Systems, 'LISTED?' per check.py),
+  ThreatQuotient (Securonix), Pyroguard (Saverto Group), Sonas (Nagoya Electric Works group, announced 23 Dec 2026), Qics (now Fortes), Arbor (The Key Group).
+
+LEFT OUT (DUPS, 15)
+  could not be identified (7): NFO Orange, NHME, Nickel, NM GP**, NM NL, "nine months ended September 30, 2026 and 2025:" (a table heading), IXION Technologies.
+     The first six come from lenders' filings on sec.gov, which is on the do-not-request list; the names alone identify nothing.
+  listed (1): Eaccess (Tokyo Stock Exchange per Alven's page; present status not read).
+  on the master (2): solarisBank (= Solaris, POSSIBLE/IN MASTER; rename not read on a page), eboutic.ch (redirects to veepee.ch; Veepee IN MASTER).
+  closed or merged away (3): Formspring.me, Tilera, Apperio (PERSUIT).
+  not a separate company (1): Threat Stack (F5 Networks).
+  same company twice in the input (1): APEXX = APEXX Global (written once, WATCH).
+
+NO PAGE (WATCH with the lead's figure, if any, marked unverified): Pensando (lead says 'Acquired'; acquirer not confirmed on a page; if it is the AMD
+  unit, AMD is a current F1 partner: check before use), National Cement Company Limited (Kenya), Easop, Réflectiv, Q-Logistics, Easy Easy Apps,
+  National Development Bank Housing Finance Co., J. Malucelli Seguradora, National Insurance Company (Zambia), Ebamed.
+  Thin page only (name on an investor or list page, nothing else): Thorin, Solivis, SolvifAI, Pepsales, Forerunner, RVE, Ivita Financial, ASSIA, Apron.
+
+ACCESS
+  Refused hosts (final, not requested again by any tool): rxsense.com (HTTP 429; singlecare.com therefore not requested either).
+  Not requested at all (standing list): sec.gov, unquote.com, portugalventures.pt, businesswire.com, finsmes.com, mergr.com.
+  Errors that are not refusals: HTTP 503 from pensando.io, amd.com (one product page), solivis.co.kr; 404 from several guessed addresses
+  (fordefi.com/about, italtel.com/about-us, iternity.com/en/company, easyship.com/about, thoropass.com/newsroom, nbv.vu bank overview,
+  pumphaircare.com about page, lsvp.com/portfolio, en.wikipedia.org/wiki/Pensando, three IFC project addresses that the input had cut short);
+  410 from jacuzzi.com/en-us/about-us; sagard.com/portfolio rendered only "Loading..." (its data feed was not requested).
+  Hosts that did not resolve from this session (guessed domains, may not exist): www.easop.com, www.nationalcement.co.ke, www.easyeasyapps.net,
+  www.q-logistics.at. Reported only; no setting needs changing on my account.
+  Redirects followed: solarconnect.kr -> enlighten.kr; qics.nl -> fortesgroup.com; eboutic.ch -> veepee.ch; apperio.com -> persuit.com;
+  peppercontent.io -> pepper.inc; qdqmedia.com -> qdq.com; appearhere.co.uk -> appearhere.com; lsvp.com/companies-india -> lsip.com/companies.
+  Page content addressed to AI models: none met. ncml.com carries injected casino advertising (ignored).
+
+WEB SEARCHES: 6 of 6 used (Punch Pubs results; Jacuzzi; Nintex; Jackson Hewitt; Italtel; RxSense). Every figure written was then read on a page;
+  nothing rests on a search summary alone. Search-only items left out of the records or labelled as such: Italtel's 1,033 / 1,050 staff and 71.38%
+  stake (the record uses Italian Wikipedia's 1,100 and 72%); Parthenon Capital's 2020 investment in RxSense (labelled 'per a search result only').
+
+CHECKS: check.py run on all 80 names with and without website, plus trading names, former names and parents (system python3; the venv path in the
+  briefs does not exist in this container). Owners not confirmed on a page are labelled 'per the lead'. Punch Pubs' owner (Fortress) is the lead's
+  only. No Russian link, sanctions or F1 deal found for any MAIN company. News pages read for Italtel, Punch, Nintex (company page) and SAF;
+  not for Jackson Hewitt or Jacuzzi (signals_checked "no").
+  Lead sectors corrected: Peoplebox.ai (was Utilities), SAF Aerogroup (was Sports), National Printing Company (was Agriculture), NCML (was Construction),
+  Threat Stack (was Pharma).
+Scratch: scratch_h828/ (check output and the two writer scripts). No web pages saved.

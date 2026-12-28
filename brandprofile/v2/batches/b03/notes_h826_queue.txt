@@ -1,0 +1,57 @@
+NOTES h826_queue (queue mode), run 28 December 2026. Input: in_h826.jsonl, 80 names. Every name has one line.
+WebSearch used: 6 of 6 (Terra CO2 funding; Al-Watania owner and sale; Rocky Mountaineer; Generali Central premium; Hinduja Bank AUM; Fuwa K Hitch).
+check.py (system python3; the scratchpad venv is gone, check.py needs no extra package) was run on every name with and without its
+website, without the country suffix, and on trading, former and parent names (output: scratch_h826/check1.txt).
+
+RESEARCHED
+MAIN (3): Al-Watania Poultry (Route C: 7,500+ staff, 1M chickens a day, about 30% of the Saudi market; the Clay revenue bracket is
+  marked unverified and does not count); Generali Central Life Insurance (Route A revenue: gross written premium INR 2,910 crore
+  FY2026 = USD 349M, loss-making); Terra CO2 (Route A funding: Series B USD 124.5M, TechCrunch 2 Jul 2025; Series A amount not read
+  and not counted; the USD 82M first close is inside the 124.5M and was not added).
+WATCH (52), no route shown: Fuwa K Hitch, MP Group (Thailand), FLORA (lead name Flora Fauna), IPS Learning, Terminal Industries
+  (lead name Terminal Logistics), Amiqus, Archlet, dottxt, SmartBank, Zabidou, Equal, Groupe Asia (lead name Asia), Multi Produits,
+  Lendo, Dunlop Tyre Australia, ProData Consult, Freemans, Wayvia (lead name Neuintel), GP Group (Thailand), Gill Capital,
+  Flow Neuroscience, Iptor, Terra Industries, DotX Automation, SMARTCAMP, ZenCheck, Rocamed, Mwaiwathu Private Hospital,
+  Hinduja Bank (Switzerland), Proferm, Flowcarbon, IPValue Management, Terracis Tech, Amphista Therapeutics, arculus, Dreamzer,
+  SMCore, Zendir, Rocky Mountaineer, Profit Software, Flower Labs, IQ Messenger, AMPLYFI, Ares Intelligence, SmileWorks, ZenoWell,
+  Rondot Group, Prohire, Flox, Terranova, Anaphite, Arevo.
+  Worth a second look: Rocky Mountaineer (family-owned, two rail brands; its own site and two trade sites refused, so no indicator
+  was read on a page: likely Route C); Freemans (three IPL 2026 team partnerships on one list article; company not confirmed on a
+  page: candidate for Route A on sponsorship); Rondot Group (EUR 80.6M sales 2025, Route B band, no support read); Hinduja Bank
+  (AUM CHF 2.43bn in Oct 2021, below the route; ownership disputed in the family in 2021); Lendo (only debt facilities and
+  volume financed found; equity not read).
+
+LEFT OUT (DUPS, 25)
+ held source, not researched (5): Info Edge, Dixon Technologies, Central Depository Services, Transformers & Rectifiers, Data Patterns
+   (all five leads rest only on the Hurun India 500 list).
+ already delivered / master (3): Forus (b03), New Benevis (Benevis, b02; identity taken from the name, not confirmed on a page),
+   Zespri International (Europe) (Zespri is on the master).
+ not a separate company (4): Acer (Switzerland), Legrand (India), Aditya Birla Chemicals (Thailand), Mymensingh Agro (PRAN).
+ merged away (3): Amobee (now Nexxen, its own site), Drivy (Getaround, 2019), IQMS (Dassault Systèmes, 2019).
+ single-project vehicle (2): Arctial Group Oy, Nachtigal Hydro Power Company.
+ not a commercial prospect (2): "Saudi Arabia" (country page), Google Student Ambassadors (India).
+ could not be identified (6): New ACI, New ACI I, Paras Pharma, Parameter, Paras, Parents Care.
+
+NO PAGE (written to WATCH with the lead marked unverified): Fuwa K Hitch, MP Group (Thailand), ProData Consult, GP Group (Thailand),
+ SMARTCAMP, Proferm, SMCore, Profit Software, IQ Messenger, AMPLYFI, Prohire.
+NOT RESEARCHED: none beyond the five held-source leads and the six unidentified names above.
+
+REFUSED HOSTS (not requested again): supercars.com (403), rockymountaineer.com (403), terraco2.com (403), arevo.se (403),
+ railwayage.com (403), seatrade-cruise.com (403), prohiregroup.co.uk (403), saudigazette.com.sa (402 pay wall).
+ Not requested at all, as instructed: unquote.com, sec.gov, trendstop.levif.be, businesswire.com, finsmes.com and the rest of the list.
+Did not resolve (host unknown or outside the session's network; not retried): www.fuwakhitch.com.au, www.proferm.fr, www.gpgroup.co.th.
+ This is a report, not a request to change settings.
+HTTP 503 (server error, retried at most twice later, then left): ipslearning.com, ipvalue.com/about (the home page opened),
+ profitsoftware.com, amplyfi.com, freemans.co.in, smck.com, acer.com.
+404 / empty: alwatania.sa/en/about-us (home page opened), hindujabank.com, prodata.com/about, benevis.com/about, the Deloitte
+ press page for MP Group, the Wamda article for Lendo, argaam.com article (empty), two Australian trade-press articles (empty),
+ en.wikipedia.org/wiki/Amobee and /Paras_Pharmaceuticals (404), creandum.com/commitments/ares-intelligence, rocamed.com (too large).
+Search summaries were used only to find pages; nothing seen only in a summary is recorded as a figure (the Owler estimate for
+ Rocky Mountaineer and the IBISWorld staff count for Fuwa K Hitch are named as such in the records and not counted).
+
+OPEN POINTS FOR THE BUILD
+ - arculus: parent_listed "listed" rests on check.py's LISTED? answer for Jungheinrich and the site's "a Jungheinrich company".
+ - Generali Central Life: parent_listed left "requires verification" (Generali's listing was not read on a page in this run).
+ - Dunlop Tyre Australia: owner not named on its page; tyres are an exclusive supplier category in F1.
+ - Terra Industries: defence products; Hinduja Bank: 2021 family ownership dispute; ZenoWell: health claims. Noted in `compliance`.
+ - input_name in each MAIN/WATCH record gives the input line's name where the record name differs.

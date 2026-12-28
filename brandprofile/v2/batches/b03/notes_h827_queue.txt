@@ -1,0 +1,63 @@
+NOTES h827_queue (queue mode), run 28 December 2026. Input: in_h827.jsonl, 80 names, all with a line.
+
+COUNTS: MAIN 6, WATCH 55, DUPS 19. WebSearch used: 6 of 6 (The Nuclear Company x2; isolved; Milani Cosmetics; Anine Bing; Rotom).
+A figure seen only in a search summary was never written as a figure; where it matters it is named in "outstanding" or "exception_note".
+
+MAIN (route):
+- Iscon Balaji Foods (A funding: USD 215M Series A stated on Advent's page, May 2026; primary/secondary split not stated)
+- Milani Cosmetics (input "New Milani Group"; A revenue: just under USD 250M in 2025, CEO interview in Glossy; press figure, kind estimated;
+  the link between the lender-filing name and Milani is my reading, the filing on sec.gov was not requested)
+- isolved (input "Isolvedhcm"; A transaction: USD 1.9bn Accel-KKR continuation fund of Aug 2025: FUND SIZE, not an enterprise value or revenue:
+  needs a decision whether that counts; otherwise C-type indicators 200,000 employers / 9M employees are one fact)
+- Rotom Group (A revenue: about USD 200M per CEO in Pallet Enterprise, May 2022: OLDER than three financial years; C also holds: 500+ staff,
+  26 sites in 10 countries, same article)
+- Anthesis Group (C: 1,500+ staff, 44 offices in 23 countries, named enterprise clients; all from its own about page)
+- Prospitalia (C: EUR 2.8bn purchasing volume handled for members, which is NOT revenue, and 1,300 facilities / 200,000 beds; own page; one country)
+
+WATCH worth a second look:
+- Armedangels: revenue EUR 89.5M in 2025 (own Impact Report) = USD 98M, Route B band, but no supporting strength found on a page.
+- The Nuclear Company: USD 70M total read on TechCrunch (May 2025). An aggregator lists a further USD 100M round (19 Aug 2025), not confirmed by
+  any primary page in two searches (possibly confused with Aalo Atomics). Not counted.
+- Anine Bing: 21 stores, 251 staff, USD 15M Series A read; no revenue on a page (search summaries conflict, USD 16M to 100M+).
+- Naked Insurance: ZAR 700M round of Jan 2025 (= USD 38.5M) read on its own page; earlier rounds not read.
+- iSelect: own site refused; only the investor page read (acquired by Innovation Holdings Australia).
+- Parsley Health: no funding figure on any page that opened.
+Other WATCH (no route shown): Dronisos, Parseable, ZeroJet, Roof, Nafith Logistics (2013 data), Propensio Finance, FlutterFlow, TESCO Metering,
+Aris Machina, Zethos (ex Zincovery), Roth Gruppe (450 staff), Tetrate, Ancient + Brave, Arktis, ZUZU Hospitality (7,000 hotels), The Giving Block
+(Shift4 unit), ARS T&TT, Arplas Systems, PayGlocal, Pazcare, Folloze, e-peas, snaq.me, Soft Gear, SoftChemical (Pantheon), Solafune, SOLA Biosciences,
+Peeko, Pascal AI, Rumeur Publique, Rouquette, PSM (Park Sheet Metal), ISIDA Clinic (Ukraine), Pudow Water (2019 data), Foodology, Ando (USD 20M),
+Ankar, e2e, Patari, Dropp, Dynamixyz.
+
+no page (WATCH with nothing verified, as brief_b04 asks): Smiloops, Solanika (not on pages 1 or 10 of Incubate Fund's 11-page list),
+Rouleaux Pack, Rousseau Clôtures (UI Investissement list cut off before R), Follica (site 503), e-Blink (site 502), NextGen Security, NextCar
+(lender filings on sec.gov, not requested). Also thin: iSelect, Patari, Dropp, Dynamixyz, SOLA Biosciences, Peeko, Pascal AI (investor listing only).
+
+LEFT OUT (DUPS 19):
+- listed: Nafoods Group (HOSE: NAF, Vietstock page), Nam Long (HoSE: NLG, own IR page), National Bank of Greece (Athens, IFC page), Nextdoor (NYSE: NXDR, Wikipedia)
+- already known: Naivas (ALREADY DELIVERED b03; IFC page read), New Quantix = Quantix (ALREADY DELIVERED b03), Focus Financial = Focus Financial Partners (IN MASTER)
+- not a separate company: ProSiebenSat.1's NuCom (folded into the listed group), Nanjing Kumho Tire (plant company of Kumho Tire)
+- merged away: Ish (PwC 2011), Theatro (site redirects to Motorola Solutions), Anchor FM (redirects to Spotify), DynAdmic (redirects to Equativ, delivered b01),
+  TheLoops (redirects to IFS, a current F1 partner per check.py)
+- not an operating company: ArkwrightX (Investinor lists "Arkwright X - AXIF" as a Fund)
+- could not be identified: "for further information." (a line of page text), Isms, New Permian, PTS
+For the four "redirect" cases only the redirect was observed; the target page was not opened.
+
+LEAD CORRECTIONS: Roof is student coliving (not aerospace); Roth Gruppe is Swiss fire protection (not security); Ancient + Brave is supplements (not banking);
+Anthesis is a consultancy; ARS is traffic systems (not healthcare); Rotom is pallets; The Giving Block is fundraising (not pharma); Nafith is Jordanian;
+Zuzu's site gives a Singapore address; Zincovery now trades as Zethos.
+
+check.py: every input name run with and without website, then without legal suffix and under trading/former names (Milani Cosmetics, Nafith, Naked Insurance,
+NuCom Group, Quantix SCS, isolved, Anthesis Group, Park Sheet Metal, Rotom Group, Zethos, Vivecti, Equativ ...). POSSIBLE answers read: Roof/Roofings Group,
+The Nuclear Company/Nuclear Power Corporation of India (different companies); Focus Financial (same as master). Shift4 carries a COTA partner note
+(recorded on The Giving Block); IFS is F1 PARTNER (TheLoops).
+
+ACCESS. Refused this run, not requested again: iselect.com.au (403), investors.nextdoor.com (403; no further nextdoor address requested).
+Safety check rate-limited once for theloops.io; one later attempt answered (redirect). Server errors, not retried: rotom.com (503), patari.pk (503),
+spokebase.com (503), follica.com (503), e-blink.com (502). 404 on guessed paths: flutterflow.io/about, folloze.com/company, payglocal.in/about-us,
+isolvedhcm.com/company/about-us, armedangels about, milanicosmetics about, dynamixyz.com, one techcrunch guess, themover.co.uk article, IFC Nafoods page,
+Wikipedia "Parsley_Health". Guessed addresses that do not exist (name not resolved): rousseau-clotures.fr, rouleauxpack.com, nextgensecurityllc.com,
+trinitycapital.com. Never requested: unquote.com, sec.gov, crunchbase.com and the other listed sites. No curl, no search-engine pages.
+No lead came only from a held source. Wikipedia answered three times (Nextdoor, Focus Financial Partners, Anine Bing Corp).
+
+NOT DONE: news pages for most WATCH companies (one page each was the pace); owner of Prospitalia/Vivecti on a page; current revenue for Rotom and isolved;
+Waterland and a16z portfolio pages are long and the names were beyond the part read.
