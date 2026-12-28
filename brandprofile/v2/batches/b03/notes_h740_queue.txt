@@ -1,0 +1,35 @@
+NOTES h740_queue (queue mode), 28 December 2026. Input: in_h740.jsonl, 80 names. Every name has one line.
+check.py (python3, the venv is gone) was run on every name with and without website, without legal suffix and under trading names: all NEW;
+POSSIBLE hits (ClearVector/Clear, Integer Consulting/Integer Holdings, Personal MedSystems/Persona, Logic/LogicSource, Slice/slice bank, Kairos) are other companies.
+Parents flagged: AddLife, Greif, Snap-on, Rexel, Cars.com LISTED; Swegon and Corsair ALREADY DELIVERED.
+
+RESEARCHED - MAIN (8)
+ Route A: GCG (Genuine Cable Group) - Rexel agreed 29 Sep 2026 to buy it from Audax at USD 1.4bn EV; 2026 revenue expected above USD 1.1bn (press). Closing not confirmed.
+          Healthcare 21 - EUR 215M revenue on its own About page (year not stated); subsidiary of listed AddLife since 2021, own brand.
+ Route B: Stingray Marine Solutions - NOK 831M revenue 2024, EBITDA NOK 161.7M, Novo Holdings ~80% (annual report 2024 PDF).
+ Route C: SCIO Automation (1,100+ staff, 30+ sites, 8 countries; EUR 190M 2022 from one deal summary, unverified); Westvlees / Belgian Pork Group (1,730 staff, 8 sites, 50 countries:
+          group figures); IPCOM (100+ outlets, 24 countries); DaySmart (30,000 customers, USD 4bn payments, offices in 3 countries); Input Output Group (600+ people, 50+ countries; conf low).
+RESEARCHED - WATCH (57), of which worth a verification look:
+ Node4 (revenue about GBP 130M seen only in search summaries: would be Route A if the accounts confirm; Companies House 04759927),
+ Nexus Vehicle Rental (GBP 84.1M FY2018 and a GBP 142M deal, search summaries only, eight years old),
+ Clever Care Health Plan (Medicare Advantage plan, +13.2K members = +42% in Jan 2026; no revenue on a page),
+ Tre Kronor Media and Tommy Allström Byggproduktion (list revenue SEK 835M / 836M, Route B band, no support shown).
+no page (WATCH with the lead only, nothing verified): Tommy Allström Byggproduktion, VivaReal, Agrimarketplace, Glasslake, Cleave Biosciences, Hea Expertise, Gestion ABS, Integer Consulting,
+ IntellectEU, Globalfair, Detroit Belarus Brewing Company; investor-list page only: Hello Alice, DealerRater, Viajamex, D&B Credibility, Nila, Narval, Clickable, Vitalk, PEPperPRINT, PerformaNat,
+ Georgica Pine Clothiers (jmclaughlin.com opened but it does not name the entity).
+LEFT OUT - DUPS (15): closed or merged away: HC Groep (now Swegon), Wercker, Ahoy, Glamrs, Invitel, West Air Luxembourg, SnapTu; not a separate company: Zte España, Zurich Latin America
+ Holding, Zurich Santander Holding Dos, SCUF Gaming (Corsair brand), Wise Europe, Detroit Investments Ltd (Cyprus holding vehicle); not a commercial prospect: Studentsamskipnaden på Vestlandet;
+ could not be identified: M Zero. No lead came only from a held source. No rights holder in the file.
+
+REFUSED HOSTS (final; not requested again by any tool): helloalice.com (429), pepperprint.com (403), oracle.com (403), agrimp.com (403), intellecteu.com (401), dealerrater.com (403),
+ vivareal.com.br (403), datacenterdynamics.com (403), bdaily.co.uk (403). Not requested at all (launch list): sec.gov, unquote.com, trendstop.levif.be, aeainvestors.com, viola-group.com,
+ portugalventures.pt, mergr.com, businesswire.com.
+Server errors, left alone after one try: integerconsulting.pt (503), globalfair.com (503), largestcompanies.com (503). 404: narval.es, the IFC DBBC page, rexel.com press list, one sidley.com page.
+Addresses that did not resolve (mostly my guesses at a domain; reported, nothing to change): gcgconnect.com, tommyallstrom.se, vitalk.com.br, hea-expertise.com, absassurance.ca, westairlux.com,
+ comptrack.pages.dev, dynamictechnologies.com. tabygg.se and newgen.co opened but are other companies (not used).
+WebSearch: 6 of 6 used (Node4, Genuine Cable Group, SCIO Automation, Genezen, Nexus Vehicle Rental, Tommy Allström). Figures seen only in a search summary are marked kind "estimated",
+ source "search snippet of <url>" (Node4, Nexus). Funding: Genezen and AI Clearing each have one round with a stated amount (listed in value_orig); no total was added on top.
+The Stingray annual report PDF was saved by the page reader itself under /root/.claude/projects/.../tool-results (not by me); I read figures from it with pdftotext and saved nothing else.
+Scratch: scratch_h740/ holds only my record-writing scripts (w.py, recs1-3.py).
+Gaps: news pages gave no dated items for about half the WATCH records (signals_checked "no"); owners of IPCOM, Westvlees/BPG, Loco Partners, Locus Blue and Logic are not named on any page read;
+ Making Science's and Dynamic Technologies' listing status not confirmed; whether the GCG sale to Rexel has closed.

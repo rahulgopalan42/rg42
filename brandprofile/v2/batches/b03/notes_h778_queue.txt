@@ -1,0 +1,43 @@
+NOTES h778_queue (queue mode, 80 input lines, researched 28 Dec 2026)
+
+RESULT: MAIN 7, WATCH 56, DUPS 17. Every input name has one line (records carry "input_name").
+
+MAIN (7)
+- MaxiCoffee (France): Route A revenue, EUR 215M at 21 Invest's 2023 exit (investor page). Now a Lavazza unit (Lavazza announcement 14 Dec 2022). Parent Lavazza is IN MASTER: kept and marked.
+- Inspira Financial (US, formerly Millennium Trust): Route C, more than USD 62bn assets under custody and 8M clients (company release of 2 Apr 2026, read on newswire.com). Custody is not AUM, so not put on the AUM route. Owners: Abry / Parthenon per a 2019 article; today's not confirmed.
+- LeadVenture (input "Dealer Spike (LeadVenture)"; Dealer Spike is one of its brands): Route C, about 1,300 employees, 40,000 dealerships. Owner not stated.
+- ViaPath Technologies (US): Route C, 2,300+ facilities in four countries, USD 1.2bn deposits processed; American Securities. Low fit, sensitive category (prison communications).
+- FastSpring (US): Route C, weak: over USD 1bn transactions a year and offices in six countries; Accel-KKR and LLR.
+- Vetrerie Riunite (Italy): Route C, about 900 employees, world leader in washing-machine door glass, 42 countries. CHECK: check.py says IN MASTER for the alias "VR Group" (no website on the register); I could not tell whether that master row is this company. "Vetrerie Riunite" itself is NEW.
+- Lawyers On Demand / LOD (UK): Route C, 4,500 legal professionals in 25 countries; owned by Consilio since 2023 (Consilio's own owner not read).
+
+WATCH worth a second look
+- Riso Gallo: EUR 138M revenue 2024 (USD 151.8M) seen ONLY in a search summary of a Milano Finanza article; recorded as kind "estimated", source "search snippet of ...". A page-stated figure would qualify it.
+- VIP Petcare: over 2,900 clinic locations (company page) but owner not confirmed on a page and no second indicator.
+- Sedex: 100,000 customers in 180 countries; Apax funds bought it in May 2026 (read on LDC's page; apax.com not opened).
+- Adriatic Luxury Hotels (input "GSHR Holdings Limited", the 2007 holding): Luksic Group since 2011; no current figures readable.
+- GTN (Dubai): only IFC's USD 10M equity on a page.
+
+DUPS (17)
+already delivered: Inszone Mid (= Inszone Insurance Services, b02). Same prospect twice in the input: Dealer Spike (see LeadVenture).
+listed / holding: Grupo Mundial Tenedora (listed in Panama from 2005, bank sold to Global Bank 2018), NUNW (Global Brain: exit by IPO; code not read).
+not a separate company: SII Group Chile, Simplified Decisions (Natural Intelligence), Nexenta (DDN), Sequel (Verisk).
+closed / merged: Simple Finance (domain redirects to an unrelated site; closure date not read), Skill&Earn (domain for sale), Karmic (acquired by Cliantha).
+single-project vehicle: GTI Dakar. Not a commercial prospect: BiovelocITA (accelerator).
+could not be identified: Felix Financial Dynamics, Nutribase, Mayfield, Bioworld.
+
+NO PAGE (WATCH lines with nothing read, lead unverified): Landwehr, Riojana de Grasas, Largo Leisure, Integrated Precision Systems, SKN Finance Portal.
+
+REFUSED HOSTS (403; not requested again, by any tool): inspirafinancial.com, gtngroup.com, skn.co.il, milanofinanza.it, forbes.it, semafone.com, accessnewswire.com.
+Not requested at all (do-not-request list / lead source only): unquote.com, sec.gov, portugalventures.pt.
+503 from the server (not a refusal; tried at most three times, then left): risogallo.com, largoleisure.co.uk, nunw.jp, squaremelon.be, aref.es. HTTP 400: risogallo.it report PDF. 404: viapath.com/news, sii-group.cl, karkinos.in/about-us, roberts.fi/en/company, landwehr-software.de/unternehmen, sedapds.com/about-us, integrate.com/company/about-us, IFC page 27015 under the lead's address (opened under .../grupo-mundial-eq-ii), lavazzagroup.com group page.
+Did not resolve in this session: riojanadegrasas.com, printerous.com, integratedprecisionsystems.com (guessed addresses; they may not exist).
+Empty text returned: adriaticluxuryhotels.com About page, landwehr-software.de home page, sagard.com portfolio list, procredit.ph (title only); ALH's PDF report came back unreadable (a copy was saved by the fetch tool outside the project; not used).
+
+WEB SEARCHES: 6 of 6 used (Inspira x2, Riso Gallo, MaxiCoffee / Lavazza, Grupo Mundial, Adriatic Luxury Hotels). Facts seen only in a search summary are marked so and not counted: Riso Gallo's revenue, Inspira's 2026 acquisitions, the closing of the Lavazza deal, Luksic as owner (then confirmed on the company's 2011 blog post).
+
+SECTOR CORRECTIONS against the lead: Seda (pharma services, not machinery), Spice Factory (food, not IT), Maugin (windows, not business services), Nevoya (trucking, not utilities), deCODE (biotech, not software), Roda (Brazilian software firm, not a Portuguese family group), Nventric (HQ California, not Korea), Sedex (software / data, not logistics).
+
+SIGNALS: news or milestone pages read for MaxiCoffee, Inspira, LOD, Famly, Nevoya, Seda, Biorsaf, Karkinos, Sedex, Nuri, Ferranti. For LeadVenture, ViaPath, FastSpring and Vetrerie Riunite no dated news page could be read (signals_checked "no").
+
+check.py was run on every name with and without website, without legal suffix and under trading / former names (output in scratch_h778/check1.txt). No F1 partner among the 80. Parents: Lavazza and Sectigo are IN MASTER (MaxiCoffee and SiteLock kept and marked); Seven Bank is listed (FCTI).

@@ -1,0 +1,44 @@
+NOTES h768_queue (28 Dec 2026)
+REFUSED HOSTS (running list; not requested again):
+(pre-listed, never requested: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com, sec.gov, viola-group.com, mergr.com, altor.com, vanparys.be, portugalventures.pt, astorg.com)
+fraport-greece.com (403 on the redirect target, 28 Dec)
+ri.fras-le.com (403, 28 Dec) -> fras-le.com and frasle.com not requested either
+morningstar.com (403)
+greekreporter.com (403)
+lilial.fr (403)
+atolls.com (403; reached by redirect from global-savings-group.com)
+carwash.com (403)
+HTTP 503 twice, then left (not read by any other tool): cultofthenorth.com, goculturewireless.com, naturennature.co.kr, truebluecarwash.com, promisemed-global.com, redcommerce.com, proserv-gmbh.de
+Lead sources never requested because pre-listed as refused: aeainvestors.com (Trinamix, Troxell, True Blue), unquote.com (Kaffekapslen, Kallidus, Kallik, Kalt), sec.gov (Humic, Huskies, Hydratech, Hylan), portugalventures.pt (Batardas)
+
+INPUT 80 lines; every name has a line. MAIN 2, WATCH 58, DUPS 20.
+WebSearch used: 6 of 6 (Esaote revenue; Präg revenue; Pride Hotels listing; Fraport Greece; Fras-le listing; True Blue Car Wash).
+
+RESEARCHED - MAIN (2)
+- Esaote (input "Esaote Biomedica"): Route A, revenue about EUR 267M FY2025 read on a press page (pulse2.com) reporting the company release; Midea took control Oct 2026 (Il Sole 24 Ore: 100%). Company release itself (morningstar.com) refused. Whether Midea's shares trade was not read on a page.
+- Fraport Greece (input "...GREECE A"): Route C on indicators only (14 airports, 36.0M passengers 2024, about 620 staff, 40-year concession). FLAG: joint venture majority-owned by Fraport AG and trading under the Fraport name: the same-brand subsidiary rule may take it off; caller to decide. Own site refused; both IFC lead pages returned 404.
+
+WATCH (58): no route shown. Nearest to a route:
+- Pride Hotels Group: not listed yet (SEBI approval 16 Jan 2026); FY2025 total income INR 319.26 crore (USD 38.3M), EBITDA INR 150.26 crore (USD 18.0M, just under 20M). Re-check listing before any use.
+- Präg Gruppe: rank 578 in the DDW family ranking, no revenue on any page; one search found none.
+- Kaffekapslen: DKK 250m sales (investor page of March 2021), 2M+ customers.
+- Lighteum Medical (Montagu), Tropicale Foods (Wind Point), Hylan (DiLeo family), True Blue Car Wash (61 sites in 2021), Waves Audio (250 staff, founder-owned), Privy (72M users; USD 48M Series C only in the Clay description), Padlet (40M users), Meow: no financial figure on a page.
+- Trinamix: own page says wholly owned by BASF SE; the lead's AEA Investors link could not be checked (may be another company).
+- Barkyn: site live, but Indico's page tags it "RIP".
+- nat Inc: its news shows a KCMG tie in Super Formula / KYOJO CUP ("nat team KCMG"); terms not read.
+
+NO PAGE (WATCH with the lead's wording only, marked unverified): Wanda Fish (site returned empty text), Cult of the North, Culture Wireless, Nature n Nature, LILIAL CARE, Profile Plan (address redirects to hmrprogram.com/profile, 404), Promisemed Medical Devices, Cuponation, Red Commerce.
+
+LEFT OUT - DUPS (20)
+- listed: Fras-Le (B3: FRAS3), Infollion (India; LODR disclosures on its investor site, exchange not named there)
+- merged away: Wandera (Jamf 2021), Wanova (VMware 2012), Wavion (Alvarion), Infiot (Netskope), Red Box (Uniphore), InOpen (Next Education), Eresearch Technologies and eResearch Technology (ERT -> Clario, IN MASTER, now Thermo Fisher)
+- not a separate company: Mentee Robotics (now "Mentee by Mobileye"), Fraport Regional Airports of Greece B (same prospect as A)
+- passive fund vehicle: Foursan Capital Partners I
+- could not be identified: Humic, Huskies, Hydratech, Batardas, Lightspeed India, PrimeAD AG - Digital Marketing Ltd
+- no scale / not a prospect: Primetime Geek (one-editor news site)
+No lead in this file had a held source as its only source.
+
+CHECK.PY: run on every name with and without website and on alternative names (scratch_h768/check.txt). POSSIBLE answers for Hylan (Hyland, Hylant), Meow (Meow Wolf), Präg (Pragmatic Play etc.) are different companies. Clario IN MASTER; Uniphore IN MASTER; Jamf ALREADY DELIVERED. No F1 PARTNER answer. BASF carries the Glasurit note (Trinamix).
+
+NOT DONE: news pages were read only where the record says signals_checked yes; many guessed About pages returned 404 and were not chased; Wikipedia was not used.
+Figures seen only in search summaries and NOT used as figures: Fraport Greece 37.1M passengers 2025; Präg about 120 filling stations and about 280 staff; Frasle revenue; Pride Hotels revenue variants.

@@ -1,0 +1,53 @@
+NOTES h758_queue (queue mode), 28 December 2026. Input: in_h758.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (8): Sievi (Sievin Jalkine Oy) A revenue EUR 225M group 2025; Integrity360 A revenue (EUR 230M run rate in trade press, kind estimated)
+  plus 900 staff / 13 countries; Photoroom (input "Artizans") B valuation USD 500M + profitable; Petainer (input "Petainer Lidköping AB",
+  the Swedish plant) C; Taconic Biosciences C (revenue only an unsourced Wikipedia infobox); Kyotherm C (EUR 200M is debt);
+  The Switch (input "The Switch Drive Systems Oy") B, borderline, now owned by BEMAC not Yaskawa; Facey Group A but ALL figures from 2014.
+WATCH (52): see watch file. Largest: La Maison française du verre (International Cookware / Pyrex EMEA; revenue only in a search summary,
+  operating loss), Plant-Ex (GBP 35M), EHE Health, Helix Traffic Solutions, HemaSource, Targeted PetCare, Eftsure, Hungama, Eye-Q.
+
+LEFT OUT (DUPS, 20)
+ on master / delivered: Help/Systems (= Fortra, IN MASTER), Falck A/S (ALREADY DELIVERED b03)
+ not a separate company / merged away / gone: Excelerate Energy Bangladesh, Egress (KnowBe4), Tastes on the Fly (Paradies Lagardère, 2023),
+   Hybrent (Serent), Minna no Wedding (now Enimari, Kufu group), TASQ Technology (First Data, 2001), Plastique (TEQ / ESCO, 2016),
+   LeapYear (M&A exit), Relacom (OneCo 2020, no longer exists), KWC Group (broken up 2024-25)
+ not a commercial prospect: Parnassia Oy (family flat-letting company)
+ could not be identified: Minacara, HEKA Invest, Intercontent, L2 Capital, Corca, Arsenals AI, Integr8
+No lead in this file had a held source as its only source. No rights holder.
+
+NO PAGE (written to WATCH with the lead unverified)
+ Nemotek Technologies (site 403), NEST Scientific USA (site 403), Neotech Development (site 503), New Roc (redirect target 404),
+ Tylko (site 403; pitango.com not requested), Mirae Fine Chemical (site 403), Mirae Cell Bio (site 503), Art Backers (site in maintenance),
+ Nitrous.io (not on the investor pages read), Ska Invest AS (list page 503; figures only in a search summary; two companies of that name).
+ Only an investor or registry page, company site not read: Eye-Q Vision (IFC 2015), Planixs (BGF), Eftsure (Level Equity), HUVIAiR (Chiratae),
+ Hunar.ai, Planbase, Trustdome, Refoxy, refuel.green, reINVENT.
+
+REFUSED HOSTS (not requested again): eyeqindia.com 403; nemotektechnologies.com 403; nestscientificusa.com 403; mfcglobal.co.kr 403;
+ tylko.com 403; lsa-conso.fr 403.
+Did not answer (503, left after that): largestcompanies.com (twice: the second request was a company page before I treated 503 as final),
+ neotech.ee, miraecellbio.com, leapyear.io, ufenau.com, consellocapital.com. Redirect loops: eftsure.com. Empty pages: taconic.com.
+ mussonjamaica.com returned HTTP 307 with no body. planixs.com did not resolve in this session (reported only; no setting requested).
+Not requested at all (do-not-request list): unquote.com, sec.gov, altor.com, pitango.com and the others on the list. crunchbase.com not fetched.
+
+WEB SEARCHES: 6 of 6 used (Integrity360 revenue; Taconic owner and revenue; International Cookware; Ska Invest AS; HEKA Invest; Facey Group).
+Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>": International Cookware EUR 90M, Ska Invest EUR 66.2M.
+
+POINTS FOR THE BUILD / REVIEW
+- Facey Group: revenue USD 1.2bn, 3,500 staff, 31 countries are all 2014 (IFC disclosure and Jamaica Observer). Whether the group still exists in
+  this form was not confirmed. Needs a current source before it is used; conf low.
+- Sievi: the site has a Russia country version in its menu; whether it still sells there was not stated. Owner not stated. The EUR 225M is
+  "Sievi Group" turnover on the company page; the legal entity Sievin Jalkine Oy is listed at EUR 68M, so the group includes other business.
+- Petainer: history page lists a past site in Klin (Russia). Group revenue is on no page; Route C rests on sites, one subsidiary's turnover and PE owner.
+- The Switch: check.py says "The Switch" IN MASTER (as Switch): that master row is a different company in my reading (not verified against the
+  master row itself). The lead's hint "Yaskawa" is out of date: BEMAC and Mitsui bought it in 2024, BEMAC sole owner in 2026.
+- Photoroom: valuation USD 500M is a Forbes headline quoted on the company page (no date there); equity USD 62M is my sum of the two rounds named
+  on the page (Series A 19M + Series B 43M), no stated total. "Artizans" = Photoroom rests on the Kima Ventures page link.
+- Integrity360: EUR 230M is a run rate after an acquisition, reported by IT Brief (28 Aug 2026), not a year's result.
+- Taconic: taconic.com returned empty text to the page reader; nothing was read there. A search summary (not opened) reports the purchase of
+  TransCure bioServices in January 2026.
+- NetWorth Realty of Charlotte is one of 26 offices: recorded as NetWorth Realty (WATCH).
+- Three leads came from investor site maps (Level Equity: Eftsure, EHS Insight; FTV: Egress; BGF: Planixs, Plant-Ex, Plastique). I read the
+  ordinary portfolio pages, not the site maps. Whether those site-map sweeps are acceptable sources is for the caller to judge.
+- No signals page was readable for most WATCH companies; signals_checked is "yes" only on Sievi, Integrity360, Photoroom, Petainer, Kyotherm, The Switch.

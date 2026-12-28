@@ -1,0 +1,53 @@
+h760_queue - queue researcher, 28 Dec 2026. INPUT in_h760.jsonl: 80 lines, all handled (MAIN 3, WATCH 61, DUPS 16).
+WebSearch used: 6 of 6 (Corxel funding; Fibabanka shareholders and listing; La Vie Claire revenue; Perfume's Club revenue;
+iO / Intracto; Labellemontagne revenue). A figure seen only in a search summary was NOT counted; it is named as such in the record.
+
+RESEARCHED - MAIN (3)
+Corxel Pharmaceuticals (Shanghai / New Jersey): USD 287m Series D1, Jan 2026, read on foley.com and pharmaphorum.com; one stated
+  round, no cumulative total on a page (database totals about USD 452-454m and a USD 162m Jan 2024 round were search-summary only).
+La Vie Claire (France): revenue EUR 348.1m FY2025 (toute-la-franchise.com, 7 Mar 2026); Pelen family, Credit Mutuel Equity minority
+  stake 2026 (Autorite de la concurrence decision of 16 Mar 2026). The company's own results PDF returned 404.
+Perfume's Club (Beauty Luxe Distributions SLU, Palma): sales EUR 139,595,205 in 2025 (El Economista ranking) = USD 153.6m at the
+  fixed 1.10 rate: only just over the line. Canellas family (EY press release of 5 Feb 2025).
+
+RESEARCHED - WATCH (61): no route shown on a page
+Strongest leads for a second look (size not published on the pages opened):
+  TERRAS (Montabaur; H.I.G. Capital; about 27 German civil-engineering companies; revenue not published).
+  Fibabanka (Fiba Holding subsidiary; parent delivered in batch 2). LISTING CONFLICT: Wikipedia says shares trade under FIBA;
+    the disclosure platform (kap.org.tr) shows codes FBB / FBBNK on the debt market for qualified investors only. No balance-sheet
+    figure read (bank site pages 404 or navigation only). Needs one annual-report read before any use.
+  iO (formerly Intracto; Waterland): '2,000+ staff in five countries' seen only in a search summary.
+  Labellemontagne: EUR 84m, undated (possibly 2017), on creditmutuel-equity.eu; search summary EUR 66m in 2026.
+  Umbrella (formerly Anodot): cumulative funding not read. Lightship (electric trailers): funding not read.
+  Nitya Capital: AUM USD 3.0bn (below USD 5bn). Northview Hotel Group: about USD 2bn invested since 2004 (cumulative).
+Others: Novade, Telescope, La Saleta, iO, Stella Environmental (input 'HH-Stella': identity assumed), Pentisol, NinjaTech, Nirvista,
+  Corvia Medical, Lighten, PMC Treasury, replex, AskUI, Hyperbrowser, nsc, Tenax, Intragen (Nomios Group since Oct 2025), Niteco,
+  Corvium, Eletive, Pointr, Resolve Biosciences, AssoConnect, Undecimal, Number 8 Bio, TEP, Lab Supplies Group, High Bar Brands,
+  Perfumes & Companhia, NOC247, Norstar Trailers, Elligint Health, Resourcify, Assurup, Unipaas, MitoImmune, HyperTrack, TERACAI,
+  eLocal (HomeServe / Brookfield), Polar Technology (BGF exited 2026), Retta, Kirha, Mjolnir Spaceworks, Nurture.
+NO PAGE (lead kept, marked unverified): Fayz Holding (IFC page 404), Elenion (investor page did not show it), Mitani Battery
+  (investor list opened at page 1 of 11 only), Hyperface (site 403), Ipan (lead source off limits), Nortech-Network (empty page),
+  Lightspin (site 403), Northrop Realty (site 403), Nostra (empty page twice), Labojal (503 twice).
+
+LEFT OUT - DUPS (16)
+Already delivered: Higginbotham Insurance Agency (b02 as Higginbotham).
+Not a commercial prospect: Perheyritysten liitto ry (association), FCP Deuda Infraestructura II (debt fund; IFC page 404, judged
+  from its name), FCTC EPT (securitisation vehicle), Fideicomiso Conciliarte (NPL vehicle).
+Not a separate company: Nissan Digital India, NOA (product of hollu Systemhygiene), Corvus (Corvus by Travelers).
+Merged away / closed: Misoca (Yayoi), Pointy (Google), Lightwire (Cisco 2012), Unleash (site redirects to zendesk.com: inferred),
+  Hypto (investor lists 'Inactive'), Nura (brand discontinued).
+Could not be identified: IPS, High Street (bare names from records on unquote.com and sec.gov, which may not be requested).
+check.py: all 80 NEW except Higginbotham (ALREADY DELIVERED), Northrop Realty and Northview (POSSIBLE 'North' = F1 partner, a
+  different company), 'Norstar' alone (LISTED? Norstar Holdings: a different company), Fiba Group (delivered as Fiba Holding).
+
+REFUSED HOSTS (not requested again): hyperface.co 403, northroprealty.com 403, corxelbio.com 403, lightspin.io 403,
+  fiercebiotech.com 403, wsgr.com 403, lsa-conso.fr 403, homeserve.com 403, higginbotham.com 403, emerce.nl bot check.
+Not requested at all (standing list): unquote.com, sec.gov, pitango.com, altor.com and the others named in the launch text.
+Not refusals: 404 on several guessed paths (ifc SPI/8077 and SII/44984, lavieclaire PDFs, fibabanka sub-pages), 503 on
+  corvium.com and labojal.fr, empty text from tepgroup.net, tenax.it, nostra.ie, nortech-platform.com, mitoimmune.com,
+  iloveski.org, thepharmaletter.com.
+
+LEADS FOR A LATER RUN (not researched): hollu Systemhygiene GmbH (Austria; operator of NOA), Nomios Group (owner of Intragen),
+  HomeServe (owner of eLocal; Brookfield), Yayoi Co. (Japan; owner of Misoca), Famille Pelen & Cie (same as La Vie Claire).
+Signals: news or home page read for the companies marked signals_checked yes; Corxel's own site refused, so its signal comes
+  from trade press.

@@ -1,0 +1,42 @@
+NOTES h765_queue (queue mode), 28 December 2026. Input: in_h765.jsonl, 80 names. Every name has one line.
+
+RESEARCHED: MAIN 10, WATCH 54, DUPS 16.
+
+MAIN (route):
+- Samenwerkende Kinderopvang (A revenue: EUR 223.62M on the Bencis page, year not stated)
+- sangro medical service / Sangro (A revenue: EUR 380M on the Axcel page, year not stated; Axcel bought it in 2026 from GHD / Nordic Capital)
+- Crescendo (A ARR: USD 100M per the company's own April 2026 headline; funding USD 50M stated total, valuation USD 500M, Oct 2024)
+- Pohjola Rakennus (A revenue: EUR 243.9M FY2025 for the main operating company Pohjola Rakennus Oy Suomi, Asiakastieto page)
+- Lee Equity Partners (A AUM: USD 5.84B regulatory AUM on ONE directory page built on Form ADV; marked estimated / unverified; the firm's own page states only Fund IV, USD 1.3B)
+- Jetts Fitness (C: 250-270+ clubs, six countries; brand of Fitness & Lifestyle Group; ultimate owner not confirmed)
+- pawaTech (C: betPawa in 19 African countries, 11M quarterly users, federation sponsorships; gambling; owner unknown)
+- Torque (C: 1,500+ employees, nine warehouses; H.I.G. Capital since Sept 2026; revenue not published)
+- Horizon Services (C: 700+ employees, seven metro areas; New Mountain Capital; revenue not published)
+- Entersekt (C: 900+ banks in 70+ countries, seven offices; Accel-KKR; revenue not published)
+The five Route C rows rest on indicators only and all have low confidence.
+
+WATCH with a page read (37): Tompkins Solutions (lead: Tompkins Associates), Le Paradis du Fruit, FIT Solutions, Parato, PartsTrader, Credit Genie, Enmark Systems, MagicX, Puraffinity, Azitek, IncNut Digital, OpenStar Technologies, Topix Skin Health (lead: Topix Brands), LEA Partners, Paso Robles Tank, Takto (formerly Passwerk), Pathfinder Hospitality, Samp, Incognia, Openway Food Co, Pollet, PureCyber, SanderStrothmann, Legos, ORA, Paybis, PayCruit, Crowd Cow, MakersHub, Pureprint, Visit.org, InCore Semiconductors, Increff, Total Sanitation Services, Legálitas, JMG Group (lead: JM Glendinning), Flexituff International.
+Flexituff International: LISTING STATUS NOT CONFIRMED. The IFC page shows a promoter group at 30.6% with funds as shareholders and convertible bonds, which suggests listed shares; the company site is "currently unavailable". Check before any use.
+
+WATCH, 'no page' (17; lead figure, if any, marked unverified): Jeffreys Henry, Jessup, Hospitalists Now, Pohjolan Rakennustaito, Azores Touch, Azulfy, B-Guest, MUSTIT, MyButler, Total Fleet Solutions, Flexenclosure, Jintex, Polo Azul, Pathline, PathPartner Technology, PayBuddy, MagLev Aero.
+
+DUPS (16):
+- part of a company on the master: Fitch Ratings (Thailand), Fitch Ratings Lanka
+- merged away: Pure Cottages Group (Sykes, 2020), Visionsense (Medtronic, 2018), VisionTech (Broadcom), Ensenta (Jack Henry, 2017)
+- not a separate company: Enovation (brand of Legrand Care; name retired 1 Jan 2027)
+- could not be identified: Paramount Insights, CrossLogix, Maginatics, Opzoon (domain for sale), HP RSS, HP TLE, Murasaki B.V, Musashi Sky Plus, Vimi
+No lead in this file came only from a held source. No sports rights holder in the file.
+
+check.py: run on all 80 names, with website where given and without legal suffix. Four POSSIBLE answers: Paramount Insights (Paramount+), the two Fitch entities (Fitch Ratings, master), Samp (Sampa Otomotiv, Sampson Construction: other companies). All others NEW.
+
+WEB SEARCHES: 6 of 6 used (Pohjola Rakennus revenue; Entersekt; Lee Equity AUM; Crescendo funding; Torque; Horizon Services). Figures seen only in search summaries were NOT used: ZoomInfo USD 381.9M for Horizon Services, CB Insights totals, a USD 125M Crescendo Series D, USD 4.9B for Lee Equity, Vainu's group figure for Pohjola Rakennus.
+
+REFUSED OR UNAVAILABLE HOSTS (not requested again):
+- HTTP 429 (refusal): paybuddy.ai
+- HTTP 503: pathpartnertech.com, jintex.com.tw, mybutler.co.kr, totalfleetsolutions.com, jessuppartnerships.co.uk, leapartners.de (About page only; home page had answered)
+- did not resolve (guessed addresses, probably do not exist): www.jeffreyshenry.com, www.jessupbuild.co.uk, www.bguest.pt, www.pohjolanrakennustaito.fi. The fetch tool's message says such hosts would "have to be allowed in the session's network settings"; reported only, nothing was changed.
+- 404 on single addresses: linkedin.com/company/paramountinsights, jetts.com.au/about-us, pathlinelabs.com/about, incognia.com/company, legalitas.com/quienes-somos, entersekt.com/resources/news, IFC project 32417 (Flexenclosure), trivest.com/portfolio/total-sanitation, geraldedelman.com article, one leeequity.com article address.
+- never requested, as instructed: unquote.com, sec.gov, viola-group.com, aeainvestors.com, portugalventures.pt, crunchbase.com (leads from these were researched from other pages or written as 'no page').
+- Page content addressed to AI agents (magicx.ai) was treated as page content.
+
+NOT DONE / GAPS: no revenue for any Route C company; years missing for the Bencis and Axcel revenue figures; sangro, Entersekt and Horizon news pages not read (signals_checked "no" for Sangro and Entersekt); portfolio pages that list companies over several screens (Incubate Fund, Gobi, Dell Technologies Capital, Peak XV) were read only in part; Lee Equity's AUM needs a primary page.

@@ -1,0 +1,47 @@
+NOTES h780_queue (28 December 2026). Input: 80 names (in_h780.jsonl). Every name has one line: MAIN 5, WATCH 60, DUPS 15.
+check.py (python3 -I; the scratchpad venv named in the briefs does not exist in this container) run on every name with and without
+website and without legal suffix: all NEW; the POSSIBLE answers were other companies (Solaris, Delphi, Shell, Blinkit, Mind Robotics,
+Consum, STARK Group, Alpine, KemperSports).
+
+RESEARCHED, MAIN (5, all Route C, none on a published financial figure):
+ Inventus Power (3K+ staff, 4 plants; H.I.G. Capital investment April 2026); Ligentia (1,300+ staff, 50 locations; bought by Asyad
+ Group April 2026); Medtanken (730 FTE, 26 centres, about SEK 1.2bn revenue; sale to Meliva signed Dec 2026, so it may stop being a
+ separate brand); Intoxalock (Mindr) (6,000 partner service centres, 130,000 customers a year, L Catterton); Vohra Wound Physicians
+ (2016 indicators only; a 2021 EBITDA expectation of about USD 100M was readable only as a headline line and is NOT entered).
+ Weakest: Vohra (old indicators), Intoxalock (company claims only), Medtanken (one article).
+
+RESEARCHED, WATCH with a page read (51): SoftSages Technology, Softude, Deeptrace, FieldBuddy, Shaken Udder, Steuerboard, Blackshark.ai,
+ Kim, Prosperr.io, VIX, MediGroup, Software Finder, Software Programming Group America, Field Effect, Nobell Foods, STG Swiss Technology
+ Group, Kindlife, Prospus, VM Industries, Meditect, Guyana Americas Merchant Bank, Rubbettino Editore, Sol-Millennium, SoLa Impact,
+ Solaris Diagnostics, Delphia Therapeutics, FieldFlo, Noctrix Health, Shaw Gibbs, stimOS, Blendid, OKAN, Kindling, Lights4fun,
+ Rudolf Kempe Beteiligungs-GmbH (about EUR 121.4M, ranking entry value, no supporting strength), Solvinity, South Oxford Management,
+ FieldRoutes, Stocard, Blify, INW, Ruka Peak, Verida (formerly Southeastrans), Souvla, Spark Capital Advisors (India), DeltaStream,
+ FileCloud, Shoptimised, SPGPrints (formerly Stork Prints), Blink, Oheim / OKXE (portfolio line only).
+
+NO PAGE (WATCH, lead marked unverified; 9): Odrate, Gul Ahmed Wind Power Limited, LGI Wines, Royo Operador Logístico, Soko Štark,
+ Protos Labs, Shellworks, Likeit, plus Oheim and OKXE where only the investor's list line was read.
+
+LEFT OUT (DUPS, 15): merged away or absorbed: Nivalis, Deeptune (joining Mercor), VNU Media, NodePrime, Kiva Software, Melcher
+ Holding, Noetic Cyber (Rapid7); not a separate company: Delphix (Perforce), SOLWIT (ALTEN), GW Servicios (Genesee & Wyoming);
+ fund vehicles: Blacksheep MadTech, H&Q Philippines Holdings BVI; could not be identified: Invictus, Proxy, Shareback.
+ No lead came from a held source. No sports rights holder, no listed company found among the names.
+
+REFUSED HOSTS (not requested again): stark.rs (403), oheim.co.kr (403), verida.com (403), theloadstar.com (403), muscatdaily.com (403),
+ mtsprout.nl (403). Not requested at all (standing list): unquote.com, sec.gov, businesswire.com, mergr.com and the others.
+ HTTP 503 (left after one try): lgi-wines.com, protoslabs.com, aref.es, sponsorcapital.fi, investcorp.com.
+ Did not resolve (guessed addresses, probably wrong guesses; reported, not a request to change settings): royologistica.com,
+ theshellworks.com, gulahmedenergy.com, stocard.de.
+ 404 on guessed sub-pages (home page read instead where listed above). crunchbase.com, Wikipedia: one Wikipedia try (404), no more.
+
+WEB SEARCHES: 6 of 6 used (Ligentia, Intoxalock, Vohra, INW, SPGPrints, Medtanken). Figures seen only in search summaries are not
+ entered as figures: SPGPrints revenue about EUR 239M-246M and about 1,350-1,450 FTE (2016-2018), Intoxalock ZoomInfo USD 136.1M,
+ Asyad's 80.5% stake in Ligentia, Medtanken 2021 turnover; they are named in exception_note / outstanding only.
+
+CORRECTIONS TO THE LEADS: VIX is a Miami video publisher (H.I.G. realised), not Australian transit ticketing; OKXE's site is
+ Vietnamese, not Korean; Kindling is start-up storytelling software, not food; Shaken Udder is a milkshake brand sold to Idilia
+ (Nov 2025; Idilia Foods is already delivered); Southeastrans now trades as Verida; Stork Prints: SPGPrints (identification from
+ search summaries, not a page); Software Programming Group shows 10 staff, so its Clay bracket looks wrong.
+
+OPEN: FieldRoutes' parent ServiceTitan: listing status not checked on a page. MediGroup's and Stocard's current owners not named on
+ the pages read. Medtanken should be re-checked once the Meliva sale closes. News pages were read for the records marked
+ signals_checked "yes"; the others had no news page that opened.

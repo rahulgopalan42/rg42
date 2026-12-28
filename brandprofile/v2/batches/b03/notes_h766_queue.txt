@@ -1,0 +1,35 @@
+NOTES h766_queue (28 Dec 2026). Input 80 names. MAIN 4, WATCH 59, DUPS 17. Every input name has one line (field input_name where the record name differs).
+
+RESEARCHED
+MAIN (4): Envalior (Route A revenue: EUR 3bn sales on its own About page, no year); Polttimo (Route A revenue: EUR 321M turnover on its group page, no year; Relander family; owns Viking Malt and Senson); Jollyes (Route A revenue: GBP 169m, year to 31 May 2026, Retail Times 9 Jul 2026; TDR Capital); PayNet (Route C: 8.44bn transactions in 2025 and 3M+ QR acceptance points, both from one article in The Star; low confidence, owners not read).
+WATCH with a page read (46): PDSL, Enumerate, Manus Bio, Quorum Cyber, Sanviva, Visitt, MyDearest, Indecomm, Orami, TowerNorth, Lenitudes, Fluidic, John Masters Organics, PDSSOFT, SAPV Care, Babaco Market, OrbitRemit, TractManager, Leo's Lekland, Portugalia, Pennant Technologies, PerfAgents, Performanze, Cryptoys, Enventa Group, Sarc + Sigge, Volca (formerly Bacta), N.B. Medical, indiagold, Orca Tech, Trail Ridge Power, Les Batisseurs Aubois, Porvoon Maske, Petlibro, Marit Health, Scavenger AI, Voltify, NABLA Mobility, TRAKAmerica, Les CoPains, Edbro, Potencia, Pharma Sept, Phoenix LTC, PinjamDuit, CTD.
+
+NO PAGE (WATCH, lead only, nothing verified) (13): CrowdMed, B-Parts, HTI Technology & Industries, Pegipegi, Mytrax, Index Robots, Raet, Jordenen, Perú-Retail, CryptTV, Rapidrop, Bag4days, Ordinary Folk
+
+LEFT OUT (DUPS 17)
+already delivered: PayMaya Philippines (= Maya, batch 2)
+F1 partner match by check.py: Mapr (MapR Technologies)
+not a separate company: Pekao CoNext (Grupa Pekao), CrowdTangle (Meta), Mariana (Novartis, May 2024), Envizi (IBM product), Perillon (Lisam)
+merged away or closed: Radius (bought by Vistra, April 2018), Voca.ai (domain for sale), VocalTec (magicJack VocalTec, 2010), Indus OS (sold to Affle per Ventureast)
+passive investment funds: Fondo Agricola de Inversion Directa 2003, Fondo de Infraestructura Colombia Ashmore I, Fondo HMC Capital High Yield Peru
+could not be identified (only lead a loan line in an sec.gov filing): HPCC, HS Advisory, HSI Halo
+
+THINGS TO CHECK
+- Quorum Cyber: IT Brief (23 Nov 2026) names Eterna Growth Partners as majority investor; Livingbridge still lists it as current (2022). It bought Ontinue in Nov 2026; no revenue published. Worth a second look once a figure appears.
+- Envalior: owner split not read on a page. Search results (not opened: specialchem refused, nasdaq 503) say LANXESS holds about 41% and Advent declined in March 2026 to buy it; LANXESS wrote the stake down on weak demand. Not recorded as fact.
+- Voltify: USD 30M is a WSJ headline linked on its site, article not opened: marked estimated.
+- Indecomm: lead said India / Education; pages show a US mortgage services firm (East Brunswick, NJ dateline), 1,500 employees, one indicator only.
+- PinjamDuit: Clay says United States; site is Indonesian.
+- Jost's Edbro: edbro.com says Edbro Hydraulics was acquired by Orsan Industries (no date).
+- John Masters Organics: johnmasters.com says its e-commerce store is closing; the Japanese business was not researched.
+- Ordinary Folk: ordinaryfolk.co is an unrelated Vancouver studio.
+
+REFUSED HOSTS (not requested again): paynet.my (403), jollyes.co.uk (403), thegrocer.co.uk (405), specialchem.com (403), business.inquirer.net (403), petbusinessworld.co.uk (403), novartis.com (403), b-parts.com (405), peru-retail.com (403).
+Server errors, not retried: voyagerinnovations.com (503), crowdmed.com (503), capman.com (503), nasdaq.com (503).
+Did not resolve (reporting only): enumeratecentral.com, sanviva.dk, pegipegi.com, babacomarket.com, indusos.com, crypttv.com, grupoportugalia.pt, raet.com, mytrax.co.jp.
+Not requested by instruction: sec.gov, unquote.com, portugalventures.pt, crunchbase.com. Wikipedia: three article requests (Envalior 404, CrowdTangle, MagicJack).
+Empty text returned: quorumcyber.com/about and /news, symplr.com. 404: several guessed About and news URLs.
+No signals page read for Envalior and Polttimo (signals_checked no).
+
+WebSearch used: 5 of 6 (Maya funding; Jollyes; Envalior ownership; Quorum Cyber / Ontinue; PayNet). Figures seen only in search summaries were not used as facts.
+check.py run on every name, with website, without legal suffix, and on trading names (Maya, Viking Malt, Leo's Lekland, Edbro, symplr, etc.). No git. Scratch: scratch_h766/ (helper scripts only).

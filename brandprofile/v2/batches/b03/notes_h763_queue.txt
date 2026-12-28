@@ -1,0 +1,46 @@
+NOTES h763_queue (queue mode), 28 December 2026. Input: in_h763.jsonl, 80 names. Every name has one line (MAIN 4, WATCH 58, DUPS 18).
+check.py (python3; the venv is gone) was run on every name with and without website and without legal suffix, and on trading or parent names found on the way.
+All input names NEW. POSSIBLE hits that are other companies: OptiValue Tek/Optiv, Empower RF/Empower, Luna/Lunar-Lunate-Luna Wireless, Origina/The Originals, Primrose/Primrose Schools,
+Veriti/Veritiv-Verition, Prism/PRISM (OYO), Moni/Moniepoint-MONIN. Related names: Feadship and SITS (Swiss IT Security) ALREADY DELIVERED b03; Accruent ALREADY DELIVERED; Securian Financial and
+Celonis IN MASTER; Opendoor LISTED?; HomeLight researched in h558_queue (found.py).
+
+RESEARCHED - MAIN (4)
+ Route A: FintechOS - equity rounds added by me from TechCrunch (30 May 2024): USD 14M (2019) + 60M (2021) + 60M Series B+ (May 2024, also on Molten's page) = USD 134M; no stated total used; the later
+          'USD 28M combined equity and debt' is NOT counted. Its own newsroom headline says it reached profitability. conf medium.
+ Route C: Avincis (2,400 crew, 210-220 aircraft, 160+ locations, 10 countries; Ancala bought it from Babcock in Feb 2023; no revenue on a page);
+          HHAeXchange = input 'Homecare Software Solutions' (125M visits a year, 650,000 caregivers, 44+ states, offices on three continents, three 2024 acquisitions; Hg + Cressey; the legal-name link
+          is NOT stated on a page I opened);
+          ThreeSixty Group (revenue estimate over USD 500M and 500+ staff, but from ONE article of March 2017: nine years old, conf low; check before use).
+RESEARCHED - WATCH (58). Worth a verification look:
+ Royal Sanders (probably large; no figure read: 3i.com refused, its own subpages 404), Mosa / Royal Mosa (EUR 95M revenue on Egeria's page, Route B band, no support stated),
+ HomeX (USD 80M minority stake sold to New Mountain in 2021: Route B band, may be secondary), ThoughtFocus (12 locations, 5 countries, H.I.G.; no staff or revenue),
+ Origina (300+ large customers), Otoqi (2,000 drivers, 500,000 vehicles a year, 3 countries; carmakers as customers), Royal Copenhagen (Fiskars Group brand; no brand revenue found),
+ BioDue (now inside Healthea Group, Riverside: the group may be the better name; NOT FOUND ANYWHERE by found.py, not researched), OS National (site says Opendoor acquired it).
+ no page (WATCH with the lead only, nothing verified): OrientSwiss, Oricare, Oscorm, Planray, ProcessMAP (all 503), OTG Consulting (empty page), Placonsa and OutboundVoice.AI (did not resolve),
+ IT-Total (lead on unquote.com; iver.com does not mention it). Investor-list page only: Awen, CovenantIQ, Lupeng Pharmaceutical, Thermo Fluids, Okogen, OncoRes Medical.
+LEFT OUT - DUPS (18)
+ already delivered: IT Security (= Swiss IT Security, delivered as SITS), Royal Van Lent (= Feadship).
+ merged away or closed: Velostrata (Google 2018), Veriti (now Check Point), Ikigai (Celonis), Ventor Technologies (Medtronic 2009), Ems Software (Accruent), Luxe (Volvo), Luxtera (Cisco
+ Investments says only 'Exit'), Avocode (service ended 1 Oct 2023).
+ not a separate company: Lumere (GHX product), OptimalPlus is now NI (NI product; NI part of Emerson), Homelight Lending (HomeLight's lending arm; HomeLight is in h558).
+ listed: OptiValue Tek (NSE Emerge, per its own site).
+ rights holder: LDLC Arena (events venue selling naming rights).
+ not an operating company: First ANZ International Modaraba (1997 closed-end leasing fund).
+ could not be identified: Home Service IV (only lead on sec.gov), illoca (not on the Bessemer page read).
+No lead came only from a held source (icra, crisil, apax, tech.eu and the rest): none in this file.
+
+REFUSED HOSTS (final; not requested again by any tool): 3i.com (403).
+Not requested at all (launch list): unquote.com, sec.gov, pitango.com, viola-group.com, aeainvestors.com, mergr.com, businesswire.com, finsmes.com (the last three appeared in search results only).
+Server errors, left alone after one try (503): optimalplus.com, oricaremed.com, thompsonsafety.com, orientswiss.com, oscorm.com, threesixtygroup.com, planray.fi, processmap.com.
+ thoughtfocus.com answered 307 twice (About page, then home page; the reader could not follow it; not tried again).
+404 (page gone, site otherwise fine or not retried): axcel.com Royal Copenhagen page, royalcopenhagen.com/en-dk/about-us, ofload.com.au/about, IFC Fino page, pricehubble.com/en/about-us,
+ getluna.com/about, homelight.com/about, origina.com/about-us, goempyrean.com/about, omnichat.ai/about-us, iver.com/about-iver, lsvp.com/portfolio, royalsanders.com/about-us and /facts-figures.
+Did not resolve (reported only; nothing to change): placonsa.com, outboundvoice.ai.
+WebSearch: 6 of 6 used (FintechOS funding, Avincis revenue, HHAeXchange, ThreeSixty Group, ThoughtFocus, Ventor Technologies). Facts seen only in a search summary are not in any fin entry; where
+ mentioned they are labelled as such in `outstanding` or `exception_note` (FintechOS USD 51M variant for 2021 and a database total of USD 147.7M; HHAeXchange staff about 1,235; Avincis's KN Helicopters
+ purchase; ThoughtFocus's BreakFree purchase; a database 'USD 189M raised' for ThreeSixty, not used).
+Funding: FintechOS rounds are listed in value_orig with dates and types; Okogen, OncoRes, Moni and HomeX each show one stated amount; registered capital (MOSH JPY 100M, BioDue EUR 4.16M) is not counted.
+Records carry "input_name" where the company's proper name differs from the input name (the input name is also in aliases).
+Scratch: scratch_h763/ holds only my record-writing scripts (w.py, r1.py, r2.py, r3.py). No web page was saved. No git.
+Gaps: about a third of the WATCH records have no news page read (signals_checked "no"); owners of Prezola, Jafep, Piqueras y Crespo, Italgel, Royal Herkel, Royal Sanders, Otoqi and Empyrean are
+ not named on any page read; Fiskars's and Opendoor's listing not confirmed on a page; Avincis and HHAeXchange revenue not published.

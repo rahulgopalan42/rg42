@@ -1,0 +1,35 @@
+NOTES h759_queue (28 Dec 2026). 80 input lines: MAIN 8, WATCH 50, DUPS 22. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (route)
+Peikko Group (input: Peikko Capital Oy, the family holding) A revenue EUR 261M FY2025, own site.
+International Financial Group Limited (IFGL) A: USD 31bn assets under ADMINISTRATION (own site; not managed assets); Cinven majority per its own news headline.
+Lightbits Labs A funding, LOW confidence: USD 102M is my sum of three rounds (2016 USD 10M, 2019 USD 50M, 2022 USD 42M; Wikipedia + Global Venturing); no page states a total, and it is unclear whether the 2019 USD 50M includes the seed money (then about USD 92M, Route B).
+Hygienic Research Institute C (2,000+ staff, 6 plants, 20+ countries, own site). Revenue and the Premji round seen only in a search summary: marked estimated / search snippet.
+Tecfil C (largest filter plant in Latin America per H.I.G.; about 10M filters a month and 60+ countries per own site).
+Groupe La Boucherie C (200 restaurants, third nationally: both from the investor's page; weak F1 fit).
+La Panetière C (about 200 points of sale, regional leader: one investor page; no F1 case, said so in the record).
+Pemamek C (subsidiaries in four countries plus five sales offices, USD 60M Saronic contract, about 400 staff).
+
+RESEARCHED - WATCH (page read, no route): ELATEC (Allegion bought it for EUR 330M, July 2025), Team Select Home Care, Techmer PM, MiRESSO (JPY 6.68bn cumulative), UltraSight (USD 24M), TCDI, Pentik, Peltolan Pussi, Renoa Group, Playforce, Plum Guide, Intescia, Intersteel, La Buvette, La Chaise Longue, Next Day Access, New Value Solutions, Nextgen Technologies, Nextview Consulting, Nextyn, ngenious, LEO1, Platoon, Relio, Rement, Remind.me, Asayer, Ascendance, Ascentiel, UG Labs, UltraRed, Hyperbots, Hyperbound, Hyou, Lightbeam.AI, Corner Health, Nourish Ingredients, MiRNDa, MIRAISENS, Fang Xin, Favorita Fruit, Hempz.
+
+NO PAGE (WATCH line, lead unverified): Northport, Nexsales, Fawry (LISTING NOT CHECKED: fawry.com refused; confirm whether it trades on the Egyptian Exchange before any use), Core Loop, Corduro, Elender Informatikai, Liazon, Mirai Chokin.
+
+LEFT OUT (DUPS)
+On the master under a new name: Interplex = Ennovi (IN MASTER). The Interplex Datacom unit (revenue about USD 392M) is being sold to listed BizLink (signed 10 Jun 2026; closing not confirmed).
+Already delivered parent: Torghatten Midt (Torghatten, b03) - by name only.
+Not a separate company: Nexelem (VirtusLab product; VirtusLab itself answers NEW and was not researched), NinjaSEM, NinjaSites (500apps), Nikon India (by name), Notiv (Pinch Labs, a Dubber company).
+Listed: Far East Energy Corporation (OTC Bulletin Board per IFC, 2007; status today unknown).
+Merged away or closed: Noonswoon (Datetix), Cord Project, Ektron (Episerver).
+Repeat inside this input: Hyou Fine Jewelry = Hyou.
+Financing vehicles, not identified: Hg Genesis 8 Sumoco, Hg Genesis 9 SumoCo, Hg Saturn Luchaco.
+Could not be identified: TYLSemi, Miraewon, Eido, Playdeo, Ubimo, Nezuware, Asinus Atlanticus.
+No lead came only from a held source.
+
+REFUSED HOSTS (not requested again): blackstone.com 403, plumguide.com 403, fawry.com 403, nikon.co.in 403, wtwco.com 429, convergedigest.com 403, business-standard.com 403.
+Not requested at all (standing list): unquote.com, sec.gov, viola-group.com, pitango.com, portugalventures.pt, businesswire.com, mergr.com.
+Server errors, not refusals (503, tried twice at most): playforce.co.uk, capman.com, coreloop.gg, largestcompanies.com, hg.capital.
+Did not resolve (ENOTFOUND; wrong guess or no such site): www.teamselecthh.com (tshc.com is the site), hygienicresearch.com (hriindia.com is the site), groupe-laboucherie.fr, renoagroup.com, miraewon.com, tylsemi.com, playdeo.com, nezuware.com, liazon.com.
+404: several guessed About / news addresses (peikko.com news, cinven.com, torghatten.no, northport.co.nz, openreplay.com/about, IFC Fawry page, pemamek.com news item, four Wikipedia titles).
+
+GAPS: signals_checked is "yes" for 4 of 8 MAIN records (IFGL, Lightbits, Tecfil, Pemamek); no news page opened for Peikko, HRI, La Boucherie, La Panetière. Pemamek's news list shows no dates. Revenue missing for every Route C record. Lightbeam Health Solutions' page was opened by mistake (the lead is LightBeam.ai); nothing from it was used.
+Scratch: scratch_h759/write.py (the script that wrote the three files). A stray removal command of mine was refused by the session's safety check; nothing was deleted.

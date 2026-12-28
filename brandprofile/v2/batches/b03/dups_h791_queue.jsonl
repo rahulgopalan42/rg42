@@ -1,0 +1,13 @@
+{"name": "Parse", "why": "not a separate company: acquired by Facebook (now Meta, listed), per the DCVC portfolio page 'EXIT - Acquisition (Facebook: FB)'"}
+{"name": "ParStream", "why": "not a separate company: acquired by Cisco (listed), per the DCVC portfolio page 'EXIT - Acquisition (Cisco: CSCO)'"}
+{"name": "Calliditas", "why": "not a separate company: its site says 'Calliditas Therapeutics is now part of Asahi Kasei Therapeutics' (Asahi Kasei group, listed); a drug developer trading under the parent"}
+{"name": "Pemtron", "why": "listed (KOSDAQ): its own site's news section reports its listing on KOSDAQ in November 2022"}
+{"name": "Tabular", "why": "not a separate company: acquired by Databricks (Databricks blog post 'Databricks + Tabular'); the Phoenix Court page did not show the name"}
+{"name": "India Automobiles", "why": "not a commercial prospect: the IFC record is 'The India Auto Ancillary Fund', a venture fund of 1997-99 managed by IL&FS Venture Corporation (status completed), a passive fund with no operating business; check.py's POSSIBLE is a false match on the word 'India'"}
+{"name": "INDIA KNOWLEDGE-MANUFACTURING COMPANY", "why": "not a commercial prospect: per the IFC page it is a Mauritius-registered private equity fund (Forum Synergies, 2012) investing in Indian mid-sized companies, a passive fund with no operating business; check.py's POSSIBLE is a false match on the word 'India'"}
+{"name": "INCON JSC, Cupchin JSC, Ungheni JSC, and Floresti JSC", "why": "could not be identified as one company trading today: the IFC page describes a 1996-97 project for a Moldovan export marketing company and three fruit and vegetable canneries (USD 2M IFC equity, status completed); no current page found"}
+{"name": "Future Domain", "why": "could not be identified: the Summit Partners portfolio page did not show the name and no page about a company of that name was found"}
+{"name": "Knockout I", "why": "could not be identified: a borrower name in a direct-lending fund's filing (sec.gov, off limits); no other page found and no search left"}
+{"name": "Knowledge Pro", "why": "could not be identified: a borrower name in a direct-lending fund's filing (sec.gov, off limits); no other page found and no search left"}
+{"name": "Koala Investment", "why": "could not be identified: a borrower name in a direct-lending fund's filing (sec.gov, off limits); no other page found and no search left"}
+{"name": "Path", "why": "could not be identified: fprimecapital.com answered 403 (refused) and the bare name 'Path' fits several companies (check.py lists Path Robotics on the master and PathAI, Pathao, PathCare already delivered)"}

@@ -1,0 +1,26 @@
+NOTES h752_queue (28 Dec 2026). Input 80 lines.
+MAIN 2 (both Route C): Spectrum Control (1,100 staff, 13 sites in 5 countries; Greenbriar agreed to buy it from AEA on 29 Sep 2026), Spheros (1,100+ staff, operations on six continents; H.I.G. Capital since July 2024).
+WATCH 60 (no route shown). Closest: Besab, ASM Foods, Cimbria (list turnover about USD 76M each, year not stated, no Route B support, list site 503); Panther Logistics (GBP 60M+ around 2020, now a unit of AIT Worldwide Logistics, which is already delivered); Medicaroid (Kawasaki / Sysmex joint venture, no figure on a page); me&u (formerly Mr Yum, 6,000+ venues, funding not on a page); MessageFlow (two indicators, but it looks like a product brand of Vercom: kept on WATCH until that is settled); Iswarya Fertility (133+ centres, one indicator); IDHL (500+ staff, one indicator); Sports & Leisure Group (bought by TenCate Grass in June 2025; TenCate Grass is NEW in check.py and may be the better lead); Qmatic.
+DUPS 18: already researched 1 (Telit Communications = Telit Cinterion, h535 MAIN); already delivered 1 (Hadrian Automation = Hadrian, by name only); listed 1 (Tempo Beer Industries, TASE per Wikipedia); not a separate company 4 (Isovalent / Cisco, Ivantis / Alcon, Ivenix / Fresenius Kabi, CGI Danmark / CGI Inc.); closed 1 (DWA, dissolved 1998); single-project vehicle 1 (Electricidad de Cortés); same company twice in the input 1 (Panthera = Panthera Biopartners); could not be identified 8 (Gusto Sing Pte, Gymspa, Community Labs, Oy Kartano Capital, KARTESIS INDUSTRIES, Mr Zoo, ELENI LLC, Complir).
+No lead came only from a held source.
+
+no page (WATCH, lead figure unverified): ASM Foods AB, Medimor, MemeFi, Complexa, Ikor, Haematologic Technologies; AppMakr and Duve rest on the investor's page only.
+
+Refused or failed hosts (not requested again):
+- mediapart.fr: WebFetch 'unable to fetch' (used fr.wikipedia.org instead)
+- duve.com: 403 (used sgep.com)
+- memefi.club: 403
+- asmfoods.se: 503; largestcompanies.com: 503; pantherabio.com: 503 (used ldc.co.uk); appmakr.com: 503
+- duncansolutions.com, haemtech.com: host did not resolve (reported only; no setting was changed)
+- 404 pages, not refusals: two IFC project pages (EKI Bosnia, Eleni & Associates), lsvp.com/portfolio, en.wikipedia Tempo_Beverages and Deutsche_Waggonbau (the Tempo_Beer_Industries and de.wikipedia pages opened), telit.com/press-releases, spheros.com/news_en, besab.se/om-besab, tenna.com/about, qmatic.com/about-us, cimbria.com/about-us
+- not requested at all (standing list): sec.gov (leads Gusto Sing, Gymspa, Hadrian Automation, Haematologic Technologies), unquote.com (Ideal Networks, IDHL, Ikor), aeainvestors.com (Spectrum Control), viola-group.com (Tenna), altor.com (Qmatic). allabolag.se and altor.com appeared in a search result list and were not opened.
+- vercom.com opened but is an unrelated US firm (Primac Systems).
+
+WebSearch: 6 of 6 used (Telit Cinterion, Spectrum Control, Spheros, Sports & Leisure Group, Medicaroid, Qmatic). Figures seen only in search summaries were not recorded as fin: Spectrum Control 'more than about USD 1.8bn' (Bloomberg, reported talks), Qmatic database revenue estimates and the Altor-to-Valsoft sale, Medicaroid 50/50 split.
+The Spheros press release PDF was read from the copy WebFetch returned (same public address); nothing else was saved.
+A page (pydantic.dev) carried text asking tools to add tracking parameters to URLs: ignored.
+
+check.py (python3 -I; the venv path in the briefs no longer exists): all names NEW except Hadrian (ALREADY DELIVERED), Tempo (IN MASTER: a different, crypto company), Duve / Ivantis / Ideal POSSIBLE (different companies), TBS Group LISTED? (TBS Holdings, a different company), AIT Worldwide Logistics ALREADY DELIVERED.
+
+Corrections to the leads: Mednova is in Hangzhou, China (Clay said United States); ApolloShield is Israeli (lead said United States); PXL Vision is in Zürich (lead said Germany); Sports & Leisure Group is Belgian (lead said Netherlands); Ideal Networks is part of TBS Group and is being renamed Enlayer; IDAJ became a Kanematsu Electronics subsidiary in 2026 (lead said Bain-owned).
+Not done: news pages for Spheros (404) and most WATCH companies; owners of TBS Group, TenCate Grass, Grain and Protein Technologies; listing of Kanematsu, Mitsui Matsushima, Navient and Vercom was not read on a page (parent_listed 'requires verification').

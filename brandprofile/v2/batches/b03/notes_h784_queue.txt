@@ -1,0 +1,46 @@
+NOTES h784_queue (queue mode), 28 December 2026. Input: in_h784.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (7): Wood Smith Henning & Berman (A revenue, press estimate USD 244M via Best Law Firms / FT; Charlesbank MSO deal Oct 2026);
+  FloWorks (A transaction, EV about USD 1.6bn, Ferguson buying from Wynnchurch, announced 13 Jul 2026; closing not confirmed);
+  Re-Leased (A funding, USD 120M led by FTV Capital, 1 Dec 2026, company page; primary/secondary split not stated);
+  JAMS (C: 500+ neutrals, 29 locations, 28,000 matters; owner not on a page);
+  Yellowstone Landscape (C: second-largest US commercial landscaper, 9,000 customers, Harvest + Neuberger; revenue only in search results);
+  Miraclon (C: 70+ countries, ~375 staff, bought for up to USD 390M in 2018-19; Montagu);
+  Foconis (C, borderline: 400+ staff, 650+ bank customers; owner not on a page).
+  JAMS, Yellowstone, Miraclon and Foconis are weak or borderline Route C cases: for the main session to accept or move to WATCH.
+WATCH (64): all others below. Most are seed or early-stage portfolio names with no figure on any page.
+
+LEFT OUT (DUPS, 9)
+already delivered: Hero Future Energies (b03); SLR = SLR Consulting (b02).
+listed: Helio Resource Corp (TSX-V per IFC page of 2010); BPM = Banca Popolare di Milano.
+not a separate company: Kyklo (Epicor), FM:Systems (Johnson Controls OpenBlue), WPS (Onyx Payments).
+rights holder: Realeague (operates Asian basketball competitions).
+could not be identified: Java (borrower name only; source off limits).
+Held-source leads: none in this file.
+
+NO PAGE (in WATCH, lead details unverified)
+Boursier.com (site could not be fetched; not on the Alven page as served), Rakamin (site has no text; investor entry is placeholder),
+Diamond.com (Ice) (name only on the Polaris list), OPERe (site returns only the name), WorldWide Electric (site 403; lead source off limits),
+Janus Health (503 twice), Minssieux (503), Mabo-Lifting (empty page; lead source off limits).
+Thin (one investor page only): Sliide, Minelec, Minoterie Dornier, Diffusion Software, Kyt, SMH Fleet Solutions (own domain now parked), Hernic (2003 IFC page), Su Casita (2001 IFC page), BoxC (title only), TalentRabbit (title only).
+
+REFUSED HOSTS (final, not requested again)
+worldwideelectric.com (403); lasvegassun.com (402 pay wall); boursier.com (WebFetch unable to fetch).
+Server errors, not refusals (503): sliide.com, janushealth.com (retried once), minssieux-fils.fr, hernic.co.za, getboxy.co.
+Not requested at all (standing list): unquote.com, sec.gov, aeainvestors.com (lead sources of Luxiona, Lyngsoe, Lässig, Mabo-Lifting, James Perse, JAMS, Janus Health, Java, WorldWide Electric).
+Empty text returned: lawyer-monthly.com, lawnandlandscape.com articles.
+
+WEB SEARCHES: 6 of 6 used (FloWorks, Yellowstone, Miraclon, WSHB, Smile ID, Tangem).
+Figures seen only in search results are marked kind "estimated", source "search snippet of <url>": FloWorks revenue >USD 1bn,
+Yellowstone revenue USD 268M (2019), Smile ID funding ~USD 31M, Tangem USD 15M (2019). None is used to qualify.
+
+OPEN POINTS
+- FloWorks: if the Ferguson (listed) deal closed it is a unit of a listed group; kept as own-brand business, marked.
+- Tangem: founders/beneficial owners not on the page read; check origin before any approach. Crypto wallet, 6M devices sold.
+- TeamLease RegTech: parent (probably the listed TeamLease Services) not confirmed on a page.
+- Tanatex: parent Transfar Chemicals; whether its shares trade not confirmed.
+- Lässig / Ambienta, Luxiona / Sherpa, Lyngsoe / CataCap, Foconis / Main Capital: investors from the leads, not confirmed on pages opened.
+- diffbot.com carried text addressed to AI models; ignored.
+- check.py: all names NEW except the two delivered ones and 'Java' (POSSIBLE Java House, b01). Tarmac.IO is not the delivered Tarmac; Kyt is not Kyte.
+- Wikipedia was not used. No git, no rm. Scratch: scratch_h784/ (w.py, write1.py, write2.py, args.txt).

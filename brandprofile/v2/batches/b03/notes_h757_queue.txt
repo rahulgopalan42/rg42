@@ -1,0 +1,32 @@
+NOTES h757_queue (queue mode, 28 Dec 2026). Input 80 names; every name has a line. MAIN 2, WATCH 61, DUPS 17. WebSearch used 6 of 6.
+
+RESEARCHED
+MAIN (2, both Route C): Idealcombi A/S (550 employees, 3 factories, Denmark/UK/Ireland; list turnover DKK 507.7M = USD 74.6M, just under Route B, year not stated); Human8, formerly InSites Consulting (900+ staff, three continents, named global clients; press revenue about USD 140M, article of March 2023, year not stated: counted as an estimate only).
+WATCH with a page read (no route shown): Travelier, House Rx, Swanson Industries, Heartland Home Services, mYngle, MyOperator, Context.dev, Education Advanced, L'ATTITUDE Ventures, miibo, Sab Ka Clinic (House Call), NextPay, Symplicity, Panadero, MyTime, NaRDil, PhoreMost (Series B USD 50M), ReCatalyst, Lehtipiste (EUR 99.3M 2025 = USD 109M, Route B band but no stated supporting strength), MiCoPower, Esoko, Heartland Veterinary Partners, HouseEazy (about USD 24.2M over three rounds), NextSmartShip, HCSS, Pansio Yhtymä, Paree Group, Navara, Navigate360, Edulog, Latchel, RedMimicry, TrueAccord, MIKAWAYA21, NextWork, NAXCON, nCircle Tech, Convoke, eFreight Solutions, Lattice MedTech, Pixaera, Refined Laser Systems, Arsenale Bioyards, Armature, Trojan Bio, miive, Continua, Pho, kShuttle, Contra, REBELLE.
+
+NO PAGE (WATCH, lead figure unverified, nothing confirmed): Nexl (site 403), MySmartSite (host did not resolve), Nacho Daddy (site 403), NationsBenefits India (nationsbenefits.com 403; .in not requested), Synseal (domain now redirects to an unrelated gambling site; search summary only: sold out of administration to Aperture Trading), InnoLas Solutions (503 twice), Arlequin AI (503 twice), Palmae Partners Oy (name only on the member list), PIMS (host did not resolve), Navkar Consultancy Services USA (503 twice).
+
+LEFT OUT (DUPS 17)
+- already delivered / in master: Koole (= Chane, delivered b03), Huft (= Heads Up For Tails, master).
+- listed: Eurasian Minerals Inc (TSX-V).
+- not a separate company: Innovery (now NEVERHACK, itself delivered b03), Indra Navia AS (Indra, F1 partner), Synteract (Syneos Health unit; Syneos in master), Nasdaq Clearing AB (Nasdaq; by name, not re-confirmed on a page).
+- merged away: Kredyt Inkaso (into BEST S.A.), Educational Services Institute (1999), Trivnet (Gemalto), Lastline (VMware, June 2020), Instinctif Partners (site redirects to TEAM LEWIS; that page refused, so inferred from the redirect).
+- passive funds: EuroMena III LP, Euroventures Ukraine (Fund II).
+- could not be identified: Kvatro Telecom (Norvestor exit 1998, no details), Around (parked domain), "Heilbron )" (truncated name).
+
+REFUSED HOSTS (not requested again): nexl.cloud (403), nachodaddy.com (403), nationsbenefits.com (403), teamlewis.com (403), indragroup.com (browser-verification page).
+On the do-not-request list and so not opened although they were lead sources: aeainvestors.com (Swanson), unquote.com (InnoLas, Innovery, InSites, Instinctif), sec.gov (Heartland Home Services, Heartland Veterinary Partners, HCSS, Heilbron), viola-group.com (TrueAccord), businesswire.com (Human8 release seen only in search results; not used as a figure).
+Hosts that did not resolve in this session (reported only; nothing changed): mysmartsite.io, housecall.pk, www.human8.ai, www.pimsgroup.co.uk, www.palmae.fi.
+503 (service unavailable, tried at most twice): innolas-solutions.com, rebelle.com, arlequin.ai, largestcompanies.com, nasdaq.com, ncscorp.us, heilbron.com.
+Pages that returned empty text: chane.eu, thebusinessdesk.com article, lafrenchtech.gouv.fr programme page; sagard.com, credoventures.com and inflexion.com portfolio lists did not render.
+Not opened: payidpokies.org (where synseal.com redirects), efty.com (where around.co redirects).
+
+POINTS FOR THE BUILD
+- No lead in this file came from a held source.
+- Search-summary facts NOT read on a page and therefore not used as figures: Koole/Chane "22 terminals, acquired by Dekker Groep April 2026" (aggregator), Synteract price USD 403M, Human8 "USD 115M in 2022" and Mentha majority stake 2018, Synseal administration sale. They are mentioned only in exception_note / outstanding as unconfirmed.
+- HCSS: its site footer lists the Nemetschek Group (listed, per check.py LISTED?) with sister brands; if HCSS is a Nemetschek company it is a subsidiary of a listed group with its own brand. Owner not confirmed.
+- MiCoPower: split off from MiCo in 2021; check.py says MiCo matches a listed company. Current shareholding not stated on the page.
+- Idealcombi: the list page (largestcompanies.com) answered 503, so the turnover is the lead's figure, not re-read; Route C rests on the company's own page.
+- Human8: hq_country Belgium rests on "founded in Ghent"; current head office not read on a page.
+- kind of signals with no date on the page are marked inferred with an empty date.
+- Scratch: scratch_h757/w.py (record writer), args.txt (check.py arguments).

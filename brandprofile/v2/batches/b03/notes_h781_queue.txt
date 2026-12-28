@@ -1,0 +1,47 @@
+NOTES h781_queue (28 Dec 2026). Input 80 lines; every name has one line. MAIN 7, WATCH 53, DUPS 20.
+
+RESEARCHED - MAIN (all Route C, on indicators; none has a page-stated revenue, funding or valuation at a threshold):
+Specialist Risk Group (input "Specialist Risk Group (formerly TUE)"; Warburg Pincus / Temasek; GBP 2bn premium placed, 6 countries);
+Warehouse on Wheels (formerly American Trailer Rental Group; Wind Point; 36,000 trailers, 3 countries);
+Specific-Group (input was its unit Specific-Group Healthcare GmbH; 500+ staff, ten countries; marginal);
+Finalsite (Veritas Capital; 8,000 schools in 115 countries, figures from a 2021 release; own site refused);
+Hans Merensky Holdings (Westfalia Fruit: 8,000 staff, 17 countries; privately held, IDC and IFC among shareholders);
+Stack Sports (USD 1.5bn payments processed a year, 65 governing bodies; owner not on a page);
+SriLankan Catering (1,061 staff, 22 airlines; parent SriLankan Airlines is IN MASTER: kept and marked, for the build to decide).
+RESEARCHED - WATCH with a page (44): no route shown. Largest or most notable: Guardsix (the former Logpoint, renamed March 2026; Summa Equity;
+only a USD 30M Series B stated), Little John Bikes (67 stores, 400 staff), Files.com (USD 46.5M, profitable), OLTA (registered capital only,
+not counted; data incident Dec 2026), KMC Constructions, Waveborn, Silverfin (part of Visma), Washing Systems (Kao), Hunan Norchem.
+WATCH, no page (9): DELV, Noetive, Speedster Now, Ruola's Platform Oy, Blue Capsule, Olum Material, Meritech, Ruíz de la Torre, SilkFred.
+
+LEFT OUT (DUPS 20):
+listed: Olipass (KOSDAQ 244460), Halim and Co (IFC page: listed 1997; Harim), Hamkorbank (Tashkent, HMKB), Desire2Learn (D2L: IR site with
+  stock quote and SEDAR filings; ticker not in the page text).
+on the master: Signal Media (= Signal AI); Deployco ("The OpenAI Deployment Company": carries the OpenAI brand, POSSIBLE).
+not a separate company / acquired / merged: Specialized Recruiting Group - Irvine (franchise office of Express, delivered b01); Specific
+  Diagnostics (bioMérieux); Sigmat (site redirects to Remagin, part of Etex, delivered b03); Puresec (Palo Alto Networks 2019); Finaro
+  (Shift4 2023); NovaMed (SciClone); Halkbank a.d. Beograd (100% Türkiye Halk Bankası, same brand); Meritum Bank (Innova: "Meritum / Alior",
+  exited); Llusar (a brand of Iberian Premium Fruits: that group is not on the master and was NOT researched - a possible lead).
+could not be identified: IQN, IRGSE, Iris Specialty, Iris Specialty Acquisiton (borrower names from sec.gov lender filings, a site not to be
+  requested), LMA (unquote.com record).
+held-source leads: none in this input.
+
+ACCESS - refused hosts (not requested again): finalsite.com (403), citybiz.co (403).
+Not requested at all (standing list): sec.gov, unquote.com, businesswire.com, mergr.com and the others in the launch text. crunchbase.com not fetched.
+Did not resolve: delv.tech (ENOTFOUND; the tool message says the host would have to be allowed in the session's network settings - reported, nothing changed).
+Server errors, not retried beyond what is noted: aref.es page 3 (503), hamkorbank.uz (503 on two different paths, about and home; the
+  listing was then read on the exchange's page uzse.uz), olummaterial.com (503), bluecapsule.fr (503).
+404 or empty: borromin.com/en/portfolio, halkbank.rs/en/about-us and /profil-banke, americantrg.com/news, sprout.ph/news, ssc-hr.com/about,
+  srilankancatering.com/about-us, notabene.id/about, silkfred.com/about, guardsix.com/about, hmh.co.za/about-us, nbs.rs old link,
+  disclosures.ifc.org 27615, eclipse.capital/portfolio (no text), sagard.com/portfolio (script-loaded), summaequity.com (image only).
+Lead sources that are site maps (ldc.co.uk, gencap.com, bgf.co.uk, ftvcapital.com, serentcapital.com): not on the held list given to me;
+  the site maps themselves were not requested, only ordinary pages. For the caller to check against the feed audit.
+
+WebSearch: 6 of 6 used (Finalsite, Halkbank Belgrade, Hamkorbank, Logpoint/Guardsix, Hans Merensky, Olipass). Figures seen only in a search
+summary were NOT written as figures (Finalsite about 500 staff; Westfalia database estimates; Hamkorbank assets; Olipass rehabilitation notice
+is mentioned in the DUPS reason as unread).
+check.py: run with python3 -I (the venv of the briefs no longer exists) on every name, with website, without suffix, and on parents/aliases.
+Signals (news page) read for: Specialist Risk Group, Stack Sports, Little John Bikes, Files.com, OLTA, Depot, Guardsix. Not read (404 or refused):
+Warehouse on Wheels, Finalsite, Hans Merensky, Specific-Group, SriLankan Catering.
+Not verified / to check: Menuiserie Dubois (the joinery found may not be the Naxicap company); Bloomon owner (implied Bloom & Wild);
+Warrantech, Stürtz, Stumpp + Schüle, sunhill, Sun Beverages, Financial Horizons: present owner unknown (investor has exited).
+Scratch: scratch_h781/ (w.py, b1.py, b2.py, args.txt).

@@ -1,0 +1,37 @@
+NOTES h751_queue (queue mode, 28 Dec 2026). Input 80 lines; every name has a line.
+check.py run on every name, with website, and without legal suffix: no IN MASTER; POSSIBLE answers decided by hand (see DUPS / 'outstanding').
+
+RESEARCHED
+MAIN (6): Kartesia (Route A, AUM EUR 8.2bn on its home page, undated); Karavel (C: ~1,000 staff, 170 agencies, EUR 1bn+ business volume 2023 - business volume, not revenue);
+  Spartech (C: 14 plants, 1,000+ customers, figures from the 2021 sale; weak); GuidePoint Security (C: 6,300+ customers, Inc. 5000 eleven years, named enterprise customers);
+  Specialized Elevator (C: 18 states + DC, 53 companies consolidated, 'largest independent network'; weak); MARS Cosmetics (C: 500+ staff, 2.5M customers, 50+ kiosks; weak F1 fit).
+  Spartech, Specialized Elevator and MARS are thin Route C cases: a reviewer may prefer WATCH.
+WATCH (58): no route shown. Names with some scale worth a second look: Euna Solutions (ex GTY Technology; 3,600+ public bodies), Gurobi Optimization, Spectralink,
+  Paladone (80 countries), Karl Eugen Fischer (EUR 90m revenue but 2018), Duett (Accel-KKR; 90,000 customers), Intercity / Ekim Turizm (Turkey fleet leasing; evidence from 2004), Hevo Data, Pagabo Group.
+no page (in WATCH with the lead's figure unverified): Marketplace Company (site 503 twice), Market360Plus (no website), Egyptian Housing Finance (IFC page 404),
+  Oy Högfors-Trading Ab (hogfors.fi 503; member list only), Apiary (apiary.io 403).
+
+LEFT OUT (DUPS 16)
+listed: Teads (Nasdaq TEAD, from a search result only), Xplora Mobile AS (unit of Xplora, Euronext Growth XPLRA).
+not a separate company: Q-Park Operations Denmark (Q-Park already delivered b03), Swissport Finland (Swissport on master), Tomra Production AS, MaxCDN.
+merged away: Iora Health (One Medical), Teledata (Enablence), Telegate (Terayon 1999), ID Systemes (site redirects to Orisha; Orisha is NEW in check.py and NOT researched: a possible lead).
+could not be identified: Commerce One, Dset, Tawkon, Herbeast, DTI Networks, Medioport.
+Held-source leads: none in this file (BGF and LDC site maps, Accel-KKR and Serent site maps are not on the held list; portugalventures.pt, viola-group.com, unquote.com, sec.gov were lead sources only and were not requested).
+
+REFUSED HOSTS (not requested again, by any tool)
+teads.com (406), apiary.io (403), lechotouristique.com (403), mediapost.com (403), elevatorworld.com (403).
+HTTP 503 (treated as final after at most one retry): marketplace-company.com (2 tries), capman.com, kefischer.de, hogfors.fi, largestcompanies.com.
+Did not resolve: tawkon.com (not in this session's allowed network or gone; reported, nothing changed).
+404 (page gone, site not refused): spartech.com/about-us, eunasolutions.com/about, hevodata.com/about, spectralink.com/about-us, kartesia.com/about-us, IFC project 11756, mfmbankers.com/about.
+plasteurope.com: article behind a subscriber wall; nothing used from it.
+Never requested: unquote.com, businesswire.com, sec.gov, viola-group.com, portugalventures.pt, crunchbase.com, Wikipedia.
+
+WEB SEARCHES: 5 of 6 (Karavel, GuidePoint, Spartech, Teads, Specialized Elevator).
+Figures seen ONLY in search summaries and therefore NOT recorded as fin or signals (named in each record's 'outstanding'):
+  Karavel EUR 1.1bn / 1.2bn for 2024; GuidePoint database estimates USD 195-267M and 875-1,000+ staff; Spartech USD 440m and ~1,000 staff (2021);
+  Specialized Elevator 500+ union staff, 25,000 units, Wyatt (May 2026) and Vintage (Jan 2026) deals; Teads listing details.
+
+GAPS
+About one fetch per company; most small venture names have only a portfolio page or home page. News pages read where the record says signals_checked yes.
+Owners not confirmed on a page: Kartesia (Sagard), Spectralink (Sun Capital), GuidePoint, Gurobi, Euna, ICS Learn, ID-ware.
+Country conflict: Media NV (Clay: India; site: Calgary). Movus and HexaHealth are marked acquired / exited by their investors without a named buyer.

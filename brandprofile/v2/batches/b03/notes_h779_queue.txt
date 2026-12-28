@@ -1,0 +1,38 @@
+NOTES h779_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 8, WATCH 62, DUPS 10. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (8)
+Route A: Intelerad (GE HealthCare paid USD 2.3bn, closed 18 Mar 2026; now a unit of a listed parent, own brand and site: the build should decide whether it stays), Mazarine (press: nearly EUR 300M revenue; founder back to 86% in Oct 2026).
+Route B: Bitrise (stated total "$95M+", last round 2021), Deepcell (stated total "nearly $100 million" in March 2022; later rounds seen only in search summaries), Truckstop / Internet Truckstop Group (press estimate USD 110-120M revenue, 2019: old).
+Route C: Visa S.p.A. (ONIS VISA generators; NOT Visa Inc. the F1 partner, although check.py flags the bare name), Sertec, Virutex (the Chilean H.I.G. company; both indicators from the investor's pages: weak).
+
+RESEARCHED - WATCH with a page read (48)
+Lazzerini, Sky Technologies, Fexa, SRTD biotech, Bipi, obniz, Keploy, Programa, MB Electronique, Guangxi Yangxiang, ROIG, SleekFlow, Smart Fashion Council, DeepJudge, NFlection, Setfords, Stackgini, Birchbox, Ocean Drive Studio, Propeller Aero, Rolate, SmartFinancial, SO Development, Deepr, Fidelis Security, Nimbus Health, Severn Drives & Energy, steco, Oceanic Constellations, Vision Innovation Partners, Mediactive Events, Learning Curve Group, Distribuidora Rotger, Soft Suave, SoftClouds, deepset, Field Nation, Niroda, SFC KOENIG, BKN301, Oceanusbio, Khare Classes, Prospection, Vivify, Gul Ahmed Energy, SOFTIQ, Léopold, Guiabolso.
+Closest to a route, worth a verification look: Learning Curve Group (GBP 59M turnover seen only in a search summary: Route B if a page states it), Guangxi Yangxiang (large hog producer; current revenue and listing status not read), Vision Innovation Partners, Vivify, Setfords, Field Nation (no revenue on a page).
+Kept on WATCH by judgement: SO Development (site claims 600+ team and 25+ countries, both unexplained self-claims).
+
+no page (14, on WATCH with the lead's figure marked unverified)
+ProGenis Pharmaceuticals (one Dealroom ranking line only), Virtium (site and investor detail page gave empty text), Rodamientos Bulnes (site gave empty text), Sky Estimating Services (domain for sale), SKYRA (host did not resolve), Smart Group (redirect target did not resolve), Fiber Options (not on Summit's page), SmartGig (placeholder page), KGeN (403), Proptech Builders (not on Monk's Hill page), Social360 (site-builder error page), MEDIANE (not on Naxicap's page), Ledvance Eichstätt (lead is a headline on a host not requested; probably a single plant of Ledvance, already delivered), Grupo Roxa (503 twice).
+
+LEFT OUT - DUPS (10)
+Merged away: NextWave Pharmaceuticals (Pfizer), Kespry (Firmatek), Stern (Hedin Mobility Group, already delivered b02).
+Listed: Me Group (ME Group International plc), Guiyang Huochebang (app of Full Truck Alliance, NYSE: YMM).
+Not a separate company: Guangxi Baise Fenglin Fiberboard (plant company of the Fenglin group; group matches a listed name in check.py; listing not confirmed on a page).
+Probable master repeat: LDC's Addo Food (The Compleat Food Group is IN MASTER; the merger itself was not stated on a page I could open).
+Could not be identified: Interest Rate Swap (not a company), Intelligent Brands, Interstellar Group (only source a lender filing on sec.gov, not requested).
+
+REFUSED HOSTS (final; not requested again)
+kgen.io (403), mbelectronique.fr (browser check), yangxiang.com (405), fiercebiotech.com (403), cfnews.net (403), feweek.co.uk (403), open.endole.co.uk (403), whitecase.com (403).
+Not requested at all, as instructed: unquote.com, sec.gov and the rest of the launch list; crunchbase.com.
+Did not resolve in this session (reported, nothing changed): skyra.uk, www.obniz.com, smart-group.co.il, www.severndrives.com, www.trinitycapital.com.
+Server errors, not refusals: gruporoxa.es and guiabolso.com.br (503 twice each); several 404s on guessed paths.
+Redirects not followed: skyestimating.com -> hugedomains.com; social360.ai -> bubble.io error page.
+
+SEARCH-SNIPPET FIGURES (marked kind "estimated", source "search snippet of ...", not counted)
+Mazarine EUR 186M 2023 (CFNews); Sertec Corporation GBP 202.81M and 1,490 staff FY Mar 2024 (Endole); Learning Curve GBP 59M / 32M; Deepcell 2025 and 2026 rounds.
+
+POINTS FOR THE BUILD
+- No held-source leads in this file.
+- Field Nation: SGE's page as read names "Inside Real Estate" as acquirer, which looks like a reading error; owner left as "requires verification".
+- Deepcell usd_m 95 is my rounding of the stated "nearly $100 million".
+- Corrections to the leads: Bipi is Spanish (not Italian); Virutex is the Chilean consumer-goods company (not the Spanish tool maker); Sky Technologies and Soft Suave are Indian; SFC KOENIG makes sealing plugs (not software) and sits under IDEX (check.py: IDEX already delivered b03); BKN301's group address is London.
+- check.py run on every name with and without website, without legal suffix and under trading names: all NEW except the DUPS above; POSSIBLE hits for Sertec (Sertecpet), Deepr, Interstellar were different companies.

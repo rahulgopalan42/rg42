@@ -168,6 +168,62 @@ MAIN rows carried over from the 21 Dec staged script (pages not re-opened), VRT 
 own brand: marked), Dr Consulta (Route B on the CEO's 2026 revenue figure: check it is not a forecast), h744 (7 searches of 6).
 Heart Aerospace (USD 145M "financing", not stated as equity: may include grants), Interflora France (2011 revenue), Wavin (Orbia
 unit; MAIN on parent backing only: weak), Delonex Energy (WATCH; USD 600M equity commitment of 2013, status unconfirmed), h739.
+DNCA Finance (AUM; Natixis unit, parent on the master: marked), Greystone (linked to its input by name only), h748. HyTest (WATCH or
+MAIN: a Russian subsidiary, fact-check), Hüppe (protective-shield proceedings: distress), CoolSys (2019), DTC (Codan unit), h749.
+Altrad Sparrows (parent Altrad delivered b02), MariaDB (Wikipedia only), h750. Unzer (owner unverified; 2022 AML fine noted), Gold
+Plus Glass (FY2023), h741. PNO Group and the Route C rows of h745 weak; manebi (listed per its own TSE badge: confirm), h745.
+Smarter Technologies (revenue "expected": guidance, must not count; Access Healthcare, part of it, delivered b02: pair review),
+DanPilot and Damstahl (rest on the lead's ranking rows: count for nothing), h747. Gigamon and Instabee (only old deal values;
+Instabee's 2025 revenue a snippet), Ivideon (WATCH; origin unconfirmed: compliance check like Mellow.io), owners unconfirmed for
+Sharps, Zeeman, Goltens, Deutsche Fachpflege, h743. Kartesia (AUM, undated), Specialized Elevator and MARS Cosmetics (thin),
+Teads (listed from a search result only), new lead Orisha (ex ID Systemes), h751. Genuine Cable Group (Rexel purchase price; closing
+unconfirmed), Healthcare 21 (AddLife unit), Node4 (WATCH; snippet figure, would meet Route A if the accounts confirm), h740.
+MessageFlow (WATCH; maybe only a Vercom brand), Hadrian Automation (DUPS = delivered Hadrian, by name only: confirm), h752.
+Imagina / Grup Mediapro (EUR 285M loss in 2025 and a restructuring: distress; Chinese-controlled; partly a sports rights agency,
+so possibly a rights holder or a competitor of the user's: review), Imperial Auto Industries (FY2022), Impresoft (press estimate), h753.
+INITIO Parfums Privés (retail sales estimated), Neuron (2022 total), Arcure (WATCH; probably listed), Equity Bank Congo (WATCH;
+parent unconfirmed: if Equity Group, a listed parent's same-brand unit, out), new leads Artessence, Hospeco, Personify Health, h756.
+Idealcombi (turnover only the lead's figure: counts for nothing until a page states it), Human8 (undated 2023 press figure), h757.
+HB Wealth (input "HBWM": identification inferred; wealth manager, so check the figure is not AUM), Industria Chimica Emiliana
+(2017-19 press figures), Kotipizza (parent European Pizza Group is on the master: marked, pair review), h754.
+IFGL (MAIN on USD 31bn assets under administration: not revenue, counts for nothing), Lightbits (USD 102M is the researcher's sum
+of three rounds: check value_orig lists each round), Fawry (listing not checked, site refused; it is EGX-listed per my knowledge:
+fact-check before any build), h759.
+DeepOcean (MAIN in both h733 and h755: one company, merge), FlexiLoans (USD 120M equity per Accion; other reports USD 77-89M:
+use a page-stated figure), Sciensus (revenue read on a campaign site that reproduces the accounts: confirm on the filed accounts),
+Aller Media (Aller A/S listing unconfirmed), h755.
+Labomar (was on Euronext Growth Milan: confirm it has since been taken private, else listed and out), Hijos de Luis Rodríguez
+(2017 revenue; shares the masymas brand with delivered masymas (Fornés): separate companies per the researcher, pair review),
+OceanBase (Ant Group affiliate), h761.
+Envalior (EUR 3bn sales with no year; Advent and listed LANXESS own it: own brand, stays, mark LANXESS), Polttimo (no year), PayNet
+(both indicators from one article), h766. Corxel (one round only), Perfume's Club (just over the line on 2025 revenue), Fibabanka
+(WATCH; listing conflict: fact-check), HH-Stella (identity assumed), h760.
+FintechOS (USD 134M is the researcher's sum of three rounds: check value_orig), HHAeXchange (name link to its input not on a page),
+ThreeSixty Group (one 2017 article), to verify Royal Sanders, Mosa, HomeX, h763. Lee Equity Partners (AUM: not revenue), Flexituff
+(WATCH; listing unconfirmed), h765. FUIB (Ukrainian bank of SCM; snippet figures; listing to confirm), Pacific Hydro (SPIC unit,
+state-owned Chinese parent: compliance look), h764. Lakestar (AUM: not revenue), Lantern (Dec 2023 valuation, press), Employee
+Navigator (USD 100M tender-offer round kept out of equity: right under rule 3), h762. Sievi and Petainer (Russia notes: fact-check),
+Integrity360 (press run rate), The Switch (BEMAC unit), Facey Group (2014 figures only), h758.
+Levantina (restructuring: distress), Hultec (own pages only), h767. Kamera Express (Sep 2023 press figure), Curana Health (funding
+from a snippet only: counts for nothing), h769; stonepoint.com is on the do-not-request list from h783 (an earlier refusal; h769
+fetched one page, it answered, and it was left uncited). Esaote (Midea, listed, took control Oct 2026: own brand, stays, marked),
+Fraport Greece (majority-owned joint venture under listed Fraport AG's brand: not wholly owned, so the same-brand rule as written
+does not remove it; part of the open list-wide subsidiary question for the user), Pride Hotels (WATCH; IPO approved, re-check), h768.
+IEQ Capital (AUM: not revenue), Interwell Health (2022 valuation), LP Promotion (old figure), h771; PATRICKS (Australian grooming
+brand) is out as an F1 partner on its own site's BWT Alpine statement: add it to check.py's roster before the next build.
+Marlow Foods / Quorn (Monde Nissin unit with its own brand; its revenue was seen only in a search summary: counts for nothing; MAIN
+on parent backing only), pairs for the duplicate review: Infostretch / Apexon, Schenck MPT / Qlar, Lacon / Incap, SEAT CODE / SEAT
+(SEAT CODE is a unit of the Volkswagen group, listed: check the same-brand rule), h776.
+Groupe Routin (2023 press figure), Exostar (owner unconfirmed), Route C rows on own claims, h775. QoQa (currency not stated, read as
+CHF), Keesing Media Group (press projection: a forecast, counts for nothing), Mimeo (funding of 2000), UBC and Partly (WATCH: verify),
+LogicMark (OTC-quoted: the open K-OTC / OTC question), h770.
+GFCL EV Products (MAIN on parent backing; unit of listed Gujarat Fluorochemicals under the GFCL name: if wholly owned, same-brand
+rule, out), iM Global Partner (AUM: not revenue), IM Square and Knowledge Services identifications are the researcher's reading,
+Next Biomedical and Groupe Berkem (listing unconfirmed), h772. Implus (press estimate), MX Technologies (2021 total), La Centrale
+(EUR 1.1bn is its own sale price to OLX / Prosus: confirm the sale closed; then a listed group's unit with its own brand, marked),
+Mademoiselle Desserts (left out as trading under Emmi's brand on a site redirect only: confirm), h774.
+USALCO (MAIN on an analyst's transaction estimate: counts for nothing), Dandy (funding from one article plus a tracker), Rio Energy
+(Equinor unit, own brand: marked), Glass Egg (studio of delivered Virtuos: pair review), NGeneBio and JAKA (listing unconfirmed), h773.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

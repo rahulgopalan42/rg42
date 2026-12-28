@@ -1,0 +1,31 @@
+NOTES h762_queue (queue mode), 28 December 2026. 80 input names, every one has a line.
+
+RESEARCHED
+MAIN (6): Lacroix Emballages (Route A revenue: EUR 230M on UI Investissement's page, year not stated; 1,700 staff, 32 sites), Lakestar (Route A AUM: "over $6 billion", includes personal investments), Employer Direct Healthcare = Lantern (Route A valuation: USD 1bn press-reported, Dec 2023), ISS Kanal Services = ITS Kanal Services (Route B: revenue c. EUR 125M 2024, 700 staff, KLAR Partners), oneZero Financial Systems (Route C: USD 250B ADV, 250+ customers, 16 countries, PE-backed), Employee Navigator (Route C: 200,000+ employers; see funding note).
+WATCH (58): 47 with a page read, 11 'no page' (below).
+DUPS (16).
+
+FUNDING NOTE, Employee Navigator: rounds added, not a stated total. USD 34M growth equity (Jan 2021, company press page). The USD 100M round of Aug 2025 (JMI, Spectrum) funded a USD 120M tender offer to existing shareholders (pulse2.com), so I recorded it as transaction_value and did NOT count it as equity funding (rule 3: secondary share sales do not count). If the caller decides it counts, the total is USD 134M and the route would be A funding. The company's own release is on businesswire.com (not requested).
+Lantern: the USD 92M of Dec 2023 is called a secondary sale in a search summary; not counted. Valuation is three years old and press-reported (kind estimated).
+IDfy: no page states a funding total; database totals (USD 52M to 119M) seen in search results only; WATCH. A page-stated total above USD 100M would qualify it.
+Home Care Assistance (TheKey): 110 locations on its own pages; the rename itself was seen only in search results; WATCH; candidate for a second look.
+
+LEFT OUT (DUPS)
+Merged away / listed: Empathica (Mindshare), Lumena (Shire 2014), VDOO (JFrog 2021), Vascular Biogenics (Nasdaq VBLT, merged into Notable Labs), Employee Benefit Plans (IPO 1989), OneMarketData (merged with KX, Sept 2025; merger read in search results, KX product menu read on page).
+Not a separate company: Omrix Biosurgery Israel (Johnson & Johnson; from the lead, no page opened), Optimal Design (Deloitte, F1 partner; from its own name, no page opened), FINCA Bank CJSC and FINCA Microfinance Bank Limited (units of the FINCA network; the holding is on WATCH), OCG (= OpenCommerce Group, same file).
+Rights holder: Autodromo Internacional do Algarve (circuit; its site lists the F1 Portuguese Grand Prix and MotoGP).
+Not a company: Icx (the LP portal link on Jungle Ventures' page).
+Could not be identified: HLSG, Hockey, Hollywood (borrower short names from sec.gov filings).
+No lead in this file had a held source as its only source.
+
+NO PAGE (WATCH, lead figure unverified): OMNIGON Communications (omnigon.com did not resolve), ONLINE SOLUTIONS AFRICA (did not resolve), OnTap (theontapgroup.com did not resolve), Oops (oops.io showed an unrelated test heading), Moneta Studio (not on page 1 of 11 of Incubate Fund's list), Laboratoires Delbert (Sagard list did not load; delbert.fr 503 twice), Ispin (lead on unquote.com; capiton page 404), ISS Hygiene et Prevention (lead on unquote.com; Weinberg page 404), Pimer (AREF pages 2-3 answered 503), Empirix (Thoma Bravo page has no names in text; Infovista page 404), ThermaSys (503).
+
+REFUSED HOSTS (not requested again): m2j.co.jp (403), mobihealthnews.com (403), business-standard.com (403), dmagazine.com (403), fiercehealthcare.com (403). Not requested at all, as instructed: unquote.com, businesswire.com, sec.gov, altor.com, pitango.com, portugalventures.pt, crunchbase.com, linkedin.com.
+503 (server error, left after at most two tries): thermasys.com (1), delbert.fr (2), aref.es (2, after its first page had opened), finca.kg (2), finca.pk (1).
+Did not resolve (outside the session's network or gone; reported, nothing changed): omnigon.com, theontapgroup.com, onlinesolutionsafrica.com, optimaldesignco.com, jnjcareers.co.il.
+404: onetick.com/about-us, onezero.com/about/, idfy.com/about-us/, fincaimpact.com/about-us/, opsguru.com/about/, employeenavigator.com/news, serentcapital.com portfolio page, IFC FINCA project address (truncated in the lead), weinbergcapital.com/en/portfolio/, infovista.com/empirix, capiton.de/beteiligungen/ispin.
+
+WebSearch: 6 of 6 used (Employee Navigator round; Employer Direct / Lantern; IDfy funding; Home Care Assistance / TheKey; Empirix + Vascular Biogenics; KX / OneMarketData). Figures seen only in a search summary are marked 'search snippet of <url>' and kind estimated.
+check.py: every input name with and without its website, plus short and English forms and new names (Lantern, TheKey, ITS Kanal Services, Groupe Lacroix, KX, Money Square HD, Precise TV ...): all NEW except Deloitte (F1 PARTNER), Johnson & Johnson (LISTED?), ISS (ALREADY DELIVERED: Institutional Shareholder Services, a different company), Courier / Hollywood (POSSIBLE: The Courier Guy, Hollywoodbets: different companies). Output in scratch_h762/check1.txt.
+
+NOT DONE: news pages for oneZero, ITS Kanal Services and Lantern (signals_checked "no"); sponsorship searches (none found on pages read); Lakestar HQ; year of Lacroix's EUR 230M; the lead sectors of several names were wrong and were corrected (Courtyard is collectibles, PPS Equipment is logistics, Precision Micro is etching, Precisify is ad tech).

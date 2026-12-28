@@ -1,0 +1,56 @@
+NOTES h755_queue (28 Dec 2026). 80 input lines: MAIN 6, WATCH 56, DUPS 18. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (6):
+- Ramudden Global (Route A revenue: 'over EUR 1bn' turnover, Highways Magazine Jan 2026; new majority owner I Squared Capital since May 2026).
+- DeepOcean (lead: Deepocean Management AS; Route A revenue USD 852m 2024, EBITDA USD 138m, company release; owner Triton).
+- Sciensus (lead: Healthcare at Home; Route A revenue GBP 1,599.2m y/e Mar 2025 as reproduced by nhsforsale.info; owner Vitruvian via Halcyon Topco).
+- FlexiLoans (lead: Epimoney Private Limited; Route A funding on Accion's stated total of USD 120M equity, June 2025; sources disagree, see below).
+- PEI Group (lead: PEI Media Group; Route C: 500+ staff, seven offices on three continents; owner Bridgepoint Europe VII).
+- Aller Media (Route C: 67% share of Danish weeklies, 2.3m digital users; company revenue DKK 507.8m is just under the Route B floor).
+RESEARCHED - WATCH (44 with a page): see file. Mostly small venture, family or Clay leads with no figure of scale on a page.
+
+NO PAGE (kept in WATCH, lead unverified; 12): Suhyang Networks, Infinity Works, MoboTap, Nano Skunkworkx, Heads Up Technologies,
+Model Metrics, moovel Group, Cinus AS, Penn Pharma, Paakkilan Konepaja Oy, Edgenet, Timeful. (MetisX: only the investor's list opened.)
+
+LEFT OUT (DUPS 18): not a separate company 3 (ENSO Hydro Energji, Money20/20, Rationel Vinduer); merged away / closed 7 (Methinks,
+Mobiquity - EMEA & APAC, Ecm Industries, Summit Research Labs, Kindred AI, Narrato, Kinnate); not a commercial prospect 1 (Equator
+Capital Partners: a 2003 fund vehicle); could not be identified 7 (Holachef, Arcade AI, eConnections, Informatik Consulting, Health,
+Conduit Commerce, Ecp). No lead had a held source as its only source. No rights holders. No listed company kept.
+check.py (python3 -I, the venv is gone): every input name NEW, with website, without legal suffix and under the researched names
+(Sciensus, DeepOcean, PEI Group, FlexiLoans [older 48-tab sheet, allowed], Oridian, Onited, JustRelate, Diagamter ...). No F1 tie flagged.
+Parents flagged: DOVISTA and team.blue ALREADY DELIVERED; Typeface and Animoca Brands IN MASTER; I Squared Capital ALREADY DELIVERED (b01).
+
+REFUSED HOSTS (not requested again): bridgepointgroup.com (challenge page), metisx.com (403), paakkila.fi (HTTP 445), wikiwand.com (403).
+Not requested at all (standing list): unquote.com, sec.gov, aeainvestors.com, pitango.com, viola-group.com, businesswire.com, mergr.com,
+companydata.dk and the others in the launch text; crunchbase.com; no search-engine result pages.
+Other failures (not refusals): 503 twice: thriver.com, headsuptech.com, edgenet.com, nanoskunkworkx.com, cinus.no; 503 once: mobotap.com,
+allerholding.dk, largestcompanies.com (company page); 404: tookitaki.com/about-us, deepoceangroup.com/about-us (the /about/about-us page
+opened), axcel.com/companies/rationel-vinduer, ecipartners.com/companies/peoplesafe, raidboxes.io/en/about-us, levelequity.com/portfolio,
+knuerr.com/impressum, flexiloans.com/newsroom; did not resolve: modelmetrics.com, infinityworks.com, timeful.com, send-for-help.com
+(reported only; no network setting is asked for); Aller A/S annual report PDF too large for the page reader; moovel.com and
+holisticai.com/about gave empty or title-only pages; two ldc.co.uk case-study addresses returned LDC's home page.
+
+FIGURES SEEN ONLY IN SEARCH SNIPPETS (marked estimated with 'search snippet of ...', or left out of fin and named in outstanding):
+Aller A/S group revenue DKK 3,750m / EBITDA DKK 165m 2024/25 (annual report PDF); PEI Group EBITDA about USD 35-40m (unquote);
+Ramudden EUR 1.475bn acquisition financing (Latham; not recorded as fin); FlexiLoans INR 746 crore and USD 76.6M equity totals (not
+recorded as fin); Sciensus rename from Healthcare at Home in 2022 and its FY2023 revenue (not recorded).
+
+EXCHANGE RATES: the brief's fixed rates (EUR 1.10, GBP 1.30, DKK 0.147, NOK 0.095, INR 0.012, JPY 0.0067, AUD 0.66).
+
+TO CHECK BEFORE A BUILD:
+- FlexiLoans: Route A rests on Accion's '$120Mn in Equity' (an investor page, 11 June 2025). The June 2025 round mixed primary and
+  secondary and other reports give about USD 77-88M. If the lower total holds it is Route B (profitable three years running, 83% CAGR).
+- Sciensus: the revenue is the accounts figure as given by a campaign site (nhsforsale.info); the link Healthcare at Home -> Sciensus
+  was not read on a page. Mostly pass-through medicine cost; compliance history not read.
+- Aller Media: listing status of Aller A/S not stated on a page (Allerfonden holds over 50% of the A shares). If Aller A/S shares
+  trade, this is a same-brand subsidiary of a listed parent and should come off; if not, the prospect may be better recorded as Aller A/S.
+  A media owner may be a media partner rather than a sponsor (same for PEI Group).
+- PEI Group: check.py flags Bridgepoint as listed (Bridgepoint Group plc); PEI is a fund portfolio company with its own brand.
+- DeepOcean: has debt investor relations (bonds); its shares are not stated as trading. 2025 figures are in the annual report (not opened).
+- Ramudden Global: revenue is a trade-press figure repeating the sale announcement.
+- Bico Bygg og Innredning (NOK 788m = USD 74.9m) and Cinus (NOK 786.7m = USD 74.7m): the lead's usd_m 75.0 was rounded up; at the
+  brief's rate both are just under the Route B floor, as is Aller Media A/S (DKK 507.8m = USD 74.6m).
+- RadioOpt, Confide, Sunrise Growers, TinyTap, Raidboxes, Knürr: investors mark them exited or a parent is hinted; they may not be
+  separate companies (WATCH, no figure of scale either way).
+- Oridian Capital Partners is the new name of HCI Equity Partners (site redirect and statement); JustRelate (Infopark) and Onited
+  (Infradax) are matched through site redirects only.

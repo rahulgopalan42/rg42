@@ -1,0 +1,21 @@
+NOTES h790_queue (28 Dec 2026). Input 80 names. MAIN 3, WATCH 63, DUPS 14. Every input name has one line.
+
+MAIN (3)
+- Roojai (input: IGNITE THAILAND HOLDINGS LIMITED): Route B. USD 92M primary equity read on two company press releases (Series B Mar 2023: 32M primary + 10M secondary, only the primary counted; Series C Nov 2025: 60M). Seed (Primary Group, about 20M) and Series A (IFC, 7M) were seen ONLY in search summaries: marked estimated, not counted. With them the total would pass USD 100M (Route A). Support: growth, two acquisitions, SEA Games sponsorship.
+- Neftys Pharma: Route A, revenue EUR 555M (2025) on its own site.
+- Succession Wealth (input: Succession): Route A on about GBP 9bn assets under advice (trade-press article of Nov 2024). Subsidiary of Aviva with its own brand. Its own site answered 503 three times and aviva.com refused, so signals_checked is "no" and ownership rests on the article.
+
+WATCH (63): no route shown. Nature Planet (EUR 70M revenue 2024, Route B band, no supporting strength on a page) and Tradebyte (400+ staff, 1,000+ brands, Zalando unit; near Route C) are the closest.
+'no page' (WATCH line with nothing confirmed): Tradelandmark FX, Smile-Invest Oy, Trinity Medical Network, Tristate Biomedical Solutions (hosts do not resolve), TriSMART Solar and McPhee Mixers (503 twice), DOTS Technology Corp, Saladin, Paymy, TKS Germany, Double Click (investor list shows the name only).
+Thin (investor page only, own site not readable): LoanTap, Napoleon Games, Caja Systems, pasona tech, Locale.ai, Calixar, TM3, Naturellement Gourmand, Indigo Telecom Group.
+Renamed from the lead: MBO -> Exsto; MBO of Indigo -> Indigo Telecom Group; Fusion -> Fusion Risk Management (Great Hill majority since 2023, Vista minority); DoorStep -> Doorstep.ai; TRIARQ Health India -> TRIARQ Health; Implementos Agricolas Centroamericanos -> IMACASA. TrueFan AI is Indian (Delhi), not US as the Clay row said.
+
+DUPS (14): listed 1 (IHH Healthcare); already delivered 1 (ikas); not a separate company 2 (IHS Nigeria, Fundera); merged away 4 (Pandion, Pachyderm, Packet, Transition Technologies-Software); closed 1 (Loca); could not be identified 5 (Kid Distro - probably DistroKid, IN MASTER, not confirmed; King S.P.E.C; Knight AcquireCo; KKR Alberta Midstream; Furi).
+
+ACCESS. Refused hosts (not requested again): napoleongames.be (403), loantap.in (403), ihstowers.com (bot challenge), e27.co (403), equinix.com (403), aviva.com (403).
+Not requested at all (standing list): unquote.com (leads 5, 22, 39, 56, 73), sec.gov (leads 6, 23, 40, 57, 74).
+503 (server error, tried at most twice more on other pages, then left): succession.co.uk, trismartsolar.com, mcphee.co.uk, cajasystems.com, hpe.com. 404 on guessed pages: several. Hosts that did not resolve: smileinvest.fi (guessed), tradelandfx.net, trinitymedicalnetwork.com, tbsmes.com, kiddistro.com (guessed), pasonatech.co.jp, pachyderm.com.
+WebSearch: 6 of 6 used (Roojai x2, Succession, Indigo, IHS Nigeria, King S.P.E.C / Kid Distro). Search-summary facts are marked as such and count for nothing.
+No lead had a held source as its only source. Two leads came from investor site maps (BGF: Sulmara, Sunswap; Marlin: Furi): the BGF company pages themselves opened normally; the caller may want to check whether those site maps fall under the feed rule.
+check.py run on every name with and without website, and on trading names. POSSIBLE answers read: Packeta, FURIA / FuriosaAI, Fusion Worldwide, Tissot, Papaya Global, Indigo Group: all different companies.
+Python: the venv named in the briefs is gone; system python3 -I was used.

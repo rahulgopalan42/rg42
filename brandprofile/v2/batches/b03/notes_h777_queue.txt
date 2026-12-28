@@ -1,0 +1,29 @@
+NOTES h777_queue (28 Dec 2026). Queue mode, input in_h777.jsonl (80 lines). Every input name has one line.
+REFUSED HOSTS (each requested once after which not again): rinta-jouppi.com (403 on the home page; an earlier guessed sub-page had answered 404), mifel.com.mx (403), whattheythink.com (403).
+Not requested at all (launch list): unquote.com, businesswire.com, sec.gov, aeainvestors.com, mergr.com and the others named in the launch text. crunchbase.com not requested.
+Server errors, left alone (not refusals): setschedule.com 503, shamir.co.il 503, kalamlabs.com 503, securecloudplus.co.uk 503, martinezotero.com 503, materne.fr 503, grupoassa.com 503, vertellus.com 503 (twice, two different pages), minsa.com 502.
+404 on guessed addresses: ezderm.com/about, veseris.com/about-us, inhancetechnologies.com/about, daybreakhealth.com/about, network-perception.com/about/, shyftlabs.io/about, sierra7.com/about, shellkode.com/about-us, numat.com/about, vetcor.com/news/, sovendus.com/de/unternehmen/, pharmacielafayette.com/qui-sommes-nous, investors.averydennison.com/node/22831, an averydennison.com press address, a bregal.com news address.
+Empty pages: riipisen.fi, bionitlabs.com, pctonline.com article, summaequity.com/portfolio/lakers (returned an image), sagard.com/portfolio (list did not load).
+Host that did not resolve in this session (reported, nothing changed): fadapharma.com.
+WebSearch used: 6 of 6 (Veseris, VetCor, Vestcom purchase price, Rinta-Jouppi revenue, Vertellus, INK BC).
+
+RESULT: 80 input names -> MAIN 7, WATCH 63, DUPS 10.
+MAIN:
+ Insigneo (A: AUM USD 37bn, company site, June 2026; news page read).
+ Rinta-Joupin Autoliike (A: revenue EUR 552.0M FY2025 read on Asiakastieto's table of filed accounts; own site refused, so no news page; fit low: Finland only).
+ Grupo Calidra (C: 25 plants, 7 countries; no revenue on a page; conf low).
+ Vetcor (C: 900+ practices; 4,700 staff in 2018; no revenue on a page).
+ Vertellus (input "Vetellus Specialties", Arsenal's spelling) (C: 10 plants in 4 countries, both from one January 2021 article; conf low; own site 503).
+ Vestcom (C: 60,000 stores / 70+ retailers and 800+ CPG customers; wholly owned by listed Avery Dennison; conf low).
+ Hygie31 (input "Laf Sante") (C: 3,930 member pharmacies, EUR 6bn COMBINED MEMBER sales, 760 staff, all GROUP figures; conf low). Written under the group name because every figure is the group's; Laf Santé is its subsidiary running the Pharmacie Lafayette banner.
+ The five Route C records rest on indicators only: the builder may prefer to treat the conf-low ones as watchlist.
+SEARCH-SUMMARY FIGURES, marked kind "estimated", source "search snippet of ...", NOT read on a page: Vestcom purchase price USD 1.45bn (Avery Dennison, Aug 2021); Veseris purchase price USD 195M (AEA from Univar, Dec 2019). Not written as facts at all: Vertellus 900+ employees (2021 release), Vetcor 549 locations in 40 states, Veseris HQ Austin and 77 locations.
+FOR THE DUPLICATE REVIEWER: sevdesk is a unit of Cegid (delivered in b01) trading under its own brand (WATCH). Setel is tied to PETRONAS (current F1 partner) but no page read states the ownership (WATCH, marked). Seabrook Crisps: Calbee (listed) subsidiary with own brand (WATCH). ShelfGenie: Neighborly franchise brand (WATCH). Tark Thermal Solutions = Laird Thermal Systems renamed 2025.
+ check.py POSSIBLE matches that are other companies: Securin (SEFE), Martínez Otero (Marti Holding), Daylight (Daylight Transport), ShellKode (Shell), Sierra Solutions and Sierra7 (Sierra), Numat (Numatic), Martel (Martell).
+LEFT OUT (DUPS, 10): merged away or not separate: Network Perception (Dragos), FairWarning (Imprivata), Selling Simplified (Foundry; by site redirect), NetSpring (Optimizely; by site redirect), Lakers (listed Vestum; by site redirect). Already delivered: Seasalt (= Seasalt Cornwall), Grupo Financiero Mifel (= Banca Mifel's group). F1 tie: Shamir Israel (Shamir, Alpine partner per check.py; site not read). Not a commercial prospect: Green Investment Partnership (debt fund of Pentagreen Capital). Not identified beyond a holding vehicle: INK BC S.p.A.
+ The three "by site redirect" decisions rest on the redirect alone; the target pages did not mention the acquired name.
+NO PAGE (WATCH, marked unverified): Riipisen Riistaherkut, Rikala Company, Rioja Motor (member lists only); Fada Pharma, Faculdade da Serra Gaúcha (Advent name list only); SetSchedule, ShellKode, SecureCloud+, BionIT Labs, Materne (sites down or empty); Kalam Labs (investor listing only).
+STATUS TO CHECK BEFORE USE: Grupo ASSA (only a 2009 IFC page read; may since have been absorbed), Grupo Minsa (legal form S.A.B. suggests listed shares; not confirmed on a page), Materne (LBO France: exited; owner today not read), Faculdade da Serra Gaúcha.
+COMPLIANCE NOTE: Inhance Technologies: PFAS regulatory proceedings in its own news headlines (WATCH).
+Leads whose source was unquote.com, sec.gov or aeainvestors.com (Laf Sante, Inhabit IQ, Laird Thermal, Inhance, Lakers, INK BC, Lampa, Inktavo, Landbäckerei Sommer, Insigneo, Veseris): the source page was not requested; researched from other pages. No lead in this file came from a held source.
+Not done: news pages read for about 22 of 70 records (signals_checked yes); most watchlist start-ups got one page. F1 ties: check.py only. Funding totals: no company in this file had a stated total or rounds reaching a threshold on a page read (single rounds recorded: Biolevate EUR 30M, Biomemory EUR 18M, Scrumbles GBP 6M, IFC stakes).

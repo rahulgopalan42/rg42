@@ -1,0 +1,32 @@
+NOTES h789_queue (queue mode), 28 Dec 2026. Input 80 lines: MAIN 5, WATCH 52, DUPS 23.
+
+RESEARCHED - MAIN (5): KBP Brands (Route A revenue, press figure about USD 1.5bn); TmaxSoft (Route B: revenue KRW 141.7bn FY2025, operating profit KRW 50.8bn, etnews);
+MasterD (Davante) (Route A revenue EUR 250M 2024 for the Davante group, one press figure); idsMED (Route C, indicators dated 2017-2018: flag); LoadShare (Route C on the company's own operating figures).
+RESEARCHED - WATCH with a page (42): Massenberg, Señorío Porrino, TITAN Armored, TNW, Doccla, OvationCXM, Strathberry, Threema, Buzzoole, PAPAMO, MYRE, Kele, TODAY Experts,
+Togetherwork Faith (ShulCloud), FrontStream, Overstory (USD 68M stated total, below Route B), Stratio, RushOwl, Siivousliike Uuspalvelu, Toro Investimentos (Santander brand), Doctronic, Tibbloc, Bynd, park&port, LLUMO,
+Méhari club de Cassis, Sistema Idec, Toucreek, DoNotPay, Stroma, C-Mo, Safepay, Nadella, MaxContact, Sivina, Town Square Mortgage, Doorstead, Oxford Flow, StudyStream, tiramizoo, C12, Stripe & Stare.
+NO PAGE (WATCH, nothing confirmed, 10): Thygesen Textile Group, ByFoods, Matrix Technology, Torque VR, Saasguru, Max Manus, Total eMedical, Oxeye, PartnerProp, TOYGA.
+LEFT OUT (DUPS 23): listed or merged into listed: Shin Yang Group, IDFC Limited, Till (Krones); merged away or part of a known company: Frontrange (Heat Software), Little Eye Labs (Facebook), Kentik (Infoblox, in master),
+ownCloud (Kiteworks, in master), Total Brain (SonderMind, delivered), Toga Networks (Huawei, in master), TPH&Co. (Perella Weinberg), Toss Securities (Toss, delivered), Médi-Partenaires (Elsan, delivered; one link not read on a page);
+fund vehicles: IFHA (Mauritius), IFHA-II; could not be identified: Runthru Software, docTrakr, Parame, LiveProfile, KEN, KENG, Fry Multimedia, Fsi International, Full Sail (probably Full Sail University, delivered).
+No lead in this file had a held source as its only source. Leads from unquote.com, sec.gov and portugalventures.pt were researched from other pages; those three sites were not requested.
+
+REFUSED HOSTS (not requested again): kele.com (403), idsmed.com (403), saasguru.co (403).
+Did not resolve (ENOTFOUND; possibly not allowed in this session or not existing): matrix.ag, torquevr.co.uk, toyga.co.il, byfoods.pt, thygesen-textile.com.
+Server errors (not refusals; one retry at most): maxmanus.com 503, totalemedical.com 502 twice, oxeye.io 503, ufenau.com 503, matrix.ag 503, franchisors.franchising.com 503.
+404: lsvp.com/portfolio, doccla.com/news, kbpbrands.com/about, tmaxsoft.com/en/company/about, axcel.com/companies/thygesen-textile-group, stripeandstare.com/pages/about-us, nadella.com/en/company, dpe.de/en/portfolio, elsan.care history pages, fullsailbrewing.com, buzzoole.com/about.
+Redirects not followed: partnerprop.com to a domain-sale page.
+Wikipedia: three articles opened (Shin Yang Group, IDFC First Bank, fr Elsan), all answered.
+WebSearch: 6 of 6 used (KBP Brands, Davante, TmaxSoft, idsMED, Kele, Shin Yang). Figures seen only in search summaries were not used (KBP "USD 1.4bn" Sept 2025 profile; Kele add-on acquisitions 2021-2025; Shin Yang fleet and staff; idsMED 1,700-1,800 staff).
+
+POINTS FOR THE BUILD / REVIEW
+- KBP Brands: revenue is a trade-press description ("about $1.5 billion in annual sales"), kind estimated; owner not found on a page.
+- MasterD: the record is named "MasterD (Davante)"; the revenue is the whole Davante group (MasterD + MEDAC, KKR). check.py: Davante and MEDAC are NEW.
+- TmaxSoft: Route B rests on operating profit (not EBITDA) as supporting strength; ownership (TmaxData; Cactus PE / Stic) from one press article.
+- idsMED: parent Fung Group is ALREADY DELIVERED (b03) as its own prospect; idsMED trades under its own brand. Evidence is 2017-2018.
+- Kele: owner The Stephens Group; check.py shows "Stephens" as a Williams partner: relation not read on a page.
+- Toro Investimentos: brand of Santander, a current F1 partner: marked "established" conflict, kept on WATCH.
+- Shin Yang Group: written to DUPS as the listed Shin Yang Group Berhad; the private family parent was not researched as a separate company.
+- Clay revenue brackets are kept as fin entries, kind estimated, marked unverified.
+- Registered capital of park&port (JPY 86.5M) was not counted as funding. C12: EUR 14M public funding not counted as equity.
+- signals_checked "yes" only for KBP Brands, TmaxSoft, TNW, Threema, Overstory, C12 (a dated news or history page was read); "no" for the rest.

@@ -1,0 +1,40 @@
+NOTES h785_queue (28 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 6 / WATCH 49
+MAIN: Southern Communications Group / SCG Connected (A, revenue GBP 184.4m 2024/25, company page); Mistertemp' group (A, revenue EUR 520m 2025,
+  trade press relaying Les Echos); Technologent (A, revenue over USD 500M, company release Feb 2022, and USD 565M OCBJ Nov 2022: both older than
+  three financial years); Direct Travel (C: USD 6bn+ travel volume with ATPI, 1,500+ staff, investor group); TBAuctions (C: 2021 press turnover
+  EUR 435m, 8 countries; low confidence); Digits (B: USD 97.5M stated total and USD 565M valuation, both March 2022; low confidence).
+WATCH: all others researched, no route shown (most Clay 'tech*' rows are small IT services firms whose 25M-75M bracket nothing supports).
+
+LEFT OUT (DUPS 25)
+ already delivered: Jeppesen, ForeFlight (Jeppesen ForeFlight), Elliott Turbomachinery (Elliott Group)
+ master: Holmarcom Insurance Activities (Holmarcom Group)
+ not a separate company / merged away: OpenDNS (Cisco, F1 partner), forecast5 (Frontline Education), LBB (Nykaa), Optimus Ride (Magna),
+   Origami (M&A), Leap.is (Whatfix), Brand and Celebrities (Simone & Nelson), Tegile (DDN), Forensic Logic (SoundThinking), Brandwatch (Cision),
+   Honeywell ESCO facility (financing facility)
+ listed: TCM (TCM Group A/S)
+ could not be identified: Jawbreaker, Jayhawk, JHC Investment, JHCC (names in lender filings on sec.gov, not requested), ReHeroes, Orboh, Techugs,
+   Brainient, Zenith Products
+ held sources: none of the 80 leads had a held source as its only source.
+
+NO PAGE (written to WATCH with what the lead or investor page gave): Soil Machine Dynamics, TandVitaal, York Label, HNG Float Glass, Macair,
+ Hole-in-the-Wall Education, Techno Facts Solutions, SAXO OY, OriCiro Genomics.
+
+REFUSED HOSTS (not requested again): macair.co.uk (403), cfnews.net (403), geekwire.com (403).
+SERVER ERRORS, left alone after one try: tbauctions.com (503), tandvitaal.nl (503), hole-in-the-wall.com (503), ufenau.com (503), yorklabel.com (503),
+ oriciro.com (502). Empty pages: smd.co.uk, saxo.fi, origress.com, techno-facts.com, newsroom.notified.com (headline only).
+Not requested at all (standing list): unquote.com, sec.gov (lead sources of ten names). crunchbase.com not fetched.
+Parked domains: techugs.com, hngfloat.com, zenithproducts.com.
+
+WebSearch: 6 of 6 used (TBAuctions, Mistertemp', Direct Travel, Digits, Technologent, SMD). Figures seen only in search summaries were not
+ used as figures: Direct Travel 2024 sales USD 4.4bn / ATPI 1.9bn (Travel Weekly), Andera Partners as Mistertemp' majority owner (cfnews),
+ Castik majority / Summa minority at TBAuctions, CRRC Times Electric as SMD owner. They are named in 'outstanding' as unconfirmed.
+
+OPEN POINTS
+ - Mistertemp' group: owner not confirmed on a page; the Klemme acquisition month is stated, the year (2026) is my reading of an article dated 22 Nov 2026.
+ - TBAuctions: the EUR 435m 'turnover' (2021) may be auction volume; own site unavailable.
+ - Technologent and Digits: figures from 2022.
+ - Zmarta: now part of Axo Group (Oslo) since May 2025; Axo's owners and size not found; the lead listed it under H.I.G.
+ - Zenith Products: check.py POSSIBLE Zenith [master] not resolved (no current company found).
+ - Check.py run with python3 (the venv named in the briefs no longer exists).

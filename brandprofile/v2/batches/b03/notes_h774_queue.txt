@@ -1,0 +1,39 @@
+NOTES h774_queue (queue mode), run 28 Dec 2026. Input 80 lines; every line has a record: MAIN 13, WATCH 48, DUPS 19.
+
+MAIN (13)
+Route A: Implus (revenue USD 350-400M and EBITDA ~USD 70M, press estimate, Octus 19 Nov 2024; owner after Berkshire's 2025 exit not found);
+ MX Technologies (USD 505M total raised as stated by Finovate, Series C USD 300M Jan 2021, valuation USD 1.9bn; figures are from 2021);
+ La Centrale (EUR 1.1bn sale to OLX / Prosus agreed 26 Sep 2025; subsidiary of a listed group with its own brand; completion read only in a search summary).
+Route C (indicators only, no financial figure on a page): Valet Living, Rosemont Pharmaceuticals, Valicor, Valtris, Vaupell (Sumitomo Bakelite group company),
+ Roers Companies, Inception Fertility, ROVOP, DAS Technology (weak: both indicators from one investor page), Piscines Magiline.
+
+WATCH (48): mostly early-stage portfolio companies and small family firms with no qualifying figure.
+'no page' (WATCH line written with the lead only, nothing confirmed): Kutterer Mauer (503 twice), Robotic Eyes (503), Pitchin (site refused),
+ Jeh Aerospace (503), Incentive Solutions (redirects to extu.com, refused), RREAF Holdings (empty page), Ruby Labs (host did not resolve).
+
+DUPS (19)
+ merged away / not separate: MosaicML (Databricks), BetterDoctor (Quest Analytics), excelleRx (Omnicare), mozaiq operations (Caregiver), Ross Trustees (now
+ Independent Governance Group), PKG Health (Empatica), Exeter Property Group (EQT Real Estate), Zoomin (Salesforce), Rural 1st (tradename of Farm Credit
+ Mid-America, ALREADY DELIVERED), Valet Waste (old name of Valet Living), Zenith Solar (bankrupt 2013).
+ could not be identified: IMS Services Enterprises, L'Anneau Securus Sesam, Exchange Edi, Jingle, Global Export Finance Advisory (never-established vehicle).
+ FOR THE REVIEWER (my judgement, not confirmed on a page):
+  - Mademoiselle Desserts: Emmi completed the purchase in Oct 2024 (EUR 420M sales 2023 would meet Route A). Its site now redirects to emmidesserts.com,
+    so I treated it as trading under the listed parent's brand and left it out. The redirect target answered 502; if the brand still trades, it belongs in MAIN.
+  - Roadzen and Daré Bioscience: set aside as believed listed. The listing was NOT read on a page (Roadzen pages came back empty; Daré's IR site refused).
+ Leads for a later run: Independent Governance Group (IGG, UK; check.py NEW), Empatica, Extu.
+
+Signals: news page read for Valet Living, MX, Rosemont, Valtris, ROVOP, Magiline, Inception (press release), Magellium, RR Living, JIFFY.ai. Not found or not
+ opened for Implus, La Centrale, Valicor, Vaupell, Roers, DAS Technology.
+
+Refused hosts (final for this run, not requested again): coverfox.com (403), pitchin.my (403), extu.com (403), ruroc.com (403), lacentrale.fr (403),
+ ir.darebioscience.com (403). Not requested at all, as instructed: unquote.com, sec.gov, viola-group.com, mergr.com and the rest of the launch list.
+Hosts that did not resolve in this session: www.rubylabs.com, n3n-us.com (reported only; no setting was changed).
+Errors that are not refusals (404/500/502/503 or empty page): valetliving.com/about-us, implus.com/about, emmidesserts.com, group.emmi.com, kutterer-mauer.de,
+ robotic-eyes.com, roadzen.ai (empty), globalcybersoft.com, jehaerospace.com, rreaf.com (empty), digitalairstrike.com (empty), plasmaleap.com (empty),
+ journalauto.com (500), en.wikipedia.org pages for Roadzen and Daré (404), nimbus.com/portfolio, ikpartners.com/portfolio, ppcpartners.com, sumibe.co.jp.
+
+WebSearch: 6 of 6 used (Valet Living, MX, Implus, Mademoiselle Desserts, La Centrale, Inception Fertility). Figures seen only in a search summary are marked
+ 'search snippet' and kind estimated (La Centrale revenue) or left out (Valet Living, Inception database estimates).
+Clay rows: bracket kept as an estimated fin entry, never as a reported figure. No held-source leads in this file. No Crunchbase leads in this file.
+check.py: all 80 input names NEW except POSSIBLE matches read as different companies (Zenith, The Exchange, Beyon, Plasma, Securus Technologies, Jiffy Mix).
+Scratch: scratch_h774/ (helper scripts only; no web pages saved).

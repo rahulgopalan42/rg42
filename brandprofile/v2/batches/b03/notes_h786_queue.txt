@@ -1,0 +1,49 @@
+NOTES h786_queue (queue mode), 28 December 2026. Input: in_h786.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (6): Fortegra (Route A: USD 1.65bn purchase by DB Insurance, closed 29 May 2026; GWP USD 3.07bn 2024), Lighthouse Canton (Route A: AUM and
+  advisory over USD 5bn at 31 Oct 2025, company press release), Jobandtalent (Route A: valuation about USD 1.5bn and Series E + F about USD 603M;
+  the lead was its US entity), Michael Foods (Route C; Post Holdings unit, "multi-billion-dollar supplier" on its own page, no number),
+  Molecor (Route C; eight plants, exports to about 40 countries, per its investor MCH; own site refused), Tellent (Route C; 7,000+ customers
+  in 100+ countries, 240+ staff, PSG-backed).
+WATCH (61): no route shown. Closest to a route:
+  - Opto Investments: USD 145M Series A (Sept 2022) seen ONLY in search results; no page stating it opened. Marked estimated / search snippet.
+    A page-stated figure would make it Route A.
+  - Melissa & Doug: USD 950M purchase by Spin Master (page read), below USD 1bn with no supporting operating figure; marketing autonomy doubtful.
+  - TecQgroep: EUR 70.22M turnover (Bencis page, year not stated): Route B band, no supporting strength found.
+  - Star Live: bases in four countries and major event contracts (Formula E, BST Hyde Park, LIV Golf UK), both from its own site; no figure.
+  - Farm Boy (53 stores), Evenflo (Goodbaby unit per Wikipedia), SRL Traffic Systems (30 depots), Modstrøm (65,000+ customers): owner or figure not confirmed.
+  - MIAXdx (formerly LedgerX): 90% Robinhood / Susquehanna joint venture since Jan 2026; identity with LedgerX from a search summary only.
+    Probably not a separate prospect.
+
+NO PAGE (WATCH lines with the lead only, marked unverified)
+  Speedy Freight (own site 503 twice; BGF page read), Leena AI (leena.ai 403; BVP page read), Orthosensor, Osstem Cardiotec, Magro Verbindungselemente,
+  SE Mäkinen Logistics, The App Bank (hosts did not resolve), Tekweld (no readable content), Telekom eValue (empty page), MaintMaster (404),
+  TechTribes (404), Opus One Solutions (503), Retrain.ai (500), The BoaVida Group (password gate, not entered).
+
+LEFT OUT (DUPS, 13)
+  listed: Hoteles City Express (S.A.B. form in its name; exchange page not read: please confirm), The Brickman Group (became BrightView).
+  not a separate company / merged away: Breath Therapeutics (Zambon, 2019), Moji Brendovi Group (broken up 2019), Hospital Holdings Investment B.V.
+    (holding vehicle), Breezometer (Google; F1 partner), FPX (former HGGC holding, past tense).
+  could not be identified: Jon, Jonathan (cut-off borrower names from sec.gov filings), Maki (cut-off unquote.com name), Technotrend, Reshop, Fortes Group.
+  No lead came only from a held source. No check.py answer was IN MASTER, ALREADY DELIVERED or F1 PARTNER for an input name
+  (POSSIBLE answers Optiv, Ledger, Discord, Optorg, Jonathan Louis, Fortescue Zero: different companies or not confirmable).
+
+REFUSED HOSTS (not requested again): leena.ai (403), molecor.com (403), wealthbriefing.com (403), citybiz.co (403), 3i-infrastructure.com (403),
+  empireco.ca (403), corporate.sobeys.com (403), psgequity.com (403).
+Not requested at all, as instructed: sec.gov, unquote.com, aeainvestors.com, businesswire.com, mergr.com, crunchbase.com.
+Server errors or no answer (not treated as readable): speedyfreight.co.uk (503 x2), opusonesolutions.com (503), spex-innovation.com (503),
+  retrain.ai (500), next.riabiz.com (500). Hosts that did not resolve: orthosensor.com, osstemcardiotec.com, magro.de, semakinen.com, theappbank.com,
+  goodbabyint.com (reported only; no settings change asked).
+WebSearch used: 6 of 6 (Fortegra, Lighthouse Canton, Jobandtalent, LedgerX, Opto, Tellent). Figures seen only in a search summary are marked as such
+  (Opto funding and valuation; Lighthouse Canton USD 6bn at June 2026 is in 'outstanding', not in fin).
+
+POINTS FOR THE BUILD
+  - Parent listing was not read on a page for DB Insurance (Fortegra), Post Holdings (Michael Foods), Spin Master (Melissa & Doug),
+    Goodbaby (Evenflo): parent_listed is "requires verification" on those lines.
+  - Fortegra's 'revenue' entry is gross written premiums (USD 3.07bn), labelled so in value_orig; the qualifying metric is the transaction value.
+  - Jobandtalent equity: two rounds named by TechCrunch added (USD 500M Series E, about USD 103M Series F); earlier rounds not counted, and the
+    article does not split the Series E between equity and debt.
+  - Michael Foods and Molecor rest on indicators from one page each (own page / investor page): low to medium confidence.
+  - Lead sectors corrected where plainly wrong (SRL Traffic Systems, Speedy Freight, Breedr, Optivolt, Jobandtalent and others).
+  - Each MAIN/WATCH line carries "lead_name" (the input name) besides the researched name.

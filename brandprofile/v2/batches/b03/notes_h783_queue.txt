@@ -1,0 +1,65 @@
+NOTES h783_queue (queue mode), 28 December 2026. Input: 80 lines. Every input name has a line.
+MAIN 4 | WATCH 60 | DUPS 16. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (4)
+- Hesburger (input: Salmela-Yhtiöt Oy; the family business association's member list links that name to hesburger.fi). Route A on
+  chain sales of about EUR 569M for 2025 (company release of 22 Sept 2026: EUR 327M Finland + EUR 242M abroad). This is chain
+  (system) sales, not the consolidated revenue of Burger-In Oy. COMPLIANCE, FOR THE USER'S DECISION: former Russia and Belarus
+  operations (exit announced March 2022; Wikipedia says some restaurants still ran in April 2023; own site lists Russia as closed
+  and has an undated headline about Belarus). Current Belarus status not confirmed.
+- Wind River Environmental. Route C: 1,100+ staff, 1,000 vehicles, 16 treatment facilities, 16 states (own site). Gryphon Investors
+  majority since 2017; whether still the owner in 2026 not confirmed. No revenue figure. Weak F1 fit.
+- Minafin (Minakem / Minasolve / Minascent). Route C: 6 factories, 5 R&D labs, 5 countries (own site). The revenue figure
+  (EUR 293M, 2023) was seen ONLY in a search summary of a cfnews.net article (site answered 403): marked estimated, 'search snippet
+  of ...', and not relied on. Owner not on any page opened.
+- Windsor (Windsor Fashions). Route C, LOW confidence: over 230 stores and a reported possible IPO valuation above USD 1bn
+  (PYMNTS relaying Bloomberg, Feb 2022). No revenue on a page. A reviewer may prefer WATCH: the valuation is a 2022 press report
+  of a possible IPO value, not a transaction.
+
+RESEARCHED - WATCH (60), no route shown. Closest calls:
+- Portea Medical (Healthvista India): Entrackr (16 Jan 2026) states 'nearly USD 123 million' raised, citing the database
+  TheKredible; other databases in a search summary say USD 72M to 96M; rounds could not be listed from pages. FY25 revenue
+  INR 160 crore, loss INR 19 crore. Left on WATCH as unverified funding.
+- Lumiplan: EUR 65M turnover (own site) = USD 71.5M, just under the Route B floor.
+- Swiss Beauty: bootstrapped; INR 700 crore is a target for FY26, current revenue only in a search summary (about INR 400-425 crore).
+- Onbe, Synerise, Milexia: one sourced indicator each; a second (employees on a page) would meet Route C.
+- Kristal.AI (AUM USD 1.5bn) and Sylvan Road (AUM USD 1.6bn): stated, below the USD 5bn threshold.
+Renamed or absorbed, written under the current name with the input name as alias: iTutor.com -> Fullmind (merged with
+Elevate K-12, March 2026); Lucien Ortscheit -> GPW Group; Lumat -> FibrXL; KPN Fresh -> Kovai Pazhamudir Nilayam;
+Sanchez Vazquez Hermanos -> Unicash; sveram -> BizPay; OneHealthCompany -> One Health Company (FidoCure).
+Identity doubts: SYNERGYTUBES (Clay: US blood collection tubes; website: Mumbai steel pipe trader); Rainforest (rainforest.life
+matches the name, the Monk's Hill link is not confirmed on a page); Synersys (site claims 1000+ staff, Clay shows 137).
+Syncoms shows a Mercedes-AMG Petronas F1 logo among 'trusted by' logos, relationship not described.
+
+NO PAGE (WATCH lines carry the lead only, everything marked unverified)
+svt Gruppe (only the capiton page), Lucardi, ITI Intermodal, SiTel, Healthway Medical Corporation, Sampoerna Strategic Group,
+OnePredict, Ivy Hill Asset Management, SymbaSync, SYS Technologies.
+Ivy Hill and Healthway need a listing / parent check before any use (the leads suggest a unit of a listed manager and a company
+that was listed in Singapore; neither confirmed on a page).
+
+LEFT OUT - DUPS (16)
+In master: Devoted (Devoted Health). Merged away / not separate: Fleet One (WEX, 2012), Kosmix (Walmart, 2011), Oculus (Meta, F1
+partner), Omniome (Pacific Biosciences), boticca (exited; merger with Wolf & Badger read only from a link slug), SymTAVision (exit
+2016, domain now unrelated). Closed: Florida Career College. Not confirmed as a separate company: Slideshare, Dexterra (the
+dexterra.com of today is a different, apparently listed company). Could not be identified: Isto Group, Jade, Radiant1, OneBox,
+Dialogue AI, Heartland Information Services (IFC investment of November 2000 in Interlink Communications; nothing current).
+No lead in this file came from a held source (icra, crisil, Hurun and so on). Leads whose source was sec.gov or unquote.com were
+researched from other pages only; those two sites were not requested.
+
+REFUSED HOSTS in this run (not requested again, no other tool used): lucardi.nl (403), staging.svt.de / svt.de (redirect to an
+address answering 401), onepredict.ai (403), symbasync.com (403), chainstoreage.com (403), cfnews.net (403),
+healthwaymedical.com (403).
+Not refusals but no content: sampoernastrategic.com (503 twice), menthacapital.com (503), systechnologies.biz (503);
+www.salmelayhtiot.fi and www.ivyhillassetmanagement.com did not resolve (guessed domains; reported, nothing asked for);
+slideshare.net and scribd.com served an error page; skewb.co.uk and onigo.club served empty text; several About pages were 404.
+dialogue.ai and radiant1.com redirect to a domain-for-sale page (not followed).
+Wikipedia: opened for Kosmix and Hesburger; Sampoerna Strategic address was 404.
+
+check.py: run on every name with and without website, without legal suffix, and on trading or successor names (Hesburger,
+Burger-In, Unicash, GPW Group, Fullmind, FibrXL, Kovai Pazhamudir Nilayam, Minakem, Portea ...): all NEW except Devoted Health
+(IN MASTER), Meta (F1 PARTNER), and POSSIBLE / LISTED? hits that were other companies (Istobal, Westcoast Group, SWISS airline,
+Jade Bird Display, the listed 'Sampoerna'). brief_check.md was not available; F1 ties were not checked on partner pages.
+
+NOT DONE: news pages for Wind River, Minafin and Windsor (signals_checked 'no'); owner confirmation for Minafin, Milexia, Onbe,
+Windsor (2026), Wind River (2026); funding rounds for the venture-backed WATCH names (no searches left); later pages of the
+Incubate Fund, WestBridge, AirTree, Hg and H.I.G. portfolio lists.

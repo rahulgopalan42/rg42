@@ -1,2 +1,30 @@
 NOTES h745_queue (28 Dec 2026). 80 input lines. Python: system python3 -I (the venv named in the briefs does not exist in this container).
 REFUSED HOSTS (not requested again): jumpcrew.com (403). jurhq.com did not resolve (DNS / outside the session's network): reported, not retried.
+
+RESULT: 80 input lines -> MAIN 9, WATCH 54, DUPS 17. Every input name has one line. WebSearch used: 6 of 6.
+
+RESEARCHED, MAIN (9): Puustelli Group Oy (B), Coalesce (B), Itelyum (A, pro forma revenue close to EUR 700m), Omio / GoEuro Travel (A, equity funding),
+ SundaySky (B, control transaction), PNO Group (B), GO Car Wash (C), SitelogIQ (C), SkinCure Oncology (C).
+ Weak ones to look at before a build: Puustelli (support is the parent group's size), PNO Group (support is PE backing only), SundaySky (USD 100M control
+ investment not counted as equity), SitelogIQ (staff figure from 2020), GO Car Wash and SkinCure (owner not confirmed on a page).
+RESEARCHED, WATCH (54): no route shown. Possible promotions if earlier rounds are confirmed on a page: DRUID AI (USD 50M round 2025), Digital House (USD 50M+ 2021),
+ Juvo (USD 54M to 105M in aggregators). Selbergs (SEK 822M) is in the Route B band with no support found.
+LEFT OUT (17): F1 partner 1 (Kabbage); on the master or delivered 4 (Karza/Perfios, Teknos A/S, Nutrinveste/Sovena, Singer Bishop = Singer Industrial);
+ merged away 6 (Hoist -> Planet, iSurvey -> Reach Subsea, Code 42 -> Mimecast, Digarc -> Modern Campus, Olive Communications -> Onecom, Alkemics -> Salsify);
+ listed 1 (manebi, on the strength of a TSE badge on its own site: confirm); not a separate company 1 (Diamond Mind); not a commercial prospect 1 (Palpa);
+ could not be identified 3 (Summer, Groups, Mansion Market). No lead came from a held source.
+NO PAGE (written to WATCH with nothing confirmed): Jur (jurhq.com did not resolve), Ploeger Oxbo Group (npm-capital page 404, oxbo.com 403), Wolox (503),
+ Nylunds Boathouse Ab (522), Home Care Promedica (source unquote.com not requested; Genesis page empty), GoFor Delivers (503; source sec.gov not requested).
+ JumpCrew: own site 403, one press page read (2019).
+
+REFUSED HOSTS (403; none requested again): jumpcrew.com, oxbo.com, omio.com, phocuswire.com, fintechfutures.com, carwash.com, inddist.com, naw.org.
+ Server errors, not retried: gofordelivers.com (503), wolox.com.ar (503), nylundsboathouse.fi (522). jurhq.com: DNS failure (reporting only).
+ Not requested at all, as instructed: unquote.com, sec.gov, viola-group.com, aeainvestors.com, mergr.com, crunchbase.com.
+FIGURES SEEN ONLY IN SEARCH SUMMARIES (marked kind 'estimated', source 'search snippet of ...'): Omio USD 120M Hercules credit line (debt);
+ Juvo USD 54M total; SitelogIQ USD 433M price. Also from summaries only, in text fields: Imperial Capital as owner of GO Car Wash; iQor's purchase of
+ JumpCrew (Aug 2025); the Singer Bishop -> Singer Industrial rename.
+LEADS SEEN, NOT RESEARCHED (new names from the pages): Harjavalta Group (Finland, family enterprise, about EUR 407M turnover 2023, parent of Puustelli;
+ check.py NEW); Modern Campus (NEW); Onecom (NEW); VenturEd Solutions; Rocketseat (NEW); Salsify (NEW, older sheet).
+OPEN QUESTIONS: Kakaopay Securities is probably a same-brand subsidiary of listed Kakao Pay (stake not on its page): WATCH until confirmed.
+ Dixie Toga / DT Participações: only 1996-98 data; was listed then; today's status not confirmed.
+All lines parse as JSON; no name appears twice.

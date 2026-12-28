@@ -1,0 +1,29 @@
+NOTES h764_queue (28 Dec 2026)
+REFUSED HOSTS (not requested again): about.pumb.ua / pumb.ua (403), tilebar.com (403), energycap.com (403), ownwell.com (page reader unable to fetch), wgsn.com (403), timemfg.com (503 with Retry-After 3600).
+Did not resolve in this session (reported only, nothing changed): www.honourlane.com, www.scmholding.com.
+firstglobal-bank.com answered 307 twice with no body: left.
+More refusals met later (not requested again): motion2ai.com (403), mtelo.com (503), createra.fun (503), pnt.fi (503; a guessed address).
+Never requested (launch list or lead note): unquote.com, sec.gov, aeainvestors.com, pitango.com, crunchbase.com, linkedin.com.
+Pages that opened but returned no text: vhive.ai/about, gracekennedy.com/our-companies, owlting.com, owt.swiss.
+WebSearch used: 6 of 6 (FUIB, Pacific Hydro, Time Manufacturing, Axel Arigato, OneDegree, Honour Lane).
+
+RESULT: 80 input names, each with one line. MAIN 3, WATCH 66, DUPS 11.
+MAIN (all Route C, indicators only, no revenue figure read on a page):
+  Pacific Hydro (input name Pacific Blue Australia; rebranded back; owner SPIC, Chinese state group, itself delivered in b03) - 660 MW, 150,000 retail customers (Tango Energy).
+  Time Manufacturing Company (Versalift; H.I.G. Capital) - 2,000+ staff, 9 plants, 30 service sites; indicators date from December 2021.
+  First Ukrainian International Bank (FUIB / PUMB; SCM, Rinat Akhmetov) - page-read indicators are from 2011-2018; 2025-26 assets and profit seen only in search summaries of the bank's own site, which refused (marked estimated, 'search snippet of ...'). Listing status needs a check (infobox shows 100% held by two SCM companies).
+DUPS: Le Cap (an office building), One Future Football (virtual football league: rights holder), Via Work (acquired by JustWorks 2023), RTS Gruppe (sold to Media-Saturn 2015), Endurance International Group (became Newfold Digital, IN MASTER), VideoSurf (Microsoft 2011), Vigilant Technology (dissolved 2014), Le Moniteur (part of Infopro Digital), OwlTing USA (US arm of a group check.py matches to listed OBOOK Holdings; listing not re-read), Hoosier and PACT Capital (could not be identified).
+No lead in this file came from a held source.
+
+WATCH - worth one more look (near a threshold or scale not yet shown by a figure):
+  OneDegree: USD 55M Series B read on a page; totals of USD 85M and USD 147.7M seen only in search summaries and they conflict.
+  Honour Lane Logistics (Honour Lane Shipping; Nexus Point Capital): press report of a sale considered at about USD 500M; no revenue on a page.
+  Engageware: 600+ enterprise clients in 20+ countries, no figure. Vicarius: USD 54M raised (two rounds added), 1,100 customers in 80 countries.
+  Both have two literal Route C indicators; I kept them on WATCH because the indicators describe small-ticket software businesses and stretching Route C would loosen the parameters. The build owner may decide otherwise.
+  TLC Vision (5.5 million procedures, H.I.G.), Axel Arigato (figures only in search summaries), Rubio Monocoat (EUR 60M turnover, undated).
+WATCH - no page ('no page' list, lead unverified): Motion2AI, MTELO, ITP, Project Wren, TileBar, Ownwell, OWT - a Swisscom company, Createra, Impira, Horizon Avionics, Horizon CTS, OpenDebt, PNT Group Oy, Openexus.
+  (Motion2AI and MTELO: only the IMM Investment list page, which gives a name and a link.)
+Figures seen only in search summaries and marked estimated: FUIB H1 2026 profit and assets; Axel Arigato deal price and 2020 sales; OneDegree funding totals. Mentioned in notes only, not as fin: Time Manufacturing's France Elévateur staff; Honour Lane TEU and staff.
+Things from the Clay rows that no page confirmed: PaceMate 2.3 million patients, OWT joint venture with Swisscom, ParallelStaff Inc. 5000 rank, Pacific Ag Rentals 'co-op'.
+Not done: news pages for most WATCH companies (signals_checked 'no'); parent listing status for First Global Bank (GraceKennedy), OWT (Swisscom), IWSR (WGSN's owner) not read on a page; F1 category conflicts are worded as unchecked because brief_check.md is not available (check.py only).
+check.py: every input name run with and without website, plus short and English forms and new names (Pacific Hydro, Tango Energy, Moxo, Forte, Versalift, FUIB, PUMB ...). POSSIBLE answers read and judged other companies: Outreach, Lydia, Paramount+, Prove, Forter / Forte Labs, Pacific Blue Cross.

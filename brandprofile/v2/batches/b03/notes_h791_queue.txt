@@ -1,0 +1,55 @@
+NOTES h791_queue (queue mode, 28 Dec 2026). 80 input names, every one has a line.
+MAIN 3 | WATCH 64 | DUPS 13. WebSearch used: 6 of 6. Python: system python3 (the venv named in the briefs does not exist).
+
+RESEARCHED - MAIN (3)
+- Kodiak Cakes: Route A revenue, but only a 2021 trade-press "USD 200m business" (estimated, older than three years); owner L Catterton per the same article. Low confidence.
+- Medi-Markt -> written as "Liveo Group (Medi-Markt)": Gimv release of March 2025, combined sales about EUR 150M after the merger with Unizell (group figure, forward statement), 450+ staff.
+- Tyger Home Finance (ex Adani Housing Finance; parent Tyger Capital, owner Bain Capital): Route C on group indicators (2,750 staff, 175+ branches) from one 2024 article. Low confidence, low fit.
+
+RESEARCHED - WATCH with a page (47): Sycurio, Symphony Ventures, T-Pro, Netconomy, Netrics, Systal, TolerogenixX, Tomorrow Things, Toolify (XITO), Topas Therapeutics,
+Sanlayan, Locofast, Loco, Loop Health, topi, Gale Healthcare (NurseStaffing), gaiia, doxx.net, Knock (Knockaway), U.S. Money Reserve, MDT technologies, Indecomm,
+India Collections Management, Negratin, NET OPEN, SATU Dental, Sastaticket, Pashouses, Dreambase, Dreambound, Drivetime (the voice-games app), LogicFlo AI, Persist AI,
+Pente Networks, Capi Money, TrustedTech, Trust Medically, U Devs, U.S. Medical Glove, TSMG, Payroll Inc., peroli, Sperofix, Solulim, MediaSense, MIR, Paperspace.
+Closest to a route, worth a follow-up: MDT technologies (250 staff; deal value not published; a search summary spoke of EUR 300M+ acquisition debt, not read on a page);
+gaiia (USD 62.5M Series B confirmed, earlier rounds not found: a total of USD 75M+ would be Route B); Knock (2019 "USD 400M Series B and debt" and 2022 "USD 220M debt and equity":
+equity share not stated); U.S. Money Reserve (only cumulative transaction figures); Systal and Netconomy (no figures on a page).
+
+NO PAGE (17, written to WATCH with the lead marked unverified, as brief_b04 requires)
+Futuris Automotive, Fxcm, Mediatonic, Captain Train, Sarisuki, Saturdays, NEMO, Campus Coach, Cambridge Blockchain, LogicHub, Sogepoc, Sonido Rubio,
+Trustt, Tunefind, TuTeck Technologies, U.S. Best Repair Service, U.S. Business Lending.
+For Futuris, Mediatonic and Captain Train the 'outstanding' field carries my recollection that each was absorbed by a listed group; it is labelled as NOT read on a page.
+
+LEFT OUT - DUPS (13)
+- not a separate company: Parse (Facebook), ParStream (Cisco), Calliditas (Asahi Kasei), Tabular (Databricks)
+- listed: Pemtron (KOSDAQ)
+- passive funds, not commercial prospects: India Automobiles (India Auto Ancillary Fund), INDIA KNOWLEDGE-MANUFACTURING COMPANY (Forum Synergies fund)
+- could not be identified: Future Domain, Knockout I, Knowledge Pro, Koala Investment, Path, and the four-company 1997 IFC project INCON / Cupchin / Ungheni / Floresti
+No lead in this file came only from a held source. No F1 partner, master or already-delivered name (check.py: all NEW).
+
+CHECK.PY
+Run on every name, with website, without legal suffix and under other names (Semafone, Knock, MDT technologies, Liveo Group, Tyger Capital, Indecomm Corporation ...).
+False matches to ignore: any name containing "India" or "(India)" answers POSSIBLE or IN MASTER "as Hamdard Laboratories (India)" (India Automobiles, India Collections
+Management, INDIA KNOWLEDGE-MANUFACTURING COMPANY, "Indecomm Global Services (India)"). That looks like a fault in the name key and should be looked at.
+Knock and Trainline are on the older 48-tab sheet (allowed).
+
+REFUSED HOSTS (final; not requested again by any tool)
+netconomy.net 403; clearlake.com 403; fprimecapital.com 403; epicgames.com 403; fxcm.com 403; trustt.com 403; tunefind.com 403; tygercapital.com (parked domain, forwarder answered 403);
+solulim.com (verification challenge); gobi.vc, thetrainline.com and apiarycapital.com (page text carried a bot-check marker: treated as refused);
+gimv.com/en/portfolio/medi-markt asked for a login (that page left; other gimv.com pages answer normally).
+Never requested: unquote.com, sec.gov and the other hosts on the do-not-request list; crunchbase.com; linkedin.com. The leads whose only source was unquote.com or
+sec.gov were researched from other pages (IK Partners, a Gimv release on webdisclosure.com, knock.com, FoodNavigator, company sites).
+Not refusals, just failures: t-pro.com, tutecktechnologies.com, usbestrepairs.com, payroll.co.jp/company/outline, saturdays.com, sykes.com (no connection); sarisuki.com (HTTP 525);
+404s at ikpartners.com/portfolio, aksiagroup.com/en/portfolio, adient.com press page, techcrunch.com (topi article), systal.com/about-us, tygerhomefinance.in.
+Portfolio pages that show no company names to an automated reader (nothing was done to get behind them): a16z, Summit Partners, Naxicap, Partech, USV, JMI, QED, Nexus,
+Phoenix Court, Alven, Openspace, Kima (partly), Inflexion, Waterland list page, Livingbridge list page, Five Elms (unreadable).
+All pages were read with WebFetch or with curl under a declared automated-research agent string; no browser agent, no data feeds. On the JAFCO list page the first match
+came from text embedded in the page itself (the page's own listing); only the company names and status shown there were used.
+
+THINGS FOR THE MAIN SESSION
+- DriveTime Automotive (US used-car dealer and lender, 140+ dealerships in 30 states per its own site) is NOT the lead "Drivetime" (a Canaan seed company, drivetime.fm).
+  It was not in my input and I did not research or write it; check.py "DriveTime" answers NEW. Worth queuing.
+- Liveo Group / Unizell Medicare may also arrive under their own names: same prospect as Medi-Markt.
+- Tyger Capital is the same prospect as Tyger Home Finance.
+- Search-summary figures I did NOT use: Systal 168 staff (2021); Medi-Markt EUR 50M (2018) and EUR 75.3M (2021, database); Tyger AUM figures citing ICRA (held source);
+  U.S. Money Reserve revenue estimates (USD 19M to 500M, databases); MDT acquisition debt of EUR 300M+.
+- Signals: a news page was read for Liveo/Medi-Markt, Knock, U.S. Money Reserve, MDT, Sanlayan, TolerogenixX, MediaSense (signals_checked yes); not for the others.

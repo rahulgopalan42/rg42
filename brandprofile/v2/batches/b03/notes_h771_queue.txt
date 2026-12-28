@@ -1,0 +1,29 @@
+NOTES h771_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 5, WATCH 60, DUPS 15. WebSearch used: 6 of 6.
+
+MAIN (5)
+- IEQ Capital: Route A, regulatory AUM USD 53bn at 30 Sep 2026 (own site).
+- IEM (input "IEM New" = The New IEM LLC, iemfg.com): Route C, 4,000+ staff, 3M+ sq ft added, USD 200M San Antonio plant (own press releases). No revenue published.
+- Interwell Health: Route A on the USD 2.4bn valuation of March 2022 (Cleary Gottlieb note; older than three financial years). Majority-owned by Fresenius Medical Care (listed): "majority" seen only in a search summary.
+- LP Promotion: Route A on revenue EUR 200m from the former owner Abenex's page (about FY2020, old) plus EUR 400m business volume 2023 on its own site. Owner Aermont since 2021.
+- Reazon Holdings: Route C, 675 staff (1 Dec 2026) and offices in five countries (own site). Revenue not published; listing status not stated on its site.
+
+WATCH (60): no route shown. Worth a second look: Beekman 1802 (USD 92M majority deal and USD 75-100M sales, both search summaries only, 2021); Eurozet (subsidiary of listed Agora; no page-stated annual revenue); Evanston Capital (AUM USD 4.4bn, just under 5bn); SIGG (owned by HAERS; no figure); Universal Fiber Systems (no revenue; possible 2025 change of owner); CYGNVS; Readdle; NEWLOCAL (investor page tags it "IPO": listing to check).
+
+DUPS (15)
+- F1 partner per its own site: Patrick = PATRICKS (patricks.com.au) states a partnership with the BWT Alpine F1 team; check.py answers NEW for it, so the roster should be checked.
+- In master: MMI Micro (Medical Microinstruments).
+- Not a separate company / merged away: Red Sea Global Hospitality (parent already delivered), Mist Systems (Juniper / HPE), United Subcontractors (TopBuild, 2018), GEOPARK ARGENTINA LIMITED, Geopark UJV.
+- Could not be identified: IE Mackenzie Compute, IFH Franchisee, Euro United, Euromedia, LOPPIN & JEAN, Intercept, WorkLight, Beeyard.
+
+No page (WATCH with the lead's figure unverified): Realogics Sotheby's International Realty, Razel Group, Klann Packaging, NexGen Power, Klapp, Paxel, Next Billion Tech (investor page only), Ratna Global Tech (site gave only a title).
+
+Refused hosts (not requested again): getlokalapp.com (403), rsir.com (403), paxel.co (403), redseaglobal.com (403), fiercehealthcare.com (403), costain.com (403), topbuild.com (403); eurozet.pl and agora.pl (page reader unable to fetch).
+503 (left alone): razel.co.il, klann.de, nexgenpwr.com, en.dailysocial.id, signatope.de.
+Did not resolve: sierrasensors.com, beeyard.pt, loppin-jean.com (guessed address).
+Do-not-request list respected: unquote.com, sec.gov, pitango.com, viola-group.com, portugalventures.pt, businesswire.com, mergr.com were not opened; leads from them were researched on other pages where a company could be matched.
+No lead had a held source as its only source.
+
+Figures seen only in search summaries are marked kind "estimated" with source "search snippet of <url>": Beekman 1802 (2), Paxel (1), Universal Fiber Systems staff (alt indicator). Interwell's "majority stake" and "USD 6bn medical costs" are in `outstanding`, not in fin.
+
+Method notes: check.py was run with python3 (the scratchpad venv named in the briefs does not exist) on each name with and without website, without suffix and under trading names (Glassense, Lokal, Tanknology, IEM, Radio ZET, Klapp Cosmetics, PATRICKS ...). The Inflexion portfolio PDF fetched by the page reader was read with pdftotext for the Rhead line only. Helper script: scratch_h771/w.py.
+Not done: news pages for most WATCH companies (signals_checked "no"); owner checks for IEM Holdings Group and Reazon.

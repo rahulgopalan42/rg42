@@ -1,0 +1,51 @@
+NOTES h770_queue (28 Dec 2026). Queue mode, input in_h770.jsonl (80 lines). Every input name has one line: MAIN 6, WATCH 63, DUPS 11.
+A record written under a different name than the input carries "input_name" (e.g. Queen Consulting Group -> Talent Groups, Quistor -> Broadpin,
+Parcel Perform -> Perform.AI, Renegade Spirits -> Waterford Distillery, SGH Healthcaring -> SGH Medical Pharma, REGISTER -> Register S.p.A.).
+
+REFUSED HOSTS (not requested again after the refusal):
+  quik.co.il (403); sites.google.com (login wall, Pérez Rangel's only site); beebs.app (403); forbes.com (403, lead source of Quality Coffee Products);
+  uft.com (403; reached by redirect from unitedflowtechnologies.com); interactlabs.ai (403; reached by redirect from interactgen.ai).
+Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com and the others named in the launch text
+  (they are the lead source of Katalist Group, Keeeper, Keesing, Kempf, Kico, ICAT Logistics, Ice House America, Icefall, iCreditWorks, Ideal Image, BEAT Therapeutics).
+crunchbase.com not fetched (Curology is the one Crunchbase cross-check lead).
+Not refusals: 503 answers from renalservices.com, shore.eu (twice), icefall.com (twice), katalist.group, kempf-fahrzeugbau.de, bi.ai, steadfastcapital.de (three times);
+  DNS failures for quandoo.com / quandoo.co.uk (EAI_AGAIN), qubix.tech and beat-therapeutics.com (do not resolve); pubt.io timed out; 404 on several guessed addresses
+  (curology.com/about, keeeper.com/en/company/, keesing.com/en/about-us/, icatlogistics.com/about/, ubc.com/about-us, three Wikipedia titles, IFC page for Gencau).
+No held source among the leads (checked each source against the launch list).
+
+WEB SEARCHES: 6 of 6 used (Keesing; Katalist Group; United Flow Technologies; ICAT Logistics; United BioSource; Quality Coffee Products).
+No figure was taken from a search summary: where a summary gave a number it is mentioned in `outstanding` or `exception_note` as unread.
+
+MAIN (6)
+  QoQa (Route A revenue: "167 millions" turnover 2025 on its About page, currency not stated, read as CHF) - check the currency.
+  Keesing Media Group (Route A: revenue about EUR 300M and EBITDA EUR 60M projected for 2025, NL Times citing the FT: press estimate, kind "estimated";
+     BC Partners was preparing a sale in Feb 2025, outcome not found).
+  Mimeo (Route A equity funding: "more than $100 million" in its first rounds, stated total on the company page, from 2000: very old, low confidence).
+  Curology (Route C: 6 million patients served; Walmart retail per a press headline; the Crunchbase valuation USD 1,150M and funding USD 19M are rows, not counted).
+  Quadeye (Route C: 300+ staff, 10+ offices, 100+ exchanges; own site only; low confidence).
+  ICAT Logistics (Route C: 140+ locations / 190 countries, named government programmes; own site only; low confidence; owner seen only in a search summary).
+
+WATCH (63), worth a second look:
+  UBC / United BioSource: Avista (current), administers over half of REMS programmes; database estimates seen in search put revenue at USD 410M-610M: needs one page.
+  Partly: Series B announced, amount not on the news index (press release not opened).
+  keeeper (EUR 80M revenue, Mutares page) and Shore (EUR 80M, Bencis page): Route B band, no supporting strength stated.
+  Register S.p.A.: Italian brand of team.blue, which is ALREADY DELIVERED (b03); kept and marked as a subsidiary.
+  KICO (550 staff, Mutares), Broadpin (ex Quistor, 500 experts), RAM Hotels (40 hotels), Logicall (35 offices, 12 countries), Katalist Group: one indicator each.
+  LogicMark: shares quoted on OTC Markets (inactive), revenue USD 12.5M - left in WATCH with the open OTC question noted; no case either way.
+  Distress or status notes: Quality Coffee Products (licence ended, dissolution filed), Paragen Bio, Neutral Foods, SHW Casting Technologies and Ideal Image
+  (domains lapsed, for sale or hijacked), Waterford Distillery (new owner Tennessee Distilling Group).
+
+NO PAGE (WATCH lines with the lead's data marked unverified; `sources` empty or the one page that gave nothing):
+  Quandoo, Qubix, Quik, Pérez Rangel, BEAT Therapeutics, Intelligent Machines, Gencau, iCreditWorks, Ideal Image, Neutral Foods, beebs, Quickhyre AI (title only).
+
+DUPS (11)
+  listed: Future Consumer Limited (BSE, NSE).
+  merged away / not separate: Bearer (Cycode), Etq (Reliance product of Octave Intelligence plc), mindSHIFT (acquired, per F-Prime), Renal Services (DaVita UK, 2021),
+     Eunet International (Qwest, 1998).
+  could not be identified: Unified Services (Wind Point exit 2001), Cushcraft, Eureqa (Marlin page has the name only), Icefall, Kempf.
+
+check.py: every input name NEW or POSSIBLE; all POSSIBLE matches read and found to be other companies (Curve, Wonder, Network International, Shorelight, Quikrete,
+  Unicomer, Talent International, Icatu). team.blue ALREADY DELIVERED (parent of Register). Octave Intelligence LISTED? (owner of ETQ). No F1 PARTNER hit.
+
+NOT DONE: sponsorship searches (none left); news pages for most WATCH companies (signals_checked "no"); HQ country is an assumption from the investor's country
+  for WhiteSage, Wonder Robotics, Wonder Veggies, WireX, beebs and Katalist Group, and is said so in `outstanding`.

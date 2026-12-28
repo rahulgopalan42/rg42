@@ -1,0 +1,50 @@
+h792_queue (queue researcher, 28 Dec 2026). INPUT in_h792.jsonl: 80 lines, all handled.
+Result: MAIN 7, WATCH 54, DUPS 19. WebSearch used 6 of 6. check.py run on every name with and without website, and on trading, parent and former names.
+A record whose name differs from the input name carries "input_name".
+
+MAIN (7):
+ Netzkontor (A revenue: EUR 170mn 2025 on DBAG's portfolio page; 1,500+ staff; DBAG fund majority since 2018).
+ DTEX Systems (A funding: USD 138m total stated by fintech.global, 6 Mar 2024, after a USD 50m Series E led by CapitalG; last round Mar 2024; HQ not on a page).
+ Ubyfol (UbyAgro) (A revenue, estimated: about BRL 900m for 2024, CFO quoted by AgFeed 2 Apr 2025, unaudited; IPO possible from 2027-28; owners not named).
+ MEDIFOX DAN (A transaction: ResMed paid EUR 958.6m, completed 22 Nov 2022 = USD 1,054m at the fixed rate, USD 997.5m in ResMed's release, so on the line and older than
+   three years; 700+ staff; subsidiary of NYSE/ASX-listed ResMed under its own brand; German care software, low fit).
+ KPS Global (C: 900+ employees, six US plants; owned by Viessmann Generations Group - Viessmann Group is ON THE MASTER, subsidiary kept and marked; revenue 'USD 400m+'
+   seen only in a search result, marked as a snippet figure).
+ Upgaming (C: 650+ employees, five offices in five countries; iGaming supplier; owner and seat not stated; a 1 Apr 2026 'statement on recent media reports' was not read - check).
+ BluSky Restoration Contractors, input name KPSKY (C on 2021 indicators: 900+ employees, 40 branches, 5,000 customers; Kohlberg and Partners Group).
+   CAUTION: that KPSKY is BluSky's borrowing vehicle is MY INFERENCE from the name; no page confirmed it (sec.gov off limits; one search did not find the term).
+   A reviewer should confirm or move the row to DUPS as 'could not be identified'.
+
+WATCH (54): no route shown.
+ Clay leads, bracket below thresholds: Ubitus K.K., UniAcco, UNIFY Dots, Unilink, Union Data, UCIG, Upshift, Urban AI, Urbn Leaf (cannabis retail: category blocked),
+   Stokley Capital (input US Asset Loans: the old domain redirects there), US BioUpton Int., UniPin.
+ Venture and PE portfolio names: Tacto (EUR 50m round, total not established), Dropzone AI (USD 57.4m total stated), Carbonfact (USD 17m), CarbonFarm (EUR 7m Series A Oct 2026),
+   Dryft (USD 5m), GAN Integrity (2023 Series C undisclosed), Persona AI, Loophole Labs, Sauce, Payflows, Carbonable, Pediatrix Therapeutics, TQ Therapeutics, tracekey solutions,
+   traceless materials, Phoxter, Lucidity, Pee Safe, Talos360, Taking Care, See-Mode Technologies (now a DeepHealth / RadNet unit), Photocreate, Megabad, Touhula,
+   NetZero Group (500+ staff, one indicator only), TP Food Group (about 450 staff, plants in 4 countries, no revenue: closest to a route - a revenue figure would decide),
+   Neuver Maritime (Norvestor since Mar 2025; no revenue or headcount), Krueger-Gilbert Health Physics, IMGC, Indian Infrastructure Equipment Ltd (2001 venture, present status unknown).
+ Family-business association names: STC-Trading Oy, Servi Riegos (SR Extremadura), Steel Blade.
+ no page (lead only, figure unverified): US BioUpton Int. (usbui.com did not resolve), UniPin (unipin.com 403, swa.co.id 403), Sport Tester Markkinointi Oy (no link on the member list),
+   Caracol (site returned empty text), LoveLocal (empty text), Loyalty Rewardz (503), Segari (403), Medical Senioren-Park (503; lead source unquote.com not requested),
+   Stabilimento Colbachini (site did not resolve), PharmAbcine (403; LISTING NOT CONFIRMED - check KOSDAQ before any use), Gandinnovations (TA lists it as 'Past'; existence unconfirmed).
+
+DUPS (19):
+ delivered / master: Gayosso (Grupo Gayosso, b03), Megadyne (brand of AMMEGA, master).
+ listed: Indo Rama Synthetics (India) (NSE/BSE), PharmaX (marked 'IPO' on Global Brains' page; exchange not confirmed on the company page).
+ closed or merged away: Drizly (shut by Uber, March 2024), Galtney Group (Arthur J. Gallagher, 2002), Neumayer Tekfor (tekfor.com redirects to aam.com), Section.io (Webscale),
+   Percy (BrowserStack), PatientPing (Appriss Health / Bamboo Health), Tapdaq (redirects to unity.com), Gaymer Group Europe (C&C Group, 2010), Cardiologs (Philips product page).
+ not a commercial prospect: Univerzitná nemocnica sv. Martina (public university hospital).
+ passive fund: INDIGO 1 FICAP (Capital Indigo Fund I, Mexican private equity trust).
+ could not be identified: Kona (borrower in an SEC filing), Drop (not on NEA's page as read), Lost Lake (not on Lightspeed's list), Talk Machine (not on Phoenix Court's page).
+No lead in this file came from a held source.
+
+Leads met on the way that are not in the input and nobody has researched (check.py NEW): Bamboo Health (bamboohealth.com), Webscale (webscale.com), UbyAgro group entities
+ Vitales and Bauminas Agro (covered inside the Ubyfol record), Everidge (reported merger partner of KPS Global, search result only).
+
+Refused hosts (final, not requested again): unipin.com (403), pharmabcine.com (403), segari.id (403), securityweek.com (403), swa.co.id (403).
+Server errors, not retried: capman.com (503), loyaltyrewardz.com (503), medical-senioren-park.de (503). Did not resolve: usbui.com, drizly.com, colbachini.it
+ (a researcher's report, not a request to change network settings). Not requested at all, as instructed: unquote.com, sec.gov, businesswire.com, finsmes.com, mergr.com.
+ crunchbase.com was not fetched. Empty text: caracol-am.com, lovelocal.in. 404 on guessed addresses only (not refusals): several About / news paths.
+Search-snippet figures (not read on a page, count for nothing): KPS Global revenue USD 400m+ (bnnbloomberg.ca), marked 'search snippet of ...'.
+signals_checked "yes" where a news or blog page was read: all MAIN except MEDIFOX DAN (news address 404), plus the WATCH records so marked.
+Not done: owner checks for Touhula, Taking Care, Talos360, Megabad (lead sources capman.com, LDC sitemap and unquote.com not opened); funding totals for Tacto and GAN Integrity.

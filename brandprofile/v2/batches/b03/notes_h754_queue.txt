@@ -1,0 +1,47 @@
+NOTES h754_queue (queue mode), 28 December 2026. 80 input lines, every one has a line: MAIN 9, WATCH 52, DUPS 19.
+
+RESEARCHED - MAIN (9)
+Route A: HBWM (= HB Wealth / Homrich Berg, AUM USD 18bn press figure of Oct 2024; identification is an inference, see record);
+  Industria Chimica Emiliana (EBITDA about EUR 60M 2018, deal about EUR 700M 2019: press figures, older than three years, flagged).
+Route B: Kotipizza Group (revenue EUR 68.7M from the lead's list; Orkla owns 100%, EV NOK 1,547M in 2019).
+Route C: Keylane, Harvey Tool (Harvey Performance Company), Oy Transmeri Group, Kids&Us, Viking Malt, Miller Electrical Contractors.
+News page read (signals_checked yes): Keylane (owner's news headline only), Transmeri, Viking Malt, HB Wealth. Not read for the other five.
+
+RESEARCHED - WATCH (42 with a page): Teva Naot, Metacomedy, Hirobin, MyMusicTaste, Stir Foods, Inciner8, Plastex, Mind Source, Mindbowser,
+HP Tronic AB, Comun, Ebaotech, Pathfinder Medical, Metagen Therapeutics, MyRobin, Indevis (now Argos Security), Honkatalot, Mindbreeze,
+MindHYVE.ai, Concerto, Ebbo, Kasa, Quobyte, TheGist, Metalenz, Hitwicket, mindit.io, Miquido, Qurie, Arbio, Thepanax (Panax),
+Metaphore Biotechnologies, HockeyStack, NalaGenetics, Kimeia Group, MMDSmart, Concourse, Keycare, R3DT, StoneCastle Partners, Quentic,
+Torlines Invest.
+Worth a second look: Kasa (a page-stated funding total could qualify it; firstmark.com refused), HP Tronic AB (SEK 800M revenue, Route B
+band, no supporting strength found), StoneCastle (possibly now Fiserv's: only a logo file name says so), Quentic (independent again since
+2026, new owner not named), Mindbreeze (Fabasoft relationship not stated on the pages read).
+
+no page (10, in WATCH with the lead's figure marked unverified): Hishab (hishab.co 503 twice), Aqva More (only source portugalventures.pt,
+do-not-request), Keys Asset Management (keys-am.com 503 twice), Mindbox (mindboxgroup.com 403), Mineração Morro do Ipê (host did not
+resolve), Miradati Technology (did not resolve), Pathway Care, PD&MS Energy (lead PDF unreadable), MySale Group (did not resolve; Wikipedia
+404), Payaut (did not resolve).
+
+LEFT OUT - DUPS (19)
+Part of a listed or other group, not separate: Enel Brasil (Enel), Engro Elengy Terminal and Engro Powergen (Engro), MM Follacell (MM Group),
+  Kensho (S&P Global), Stroz Friedberg (LevelBlue), Infiana (Loparex).
+Listed: AramisAuto (Aramis Group).
+Merged away or closed: KalVista (acquired by Chiesi Group), eBenX (SHPS), StonePoint Materials (site redirects to Arcosa; inferred), Arborea ('RIP').
+Not a commercial prospect: ML@UVA (student organisation).
+Could not be identified: Haystack, HBH, Teza, Energia Global International, Concord Communications, eCircle.
+No lead came only from a held source (icra, crisil, Hurun ... list in the launch text): none of the 80.
+No check.py answer was IN MASTER, ALREADY DELIVERED or F1 PARTNER for an input name. POSSIBLE answers read: Harvey (different company),
+Energia Group (different), Kasapreko (different), Concor (different). Kotipizza's parent 'The European Pizza Company' answers IN MASTER as
+'European Pizza Group' (Capacity To Confirm): Kotipizza kept and marked.
+
+ACCESS
+Refused hosts (not requested again): mindboxgroup.com (403), firstmark.com (403).
+Never requested (launch list): unquote.com, sec.gov, pitango.com, portugalventures.pt, businesswire.com, mergr.com (leads for Inciner8, Indevis,
+Industria Chimica Emiliana, Infiana, Harvey Tool, Haystack, HBH, HBWM, Teza, Aqva More rest on them). No crunchbase.com page fetched.
+Server errors, left after at most two tries: hishab.co (503), infiana.com (503), keys-am.com (503), largestcompanies.com company page (503).
+Hosts that did not resolve from this session (reported only; some were guessed addresses that may not exist): mysalegroup.com, payaut.com,
+concertocard.com, miradati.com, ipemineracao.com.br.
+Empty pages: harveyperformance.com, icepharma.com, quobyte.com/company, metagentx.com. Wikipedia answered once (Naot) and 404 once.
+WebSearch: 6 of 6 used (Harvey Performance, HP Tronic AB, Keylane, HB Wealth, Infiana, ICE). Figures seen only in search summaries were not
+entered as figures (Keylane revenue estimates, HB Wealth 'over USD 30bn', Infiana 800 staff, HP Tronic 2023 turnover): they are in
+'outstanding' or 'exception_note' as such.
+check.py was run with the system python3 (the venv named in the briefs does not exist in this container).

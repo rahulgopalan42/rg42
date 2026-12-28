@@ -1,0 +1,44 @@
+NOTES h772_queue (queue mode), 28 December 2026. Input: 80 leads. Every lead has one line.
+
+RESEARCHED
+MAIN (5): Reliant Real Estate Management (Route C: 100+ properties, USD 1.6B AUM); GFCL EV Products (Route A parent backing: Gujarat Fluorochemicals 96.87%, IFC equity about USD 50M, project about USD 709M);
+  iM Global Partner (lead "IM Square"; Route A, AUM USD 46.4bn March 2025, IK Partners page); Acuity Analytics (lead "Knowledge Services"; Route C: 7 countries, 500+ clients, Permira page of Jan 2023);
+  LV Overseas / Léon Vincent (Route C: 1,305 staff, 69 offices; revenue EUR 80M in 2022).
+WATCH (59), no route shown. With a page read: Model Medicines, Rhino Products, BeMyEye, Next Biomedical, IntrCity, Pending AI, uPerform, Lussier, Georgian Glass and Mineral Water (Borjomi; 1997 page only),
+  Laamo, RemoExperts, Evaran, Simreka, Benvic, Arnon Tadmor-Levy (lead Yigal Arnon & Co.), NEXTA, US MED, Renascent (USD 100M sales, 300+ staff: exceptional band, no supporting strength stated), Molecular Stethoscope,
+  RightSpend, Sinnex, BERD, YouAppi, Mirai-no-Genba (lead nextgenba), Perx, US Ocean, Lyovel, Getmobil, Raksa Catering, ResiHome, Resolver, Resolvion, RiverRidge, siOPTICA, Bergamotte, Yvel, USA DeBusk, Lébénoïd,
+  Kom-Eko, Ralento, Lundén, Restore Robotics, Resulticks, RevInfotech, Evolution1, Monark Markets, RMS International, SIRION Biotech, Groupe Berkem.
+  Closest to a route: Benvic (six countries, "largest independent European PVC compounder": own statements only; a page-stated revenue would probably qualify it) and IntrCity (600+ routes, 14M monthly users: one investor page).
+NO PAGE (WATCH, nothing verified; b04 rule that a company is not dropped because pages will not open): Silkeborg Data (404s), Yehuda Matzos (site 403), RelyCircle (503 twice), Cymbal (site 403),
+  iNurture (503 twice), People Squared (portfolio page paging not reachable), Renovo Financial (empty page), Perx Health (503 twice), D2G Oncology (not on the investor page; guessed host did not resolve), rhubarb (503 twice).
+
+LEFT OUT (DUPS, 16)
+Listed: CytomX (check.py LISTED?; stock information page), Nextin (KOSDAQ 348210, from search results).
+Merged away / not separate: Klingel (joined Elos Medtech Dec 2023), Modis Therapeutics (Zogenix), Cyral (Varonis, IN MASTER), Eversholt (Beacon Rail, ALREADY DELIVERED, since 20 Jan 2026; operates under the Beacon brand),
+  IO Turbine (Fusion-io), Kolon Water & Energy (renamed EMC; SK E&C bought 100% Dec 2020), Evive (bswift), Moleculo (Illumina), Ionic Microsystems (Global Edge Software 2005), Renault Digital (unit of Renault; no page).
+Could not be identified: IG Investment, IG Investments, IH Elevate (borrower names from lender filings on sec.gov, which was not requested), Gerling Credit Insurance Group (2001 IFC project sponsor).
+No lead came only from a held source. No rights holder among the leads.
+
+QUESTIONS FOR THE BUILD (not decided by me)
+- Next Biomedical and Groupe Berkem: listing status not confirmed on a page; both may be listed. Verify before either is used.
+- SIRION Biotech and Evolution1: investor pages show an exit / an old description; both may have been absorbed by listed groups (not read on a page).
+- Resolver: the lead's source address says "a Kroll business"; Kroll is ALREADY DELIVERED. resolver.com names no owner. Kept on WATCH with the parent marked "requires verification".
+- YouAppi: asset names on its site carry "Affle"; ownership not stated.
+- iM Global Partner: that "IM Square" is its former name is my reading (not on a page read). Acuity Analytics: that "Knowledge Services" is Moody's Analytics Knowledge Services rests on search summaries plus Permira's page.
+- Georgian Glass and Mineral Water (Borjomi): current ownership not read; needs a compliance check before any use.
+- Elos Medtech (owner of the former Klingel Group; check.py NEW) is not in my input and was not researched: a lead for a later file.
+
+ACCESS
+Refused hosts (final, not requested again): intrcity.com (403), cymbal.xyz (403), yehudamatzos.com (403), acuityanalytics.com (403; reached by redirect from acuitykp.com).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, finsmes.com, businesswire.com; also avcj.com (lead's source; not opened), crunchbase.com.
+Server errors, not refusals (503, tried twice some minutes apart, then left): rhubarb.co.uk, relycircle.biz, inurture.co.in, perxhealth.com. eversholtrail.co.uk/about/ gave 503 once (other pages of that site answered).
+Hosts that did not resolve from this session: renault-digital.com, www.ids-borjomi.com, www.d2gonc.com (the last was a guessed address). Reported only; nothing was changed.
+404s: axcel.com/companies/silkeborg-data, lsvp.com/portfolio/, IFC project page for Getmobil (SII/51726), benvic.com/key-figures/, a guessed egsoftware.com page.
+The Eversholt FY2025 annual report is a PDF on the company's own site; the page reader could not parse it, and I read its first eight pages from the copy the reader itself kept (no page saved by me).
+Wikipedia was not requested. No search engine results page was fetched. WebSearch used: 6 of 6 (Eversholt; iM Global Partner; IG Investments Holdings; Kolon Water & Energy; Knowledge Services / Equistone; Next Biomedical and Nextin listing).
+Figures seen only in search summaries (iM Global Partner AUM of about USD 41bn to 45.8bn at later dates; Kolon deal values) were NOT written as figures.
+
+NOT DONE
+- News pages: opened only where the home page itself carried dated news (signals_checked says which); no separate newsroom fetch for most WATCH companies.
+- Sponsorship searches: none (search allowance used on identification). One sponsorship noted from a company page: Kom-Eko with speedway club Motor Lublin.
+- check.py was run on every name with and without website, without suffix and under alternative names; brief_check.md was not available.

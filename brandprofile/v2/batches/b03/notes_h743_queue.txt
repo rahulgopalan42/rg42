@@ -1,0 +1,64 @@
+NOTES h743_queue (queue mode), run of 28 Dec 2026. Input: in_h743.jsonl, 80 names. Every name has one line.
+check.py run on every name with and without website, without legal suffix and in trading-name form (scratch_h743/check2.txt).
+
+RESEARCHED
+MAIN (10): CDH Investments [input: DINGHUI EQUITY INVESTMENTS MANAGEMENT (TIANJIN)] (A, AUM RMB 138bn, own site);
+  iQera (A, EUR 271M cash revenue and EUR 120M cash EBITDA, LTM Dec 2025, own site);
+  Gigamon (A, USD 1.6bn take-private by Elliott and QIA, Dec 2017: OLD figure, no current revenue published);
+  Glacier Global [input: Ysco] (A, EUR 582M net sales 2025; ysco.be redirects to glacierglobal.com; formed 2025 from Ysco and
+    Gelato d'Italia, owners Davidson Kempner and Afendis);
+  Goltens [input: Goltens Oslo AS] (C: about 1,000 staff, 14 countries; agreed sale to HD Hyundai Marine Solution, Oct 2026:
+    once closed it is a subsidiary of a listed Korean group);
+  Sharps Bedrooms (A, underlying EBITDA GBP 27.9M FY2025; turnover GBP 125.8M FY2024; trade press reports of the accounts);
+  Zeeman [input: Zeeman Textiel Supers, the Belgian company] (A, net revenue EUR 806M / consumer revenue EUR 984M 2025; owner not read);
+  Instabee [input: Instabox Sweden AB] (A only on the 2022 merger value of SEK 18bn, which is old; implied value today about
+    SEK 3.6-4.4bn; 2025 revenue SEK 2,103M seen only in a search summary: marked estimated / search snippet; conf low);
+  Shermco Industries (A, about USD 1.6bn sale to Blackstone, completed 27 Oct 2025);
+  Deutsche Fachpflege Gruppe (C: over 13,000 staff; about 90 nursing services, 11,000 clients; owner not stated).
+WATCH (59): see file. With some page read: VU Security, Nuada, Akridata (acquired by Dimaag-AI), Spines, Goodscore, Waid, Clozd,
+  Pixel Photonics, Pixel-Flo, Nordic Fish Oy (Kalaneuvos), IT Path Solutions, Cyderes [input: Herjavec Group], Noriega, IT People
+  Innovation, Ithaka, I-ROX, Alassio, SpotItEarly, Manifest Global, Warren, Irestal, Domenia Credit, Herrmans, GlassPoint,
+  Pimentón La Chinata, Itility, ITMC Systems, iVascular, Club Feast, Ocean Crest Marine, Alba Robot, PaySense [input: Gopaysense],
+  Manuka Health, Shore Excursions Group, Iron Path Capital, Doshion, Hiperbaric, Nostokonepalvelu, Ivideon, IXOPAY,
+  Japan Remit Finance, Leijona Catering, Cluely, Devin, PitPoint, LUXA, HyTrust, iControl Networks, Hereford Contract Canning,
+  Lumirich, Deutek (the last seven: investor page only).
+
+NO PAGE (WATCH, lead figure marked unverified): ISS- Israeli School of sales; IT-lead; Manettas Seafood; Gills Point S; GoodShip;
+  Spott; Welle Laser; LBC-Frakt i Värmland AB. Investor page only, company page not opened: HyTrust, iControl Networks, PitPoint,
+  LUXA, Lumirich, Deutek, Hereford Contract Canning.
+
+LEFT OUT (DUPS, 11)
+  IN MASTER: Cloud Captain Inc. (d/b/a Helium) = Helium (helium.com).
+  Not a separate company: Isuzu Australia Limited (Isuzu Motors, listed); ZF CV Systems Europe and ZF Wind Power Antwerpen
+    (ZF Friedrichshafen is IN MASTER; judged from the names, no page opened).
+  Merged away: IQAP (Avient); Derivix (FlexTrade); Luxola (exit by M&A, entry links to sephora.sg).
+  Closed / compliance: DiViNetworks (its domain shows an FBI seizure notice).
+  Could not be identified: Sextant Education; Global Academic Group; Occam (Livingbridge: realised, 'now Edit').
+  Held-source leads: none in this file.
+
+POINTS FOR THE BUILD / THE USER
+  - Ivideon: origin unconfirmed (compliance field): check for Russian origin before any use. Not checked on a page.
+  - I-ROX: the lead mixed two companies; the record is the mining-technology I-ROX (i-rox.com); the Clay row (i-rox.net, Israel)
+    is another firm.
+  - Pixel-Flo is in Sheffield (UK), not Germany; iVascular is in Barcelona, not Germany; IT Path Solutions' site says HQ USA.
+  - Cyderes / Herjavec Group: the pages opened do not mention Herjavec; the link is from the lead only.
+  - Sharps: owner not confirmed on a page (Sun Capital still lists it; a search result names Epiris).
+  - Zeeman: net loss and the plan to close about 150 stores were seen only in search results (twinklemagazine.nl answered 503).
+  - Gigamon and Instabee qualify on old transaction values (2017, 2022): flagged in exception_note.
+  - Glacier Global signal date: the site says 'formed in 2025' without a month (written 2025-01).
+
+REFUSED OR NOT OPENING (not requested again)
+  403: sharps.co.uk, zeeman.com, blackstone.com, gopaysense.com.
+  503: pitpoint.nl, nordicfish.fi, gillspoints.com, noriega.es, deutek.ro, wellelaser.com.br, hytrust.com, twinklemagazine.nl.
+  404 on the page tried: gigamon.com (about, leadership), en/nl.wikipedia.org (Gigamon, Zeeman), glacierglobal.com (/en, /news),
+    manettas.com.au, clozd.com/about, itility.nl/en/about-us, ixopay.com/about, ivideon.com/about, shoreexcursionsgroup.com (about),
+    instabee.com (/press, /newsroom), hiperbaric.com (one guessed address), prnewswire.com (one guessed address).
+  Did not resolve in this session (reported only; no setting was changed): herefordcontractcanning.co.uk, it-lead.eu, lbc-frakt.se,
+    albarobot.eu, doshion.com, goodship.com, lumirich.com, icontrol.com, beilinalex.com, sextanteducation.com.
+  Not requested at all (standing list): unquote.com, sec.gov, trendstop.levif.be, aeainvestors.com, viola-group.com, businesswire.com.
+  Pages that showed nothing useful: irestal.com and lachinata.es (empty), bvp.com portfolio (no list), breakthroughenergy.org,
+    sagard.com portfolio (Iron Path Capital not on the page read), elliottmgmt.com.
+
+WEB SEARCHES: 6 of 6 used (Gigamon; Zeeman; Instabee twice; Shermco; Sharps). Figures from search summaries were used only after the
+  page was opened, except Instabee's 2025 revenue, which is marked as a search snippet.
+NOT DONE: news pages for CDH Investments, iQera (no items shown), Glacier Global (404); sponsorship searches (no searches left).

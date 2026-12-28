@@ -1,0 +1,31 @@
+NOTES h756_queue (28 Dec 2026). 80 input names, every one has a line: MAIN 5, WATCH 62, DUPS 13.
+Python: the venv named in the briefs no longer exists; system python3 -I was used for check.py. WebSearch: 6 of 6 used.
+
+RESEARCHED - MAIN (5)
+- Koesio (Route A, revenue > EUR 1.2bn 2024, press quoting the company; 4,500 staff; Montefiore minority since 2023).
+- Kommunalkredit (Route C: total assets EUR 7.3bn at 30 Jun 2026, new business > EUR 1bn in H1 2026; Altor majority; H1 2026 profit only EUR 1.4m). Bank total assets are not AUM.
+- INITIO Parfums Privés (Route C: retail sales USD 220m 2026 per trade press = retail value, marked estimated; Artessence / Advent; Advent in exclusive talks to sell to Puig, closing Q2 2027: would then be a brand of a listed group).
+- Neuron (Route B: stated total USD 77.7M, last round April 2022; nothing later read; low confidence).
+- Archy (Route B: rounds on the Alven page add to USD 75M, last USD 50M Series C Sept 2026; a round may be missing from the list).
+RESEARCHED - WATCH with a page (49): no route shown. Notable: Sustana (mills, Hivest 2026, no figure), Healthspan (GBP 50M 2021, Orkla Health; rugby supplier deals), Edlio, Edgewater Markets, HealthDrive, Hotelogix, MuscleFood, Musely, Raw Fury.
+Flags inside WATCH lines: Arcure (site links to arcure-bourse.com: probably listed, not confirmed); EQUITY BANK CONGO (believed same-brand subsidiary of Equity Group Holdings, not read on a page); Real Machinery (Wihuri logo in footer; Wihuri delivered b03); MuteSix and Phlexglobal (owner not stated; Phlexglobal links to Cencora); MWR Financial (network-marketing model); Palkkiyhtymä (may be a passive family investment vehicle).
+
+NO PAGE (WATCH, lead unverified, no figure): Infrata, Healthcomp, Petrotechnics, Editshare, Infratech Bau, Kokoon Animal Shop, Eritrea - Tesinma, Contact Networks, mgram, Homerun, MI-6, Educaedu, MTailor.
+
+LEFT OUT - DUPS (13): TradAir (ION product), KODEN (= Koesio), Ensto Finland Oy, Raumfeld (Teufel), Euroclear Nordics AB, Hydro Extruded Solutions AS, Helsingin Osuuskauppa Elanto (S Group), Pharmaspectra (IQVIA), Traiana (OSTTRA), Surgis (acquired 2006), Supply Source Enterprises (now Hospeco Brands Group), Innere Medizin and HeartHealth (could not be identified).
+Ensto Finland, Euroclear Nordics and Hydro Extruded Solutions were judged from the name plus check.py, not from a page.
+No lead in this file came only from a held source (none researched or skipped for that reason). Several leads came from investor site maps (FTV, BGF, Marlin, Great Hill): the investors' ordinary portfolio pages were read instead where they opened.
+
+REFUSED / NOT OPENING HOSTS (each requested once, not again)
+- 403: ensto.com, euroclear.com, personifyhealth.com, mtailor.com
+- 429: editshare.com
+- 503: infrata.com, sustanagroup.com, koden.fr, petrotechnics.com, kokoonshop.fr, capman.com
+- did not resolve: supplysourceenterprises.com, palkkiyhtyma.fi, neuroglee.com (reporting only)
+- 404 pages: kommunalkredit.at (two guessed paths; other pages of the site opened), palingranit.fi/en and /fi (home page opened), IFC project 8224
+- empty pages: neuron.sg, healthcomp.com, lonsdalecapital.com/portfolio, equitygroupholdings.com/cd, educaedu.com (title only), conntour.com (title only)
+- not requested at all: unquote.com, sec.gov, viola-group.com, altor.com, pitango.com, businesswire.com, crunchbase.com, linkedin.com
+Kommunalkredit's half-year report PDF was fetched with WebFetch from its own site; the text was read from the copy WebFetch saved (pdftotext), not stored in the batch folder.
+
+FIGURES SEEN ONLY IN SEARCH SUMMARIES (not used as figures; named in 'outstanding'): Kommunalkredit FY2025 (total assets EUR 6,998m, profit after tax EUR 13.5m, Altor 80%); Heliaq spin-off from Koesio (EUR 350M); Artessence / Puig price (about EUR 1.2bn for 75%); Sustana 255,000 short tons of pulp and De Pere HQ.
+
+NEW LEADS SEEN, NOT ON THE INPUT, NOT RESEARCHED: Parfums de Marly / Artessence (check.py: Artessence NEW), Hospeco Brands Group (NEW), Personify Health (NEW), Swoop (NEW), EDGYN (NEW), Sphera (NEW).

@@ -1,0 +1,23 @@
+NOTES h761_queue (28 Dec 2026). Queue mode, input in_h761.jsonl (80 lines).
+REFUSED HOSTS (not requested again): emarketer.com (403).
+Not requested at all (launch list): unquote.com, businesswire.com, sec.gov and the others named in the launch text.
+Pages that answered 404 (not refusals): novicell.com/en/about/, investindustrial.com current-investments page, masymas.com/es/quienes-somos. nzbus.co.nz: redirect loop.
+More REFUSED HOSTS met during the run (each requested once, not again): seafoodsource.com (403), whitecase.com (403), finextra.com (403), confirm.com (429; reached through the elucidat.com redirect), alimarket.es (company figures behind a pay wall; the open part of one page was read).
+Server errors, left alone: octally.co.il (503), laboratoire-icare.com (503), phz.fi (time-out twice).
+Hosts that did not resolve in this session (reported, nothing changed): nugendiagnostics.com, irmarfer.pt, elumensolutions.com, power2contact.co.uk, piensosdoher.com, emobus.com.
+WebSearch used: 6 of 6 (Hissho Sushi, Atida, masymas / Hijos de Luis Rodríguez twice, ISI Markets, Irmarfer).
+
+RESULT: 80 input names -> MAIN 7, WATCH 57, DUPS 16.
+MAIN: Lilac Solutions (A, equity USD 295M: Series B 150M 2021 + Series C 145M 2024, both on the company news page, added by me),
+ Labomar (B, revenue EUR 135M FY2025, +34%), Hijos de Luis Rodríguez (A on a 2017 revenue of EUR 177M: old figure, flagged),
+ Hissho Sushi (C, 2,200 locations; no revenue on a page), Atida (C, 4M+ customers, nine countries; no figure),
+ ISI Markets (C, 540 staff and 19 offices as of 2020; no figure), OceanBase (C, 4,000+ customers and analyst rankings; Ant Group affiliate).
+ The four Route C records have conf low: the builder may prefer to treat them as watchlist.
+FOR THE DUPLICATE REVIEWER: Hijos de Luis Rodríguez S.A. (Asturias) vs the delivered "masymas (Fornés)": separate companies sharing the masymas brand (El Español, 2018). check.py with masymas.com says ALREADY DELIVERED; without the site it says NEW.
+ OceanBase's parent Ant Group is on the master.
+LEFT OUT (DUPS): listed: Mobirix, The Grounds Real Estate Development. Merged away / not separate: NZ Bus (Kinetic), LigoCyte (Takeda), Valtech (Edwards), OccuRx (Certa), REUM (Grammer), Texas Honing (PCC Energy Group), OIL (Vistra). Same company: Hissho = Hissho Sushi.
+ Could not be identified: Himalaya, Iambic, Icarus, IBO, Emobus, "Portfolio Companies" (a heading, not a company).
+NO PAGE (WATCH, lead marked unverified): NuGen Diagnostics, Numentica, Octally Integration, Elucidat, Elumen Solutions, Laboratoire Icare, Power 2 Contact / Credit Solutions; member-list only: PHZ.fi Full Stack, Piensos Doher.
+Leads whose source was unquote.com or sec.gov (Irmarfer, Isdi, ISI, HighRoads, Himalaya, Hissho): the source page was not requested; researched from other pages.
+Not done: news pages were read for only about a dozen companies (signals_checked yes); most watchlist start-ups got one page. F1 ties: check.py only; the OceanBase category note was not checked against the roster. Irmarfer's article names Formula 1 among events it has built structures for (supplier, not sponsor).
+Search-summary figures NOT used as facts: Hissho revenue USD 211.4M (Prospeo), ISI 2018 purchase price USD 180M, Irmarfer EUR 36M for 50% (2025), HLR store counts 53 own / 77 franchised.

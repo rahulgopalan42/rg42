@@ -1,0 +1,19 @@
+NOTES h776_queue (queue mode, 28 Dec 2026). Input: 80 names. Every name has one line.
+MAIN 2: Marlow Foods (Quorn; Route A on documented parent backing from Monde Nissin; revenue GBP 184.5m seen only in a search summary, marked estimated), Datavisor (Route B: USD 80M added from two page-stated rounds, 2018 and 2022; support: 3x ARR growth FY22).
+WATCH 59: 41 with at least one page read, 18 with no page (see below).
+DUPS 19: listed 1 (Making Science); on the master or delivered 3 (Gorenje; Scandit Latam and SDC Poland as regional units); branch of a listed company 1 (Gran Tierra Colombia); renamed into its parent 1 (Sonormed); closed or merged away 5 (Nervana, Bime, July Systems, EYP MCF, Extricity); could not be identified 8 (Polymath, Popapp, PowerCore, Jumprope, Navra, infotech, Infra Svcs, INGENYX).
+No lead came only from a held source.
+
+NO PAGE (WATCH, nothing confirmed): SCB TechX, SE Semana Económica, SEA MEDIA GROUP, SeaHealthTech, Satchel, Jugnu, Infostretch, Extramed, NovAccel, Datavolo, Schenck MPT, Lacon Electronic, Bio Aurum, novshi, JustExcelerate, BioClec, SciptSwitch, Green Charcoal.
+NOT ATTEMPTED beyond the lead (ran out of time; a later run should open the investor page): NovAccel, Bio Aurum, novshi, BioClec, Green Charcoal, INGENYX, Navra.
+POSSIBLE DUPLICATES TO DECIDE (not confirmed on a page): Infostretch = Apexon (delivered b02)?; Schenck MPT part of Qlar (delivered b01)?; Lacon Electronic now Incap (listed)?; SEAT CODE is an in-house unit of SEAT (on the master) and is in WATCH with that note; SCB TechX probably a unit of listed Siam Commercial Bank.
+
+REFUSED HOSTS (not retried, no other tool used): mait.de (401), scbtechx.io (403), semanaeconomica.com (403), sustainabilityreports.com (403), snowflake.com (403), agfundernews.com (403).
+Not requested at all (launch list): unquote.com, sec.gov, aeainvestors.com, altor.com, companydata.dk, mergr.com, businesswire.com, finsmes.com. crunchbase.com not fetched.
+Did not resolve from this session (reported, not a request to change settings): jugnu.pk, www.satchel.com.
+Server errors: leadim4u.com (503), seahealth.tech (500), schenck-mpt.com (503). 404s: IFC Gold Ridge page, datavisor.com/company, billogram.com/en/about-us, embryolisse.com/en, teamsatchel.com/about, scandit.com/about, several Wikipedia titles. Empty page: verdesian.com, incapcorp.com/de.
+Wikipedia answered normally (Nervana, Gold Ridge Mine, Quorn, Peregrine Systems, Snowflake, Zendesk, Cisco and HP acquisition lists).
+
+WebSearch: 6 of 6 used (Vernacare, Sonion, Quorn/Marlow Foods, DataVisor, Verdesian, Veritran). Figures seen only in search summaries are marked kind "estimated", source "search snippet of <url>": Marlow Foods revenue, Sonion entity revenue, Veritran valuation, Verdesian employees.
+Caveats: news pages were read for 12 records (signals_checked yes); the rest have signals_checked no. For Datavisor the second fin line is one of the two rounds inside the first line's sum: do not add them. Nave Bank's "operating_budget" fin line is its total assets (bank balance sheet), labelled so in value_orig. Monde Nissin and Samyang Holdings listing status were not read on a page (check.py matches listed names).
+check.py run on every name with and without website, and on short and English forms (python3; the brief's venv path no longer exists).
