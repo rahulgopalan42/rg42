@@ -1,0 +1,37 @@
+NOTES h896_queue (28 Dec 2026). Input 80 names. MAIN 1, WATCH 61, DUPS 18. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (1): Vortex Companies (Route C: 1,700+ employees, 50+ locations, both on its own About page; owner not named on a page).
+WATCH (61): no route shown. With a page-stated figure below threshold: Protex AI (USD 54M raised to date), Mighty Networks (USD 50M round 2021),
+ iSTAR Medical (EUR 40.1M Series C 2019), IXI Eyewear (EUR 33M 2025), proSapient (USD 10M Series A), Malou (EUR 10M, headline only),
+ Protection Group International, Provenance Brands. One indicator only: Revecore (1,300+ hospital clients), Revenuewell (11,200 practices),
+ Retiree First / LaborFirst (435,000 lives), Itineris (167 staff), Virginia Tile (brand of Artivo Surfaces, Transom Capital; 18 states).
+ Subsidiaries of listed groups kept with the parent marked: MakeLeaps (Ricoh), Hosoda (Haseko Group), Honda Tsushin Kogyo (MinebeaMitsumi).
+ Mindbloom: only figure is a Clay bracket (unverified).
+
+LEFT OUT (DUPS 18)
+ already known: Hitachi Koki (ALREADY DELIVERED as HiKOKI), Hitachi Metals (IN MASTER as Proterial), Vue Entertainment (IN MASTER as Vue International).
+ listed: Viridian Therapeutics, Restoque (Veste, B3: LLIS3).
+ merged away / not a separate company: Hitachi Chemical (Resonac), Mailjet (Sinch), MadKudu (site redirects to HG Insights), MileIQ (Bending Spoons app),
+  iWelcome (OneWelcome, Thales), Make me Reach (Paragone), Returnado (nShift Returns), Human Associates Holdings (MBK Wellness / Mitsui & Co.).
+ could not be identified (bare borrower names from lender filings on sec.gov, which is not requested): Viper, Vista, VPP, VRS, VSG.
+
+NO PAGE (written to WATCH with nothing confirmed)
+ Midstream Technolgies, Mighty AI, MiiM, Mandriva, Januus, Magnomics, HIKARI FURNITURE, Return Path, Mainframe (empty page), GUPPY's (site redirects to medley.jp; merger not confirmed),
+ Hitachi Zosen Fukui (H&F page does not confirm the former name), Irmos technologies and Jaipur Robotics (ranking entry only), MightyTV (investor profile only).
+
+QUESTIONS FOR THE CHECKER
+ Retail Merchant Services: careers link goes to teya.com and Teya is IN MASTER; if RMS is Teya's unit it is a duplicate. Not confirmed on a page.
+ Viridian Therapeutics: put with DUPS as listed on the strength of its own investor pages (Stock Quote, SEC Filings); the exchange was read only in search results.
+ Respect Sport: hq_country "Canada" is my assumption, not on a page.
+ Honda Tsushin Kogyo: may have been absorbed/renamed inside MinebeaMitsumi (site under maintenance).
+ mama health: lead said Italy, site says Berlin.
+ Virtex: check.py notes a 'Virtex' logo on the Spa-Francorchamps partner page; not checked whether it is this Texas company (unlikely).
+
+REFUSED HOSTS (in order; none requested again)
+ 1 myvue.com (403)  2 hbsdealer.com (403)  3 residex.com (403)
+Not requested at all (do-not-request list): sec.gov, jpx.co.jp, portugalventures.pt.
+Errors that are not refusals, not retried: provenancebrands.com 503, magnomics.pt 503, humanassociates.com 503, nasdaq.com 503; htk-jp.com maintenance page;
+ irmos-technologies.com, hikarifurniture.co.jp, januus.com did not resolve (these hosts may not exist; reported, no settings change asked).
+ 404 on guessed paths: en.wikipedia.org (Koki_Holdings, Viridian_Therapeutics), several company sub-pages.
+No lead in this file came only from a held source. No scratch pages saved; scratch_h896/ holds the name list and the writer script.

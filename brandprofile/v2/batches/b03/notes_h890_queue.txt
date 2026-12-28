@@ -1,0 +1,34 @@
+NOTES h890_queue (queue mode, 28 Dec 2026). Input 80 names; every name has one line. MAIN 6, WATCH 50, DUPS 24.
+
+MAIN (6)
+- Aoki Asunaro Construction (input: Asunaro Aoki Construction Co., Ltd.): Route A, revenue JPY 91.0bn year to March 2026 (company results page).
+- APLUS (input: APLUS FINANCIAL Co., Ltd.): Route A, consolidated operating revenue JPY 106,635M year to March 2026. CAUTION: read on the company's recruiting profile on Mynavi, not in its accounts (aplus.co.jp 503 twice; sbishinseibank.co.jp refused). Owner and the APLUS FINANCIAL / APLUS relation not read on a page.
+- Benefit One: Route A on transaction value (about JPY 292bn paid by Dai-ichi Life Holdings, 2024). CAUTION: one third-party page (the-shashi.com), marked estimated; company site refused; revenue not read. If a purchase price of the company itself is not to count, this record belongs in WATCH.
+- Quantum Health: Route C (2,000 staff; 570+ employer clients, 20M+ members), both from its own page.
+- Quality Collision Group: Route C (105 locations in 13 states; 1,000+ staff), own pages.
+- True Environmental: Route C (about 700 professionals; ENR Top 200 Environmental Firms no. 119 as stated by the company). Owner not found.
+
+WATCH (50): q4, Homeday, Manifest Law, Omegga, Homebot, Latent Labs, qbees, Omi, Oneleet, Lattice Medical, Manifold, Omnipresent, Hopsworks, LaunchKey, ARTE GENESIS (Arte Salon Holdings), Tronair, ManiMe, Qive, Hosted.ai, Launchmetrics, Asahi Industries, TRP Infrastructure Services, Mantium, QTC, how.fm, Le chocolat des Français, Maribel Health, Qualifacts, Opal, Le Fourgon, OpenDialog, Hubro Therapeutics, Leadzai, BEENOS, Marker Learning, Qualus, Hula Earth, Leaf Space, OpenRent, Leally, Boso Oil and Fat (revenue JPY 17.7bn, Route B band, no support read), Martian, OpenTrade, BrainPad, OpenX, HVR Cardio, Leanspace, Broccoli, Quantum Workplace, Oppo Brothers.
+Most are early-stage venture portfolio names with no figure on any page read.
+
+no page (WATCH with nothing of their own read): TRP Infrastructure Services (trpinfra.com 503 twice; sec.gov lead), LaunchKey (host did not resolve), Leally (503 twice), ManiMe (503), Omnipresent (403), Homeday (403; one press article read), Hubro Therapeutics (host did not resolve), Omegga (no site found).
+
+DUPS (24)
+- already known: Trucordia Insurance (ALREADY DELIVERED), Tufin Software North America (Tufin ALREADY DELIVERED), Truck-Lite (brand of Clarience Technologies, ALREADY DELIVERED), Asatsu-dk (ADK Holdings IN MASTER; former name not stated on the page read).
+- not a separate company / merged away / closed: Apic Yamada (Yamaha Robotics, 100% Yamaha Motor), Onum (CrowdStrike), OpenGamma (Trading Technologies), Qiave (WatchGuard), Quantile (London Stock Exchange), Humanity (TCP Software product), Leanplum (redirects to CleverTap), Match.com (Match Group brand), HSG Alliance (holding vehicle), Hundeland (shop closed, redirect), Manifest OS (same company as Manifest Law).
+- could not be identified: Triple JJJ Lube, Triwizard, TSYL Corporate, Tungsten Health, Turbo (sec.gov loan-schedule names, no figure), Mariner Health Group, MarketXT, Martin & Co (AIS Network), Quantitative Analytics (investor lists with no description).
+- held-source leads: none in this input.
+
+REFUSED HOSTS, in order (not requested again): homeday.de (403), sumeruequity.com (403), corp.benefit-one.co.jp (403), omnipresent.com (403), sbishinseibank.co.jp (403).
+HTTP 503 (left after a second try, not read by another tool): aplus.co.jp, trpinfra.com, leally.com, manime.co (one try).
+Did not resolve in this session: hubrotx.com, launchkey.com (reported only; no setting was changed or requested).
+Not requested at all (do-not-request list): sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com, globenewswire.com, mergr.com.
+No curl, no script fetch; WebFetch only. No crunchbase.com page.
+
+WebSearch: 6 of 6 used (Q4 ownership; Benefit One; Quantum Health owners; Tronair owner; Homeday; APLUS). No figure was taken from a search summary; where a summary is mentioned in 'outstanding' it is labelled as such.
+
+Not done / open
+- News pages read only for: Aoki Asunaro, Quantum Health, Quality Collision Group, True Environmental (undated), and from home pages for Hopsworks, BEENOS, Boso, Asahi Industries, Leaf Space. APLUS and Benefit One: no news page (sites unavailable or refused).
+- Parent listings (Takamatsu Construction Group, Godo Steel, Happinet, Fujitsu, Dai-ichi Life, Yamaha Motor, Match Group) were not read on a page; check.py flags several as listed names.
+- Yamaha Robotics, Trading Technologies, TCP Software and CleverTap are NEW on check.py and were not researched (not in the input).
+- Qive: Thomson Reuters agreed to buy it (7 Dec 2026, Riverwood page); Homeday: sale to McMakler pending cartel approval.

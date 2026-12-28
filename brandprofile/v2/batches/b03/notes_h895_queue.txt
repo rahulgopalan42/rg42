@@ -1,0 +1,45 @@
+NOTES h895_queue (queue mode), 28 Dec 2026. Input: 80 names (in_h895.jsonl). Every name has one line.
+
+RESEARCHED: MAIN 8, WATCH 58, DUPS 14.
+MAIN: Method Security (A: USD 140M Series B, USD 1.4bn valuation, Dec 2026, own page), PointFive (A: "$100M+" raised, own page total;
+  rounds and last-round date not stated), Interhyp (A: gross income EUR 214m FY2025; ING subsidiary, own brand), Regina Maria (C: 11,000
+  staff, about 300 units; now under Mehilainen, which is on the master), FCL Components (ex Fujitsu Component; C: 1,965 staff, four
+  countries; Longreach 75%, Fujitsu 25%), 3E (ex Verisk 3E; C: 1,000+ staff, 5,000 customers; New Mountain), Veregy (C: 500+ staff,
+  named contracts; owner not found: weakest record), Printify (C: 600 staff, 141 facilities / 209 countries; no revenue read).
+WATCH (no route shown): mostly seed-stage portfolio companies with no figure; plus Gantan Beauty (JPY 14.25bn), GFC / Global Food
+  Creators (JPY 21.9bn, about USD 147M, just under Route A, no support for Route B read), Full Speed, Global Information, GOO Chemical,
+  GRAPHICO, Vessco Water, Vertex Service Partners, VENU+, Relias, Relatient, Relay Network, PQShield.
+LEFT OUT (DUPS): already delivered 2 (Relex = RELEX Solutions; Research Now Group = Dynata); closed or merged away 2 (Funai Electric
+  bankrupt; GLOSEL absorbed by Macnica 1 Oct 2025); not a separate company 4 (Fujitsu Frontech, GCA Corporation, Mablink, Mablink
+  Bioscience); same company as another input name 1 (Vessco = Vessco Water); could not be identified 5 (Vermont Aus, Victory, Rehab
+  Management Services, Renal Treatment Centers, Relevant Business Systems).
+No lead had a held source as its only source (portugalventures.pt, sec.gov and jpx.co.jp are refused sites, not held lists: those
+  leads were researched from other pages).
+
+Once-listed companies on MAIN: FCL Components - delisting read on https://www.fcl-components.com/en/about/history/ (delisted 2018-19
+  "due to recapitalization") and the Japanese Wikipedia article (TSE Second Section until 20 Nov 2018). Interhyp - the company page says
+  it is a subsidiary of ING; no page read says its shares still trade.
+
+NO PAGE (WATCH, nothing confirmed): viaPhoton (own site empty), Meta4 Capital (own address 404; a16z list truncated), Luzitin (address
+  redirects to Bluepharma group, which does not mention it), Lymphact (address redirects to takeda.com, not opened).
+Thin (investor list entry only): MGA Systems, Microchips Biotech, Metacloud, Remine, Regulatory Data Corporation, Madeformed, Lyv,
+  Poindexter Labs, Presentient, Invisible-Light Labs, Ionic Wind, Involve Space, inxm, Invopop, Introw, Porotech.
+Identity doubts: Verge Analytics -> Verge Labs rests on the redirect vergegenomics.com -> vergelabs.com; Metabiota's address now shows
+  a wellness business; macrometa.com redirects to cosyne.ai (title only).
+
+REFUSED HOSTS, in order (not requested again, nor their group's other sites):
+ 1. global.fujitsu (HTTP 429; so no Fujitsu group site after that)
+ 2. mehilainen.fi (HTTP 429; so reginamaria.ro, same group, was not requested again)
+ 3. romania-insider.com (HTTP 429)
+Not refusals but left alone after one try: glosel.co.jp (503), www2.funai.co.jp (503, Retry-After), vermontaus.com.au (guessed address,
+ did not resolve). Empty pages: hl.com/about-us, venuplus.com, porotech.com, viaphoton.com. Never requested: the listed do-not-request
+ sites (sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com ...).
+WebSearch used: 4 of 6 (Regina Maria; GLOSEL; Venuplus; Vermont Aus). Facts were taken from pages opened afterwards, not from the
+ search summaries, except where a record's "outstanding" says so (Regina Maria completion date of 18 Dec 2025).
+
+Caveats for the build: Interhyp's figure is gross income (Rohertrag), not total revenue. Regina Maria's EUR 550m is combined with
+ MediGroup and is marked estimated with usd_m null so it does not count. PointFive's total is the company's own "$100M+" (equity not
+ stated explicitly). Wikipedia (ja) was the source for Gantan, GFC, FCL, Fujitsu Frontech, GCA and Funai facts.
+Not done: news pages for PointFive, 3E, Printify (signals_checked "no"); sponsorship searches for none of the MAIN records.
+check.py flags read: "GFC" answers LISTED? (GFC. LTD.): it is this company, delisted 28 May 2025 after a management buyout per the
+ Japanese Wikipedia article (WATCH, so not on the list). "VENU+" answers POSSIBLE - Venum: a different company (combat sports brand).

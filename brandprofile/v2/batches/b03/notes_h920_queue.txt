@@ -1,0 +1,38 @@
+NOTES h920_queue (28 Dec 2026). Input 80 names: MAIN 3, WATCH 59, DUPS 18. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. phone.com (403 on /about/)
+2. propseller.com (403)
+3. paytron.com.au (403)
+4. solutionscse.edenred.fr (403; reached by the redirect from prowebce.com; Edenred group left alone)
+5. pubeco.fr (403)
+6. mediapost.com (403)
+7. investors.ooma.com (403; Ooma group left alone)
+Not refusals but no content: nasdaq.com (503, not retried), barchart.com and bartymix.it (empty page), parityqc.com/about (empty; the home page answered).
+Never requested: the sites on the do-not-request list (portugalventures.pt for Progrow, Proterris, Pruvo; businesswire.com, citybiz.co, axios.com, sec.gov seen in search results), crunchbase.com, any search-engine page.
+
+MAIN (3)
+- Physna: Route A, "$100M+ raised to date" stated on its own About page (rounds not listed; last dated round on its news page is Jan 2021). Old funding: medium confidence.
+- PicnicAI (PicnicHealth): Route A, "more than $100 million" total stated in the company's Series C release of 27 June 2022. Nothing raised since found. Rebranded PicnicAI (newsroom, undated).
+- RealTruck (formerly Truck Hero): Route C (6,000+ associates, 35+ facilities on four continents, VAI purchase). Owner L Catterton. No revenue on a page. check.py: RealTruck NEW (on the older sheet; allowed).
+
+WATCH (59): mostly seed and Series A start-ups from investor portfolio pages with no figure near a threshold. Worth a second look if a figure turns up:
+TrueCommerce (WCAS; revenue only as conflicting database estimates in a search summary, marked unverified), TIS (Marlin; 300+ clients, no figure), Payrails (no funding total on a page), Triton Digital (iHeartMedia unit; USD 230M was the 2021 purchase price, not its size), Trybe (USD 30M Series A, Jan 2026), Triton Systems (Summit says Dover bought it in 2000; present owner not read).
+
+NO PAGE (written to WATCH with everything marked unverified): Phone.com (a search summary says Ooma completed its purchase on 29 Dec 2025, revenue about USD 22-23M: not read on a page), Propseller.
+
+DUPS (18)
+- on the master: Pindrop Security (as Pindrop).
+- merged away or not separate: Tribridge (DXC, 2017), Trident University International (Perdoceo, 2020), Triple Point Technology (ION Trading), Trellisoft (IBM, 2002), Triumph HealthCare (RehabCare, 2009), Trellis Rx (CPS Solutions, 2022), Prowebce (domain redirects to Edenred), Proprioo (domain redirects to Casavo; acquisition not read on a page), Prodo.ai (domain for sale).
+- could not be identified: PhyFlex (Narad), Phytel, Trinity Pharmaceuticals, Tropon, Payload, Pie, Pento, Perfect Drive.
+No lead came only from a held source. The sitemap leads (Marlin, Accel-KKR, Level Equity, Five Elms, Vector) were confirmed on the firms' ordinary portfolio pages.
+
+POINTS TO CHECK
+- Proterris: "more than $50M in grant awards and equity financings" is not split; grants are not equity, so no equity figure was recorded.
+- Perovskia Solar: EUR 2.25M EIC grant, not equity.
+- PublishDrive: "$35M+ book sales" is platform sales, not revenue.
+- Pruvo, Proterris, Progrow: the lead country Portugal rests on the Portugal Ventures page, which was not opened.
+- Pamono: footer links to Auction Technology Group (listed) through Chairish; owner not stated on the page.
+- Newsroom items of PicnicAI carry no dates on the page read: its two signals are marked inferred with no date.
+- check.py POSSIBLE answers judged different companies: Parima/Parimatch, Piazza/Piazza Italia, Pierre/Pierre Fabre, Perfect Drive/Perfect Corp., TIS/TIS Inc. (Japan), Triton/Triton Partners.
+- Signals read for the 3 MAIN records and for Paleo, ParityQC, Payrails; not for the other WATCH records.

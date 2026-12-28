@@ -1,0 +1,48 @@
+NOTES h873_queue (queue mode), 28 December 2026. Input: in_h873.jsonl, 80 names. Every input name has one line (field input_name).
+MAIN 7 | WATCH 59 | DUPS 14. WebSearch used: 6 of 6. check.py run on every name (with website, without legal suffix, and on parents / new names).
+
+RESEARCHED - MAIN (7)
+Route A revenue: Arcland Service Holdings (JPY 56.1bn FY2024, own overview page; wholly owned by listed Arclands; Katsuya, 789 stores);
+  Ashimori Industry (JPY 72.3bn FY to Mar 2026, own page; wholly owned by listed Toyoda Gosei since Mar 2026).
+Route C indicators only (no page-stated revenue): TVS Emerald Ltd (pipeline sq ft + IFC NCD financing; IFC's "equity USD 47.91M" is NCDs per its own text, recorded as debt);
+  TVS Industrial & Logistics Parks (20 parks / 20M sq ft, named tenants; IFC's USD 40.7M bought units of the InvIT, not company equity);
+  Arrk Corporation (611 employees, 3 countries; thin, conf low; Mitsui Chemicals holding not stated on its pages);
+  Oxea (1,200+ employees, 60+ countries; owned by SVP and Blantyre funds since 2025; revenue EUR 734.3M FY2023 is a craft.co row seen in a search summary only = unverified);
+  C.i.medical (about 70% share of dental mail order, 60,000 clinics; group company of listed Air Water; revenue JPY 50,861M is a catr.jp row seen in a search summary only = unverified;
+  its FY2025 settlement notice of 2 Apr 2026 is linked on its IR page and was not opened: a verification pass should read it).
+RESEARCHED - WATCH (59), of note:
+  OWYN: USD 123.8M net sales FY2026 (page-stated, finviz copy of the parent's results release), in the Route B band but falling 9.7% and impaired: no supporting strength. Brand of listed Simply Good Foods.
+  HVS: GBP 60.8M "secured over five fundraisings" (Beauhurst, Nov 2023) = USD 79M, Route B band, no supporting strength; funding appeal on its site Feb 2025.
+  Biofermin: last published revenue JPY 10,811M (FY to Mar 2021) = USD 72.4M, below Route B and older than three years.
+  Hoxhunt USD 43M (two rounds added, company page). ASO Foam Crete JPY 4,514M revenue. Anshin Guarantor: TOB value JPY 2.82bn by listed Muninova Holdings.
+  The rest are seed or early-stage portfolio companies with no published figure.
+'no page' (WATCH with the lead only, figure unverified): SiroMed Physician Services (siromed.com 503 twice), KIKI (kiki.world 403), fabfab (host did not resolve),
+  Im3dical (host did not resolve), ImCheck (site 503, Boursorama 410; sale to Ipsen seen in search results only), UEP Penonome II (IFC page 404),
+  Uganda Leasing Company (IFC page 404), Slaine, Pacer Electronics (not on the Summit page as read), KinDex, and the three Advent names
+  (P.T. Intinusa Selareksa, P.T. Sarana Kencana Indah Sejati, P.T. Swasthi Parama Mulya: names only on Advent's list).
+
+LEFT OUT - DUPS (14)
+  On the master / delivered: SirionLabs Pte (= Sirion, IN MASTER; Wikipedia read), Sitecore USA (= Sitecore, ALREADY DELIVERED b01).
+  Closed or merged away: Hoop (joining Superhuman), Humanloop (team joined Anthropic, platform sunset), Humu (Index lists 'Humu Perceptyx'; domain with a broker),
+    Kinecta Corporation (past tense on Canaan's page), P2 (Vista 'Former'; domain redirects to an IFS address; IFS is an F1 partner).
+  Not a separate company: Best Denki (store brand of Yamada Denki), UABL Paraguay (country entity of UABL), UBS Securities Co. (UBS brand; UBS is an F1 partner; UBS's stake NOT read on a page),
+    UBECORP (exploration project vehicle of listed Nyota Minerals, 2010 page).
+  Same company as another input line: HV Systems (= HVS).
+  Could not be identified: Sixty-Five, Skyvault (borrower names from sec.gov filings, no description; sec.gov not requested).
+  Held-source leads: none in this file.
+
+REFUSED HOSTS (final; not requested again by any tool): tripoto.com (403), sirion.ai (403), anshin-gs.co.jp (403), thesimplygoodfoodscompany.com (403; its gcs-web.com
+  investor site was therefore not requested either), kiki.world / app.kiki.world (403), ifs.com (429).
+Not requested at all (standing list): sec.gov, portugalventures.pt, businesswire.com, globenewswire.com. crunchbase.com not fetched.
+Hosts that did not resolve in this session (reported, not a request to change anything): truckistan.pk, www.airwater.co.jp, www.fabfab.net, www.im3dical.com, fahrenheit.cool.
+Server errors, not refusals: kickpay.com 503, siromed.com 503 (twice), imchecktherapeutics.com 503, yamada-denki.jp 503, boursorama 410, several 404s on guessed paths.
+Empty pages: farmforce.com, pacera.com. a16z.com/portfolio and bvp.com/portfolio did not show the lead names in the text returned.
+
+POINTS FOR THE BUILD / REVIEW
+- Two figures are marked kind "estimated", source "search snippet of ..." (Oxea, C.i.medical) and one transaction value likewise (ImCheck): they count for nothing.
+- UBS Securities and UEP Penonome II / Uganda Leasing: the deciding fact was not read on a page (see why / exception_note).
+- EYR: investinor's link eyr.md redirects to abel.no (ABEL Helse), which does not mention Eyr: rename or merger unconfirmed.
+- Kiosk: kiosk.app now shows 'Kiki' by Reflective Technologies, Inc., not the on-chain product in the lead.
+- SMA Technologies: smatechnologies.com redirects to continuous.com ('Continuous'); the rename is not stated on the page.
+- Signals: news page read (signals_checked yes) for 5 of 7 MAIN; not for TVS ILP (media page not opened); Arrk yes.
+- Sources lists hold only pages opened in this session.

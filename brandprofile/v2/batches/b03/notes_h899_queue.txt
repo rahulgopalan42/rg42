@@ -1,0 +1,41 @@
+NOTES h899_queue (28 Dec 2026)
+Refused hosts, in order (none requested again):
+1. rxbenefits.com (HTTP 403)
+2. meilleursagents.com (HTTP 403)
+3. aviv-group.com ("unable to fetch"; treated as a refusal, same group as 2: requested before I connected the two, not requested again)
+Not requested at all (standing list): sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com, mergr.com and the others in the launch text.
+Safety check rate-limited once: kel.co.jp/company/profile.html; one later WebFetch attempt answered (no other tool used).
+Server errors, not refusals (left after one retry at most): modyfi.com 503, woodlandfoods.com 503 (twice), workwellpc.com 503 (twice), molecula.com 522.
+Hosts that did not resolve in this session: u-pica.co.jp, jiec.co.jp, mediaomics.com, robinai.co.uk, robinai.com.
+Empty pages: resolution-tx.com, wineshipping.com, rxvantage.com/about (title only).
+
+WebSearch used: 6 of 6 (RxBenefits; Winland Foods; WhiteWater Express; Meilleurs Agents; Wineshipping; Japan U-pica). Nothing was taken from a search summary as a fact: each fact was read on a page, or is marked "search summary, not read" in `outstanding`.
+
+Input 80 lines. MAIN 5, WATCH 56, DUPS 19. Every input name has one line (field input_name).
+
+MAIN (5)
+- Japan Systems Co., Ltd. (Route C: 1,370 staff, named municipal contracts; owner after the JSL Holdings merger not stated)
+- JASTEC Co., Ltd. (Route B: revenue JPY 22.1bn = USD 148M, 100% NTT DATA; parent is IN MASTER, kept as own-brand subsidiary and marked)
+- kfzteile24 (Route C: 600+ staff, five countries, 3M customers; owner not read)
+- Reward Gateway [input: RG Engagement Group 2 Limited] (Route C: 1,000+ staff, 4.5k clients, four countries; co-branded "Reward Gateway | Edenred": may be judged a same-brand unit of listed Edenred)
+- RxBenefits (Route A: valuation about USD 1.1bn at the Jan 2021 recapitalisation, read on goodwinlaw.com; older than three financial years; own site refused, news not read)
+
+WATCH (56), the ones closest to a route
+- Winland Foods: USD 950M purchase price (2022) read on the TreeHouse release; no revenue on a page. Likely qualifies when a revenue figure is read.
+- MeinAuto: part of Renault Group since 2024; main sponsor of FC Schalke 04 from 2022 per its own page; whether that deal still runs was not confirmed, so Route A (sponsorship) not claimed.
+- WhiteWater Express: 150+ car washes in eight states (one indicator only).
+- Joban Kosan (Spa Resort Hawaiians): revenue JPY 13.2bn = USD 89M, 452 staff; Route B band but no supporting strength read; new owner not named.
+- Moises (70-80M claimed users), ModernFi (1,123 institutions), Risilience, Kezzler, Restrata, Wineshipping, Hublo (formerly medGo): one indicator each, no figure.
+- Kainos Laboratories (USD 37M revenue), JEUGIA, Seiyoken, Joban Kaihatsu, Jimoty: small delisted Japanese companies; owner after delisting not on their pages.
+- The rest are early-stage venture companies with no figure on any page read.
+
+NO PAGE (WATCH, nothing verified): Mediaomics, Modyfi, JIEC Co., Ltd., Molecula, Woodland Foods, WorkWell Prevention & Care; Robin AI has only three words on its investor's page.
+
+DUPS (19)
+- already known: Whitcraft-Paradigm (now Pursuit Aerospace, delivered b03), RSA (RSA Security, delivered b03), Wipfli Advisory (Wipfli IN MASTER), Medigate (redirects to Claroty, IN MASTER), Meilleursagents (brand of AVIV Group, IN MASTER)
+- merged away: Rescape Innovation (Healthy Mind, 2025), Kenjo (Factorial, 2026), Rsam (ACL), Japan U-pica (merged 1 Oct 2024 into Nippon Finechem / Mitsubishi Gas Chemical group; register-data site plus a 2023 article)
+- same-brand subsidiary of a listed parent: Kanematsu Electronics (100% Kanematsu Corporation; revenue JPY 112.8bn)
+- could not be identified: Whitney, Wildcat, Windows, Windows Entities (one-word borrower labels from lender schedules), s2, s4dunning (Marlin sitemap slugs), Saber Software Corporation, Meiosys, RWE Solutions (names on investor lists, no detail on the pages read)
+
+Sector corrections to the leads: Joban Kosan is a spa resort operator (lead said Oil, Gas & Fuels); Molecule Software is energy-trading software (lead said Pharma); Molten Industries is a materials company; Molekule makes air purifiers.
+Not done: news pages for RxBenefits and Reward Gateway (signals_checked "no"); owners of the delisted Japanese companies (jpx.co.jp off limits, their own pages silent).

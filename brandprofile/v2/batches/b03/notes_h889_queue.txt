@@ -1,0 +1,27 @@
+NOTES h889_queue (queue mode, 28 Dec 2026). Input 80 lines; every input name has one line under the input name (trading name in aliases).
+
+RESEARCHED: MAIN 9, WATCH 60 (9 of them "no page"). LEFT OUT (DUPS) 11.
+MAIN (route): Alps Logistics (A revenue JPY 118.8bn FY3/2024; Logisteed group, parent on the master), Aoki Super (A revenue JPY 91.3bn FY2/2023, older figure flagged; MBO by Aoki Shoten),
+ Ajis (A revenue JPY 37.9bn FY3/2026; taken private by Saito Holdings 2026), Alleanza Holdings (A revenue JPY 150.6bn FY2/2026; subsidiary of listed Valor Holdings, Kohnan Shoji second holder),
+ AOI TYO Holdings = KANAMEL (A revenue JPY 51.1bn FY2020, OLD, flagged; 100% Nippon TV Holdings since Apr 2026 per Wikipedia), HOLY (A revenue 'over EUR 150m' on HV Capital's page, no period),
+ Trading Technologies (A revenue about USD 170m 2024, press-relayed statement of former CEO = estimated; deal 'over USD 1bn' per Bloomberg as relayed),
+ labelium = Cosmo5 (C: 1,300 staff, 30 offices in 18 countries; identity rests on the labelium.com redirect), Trinity Air Consultants = Trinity Consultants (C: 9 countries, 70+ US cities; name match is my reading).
+DUPS: check.py: TopGolf International (ALREADY DELIVERED), Nscale Global Holdings Limited (IN MASTER), Tricentis Operations (IN MASTER). Merged away: Yume Technology. Not a separate company: Proxyclick (Eptura Visitor).
+ Could not be identified: Majority Stake Acquired by Accenture (a caption, not a name), TPG IX Newark CI, Trin H I, Trendly, Tricor Horizon, Mandl.
+No lead in this file had a held source as its only source.
+
+NO PAGE (WATCH, lead figure unverified): Mainstream Data, Heyflow (site 403), Tquila Automation, Providi (503), Psc Info Group (503), Airex Inc. (503), Puppyspot (site 403), ODx Innovations, Lampsy Health.
+Likely to qualify once a figure is read (WATCH now): Puzzel (bonds on Nasdaq; bond report not reached), Trinity Partners / Trinity Life Sciences, Trident Maritime Systems (J.F. Lehman), Transit Technologies, Agro-Kanesho (revenue page is charts only), Purple Communications / ZP Connect.
+Points for the reviewer: Abhotel: Wikipedia shows a Nagoya SE listing with no end date: may still be LISTED (written to WATCH with that flag). LaFourchette = TheFork: American Express (F1 partner per check.py) announced its purchase in June 2026.
+ Aidemy (Accenture), Lalilo (Renaissance, delivered b02), Oliva (now part of OpenUp), Pwnhealth (domain redirects to Everlywell) are probably no longer separate companies; not confirmed outright on a page, so they are in WATCH with the note, not in DUPS.
+ HiveMQ: stated total EUR 49.3m (2022) only. Figures seen only in search summaries were not used (TT headcount, Trident ZoomInfo revenue, Trinity Consultants 2,800 staff, Valor 50.55%).
+
+REFUSED HOSTS, in order (not requested again, nor their group's other domains): aokisuper.co.jp (403), thefork.com (403), puppyspot.com (403), heyflow.com (403).
+Not refusals but no content: holy-energy.com (503 twice), airex.co.jp (503), pscinfogroup.com (503), providi.com (503); hosts that did not resolve at the address guessed: transittechnologies.com, abhotel.jp, oddfellowshotels.co.uk, lampsy.health (I report this only; no setting needs changing). 404s on guessed paths at puzzel.com, alps-logistics.com, alleanza-hd.co.jp, agrokanesho.co.jp, kanamel.com (parked), hivemq.com/press, lsvp.com/portfolio, beauhurst snack page, en.wikipedia Trading_Technologies.
+Do-not-request list respected: no request to sec.gov, jpx.co.jp, portugalventures.pt, mergr.com or the others; crunchbase.com not fetched.
+Portfolio pages that loaded only in part (entry not seen): Partech, NEA, General Catalyst, Project A, Norwest.
+WebFetch saved one PDF by itself outside my folders (Trinity Consultants acquisition criteria; unreadable, not used).
+
+WebSearch used: 6 of 6 (HiveMQ funding; Trading Technologies; Alleanza; Trident Maritime; Transit Technologies; Trinity Consultants).
+check.py run on every input name, with website where given, without legal suffix, and on trading names (Cosmo5, KANAMEL, ZP Connect, TheFork, Trinity Consultants, Trinity Life Sciences, Vitesy, Hololight ...) and parents (Logisteed IN MASTER; Valor, Kohnan, Nippon TV, Fuyo LISTED?; American Express F1 PARTNER; Renaissance Learning, Veritas Capital, Thoma Bravo ALREADY DELIVERED).
+Signals: news pages read for Alps Logistics, Ajis, Alleanza (press list withdrawn after delisting), KANAMEL, Trading Technologies, Trinity Consultants (resource articles only); not for Aoki Super (site refused), HOLY (503), Cosmo5.

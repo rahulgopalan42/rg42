@@ -1,0 +1,34 @@
+NOTES h909_queue (28 Dec 2026)
+REFUSED HOSTS (in order; not requested again by any tool):
+1. sold-out.co.jp (403 on /company)
+2. medwing.com (403)
+3. ir.nucana.com (403) -> NuCana group off limits from then on
+4. spartoo.com (security check page)
+5. oboe.com (403)
+6. markezine.jp (403, Retry-After)
+Not refusals, but no content: sophossolutions.com (503 three times), specificmedia.com (503), memoscale.com (503), ob1.io (522 twice), sokoseiren.co.jp and storage-oh.co.jp (host did not resolve), touchsurgery.com, treat-nmd.org and oasislabs.com (blank page), lsvp.com/portfolio/ (404).
+Never requested (launch list): jpx.co.jp, portugalventures.pt and the others named there. crunchbase.com not fetched.
+
+WEB SEARCHES: 6 of 6 used (Solasto delisting; Storage-OH; Showa Corporation; SoldOut; Soko Seiren; Sompo Care Message). Search summaries were used only to find pages; nothing rests on a summary except where a line says so.
+
+INPUT 80 names. MAIN 3, WATCH 64, DUPS 13. No lead came from a held source.
+
+MAIN (3)
+- Solasto Corporation: Route A, revenue JPY 141.1bn FY3/2026 (company profile page). No longer listed: read on https://www.solasto.co.jp/company/history/ ("2026: MBOにより株式を非上場化"); MBK Partners vehicle MP-2605 per nihon-ma.co.jp (12 May 2026). Its IR page still shows the old TSE Prime code.
+- Special Risk Group: the real name is Specialist Risk Group (SRG); the input name is the HGGC page slug. Record kept under the input name with the real name in aliases: RENAME at build. Route C (GBP 2bn+ premiums placed, six countries, 39 acquisitions); owners Warburg Pincus and Temasek since 2024. Revenue not read.
+- Mercuryo: Route C on indicators only (12M users, 500+ partners, offices in five countries). COMPLIANCE: founders, owner and origin not stated on the pages read; check for a Russian link before it goes on a list (suggest a hold until checked). No dated news found.
+
+WATCH (64), by reason
+- Figure read but below the thresholds or unsupported: Soda Aromatic (revenue JPY 18,978M = about USD 127M, Route B band, no supporting strength read; 100% Samyang Corporation Japan since 2026), Medwing (two headline rounds, about USD 77.8M, types not stated; own site refused), Transcend (USD 65M from two rounds), Oblenio Bio (USD 62M Series B), TreasurySpring (USD 29M), Togetherall, Transcend Packaging, Meeat, Mekitec, Tofu, Total Resources, Soko Seiren.
+- Formerly listed Japanese companies, no qualifying figure read: Shoko (390 staff, five countries; delisting not confirmed on a page), Showa Aircraft Industry (Bain Capital, about 370 staff), Silver Egg Technology (IRGLM subsidiary), SOFTBRAIN (199 staff), Soshin Electric (Walsin Technology group, 691 staff), Sotsu (Bandai Namco), STORAGE-OH (Arealink tender offer), SoldOut (no page).
+- Small or early-stage, no figure: ToffeeX, Nurix (now NuPlay AI), Noocity, Nurx (a Thirty Madison brand), Norbert Health, Nym, Meetzy, NOTOM, Nym Health, Meine Erde, Novameat, Oak (Oak Security), Tracebit, Trailmix (Supercell), Melt and Marble, Oasis Health Partners, Memory (now Timely), TransFICC, Meniga, NPco, Mentiora, Nuage Therapeutics, Travel Local, Meriaura, Numary (now Formance), Ocean Security, Sourcecode, Sourcehov, SourceNet Solutions, Specific Media.
+- Listing to check before any use (not confirmed on a page): MedMira, NuCana (IR site refused), Spartoo (site refused).
+- no page (name only on the lead page, or nothing opened): Solvport, Sonics, Sonu, Somera Communications, Sophos Solutions, Novexel, Oasis Labs, Memoscale, OB1 Company, Oboe, Speedy-Tech Electronics, SoldOut, Spartoo.
+
+DUPS (13): Speedcast International (IN MASTER), Nozomi (Nozomi Networks, on the master), Noxxon Pharma (listed as TME Pharma), Showa Corporation and Transmode and NovaSparks (merged away), Sparta Systems (Honeywell), Touch Surgery (Medtronic), Observo AI (SentinelOne), Sompo Care Message (same-brand unit of SOMPO), TREAT-NMD (not a commercial prospect), Nome and Oak logo (could not be identified).
+
+Not done / to know
+- News pages were read for the three MAIN records except Mercuryo (none found).
+- Sector labels of several leads were wrong and were corrected in the records (Total Resources, Oak, Solasto, Shoko, Soda Aromatic and others).
+- Companies seen on the way and not researched (not in the input): Exegy, Thirty Madison, Formance (as a name), IRGLM, Marui Orimono, Samyang Corporation Japan.
+- Scratch: scratch_h909/facts.txt, scratch_h909/write.py.

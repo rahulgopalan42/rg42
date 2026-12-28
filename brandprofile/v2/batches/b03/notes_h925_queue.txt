@@ -1,0 +1,44 @@
+NOTES h925_queue (28 Dec 2026). Input: 80 leads, all from investor portfolio lists, none with a figure (one Clay revenue bracket: Pronto).
+Every input name has one line (key "input_name" in MAIN and WATCH where the record name differs). WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (3): Proof (input "Proof.com)"; Notarize, Inc.; Route A: USD 130M Series D on the company blog, total USD 213M per TechCrunch, both March 2021: old funding);
+  WatchGuard Technologies (Route C: 1,250 staff, partners in 179 countries, Girona FC deal; no revenue on a page; once listed: Vector Capital's page calls it a public company buyout, status Active);
+  Pulumi (Route B: rounds listed by the company sum to USD 98.5M; support = 2,000+ customers, top 5% of Inc. 5000, as of Oct 2023).
+WATCH (68), of which with a page about the company (50): Reflex, Respaid, Regulus, Resto Flash, Pronto, Rehaneo, Restorative Neurotechnologies, VPL, Reiner AI, Retab, Wagas, REKKI, Retraced, Revibe,
+  Relai, Revolugo, Watermark, Relay Technologies, RewardsPay, Reliance Health, Reyva, Prosper AI, Wax Digital, Rematiq, Rezera, Protocol Labs, remberg, HrFlow.ai (Riminder), Provenance Technologies,
+  Webshipper, Remerge, Rinse, Rencore, RINU, Prudentia Sciences, Webtrends, Twice Commerce (Rentle), Riot, PSD Citywide, WeFact, Reonic, Rerun, RiskSeal, PUG.ai, WellRight, Resand, Rivage, Pulley,
+  Welltec, Pulse Labs, Resolutiion, Resourcly, Push Security, Whip Around.
+Closest to qualifying on WATCH:
+  Welltec (Denmark): the only revenue figure (USD 431.4M, 2025, 975 staff) is a register-site row seen in a search summary: marked estimated / unverified. The annual report PDF on welltec.com
+    came back as unreadable bytes; exor.com answered 404 twice. A page-stated figure would very likely put it on MAIN (Route A revenue). Worth a verification pass.
+  Wagas (China): about 250 restaurants (2022), Advent 60%: one indicator only.
+  Rezera (ex NodThera): USD 95M in two rounds on the Sofinnova page (2018, 2020); no support for Route B; a later round on a page would take it over USD 100M.
+  Rinse: stated total USD 70M (podcast title on its press page). Protocol Labs: USD 205.8M is a token sale, not equity.
+'no page' (WATCH with the lead only, nothing verified; 14): PromoOrder, PublicEarth (Polaris list gives names only), Voyant Technologies (TA: "Past" only), Proof of Play (own site 404, a16z page cut off),
+  Warsaw Distribution Center, Westco Jeans (Advent list gives names only), Props (USV: Series A 2012 only), Prosimo (site shows only a general article), Proximal (General Catalyst page cut off),
+  Risimet (risimet.pt answered 503), rNuucell (address did not resolve), Resi (resi.co.uk 403), RLTY (domain forwards to a 2022 staging site, not followed), Roadster (roadster.com 403).
+
+LEFT OUT (DUPS 9)
+  listed: Web Reservations International (now Hostelworld Group plc; the exchange was not read).
+  not a separate company / merged away: Vpay (Optum, 2021), Wellcentive (Philips, 2016), Property Capsule (VTS), Webtrekk (Mapp, 2019), Wespire (domain forwards to Bonterra CyberGrants), Proper (joined Intuit).
+  same company twice in the input: Watermark Insights = Watermark.
+  could not be identified: rekord (Point Nine page read does not list it; rekord.io is another company).
+No lead came from a held source. Three leads came from portugalventures.pt (do-not-request list): the site was not requested; RINU's own site was read, Risimet and rNuucell are 'no page'.
+
+REFUSED HOSTS (in order; not requested again): roadster.com (403), resi.co.uk (403), sustainabilityreports.com (403).
+Not refusals: 404 on single addresses (welltec.com/about, watchguard.com company-profile, exor.com Welltec pages, proofofplay.com, hostelworldgroup.com history, adventinternational.com/?p=17417,
+  welltec.com 2023 report PDF, summitpartners.com/companies/welltec); 503 at risimet.pt (not retried); two guessed hosts did not resolve (www.rnuucell.com, www.7-industries.com: after the second
+  I stopped guessing addresses). Redirects not followed: rlty.live to a webflow staging host; rekord.com to a domain-sale page.
+Not requested at all: the do-not-request list of the launch text (companydata.dk, avcj.com, businesswire.com and the rest), crunchbase.com, any search-engine page.
+
+CAVEATS
+- Figures seen only in search summaries are marked as such and count for nothing: Welltec revenue and owners; later Proof rounds (Nov 2025, Aug 2026) are database rows and are not in the record.
+- Pronto's USD 25M round and USD 100M valuation are press headlines linked on its own site (articles not opened): kind estimated.
+- HQ country is left empty where no page stated it (25 WATCH records).
+- The F1 roster could not be re-read (brief_check.md not available): category_conflict notes are general. check.py: every name NEW; POSSIBLE answers were other companies
+  (Proper/Property Finder, Provenance/Prove, Rencore/Renco, Riot/Riot Games, PublicEarth/Public, Resi/Resident, Proof/Proofpoint, Vantage Point Logistics/Vantage).
+- WatchGuard: the Perimeters.io acquisition date (6 May) has no year on the list page: signal marked inferred. Whether Vector still holds the majority in late 2026 is not confirmed.
+- Regulus: regulus.com (counter-drone) is taken to be the b2venture company; the investor page read did not show it.
+- news page read (signals_checked yes): Proof, WatchGuard, Pulumi, Rehaneo, Watermark, Reyva, Rezera, Protocol Labs, Remerge, Rinse, Rencore, Push Security. Not read for the other WATCH records.
+Scratch: v2/batches/b03/scratch_h925/ (write.py, data.py). No web pages saved by me; WebFetch itself stored one PDF copy outside the project (tool-results folder).

@@ -1,0 +1,46 @@
+NOTES h939_queue (queue mode, 28 Dec 2026). Input: 80 lines, all with a line in MAIN, WATCH or DUPS.
+
+RESEARCHED
+MAIN (5): Sprinter Health (A, equity funding: total of more than USD 125M stated by MedCity News and TechCrunch, May 2025);
+ Vivobarefoot (B, revenue GBP 91.4m FY2024/25 as reported by FashionUnited from the company's annual report; support in exception_note);
+ StackBlitz / Bolt.new (A, equity funding: three rounds added, about USD 134.9M, from the Contrary Research page; medium confidence, not a company page);
+ Stan (A, revenue AUD 569M and EBITDA AUD 80.6M FY26 as reported by B&T; wholly owned by ASX-listed Nine Entertainment, own brand);
+ Waterdrop Microdrink (A, revenue about EUR 150M and first profitable year per Trending Topics, May 2026; ATP Tour and Australian Open partner).
+WATCH (65): no route shown on a page. Mostly early-stage venture portfolio companies with no published figure.
+ Worth a second look: Starlab (no equity figure of its own; NASA money and the parent Voyager's raises do not count), vivenu (USD 65M stated for 2021 only),
+ StarTree (USD 47M Series B only), Verley (about USD 54.5M in two rounds), Vimcar (now a product brand of Shiftmove, Battery Ventures-backed), Valtur (brand of Nicolaus SpA).
+DUPS (10): closed 1 (Spring, formerly Teespring); merged away 1 (Vadesecure into Hornetsecurity); listed 1 (Vection, ASX: VR1);
+ not a separate company 1 (Websitebutler, dogado GmbH); not an operating company 1 (UV T-Growth, a fund);
+ could not be identified 5 (Spring Mobile Solutions, VisionAI, Vitromics, Wasp, Start Project).
+
+NO PAGE (written to WATCH with nothing confirmed): Uzme (lead source portugalventures.pt is on the do-not-request list; uzme.pt did not resolve),
+ Valmy (the lead's document address returned an empty page), SQZ Therapeutics (investor page gives the name only).
+ Investor page only: Viva / meetviva.com, VonWood, Voxalyze, Uptime, vBrand, Verteego, Valuecase, WaterSense, Wallet Studio, Weflow, Voliro, Standard Economics.
+ Possibly no longer operating (website address redirects to a domain-for-sale page or an unrelated site; not confirmed, so kept on WATCH with a note): vBrand, Stateless, Voxalyze, Uptime.
+
+CHECK.PY: all 80 names run with and without website, plus trading and former names (Teespring, Shiftmove, Avrios, Bolt.new, Hiro Systems, Vade, SpruceID, Stan Entertainment, StarTree, Starlab Space ...). All NEW except:
+ "Viva" = ALREADY DELIVERED as Viva (Nuevatel PCS de Bolivia): a different company; "Spring" POSSIBLE Spring Health: different; "Stan" POSSIBLE StanCorp / Standard ...: different.
+ Waterdrop and SQZ Biotechnologies carry the note "older 48-tab sheet; allowed". No F1 PARTNER hit.
+
+FIGURES NOT COUNTED
+ Clay brackets for Vimcar, Spring and Stan, and the "Crunchbase revenue range USD 10bn+" on Voltiris (a seed-stage start-up: plainly wrong) are kept as unverified lead figures.
+ Waterdrop: the May 2026 round of "more than EUR 100 million" is not split into new equity and other parts on the pages read, so it is not added to equity funding; the company qualifies on revenue.
+ Starlab: NASA funding (USD 217.5M per behindtheblack.com) is neither equity nor revenue; Voyager's USD 80.2M (2023) and the "USD 383M public stock offering" are the parent's.
+ StackBlitz: valuation USD 700M and ARR USD 40M are press or founder-interview figures cited by Contrary Research (marked estimated); the USD 100M ARR year-end target is a forecast, not counted.
+ Stan: figures seen only in search summaries (EBITDA AUD 81M up 34%, about 2.3 million subscribers) were not read on a page and are not used.
+ Sprinter Health: lower tracker totals (USD 88M, USD 92.6M) appeared only in a search summary; the page-stated total is used.
+ French Tech 2030 laureate status (Valmy, Veriqloud) is a state support programme, not equity funding.
+
+REFUSED HOSTS (in order; none requested again by any tool, nor any other address of the same company or group)
+ 1. www.stan.com.au (the page reader answered "unable to fetch"; treated as a refusal; no Nine Entertainment site requested)
+ 2. www.vivobarefoot.com (HTTP 403; the company's annual report PDF on that site was therefore not opened)
+ 3. www.spacedaily.com (HTTP 403)
+NOT RESOLVING in this session (not a refusal; not retried; reported, not a request to change settings): www.meetviva.com, www.vonwood.com, www.uzme.pt, www.sqzbiotech.com
+OTHER: "not found" (404) on several guessed about/press pages (upheal.io/about, v7labs.com/about, stackblitz.com/about, stackhawk.com/company, startree.ai/press, vivenu.com/press,
+ shiftmove.com/de/ueber-uns, two Hornetsecurity addresses, three English Wikipedia titles, lsvp.com/portfolio, project-a.vc company page); visionai.com 503; verteego.com empty page twice.
+ Do-not-request list respected (portugalventures.pt, citybiz.co, businesswire.com and the rest: none requested). crunchbase.com not fetched. No held-source lead in this file.
+
+WEB SEARCHES: 6 of 6 used (Vivobarefoot revenue; StackBlitz funding; Starlab funding; Stan FY26; Sprinter Health funding; Waterdrop revenue and funding). Every figure used was then read on a page.
+
+GAPS: news pages read for the 5 MAIN records and about ten WATCH records only; Vivobarefoot's profit, owners and 2025/26 figures; Waterdrop's financial year and the equity share of its 2026 round;
+ StackBlitz funding from a company or investor page; Stan's own marketing authority inside Nine; whether StoneCo (Vitta), NORBIT (Water Linked) and Voyager (Starlab) are listed was not read on a page.

@@ -1,0 +1,40 @@
+NOTES h894_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 7, WATCH 57, DUPS 16. Web searches used: 6 of 6.
+
+REFUSED HOSTS (in order; never requested again, nor any other address of the same company or group):
+1. vbspine.com (HTTP 401) - VB Spine researched from bonezonepub.com and biospace.com instead.
+2. velentiummedical.com (HTTP 403; reached by redirect from velentium.com) - Velentium researched from a prweb.com release instead.
+Not requested at all (prompt list): sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com, axios.com and the others named in the prompt.
+Server errors, not refusals: perpetuuscarbon.com (503 twice), redbrick.com (503). Hosts that did not resolve: fuhrmeister.co.jp,
+jtekt-cs.co.jp, rbrk.com (reporting only; nothing needs changing).
+
+MAIN (7)
+- Velotic: Route A, revenue base USD 300M and estimated USD 1.1bn paid by TPG (both from an ABI Research article: estimates).
+- Fast Fitness Japan: Route B, revenue JPY 20,946M (own profile, FY to March 2026); delisting of 20 April 2026 read on its own IR page.
+- Reapit, Inriver, Recurly, VB Spine, myneva (input name Regas): Route C on indicators only, no financial figure read: low confidence.
+  VB Spine's USD 700M is ORTHOWORLD's estimate of the SELLER's global spine sales, so no usd_m was entered.
+  myneva: regas.nl redirects to myneva.eu; the myneva page does not mention Regas. Recorded under myneva with Regas as alias.
+
+WATCH (57), of which 'no page' (8): Perpetuus Carbon Technologies, Logical Safety (parked domain), Family Inc., FCM Co., Ltd.,
+Fuhrmeister Electronics, Fuji Glass Co., Ltd., Fujikoh, Redbrick. For the Japanese delisted names the guessed domains were other
+companies (family.co.jp = FamilyMart; fcm.co.jp = FC Management; fujiglass.co.jp = a wholesaler in Ibaraki; fujikoh.co.jp = a machining
+firm in Fukuoka that may or may not be the delisted Fujikoh).
+Name-only records (investor list gives nothing else): Meridio, Meolaa, MessageGate (the London site may be another company).
+
+DUPS (16)
+- merged away: Memora Health (Commure), Logmatic (Datadog), Recruitingcom (Paradox), Ventiv (Riskonnect).
+- not a separate company: Excite Japan (listed Excite Holdings, TSE 5571), Fuji Kiko (now JTEKT Column Systems, 100% JTEKT),
+  Fuji Soft Service Bureau (Fuji Soft group; Fuji Soft on the master; shareholding not stated on its page).
+- closed: Pickr.
+- could not be identified: Vardiman Black, Varo ESI, VCI 1, VCI Asset, VCI Asset 1, Velocity Pooling Vehicle (borrower-name fragments
+  from lender filings), Menlo (may be Menlo Security, on the master), Recommend.
+
+THINGS TO KNOW
+- ByHeart (input MeridianMade): all products recalled Nov 2025 (infant botulism); WATCH with distress and compliance notes.
+- Look Up Space: an infographic on its page lists 'risk capital EUR 575M, fixed assets EUR 1.7B, employees 314' with no subject; not used.
+- Estore: 2026 data-breach notices on its own site. Fast Fitness Japan: data-leak notice of 25 Dec 2026.
+- Faith: delisted 30 Jan 2025 after a squeeze-out by Genesis1 (own IR page); revenue not read.
+- Funding figures read are all far below thresholds (Merge about USD 59.5M from two rounds named on its page, Plain 15M,
+  Merit Systems 10M, Instant Commerce 10M stated total).
+- Velotic's CEO name, the Velentium USD 15M debt facility and the Riskonnect staff numbers appeared only in search summaries: not recorded as facts.
+- signals_checked is "no" for Velotic and myneva (no news page read) and for records built from an investor page only.
+- No held-source leads in this input. Wikipedia was used once (Japanese article on Fuji Kiko).

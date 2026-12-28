@@ -1,0 +1,49 @@
+NOTES h879_queue (queue mode), 28 December 2026. Input: in_h879.jsonl, 80 names. Every name has one line.
+Counts: MAIN 5, WATCH 58, DUPS 17. WebSearch used: 6 of 6. check.py run on every name, without legal suffix, and with website / alias / parent names.
+
+RESEARCHED - MAIN (5)
+- LAC Co., Ltd. (Route A revenue: JPY 62.8bn, FY to Mar 2026, company outline page; KDDI group)
+- Kobelco Eco-Solutions (Route A revenue: JPY 97,912M, fiscal 2025, company profile page; Kobe Steel group)
+  FLAG for the session: it trades under its listed parent's KOBELCO brand, so the same-brand-subsidiary rule may take it off.
+- Lead Bank (Route A valuation: USD 1.47bn post-money, Series B USD 70M, 4 Sep 2025, company post and The Block)
+- Vini Cosmetics (Route C: 50 countries, 700,000 points of sale / 3,000 dealers / 1,200 sales staff; KKR paid USD 625M for control in 2021 = a purchase price, recorded as transaction_value, not as size). No recent revenue on a page.
+- Forcit (Route C: 500 employees, three countries, Finnish Defence Forces partnership; no net sales on the pages read). Explosives / munitions: a sensitive category.
+
+RESEARCHED - WATCH (58), no route shown
+- Top verification candidate: Maeda Road Construction. JPY 251,447M sales, 100% owned by INFRONEER (TSE Prime), 2,468 staff were read only on edinetdb.jp, a third-party copy of INFRONEER's securities report = database row under the launch rule; maedaroad.co.jp answered 503 three times. Reading the EDINET filing itself would make it Route A.
+- VTS (View The Space): no page (see below); Series E USD 125M and Series D USD 90M seen only in search summaries / a pay-walled headline.
+- Flytrex: USD 60M total stated in 2021 (dronelife); a 2025 Uber investment seen only in a search summary.
+- Perceptyx, Koei Chemical (416 staff; sales only as chart images), Kobelco Wire, L'attrait, Streamland Media, Stepping Stones (US therapy group; identity is my reading), Streamline Healthcare, Steward Advanced Materials, LCvista, Foamit Oyj (LISTING NOT CONFIRMED - check before use), Locoguide (site redirects to Kufu Company Holdings; status unclear), IZAC, PepperJax Grill, Perbility, Vistaar.
+- Small or early companies with only an investor page or their own site: Healthspring, Keenu, Wizzit, Wilex Cocoa, WIP Motors, Koru Kids, Kleene, Virohan, Volt14, Latent Space, Launch, LatentSpin, Virbhumi, Visioapps, ividata, iskn, Lab 1, Layer Health, ITesla, Italian Limited Edition, Isentroniq (EUR 7.5M), Lanistar (GBP 17M, two rounds added), Kynos (GBP 6.5M equity and loan), Fonio, Fonn, FocalX, Flux Mobility, Kraaft, Virtual Internships, LandVault.
+
+NO PAGE (WATCH lines with the lead marked unverified; nothing about the company could be read)
+View The Space / VTS; Stonebridge Companies; West African Cement (WACEM); Wilkins Spence Packaging Lanka; KnowledgeSuite; Kokusai Chart; People Analytix; Peoplematter; Izberg; Perfecto Mobile (may be a Perforce product line: not confirmed); Voidzero.
+
+LEFT OUT - DUPS (17)
+- master / delivered: West Indian Ocean Cable Company (WIOCC Group, IN MASTER); Perforce Software (ALREADY DELIVERED b03); PeopleAdmin ('A PowerSchool Company'; PowerSchool IN MASTER)
+- listed: Landsec (Land Securities Group PLC)
+- not a separate company / merged away: Western Platinum (Lonmin), Iptego (Acme Packet / Oracle), Itris Automation (Schneider Electric), Latitude Communications (Cisco), ForCare (Philips), Lavender (ZoomInfo), PeraHealth (Spacelabs / OSI Systems)
+- closed or in administration: Klydo (RIP on investor page), Stewart Milne (administration Jan 2024)
+- could not be identified: Flyboard, Storm Investment, Strickland's Enterprises, Subordinated (a loan type, not a company)
+- held sources: none of the 80 leads had a held source as its only source.
+
+REFUSED HOSTS, in the order they refused (not requested again)
+1 vts.com (403)  2 vistaarfinance.com (403)  3 sbcos.com (403)  4 stewartmilne.com (403)  5 jpx.co.jp (403)  6 perfecto.io (403)
+7 people-analytix.com (403)  8 bisnow.com (login wall; only the headline was shown and nothing from it counts)  9 peoplematter.com (redirect to a login page)
+Not requested at all (launch list): sec.gov, businesswire.com, yourstory.com, finsmes.com and the others. crunchbase.com not fetched.
+Other failures, not refusals: vinicosmetics.com 503; maedaroad.co.jp 503 (three requests, the third to a different path: I should have stopped at two); IFC pages for WACEM and Packages 404; kobelco-eco and koeichem outline URLs 404 (other pages of the same sites answered);
+therealdeal.com and foamitgroup.com returned empty pages; wacem.com and izberg.com are parked domains; guessed domains that did not resolve: www.kobelco-wire.co.jp, www.kokusaichart.co.jp, www.lanistar.com (guesses, probably non-existent; reported only, no settings change asked).
+Wikipedia: Stewart Milne Group and Vini Cosmetics (Fogg) articles opened; Streamland Media, Flytrex, Stonebridge Companies have no article at the guessed title.
+
+FIGURES NOT COUNTED AND WHY
+- Maeda Road: aggregator copy of a filing (kind estimated, marked unverified).
+- VTS: search snippets and a pay-walled headline only (kind estimated, source 'search snippet of ...', usd_m left empty).
+- Lead Bank: USD 4B client assets, USD 31B loan originations are not revenue (kept as an indicator note only); USD 56M 2022 purchase price recorded as transaction_value.
+- Vini: KKR's USD 625M is a purchase price; the 2015 turnover (over INR 500 crore) is old and from Wikipedia (estimated).
+- IFC amounts are one investor's commitment; registered capital (LAC, Kobelco Eco, Koei) not recorded as funding.
+- Perceptyx / Flytrex / VTS totals on CB Insights, Tracxn, ZoomInfo appeared in search summaries: database rows, not used.
+
+NOT DONE
+- News pages read for 9 records (signals_checked yes); the rest have no news page read (mostly portfolio-page-only companies).
+- Sponsorship searches: none (the six searches went to funding and revenue figures).
+- Owners not confirmed on a page: Forcit, Streamland, Stonebridge, Steward, Streamline, Stepping Stones, IZAC, PepperJax, Perbility, Vini's current KKR stake.

@@ -1,0 +1,28 @@
+NOTES h912_queue (28 Dec 2026). 80 input names: MAIN 5, WATCH 62, DUPS 13. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. mondoo.com (HTTP 429 on /about)
+2. geekwire.com (HTTP 403)
+Not requested at all (on the launch list of refused sites): portugalventures.pt (OneCare's only source), jpx.co.jp (source of the Japanese delisting leads), businesswire.com, mergr.com, citybiz.co, verdane.com (momox's owner).
+Did not resolve (reported only, nothing to change): www.tokatsu-hd.co.jp, onepilot.fr. Answered 503: verticalfuture.com, tonamiholdings.co.jp, toshin-group.com, tokyo-dome.jp/company/, openio.io. 404: opengarden.com, several guessed About pages.
+
+RESEARCHED
+MAIN (5): momox (Route A, revenue EUR 393.5M 2025, company page); Tokyo Dome Corporation (A, revenue JPY 39.8bn FY to Jan 2021: OLD figure, flagged; 80% Mitsui Fudosan); Tonami Holdings / JP Tonami Group (A, Tonami Transportation revenue JPY 92.3bn FY3/2026; Japan Post group); Torii Pharmaceutical (A, revenue JPY 60.4bn FY2024; 100% Shionogi); TOTOKU (C: 1,598 staff and plants in four countries, company page; 51% SWCC).
+  Once-listed companies and the page where the delisting was read: Tokyo Dome, Tonami, Torii, TOTOKU: their ja.wikipedia articles (dates given in each record); TOTOKU's owners also on totoku.co.jp/company/.
+  Revenue figures for the four Japanese companies come from ja.wikipedia infoboxes (kind 'reported'); a build that wants a filing or company page should treat them as needing a second source.
+WATCH (62): see file. Closest to a route, each needing one page:
+  - OpenSesame: USD 38M of equity read on pages (USD 10M to 2014, USD 28M 2019). A 2021 round of USD 50M and a total of USD 107.4M appeared only in a search summary (geekwire.com refused): NOT counted. A page stating it would meet Route A.
+  - Toshin Group (electrical materials wholesaler, family-owned since 2023): revenue of JPY 41.7bn (FY5/2014, non-consolidated) seen only in a search summary: NOT counted.
+  - Onehouse: USD 60M (Series A 25M + Series B 35M added from its news page); a seed round might lift it to Route B range.
+  - onefinestay (Accor brand, 3,000 homes in 30 destinations): one indicator only.
+  - Stratix, Stova, Storyblocks (private equity-backed, no figure on any page).
+DUPS (13): Onodrim (= Onodrim Industries, IN MASTER; confirmed on The Next Web); Toppan Forms (now TOPPAN Edge, same-brand 100% subsidiary of TOPPAN Holdings); Toshiba Plant Systems & Services (same-brand 100% subsidiary of Toshiba, which is on the master); Movimento Group (sold to Delphi 2017); Strata Fund Solutions (acquired by Alter Domus); SubmitOrder (realized 2003, past tense); could not be identified: Structural Research And Analysis Corporation, Suburban Ostomy Supply, Subic Shipyard & Engineering, Subscriber Computing, Open Reach.com, OneCare, Open Garden.
+  No lead in this file came from a held source.
+
+NO PAGE (in WATCH with nothing confirmed beyond the investor's listing): Mondoo, moojo, oneNav, OpenIO, Stravina, OneSource Services, Onepilot, OnPlan (the site at the lead's address looks like a different business).
+
+check.py POSSIBLE answers decided: Venice (the access-management firm at venice.io) is not Venice AI on the master: kept in WATCH; Montamo (heat pump installer) is not Monta: WATCH; Opal Security is not Opal HealthCare: WATCH; Onodrim: same company as Onodrim Industries: DUPS; Toshiba Plant Systems: DUPS.
+
+SEARCHES (6): Stratix revenue; Storyblocks revenue; Tokatsu Holdings; Toshin Group; Onodrim Industries; OpenSesame funding. Figures seen only in search summaries are named as such in 'outstanding' and are not in fin.
+
+NOT DONE: news pages were read for momox, Tonami, Torii, Onehouse, Oorja Bio, Stova, Stratix, OpenSesame only (signals_checked yes); Tokyo Dome and TOTOKU have no news page read. No sponsorship search was run for any company. Owners marked 'requires verification' were not found on a page.

@@ -1,0 +1,26 @@
+NOTES h923_queue (28 Dec 2026). 80 input names; every name has one line.
+MAIN 7: Positron AI (A, funding USD 1,180.1M added from the company's press page; valuation USD 5bn), Premise (A, company-stated "more than USD 150M" raised, equity/debt split not stated), Vexcel Imaging (B, Vexcel Group revenue >USD 140M LTM, CoStar agreed to buy it for about USD 730M, not closed), Veryon (C), Versapay (C; delisting read on en.wikipedia.org/wiki/Versapay), VIAKEM (C), Vinnolit (A on a 2022 Wikipedia revenue, marked unverified; same-brand subsidiary question).
+WATCH 54. DUPS 19 (merged away / not a separate company 11, listed 1, could not be identified 7).
+check.py: all 80 input names NEW (Pragma, Vestacy, Premier Laboratory Services, Premise answered POSSIBLE against other companies); aliases found during research also checked.
+
+REFUSED HOSTS, in order (not requested again, nor their groups):
+1. powerexindia.in (403)
+2. westlake.com (403) - so no Westlake / Westlake Vinnolit address was tried afterwards
+Not refusals: 404 on levelequity.com/portfolio/, lsvp.com/portfolio/, an investindustrial.com page, several guessed sub-pages and Wikipedia titles; 503 on practice.do (twice), prelay.com, vergic.com; DNS failure on reatia.com and recast.ai.
+Sites on the do-not-request list were not requested (portugalventures.pt was the source of four leads; stonepoint.com, businesswire.com, sec.gov, globenewswire.com, mergr.com, citybiz.co appeared in search results and were not opened).
+
+WebSearch: 6 of 6 used (CoStar/Vexcel; Premise funding; Qualifyze funding; Victory Live; Advent Viena/Vestacy/Malliss; Veryon). Figures seen only in search summaries were not used unless read on a page afterwards (Vexcel on credaily.com and pulse2.com; Premise on premise.com; Qualifyze on insightpartners.com).
+
+NO PAGE (WATCH, nothing verified beyond an investor's one-line entry): Power Exchange India Limited, Practice, Praecis Pharmaceuticals, Pozen, Vergic, Recast.AI, Predictive Biosciences, Prelay, Premier Laboratory Services. Praecis, Pozen, Recast.AI and Premier Laboratory Services are old holdings that may no longer exist: no page read says so, so they are not on DUPS.
+COULD NOT BE IDENTIFIED (DUPS): Purmeo, RDfine, Reatia, Vestacy, Verblendziegelwerk Malliß, Realviz, Verisae.
+
+Points for the build / caller:
+- Vexcel Imaging: the figures are Vexcel Group's; Vexcel Imaging GmbH calls itself 'a member of Vexcel Group'. After closing (early 2027) it is a subsidiary of listed CoStar Group, keeping its brand.
+- Vinnolit and Vestolit (WATCH) trade as 'Westlake Vinnolit' and 'Orbia Vestolit': parent-name units; the parents' listing status was not stated on the pages read.
+- Rapportive: DUPS rests on a redirect of rapportive.com to a LinkedIn product page, not on a page stating the acquisition.
+- Viena: taken to be the IMC restaurant brand because Wikipedia ties both Viena and Advent to IMC; Advent's page gives the name only.
+- Qualifyze (WATCH): page-stated funding USD 54M (Series B); aggregator totals of USD 72M-94M not counted.
+- Versapay, Veryon, VIAKEM qualify on indicators only (no revenue on a page). Versapay's USD 450bn is payment volume, not revenue.
+- Lead sector labels corrected on research for several rows (Rayon, Positron AI, Preference Model, Praecis, Power Exchange India, Premier Laboratory Services and the Advent / Kima 'Diversified' rows).
+- Signals pages read for: Positron AI, Premise, Vexcel, Veryon, Versapay (investor page headlines; its own press room shows nothing after Oct 2024), Victory Live, Purpose Pharma, Possible Finance, Predactiv, Qontext, Preference Model, Quantum Diamonds, Quantum Simulations, Red Alert Labs, ReCor Medical. Not read for VIAKEM (404) and Vinnolit (parent site refused).
+- Nearly all other rows are seed or early-stage portfolio companies with no figure on any page.

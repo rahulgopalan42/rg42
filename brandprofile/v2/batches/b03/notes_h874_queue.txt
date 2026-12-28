@@ -1,0 +1,37 @@
+NOTES h874_queue (queue mode), 28 December 2026. Input: in_h874.jsonl, 80 names. Every input name has one line (name = input name).
+
+COUNTS: MAIN 8, WATCH 48, DUPS 24. WebSearch used: 6 of 6.
+
+MAIN (8)
+- Daido Kogyo (D.I.D chains): Route A, revenue JPY 57,515M FY3/2025 (own site). Tsubaki group since 1 Jan 2026. A merger notice of 16 Dec 2026 was not read: check whether it is being merged away.
+- Cemedine: Route A, revenue JPY 26,758M FY3/2026 (Japanese Wikipedia infobox, not company accounts). Kaneka 100%.
+- Coco's Japan: Route A on revenue JPY 57.4bn FY3/2019 (old, last before delisting; Wikipedia); Route C also holds (584 restaurants, about 5,850 staff). Zensho group.
+- Igenomix: Route A on the 2021 transaction value (EUR 1.25bn EV, EQT release). A purchase price of 2021, not today's size: flagged. Vitrolife (listed) subsidiary with its own brand; Vitrolife's revenue not counted.
+- Snagajob.com: Route A on one USD 100M round of Feb 2016 (entrepreneur.com; the page says 'new funding', type not stated: flagged, conf low). Owned by JobGet since Nov 2024 (Wikipedia).
+- ULUG ENERJI (Uludag Enerji): Route C (3,076 staff, 3.8M subscribers, 82,000 km network, about 6% of Turkiye's customers). Actis majority; IFC and Proparco equity July 2026. No revenue on a page. The IFC USD 72.5M lead figure is one investor's commitment: not counted.
+- SOC Telemed (now Access TeleCare): Route C (700+ clinicians, partnered with 1 in 5 US hospitals). Deal value and 2021 revenue seen only in a search summary: not recorded as figures.
+- Unframe AI: Route C (200+ staff in 30+ countries, offices in three countries, named enterprise customers). No funding figure read; conf low.
+
+WATCH (48): no route shown. With a page read (38): Smart Energy Systems (possibly SEW.AI: identity not confirmed; if it is, Route C would hold), Package Ai, Fast Travel Games, Chodai, SmartShift Group, Pacvue (ad spend managed is not revenue; needs a staff or revenue figure), Hyperline, FAZUA, Impika, Twid Pay, Kishlay Foods, Pageup People, Iand, Feather, Implicity, Twin1, Kitchensurfing, IceMos Technology, Feld Energy, In&Motion, Unicell Paper Mills, Cocolonet (revenue about USD 64M), Kittl (USD 45M+ raised), Palm Beach Broadcasting, felmo, Inato, Unbox Robotics, KiwiCo, Ferry, Inbolt, IDlayr, Fibbl, Incapto, Uni, Knotch, Figurement, Sogno Toscano, Knownwell, Fika.
+no page (9, lead recorded as unverified, field no_page): Imparfaite, Ukrainian Insurance Company Kniazha Vienna Insurance Group, Kirilys Therapeutics, Knit Health, Panolam Industries International, Union Africaine - Cote D'Ivoire, DAIWA TSUSHIN, Datalinks Corporation, Panta Electronics.
+
+DUPS (24)
+- already delivered: Ideogram AI.
+- listed: Palomar Specialty Insurance (Nasdaq PLMR), Unicommerce (NSE/BSE; IR page shows exchange intimations, ticker not on the page).
+- not a separate company: UNICREDIT BULBANK AD and UniCredit Bank d.d. (UniCredit name; UniCredit is a current F1 partner per check.py), SocialFlow (Piano product, retired 31 Dec 2026), cocokara fine (intermediate holding of listed MatsukiyoCocokara), Daiseki Eco.Solution (same-brand subsidiary of listed Daiseki; revenue about USD 134M noted in the line in case the user keeps such rows), SMBC Capital Markets (SMBC name; master has Sumitomo Mitsui Banking Corporation), UNITED ASHUGANJ ENERGY (single 195 MW plant of United Group, already delivered).
+- merged away or closed: UJJIVAN FINANCIAL SERVICES (basis: search summary only, the bank's site refused), Ukrsotsbank, Palladium Energy, Panopta, Ieso (now Mindler Ltd), Idio (now Optimizely Recommendations), TutorVista, Inclita Seaweed Solutions (RIP), Index Health (RIP).
+- could not be identified: Snoopy, Snowbird Manager, Kira, Hyperheat, Ulook.
+No lead in this file came only from a held source. No rights holder, public body or charity in the file.
+
+REFUSED HOSTS (in order; not requested again by any tool)
+1. unicreditbulbank.bg (403)  2. unicredit.ba (403)  [then no UniCredit group address was tried]
+3. matsukiyococokara.com (403)  4. dts.co.jp (403)  5. healthcareitnews.com (403)
+6. ujjivansfb.bank.in (403)  7. beckershospitalreview.com (403)
+Server errors, not read and left after a second try: kniazha.ua (520 twice), cocolonet.jp (503 twice). igenomix.com (503 once, not retried). panolam.com (307 that could not be followed, three paths).
+Did not resolve (guessed addresses, or outside the session's network): corp.cocokarafine.co.jp, www.cocokarafine.co.jp, www.daiwawa.co.jp, www.daiwatsushin.co.jp, www.datalinks.co.jp, www.ujjivan.com, www.ujjivansfb.in, www.iesogroup.co.uk, www.imparfaite.com.
+Never requested (launch list): sec.gov (source of nine leads: Smart Energy Systems, SmartShift, SMBC Capital Markets, Snagajob, Snoopy, Snowbird Manager, SOC Telemed, SocialFlow, Sogno Toscano), crunchbase.com, and the other listed hosts.
+Page content addressed to AI agents (snowbird.com pointing agents to an API): ignored, not used.
+
+FIGURES NOT COUNTED: IFC equity commitments (one investor), Clay brackets (Unbox Robotics, Unicommerce), Pacvue ad spend and GMV, Uludag capital spending, Vitrolife group revenue for Igenomix, database totals for Snagajob seen in a search summary, SOC Telemed deal value and revenue seen in a search summary.
+
+GAPS: news page read for only 5 companies (Cemedine, Daido Kogyo, Uludag, Pacvue, Inbolt); most venture names got one page each (own site or investor page). Wikipedia answered normally in this run (used for five Japanese and three other entries). check.py run on every name with and without website, suffix-free and English forms (scratch_h874/names.txt).

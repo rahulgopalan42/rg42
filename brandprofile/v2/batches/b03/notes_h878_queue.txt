@@ -1,0 +1,35 @@
+NOTES h878_queue (queue mode, 28 Dec 2026). Input: 80 lines. Output: MAIN 4, WATCH 62, DUPS 14 (every input name has one line; "input_name" carries the input spelling).
+WebSearch used: 6 of 6 (STAX financing type; Kansai Food Market sales; WOM Finance listing; VUB results; WayCool funding; Stanton Carpet owner). check.py run on every name, with and without website, short and English forms (scratch_h878/check.txt).
+
+RESEARCHED - MAIN (4)
+- Langdock: Route A on ARR, USD 50M (August 2026) from its own About page; exactly at the threshold, one source, and the page reader warned that labels and dates in the milestone list might pair differently. Worth a second source.
+- Japan Radio Co. (JRC): Route A revenue, JPY 159,871M consolidated net sales as of 31 Dec 2025 (own profile page); subsidiary of Nisshinbo Holdings.
+- VUB banka: Route A revenue, EUR 805.3M consolidated operating revenues 2025 (SITA article, 7 Mar 2026); subsidiary of Intesa Sanpaolo. Own site refused, so no news page.
+- WayCool Foods: Route A on a press-stated funding total (about USD 183M to date, Entrackr 13 Mar 2026), marked estimated because it may include debt; FY2023 revenue INR 1,251 crore; loss-making, layoffs, no accounts filed for two years (distress recorded). Low confidence.
+
+RESEARCHED - WATCH (62), no route shown. Those with real substance: Kansai Food Market (H2O Retailing unit; its own sales were not read on any page and are probably large: verification candidate), Jolly-Pasta (322 restaurants; one indicator), STAX Engineering (USD 150M Bain Capital financing of unstated type that refinances debt: not counted as equity), People2.0 (130+ countries; one indicator), Dragonfly Health / StateServ (link rests on a redirect only), Kayrros (acquired by Energy Aspects), Langfuse (joined ClickHouse Jan 2026), Vidyard, Verato, Flower, Stanton Carpet, Kawamoto (Air Water), Vetic, Inyad, Landline, Latent Health.
+'no page' (written to WATCH with the lead only, as brief_b04 says): Juniqe (site returned empty), Japan Warranty Support (addresses did not resolve), Kaptivo (did not resolve, twice), Flow AI (not found; flowai.com parked), Jeco (redirects to denso.com, which refused), Pemco International (name only on Advent's list), Pendum (title only on Marlin's site), Kiadis Pharma (did not resolve), Kansai Mirai Financial Group (did not resolve; Resona refused), KisanHub (did not resolve, twice), Vidyut Tech (503 twice), Invoke (503 twice; ISAI marks it exited).
+
+LEFT OUT - DUPS (14)
+- Russian: VTB Bank Europe (arm of JSC VTB Bank, per the IFC page).
+- Listed: WOM Finance (Tbk, ticker WOMF in a CNBC Indonesia market article; the article does not name the exchange).
+- Merged away / not separate: Peak Well Systems (Schlumberger 2016), Jeans Mate (store brand of REXT, Inc.), Weihai Weidongri (single plant joint venture, IFC page of 1995).
+- Same company twice in the input: Flinn.ai = Flinn.
+- Could not be identified (8): St Athena Global, Stark International Lux, Starnmeer, Startec Equity, Stellar Brands (borrower names whose only source is sec.gov, not requested), Walden Nikko India Ventures (IFC page 404), IPI (no entry on Eurazeo's page), Pentana Compliance (not on Marlin's page).
+No lead in this file came only from a held source.
+
+REFUSED HOSTS, in order (none requested again):
+1 vub.sk (403)  2 stantoncarpet.com (403)  3 wom.co.id (403)  4 denso.com (403, reached through jeco.co.jp's redirect notice)
+5 h2o-retailing.co.jp (the group page answered; the next page, /en/ir/, answered 403; no further request)  6 resona-gr.co.jp (403)
+7 kansaimiraibank.co.jp (403)
+MY ERROR, to be read before these rows are used: kansaimiraibank.co.jp belongs to the Resona group, and I requested it AFTER resona-gr.co.jp had refused. That breaks the rule that a refusal covers the group's other domains. It answered 403 and nothing was read, so no record contains anything from it. Kansai Mirai Financial Group is in WATCH as 'no page'.
+Also note: the two requests to h2o-retailing.co.jp were sent one after the other (group page, then investor page); only the first returned content, which is used for Kansai Food Market (company name, 'Supermarket management', Osaka).
+Not on the do-not-request list and answered normally: prnewswire.com (Stanton release). sec.gov was never requested. crunchbase.com was never requested.
+
+DID NOT ANSWER (not refusals): 404: joshwoodcolour.com/pages/about-us, landline.com/about, jrc.co.jp/en/company/profile, peakavenue.com/en/company/, verato.com/about/, wom.co.id/en/about-us, IFC pages for VUB (SPI/10519) and Walden Nikko (SPI/7858), jolly-pasta.co.jp/company/, kawamoto-sangyo.co.jp/company/, staxengineering.com/about/, /news/ and /press-releases/, en.wikipedia.org VUB article under the guessed title. 503: waycool.in (three times), waterhealth.com (three), vidyut.tech (two), invoke-software.fr (two), flowtech.fi. Host did not resolve (the tool says such a host may be outside the session's allowed network; reported only, nothing to change): www.kansaifoodmarket.co.jp, www.kmfg.co.jp, www.japan-warranty.co.jp, www.jwsltd.co.jp, www.kiadis.com, www.kaptivo.com, www.kisanhub.com. Empty text: juniqe.com, people2.com/about, agriverse.it, the French Tech 2030 PDF, one marketscreener page. flink-robotics.com redirects to a name-server host (dead); flowai.com is parked.
+
+GAPS
+- No sponsorship search for any company (the six searches went on identification and figures).
+- News pages read for: Langdock, Japan Radio, Japan Publications Trading, Verato, Langfuse, Kayrros, Kerno, Ion-X, Flower, STAX, Vidyard, People2.0, Kawamoto. Not read for VUB and WayCool (sites refused or down): signals_checked "no".
+- Figures from search summaries were not used unless the page itself was then opened (SITA, Entrackr, Food Business MEA, PR Newswire, CNBC Indonesia, STAX release). Database totals seen in summaries (CB Insights, Inc42, Clay, Multiples) were ignored.
+- Parent listing for Intesa Sanpaolo, Air Water, Zensho, H2O Retailing, Resona, Nisshinbo comes from check.py's listed-company match or the lead, not from a page read here.

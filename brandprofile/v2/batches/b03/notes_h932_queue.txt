@@ -1,0 +1,30 @@
+NOTES h932_queue (queue mode, 28 Dec 2026). Input: 80 names (venture portfolio leads, almost all with no figure).
+
+RESEARCHED
+MAIN (3): Staffmatch (Route A revenue: EUR 228M FY25, company's 2025 extra-financial report; sponsors OL, LOU Rugby, Charles Noakes);
+  Sandbox VR (Route A funding: about USD 119M total stated by TechCrunch Nov 2021; rounds on Wikipedia add to USD 108M; equity/debt not split; filed bankruptcy in 2020; press figure, kind estimated);
+  Savage X Fenty (input "Savage X Holding"; Route A funding: USD 310M total stated by FashionUnited Jan 2022; valuation USD 1bn 2021 per Wikipedia; press figures, kind estimated; no event since 2022 found).
+WATCH (63): all other eligible names. Near miss: Salient (USD 75M total stated on its own site = Route B band, but no supporting strength on a page).
+  Others with some scale shown but no route: Staycation, Studyportals (180+ staff), Star Stable Entertainment (about 130 staff), Stunlock Studios (Tencent majority; parent does not qualify the unit), SPREAD (carmaker customers), Stravito, Strise, SafeRide Health (Series C amount not disclosed on its page).
+
+LEFT OUT (DUPS 14)
+In master: Sakana (= Sakana AI, read on the Khosla page).
+Merged away / closed: Sticky (Tobii), Sqreen (Datadog), SandForce (LSI, then Seagate), StudiVZ (shut March 2022), Stilla Technologies (Bio-Rad, 2025), Saleo (Consensus), Stickyads (Comcast, per ISAI link), storetail (Criteo, per ISAI link).
+Could not be identified: Sadbhav, State, Startingdot, Safari Ai, Stonify.
+
+NO PAGE (WATCH with nothing but the investor list or the lead): Livara (RxMatch), Saegis Pharmaceuticals, SBXi LLC, Spotflux, Stamplay, Sqim, Stane Groupe, StarOfService, Sage Care, Sapien, Stylight, StoreMaven, Statice, Startupitalia, Wundertax (Steuererklaerung.de), SAY Media (Wikipedia only, nothing after 2016).
+
+REFUSED HOSTS, in order (not requested again): starofservice.com (403), sapien.io (403), stylight.com (403), storemaven.com (403), wundertax.de (403), bio-rad.com (WebFetch safety check rate-limited, then 403 on the single later attempt).
+Other failures (not refusals): sagecare.com 503 twice (guessed domain); stamplay.com 503; spotflux.com and statice.ai did not resolve (EAI_AGAIN); www.sqim.it does not exist (ENOTFOUND; the real site per CDP is sqim.bio, not opened); primeventures.com/relationships/state 404; trend.at list 404; several Wikipedia titles 404.
+Investor pages too long to reach the S entries: a16z, General Catalyst, NEA, Norwest (read at three offsets, never reached S), Partech, Point Nine, Alven.
+Not requested at all (do-not-request list): portugalventures.pt (source of Stemmatters, Stokedge, Stonify), businesswire.com, finsmes.com, sec.gov, cfnews.net.
+No lead came from a held source.
+
+WEB SEARCHES: 6 of 6 used (Sandbox VR; Staffmatch; Savage X Fenty; Star Stable; SafeRide Health; Stilla / Bio-Rad). Figures seen only in search summaries were not used (Star Stable revenue and owner, SafeRide totals, Bio-Rad deal value).
+
+POINTS TO KNOW
+- Spyne: two companies. Kima lists spyne.app (marketing operations); the lead's website spyne.ai is a car-dealer AI company (3,600+ dealerships). The record is the spyne.ai company; Clay bracket unverified.
+- Savioke: the link to Relay Robotics is from memory, not read on a page; marked so in the record.
+- The Staffmatch report PDF was saved by the page reader itself under the session's tool-results folder (not by me, not in v2/); read there with the file reader.
+- check.py run on all names with and without website and on trading names; POSSIBLE hits (Spreadex, The Stars Group, Sapiens, Safari Group, State Farm etc.) are different companies. No F1 partner hit.
+- USD conversion: EUR at about 1.08.

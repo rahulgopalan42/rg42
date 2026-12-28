@@ -1,0 +1,52 @@
+NOTES h915_queue (28 Dec 2026)
+REFUSED HOSTS, in order (not requested again, nor their group's other addresses):
+1. xmos.com (HTTP 503 on first request; treated as refused, not retried)
+2. yasue.co.jp (403)
+3. motherson.com (403) -> no further request to Motherson group sites (yutakagiken.co.jp had answered before this; not requested again after)
+4. hioscar.com (403)
+5. orthocon.com (503, treated as refused)
+6. lejournaldesentreprises.com (pay wall: only the opening is visible; the EUR 436M GPO figure in it is NOT used)
+7. mesinfos.fr (403)
+8. venturelab.swiss (429)
+Not requested at all (standing list): jpx.co.jp, portugalventures.pt, mergr.com, cfnews.net and the others named in the launch text. allabolag.se (held) not opened.
+Hosts that did not resolve (guessed domains, nothing read; no settings change asked or needed): grupogallo.es, yamadai.co.jp, ssivision.com, ostra.net, patchhomes.com, nettle.health; osmos.io failed DNS twice (EAI_AGAIN).
+404 on a guessed path (site itself answered): tangoe.com/about, uk.yotoplay.com and us.yotoplay.com about pages, yachiyo-ind.co.jp/en, yamaha-robotics.com company pages, lsvp.com/portfolio, woolandthegang.com about, winnowsolutions.com/news, several Wikipedia titles.
+
+WEB SEARCHES: 6 of 6 used (Yoto revenue; Pastas Gallo revenue; Tangoe revenue; GPO Paredes Orapi revenue; Nextory revenue; Yamadai delisting: nothing found).
+
+RESULT: 80 input lines -> MAIN 6, WATCH 65, DUPS 9. Every input name has one line (field input_name).
+
+RESEARCHED - MAIN (6)
+- Motherson Yutaka Giken (Yutaka Giken): Route A, revenue JPY 171.9bn FY to Mar 2026 (company outline page). Delisting June 2026 read on ja.wikipedia. Owned by Motherson and Honda (F1 partner): flagged.
+- Motherson Yachiyo Automotive Systems (Yachiyo Industry): Route A on JPY 188.2bn FY to Mar 2023 (ja.wikipedia infobox; old). Own site not read; conf low. Build to decide whether it is a same-brand Motherson unit.
+- Pastas Gallo: Route A, EUR 226.5M 2024 for holding IPA Capital (Merca2, press), ProA Capital; in a sale process (July 2026); net loss 2024. Eurazeo link from the lead NOT confirmed.
+- GPO - Groupe Paredes Orapi (input 'Paredes'): Route A on 'more than EUR 300M' (fr.wikipedia, undated estimate) plus 7 factories / 11 countries. Pay-walled EUR 436M not used. Eurazeo link NOT confirmed; Orapi SA listing status open.
+- Yoto: Route B, GBP 94.8M 2024 (press citing Music Ally) with 86% and 43% growth. Accounts not read.
+- Tangoe: Route C (USD 15B customer spend managed, thousands of customers; USD 200M+ run rate in 2017 press). No current revenue published; aggregator figures not used.
+
+RESEARCHED - WATCH (65): no route shown. Nearest to a route:
+- Workable: rounds on en.wikipedia add to ~USD 84.45M (last Nov 2018): Route B band, no supporting strength on a page.
+- XMOS: rounds on en.wikipedia add to ~USD 76.2M, ambiguous (2014 figure; 2019 round may include debt).
+- Yomiuri Land: JPY 22.2bn (USD 149M) for FY to Mar 2020, six years old; 100% Yomiuri Shimbun Group (POSSIBLE on master).
+- Nextory SEK 684M (USD 65M); Yaizu Suisankagaku JPY 10.6bn (USD 71M); Yomeishu Seizo JPY 9.6bn (USD 64.5M).
+- T2 Systems (Verra Mobility unit), NextGenTel (Telecom 3 Holding), YouView (broadcaster JV), Winnow, Vyntra (ex NetGuardians): no figure on a page.
+The other WATCH lines are early-stage venture companies with no figure, or with a seed round only (Workbounce USD 2.7M, XUND EUR 6M, Nextesy USD 10.4M, Pathway EUR 2.2M entry round, Take Command USD 37M).
+
+NO PAGE (WATCH, lead carried no figure): Yamadai Corporation; Orthocon, Inc.; Nettle; Partner in Cream; Osmos; Ostra Security.
+Thin (investor's one-line entry only): Systems & Software (input 'Systems Software'), Parts Order, Patch Homes, Worldover, Neuracore, Nerai Bioscience.
+
+IDENTITY DOUBTS to settle before use
+- Patriarche: page read is the Burgundy wine house; Eurazeo's 'Patriarche' may be another company (Eurazeo's list showed no entries).
+- Tactiq: Accel-KKR's Tactiq is DSD distribution software; tactiq.com redirects to a Sydney note-taking tool.
+- Neutral: Redalpine's page describes an environmental-asset exchange (Cedar), not a food company.
+- Orum: taken as the sales-software company (orum.com), not the payments company.
+- Systems Maintenance Services: Summit says sold to Partners Group in 2016; a later merger (Curvature / Park Place, which is IN MASTER) was not read on a page naming it. Tagger: independence not confirmed.
+- Zuken Elmic: owner not read; if wholly owned by listed Zuken it is a same-brand unit.
+
+LEFT OUT - DUPS (9): Takko (already delivered); Talend (part of Qlik, IN MASTER); Talentsoft (part of Cegid, delivered); Oscar (Oscar Health, NYSE); Yamaha Motor Robotics Holdings (now Yamaha Robotics, 100% Yamaha Motor, same brand); Tango Card (Blackhawk Network, delivered; ownership sentence not read); T System (CorroHealth product, IN MASTER; acquisition not read); Talent Wave (site redirects to People2.0); Pangea (could not be identified).
+No lead in this file came only from a held source. No sports rights holder in this file.
+
+check.py: run on every input name, with guessed websites, without legal suffix and under new names (scratch_h915/check1.txt). POSSIBLE answers read: T-Systems, Oscaro, Patria, Otter.ai/OtterBox, Galloo, Pangea Money Transfer: all different companies except Takko Fashion (same) and Pangea (unknown).
+
+NOT DONE: news page read for only part of the list (signals_checked says which); sponsorship searches: none (search limit); Companies House / registry accounts not opened for Yoto, YouView, XMOS, Winnow; current Motherson Yachiyo figures; Wikipedia figures were used where company pages gave none (marked in each record).
+Text in pages addressed to automated readers: none acted on. The WebFetch tool's DNS-failure message suggests asking for hosts to be allowed: reported here only, nothing requested.

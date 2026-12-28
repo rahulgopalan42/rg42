@@ -1,0 +1,25 @@
+h914_queue notes (28 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 8 / WATCH 61 / DUPS 11.
+MAIN (8): Usen Corporation (rev JPY 75.53bn FY Aug 2020, old), Utoc Corporation (rev JPY 58.9bn FY Mar 2019, old), VeriServe Corporation (rev JPY 29.5bn FY Mar 2026),
+ Vinx Corp. (rev JPY 31.7bn FY2022), WOOD FRIENDS (rev JPY 33.2bn FY May 2024), Visionaryholdings / Meganesuper (rev JPY 27.0bn FY Apr 2023),
+ Viol / Viol Medical (operating profit KRW 36.1bn FY2024 used as a floor for EBITDA: EBITDA itself not stated), SYSPRO (Route C: 15,000 customers in 60+ countries, ~400 staff, Advent majority owner).
+ CAUTION for the build: the six Japanese revenue figures were read in ja.wikipedia infoboxes, not in accounts or company pages; all six are subsidiaries of larger groups
+ (U-NEXT HD, MOL, SCSK, Fuji Soft, Haseko, Intermestic) with their own brand; whether each parent is listed was read only for USEN's and Utoc's parent names, not checked on a page.
+ Once-listed companies and the page that says they are no longer listed: USEN, Utoc, VeriServe, Vinx, Wood Friends, Visionary, Watt Mann, With us, WACUL (ja.wikipedia articles);
+ Welbe (corporate.welbe.co.jp/ir); Wavelock (company site delisting notice 8 Jul 2026); Viol (ibtomato article: voluntary KOSDAQ delisting Dec 2025).
+ URBAN LIFE and WOW WORLD GROUP: delisting dates come from the lead (JPX list, not requested); they are on WATCH, not MAIN.
+WATCH worth a second look: Well-Safe Solutions (GBP 66m + GBP 26m led by MW&L seen only in search snippets: about USD 120M if equity), Volt.io (USD 83.5M rounds on its own page; Route B needs a stated strength),
+ Wavelock Holdings (no revenue found), Welbe (Polaris MBO, no revenue found), With us (USD 92M revenue, NSSK-owned), Neoom, Vulog, Syncro, Symfonia, Orange Health, Orderful (funding not found on a page), Weaviate (USD 67.7M stated total, below the band).
+DUPS (11): OraPharma (division of Bausch Health US), WatchKeeper (exited to Dataminr), Syntellis (now part of Strata), Synventive (a SPECTRIX brand), Sysnet (domain redirects to VikingCloud, IN MASTER; rests on the redirect only),
+ Synapsis (acquired by TIVIT, already delivered; whether the brand still trades was not read), Symmetry (acquired by Secure-24), Pandas (operations paused), Optobionics / Syrus / Synergon Information Systems (could not be identified).
+no page (WATCH, lead only): Outsight (outsight.ai 403), WePredict (wepredict.co.uk 503), OrphoMed (not on the readable part of the NEA page), P2 Science (site returned empty text).
+No lead came from a held source.
+
+REFUSED HOSTS, in order: outsight.ai (403), hartenergy.com (403), pressreader.com (403). None requested again. wepredict.co.uk answered 503 once and was left.
+Other failures (404 on guessed paths, not refusals): utoc.co.jp/company/outline, veriserve.co.jp/company/outline, vinx.co.jp/company/outline, wavelock-holdings.com outline and IR pages, wow-world-group.co.jp/company,
+ wellsafesolutions.com/about-us, orangehealth.in/about-us, neoom.com/en/about-us, orderful.com/company, syspro.com/press-room, en.wikipedia SYSPRO and Optobionics, ja.wikipedia titles for Welbe, Wavelock, Urban Life, WOW WORLD GROUP.
+ synergon.hu redirects to an unrelated site (not followed). jpx.co.jp was not requested.
+WebSearch: 6 of 6 used (Weaviate, Viol, Well-Safe, Wavelock, Welbe, SYSPRO). Figures seen only in a search summary are not used as reported (Viol FY2025; Well-Safe funding is marked estimated / search snippet).
+check.py: all 80 input names NEW or POSSIBLE-different (Optic, Paloma); VikingCloud IN MASTER, TIVIT ALREADY DELIVERED, Dataminr IN MASTER, Barnes Group IN MASTER (Synventive's former owner per memory only, not used).
+Not done: news pages for SYSPRO (404) and the 2025-26 USEN news archive; company sites of Watt Mann, With us, WACUL, Viol not opened; no sponsorship found for any company.

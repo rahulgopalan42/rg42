@@ -1,0 +1,27 @@
+NOTES h898_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 7, WATCH 63, DUPS 10.
+check.py run on every name (with site, without legal suffix): all NEW; the POSSIBLE answers (Marsh, MISSION, Wellington Management, Matillion, Keeley/Keells) are other companies.
+WebSearch used: 6 of 6 (West Star Aviation, Whitcraft, West Monroe, Riverbed, WellBe Senior Medical, RocketReach). Figures seen only in search summaries were NOT used (West Monroe USD 450M-862M, Riverbed USD 1.3bn, WellBe USD 33.27M / USD 2bn, RocketReach USD 94M deal): they are named in `outstanding` only.
+
+MAIN (7): Integrated Design & Engineering Holdings (A revenue, JPY 159.0bn FY6/2024; Tokio Marine subsidiary), Iwasaki Electric (A revenue, JPY 57.0bn FY3/2026; Stanley Electric subsidiary), JALUX (A revenue, JPY 80.3bn FY3/2021: OLD figure, flagged), Japan Digital Laboratory (A revenue, JPY 32.9bn FY3/2016: TEN years old, flagged, weak), West Star Aviation (C: 3,000+ staff, 10 sites), West Monroe Partners (C: 1,745 staff, 3 countries), Riverbed (C, weak: 1,200 staff in 2020, named alliances).
+All Japanese figures were read on ja.wikipedia (company and parent sites refused or carry no figures). Once-listed companies and the page that says they no longer trade: ID&E, Iwasaki, JALUX, JDL: their ja.wikipedia articles; Riverbed: en.wikipedia and Vector Capital's case-study page.
+Parent listing NOT read on a page for Tokio Marine, Stanley Electric, Dai-ichi Life (marked "requires verification"); JAL, Shinagawa Refractories, PPIH are "listed" on check.py's LISTED? answer only.
+
+WATCH with a figure in the Route B band but no stated supporting strength (not promoted; thresholds not loosened): Japan Best Rescue System (JPY 18.2bn FY9/2023, MBK Partners), Isolite Insulating Products (JPY 13.3bn FY3/2026, Shinagawa Refractories unit), Japan Foods (JPY 12.1bn FY3/2024), Japan Asset Marketing (JPY 16.4bn FY3/2026, profitable, but a property unit of listed PPIH: is it a separate prospect at all? needs a decision).
+WATCH, funding below thresholds: Juro (USD 38.5M stated total), Maze (USD 57M, sum of three newsroom rounds), Kasvu Therapeutics (EUR 30M round), Recycling Technologies (GBP 23.3M; current status not confirmed).
+WATCH, to look at again: ReFuels (LISTING NOT SETTLED: the site has investor relations for REFUELS N.V.; investors page 404), Mecaware ('100 M EUR de fonds sécurisés', not counted: may include grants and debt), Wedgewood Weddings (90+ venues, one indicator), RocketReach (11M+ users), WellBe Senior Medical, Rizing (Wipro deal: completion not read), Riverwood Solutions (acquired by Argosy Capital), ipet Holdings (641 staff, no revenue on a page), Ishii Iron Works (owner after delisting not found).
+WATCH, small start-ups read on one page, no figure: Jura Online, Markable, Mirvie, Riskconcile, Ravical, JustHome, Marso Robotics, Raycast, ReadySet, K-Ferrotech (= Kongsberg Ferrotech), Material Exchange, Rebtel, Materrup, Mito AI, Recycleye, Karma, May Health, Red Sift, kausable, Mobilewalla, Kebony, Keenious, Rocketrez, Ritten, Refute, Keel, MissMalini.
+
+NO PAGE (WATCH with the lead only, 19): INV Inc., Mission Control Games, Rite Industries, Marshmallow Games, Mithril, Rivermine Software, Roaring Penguin, Ronco, Recurvia, Kabilio, Mati, May, mnemoScience, Mobliss, Mnzil, Mobcrush, Mdoloris Medical Systems, Remedy Health / Nourished, Medgical. Reasons are in each record's `outstanding` (portfolio pages that load only part of the list, names shared by several companies, 404s).
+
+DUPS (10): Whitcraft (merged into Pursuit Aerospace, already delivered), Wells Fargo Bank (listed parent, same brand), Kapaga (acquired by Finom, on the master), Mobilitec (acquired by Alcatel Lucent), Japan Asia Group (broken up; Kokusai Kogyo and SOLABLE are NEW leads, not researched), and five that could not be identified: Webcentral DEH, West-NR, WHCG, Wellington, Wharf Street Ratings (borrower names from filings on sec.gov, which is not requestable).
+
+REFUSED HOSTS, in order (not requested again, nor any other address of the same group):
+1. id-and-e-hd.co.jp (403)
+2. jalux.com (403)
+3. tokiomarinehd.com (403) -> with 1, the whole Tokio Marine / ID&E / Nippon Koei group left alone
+4. kebony.com (403)
+5. ipet-ins.com (403) -> Dai-ichi Life group sites left alone
+Not refusals but no answer: whitcraft.com (503, not retried), keenious.com (timeout, not retried), several 404s on guessed paths (iwasaki.co.jp/en/, westmonroe.com/about-us, weststaraviation.com/about/, refuels.com/investors/, lsvp.com/portfolio/, kabilio.com, three Wikipedia titles). Redirects followed only to the same organisation (stanley.co.jp -> stanley-electric.com; targetglobal.vc -> onetarget.vc; kongsbergferrotech.com -> kferrotech.no); mdoloris.com -> powerhandz.com was NOT followed (unrelated domain).
+Not requested at all: sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com, mergr.com, finsmes.com, crunchbase.com (they appeared in leads or search results).
+No held-source leads in this input. No F1 ties found. Lead sector guesses corrected: JDL (not pharma), Japan Asset Marketing (real estate), MissMalini (media).
+Gaps: no news page for ID&E, JALUX, JDL, Riverbed (signals_checked "no"); revenue for West Star, West Monroe and Riverbed still needs a page-stated figure.

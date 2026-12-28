@@ -1,0 +1,30 @@
+NOTES h936_queue (28 Dec 2026). Input: 80 leads from investor portfolio sweeps (v01, v06, v07), none with a figure. Every input name has one line.
+
+REFUSED HOSTS (in the order they refused; none requested again, by any tool):
+1. tripaneer.com (HTTP 403)
+2. smartsign.com (HTTP 403)
+3. skale.space (HTTP 429)
+Not refusals but no content: topick.com and topdox.com (HTTP 503, one request each); bregal.de (HTTP 503; requested a second time later, 503 again, then left); unamo.com (did not resolve); topotents.com, treebula.com, sisugroup.com, tuza.ai (page empty or title only); 404s at lsvp.com/portfolio/, skysafe.io/press-releases, uamr.de, en.wikipedia.org/wiki/6waves.
+Do-not-request list respected (portugalventures.pt etc.). No curl, no search-engine pages. WebSearch used: 6 of 6 (Smalls, iBASIS/Tofane, TWAICE, Snackpass, trendtours, Trustteam).
+
+RESEARCHED: MAIN 2, WATCH 66, DUPS 12.
+MAIN
+- trendtours Touristik (Route A): revenue EUR 347m in 2025 and EUR 302m in 2024, both stated in the company's own press releases. Owner NOT confirmed on a page (a search result names Bregal Unternehmerkapital; bregal.de gave 503): ownership "requires verification".
+- Trustteam (Route C): 600+ staff, 5 countries; "more than EUR 140m combined annual revenue" quoted in a made-in.be article of 19 Apr 2024 on the Acsone merger: recorded as an estimate (combined figure), not as a reported Route A revenue. Owner Rivean Capital per that article.
+
+WATCH candidates in the Route B funding band, kept on WATCH because no page states supporting strength (caller may wish to look again):
+- Smack Technologies: USD 93m (32m seed + Series A, 61m Series B, both 2026, company news; rounds added by me, no stated total).
+- Snackpass: USD 91m (21m Series A 2019 + 70m Series B 2021, TechCrunch; added by me); valuation "over USD 400m" in 2021; only support is 7x user growth in 2021; since repositioned.
+- TWAICE: about USD 75m ("total financing of USD 45m" in May 2021 + USD 30m Series B extension led by Coatue, both on twaice.com; "financing" may include non-equity). An EIB loan seen only in a search result is debt.
+- iBASIS (input name Tofane Global; tofaneglobal.com redirects to ibasis.com): 1,400+ customers, 400+ staff, 15 offices; BICS (Proximus) agreed on 10 Dec 2026 to buy it for EUR 107m (a sale price, not size). No current revenue on a page; a 2019 "USD 1bn+" claim was seen only in a search result. Kept on WATCH because it is being absorbed by a listed group's unit.
+Other WATCH with a figure below every route: Smalls (USD 34m total, TechCrunch 2023), Tribune Therapeutics (EUR 37m, 2025), Traitomic (EUR 20m item, not confirmed to be the company), Touchmark (USD 3m), Tracelight (EUR 3.1m), Sisu Group (EUR 21m, database text only).
+Figures seen only in search snippets and not used: trendtours "Bregal majority since 2018"; Trustteam "EUR 160m, nearly 700 staff" (database page), "Ardian"; Snackpass database totals USD 91-96m; TWAICE database totals about USD 100m.
+
+NO PAGE (WATCH, lead unverified): Timeup, Topdox, Topo Tents (Portugal Ventures leads; that site is on the do-not-request list and their own sites gave nothing), Tripaneer (site refused), SmartSign (site refused), Unamo (domain did not resolve), Topick (503; investor one-liner only), Six Waves (LOLapps) (name on Polaris list only), Sisu Group (site shows only its name; the lead's NEA source may be a different Sisu), Smalt and Skale Labs and Turba Labs and Troop (investor page only).
+
+LEFT OUT (DUPS 12): not a separate company 4 (Tinvio now a feature of Jaz; Tinyclues inside Splio; Ultimate redirects to Zendesk, IN MASTER; SnapRoute redirects to Infoblox, IN MASTER); merged away 2 (Skybox Imaging to Google then Planet Labs; Skycatch to Caterpillar, July 2026); closed 1 (SnagFilms, 2020); could not be identified 5 (Tooso, TrackDuck, Umamicart: domains now carry unrelated sites; Smilo: smilo.com is an unrelated Faroese trader; Tradingcom: not on the Alven page served).
+No lead came from a held source. check.py: all NEW except Tomorro (POSSIBLE Tomorrow.io / Tomorrowland: a different company, French contract software) and Smol (POSSIBLE Smollan: different company). ubitricity is a unit of Shell (F1 PARTNER, Ferrari): kept on WATCH with the conflict marked.
+
+Name corrections: Trlyr = terralayr; Tumomento = Momento Seguros (Mexico; the lead's Real Estate sector was wrong: motor insurer); Ueppa = Uepaa AG; Tracktor = now Soren (tracktor.fr redirects; rename not stated in words); TribuneTX = Tribune Therapeutics; Troop is an investor community, not travel; SnagFilms was a film streaming service, not real estate.
+Acquisitions read on pages: Smartcar by Everyday Electric (formerly Renew Home); SmartHop by Optimus; ubitricity by Shell (2020); TrekkSoft is "a TSG company".
+Not done: investor pages were often cut off before the letter needed (Alven, Point Nine, Project A, Scale, NEA, Norwest, Visionaries, General Catalyst list), so several investor ties rest on the lead only and are marked so; news pages were read only where the home page carried dated news (signals_checked "yes" on 13 records); Momento's "raises 105 million" press link and Transcelestial's 2023 round were not opened; smol's UK accounts not opened.

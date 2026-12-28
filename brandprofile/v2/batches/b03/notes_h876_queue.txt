@@ -1,0 +1,40 @@
+NOTES h876_queue (queue mode, 28 Dec 2026). Input: 80 names. MAIN 3, WATCH 58, DUPS 19. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (3)
+- VeloBank (Poland): Route A, interest income PLN 1.8bn and net profit PLN 523.5M for 2025 from its own management report (PDF read with pdftotext from the copy the page reader saved; nothing kept in the batch folder); owner Cerberus via Promontoria Holding 418 B.V.
+- SpecialtyCare (US): Route C on two operating indicators from its own page (1,200+ hospitals in 45+ states; 500,000+ surgeries a year). Owner (Morgan Stanley Infrastructure Partners, per a search summary) NOT confirmed on a page. Revenue only a ZoomInfo estimate in a search summary: marked estimated / search snippet.
+- Spectrum Safety Solutions (US, Sentinel Capital Partners): Route C on 1,400 employees and 20+ countries (carve-out announcement on the Autronica site, July 2024). Transaction value USD 1.425bn seen only in a search summary (marked so). Search summaries say Autronica and Marioff are being sold: not confirmed on a page; low confidence.
+
+RESEARCHED - WATCH (58): mostly seed to Series A start-ups from investor portfolio pages with no figure; see the file.
+Worth a second look: Hinokiya Group (Yamada Holdings subsidiary; FY2021 sales JPY 122.5bn seen only in a search summary; needs a current page-stated figure), Krea (funding not on its site), Spectrum Automotive Holdings (Cornell Capital; indicators from 2019-20 only), GL Sciences (unit of GL Techno Holdings; own revenue not found), Spectrotel (merged with AireSpring, Sept 2026), Vayana, Fintecture, IntelliSense.io, Intersec.
+
+NO PAGE (WATCH line written with the lead marked unverified): Inmemori, Ginza Yamagataya, Innovheart (investor listing only), Velocity Dairy, Kreogene (name on investor list only), Inpakt, kweliTV (home page has no facts), Vertera Holding / Vortx, kwik (investor one-liner only), instant-luxe, Valgen Infosys.
+
+LEFT OUT - DUPS (19)
+- already delivered: Ineffable (= Ineffable Intelligence, b03)
+- rights holder: Unrivaled Basketball
+- listed: VeriSilicon (688521.SH), Vietnam Enterprise Investments (LSE: VEIL)
+- merged away / not separate: Path Logic (NeoGenomics 2014), Pathfactory (Kaltura), Gfoot (AEON; merging into AEON Retail), Patientco (site redirects to Waystar), Veolia Ceska republika, Veolia Water MENA (Veolia AMI), Haneda Zenith Holdings (Vertex), Paychoice (Sage 2014), First Digital Asset Group (Fireblocks 2022, in master), Payer Compass (Zelis)
+- same company as another input name: Paylease (recorded under Paylease Zego)
+- could not be identified (lender-filing borrower names, sec.gov on the do-not-request list): Specialty Pharma, Speedstar, Spectra A&D, Speedster (a search summary links Speedster Bidco to AutoScout24, already delivered b02; not confirmed on a page)
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS, in order (not requested again, nor their group sites):
+1. inmemori.com (403)
+2. veolia.cz (403) - no other Veolia address tried; IFC pages used instead
+3. vortx.com.br (403)
+4. citybiz.co (403, two pages sent in one parallel call before the first answer was known)
+5. www2.jpx.co.jp (403)
+Server errors, not refusals (left alone after that): innovheart.com (503, tried twice some minutes apart), kwik.me (503), welcome.instantluxe.com (503).
+404s: velobank.pl press and investor pages (guessed paths), gozego.com/about, IFC pages for Velocity Dairy and Vortx, hinokiya-group.jp guessed paths, lsvp.com/portfolio, levelequity.com/portfolio, au.finance.yahoo.com article.
+Addresses that did not resolve (guessed domains, probably do not exist; no network setting was or should be changed for them): ginza-yamagataya.co.jp, miraidoor.co.jp, kyb.er, spectraad.com, spectrumautomotive.com. spectrumauto.com is a parked domain for sale. spectrumsafetysolutions.com belongs to an unrelated Indian fire-safety distributor (not used).
+Do-not-request list respected: sec.gov (all y03 leads), portugalventures.pt, unquote.com, businesswire.com, mergr.com were not opened. No crunchbase.com page fetched. No search-engine results page fetched.
+
+CHECKS
+check.py run on every name, on the name without legal suffix, with website where the input had one, and on trading or new names found (Vayana, Miraidoor, Hokuwanex, iGii, Zego, AutoScout24 ...). Near matches decided: Krea is not Kreab; kwik is not Kwik Fit / Kwik Trip; Intersec is not Intersect; the delivered "Zego" is the UK insurer, not PayLease/Zego.
+
+OPEN POINTS
+- Sectors, subsectors and countries marked "my reading" in a record's outstanding field are not confirmed on a page.
+- VeloBank: interest income is used as the revenue line (banks have no "revenue"); sponsorships not checked.
+- Gfoot: put with DUPS because a merger into AEON Retail has been publicly noticed; if the caller prefers, it is an AEON subsidiary with its own store brands (ASBee) until the merger takes effect.
+- The Waystar listing (Patientco) and COMSYS / GL Techno listings were not read on a page stating a ticker.

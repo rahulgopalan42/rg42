@@ -1,0 +1,58 @@
+NOTES h919_queue (28 Dec 2026)
+80 input names: MAIN 1, WATCH 58, DUPS 21. Every input name has one line. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. orderchamp.com (HTTP 403) -> Prime Ventures page used
+2. trackforce.com (HTTP 403) -> Five Elms Capital pages used
+3. probely.com (HTTP 403) -> trade-press page used; the buyer's site snyk.io was NOT requested (same group)
+4. r1rcm.com (HTTP 403; reached only as the redirect target of phare.health)
+Not requested at all (standing list): portugalventures.pt (lead source of Principle Power, Probely, Processware), sec.gov, mergr.com, citybiz.co, cfnews.net, crunchbase.com.
+Did not resolve in this session (reported only; nothing was changed and nothing is asked for): www.pagantis.com, orus.energy,
+www.pharehealth.com, www.tma-methode.be, www.processware.pt (EAI_AGAIN twice).
+HTTP 503 twice (server error, not a refusal; left): www.orcadb.ai, www.powder.gg (a guessed address).
+404s on guessed addresses (sites otherwise answered): peer39.com/about, todaytixgroup.com/news, osome.com/about, perpay.com/about,
+permitflow.com/blog/series-b, principlepower.com/company, tradecentric.com/about, totaldefense.com/company/about-us, lsvp.com/portfolio,
+en.wikipedia.org (TogetherSoft, Apache_PredictionIO), polarispartners.com/company/..., fiveelms.com/company/trackforce-valiant.
+One article was partly pay-walled (lejournaldesentreprises.com, Traace): only the free opening part was used, for the fact of the purchase; no figure taken.
+
+MAIN (1)
+- Pecan AI: Route A on equity funding. Rounds added from the company's own newsroom: Series B USD 35M (May 2021) + Series C USD 66M
+  (Feb 2022) = USD 101M; the newsroom also says "more than $100 million" (Jul 2022), not added on top. Earlier rounds not on a page.
+  Funding is old (2022) and the margin over the threshold is USD 1M: for the build to weigh. Headquarters not stated on the pages read.
+
+WATCH (58): no route shown on a page
+Figures found, all below thresholds: Orbio AI USD 28M raised (own site), Petual USD 25M Series A, Orderchamp USD 20M Series A,
+PermitFlow USD 54M round (only this round is on a page; total not read), Pharos USD 5M seed, Orus Energy EUR 2.2M, Prepia EUR 1.5M.
+Worth a second look by a later run (indicators but no figure): ToolsGroup (Accel-KKR-backed, 400+ customers, 45+ countries: I did
+not claim Route C), PrestaShop (230,000 stores, EUR 22bn merchant GMV; now a unit of cyber_Folks; GMV is not revenue and the parent
+does not qualify the unit), TodayTix Group (bought by MARI, Oct 2025; owner not identified), Trackforce Valiant (K1 buyout 2019,
+"over $150 Million from K1" not split between new equity and secondary: recorded as a transaction, not funding), Osome, Peerspace,
+Pretto (EUR 6bn loans brokered is volume, not revenue), Perpay, Prixtel, TRC Healthcare (Francisco Partners lists it Exited, buyer not named).
+Subsidiaries noted: Ovun ("officially an AIS brand"; AIS / Advanced Innergy Holdings, listed in Australia per Ovun's own news list),
+TRAFiX (bought by Trading Technologies, 30 Sep 2026), Probely (bought by Snyk), PrestaShop (cyber_Folks).
+Percolata: site is a 2020 snapshot; current operation not confirmed.
+
+NO PAGE (WATCH, nothing read about the company itself; lead figure: none):
+- Powder (Alven page text ended at K; powder.gg 503)
+- Processware (site did not resolve; lead source on the do-not-request list)
+- Phare Health (phare.health redirects to r1rcm.com, which refused; no page says what happened)
+Thin (investor page only): Orca / OrcaDB (Picus page), TMA (Main Capital page), Probely (trade-press page title).
+
+DUPS (21)
+Merged away or closed, each on a page read: Tippmann Sports (G.I. Sportz 2013), preCARDIA (Abiomed 2021), PregLem (Richter 2010),
+Pagantis (AfterPay 2020), Tiqqe and tmc3 (both now Beyond, bynd.com), Transenergy (Altra Energy Technologies 1999), TradeGlobal
+(Singapore Post 2015), Packfleet (brand retired, customers to DHL, 2025), Transcend Therapeutics (Otsuka), PredictionIO (Salesforce
+2016), Peninsula Pharmaceuticals (Johnson & Johnson 2005), TogetherSoft (Borland 2003), Pervasis Therapeutics (Shire 2012),
+Traace (Tennaxia 2024).
+Could not be identified (investor list gives a bare name only): Perfect Health, Perpetual Motion, Pervado Systems (Polaris), Topspin
+(Marlin), Phoebe (GV, no website), People Home Finance Ltd (lead page 404).
+check.py: all 80 names NEW (with website, without legal suffix, and under the names used in the records); "Perfect Health" gave
+POSSIBLE - Perfect Corp. (different name, nothing links them); Trackforce Valiant is on the older 48-tab sheet (allowed).
+No lead came from a held source. No listed company, F1 partner or rights holder among the inputs.
+Not an input but met on the way: Beyond (bynd.com; 600+ staff, 500+ customers, owner not stated) and Tennaxia (Marlin-backed per a
+search summary only): possible leads for a later sweep, not researched here.
+
+GAPS
+- signals_checked "no" for 14 WATCH records where no news page opened: Orderchamp, TodayTix Group, Outfittery, PermitFlow, Presti, Permit.io, TraderTools, Powder, Orca (OrcaDB), TMA, Trackforce Valiant, Phare Health, Probely, Processware.
+- Most investor-named leads were confirmed only by the lead ("per lead; not re-read") where the portfolio page was paged or cut off.
+- Headquarters country left blank where no page read states it.

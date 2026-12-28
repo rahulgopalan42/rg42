@@ -1,0 +1,34 @@
+h869_queue (queue researcher, 28 Dec 2026). INPUT in_h869.jsonl: 80 lines, every name has a line under its input name.
+Output: MAIN 6, WATCH 62, DUPS 12. WebSearch used 6 of 6 (World of Books revenue x2, World of Sweets revenue/owner, Seddon turnover, Secretariat owner/revenue, Tianjin Binhai RCB results).
+check.py (python3 -I v2/check.py) run on every name, with website where given, without legal suffix, and on trading names and parents (Airspeed, Lifen, Korial, Tigar Tyres, Wob, IBG, Hancocks, Thien Minh Group, Medius, Banzai, Michelin, Keda, Sunda ...).
+No lead in this file had a held source (icra, crisil, Hurun, etc.) as its only source.
+
+MAIN (6)
+- Seddon Group (UK contractor, family-owned): group turnover GBP 140m FY2025 (Construction Enquirer), GBP 144.4m FY2024 (Construction Index). Route A revenue.
+- Tianjin Binhai Rural Commercial Bank: operating income RMB 4.685bn 2025 (cls.cn report of the bank's results release). Route A revenue. Owners/listing not read.
+- Wren Sterling: GBP 13bn+ assets under ADVICE (own site, Jan 2026), Lightyear Capital majority. Route A on the AUM line, flagged: advised, not managed, assets.
+- Tigar M.H. (taken as today's Tigar Tyres, 100% Michelin): revenue EUR 1.183bn 2025 from Wikipedia only. Identity and "plant of a listed group" question flagged in the record; low confidence.
+- Secretariat Advisors: Route C (600+ professionals; 1st in GAR 100 expert witness index, both from its own page). Revenue only a search-snippet estimate; owner unverified.
+- SellerX: Route C (600+ staff, four hubs, 15m orders a year: all from its own page). Owner, restructuring and funding not read.
+
+WATCH (62), figure or scale below the routes or not published:
+- With some substance: Goalhanger (sales GBP 37.9m 2025, Chernin minority stake), World of Books (GBP 100m sales 2020/21 only in a search snippet; accounts would likely give Route B), World of Sweets / IBG (no page-stated revenue; GBP 91.7m Hancocks 2021 only in a snippet), WoodWing, Onventis, Thien Minh Group, Tianrui Group (private parent of a listed cement company), Tilemaster (Keda-Sunda tile JV vehicle; Sunda International is on the master), small private-equity holdings WPI, WSD, OpenAsset, Working Spirit (now Pacific Groep), hospimedia (now MNH group, per an ISAI item title).
+- Early-stage venture names with no qualifying figure: Glyphic AI (now Airspeed), Enapi, Honestica (Lifen), JOLYN, Onpay Solutions (site redirects to Medius), Encube, Jones, Onphase, GoodFit, Endel, Hoora, Joopiter, Goodlord, Endev, HOPLIX, The Wedding Brigade, Goodrich Controls Holding (grant only; parent not named), Endform, Hoppi, Journey Clinical, Goody, Enerdrape, Horace, TheLightbulb.Ai, Journey Meditation, Energy Robotics (now Korial), Thena, Joyful Health, Grailed, Engimmune, HostnFly, Theta Software, JubileeTV, Enginio, ThirdAI Automation, Judgment Labs, The Lebanese Credit Insurer, Thomson Ratings Philippines.
+
+NO PAGE (WATCH line with the lead marked unverified): The House of LR&C, TheFind (lead page now redirects to lsip.com, names not on it), Wolf Verpackungsmaschinen (own site 403), Secovia Ferro and Selenium Designated Activity (only source sec.gov), Hoopers and Hotels Hub (only source portugalventures.pt), The Medical Travel Company (not on the readable part of nexusvp.com), Journera (domain did not resolve), TIANJIN HI-TECH ENVIRONMENT DEVELOPMENT (IFC address 404), WT Systems (only source unquote.com).
+
+DUPS (12)
+- check.py: Granola.ai (IN MASTER), Semperis Technologies (IN MASTER), SEKO Global Logistics Network (ALREADY DELIVERED b03).
+- Merged away / not separate: Onx Enterprise Solutions (Cincinnati Bell), Openspan (Pegasystems 2016), Openreel (Banzai product), Gradtouch (folded into graduate-jobs.com), THINK & LEARN / Byju's (insolvency).
+- Could not be identified: The Next Wave of AI Compute (a headline), Secured, Security (truncated BDC borrower names), Onscreen.
+
+REFUSED HOSTS (not requested again): wolf-packaging.com (403), grailed.com (403), thegrocer.co.uk (405), managementconsulted.com (403). Not requested at all per the launch list: unquote.com, sec.gov, portugalventures.pt.
+Did not answer or resolve (not refusals; not retried): wpi-group.com 503, jubileetv.com 503, hotelshub.com 503, hoopers.pt, journera.com, careerpass.network, wt-systems.de (DNS). 404s: several guessed About pages, lsvp.com/portfolio, two IFC disclosure addresses, Wikipedia SellerX / Grailed / China Tianrui.
+Search-snippet figures are marked kind "estimated", source "search snippet of <url>": Secretariat (USD 300m estimate), World of Books (GBP 100m), World of Sweets (GBP 91.7m).
+No curl, no scripts fetching pages; WebFetch and WebSearch only.
+
+OPEN POINTS for the build
+- Wren Sterling: does "assets under advice" count on the AUM route?
+- Tigar: Tigar Tyres (Michelin) or Tigar AD Pirot (rubber footwear; listing not read)? And is a Michelin production company a prospect?
+- World of Books, World of Sweets: filed accounts would settle Route B.
+- Onpay Solutions: probably merged into Medius (not stated on a page).

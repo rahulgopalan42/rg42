@@ -1,0 +1,42 @@
+NOTES h897_queue (queue mode), 28 December 2026. Input: 80 names. Every name has one line (MAIN 13, WATCH 51, DUPS 16).
+
+RESEARCHED
+MAIN (13)
+Route A revenue: IJTT (JPY 168,242M FY3/2026 = USD 1,127M, own profile page), IMAGICA GROUP (JPY 104,337M FY3/2026 = USD 699M, own page), I-PEX (JPY 72.5bn FY12/2025 = USD 486M, own page), I-O DATA (JPY 56.6bn FY6/2021 = USD 379M, ja.wikipedia only; older than three financial years, flagged), I-NET (JPY 38,987M FY3/2025 = USD 261M, ja.wikipedia only; its own site shows a maintenance notice).
+Route A AUM: Waverly Advisors (USD 39.7bn, own page; the same page also says 'in excess of $35.5 billion').
+Route A equity funding: Mirage, formerly Captions (stated total USD 100M to July 2024 on Index Ventures' page; the USD 75M of March 2026 is non-dilutive and recorded as debt, not added); QuantuMDx (GBP 81.2m = USD 105.6M, a total in a Beauhurst article only, kind 'estimated', marked unverified: decide whether a Beauhurst article counts).
+Route C: Rimkus (1,500+ staff per HGGC, 100+ offices), INFORICH / CHARGESPOT (50,000+ stands in Japan, nine overseas markets, TV advertising; cumulative JPY 10.8bn raised is below Route B), Impact Holdings (1.75M field jobs a year, 1,500+ clients; both from its own home page), Reverb (No. 45 in Digital Commerce 360's marketplace ranking; 270 staff in 2022 per Wikipedia), Revinate ('tens of thousands' of hotel customers per Serent; offices in five countries). The last three are thin, qualitative Route C cases: conf low.
+WHERE THE DELISTING WAS READ (once-listed companies on MAIN): IJTT own news page (notice of 22 Mar 2024) and ja.wikipedia; Inforich own IR page (16 June 2026); Impact HD own company page (June 2023); I-PEX ja.wikipedia (10 Mar 2025); IMAGICA ja.wikipedia (29 Sept 2025); I-NET ja.wikipedia (26 Feb 2026); I-O DATA ja.wikipedia (16 June 2022).
+
+WATCH (51): no route shown.
+One indicator short of Route C: I'rom Group (1,269 staff; delisting notice of 9 May 2025 on its own site; revenue not read), Ihara Science (681 staff; the delisting itself was not read on any page), Watermill Express (1,300+ stations), Joolz (50 countries, 89 staff; sold to Bugaboo May 2025), Jow (8M users), Wasp Barcode (500K customers), Nitrogen ex Riskalyze (tens of thousands of advisers; Hg), RavenPack (200 staff), Raft (5M shipments a year), Jua (energy-major logos), Ravelin (merchant logos; Worldpay agreed to buy it Feb 2025), Ji Xiang Ju (top-5 Chinese pickle maker, FountainVest buyout 2026, Sofina 9.3%: worth a verification look).
+Figure below threshold: Mintlify (rounds added: USD 18M + USD 45M = USD 63M; 'eight-figure ARR'), Rapid-Myco (EUR 22m, lead only), Ichirokudo (79 outlets on a 2016 count; MBO and delisting 2019 on its own page).
+Small start-ups with an investor or own page but no figure: Jentis, Mankinds, QuestDB, Quill, Mantle8, Quix (founded by four F1 engineers per MMC), Manty, Mira, RightData, Qumata, Joymo, Qureight, ManyCore, Mirelo AI, Mapidea, Miren, Ringmaster Technologies, Mapme, Miriel, Junto, Marble Studio.
+
+NO PAGE (WATCH with the lead only): MindSumo (site 530), Manreo, Mine, Qudo (site 503), Joblift (site refused), Minimum (site 503), jobvalley (site refused), Mantis AI, Mintera (name on Polaris list), RGL Reservoir Management (site did not resolve; name on Advent list), Manufactors Invest, Rightway Tax Solutions, WasteWater Transport Services, Junction (lead address 404), MirrorTab, Rapid-Myco Technologies.
+
+LEFT OUT (DUPS, 16)
+Closed: Mindstrong (SonderMind announcement, 22 Mar 2023), June (june.so notice of 8 Aug 2025: team joining Amplitude, product ending).
+Merged away / not a separate company: Revitas (Model N, 2017, LLR page), RGM Advisors (TA: past; domain redirects to drw.com), QuBit (redirects to a Coveo page), Manta (redirects to an IBM product page), Reviewbox (redirects to Talkwalker), Risesmart (redirects to randstadrisesmart.com), Ina Research (now 新日本科学イナリサーチセンター, SNBL), Walker Edison (site: 'Twin Star Int'l, d/b/a Walker Edison').
+Repeat inside the input: Walker Edison Furniture = Walker Edison.
+Could not be identified (loan-schedule names from sec.gov, off limits, no figure): Vytal Health Partners, W50, Walnut, Wasabi Lower, WBZ Investment.
+Note: for Manta, RGM Advisors, QuBit, Reviewbox, Risesmart and the Riskalyze rename the evidence is the server's 301 redirect, not a sentence on a page; the IBM, DRW and Randstad pages were not opened.
+No held-source leads in this file. check.py: all 80 NEW or POSSIBLE with a different company (I-net/Inetum, Mine/Mineralogy, Mira/Mirae-Miral-Mirantis, Miren/Mirendil, June/Juneau, Inforich/Infor); run with site, without suffix and in English form.
+
+FOR THE MAIN SESSION
+- I-NET: owner OFI・01, an Orix subsidiary (ja.wikipedia). Orix's listing was not read on a page; trades under its own name. Subsidiary-of-listed-group question applies.
+- IJTT: owner per ja.wikipedia is a Sparx Group fund through ARTS-1 (Isuzu planned to invest in ARTS-1). It sponsored Student Formula Japan 2026 and runs radio and Shinkansen advertising: the strongest prospect in this file.
+- IMAGICA and I-PEX: buyout owners (Clearart / Mikazuki; UDON / DMC) are from ja.wikipedia only.
+- Inforich: its IR page confirms the delisting but not who took it private.
+- Impact HD: sole shareholder named is BCJ-69; who is behind it was not read. Data-leak apology notice of 24 Nov 2026.
+- Ichirokudo's home page still shows a 'JPX listed' badge although its company page records the 2019 delisting.
+- Reverb: GMS USD 917.9M (2024) and Walker Edison's Chapter 11 sale to Twin Star Home (Z Capital) were seen only in search summaries; not counted as figures.
+- Lead labels that looked wrong: Mirage (AI video, not utilities), QuantuMDx (diagnostics, not financial services), Qudo (marketing AI, not education), Minimum (carbon software, not payments), Rapid-Myco (Dealroom snippet suggests Ireland, lead said UK).
+- Quill: Index's directory labels it 'Quill Twitter'; status needs checking.
+
+REFUSED HOSTS, in order (not requested again): reverb.com (403), jobvalley.com (429), joblift.de (403), woodworkingnetwork.com (403).
+Errors that are not refusals (not retried, except iodata.jp once at another path): iodata.jp 503 (twice), minimum.com 503, getmanta.com 503, qudo.ai 503, mindstrong.com 503, mindsumo.com 530, rglinc.com no DNS, inet.co.jp maintenance notice, creandum.com/commitments/junction 404, levelequity.com/portfolio 404, several guessed sub-pages 404, three ja.wikipedia titles 404.
+Not requested at all: sec.gov, jpx.co.jp, portugalventures.pt, businesswire.com, mergr.com, axios.com, crunchbase.com, dealroom.co, etsy.com (Reverb's former parent).
+
+WebSearch used: 5 of 6 (Mirage/Captions funding, Reverb sale, Walker Edison, Rapid-Myco, Mindstrong).
+Signals pages read (signals_checked yes): I'rom, I-PEX, Ihara, IJTT, Impact HD, Inforich, Mirage, Waverly, QuantuMDx, Ji Xiang Ju, QuestDB, Joolz, Mantle8, Mintlify, Joymo, Mirelo, Ravelin. Not read for I-NET, I-O DATA, IMAGICA (news page showed no items), Rimkus, Reverb, Revinate.

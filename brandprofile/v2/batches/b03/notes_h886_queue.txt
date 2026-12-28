@@ -1,0 +1,31 @@
+NOTES h886_queue (28 Dec 2026). Input 80 names. MAIN 4, WATCH 55, DUPS 21. WebSearch used: 6 of 6. check.py run on every name (with site, without suffix, trading names).
+
+RESEARCHED - MAIN (4, all Route C on indicators; no revenue figure on a page for any):
+PrimeFlight Aviation Services (12,000 staff in 2023, 250+ airports; Sterling Group + Capitol Meridian), The Hiller Companies (1,900+ staff, 45+ branches; Wind Point agreed Jan 2026),
+The Ultimus Group (1,200+ staff, 450+ clients; USD 775B is assets under administration, recorded as such, not revenue; owner not read), HappyCo (200 staff in 2023, 6M units, named enterprise customers; both indicators from its own page: weakest of the four).
+
+WATCH (55). Worth a second look because a page-stated figure would probably qualify them:
+- Tanaka Chemical Corporation (wholly owned by Sumitomo Chemical since Jan 2026; FY results PDF could not be read as text),
+- PrimeSource Building Products (Clearlake; 35 facilities; only aggregator revenue rows, USD 280M to 1.2bn, seen in a search summary),
+- The Mather Group (states "USD 17B+ AUM/AUA" combined; AUM alone not stated, Form ADV is on sec.gov),
+- The Vincit Group (no size on its site), Techno Quartz (GL Techno Holdings unit; sales not read), Zolostays (420+ properties; total funding not stated), PrismHR (owner and size not read).
+no page (figure unverified, written to WATCH as brief_b04 says): Klick2Contact, Klugit Energy, Lumi Interactive, Luminate Wireless, Primacom, PrimeSport, Movidius.
+  Primacom, PrimeSport, Movidius, Luminate Wireless may no longer be separate companies: not confirmed on a page, so not put with the duplicates.
+The rest are early-stage start-ups read on one page each (own site or investor profile), no route shown.
+
+LEFT OUT - DUPS (21):
+on the master: The Tomorrow Companies (= Tomorrow.io, terms page), Themis Solutions (= Clio, Osler page), Prisma Medios de Pagos (check.py POSSIBLE, same name).
+merged away / not separate: Zipdial (Twitter 2015), Mya (StepStone 2021), Prismm (Cvent, April 2025), The Chukyo Bank (merged 1 Jan 2025), The Aomori Bank (now Aomori Michinoku Bank).
+same-brand bank of a listed holding company: Bank of Kyoto, Chugoku Bank, Bank of Okinawa (the banks themselves were delisted when the holding companies listed).
+NOT CONFIRMED ON A PAGE (rest on the JPX lead and check.py only; say so if used): The Daisan Bank, The Eighteenth Bank.
+duplicate in this file: Hakuna (hellohakuna) = Hakuna.
+could not be identified: Lucis, Luel, Lume, Lumora (investor pages did not show the entries), The Recovery, The Good Health Group (lender-filing names; sec.gov not requested).
+FOR THE CALLER'S DECISION: The Octave Music Group (TouchTunes). check.py: POSSIBLE Octave / "Octave Group" = F1 PARTNER (Racing Bulls). I could not confirm or rule out on a page that the Racing Bulls partner "Octave" is this company; held in DUPS with needs_decision "yes". If it is a different Octave, it belongs in WATCH (95,000+ connected jukebox devices; owner not read).
+
+REFUSED HOSTS (in order; not requested again): 18shinwabank.co.jp (403), clio.com (403).
+Other failures, not treated as readable and not retried: primeflight.com (503), goodhealthgroup.com (503), fukuoka-fg.com (503, twice: second request was to its /en/ page before I had noted the first: my slip), klugit.com (503), lumiinteractive.com (503),
+ haelsi.com (did not resolve), playkinderworld.com (page too large). 404s on guessed addresses: tanaka-chem, tatsumi-ta, mitsuba, ultimus, haltian, kolleno about pages, kyoto-fg and chugin-fg /english/, lsvp.com/portfolio, en.wikipedia San ju San Bank, mowgli about, prismm about.
+Not requested at all (do-not-request list): sec.gov (source of 8 leads), portugalventures.pt (Klugit), businesswire.com, mergr.com. crunchbase.com not fetched.
+The tanaka-chem results PDF was fetched once with WebFetch; the reader could not extract its text (font encoding), so no figure was taken from it.
+
+NOT DONE: news pages for most WATCH start-ups (one page each); sponsorship searches (search allowance went on owners and figures); Japanese units' sales.

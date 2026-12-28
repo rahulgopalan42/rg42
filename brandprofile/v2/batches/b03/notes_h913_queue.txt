@@ -1,0 +1,25 @@
+NOTES h913_queue (queue mode, 28 Dec 2026). 80 input leads.
+check.py: all 80 names NEW (with website, without legal suffix); 'Oper', 'Swiftpage', 'Volo' answered POSSIBLE against other companies (The Co-operative Group, Swift, Volocopter/Volotea): different companies.
+REFUSED HOSTS (in order; none requested again). Not requested at all, per the launch text: jpx.co.jp, portugalventures.pt and the others on the do-not-request list.
+1. sugarfina.com (HTTP 403)
+2. openbay.com (HTTP 403)
+3. tsukui-staff.net (HTTP 403): no other Tsukui group site requested
+4. act.com (HTTP 403)
+Did not open, not a refusal: toyokohan.co.jp (HTTP 503 on two different pages; left after that), opusmajor.com (503), levelequity.com (404, and an image file for one address), trend.at ranking page (404), en.wikipedia (404 for U-Shin and Orphazyme: no article at those addresses), ja.wikipedia (404 for Tsukui Staff and Uchida Esco).
+Hosts that did not resolve in this session (reporting only; may simply not exist): www.visionfunding.co.uk, www.uchida-esco.co.jp, www.uehara-sei.co.jp.
+WebSearch used: 6 of 6 (Tsuruya, Sugarfina, Tsukui Staff, Uchida Esco, Orphazyme, U-Shin). Search summaries were used only as leads; anything taken from one is marked as such (kind estimated, 'search snippet') and counts for nothing.
+
+RESULT: MAIN 5, WATCH 64, DUPS 11 (80 of 80 input names have a line).
+MAIN (all Route A revenue, all once listed; delisting read on ja.wikipedia in each case):
+- Toyo Kohan (Toyo Seikan Group 100%; JPY 134.0bn, year to Mar 2026; read on ja.wikipedia only, company site 503)
+- Trancom (Bain Capital buyout, delisted 15 Jan 2025; JPY 169.4bn, year to Mar 2024; news page read)
+- U-Shin (MinebeaMitsumi 100%; JPY 105.1bn, year to Mar 2021: OLD figure; may now trade as Minebea AccessSolutions, seen only in a search summary: check before use)
+- Uehara SEI Shoji (KI Enterprise 100%; JPY 85.8bn, year to Mar 2022: OLD figure)
+- UNIMAT Retirement Community, now SOYOKAZE (Japan Wellbeing 100%, Advent agreed to buy June 2026; JPY 57.4bn, year to Mar 2020: OLD figure)
+All five revenue figures come from ja.wikipedia infoboxes, not company pages: a second source is wanted for each. signals_checked yes only for Trancom and SOYOKAZE.
+DUPS: Tri-Stage (merged into STREET Inc., Nojima 100%, 1 Dec 2025), Tsuruya (listed, Nagoya), UMN Pharma (dissolved 2025), Vistaprint (business of Cimpress), SurePrep (Thomson Reuters 2023), Sybari (Microsoft 2005), Superior Services (Vivendi 1999), VocalIQ (Apple 2015), Vizolution (Lightico 2023), MyPass (could not be identified), OpenBazaar (open-source project, no company).
+WATCH with a page-stated figure below every route: Toyo Sugar Refining (JPY 17.4bn, Wellneo Sugar 100%), Uniden Holdings (JPY 12.9bn, FY Mar 2022), SUN Behavioral Health (USD 34M round 2016), Orakl Oncology (USD 34M Series A incl. public funding), Swan Global Investments (USD 23M 2015, shares bought back 2021). UNIZO Holdings: civil rehabilitation 2023, plan approved 2024 (distress recorded).
+NO PAGE (WATCH, everything unverified): Opusmajor, Sugarfina, Openbay, Tsukui Staff, Sunwavehealth, Mypaperwork, Orphazyme, UCHIDA ESCO, Ophelia Health, Surgical Affiliates Management Group (SAMGI), Opsani, Swiftpage, OurSupport, Outgoing.
+Open points for the reviewer: Swiftpage may be Act! (check.py: 'Act!' ALREADY DELIVERED as 'ACT' in batch 2; not confirmed on a page); Orphazyme probably has no business left (search summary: assets sold to KemPharm Denmark, May 2022); Naborly's address redirects to singlekey.com; OpenSky's old address shows an unrelated site; Myriad AG (Earlybird, 2001) may since have been listed or renamed; Uchida Esco may be a same-brand unit of listed Uchida Yoko.
+Input corrections: sector hints were wrong for many leads (for example UNIMAT RC 'Automotive', Sugarfina and SUN Behavioral 'Software'); corrected in the records. Country written as an assumption (flagged in 'outstanding') for Vira Health, Vitrue Health, Virti, Virtuoso, Oper, Osol, OuiTeam, OpenSky, Naborly, Orphazyme, Ophelia, SAMGI, Swiftpage.
+Not done: news pages for Toyo Kohan, U-Shin, Uehara and SOYOKAZE's own site; lead-source pages not re-read where the company site answered (GV, Credo, Partech, Tribe, Bessemer entry, French Tech 2030 PDF, Beauhurst graphene blog); most venture leads got one page only.

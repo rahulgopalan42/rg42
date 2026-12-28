@@ -1,0 +1,39 @@
+NOTES h871_queue (queue mode), 28 Dec 2026. Input: in_h871.jsonl, 80 names. Every name has one line.
+
+RESEARCHED: MAIN 5, WATCH 65, DUPS 10.
+MAIN: Healf (Route B, revenue above GBP 100M per its own release, fast growth), Zedra Group (Route C: 1,400+ staff, 17 jurisdictions),
+  Origami Risk (Route C: 900+ staff, 1,000+ clients), Orgvue (Route C: about 250 software staff, about 200 enterprise customers; investor page only),
+  Zenika (Route C: about 530 staff, four countries; weak F1 fit).
+DUPS: listed: Trade and Development Bank of Mongolia (own page: IPO completed), TransGlobe Energy (TSX and Nasdaq per IFC page, 2022);
+  not a separate company: Trakya Glass Bulgaria (Şişecam plant), Orasi Software Testing Division;
+  merged away: hyperlex (redirects to DiliTrust), Orderup (Groupon, 2015);
+  could not be identified: SGP Shaka, Shennong, Sherlock, SI Swan UK (borrower names from lender filings on sec.gov, which is off limits).
+
+LISTING NOT CONFIRMED, kept on WATCH because no page I could read states it (rule: duplicates only on a page read):
+  Kala Pharmaceuticals / KALA BIO (probably Nasdaq-listed), Transjamaican Highway (possibly on the Jamaica Stock Exchange). Check before any use.
+
+NO PAGE (WATCH with the lead only, marked unverified): HydroTWIN, YouBuild, HyPrSpace, Orgchart, Zenergi, Eversports, YouGarden,
+  TRANSFORM EXPLORATION PTY LTD (IFC address 404). Investor page only, own site empty or down: Torch Dental, I'm ok Holding, IAMA Therapeutics, Kalpana, Tourhero, Harbor Lab, Hazy.
+
+REFUSED HOSTS met in this run (not requested again): sisecam.com (403), yougarden.com (403), harborlab.com (403), orgvue.com (403),
+  eversports.at (403, reached by redirect from eversports.com), jamstockex.com (403), avcj.com (429).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, cfnews.net, mergr.com, finsmes.com and the others.
+Down or missing, not refusals: transjamaicanhighway.com (503 twice), orgchartnow.com (503), hyprspace.fr (503 twice), imok.fr (503 twice), youbuild.com (503),
+  hydrotwin.pt (503), zenitas.com.au (522), zenergi.co.uk (404), several guessed sub-pages (404). investors.kalarx.com did not resolve in this session.
+  torchdental.com, iamatherapeutics.com, haiper.ai and kalarx.com returned empty or title-only pages.
+
+WEB SEARCHES: 6 of 6 used (Healf, Shoes For Crews, Origami Risk, Zenika, ZCL, Zenitas). Figures seen only in search summaries were not used
+  (Shoes For Crews revenue estimates from aggregators; Zenika EUR 51M from a cfnews summary; Zenitas revenue from Preqin/AVCJ summaries).
+
+POINTS FOR THE BUILD / REVIEWER:
+- Healf revenue: company press release (Jan 2026, "annual revenue above GBP 100 million") and trade press (Aug 2026, "annualized"). Funding amounts undisclosed.
+- Shoes For Crews: Chapter 11 in 2024 (distress recorded); no revenue on a page; one indicator only, so WATCH.
+- SIAA: USD 18.1bn is premium written by member agencies, not revenue; WATCH.
+- Order My Gear (USD 1B+ sales processed) and Tradeface (INR 250 crore GMV): platform volume, not revenue.
+- Kaizen, EraDrive: contract values recorded as signals, not revenue.
+- ZCL: INR 2,000 crore is the 2021 purchase price (transaction value), status since 2021 not confirmed.
+- Kadabra: the lead's website is an Israeli online marketing firm; whether that is the a16z portfolio company is not confirmed.
+- Evernest: the lead ties it to Project A; the site read is the US property manager in Birmingham, Alabama; may be a different Evernest.
+- Total Prosthetics and Orthotics: Ventureast's page links the name to cpousa.com (Comprehensive Prosthetics & Orthotics).
+- check.py: all 80 NEW except POSSIBLE hits that are other companies (Kaizen vs Kaizen Gaming; Handshake Solutions vs Handshake; Kano vs Kanoo). No F1 tie found.
+- News dates for Origami Risk are approximate months (read from the news page's image paths).

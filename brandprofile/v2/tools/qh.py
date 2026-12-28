@@ -1,12 +1,13 @@
-"""qh.py <first h number> <number of files> [--tier1]      (venv python, -I; run from anywhere)
+"""qh.py <first h number> <number of files> [--tier1 | --all] [--min-like N]      (venv python, -I; run from anywhere)
 Queues the next names for research after discovery runs: calls queue.py on the whole register (every stream: sweeps, Clay, earlier
 discoveries; names already in a queue file are skipped), writes in_hNN.jsonl (80 names each), a prompt for each, and puts the new
 keys at the head of batches/b03/pending.txt, alternating with the discovery tasks still waiting, ahead of the older r / g files.
 Default: names with a figure at or above a standard threshold (--tier0). --tier1: also the exceptional band and sourced names."""
 import os, re, subprocess, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); bd = os.path.join(H, 'batches', 'b03')
-start, count = int(sys.argv[1]), int(sys.argv[2]); flag = '--tier1' if '--tier1' in sys.argv else '--tier0'
-r = subprocess.run([sys.executable, '-I', os.path.join(H, 'queue.py'), 'b03', '80', str(count), str(start), 'h', flag], capture_output=True, text=True)
+start, count = int(sys.argv[1]), int(sys.argv[2]); flag = '--tier1' if '--tier1' in sys.argv else '--all' if '--all' in sys.argv else '--tier0'   # --all (28 Dec 2026, once tier 0 and 1 were used up): every unresearched name, tier 2 included
+ML = ['--min-like', sys.argv[sys.argv.index('--min-like') + 1]] if '--min-like' in sys.argv else []   # tier 1 and 2 names only at or above this likelihood
+r = subprocess.run([sys.executable, '-I', os.path.join(H, 'queue.py'), 'b03', '80', str(count), str(start), 'h', flag] + ML, capture_output=True, text=True)
 print('\n'.join(l[:230] for l in r.stdout.splitlines() if not l.startswith('in_h') or l.startswith(f'in_h{start:02d}'))); print(r.stderr[-600:])
 T = open(os.path.join(bd, 'prompts', 'h11_queue.txt'), encoding='utf-8').read()
 a = "companies the user asked about by name and that no research stream had found, each with the figure found on an investor or company page on the day the user asked; confirm the figure, check that each is unlisted and read its news page"

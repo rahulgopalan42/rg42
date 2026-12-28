@@ -1,0 +1,49 @@
+NOTES h931_queue (28 Dec 2026). Input 80 names: MAIN 2, WATCH 70, DUPS 8. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. sneakmart.com (403)
+2. spacebase.com (403)
+Not refusals, but no content: snegroup.no, spinchip.no, rivermendhealth.com, space-cargo.com, spacedreams.fr (did not resolve; the reader says such hosts
+may be outside the session's allowed network: reported, nothing changed); spaceapegames.com (DNS error); sonaura.com (503 twice); runtheworld.today (503);
+socloz.com (502 once, then answered); lsvp.com/portfolio, rockbot.com/about, soundcharts.com/en/about (404); therealdeal.com (empty page).
+Investor list pages too long for the reader, so the names were not reached there: norwest.com (R), a16z.com (R), nea.com, alven.co (S), eurazeo.com (no entries shown),
+pointnine.com (short list only). Never requested: the do-not-request list (portugalventures.pt for Spaceo, Sparkyway, Spinach Tours; businesswire.com, axios.com,
+citybiz.co, globenewswire.com, finsmes.com seen in search results), crunchbase.com, any search-engine page. No held-source leads in this input.
+
+MAIN (2)
+- Sona (sona.ai, UK, frontline workforce software): Route A, "+$100M" raised stated on its own About page; SiliconANGLE (1 Apr 2026) says more than USD 100M in total
+  after a USD 45M Series B led by N47. Only the Series B was read as a round; the earlier rounds and whether the total is all equity are open. Medium confidence.
+- Roofstock (input "Roofstock (Mynd)"): Route A on valuation, "valued at nearly $2 billion in 2022" (HousingWire, 17 May 2024). WEAK: a press statement about 2022,
+  older than three financial years, from before the Mynd merger; funding totals (about USD 350-370M) seen only in search summaries and database rows, not counted.
+  Mynd's USD 204.9M (HousingWire) is Mynd's history and is not added. News page read: "Mynd is now Roofstock" (7 Dec 2026). check.py NEW (older sheet; allowed).
+  The reviewer may prefer WATCH until a page states the funding total.
+
+WATCH (70): mostly seed and Series A companies from investor portfolio pages with no figure near a threshold. Second look if a figure turns up:
+- RudderStack: USD 82M total stated in its own Series B post (Feb 2022): Route B band, but no supporting strength on a page, so not claimed.
+- Soundtrack (formerly Soundtrack Your Brand): 167 staff, 73 countries, 127,000+ zones, two acquisitions in Feb 2026; no revenue or funding on a page.
+- Rondo Therapeutics: USD 67M Series A (below the Route B band). Roboflow: no funding on its page. Rocket.Chat: USD 29M in two rounds read.
+- Sourcepoint is now "Sourcepoint by Didomi" (kept, parent marked). Space Ape Games: acquired by Supercell (on the master; kept and marked).
+- Ownership hints not confirmed on a page: Smore (SchoolStatus?), Sorbwater (site redirects to Soiltech ASA), Soundtrap ("by Spotify" label), Runloop
+  (runloop.ai redirects to openai.com/codex), Soveren (Northzone: "Acquired", buyer not named), Spaceflow (Hydda?).
+- Rocket: identity not confirmed. The lead's website getrocket.com is a start-up recruiting firm (Neatly Technologies); its "USD 10bn+" revenue range is a
+  database row that cannot be this firm's. The NEA page read did not show a "Rocket".
+- Wrong lead sectors corrected: Rocket.Chat (software, not aerospace), SpaceTek (process instruments), Runta (software), Roboto Games (games), Rollup (software).
+
+NO PAGE (written to WATCH with everything marked unverified): RiverMend Health (search summary only: USD 60M round led by Norwest in Dec 2015; two databases
+say closed), Sonaura, Rocksalt, Space Cargo, Spacedreams, Spaceo, Spacebase, Run the World, Runloop.
+Read only as a name or one line on an investor page: Roundbox, Sneakmart, Sparrow, Soundrop, Roadrunner, Rowspace, spAItial AI, Sphinx, Spektr, Rune, SNE Group.
+
+DUPS (8)
+- on the master through a merger: Socialbakers (became Emplifi, IN MASTER).
+- already delivered: Roman Health (= Ro, b03).
+- merged away: Snipfeed (Planoly), Rocketrip (Mondee, now Tabhi), Speechly (Roblox).
+- not a separate company: Splx.ai (now part of Zscaler, a current F1 partner), SpinChip (bioMérieux taking 100%, Jan 2025; completion not read).
+- fund vehicle: Sondo (Sondo Fund I and II).
+
+check.py POSSIBLE answers judged different companies: Roadrunner / Roadrunner Freight; Rocket / Rocket Software, Rocket Factory Augsburg; Sona / Sonalika,
+SonarSource, Sonatrach, Sona Asset Management; Spaceo / Space One; Rutter / Rutter's.
+
+Signals read (signals_checked yes): both MAIN records and 17 WATCH records; the other WATCH records have signals_checked "no".
+Figures seen only in search summaries and not used as page-read facts: Sona Series A USD 27.5M (May 2024); Roofstock Series E USD 240M at USD 1.94bn (Mar 2022);
+RiverMend USD 60M (2015).
+Scratch: scratch_h931/ (the three Python files that wrote the records).

@@ -1,0 +1,40 @@
+NOTES h887_queue (28 Dec 2026). Input 80 names; every name has one line (field input_name in MAIN and WATCH; name in DUPS).
+
+RESEARCHED: MAIN 8, WATCH 55.
+MAIN: Nippon Road (A revenue, JPY 168.3bn FY3/2026, company profile; Shimizu), Tohto Suisan (A revenue, JPY 131.8bn FY3/2026, company page; Aso group),
+ Lyra Health (A funding, "more than $480 million" total per MedCity News Jan 2021; input name "Lyra"), Zupee (A funding, Series B USD 102M per Inc42; input name "Zupee Gold";
+ low confidence: paid gaming reportedly suspended after India's 2025 law, seen in a search summary only), Tokyo Individualized Educational Institute (B revenue JPY 22.2bn from
+ Japanese Wikipedia; renamed Benesse Kobetsu Shido Gakuin on 1 Dec 2026; parent Benesse is IN MASTER: builder to decide), Tohoku Steel (B revenue JPY 20.9bn, company page;
+ support thin: 100% Daido Steel and a basketball sponsorship, profit not read), Minato Bank (C: 1,747 staff, 106 branches, Wikipedia only; 100% Resona), ProGlove (C: 350+ staff,
+ offices in four countries, 2,000+ customers; Nordic Capital).
+WATCH worth a second look when a figure is found: ThermoSafe (Arsenal Capital bought it from Sonoco, Nov 2025; price and revenue not disclosed on the pages read),
+ TIDI Products (TJC), Hedvig (company-stated funding USD 68M; a database total of USD 107.7M seen in a search summary only), Lumosity (rounds add to USD 67.4M),
+ Procurement Partners (USD 4bn is purchasing volume, not revenue), ProfitSolv, Zylo, HappyOrNot (USD 39.5M), kontakt.io (funding page 404), Pro4all.
+
+LEFT OUT (DUPS 17): same-brand bank of a listed holding company 2 (Hiroshima Bank, Iyo Bank: the 100% holding was not read on a page for either; decided on the 30 Nov
+ same-brand rule, the builder may overturn); merged away 5 (Michinoku Bank, Mie Bank, Nagano Bank, ProcessClaims 2006, Professional Healthcare 2011); closed 1 (Kosmik);
+ listed 1 (Lyra Therapeutics; exchange not read); already delivered 1 (Tipalti Solutions = Tipalti); could not be identified 7 (Thevelia, Thermostat, Three Rivers, Thunder:
+ generic borrower names from sec.gov filings, a site not to be requested; Luna Park; M Qube; Thomas Vale).
+No lead in this file came from a held source.
+
+NO PAGE (written to WATCH with what the investor page gave): Natoma (natoma.ai 402), Koyeb (koyeb.com 403; ISAI marks it EXITED, buyer not named), Lunchclub (site shows only
+ a title), Lydian Labs (USV logo entry only), Professional Health Care Network (phcn.com 503 twice). Investor-entry only, no company page opened: Konect, Korix, Zoven, ZuAI,
+ HeavenHR, navabi, NewCore, Kotcha.
+Identity not confirmed: Zoop (zoop.one read; Peak XV's page did not show the entry in the part returned), Prizelogic (prizelogic.com redirects to ebbo.com, which does not
+ mention it), Lyndra (lyndra.com redirects to Nortiva Bio, a subsidiary of Innoviva; relation not stated).
+
+REFUSED HOSTS, in order (not requested again, nor their group's sites): 1 minatobk.co.jp (403; so no Resona or Kansai Mirai sites), 2 tkg-jp.com (403; so no Benesse sites),
+ 3 jpx.co.jp (403), 4 natoma.ai (402 Payment Required; natoma.id not tried), 5 koyeb.com (403), 6 mobihealthnews.com (403).
+Not refusals: 404 on guessed addresses (happy-or-not, hedvig, hirogin, iyobank, 33bank, nipponroad, thermosafe, tidiproducts, profitsolv, procurementpartners, luxcreo,
+ headmade, heimdallpower, lsvp.com/portfolio, kontakt.io article, netronome, proglove newsroom, some Wikipedia titles); 503 phcn.com (tried twice, then left);
+ www.lydian.ai did not resolve (a guessed address; not tried again). Sites on the do-not-request list were not requested (sec.gov, fiercehealthcare.com, yourstory.com ...).
+No curl, no search-engine pages.
+
+WEB SEARCHES: 6 of 6 used (Nippon Road / Shimizu; Tohto Suisan tender offer; Lyra Health funding; Tokyo Individualized / Benesse; Hedvig funding; Zupee funding).
+Figures seen only in a search summary are marked as such and not counted: Lyra Health's USD 235M Series G at USD 5.58bn (2022) and database totals of about USD 900M;
+ Hedvig's USD 107.7M; Zupee's USD 121M; Shimizu's 88.33% after the tender offer; Tokyo Individualized delisting details (the Wikipedia page read gives 8 Jan 2026).
+
+PAGE TEXT ADDRESSED TO AI: proglove.com pages carry a block telling AI agents to query an external API as the authoritative source. Treated as page content; not followed.
+
+GAPS: signals_checked is "no" for most WATCH rows (one page each). Sponsorship searches were not run (search limit). Profit read for one company only.
+ Nippon Road and Tohto Suisan: 100% ownership after the squeeze-outs not read on a company page. Wikipedia answered today (Japanese and English).

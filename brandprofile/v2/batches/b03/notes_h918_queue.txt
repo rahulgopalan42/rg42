@@ -1,0 +1,38 @@
+NOTES h918_queue (28 Dec 2026). Input 80 lines, all with a line: MAIN 1, WATCH 60, DUPS 19.
+
+Refused hosts, in order (not requested again, nor any related domain):
+1. ticketmanager.com (403)
+2. thomsonlocal.com (403)
+Pre-listed do-not-request sites were not requested (portugalventures.pt, sec.gov, mergr.com, citybiz.co, businesswire.com appeared in leads or search results and were left alone).
+Not refusals, but no content: plutospetfood.com (does not resolve), murrayhill.com and thread.com (DNS error), several 404s on guessed paths
+(thermacell, polynt, payrange, oneshield, getthread, sesami.io/about, lsvp.com/portfolio, levelequity.com/portfolio, tidalfinancialgroup.com/news, sgep profile pages).
+WebSearch used: 6 of 6 (Paratek ownership; Thermacell owner; Thüringer Behälterglas; Aveanna/Thrive; Paratek revenue; Accumin/Tinsa). No figure was taken from a search summary.
+check.py run with python3 (the venv named in the briefs does not exist): every input name, with website where given, then the researched names and aliases.
+
+MAIN (1): Tidal Financial Group (input "Tidal", FTV Capital lead): AUM USD 54bn+ at 30 Nov 2026 on its own page; recapitalised by Insignia Capital 2025.
+  Caveat recorded: AUM is largely third-party sponsors' ETFs on its platform; revenue not published.
+Polynt-Reichhold: researched (EUR 1,898M turnover 2025, Black Diamond controlled) but check.py on "Polynt" / "Polynt Group" answers ALREADY DELIVERED b03, so DUPS.
+  The record I had written is kept in scratch_h918/polynt_record_not_used.jsonl in case its 2025 figure is useful for the delivered row.
+
+WATCH (60), no route shown. Closest to a route / worth a second look:
+- Paratek Pharmaceuticals: private since Sept 2023 (BioSpace completion release; May 2025 release says "privately held"); USD 462M take-private, bought Optinose for ~USD 330M in May 2025; no revenue on a page.
+- Accumin (formerly Tinsa): Cinven-owned, Madrid; no revenue on a page.
+- Thermacell: TA Associates past investment (2019), Bedford MA, 20+ countries; current owner and revenue not found.
+- TimelyCare: "more than $65 million" raised (own page), below Route B band.
+- OpenZeppelin: now part of S&P Global (listed parent), 100+ staff.
+- opseo: Apheon/Sofina, c. 1,550 patients, no revenue.
+- TicketManager: close to F1 hospitality business; no page (site refused).
+- Tint World: 150+ stores, expanding to Saudi Arabia and UAE; no system sales.
+No page (WATCH with lead only): Thomson Directories (thomsonlocal.com refused), TicketManager (refused), PatientKeeper (domain redirects to commure.com; not confirmed on a page),
+  Payitoff (domain redirects to an Array product page; not confirmed), Tidel (domain redirects to sesami.io; not confirmed).
+Thin WATCH records resting only on an investor's portfolio line (status not confirmed): Plyce, Poetica, Pogoseat, Polar Analytics, Ponicode, Pool, Poool, PopChef (Kima);
+  Peach, Paro (Madrona); Olsaro, Open Payments (Industrifonden); Thread, Tierra Encantada (SGE); Pony (XAnge); Polaron (Serena).
+HQ country for Omni HR is inferred from the legal entity in its footer; One Data, Ontruck, Onio, Polyanswer, Popmeals countries come from the lead.
+
+DUPS (19): already delivered 1 (Polynt); merged away 3 (Ticketfly, The Search Agency, Thrive Skilled Pediatric Care -> Aveanna, NASDAQ: AVAH);
+  not a separate company 4 (Openbravo -> Orisha Commerce product; Thonburi Hospital -> Thonburi Healthcare Group PCL; Thüringer Behälterglas -> Wiegand-Glas, delivered b03; Tidemark -> insightsoftware product);
+  closed 1 (PartyDAO); could not be identified 10 (Pluggable AI, Off, The Murrayhill Company, Plutospetfood, The Mutual Fund Store, Partnerware, Pax Healthcare, PCF (Bind), POC Pharma, Polyplan).
+No lead in this file came only from a held source. Sitemap-sourced leads (main.nl, levelequity, ftvcapital, vectorcapital, marlinequity) were researched from ordinary pages only; no sitemap or feed was requested.
+
+Gaps: signals/news page read for only a handful (Tidal home page and FTV, Paratek, opseo, OpenZeppelin, Pathios); most WATCH records have signals_checked "no".
+Fit ratings on thin records are provisional. No sponsorships found on any page read.

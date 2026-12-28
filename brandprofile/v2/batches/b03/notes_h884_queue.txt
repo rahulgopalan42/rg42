@@ -1,0 +1,50 @@
+NOTES h884_queue (28 Dec 2026). Input 80 names: MAIN 6, WATCH 59, DUPS 15. WebSearch used: 6 of 6. check.py run on every name (with and
+without website, without legal suffix) and on new names, parents and websites found. Venv python is gone; python3 -I was used.
+Records whose name differs from the input carry "input_name".
+
+RESEARCHED - MAIN (6):
+ Seibu Electric Industry (Route A: revenue JPY 62.5bn consolidated, FY to March 2026, own profile page; wholly owned by EXEO Group, listed).
+ Shinsung Tongsang (Route A: revenue KRW 1.508tn 2024, read on the Korean Wikipedia infobox, not the filing; delisted from KOSPI 30 Sept 2025,
+  Ganaan 97.51% per IB Tomato). Brands TOPTEN10, ZIOZIA, OLZEN.
+ Yubi (Route A: about USD 227M raised, total stated by Inc42 18 Nov 2025; valuation USD 1.3bn from March 2022; FY25 revenue INR 660 Cr, net loss
+  INR 416 Cr). go-yubi.com refused, so one article carries the record. On the older sheet (allowed).
+ Tebra (input "Tebra Technologies"; Route A on valuation above USD 1bn, TechCrunch July 2022: older than three years; the USD 137M total mixes
+  equity and debt and is NOT counted). On the older sheet (allowed).
+ OWL Services (input "TCFIII Owl"; Route C: 1,500 staff, 40+ offices in 21 states, own site). IDENTITY of the lead is my reading, not confirmed
+  on a page: the reviewer should check before it goes on a list.
+ Long Lake (Route C: 40 acquisitions and the Amex GBT take-private, both from General Catalyst's article of 28 Sept 2026). No money figure on a
+  page I read. NOTE: check.py says American Express Global Business Travel is a current F1 PARTNER, so Long Lake is the owner of an F1 partner:
+  kept and marked (category_conflict "established"); the reviewer may prefer to leave it out.
+RESEARCHED - WATCH (59). Close calls for the reviewer: Taymax Group (150+ Planet Fitness clubs, one indicator; owner unread); SOLCOM (1,393 staff,
+ MIRAIT ONE group; sales not on the profile page); Poppulo (enterprise customers incl. Mercedes-Benz, Marriott, Hilton; no figure); LogRocket (3,000+
+ customers); Modo Energy; Posit (formerly RStudio); MindsDB (company states more than USD 50M raised: below Route B); Polypoint (1,000+ hospital
+ customers); Shin-Nihon Tatemono (unit of listed TASUKI Holdings; no figure); GoSpotCheck (now FORM's product; FORM and Trax "joining forces" and
+ Trax is IN MASTER); Pomeroy (relation to Getronics, ALREADY DELIVERED b02, not checked on a page).
+ Identity uncertain: Zango (lead says automotive, US; zango.ai is compliance software), Grasp (grasp.info is a guess), Tectura (tectura.com may
+ not be the borrower), Kenbi (lead says healthcare; site shows nursing education), Zenasis (20-year-old chip-design profile; domain for sale).
+NO PAGE (WATCH with the lead only): Local Kitchens, Metaphysic, Keldoc, Team Air Distributing, Kendir Studios, Zavata (Integreo), Mobilereport Ltd,
+ Zenatix, SDS Biotech, Settsu Oil Mill. Thin (investor or ranking page only): Katch, Gotin, GovDash, Pondera Solutions, GOVECS, Zarget, Power
+ Products, MJM Marine, Mental Health Care UK, Grape, Alta (Graphiti), Zenasis.
+LEFT OUT (DUPS 15):
+ master: LogMeIn (now GoTo's product family; check.py GoTo IN MASTER as "GoTo Group": that this is the same GoTo is my reading of the tab name
+  "On Your Sheet - Now Unlisted"; if the master row is another GoTo, GoTo qualifies on "nearly $1 billion in annual revenue" and 2,500 staff
+  stated on goto.com and should be researched).
+ merged away / not separate: Logik Io (ServiceNow CPQ), Sharing Innovations (into Concerto Technologies, 1 Dec 2026), Shin-Keisei Electric Railway
+  (into Keisei, April 2025), Showa Shell Sekiyu (into Idemitsu, 2019), Mojn (LiveIntent, 2015), Powersmart (Microchip, 2002), Lola (part of Booking
+  Holdings), GrapeHealth (same company as grape insurance AG in this file).
+ in liquidation: GPNZ ("GmbH i. L." in its footer).
+ could not be identified: Loci, Lola Development, TCP Hawker, Teaching, Technology Service Stream (the last three are truncated borrower names
+  from lender filings on sec.gov, which was not requested).
+ No lead came only from a held source (v02 site-map leads and BDC-filing leads are not on the held list).
+
+REFUSED HOSTS, in order (not requested again): go-yubi.com (403), zenatix.com (403), citybiz.co (403), localkitchens.com (403; the www address
+ had not resolved before). Not requested at all: sec.gov, portugalventures.pt, crunchbase.com and the rest of the do-not-request list.
+ HTTP 503 from the page reader (not a stated refusal; tried at most twice, then left): taymax.com (2), sdsbio.co.jp (2), teamairdistributing.com (2),
+ metaphysic.ai, settsu-seiyu.co.jp, mjmmarine.com, govecs.com, zavata.com. Did not resolve: gokatch.com, www.grape.insurance, www.rathbane.com,
+ www.kendirstudios.com. No readable text: keldoc.com, gotin.online, brahma.ai. 404 on guessed addresses: several about/profile/newsroom pages
+ (tebra newsroom, logrocket about, poppulo about, modoenergy about, pomeroy about, teasdale about, solcom and kksnt profile guesses, tailwind portfolio).
+ newcomer.co article is part pay-walled: only the open part was read and nothing from it is used as a figure. Beauhurst's second-half ranking sits
+ behind a form: not used. Paginated investor pages (General Catalyst, Nexus, WestBridge, Point Nine, Alven) showed only their first part.
+ Search summaries (Dealroom, Caplight, CB Insights, Crunchbase rows for Long Lake, Tebra, Yubi, Taymax) were NOT used as figures; they are
+ mentioned only in "outstanding".
+Signals: news or home page read for the records marked signals_checked "yes"; Tebra's newsroom address returned 404.

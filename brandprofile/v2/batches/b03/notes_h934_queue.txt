@@ -1,0 +1,53 @@
+NOTES h934_queue (28 Dec 2026). Input 80 names: MAIN 1, WATCH 66, DUPS 13. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool, nor any other site of the same company or group):
+1. us.sengled.com (HTTP 402; Sengled's sites left alone)
+2. textcortex.com (403)
+3. shoedazzle.com (403; its group's sites left alone)
+4. gamberorosso.it (403)
+5. milanofinanza.it (403)
+Not refusals but no content: sentons.com, tapfwd.com, shopshops.com (503, not retried); talent.io (503 on two tries); tanker.io and tewo.no (name did not resolve, two tries each);
+www.senrasystems.com, www.swarm-robotics.fr, www.swatter.pt (guessed addresses that do not resolve); seraxis.com, set-works.com, plotpix.ai, poke.com/about, theiconleague.com,
+thenakedmarket.com and the French Tech 2030 PDF (answered with no text); lsvp.com/portfolio/ (404), two fortino.* redirects ending in 404, swite.com (404).
+Never requested: portugalventures.pt (source of Swatter and TargTex), businesswire.com, finsmes.com, citybiz.co (seen in search results), crunchbase.com, any search-engine page, gv.com and greylock.com (not needed).
+
+MAIN (1)
+- SentiLink: Route A on valuation. Company blog post of 15 Dec 2026 ("SentiLink Doesn't Raise $70M"): USD 70M secondary led by Fifth Down with FTV at a USD 1bn valuation; no new capital since the
+  USD 70M Series B of Aug 2021; "slightly profitable in 2025"; 500+ institutions including 14 of the 15 largest US banks. Equity raised USD 85M (TechCrunch, 5 Aug 2021: 15M Series A 2019 + 70M Series B).
+  The secondary is existing shares, not new equity, and is not counted as funding. Never listed. News page (blog index) read.
+
+WATCH (66): mostly seed and Series A start-ups from investor portfolio pages with no figure near a threshold. Worth a second look if a figure turns up:
+- Tretau (input "TAU"; tau.group redirects to tretau.group): "EUR 60 million total equity investment so far" on its own site = USD 66M, under Route B's USD 75M.
+- Talent Garden: EUR 44M round of 2019 mixes debt and shares (not split, so not counted); "over EUR 70M raised" seen only in a search summary of milanofinanza.it, which refused: marked estimated / search snippet. 19 campuses, 10 countries.
+- Tannico: revenue EUR 60M in 2024 (Vinetur) = USD 66M, under Route B. Since 6 Oct 2025 wholly owned by Castel-Vins (check.py: Castel Group IN MASTER): the open question on subsidiaries of master parents applies.
+- Teamleader: unit of Visma (check.py: Visma ALREADY DELIVERED b01), own brand; 34,000 clients; only figure is a Clay bracket (unverified).
+- Tenderly: USD 40M Series B (Mar 2022) read on its blog; total USD 58.6M seen only in a search summary (press release on a refused site).
+- Sharp (Sharp Performance): total funding USD 30M after an USD 18M Series A (8 Oct 2026). Tendrils Compute: USD 30M raised (Nov 2026). Teitur Trophics: EUR 28M Series A (2023); HQ is Aarhus, Denmark, not Sweden.
+- Swarmia: USD 11M Series A (Jun 2025). techbold: about 170 staff, part of the accompio group since 2026.
+
+NO PAGE (written to WATCH with everything marked unverified): Sengled (site refused), Sentons (503), Swarm Robotics Group (PDF empty), talent.io (503), ShoeDazzle (site refused; whether it is still a
+separate company was NOT read anywhere and must be checked before use). Thin (investor page only): Seraxis, SETWorks, Tanker, Termowood/Tewo, TapFwd, ShopShops, TextCortex, The Naked Market, Tasty Urban, sêmeia.
+Possibly closed, not confirmed on a page: Sweetguest (domain redirects to an unrelated site), Take&Make (domain carries an unrelated gambling shopfront), Terra (letsterra.com redirects to plotpix.ai).
+
+DUPS (13)
+- renamed / merged away / not separate: Taxscouts ("TaxScouts is now Taxfix"), Sweagle (ServiceNow, F1 partner), Swite (P101: exit 2016, Aruba), Teemo (ISAI: exited; Near),
+  The Interaction Company of California (Poke; Cognition lists "Welcoming The Interaction Company", 23 Jul 2026; post body not read; Cognition is an F1 partner).
+- rests on a redirect only: Shelf Engine (to gocrisp.com), Sensage (to ignitetech.ai), Thalamed (to medizinio.de).
+- rights holder: The Icon League (a league by name; no page text readable).
+- could not be identified: Sentillion (domain for sale), Sentio (source 404), Service Integrity (name only), Swatter (only source is portugalventures.pt, not opened).
+No lead came only from a held source (Portugal Ventures is on the do-not-request list, not the held list; TargTex was researched on its own site).
+
+NEW LEADS SEEN, NOT RESEARCHED (check.py NEW): Taxfix and Crisp (both on the older sheet), IgniteTech, Medizinio, Fable Studio (written as Showrunner's owner), accompio group, Valdyr (written, as the new name of Telness Tech).
+
+POINTS TO CHECK
+- TeamTec: the lead misread Investinor, where teamtec.no is only the link under OceanSaver (bankrupt 2017). TeamTec AS is a trading company (Tvedestrand; IMS group logo in the footer) and was written to WATCH; owner not read.
+- Tewo: Investinor lists the company as Termowood (tewo.no).
+- Setpoint "USD 550B+" is transaction volume, Shara "NGN 50bn disbursed" is loan volume, Synaps "EUR 100M+" is merchandise value: none is revenue, none recorded as a figure.
+- Teitur Trophics and TargTex: grants and a convertible loan are not counted as equity.
+- Senra Systems and Teamleader carry a Clay revenue bracket as an estimated, unverified figure (usd_m null).
+- Countries left blank where no page stated one (Serverless, Swivl, Session AI, Setpoint, Shapes, Sharp, Rodeo, Shortwave, Showrunner, ShoeDazzle, Switstack, Taleen, Tamtam, Tanker, talent.io, Shift EV).
+- Investor named only by the lead and not confirmed on a page read: NEA (Sengled, Sentons), a16z (truncated page), Lightspeed (404), Alven, Eurazeo (page showed no entries), GV, Norwest, Point Nine, Partech (name only), btov/b2venture (TargetVideo, Testbirds absent from the current page).
+- SentiLink's blog post page shows two dates (15 and 23 Dec 2026). HQ San Francisco is from the 2021 article.
+- check.py POSSIBLE answers judged different companies: Shapes/Shape Corp, Shara/Sharaf Group, Terra/Terracon etc., Sharp/Sharpa, Poke/The Pokemon Company, Clubhouse Software/Clubhouse.
+- Signals read (news or blog page) for SentiLink and 16 WATCH records (signals_checked "yes"); not for the others.
+- Search summaries not read on a page and so not used as facts: Sengled outages and "Sengled Optoelectronics Co., Ltd."; Teamleader about 180 staff; Tannico EUR 50,000 fine and EUR 64M 2025 revenue; Talent Garden EUR 70M+.

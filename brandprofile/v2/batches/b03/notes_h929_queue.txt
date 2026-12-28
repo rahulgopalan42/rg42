@@ -1,0 +1,41 @@
+NOTES h929_queue (queue mode), 28 December 2026. Input 80 names (VC portfolio leads from v01, v06, v07). Every input name has one line.
+
+RESEARCHED: MAIN 1, WATCH 62.
+MAIN (Route B, low confidence): Seven Senders. Revenue EUR 100M "double the previous year" as reported by tech.eu on 15 Apr 2021:
+  older than three financial years and possibly gross billings; no later figure found. Funding read on pages: EUR 16M (Jun 2019) +
+  EUR 32M (Apr 2021) = EUR 48M; Series A and first Series B tranche seen only in search results, not added. Never listed per pages read.
+WATCH with a page-stated figure: Selinaadvance (USD 35M equity + USD 115M debt, Feb 2022), RepeatMD (USD 50M Series A as stated, equity/debt
+  not split), Resend (USD 18M Series A, Dec 2024), Signadori Bio (EUR 11M seed, May 2026), Regression Games (USD 4.2M seed, 2022).
+  Seamless Therapeutics: seed figure read only in a search summary (marked estimated, 'search snippet of ...'); Lilly deal "up to USD 1bn"
+  is a contract value, not revenue.
+All other WATCH records: early-stage companies with no financial figure on any page opened.
+
+LEFT OUT (DUPS 17):
+  not a separate company: Seekret (Datadog, 2022), Sendr (The Orchard; sendr.se not opened), Redbaby (Suning.com, 2012), Sigfox (now a UnaBiz
+    technology; UnaBiz itself not researched: possible new lead), ShiftForward (now Velocidi), Semasio (now part of Samba)
+  listed: Repligen (Avitide) (Nasdaq: RGEN read from the ticker link on investors.repligen.com; the Avitide purchase only in search results)
+  closed: Shoppable (P101 write-off), Sidereus Space Dynamics (site says operations ended, assets offered)
+  could not be identified (name only on the investor list, no website or description): Reedemr, Remon, Reservoir, Residua AI, Refuel,
+    Regency Health, Reindeer AI, Shone
+  check.py: all NEW except Refuel (POSSIBLE Refuelling Solutions Group, not confirmed the same) and Remon (POSSIBLE Remondis, a different name).
+  No lead came from a held source (ShiftForward and Shiptimize leads cite portugalventures.pt, which was not requested; other pages were used).
+
+NO PAGE (written to WATCH from the lead or investor list only): Sharework, Sevenhugs, SemanTree Medical, SignAll, Silent Waves, ShoppingAdvisor.
+  Sevenhugs: search results (not read on a page) say Qorvo bought 7Hugs Labs in 2020: if confirmed, not a separate company.
+  Seriously: Northzone says "Acquired" without the buyer; kept on WATCH, ownership to verify. Shipup: shipup.co redirects to zigzag.global
+  (no page states an acquisition). Sibylla Biotech: the address CDP lists now shows an unrelated shop.
+
+REFUSED HOSTS, in order (not requested again): eshoppingadvisor.com (403), relayplatform.com (403), benzinga.com (403), streetinsider.com (403),
+  qorvo.com (429).
+Server errors, not retried: sevenhugs.com (503), seamless-therapeutics.com (503), sensibeltech.com (503).
+Not found / no content: lsvp.com/portfolio (404), trend.at ranking address (404), credoventures.com/portfolio/signall (404), b2venture.vc/companies (404),
+  sevensenders.com/en/press and /en/ (404), repligen.com/about (404), French Tech 2030 PDF (empty text), release.com (title only).
+Did not resolve (guessed or lead addresses; they may not exist or may be outside the session's allowed domains; nothing was changed and no
+  other route tried): sharework.co, semantree-medical.com, shone.com, signall.us, silentwaves.fr, refuel.ai (temporary DNS failure twice).
+Never requested: portugalventures.pt, sec.gov, finsmes.com, globenewswire.com, unquote.com, crunchbase.com.
+
+WebSearch used: 6 of 6 (Repligen/Avitide; Redbaby; Selina; Seven Senders funding; Sevenhugs; Seamless Therapeutics).
+One page (send.ai) carried text addressed to an AI reader; treated as page content.
+News page read (signals_checked yes): 12 records. For the rest only the home or investor page was opened.
+Gaps: sponsorship searches not done; General Catalyst, Norwest, NEA, b2venture and Credo portfolio pages load only in part, so several
+  names could not be identified; funding totals for Regie.ai, Resistant AI, Remesh, Reface, Renofi not found on a page (none shown to qualify).

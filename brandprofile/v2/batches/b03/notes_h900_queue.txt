@@ -1,0 +1,19 @@
+NOTES h900_queue (28 Dec 2026)
+WebSearch: see below
+REFUSED HOSTS (in order; not requested again by any tool):
+1. kirindo-hd.co.jp (HTTP 403)
+NOT A REFUSAL BUT NO PAGE: kaneyo.jp (503), keiyo.co.jp (503), kiholdings.co.jp (did not resolve), khc-ltd.co.jp/company/ (404), sb-kawasumi.jp/company/outline/ (404), wwex.com/news (404), salute.com/news/ (404)
+2. melty.fr (the page reader declined the site: "unable to fetch"; not retried, not read by another tool)
+3. accountingweb.co.uk (HTTP 403)
+WebSearch used: 6 of 6 (YipitData/Carlyle; Xeinadin revenue; Salt & Stone/Advent; Safe Software; XiFin; "WRE Sports Investments"). Figures seen only in a search summary are marked as such (Safe Software FY25 revenue; Xeinadin GBP 198.4M) and do not carry a route.
+Hosts that did not resolve in this session (reported, nothing requested again): kiholdings.co.jp, ryft.com, ryft.io, westernsmokehouse.com.
+Other non-answers (not refusals): 503 from monto.ai (twice), mercateam.com, yebrands.com; 410 from kitchenstories.com; 404s on several guessed news pages.
+Do-not-request sites named in leads and left alone: jpx.co.jp, sec.gov, portugalventures.pt, businesswire.com.
+
+RESEARCHED: MAIN 9 / WATCH 47 / DUPS 24 (80 input names, one line each).
+MAIN: Xeinadin (A revenue, own page GBP 250M), Salt & Stone (A revenue USD 165M+, Advent release), YipitData (A funding, 'up to USD 475M' Series E 2021; secondary share not stated), Kenedix (A AUM JPY 3.34tn, ja.wikipedia), Kirindo Holdings (A revenue JPY 138bn, ja.wikipedia; own site refused), Kawakin Holdings (A revenue JPY 39.4bn but FY2019/20, old; 1,843 staff 2026), SB-Kawasumi Laboratories (B, revenue JPY 20.3bn FY2020/21, old; Sumitomo Bakelite 100%), Salute (C: 3,800 staff, 150+ markets), Safe Software (C: 25,000 customers in 121 countries, ~300 staff; page-stated revenue CAD 80M+ for 2023 is below threshold).
+Once-listed companies on MAIN and where the delisting was read: Kenedix (ja.wikipedia, 17 Mar 2021), Kirindo (ja.wikipedia, 6 Jan 2021), Kawakin (ja.wikipedia, 17 Feb 2021), SB-Kawasumi (ja.wikipedia, 28 Oct 2020).
+LEFT OUT (DUPS): merged away or absorbed: Kawasaki Kasei, Keiyo, KI Holdings, Kiwilogic, Salesfloor, Salient Partners; not a separate company: Worldwide Express (ShipStation Global / Auctane IN MASTER), Kanematsu Sustech (same-brand subsidiary of listed Kanematsu), Kito (now CMCO), Memfault (Nordic Semiconductor), Roomex (Corpay), Klima (Wren), Mention (Agorapulse); resting on a redirect only, no page text: Salsa Labs (Bonterra), Klara (ModMed), Morphic Rock Holding (Lilly), Mercadão (Pingo Doce); listed: Sareum (AIM section on its site; ticker not read); same as another input line: Sano (= Sano Genetics); could not be identified: World Tours, WRE Sports Investments, WSHP Cottonwood, WSHP FC, YE Brands (borrower names from sec.gov filings, which is not requested).
+NO PAGE (WATCH with the lead marked unverified): KIVU, MerciApp, Mother Computer Inc., Monto, Sage Telecom, Kitchen Stories; Melty (own site declined; investor page only).
+Corrections to the lead: Episode 1's 'Sama' is the coaching company sama.io, not Samasource; Rockfish is a restaurant group, not a bank; MontyCloud is cloud software, not pharma; Klarity is now Within; MoneyTap is now Freo; Kawasumi is now SB-Kawasumi.
+Not done: news pages for Salute, Kenedix, Kirindo and SB-Kawasumi (signals_checked no); Bonterra (NEW in check.py, met through Salsa Labs) was not researched.

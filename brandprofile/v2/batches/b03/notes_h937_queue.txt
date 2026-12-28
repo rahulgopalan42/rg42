@@ -1,0 +1,33 @@
+NOTES h937_queue (28 Dec 2026). Input: 80 leads from investor portfolio sweeps (v01, v06, v07) and start-up rankings; one had an indicator (United Dutch Breweries, staff 55), none a money figure.
+
+REFUSED HOSTS (in the order they refused; none requested again, nor any other address of the same company or group):
+1. owners.wise.com (403) -> wise.com and every Wise address left alone; listing read on Wikipedia instead
+2. transtrack.co (403; reached by redirect from transtrack.id)
+3. soraschools.com (403)
+4. ttrdata.com (403)
+5. wsgr.com (403)
+Not requested at all (standing list): portugalventures.pt (lead source of 7 names), businesswire.com, axios.com, citybiz.co, fiercehealthcare.com, finsmes.com, verdane.com. crunchbase.com / cbinsights.com never fetched (seen in search results only).
+Not refusals but no content: unboundpotential.com (503 on www, then 503 on the bare host: two requests, my second was a retry of a server error, nothing read), tuizzi.com (503), treatful.com (503), www.triplemint.com (did not resolve; a researcher's report, not a request to change settings), 404s on several guessed About pages.
+Empty text (script-only pages): snapser.com, sodahealth.com, solve.ai, unomr.com, sofarsounds.com, tripndrive.com, sonraisecurity.com/news.
+
+WEB SEARCHES: 6 of 6 used (Trusting Social funding; Solcoa financing; Unikie revenue; Solv funding; Soda Health funding; Sonrai funding). Figures seen only in a search result are marked 'search snippet of <url>' and kind estimated (Trusting Social CB Insights total, Solv total).
+
+RESULT: MAIN 2, WATCH 69, DUPS 9 (80 input names, one line each).
+MAIN
+- Soda Health (Route A, equity funding): USD 100M total stated by MedCity News, Dec 2024; exactly on the threshold, one press page, company release gives only the USD 50M Series B. Aggregator totals in the search result were USD 75M to 94M. Worth a fact check before it is ranked.
+- Trusting Social (Route C, indicators): 4 countries plus Singapore head office; 130+ financial institution clients; USD 65M from a Masan unit (company page). Confirmed equity is USD 65M only; CB Insights' USD 223M incl. a 2023 Series D is an unverified database row.
+WATCH worth a second look
+- Sonrai Security: USD 88M total capital (page-stated, 2021) is in the Route B band; no supporting strength found, so WATCH.
+- Solv: about USD 95M per database rows only (search result); no readable page.
+- Unikie: indicators would meet Route C (8 countries, Audi / VW / Ford / Nokia as customers), but the register-data page shows FY2025 revenue EUR 43.4M and an operating loss: kept on WATCH.
+- Vaeridion: the 'EUR 124M' headline is EUR 30M equity (Series A2) plus a EUR 94.5M EU grant not yet signed; 'about EUR 60M raised to date' mixes equity and public funding.
+- Solcoa: the 'USD 75M seed' is USD 45M equity plus USD 30M debt and equipment financing.
+DUPS (9): TransferWise (listed as Wise), Socket Plane (acquired by Docker, IN MASTER), urbia.com (product of Funke Mediengruppe, ALREADY DELIVERED), Sound.xyz (closed Jan 2026), Sofar Oceans (same as Sofar Ocean), SOASTA / Transparent / Sora Id (their sites now redirect to Akamai / Lighthouse / CLEAR: the takeover itself was NOT read on a page; the why says so, so the caller may prefer WATCH), Soff (could not be identified).
+
+NO PAGE (WATCH with the lead marked unverified): Snapser, TransTrack.id, Try Portugal, TTR, Tuizzi, Solace Pharmaceuticals; thin (investor page only): Soba, Sol, SolveAI, Treatful, TripleMint, Sora Schools, Sofar Sounds, Tripndrive, Varejointegrado (Picus calls it Mercê do Bairro, marked Exit), Unbound Potential, UNOMR.
+
+check.py: every name run with and without website, without legal suffix; all NEW except POSSIBLE matches that are other companies (Sola, Solv, Somos, Valvespace / Valve, Socket Plane / Socket). Parents and acquirers checked: Docker IN MASTER, Funke ALREADY DELIVERED, Brouwerij Martens ALREADY DELIVERED (owner of United Dutch Breweries since Oct 2024; UDB kept on WATCH with the parent marked), CLEAR flagged as F1 partner / listed.
+Lead corrections: Sooth Labs is AI software, not construction; Sofregen Medical is a medical device maker; UserGems gives a Miami address (lead: Austria); Uncommon sold its cultivated-meat platform to Vow and now runs SymphoRNA; unu is now operated by emco electroroller GmbH.
+HQ country left blank where no page stated it (Sofar Ocean, Trustpair, Soona, Somethings and others).
+Signals: news pages read for Vaeridion, Unikie, TreeFrog, Sorriso, Trusting Social (undated items), Solcoa; not for the rest (signals_checked "no").
+Not done: own sites of Uute Scientific, Valpas, Valink, Mercê do Bairro not opened (investor page used); no sponsorship searches.

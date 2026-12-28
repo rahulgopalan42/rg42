@@ -1,0 +1,35 @@
+NOTES h891_queue (queue mode), written 28 December 2026. Input: in_h891.jsonl, 80 names. Every name has one line.
+
+RESULT: MAIN 6, WATCH 53, DUPS 21.
+
+MAIN (all Route C, two indicators read on the company's own pages; none has a page-stated revenue or funding figure):
+- C.I. TAKIRON Corporation (ITOCHU subsidiary; ~3,100 staff; 27 group companies in 4 countries). No longer listed: read on takiron-ci.co.jp/english/ir/.
+- Turnberry Solutions (1,500+ people; 250+ active clients) - weakest of the six: second indicator is an unnamed client count; owner not stated.
+- TVG-Edmentum = Edmentum (6,200 US districts, 5M students, 100+ countries served). Owner not stated.
+- U.S. Anesthesia Partners (4,700 clinicians; 2.6M anesthetics a year). Low F1 fit (physician practice).
+- U.S. Legal Support (50 states; 245K+ remote events a year). Owner not stated; low fit.
+- U.S. Retirement and Benefits Partners = Daybright (40 locations; 22,000+ employer clients). "$125B+ aum/aua" NOT counted (AUM and AUA mixed); "$900M+ premiums" is not revenue.
+
+WATCH, with a reason the caller should see:
+- Chuo Kagaku: revenue JPY 45,788M (FY to 3/2026, about USD 307M, own profile page) meets Route A, Senko Group Holdings subsidiary since Dec 2022 (own history page). Kept on WATCH only because no page I could open says the shares no longer trade (lead and a search summary: 16 Mar 2023; jpx.co.jp off limits). One page confirming the delisting moves it to MAIN.
+- Chilled & Frozen Logistics Holdings (C&F Logi): wholly owned by SG Holdings (the-shashi.com); own site refused, so no revenue read.
+- Matrimony (Matrimony.com / BharatMatrimony): LISTING STATUS NOT READ (matrimony.com refused). Check before any use.
+- Clarion: site now 'Clarion Lifecycle Solutions Co., Ltd.' with a FORVIA Group footer; separate identity unclear.
+- Hycamite: stated total ~EUR 62M (about USD 68M), below Route B; equity share of the total not specified.
+- Hypatos: rounds added EUR 9M + EUR 27M = EUR 36M.
+- CHIC Holdings: revenue JPY 5,012M is an aggregator row (j-lic.com), marked estimated/unverified.
+- Others: small venture-backed companies with no figure on a page (see file).
+
+NO PAGE (WATCH, lead unverified): HY5 (hy5.no did not resolve; Investinor line read), Leetchi (site 403; Kima line read), Lendtable (site 402; nothing read), Lenera (only source on the do-not-request list; nothing read), Les nouveaux fermiers (site 503; Kima line read), LesHabitués (empty page; Kima line read), Radar Healthcare (site 403; nothing read), Matter Neuroscience (site did not resolve; Polaris name only).
+
+DUPS: on master or delivered, each on a page read: Calsonic Kansei (= Marelli), Quest (= Quest Software), OQC (= Oxford Quantum Circuits), Ori (= Ori Industries), UHY Advisors (= UHY). Otterize (site redirects to Cyera, on master). Listed: Quero-Quero (B3). Merged away: Quic (IHS Markit), Ci:z Holdings (Johnson & Johnson). Could not be identified (12): Quorum, Oro, Quotient Bioresearch Holdings, Questia Media, Radialpoint, Matrics, Matrix Pharmaceutical, Maum Capital, Qwikcross, UBC Ledgers, UFS, UFT. No lead came only from a held source.
+
+REFUSED HOSTS, in order (not requested again, by any tool): leetchi.com (403), lendtable.com (402), radarhealthcare.com (403), cyera.io (403), cflogi.co.jp (403), matrimony.com (403).
+Did not resolve (not retried; reported, no setting changed): hy5.no, www.matterneuroscience.com, www.cb-gm.co.jp. Server error, not retried: lesnouveauxfermiers.com (503).
+Not requested at all (standing list): sec.gov, jpx.co.jp, portugalventures.pt.
+Pages that answered 404 on a guessed address (site otherwise used): several; no workaround.
+
+WEB SEARCHES: 6 of 6 used (Quero-Quero listing; C&F Logi; CB Group Management; CHIC Holdings; Chuo Kagaku delisting; Ci:z Holdings). Facts seen only in a search summary are marked as such in `outstanding` and not used as figures: C Holdings' backers, CHIC's parent (Hikari Tsushin unit), Chuo Kagaku's and C&F's delisting dates, J&J's completion of the Ci:z purchase.
+
+NOT DONE: news pages for the US MAIN companies other than Edmentum, Turnberry, Daybright (USAP and U.S. Legal Support: signals_checked no); owners of the five US direct-lending borrowers (none stated on their own pages; sec.gov off limits); sponsorship searches (none run; no sponsorship seen on any page); net sales of C.I. Takiron (in PDF reports, not opened).
+Wrong lead fields noticed: Hydrogrid's sector (hydropower software, not Food & Beverage); 'OSS' is Oxford Space Systems; 'Matter' (GV) is the read-later app getmatter.com.

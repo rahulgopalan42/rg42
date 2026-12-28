@@ -1,0 +1,44 @@
+NOTES h902_queue (queue mode), 28 December 2026. Input: in_h902.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (4): Maruwn Corporation (Route A revenue, JPY 46.1bn FY3/2025; subsidiary of Senko Group Holdings since 2026; figure from ja.wikipedia, company site 503);
+  MELDIA Development & Construction / Meldia DC (Route A revenue, JPY 35.7bn FY6/2023, older figure; 80% Presance / Open House group; low confidence, no company page);
+  Laifen (Route A revenue on press figures: CNY 1.567bn sales in 2022, about CNY 3bn hair-dryer revenue 2024; kind estimated; sales fell in 2025);
+  Narvar (Route C: 1,500+ brands with named enterprise customers, offices in 3 countries, 250+ staff; no funding or revenue figure on a page).
+WATCH (53): SeedLegals, Kvist Solutions, Mina Storm, Scotch, Kyan Health, mindDay, Nace Ai, Send Technology Solutions, Mindee, Namespace, Senseon, Mindlogic, Mindgram, Mindly,
+  MyBuys, Seabright Insurance, Mindsay, ShopFully, Seek Pet Food, Segall Bryant Hamill, MinoMonsters, Naroiq, LONGLIFE HOLDING, Sdb Groep, MAJESTY GOLF, Köberl, Nanopath, Secondfloor,
+  Nanotronics (now CubeFabs), Seso, Masuda Flour Milling, Nansen, Security Compass, Settlemint, Minerva Humanoids, Matsuya R&D, Napkin AI, Security Journey,
+  Medical & Biological Laboratories, Narmi, Seek Now, Medical Data Vision, Shuffle, Lamudi, Miratlas, MedPeer, Mironid, Nash, Sightline Climate (now Currence), Lanch, Mirsense, MESCO, NationBuilder.
+  Near misses worth a second look: Mironid (about USD 91.5M of equity by adding rounds: Route B band, no supporting strength); MedPeer (revenue about JPY 14.9bn seen only in a search summary);
+  Nanotronics/CubeFabs (aggregator totals USD 37M to 136M, none on a page); Segall Bryant Hamill (AUM not on the page read; would meet Route A at USD 5bn+); Sdb Groep (about 400 staff, 800 customers);
+  Lanch (314 locations, mostly partner kitchens); Majesty Golf (holding company loss-making, investor wrote the stake down).
+
+LEFT OUT (DUPS, 23)
+ listed: Mynd.ai (NYSE American: MYND).
+ on the master: Sectigo Comodo (Sectigo IN MASTER).
+ not a separate company / absorbed: Lite-on Japan (unit of listed Lite-On Technology, taken private by its parent 2019), Lampiris (TotalEnergies), Lamor Recycling Oy (plant unit of listed Lamor),
+   Senseye (Siemens), Lakera (Check Point), Shoreline (Nvidia), Lana Labs (Appian), Mipsology (AMD: site redirects), Sense Biodetection (site redirects to OraSure).
+ closed or merged away: Lixil Viva (absorbed into Arclands 2022), SDI Health (IMS Health 2011), Seismic Micro Technology (IHS Markit), Sellics (Perpetua), Mamezou Holdings (dissolved 2023),
+   Maruei Department Store (store closed 2018, company renamed Kowa Facilities 2025), Shutl (eBay, switched off 2019), Naked Poppy (domain now an unrelated site).
+ could not be identified: ScoreBoard, Kyrall, Kyto, Labrys.
+
+NO PAGE (written to WATCH with the lead unverified): MyBuys, Seabright Insurance, Mindsay, ShopFully, Seek Pet Food (name on the Advent list only).
+
+REFUSED HOSTS, in order (not requested again): 1. securitycompass.com (403); 2. nationbuilder.com (403).
+Not requested at all (standing list): jpx.co.jp and the others named in the launch text. The search results for MedPeer and Lite-On Japan listed jpx.co.jp documents: not opened.
+OTHER FAILURES (not treated as go-ahead for another tool; no curl was used anywhere):
+ HTTP 503: maruei.co.jp, maruwn.co.jp, laifen.com, mindsay.com (left after one try). HTTP 307 with no page: shopfully.com, www.shopfully.com.
+ Did not resolve (ENOTFOUND): www.liteon.co.jp, www.mamezou-hd.co.jp, www.meldiadc.co.jp, www.mybuys.com (the tool message says such hosts are outside the session's network settings or do not exist: reported, nothing changed).
+ 404: lsvp.com/portfolio, arclands.co.jp/en/index.html, several guessed Wikipedia and portfolio sub-pages. majesty-golf.com returned no readable text.
+ WebFetch safety check rate-limited once: www.naroiq.com (not retried).
+ Investor list pages that did not show the lead in the text that loaded: project-a.vc/companies, partechpartners.com/companies, credoventures.com/portfolio, highlandeurope.com/companies, thomabravo.com/portfolio, summitpartners.com/portfolio, hvcapital.com portfolio pages, main.nl/portfolio (company sub-pages worked).
+
+WEB SEARCHES: 6 of 6 used (Laifen x2, Nanotronics/CubeFabs, Majesty Golf, MedPeer, Lite-On Japan). Figures seen only in a search summary are marked kind estimated, source "search snippet of <url>" (Nanotronics, MedPeer) or kept in `outstanding` (Majesty purchase price, Laifen Dec 2025 investment).
+CHECK.PY: run on every name with and without website, without legal suffix, and on aliases/parents (Sectigo IN MASTER; CI Financial IN MASTER; Dubizzle Group ALREADY DELIVERED; Nash and Send POSSIBLE matches are other companies; Senko, Open House, Tokuyama, Nitto Fuji, Lite-On Technology, Arclands, Appian LISTED?). No F1 PARTNER answer.
+POINTS FOR THE REVIEWER
+ - Maruwn and Meldia DC rest on the Japanese Wikipedia company box (accounts cited there), not on a company page; "no longer listed" was read on those two articles.
+ - The lead "MELDIA Development & Construction" is Meldia DC (delisted 24 Apr 2024); meldia.co.jp belongs to the other company, Meldia (delisted 1 Nov 2023; 641 staff), which is not in this input.
+ - Longlife Holding: the site dates a completed founding-family buyout 28 Sep 2026, the lead says delisted 25 Oct 2023: not reconciled.
+ - Narvar is on MAIN by Route C with a software-size staff number (250+); if Route C is read strictly at 500+ staff, move it to WATCH.
+ - Laifen: both revenue figures are press figures; the 2024 one may describe a product line.
+ - No held-source leads in this input (none of the lead sources is on the held list; the Five Elms, Main Capital, FTV, Level Equity and Highland site-map leads were researched on the investors' ordinary pages).

@@ -1,0 +1,32 @@
+NOTES h908_queue (28 Dec 2026). Input 80 lines; every input name has one line (records carry "input_name" = the input name where the display name differs).
+
+RESEARCHED: MAIN 11, WATCH 57, DUPS 12.
+MAIN (route): Docomo SMTB Net Bank, formerly SBI Sumishin Net Bank (A revenue); Shimachu (A revenue); Sawafuji Electric (A revenue, only just); CHEMIPAZ, formerly Seiko PMC (A revenue, FY2022 figure); Shinko Shoji (A revenue); Sapporo Clinical Laboratory (B revenue + profit); nTop / nTopology (A funding, company-stated total USD 135M, 2021); Numerai (B valuation USD 500M, company press release); Soltis Investment Advisors (C indicators); TGG / The Genius Group (A revenue, single source, marked estimated/unverified); Nomba (C indicators).
+WATCH: the rest (no route shown), including four 'no page' cases below.
+DUPS: Shaklee Global Group (Shaklee delivered b03), MasMovil (MasOrange delivered b02), News Republic (ByteDance), Softdesk, Software Artistry, Software Spectrum, Solarsoft, Solid State Equipment, Nubis (merged away), Sol Republic, Third Eye (closed), Smm (could not be identified).
+
+POINTS FOR THE BUILD / CALLER TO DECIDE
+- Docomo SMTB Net Bank: 55.37% NTT Docomo Financial Group / 44.63% SMTB, trades as "ドコモの銀行" since Aug 2026, i.e. under the Docomo brand; NTT Docomo is IN MASTER. Filed on MAIN as a joint venture with the flag; the same-brand rule may take it off.
+- Shimachu (100% Nitori, listed), Shinko Shoji (100% Kaga Electronics, listed since 2 Nov 2026), CHEMIPAZ (DIC 54.5% + Carlyle vehicle): subsidiaries of listed groups with their own names. Shimachu stores are being converted to Nitori stores.
+- "No longer listed" was read for every once-listed Japanese company on its ja.wikipedia page (jpx.co.jp not requested). Exception: Sanko Sangyo, where no page read states the delisting (its own outline page still says listed): WATCH, flagged.
+- Shinko Shoji in the input (Chemicals & Materials) is 新光商事, an electronics trader; not the listed Shinsho (神鋼商事), whose page I opened first by mistake.
+- TGG: revenue GBP 210.5M rests only on Beauhurst's "fastest-growing companies in England" article (a data company's ranking; kind "estimated", exception_note "unverified"). Claims lead generation for motor finance redress: compliance / reputational note in the record. Its website was not confirmed.
+- Soltis: the USD 14bn / 11bn / 9bn figures are assets under management AND advisement together; AUM alone is not confirmed, so Route C, not A.
+- Numerai: valuation and AUM from the company's own press release only.
+- nTop: funding total is from November 2021; no dated signal (blog posts undated).
+- MasMovil DUPS line also shows that MasOrange (delivered in b02) has been 100% owned by listed Orange since 8 June 2026 and was renamed Orange España on 22 Sep 2026 (es.wikipedia): the delivered b02 row may need review.
+- Matterway is now part of Cognizant (F1 PARTNER, Aston Martin); Mavenoid "is joining Capacity" (IN MASTER); Nom Nom is a Mars Petcare affiliate (Mars IN MASTER); Sanshin Corporation's parent Aktio is ALREADY DELIVERED (b03). All four on WATCH with the note.
+- Solarsoft DUPS rests on a Wikipedia redirect to Epicor, not on a sentence read; Nubis DUPS rests on its site redirecting to a Ciena product page. Solutionary is on WATCH because no page read names its buyer.
+- No lead in this file had a held source as its only source (Nitrogen Sensing Solutions' source portugalventures.pt is on the do-not-request list, not the held list).
+
+NO PAGE (WATCH, lead only, nothing confirmed): Niryo (site 403, French Tech PDF returned no text, no fr.wikipedia article); Medlanes (site HTTP 503 twice); Nitrogen Sensing Solutions (only source is do-not-request); Noke (noke.com redirect loop; only the Kima portfolio line read). Noya: own site 503 twice, USV page read.
+
+REFUSED HOSTS, in order (not requested again): 1 niryo.com (403); 2 businessoffashion.com (403); 3 ciena.com (403); 4 telecoms.com (403).
+SAFETY CHECK RATE-LIMITED once: makipeople.com (answered on the single later attempt), sofon.com and softproject.de (not retried; Main Capital pages used instead).
+OTHER FAILURES (not refusals): 404 on first guesses at several company and Wikipedia addresses; noya.co and medlanes.com HTTP 503; orange.com press release returned only a cookie notice; nextai.it timed out once then answered; highlandeurope.com/portfolio/, levelequity.com/portfolio(/) and lsvp.com/portfolio/ 404; summit, norwest, kleiner, General Catalyst and Marlin list pages were truncated, so the company pages were used.
+Not requested at all: every site on the do-not-request list (jpx.co.jp, portugalventures.pt, sec.gov, businesswire.com, mergr.com, citybiz.co ...), crunchbase.com, any search engine page.
+
+WEB SEARCHES: 6 of 6 used (nTop funding; Numerai round; Numerade funding; The Genius Group revenue; MasOrange merger; Soltis assets). Numerade's funding (USD 26M, 2021) was seen only in a search summary and is marked "estimated / search snippet of".
+check.py: run on every name, with website, without legal suffix and under trading names (scratch_h908/check1.txt). Non-NEW answers: Shaklee and MasOrange ALREADY DELIVERED; Nuna POSSIBLE Wonderland Group (different company: this Nuna is a health app); Nomad Homes POSSIBLE Nomad (not confirmed the same); Scaliance POSSIBLE Scalian (different).
+Corrections to input sectors: Shinko Shoji, Sapporo Clinical Laboratory, Sawafuji, The Tanning Shop, thursday, The Climbing Hangar, Nueclear, The Business of Fashion, Sol Republic and others were mis-sectored in the lead.
+Not done: news pages for WATCH companies (only where the page read showed them); Nomba blog pages 2 to 7; accounts for TGG; SEC adviser filing for Soltis (off limits).

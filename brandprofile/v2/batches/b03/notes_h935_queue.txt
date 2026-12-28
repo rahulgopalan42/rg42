@@ -1,0 +1,51 @@
+NOTES h935_queue (28 Dec 2026). Input 80 names: MAIN 6, WATCH 62, DUPS 12. WebSearch used: 6 of 6.
+check.py run on all 80 names (with and without website) and on trading, former and parent names: all NEW except the parent/acquirer answers noted under DUPS.
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. tirendo.de (403) - Delticom group left alone
+2. myshyft.com (403)
+3. podcast.app (403)
+4. sigfig.com (403 on /about, after the home page had answered; not requested again)
+5. shriramfinance.in (405)
+6. coverager.com (403)
+Page reader declined (not retried, not read another way): toxotech.se.
+Not refusals but no content: temelion.com, terideal.com, simpo.io, the-portal.it (503, not retried; temelion.ai and terideal.fr answered); theftex.com, theftex.de, theindependente.pt, theindependente.com (do not resolve - reported only, no settings change asked); tiko.es (301 with no readable page); therealdeal.com (empty page); several 404 addresses (press pages of Sight Machine, Signos, TestGorilla, Theodo; lsvp.com/portfolio/; a GSK and a General Atlantic address; silverrailtech.com/about).
+Never requested: the do-not-request list (portugalventures.pt for Terra Farmers, Tesselo, Testwaves, The Independente, Theia; businesswire.com, citybiz.co, finsmes.com seen in search results), crunchbase.com, zoominfo, any search-engine page.
+
+MAIN (6)
+- thermondo (Germany): Route A, revenue EUR 211.76m for 2025 (company release of 28 Aug 2026 as carried by pv magazine). Loss-making (EBITDA EUR -24.05m); the EUR 275m / EBITDA 12m figures for 2026 are guidance and not counted. Brookfield as majority owner read only in a search summary.
+- SigFig (US): Route A, USD 117m total raised per InvestmentNews, 19 June 2018 (press report, kind "estimated"; old funding; current owner not read; low confidence).
+- Flow Engineering (input name "The Engineering Company"; theengineering.company redirects to flowengineering.com): Route B, USD 750m valuation at a USD 50m Series B; funding USD 81.5m is MY SUM of the three rounds its blog lists (8.5 + 23 + 50), no stated total, no dates on the page.
+- TestGorilla: Route B, USD 80m total stated in its own Series A announcement (2022; old funding). Support: 91,000+ companies helped.
+- Theodo (France): Route C (800+ staff, 6 offices in four countries, named enterprise clients). EUR 90m revenue on its site has no year. ISAI marks it exited; present owner not read.
+- Terideal (France): Route C (2,600 staff, 50 branches). Owner not read: Eurazeo's investments page did not show it; an image file name on its site mentions Groupe Segex.
+
+WATCH (62). Worth a second look if a figure turns up on a page:
+- TheGuarantors: page-read figures are a USD 50m equity Series C (2022), USD 35m debt (2023), "over $110 million in equity and debt", revenue USD 43m in 2021. Total equity of about USD 77m (Route B band) was seen only in a search summary; The Real Deal page came back empty and coverager.com refused.
+- Sight Machine: funding only as database rows in a search summary (USD 54m to 148m); marked unverified.
+- TourRadar (USD 60m+ stated on its About page, 170 staff), Trajectory (USD 60m "Series A + Seed" on its site), Threekit (USD 65m stated total): all below the USD 75m band.
+- Signos: about USD 37m, rounds from a search summary only.
+- Singular, Simulmedia, Signal Advisors, Signpost (SignpostAI), SilverRail: no figure on any page read. SilverRail's owner was not read on a page.
+Most of the rest are seed and Series A start-ups, biotechs and small deep-tech companies from investor portfolio pages.
+
+NO PAGE (written to WATCH with everything marked unverified): Theftex, Terra Farmers, Tiko, Tirendo, The Independente, The Portal, Simpo, Simple Healthkit (title line only); Shyft and The Podcast App rest on one investor-page line each (own sites refused); ToxoTech rests on the Industrifonden page.
+
+DUPS (12)
+- merged away or not separate: Shriram City (merged into Shriram Transport Finance / Shriram Finance, 2022, Wikipedia), Tibit Communications (Ciena, per Swisscom Ventures), Textmaster (part of Acolad: ALREADY DELIVERED b03), Simon Data (acquired by Monetate, own site), Simsolid (Siemens product: F1 PARTNER), Singularity 6 (Daybreak Game Company: ALREADY DELIVERED b02).
+- closed: SiCortex (2009), Sirtris Pharma (bought by GSK 2008, shut down 2013), Tesselo (own site).
+- could not be identified: Theia, Sirocco, Simple Psychology.
+No lead came only from a held source (Portugal Ventures is on the do-not-request list, not a held source; its five leads were researched from other pages where any existed).
+
+POINTS TO CHECK
+- Flow Engineering: the funding total is my own addition of three rounds listed on one company page; the valuation is the company's statement. Series B date not on the page.
+- SigFig: one 2018 press article; nothing later could be read (sigfig.com refused after its home page). The home page shows it trading as Tandems (enterprise) and SigFig Wealth Management.
+- thermondo: a EUR 50m financing of July 2025 appears in search results as a loan (special-purpose financing for heat-pump instalments): not counted as equity.
+- Tensive: "EUR 23 million raised to date" is not said to be all equity; the EUR 20m from the EIB is recorded as debt.
+- Topline Pro: "$1.2B+ booked revenue generated for our customers" is its customers' revenue.
+- TheGuarantors: "$7B+ lease value protected" is a volume, not revenue.
+- Testwaves: testwaves.com (AI game testing, beta) may or may not be the Portugal Ventures company; no country on the site.
+- Lead sectors that were wrong and were corrected in the records: Silk + Sonder (consumer journals, not utilities), Simular (AI agents, not automotive), Shyft (workforce app, not food), Sirtris (pharma).
+- TestGorilla: Netherlands, toolsense: Austria, TiHive and Temelion: France, Threedy: Germany rest on the lead or the site language, not on a stated address.
+- check.py POSSIBLE answers judged different companies: The Village / Village Roadshow; Flow / Flowdesk, Floward.
+- The TourRadar About page carries a note addressed to bots pointing to an "AI About Us" page: treated as page content and not followed. The Signadot page offers prompts for coding agents: not run.
+- Signals (news page or dated items) read for the MAIN records thermondo, Flow Engineering, Theodo (podcast list only) and Terideal; NOT for SigFig (site refused) and TestGorilla (press address 404, home page has no dated news). Among WATCH records, dated items were read for Tensive, Signos, Timberhub, The Forecasting Company, Tokura, TopK, TheGuarantors (none since 2024), SimpleRose, TouchNetix, Simular, Tracespace, Threekit, Trackpaw, Trajectory, Thynk.

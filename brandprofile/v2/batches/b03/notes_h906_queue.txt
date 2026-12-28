@@ -1,0 +1,27 @@
+NOTES h906_queue (28 Dec 2026)
+REFUSED HOSTS (in order; not requested again, nor any site of the same group):
+1. okidensen.co.jp (HTTP 403, OKI Electric Cable) -> OKI group sites (oki.com) not requested either
+2. oricon.jp (HTTP 403, Oricon Inc.) -> oricon.co.jp and Oricon group sites not requested either
+3. polatechno.co.jp (HTTP 403, Polatechno) -> Nippon Kayaku group sites not requested either
+WebFetch safety check rate-limited once (one later attempt allowed): spiral-platform.co.jp, neopharmedgentili.it, plamatels.co.jp, pocketcard.co.jp
+4. financecommunity.it (HTTP 403, article on Neopharmed Gentili)
+Other failures that are not refusals (not retried by another tool): ohizumi.co.jp 503; only.co.jp 503; plamatels.co.jp 503 (after one rate-limited safety check); noetix.com 503; susewi.life 503; singerequities.com 410; neopharmedgentili.it, sitehawk.com and project-holdings.co.jp did not resolve (reported only; no settings change asked); spiral-platform.co.jp and pocketcard.co.jp opened on the single later attempt.
+None of the do-not-request sites was requested (jpx.co.jp, aeainvestors.com, cfnews.net, sec.gov and the rest). crunchbase.com not fetched. No search-engine pages fetched.
+
+WEB SEARCHES: 6 of 6 used (Neopharmed Gentili revenue; Skala / Advent; Lumotive total funding; Pla Matels revenue; Supermetrics revenue; Sipartech revenue and owners).
+
+INPUT: 80 names, all with a line. No lead came from a held source (the jpx.co.jp delisting list is on the do-not-request list but is not a held source; those ten Japanese companies were researched on Japanese Wikipedia and their own sites).
+check.py (run with python3: the venv named in the briefs does not exist in this container): every name run with and without website, without legal suffix and under new names (Panasonic Homes, Spiral, Granum, REEN, Great Expectations, Lampenwelt, nChroma Bio, Skala Cosméticos, Lola From Rio). Only PanaHome -> Panasonic Homes came back ALREADY DELIVERED. POSSIBLE answers for Luca, ONLY, SwiftShift, Project Holdings were other companies.
+
+MAIN (10): Nirvana Tech (equity rounds USD 259M added from the company press page; valuation USD 1.5B per press headlines), Paltek Corporation (revenue JPY 81.9bn FY3/2026; Restar subsidiary with its own brand), Lumotive (TechCrunch: more than USD 100M raised to date; press statement = estimate), nChroma (USD 135M Series B + USD 75M), Supermetrics (ARR EUR 60M on a recruiter's page: marked unverified; 2023 revenue EUR 55.8M on Wikipedia), PC Depot Corporation (revenue JPY 30.3bn FY3/2023), Luqom (revenue above EUR 450M, company site), Skala (about R$ 2bn combined with Lola From Rio, press estimate), Pocket Card (revenue JPY 37.2bn FY2/2022: older than three financial years), Neopharmed (EUR 250M revenue and EUR 1.4-1.5bn valuation, both 2022 press).
+Once-listed companies on MAIN and the page where the delisting was read: Paltek (ja.wikipedia PALTEK: 31 Aug 2021), PC Depot (ja.wikipedia ピーシーデポコーポレーション: 27 Oct 2023), Pocket Card (ja.wikipedia ポケットカード: 1 Feb 2018).
+Weak points to check before these rows are used: Japanese revenue figures come from Wikipedia infoboxes, not company pages; Supermetrics qualifies only on an undated ARR figure from one weak source; Pocket Card and Neopharmed rest on figures older than three financial years; Luqom's owner and Skala's merged-company name were not found.
+
+WATCH (57): no route shown. Nearest to a route: Sylvera (stated total funding USD 95M, 2023: Route B band, no supporting strength read), Ohizumi Mfg (revenue about USD 80M, Ferrotec subsidiary), Polatechno (revenue about USD 140M but FY3/2019, Nippon Kayaku subsidiary), Nooks (equity USD 65M; the USD 500M of 4 Nov 2026 is repayable growth capital from General Catalyst's Customer Value Fund, not equity), Summize (about USD 57M), Sipartech (34,000 km fibre, Blackstone; one indicator only), Pla Matels (revenue seen only in a search snippet of a company-data site: marked unverified).
+NO PAGE (lead kept on WATCH, unverified): Single Digits, NOD Games, Neofarm, SuSeWi, Noetix, Sitehawk.
+Redirects seen but not confirmed on a page: Sweepr -> plume.com; Nordsense -> reen.com.
+Wrong sectors in the input corrected: Nooks (sales software, not utilities), Nordsense (waste technology, not education), ProjectHoldings (consulting, not logistics), Polatechno, Oricon, Paltek, PC Depot.
+
+DUPS (13): merged away or closed: Simulation Sciences, Sirenza Microdevices, Neolane, ONTSU, SupplyCompass, SwiftShift; not a separate company: Oki Electric Cable (OKI brand, 100% Oki Electric), Noetica (Thomson Reuters product), Skc Communications (AVI-SPL); already delivered: PanaHome (Panasonic Homes); could not be identified: Sirius, Six Lambda, NonStopNet.
+
+NOT DONE: signals / news page not read for Skala and Neopharmed (signals_checked no); sponsorship searches not run (search allowance spent on figures); owners of Luqom, SuperAwesome, Spiral (ex PiPEDO HD), Naskeo, Neobrain not found; whether TechnoPro Holdings (parent of ProjectHoldings) is still listed not read.

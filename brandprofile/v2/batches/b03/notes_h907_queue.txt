@@ -1,0 +1,50 @@
+NOTES h907_queue (28 Dec 2026). Input: 80 names (in_h907.jsonl). Every name has one line.
+
+RESEARCHED
+MAIN (4): Rock Paint Co., Ltd. (Route A revenue, JPY 32,568M FY3/2026; delisting Dec 2023 read on its history page);
+  Sakai Ovex Co., Ltd. (Route A revenue, JPY 24,488M FY3/2026 from its own financial summary PDF; delisting 10 Dec 2021 read on its history page);
+  SAMTY HOLDINGS Co., Ltd. (Route A revenue, JPY 223,472M for the 13 months to 31 Dec 2024 from its statutory accounts PDF: a 13-month period;
+  delisting 30 Jan 2025 read on j-lic.com/companies/187A, tender offer result on nihon-ma.co.jp);
+  tessl.io (Route A funding, USD 125M total stated by TechCrunch 14 Nov 2024; valuation USD 750M is press-sourced, marked estimated).
+WATCH (67), of which worth a second look because only a page-stated figure is missing:
+  Raysum (now Nexray, Hulic Group; revenue JPY 94,265M only on j-lic.com = database row, unverified; net assets JPY 75.6bn on its own page);
+  Rezil (Bain Capital; revenue JPY 46,647M only on j-lic.com = database row, unverified);
+  Sado Steam Ship (729 staff, no revenue read); Sacos (accounts notice posted, not read); Magic Labs (only one USD 27M round read);
+  Nova Fertility (Nova IVF, GIC/TPG-backed AHH; no figure); TechWolf, Smart Warehousing, Smartlinx (customers/sites, no figure).
+  Below thresholds on a page-stated figure: Sakai Trading (JPY 10bn revenue), Nephris (EUR 3M), Magaloop (EUR 6M), Netsec (USD 10M+), Tebi (one EUR 30M round).
+
+LEFT OUT (DUPS, 9)
+  merged away: Normalyze (Proofpoint), Skin And Cancer Associates (Platinum Dermatology Partners), Skuvault (Linnworks), Nestaq = Netasq (Stormshield),
+  Madvertise (site forwards to Improve Digital / Azerion); closed / restructured: Tactus (administrations 2024; successor Chillblast Group NOT researched);
+  listed?: Roswell (check.py: Rothwell International, KOSDAQ; delisting tender offer of 2025 not confirmed complete);
+  same company as another input line: Novi (= Novi Connect), Neuralk (= Neuralk-AI).
+  No name came from a held source.
+
+NO PAGE (written to WATCH with the lead's information marked unverified)
+  Neroes, NewCoffeee, NewImage (only source portugalventures.pt, on the do-not-request list); Neural Solar (domain parked for sale);
+  S Line Group (www.sline.co.jp HTTP 503); REXT (www.rext.co.jp HTTP 503); Sanei Architecture Planning (www.san-a.com did not resolve);
+  Netri (netri.com too large for the reader; French Tech 2030 PDF returned no text); Neuranix (site returned no text);
+  Tails.com (403); Smarp (redirects to haiilo.com, 403); Netbooster, Slag Recycling, Smartmail, SMART Storage Systems (investor page shows the name only or not at all);
+  Magdrive (investor entry empty, own site returned no text).
+  Probably no longer separate companies but NOT confirmed on a page (kept on WATCH, flagged in 'outstanding'): NorthOne (site forwards to Relay),
+  Smarp (forwards to Haiilo), Smart Focus, Northstar Neuroscience, Novira Therapeutics, SMART Storage Systems, Magmatic (Cherry: EXIT).
+
+REFUSED HOSTS, in order (not requested again; group domains left alone)
+  1. chapoutier.com (403)  2. tails.com (403)  3. haiilo.com (403; reached by redirect from smarp.com)
+  Safety check rate-limited once: beauhurst.com (second page, for TeamFeePay; not retried; the first Beauhurst page, for Tactus, had been read).
+  Server errors, not retried: www.sline.co.jp (503), www.rext.co.jp (503). Did not resolve: www.nexray.co.jp (wrong guess; the site is nexray.jp),
+  www.san-a.com. 404: lsvp.com/portfolio/, rezil.co.jp/company/, en.wikipedia.org/wiki/Northstar_Neuroscience.
+  Not requested at all (standing list): jpx.co.jp and www2.jpx.co.jp, portugalventures.pt, businesswire.com, finsmes.com and the rest.
+  Pay-walled: toyokeizai.net article on Samty (preview only): its figures were NOT used.
+
+WEB SEARCHES: 6 of 6 used (Tactus; Raysum/Hulic; Tessl; Samty; Rezil; Roswell). Figures seen only in search summaries were not used
+  (e.g. Chillblast Group turnover GBP 37.8m, Raysum offer price JPY 5,913, Rezil offer price JPY 2,750).
+
+OTHER POINTS
+  - Tactic: the lead merged two companies. Index Ventures' Tactic is tactic.fyi (Quantcopy Growth AI Ltd). The Clay row (tactic.com, crypto accounting,
+    'a TaxBit company') is a different company; its domain now forwards to a domain broker.
+  - TechWolf's sector in the lead ('Alcoholic Drinks') was wrong; Sakai Ovex and Sakai Trading were labelled software in the lead (they are textiles and chemicals trading).
+  - Two PDFs (Sakai Ovex summary, Samty accounts) were saved by the page reader itself under the session's tool-results folder, not by me, and read from there.
+  - check.py: all names NEW except loose 'POSSIBLE' matches on the word North, Tema/Temasek, Novi, Maisa/Maisadour (different companies) and
+    'LISTED?' for Rothwell International. Also run on Nexray, Tessl, Nova IVF, Samty, Chapoutier and other alternative names: NEW.
+  - j-lic.com (a listed-company data site) was used only for listing status; its revenue figures are marked unverified database rows.

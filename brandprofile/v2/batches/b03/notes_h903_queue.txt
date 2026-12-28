@@ -1,0 +1,31 @@
+h903_queue notes (28 Dec 2026)
+REFUSED HOSTS (in order; not requested again):
+1. misawa.co.jp (403) - whole Misawa Homes / Prime Life Technologies group off limits
+OTHER FAILURES (not retried): semine.com 503; minori-sol.jp 503; miura-p.co.jp does not resolve (reporting only); silverbird.com is a parked domain for sale
+2. mimasu.co.jp (403 on /ir/ after two pages had answered) - Mimasu and its parent Shin-Etsu group off limits from then on
+3. simplycook.com (403) - Simply Cook and whoever owns it off limits
+4. gaitame.com (403; moneypartners-group.co.jp redirects there) - Money Partners / Gaitame.com group off limits
+More failures, not retried: sensibleportions.com 503; EDINET PDF S100UAL3 opened but text unreadable (fonts); lenditapp.com redirects to a domain reseller; monaxlabs.io redirects to an unrelated site
+WebSearch used: 1 (Mimasu)
+5. miyako-inc.jp (403)
+6. tylertech.com (403; modria.com redirects there)
+7. geekwire.com (403)
+8. phocuswire.com (403)
+WebSearch used: 6 of 6 (Mimasu, Naigai Trans Line, Nakano Refrigerators, Smartly/Highland, Native, Semine). Stopped at the limit.
+Not requested at all: jpx.co.jp (do-not-request list; the 13 Japanese delisting leads were researched on company sites, ja.wikipedia and trade press), crunchbase.com, any search engine page.
+Hosts that did not resolve (reporting only, nothing asked for): www.miura-p.co.jp, www.scsk-minori.co.jp, www.misiedo.com.
+503 answers, not retried: semine.com, minori-sol.jp, sensibleportions.com, monbuilding.com, vynecorp.com, lemoncat.de, navitorpharma.com, mobpartner.com.
+Two PDFs (EDINET S100UAL3 for Mimasu; Mutoh FY2026-03 kessan tanshin) opened but their Japanese text could not be read, so no figure was taken from them. The page reader saved copies under its own tool-results folder; nothing was saved in the project.
+lapcoffee.com is a different business (Qatar); the HV Capital company is lap.coffee.
+
+RESULT: 80 input names -> MAIN 6, WATCH 63, DUPS 11.
+MAIN: Mystar Engineering Corp. (A, revenue JPY 41.5bn FY2026-03 on the group site); Mimasu Semiconductor Industry (C); Naigai Trans Line (C); Nakano Refrigerators (C; Nadeshiko League sponsor; JFTC inspection notice July 2026); Naviam (C; 400 staff is under 500, rests on 19 countries and customer base); Nakayo (B; revenue from ja.wikipedia, parent Ai Holdings).
+ Once-listed companies on MAIN and the page that says they are no longer listed: Mystar - mystargroup.jp/group (MBO 2020); Mimasu - mimasu.co.jp home page (delisting notice 2024-11-11); Naigai - ir.ntl-naigai.co.jp (delisted 9 July 2025); Nakano - nakano-reiki.com/ir/ (delisting notice 2025-10-10); Nakayo - ja.wikipedia only (13 June 2025).
+ Revenue for Mimasu, Naigai and Nakano was seen only in search summaries (earnings release / aggregator): marked kind "estimated", source "search snippet of ..."; none of the three qualifies on it.
+DUPS (11): Signal Sciences (Fastly), Selligent (Zeta Global), Mobile Club (merging into Next Mobiles), Servicebench (acquired by N.E.W.), Silverbird Global (administration), Minori Solutions (SCSK same-brand subsidiary), Misawa Homes Chugoku (Misawa regional company), Miura Printing (dissolved 2022), Sentryone (SolarWinds), NEA (same as NEA (Vyne)), Smartly (= Smartly.io, already delivered).
+ Signal Sciences rests on the redirect of signalsciences.com to a Fastly product page (the page itself does not name Signal Sciences): weakest of the DUPS, worth a second look.
+WATCH, no page (lead only, unverified): Native Security, Semine, Mobpartner, Senior Home Care, Layer, MIYAKO Inc., Navitor (Calorics), NDO Surgical, NDVR, Lemoncat, Monbuilding.com, Monax Labs. Thin (investor page only): NationWide Healthcare, Simply Cook, Skimlinks, Senior Whole Health, Sensible Portions, Modria, Misiedo, MOLE URBANA.
+WATCH worth a follow-up: Mutoh Holdings (now Brother group, global printer brand; revenue not read), Sensedia (Gartner Leader, only USD 21M round documented), Nectar Social (USD 40.6M raised), Siro, LAP Coffee (32 cafes), NEA (Vyne) (67,000 dental practices; owner unknown), Metaps (private after MBO).
+Possible owner facts NOT confirmed on a page and therefore not used: Modria/Tyler Technologies, Service Fusion/EverCommerce listing, Simply Cook's and Skimlinks' acquirers, Semine/Rydoo, Monbanquet's buyer, Sensible Portions' owner.
+No lead in this file came from a held source list. Several leads came from investor site maps (Edison, HGGC, Marlin, Five Elms, Main, Amadeus, Mainsail, Level Equity, Highland Europe): not on the held list given to me, researched normally; flag if those site maps are to be treated as held.
+check.py run on every name, and again with websites / without suffixes / trading names (Guidin, Seppo, Vyne, Traide): all NEW except Smartly (delivered) and name-only near matches (Senior plc, LayerZero, Simply, Mutual of Omaha, Moniepoint) that are different companies.

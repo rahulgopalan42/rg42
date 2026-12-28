@@ -1,0 +1,41 @@
+NOTES h892_queue (28 Dec 2026). Input 80 names; every name has one line (field input_name). WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; none requested again, by any tool):
+1 crie.co.jp (403)  2 light-living.com (403)  3 citybiz.co (403)  4 liligo.com (403)  5 inkl.com (403)
+6 dealsite.co.kr (429)  7 channelweb.co.uk (403)  8 computerweekly.com (403)
+Not requested at all (standing list or lead source there): sec.gov, jpx.co.jp, businesswire.com, finsmes.com, crunchbase.com.
+Not refusals: daibea.co.jp and unitedrisk.com answered 503 (daibea tried twice, then left); several 404s (old lead addresses).
+All reading was done with WebFetch; no curl, no feeds, no search-engine pages.
+
+RESEARCHED
+MAIN (8): Comany Inc. (A revenue JPY 37.7bn), Daibiru Corporation (A revenue JPY 52.5bn; 100% Mitsui O.S.K. Lines),
+ Cybernet Systems (A revenue JPY 25.4bn; Fuji Soft), Contec (C: 521 staff, 7 countries; Daifuku), CONEXIO (C: 4,243 staff,
+ carrier shop network; Nojima group), CRE, Inc. (A parent backing: SMFL Mirai Partners 50.1%; its only revenue figure is a
+ SIX-MONTH period and is recorded but not used), Unified Women's Healthcare (C: provider network, patients/footprint),
+ UKFast Leaders = ANS Group (A revenue GBP 119m for 2022, trade press, old: low confidence).
+ For each once-listed company the page stating the delisting is named in exception_note (company history pages).
+WATCH (61): no route shown. Worth one more look: MAËLYS (2021 run rate USD 100M and a 2025 forecast of USD 150-200M only),
+ Impossible Cloud (funding not disclosed), Lifebit (more than USD 70M raised, just under the band), UniTek Global Services
+ (600+ staff, 60+ yards; owner and revenue unknown), Raptor Technologies, Cyber Com (1,309 staff; revenue only in chart images),
+ Light & Living (Bluegem; revenue unknown), Daeyang Paper.
+DUPS (11): Uniphore (IN MASTER); Idomoo (listed, TASE); D.A.Consortium Holdings, Rainking, Passfort, Rapiddeploy, LimFlow,
+ UserZoom Technologies, lifebrain (not separate companies, each on a page or redirect read); UMP and UNA 658 Equity Management
+ (could not be identified: the only source is a lender filing on sec.gov, which is off limits).
+
+NO PAGE (written to WATCH with the lead marked unverified): Mayd, OX Delivers, Crie Anabuki Inc., Liligo, United Risk,
+ immoledo, Daibea Co., Ltd., Imdbiotech (site shows a title only). Name-only investor listings: IGENT, MC Sciences, Radio Kolor.
+
+POINTS TO CHECK BEFORE USE
+- 'UKFast Leaders' is kept as the record name because it is the input name; the trading company is ANS Group (ans.co.uk).
+  That the borrower entity belongs to ANS is my reading, not read on a page.
+- United Biologics: the page read is United Allergy Services; the link between the two names is not stated on it.
+- Liegey Muller Pons = eXplain is inferred from the founders' names on explain.fr.
+- Oxular: oxular.com now redirects to an unrelated site; Radiate Media: domain is for sale. Both may no longer trade.
+- Rapidapi and Radixx International: an acquisition is likely but was not read on a page, so they are on WATCH, not DUPS.
+- UserTesting (now the home of UserZoom) checks NEW and was not researched (company page 404): a possible lead.
+- Parent listing status left 'requires verification' where no page read says the parent's shares trade (Daifuku, Nojima,
+  Fuji Soft, SMFL).
+- Search summaries mentioned figures that were NOT used because no page with them opened (Unified Women's Healthcare
+  2,500 providers / 900 locations after Women's Health USA; ANS GBP 123m and 129m; Upward Health database totals).
+- check.py: run on every name, with site and short/English forms; POSSIBLE hits (Maxima, Conexiom, Üniteks, Patchi, Arena)
+  are different companies.

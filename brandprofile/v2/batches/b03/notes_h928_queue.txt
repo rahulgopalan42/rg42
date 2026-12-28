@@ -1,0 +1,23 @@
+NOTES h928_queue (28 Dec 2026). Input 80 names, all from investor-portfolio sweeps with no figure. Every name has one line.
+check.py (name, name + site): 77 NEW; POSSIBLE for Raven (unidentified), RebelMouse ('rebel': different company), Serenis ('Serenissima Ristorazione': different company). No F1 partner, none on the master.
+
+RESEARCHED
+MAIN (3): Rectify (Route A, USD 100M Series A Oct 2021, Forbion page; exactly on the line, old round); Recludix Pharma (Route A, USD 123M total equity to Jan 2026, company press release on BioSpace); Read AI (Route B, USD 81M stated total on its own announcement of Oct 2024, support = stated user growth).
+  All three are weak sponsorship cases (two pre-revenue biotechs, one small software company): fit rated low on purpose.
+WATCH (58): no route shown. Closest: Zahneins (PAI-owned dental chain, 80+ sites, no revenue found: one indicator), Zema Global (350+ staff, 240+ customers), Sergio Rossi (unit of listed Lanvin Group, no brand revenue), Sensoneo, SeqOne (EUR 20M round May 2025), Scoutbee (bought by Coupa).
+DUPS (19): listed 1 (Sequans); merged away / not a separate company 13 (Seene, Yourencore, Sastrify, Zen Planner, Savedo, Sellf, Zenoss, Zetacom, Zinc Ahead, Zipari, Scondoo, Scoreloop, Zyme); closed 1 (Recapped, shut 31 Jul 2026); venture funds, not operating companies 2 (Sandwater, Sarsia); could not be identified 2 (Raven, Reactor).
+  Three of the 'not a separate company' lines rest on a domain redirect only (Seene -> snap.com, Yourencore -> advarra.com, Sastrify -> deel.com): the target pages do not name the old company.
+  Zetacom merged into Esprit ICT (23 Sep 2024; >650 staff, owner not stated): Esprit ICT is a possible new lead, not researched here.
+
+NO PAGE (in WATCH, nothing confirmed beyond the lead): Segron (own site returns an empty page), Santosolve (domain does not resolve; Investinor: divested 2012), Self Point (503), Seloger (403), Zindart Industrial Company, Zone Vision (names on Advent's list only), Scenset (domain did not resolve, twice), Scipio (site without text), Receptos, ReadyforZero (names on Polaris's list only; readyforzero.com does not resolve), Zetta, Zoomdata (Marlin page without content), Youth and Family Centered Services (TA: 'Past', nothing else).
+  From memory several of these were bought years ago by listed companies; I did not write that because no page opened in this session says so. Check before any use.
+
+REFUSED HOSTS, in order (not requested again, nor their groups): 1 seloger.com (403); 2 ready-robotics.com (403); 3 geekwire.com (403).
+Other failures (not refusals; not retried by another route): santosolve.com and readyforzero.com (do not resolve), scenset.com (DNS error twice), ymor.com, self-point.com, reactivebio.com (503), several guessed addresses 404 (ta.com detail page, ftvcapital.com/company/zema-global, lsvp.com/portfolio, project-a.vc and credoventures.com company pages, rasa.com/blog/rasa-series-c, acadiahealthcare.com history, en.wikipedia.org/wiki/Receptos, rebelmouse.com/about, a guessed siliconangle address).
+Investor pages that showed no usable list: pointnine.com/companies (the four leads are no longer shown), credoventures.com/portfolio (empty), partechpartners.com/companies, nea.com/portfolio, thomabravo.com/portfolio, marlinequity.com/portfolio, norwest.com/companies (truncated before R on three reads).
+Do-not-request list respected: businesswire.com, finsmes.com, fiercehealthcare.com, mergr.com, altor.com appeared in search results and were not opened.
+
+WEBSEARCH: 5 of 6 used (Rectify funding; Recludix funding; Read AI funding; zahneins revenue; Read AI total). No figure was taken from a search summary: each was read on a page (Forbion, BioSpace, read.ai). Not used: Read AI's USD 450M valuation (Reuters, summary only; geekwire refused).
+
+NOT DONE: sponsorship searches (none run); total funding for Rasa, Recraft, ScreenCloud, Raspberry AI, Semble (not on their own pages; all are believed small); news page read only for the three MAIN companies, Scale Protection, Sensoneo and SeqOne (signals_checked says which).
+Sector corrections against the lead: Rasa (software, not construction), Raspberry AI (software), Sanna (accounting, not healthcare), Selectron (rail control systems), Sergio Rossi (luxury footwear), Seloger (real estate portal), Ready Robotics, Zollege, and others set from the pages read.

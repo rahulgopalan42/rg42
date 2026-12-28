@@ -1,0 +1,33 @@
+h905_queue NOTES (28 Dec 2026). INPUT in_h905.jsonl: 80 lines, all handled, one line per input name.
+MAIN 8 | WATCH 63 | DUPS 9. WebSearch used: 6 of 6. check.py run on every name, with website where one was found, without legal suffix and under trading / new names.
+
+RESEARCHED - MAIN (8)
+Route A revenue: Nissin Electric (JPY 174.1bn FY2025; Sumitomo Electric subsidiary), NTT Urban Development (JPY 240.8bn FY2025; SAME-BRAND subsidiary of NTT, which is IN MASTER: flagged for the main session's decision), Nissin Shoji (JPY 39,425M year to March 2026; delisted 9 Oct 2026, new owner not on a page), Odelic (company page: group sales "in excess of $330 million", NO YEAR given).
+Route A transaction value: Simtra BioPharma Solutions (USD 4.25bn paid to Baxter for the whole business, closed 2 Oct 2023; Advent and Warburg Pincus).
+Route C (two indicators from the company's own pages, no financial figure readable): Nishimoto / Wismettac (2,247 staff; 44 sites in 14 countries), N-Field (1,800 staff; 236 bases in 47 prefectures), Obayashi Road (1,081 staff; nationwide branches; same-name subsidiary of listed Obayashi: flagged).
+Once-listed companies, page on which "no longer listed" was read: Nishimoto - own tender-offer page (delisting notice 22 Apr 2025); Nissin Electric - own history page (2023); Nissin Shoji - own IR page (9 Oct 2026); NTT Urban Development - own history page (Jan 2019); Obayashi Road - own corporate page (Sept 2017); Simtra was never listed. WEAKER: N-Field and Odelic - the page read is the M&A Online article on the take-private tender offer (5 Feb 2021; 4 Feb 2020); the delisting date itself comes from the lead's JPX list and a search summary only. Check before listing.
+
+WATCH (63): no route shown on a page. Mostly early-stage venture portfolio names with no figure.
+With something to follow up: SportPursuit (turnover GBP 69.4M to Nov 2024 seen only as an aggregator row in a search summary: read the filed accounts; a merger into Sportscape Group is reported but not confirmed on a page), Musixmatch (70M users, TPG), Sievo, SightCall, Silobreaker, Ngrok (USD 50M Series A, the only round), Mundimoto (EUR 41.1M in two rounds), Nousouken (GMV JPY 17bn, not revenue; delisted Apr 2026), Nissei (Brother group; no figure), Nishishiba Electric (home page only), NeuroFlow (funding only as database rows).
+Probably not separate prospects but not proven on a page: SICOM (Global Payments), SigmaCare (MatrixCare), StatusToday (exited), NextPoint Networks.
+No page (nothing usable opened; lead kept, unverified): Nissui Pharmaceutical (host not resolvable; pay-walled preview says renamed Shimadzu Diagnostics under Shimadzu - not counted), Nitto Kako (503), O S Co. (503 / host not resolvable), Neuralieve, New Wave Foods (domain now serves unrelated content), Nexchem, Nimble Collective, Nirva, Sidewalk, Simplywell, Stateful Robotics, Linexa, Livv, LoopMe, Music World Media, MyChild.
+
+LEFT OUT - DUPS (9)
+Already known: Siete (IN MASTER as Siete Foods), Signant (delivered b03 as Signant Health).
+Merged away / not separate: Nissin Kogyo (absorbed into Hitachi Astemo 2021; Astemo delivered b03), Musement (TUI Group, listed), Shr (now a brand page of The Access Group, delivered b01), Mymenu (Pellegrini; site redirects to justeat.it), Muzzley (redirects to habit.io), Liquid M (redirects to Equativ, delivered b01), Streetbees (technology sold Nov 2025, being rebuilt as MRxcite).
+No lead in this file came only from a held source.
+
+REFUSED HOSTS, in the order they refused (not requested again by any tool):
+1. sportpursuit.com (HTTP 403)
+2. about.musixmatch.com / musixmatch.com ("unable to fetch")
+3. linexa.com (bot-verification page)
+4. myjobglasses.com (HTTP 403)
+5. theretailbulletin.com (HTTP 403)
+Pay-walled previews, not counted: nk.jiho.jp (Nissui Pharmaceutical), sgieurope.com (SportPursuit; only the open first paragraph used for the description).
+Safety check rate-limited once: levelequity.com (one later try returned 404; left).
+Not requested at all (do-not-request list): jpx.co.jp (source of the 14 Japanese leads), portugalventures.pt (4 leads), bridgepoint sites, mergr.com.
+Hosts that did not resolve in this session (reported, nothing changed): www.sdc.shimadzu.co.jp, www.os-cinemas.com, mychild.pt.
+Server errors, not refusals: nitto-kako.co.jp (503 twice), osgroup.co.jp (503 twice), mygrants.it (503 twice). 404s on guessed addresses are not listed.
+Search snippets: the SportPursuit turnover and NeuroFlow funding figures were seen only in search summaries and are marked kind "estimated", source "search snippet of ...". Japanese Wikipedia was opened once (Nissin Kogyo).
+
+NOT DONE: Wismettac, Obayashi Road and Nissin Electric news detail; sales for Nishimoto and Obayashi Road (their pages show figures as charts); the owners behind YS SHOUJI and Nissin Shoji's buyer; sponsorship searches (no searches left).

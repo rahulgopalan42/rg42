@@ -1,0 +1,32 @@
+NOTES h904_queue (28 Dec 2026). Input 80 lines. MAIN 3, WATCH 74, DUPS 3. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (3)
+- Net One Systems (revenue JPY 233.0bn FY to Mar 2026, own profile page; wholly owned by SCSK per IT Leaders 26 Mar 2026).
+  FLAG: SCSK will absorb it on 1 Apr 2027 and the name becomes SCSK: decide whether to keep. Exact delisting date seen only in a search summary.
+- Nihon Housing (日本ハウズイング; revenue JPY 154.1bn fiscal 2025, 4,227 staff, own outline page; delisting notice 30 Aug 2024 on own site; new owner not named).
+- Moveable Ink = Movable Ink (valuation USD 1.3bn pre-money Apr 2022 and stated total of USD 97M raised, CMSWire; now an STG portfolio company, about 600 staff).
+  FLAG: the qualifying valuation is from 2022, before the STG purchase; ARR above USD 100M was seen only in a search summary.
+
+WATCH (74): no route shown. Worth a verification look (likely above a threshold, figure not on a page that counts):
+- Nichi-Iko Pharmaceutical: revenue JPY 124.9bn FY to Mar 2025 read only in the free lead of a members-only article (nk.jiho.jp), so it does not count; owner not read on a page.
+- Nippon Dry-Chemical: revenue JPY 50.2bn (FY to Mar 2023) seen only in a search summary of an EDINET report; delisted 14 Sep 2026 (own IR page); new owner unknown.
+- Nippon Concept: delisted Oct 2025 (own site); FY2025 statements are on its site as documents, not read.
+- Mozart Therapeutics: USD 80M equity (55M + 25M, Sofinnova page), exceptional band but no supporting strength.
+- SoSafe (450+ staff, funding not on pages read), Lili (Series B, amount not stated), ShipHero (one USD 50M round), Snowplow (about USD 55M in three rounds), Shoes For Crews (lender-owned since Chapter 11 exit 1 Jul 2024; no revenue).
+- ND Software (100% SOMPO Holdings since 2023, own brand, no figure), Nippon Pallet Pool (now a unit of Nippon Pallet Rental, about 100 staff), NIPPAN RENTAL (MBO 2021, 262 staff).
+Possibly not separate companies any more (not confirmed on a page, so kept on WATCH, not DUPS): Nefeli Networks (domain redirects to a Cloudflare press release that 404s), Netography (domain redirects to a Vectra AI product page), Somo (bought by NYSE-listed CI&T in 2022, MMC page), Net Marketing (now All Ads; ownership notices of 2023 and Nov 2026 not read).
+
+no page (lead unconfirmed, written to WATCH): Monshowroom, Neighbor, NFC Holdings, LeydenJar, Nihon Form Service, Nikko Travel, MP Hygiène, Shp, MTI Managing the Intelligence. Name only on an investor page: Sh Marketing, Shipster, NetConnex, Netliant.
+
+DUPS (3): Movetis (acquired by Shire 2010), Neumora (NASDAQ: NMRA), LessonLeap (bought by Preply).
+
+REFUSED HOSTS, in order: monisnap.com (403), neighbor.com (403). Not requested again.
+Safety check rate-limited once: www.levelequity.com (one later attempt, 404 on the guessed addresses).
+Not requested at all (do-not-request list): jpx.co.jp (lead source of the 13 Japanese delisted names), portugalventures.pt.
+Server errors, not refusals: nfs.co.jp 503 x2, nikkotravel.co.jp 503 x2, mphygiene.com 503, hbg-helicopteres.com 503, worldfootwear.com 503, monshowroom.com 502, leydenjar.com 400.
+Did not resolve: www.nfc-hd.co.jp, www.jwpartners.co.jp, www.leydenjar.com, www.gotestwork.com (the last was a mistaken guess of mine; nothing read).
+Pay-walled previews read and NOT counted: nk.jiho.jp/article/201621, yakuji.co.jp/entry123803.html (Nichi-Iko).
+An EDINET PDF (S100W5RX) was fetched for Nippon Dry-Chemical; the reader could not extract text and nothing from it was used (the tool kept a copy in its own results folder).
+Wrong-company pages opened and not used: nihonhousing.co.jp (an Oita home builder), nikko-travel.co.jp (a Kyoto travel agency).
+check.py: all 80 names NEW (POSSIBLE hits were other companies: Montblanc, The Motley Fool, SOMOS Educação, Lilith Games, Linear, World Wide Technology).
+Assumed, to confirm: SoSafe country (Germany), Shippingbo country (France), Sourceful country (UK), MP Hygiène country (France).

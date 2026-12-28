@@ -1,0 +1,30 @@
+NOTES h868_queue (28 December 2026). Input: 80 lines of in_h868.jsonl. Every input name has one line (MAIN 4, WATCH 54, DUPS 22).
+Python: the venv named in the briefs does not exist in this container; check.py was run with the system python3 -I.
+WebSearch used: 6 of 6 (Oncourse; GWI funding; One Call; Elcoline; WJ Group; Screenvision). Figures seen only in a search summary are not recorded as figures.
+
+MAIN (4)
+- GWI (input GlobalWebIndex): Route A, equity USD 220M+ = Series A USD 40M (2018, Stripes) + Series B over USD 180M (Feb 2022, Permira), both on Permira's page; my sum, no stated total; last round Feb 2022.
+- Enreach (input Within Reach Group): Route C: 1,000+ employees, offices in 10 European countries, ~3M users (enreach.com). Link to the input name rests on withinreach.nl redirecting to enreach.com; owner Waterland not confirmed.
+- Elcoline Group (Finland): Route C: 1,000 professionals; contracts with Siemens Energy and Fortum (Nov and Sep 2026). Revenue 'Liikevaihto 150' on its site has no unit: recorded as estimated, not as the qualifying figure.
+- Screenvision Media: Route C: 15,000+ screens / 2,300+ theatres (2018 release), 7 of the top 10 chains and 45% of cinema impressions (site, 2026). Revenue USD 250M is an unsourced Wikipedia figure: estimated. Weakest of the four (conf low).
+
+WATCH with a page (37): Eir Försäkring, Saville Assessment, Jetson, geoSurge, Holidog, TensorZero (site says no longer maintained), WILVO, JetStream Security, GetHarley, Homaio, Tentang Anak, GlasPort Bio, Globacap, Elstor, Thanks (Kodo Ad Network), WinWorker, Jintronix, Elypta, Homeloc, Fingerprint (input was a tagline), WJ Group, One Call, Oncourse Home Solutions, Global App Testing, Homerez, JJG Aero, GCV Group, Enact Intelligence, Homewings, One Model, Enantios, Homie, Firecrawl (input was a tagline), The First MicroFinanceBank Afghanistan (compliance note), xSuite Group (input WMD Group), Onguard, Jnana Therapeutics (agreed sale to Otsuka, closing not confirmed).
+Worth a second look if a figure can be found: One Call (Blackstone / KKR / Chatham owned, over 1M injured workers a year, no revenue on a page); Oncourse Home Solutions (2M+ customers in 48 states, Genstar buying from Apax, no revenue on a page; only one indicator); WJ Group (no turnover on a page).
+
+NO PAGE (WATCH, marked 'NO PAGE' in outstanding) (17): Oildex, OK International, JobDirect.com (these three: an investor listing only, status not confirmed), Holberton School, Jigso, Home-it, Teneobio, Windhoist (domain parked for sale), JibJab, Omega Point, Ello, Terminal de Cruceros Punta Langosta, Terra Brasis Resseguros, Wistec, Jito, Thai Credit Bank (LISTING NOT CONFIRMED: may be listed in Thailand; verify before use), Omtool.
+Also thin (investor listing only, in the WATCH list above): Homeloc, Homewings, Homie, Jetson, Jintronix, Enantios.
+
+DUPS (22)
+- listed: Telekom Malaysia Berhad.
+- not a separate company / project vehicle: Tenaga Generasi, Teranga Gold (Australia), Testim.io (Tricentis, IN MASTER), Embold (BrowserStack, ALREADY DELIVERED), On Center Software (ConstructConnect).
+- merged away / closed: element 5 AG (Digital River 2006), WindStar Medical (Merz Lifecare; Merz ALREADY DELIVERED), Home Biosciences (non-operating since Jan 2025).
+- IN MASTER: The AI Sales Platform = Apollo.io.
+- funds, not operating companies: The Egypt Trust, Terra Capital Investors.
+- same company as another input line: Globacap Technology Limited.
+- could not be identified (9): The Autonomous Finance Platform (Nexus tagline), SCHP, Scientian 2 Spain, Scientian France, SCP CDH, SCP Eye Care, SCP Medical Products, SDB, SCIH Salt (abbreviated borrower names whose only source is sec.gov, which I may not request).
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS (not requested again): jito.network (403), homewings.co.uk (403), enverus.com (403), okinternational.com (403), thaicreditbank.com (bot check), oncourse.com (403), homerez.com (403). Never requested (standing list): unquote.com, sec.gov, portugalventures.pt, verdane.com, apax.com, businesswire.com and the rest.
+Did not open for other reasons (not refusals): 503 from holbertonschool.com (twice), homeloc.com, homie.rent, jigso.io, omtool.com, teneobio.com, stonecanyonllc.com; 521 omegapoint.com; 525 globacap.com; empty text from tenzing.pe, jintronix.com, jibjab.com/about; DNS failure for jjgaero.com (reported only; jjgmachining.com was read instead); several 404s (IFC pages for Thai Credit Bank, Terra Brasis, Punta Langosta; guessed Amgen, Upland, Visma, Level Equity, Wikipedia addresses).
+
+Gaps: no sponsorship search for any company (searches spent on figures); news page not read for most WATCH records (signals_checked 'no' unless stated); the four taglines from the Nexus list were resolved for three only; legal-form and country guesses are marked in 'outstanding'.

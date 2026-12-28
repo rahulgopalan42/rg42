@@ -1,0 +1,27 @@
+NOTES h910_queue (28 Dec 2026). Input 80 names. MAIN 6, WATCH 67, DUPS 7. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (6)
+SEMLINKS (formerly Sumitomo Densetsu): revenue JPY 228,408M FY2025 (own financial highlights). Delisting read on its own news list (notice 2 Mar 2026). Daiwa House only from the site logo.
+Sumitomo Precision Products: JPY 63.6bn to March 2026; profile page: Sumitomo Corporation 100%.
+Tatsuta Electric Wire & Cable: JPY 73,007M to March 2026; outline page: wholly owned by JX Advanced Metals.
+Sphera: Blackstone deal valued it at about USD 1.4bn (July 2021, read on sphera.com; older than three years, flagged).
+Springs Window Fashions: Route C (9k associates, 20 North American locations, 14k points of sale, ten brands). No revenue on a page.
+Tropic (Tropic Biosciences): Series C USD 105M (12 Mar 2026) + B 28.5 + A 10 added by me = USD 143.5M; A and B dates not shown.
+
+RESEARCHED - WATCH (67): no route shown. Of note:
+Sunautas (JPY 17.3bn = USD 116M, Route B band without stated support); Spreedly (USD 75M Spectrum investment 2019, not shown as primary equity, no support stated);
+Takisawa (no sales figure on a page; Nidec ownership seen only in a search summary); T&K TOKA (Bain offer; own site did not resolve); Sunny Side Up Group / GOOD IMPACT GROUP (delisted Sept 2026, Akatsuki; sales not read);
+Sumitomo Fudosan Step (ex Sumitomo Real Estate Sales; trades under the parent's brand: same-brand subsidiary question); Octorate (part of Zucchetti, already delivered);
+Ocular Therapeutix (probably listed: the stock page refused, so not written as a duplicate; check before any use); Micvac (has an Investor Relations section: listing not checked).
+
+NO PAGE (WATCH lines with the lead only): OCP Collective (Adcade), Meshcapade, Nurise, Nutrivalley, Nutriventures, Ohmy Snacks, Splash Technology Holdings, Metalshub, TrustedHouseSitters, Oddup, Olivo, SRS Health, Sunwood, Takagi Securities, System Information, Oddshot, Trustev; own site not readable but another page read: Treecard, T&K TOKA.
+
+LEFT OUT - DUPS (7): Spreadtrum (= UNISOC, IN MASTER); Spredfast (now Khoros, IN MASTER); Olema (Nasdaq: OLMA); NuxtJS (NuxtLabs joined Vercel, F1 partner); Spoken (acquired by Avaya, already delivered); mimic robotics (joined Black Forest Labs, IN MASTER); merXu (domain dropped, not on Point Nine's page).
+
+REFUSED HOSTS, in order (not requested again): meshcapade.com (403); blackstone.com (403); digitimes.com (members-only notice: the read was thrown away, nothing used); oddup.com (451); investors.ocutx.com (403; ocutx.com not requested again).
+Server errors or dead ends, not refusals: treecard.org 503 twice; metalshub.com 503 twice; sunwood.co.jp 503 twice; tk-toka.co.jp and siandc.co.jp did not resolve (the tool says such hosts would have to be allowed in the network settings: reported, nothing changed); stepon.co.jp safety check rate-limited once, then answered; trustedhousesitters.com and one marketscreener and one stockopedia page returned empty text; nidec.com release is an encrypted PDF; merxu.com and ohmysnacks.com redirect to domain-sale pages (not opened); takagi-sec.co.jp redirects to an unrelated FX site (not opened).
+Not requested at all: jpx.co.jp, portugalventures.pt, businesswire.com, citybiz.co, avcj.com, mergr.com (do-not-request list).
+
+Search summaries not used as facts: Takisawa sales range; T&K TOKA JPY 31.9bn offer (recorded as kind estimated, 'search snippet of'); System Information JPY 22bn Bain offer; Springs USD 970M (2018, database); UNISOC funding and valuation (company is IN MASTER anyway).
+check.py: all 80 input names answered NEW (mika: POSSIBLE Mikano International, a different company). Also checked: UNISOC, Khoros, Black Forest Labs (IN MASTER); Vercel (F1 PARTNER); Avaya, Zucchetti (ALREADY DELIVERED); Akatsuki, Olema Pharmaceuticals (LISTED?).
+Not done: parent listing status for Daiwa House, Sumitomo Corporation, JX Advanced Metals and Nidec was not read on a page (parent_listed 'requires verification'); most start-ups got one page only, no news page.

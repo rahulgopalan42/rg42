@@ -1,0 +1,50 @@
+NOTES h882_queue (28 December 2026). 80 input names: MAIN 7, WATCH 50, DUPS 23. WebSearch used: 6 of 6. Every record carries "input_name" (the name as given in in_h882.jsonl).
+
+RESEARCHED
+MAIN 7:
+- LightForce Orthodontics (input "Lightforce"): Route A, "backed by $200 million" stated on its own About page; rounds and last-round date not given.
+- Picus Security (input "Picus"): Route B, USD 80M total stated in the press report of the Sept 2024 round (Help Net Security); support = Americas business tripling, 500+ enterprise customers. HQ not read on a page (left blank).
+- Pacific Systems: Route B, JPY 12.3bn consolidated sales to March 2026 (own outline page), parent Taiheiyo Cement (listed).
+- Olympic Group: Route C, 4,086 consolidated staff; wholly owned by PPIH (listed) since 2026 by share exchange (own history page). Own store brand, so kept and marked. Revenue and store count not read.
+- nms Holdings: Route C, 13,047 consolidated staff (31 March 2026); consolidated subsidiary of World Holdings since 17 July 2026 after a tender offer (nihon-ma.co.jp). A restatement of past accounts was seen in a search summary only.
+- Wooden Street: Route C, 1,500+ staff and 79 stores (own page). Rounds added by me from that page: USD 1M + 30M + 43M = 74M, just below the Route B floor.
+- ZZ2: Route C, conf LOW. Staff 25,000 and turnover ZAR 24bn come from one unattributed FreshPlaza line of March 2019; other figures seen only in search summaries were far lower. IFC approved USD 63M in Feb 2026 (USD 56.7M loan, USD 6.3M preference shares: not equity funding). Needs a current page-stated figure; the main session may prefer to hold it.
+WATCH 50. Closest to a route: symplr (9 of 10 US hospitals, 400+ health plans, Clearlake and Charlesbank; no figure on a page), POLYVANTIS (figures only in a search summary), Marshall Aerospace (AURELIUS since 8 Oct 2026; no figures), Life Line Screening, Suveto (75+ hospitals), Systems Planning and Analysis (32 offices), Kriya (equity "over GBP 50m", owned by Allica Bank, which is already delivered), Pixeon, Pixieset.
+Signals page read (signals_checked yes): Olympic, Pacific Systems, Picus, ZZ2, symplr, Swoop, POLYVANTIS, Marshall Aerospace, Kriya, Pixeon, Mamedica, Nissei Build, Outlook Consulting, Limbic, Lily AI, Marcon Fit-Out. Not read for LightForce (newsroom address 404), nms (IR news page showed no items), Wooden Street.
+
+NO PAGE (WATCH, lead unverified): GATE Space (gatespace.com HTTP 503 twice), Wiom (page title only, twice), Gatherly (page title only), Julier Medical (name only on Sofinnova), Kairos Fire (Alven page as read stopped before it), Jubiwee (own site 404), PhysIOL (physiol.eu 503; TA lists it as "Past").
+Also thin: Marine Power Systems (own site returned empty pages; record rests on the Beauhurst page), OK Food Industry (own site did not resolve; record rests on NIPPN's group page).
+
+LEFT OUT (DUPS 23)
+- listed: Zhejiang Glass (Hong Kong, per the IFC page of 2006), ZincOx Resources (AIM, per the IFC page of 2013), Zibo Dongyue Group (check.py LISTED? Dongyue Group Limited), Zinka Logistics = BlackBuck Limited (BSE and NSE, Nov 2024, own investor page). For Zhejiang Glass and ZincOx the listing is as of the IFC page; their present status was not checked.
+- not a separate company: Nippon View Hotel (a division of Hulic Hotel Management, 100% Hulic), Lifesize (brand of Enghouse Video), Gabi ("a part of Experian"), Gengo ("part of the Lionbridge family"; Lionbridge IN MASTER).
+- merged away: Nisshin Steel (into Nippon Steel, 2020), Otsuka Kagu (into Yamada Denki, 1 May 2022), O-uccino (into Kufu Sumai, 1 Oct 2022), PicMonkey (acquired by Shutterstock).
+- could not be identified (11): Surface Finishing Technologies, Surgical Precision Instruments, Surrey, SV 2, SVI International (borrower names from lender schedules on sec.gov, which was not requested; no country or website), Physicians' Online (Advent: name only), Lifetecnet, Linquateq (Polaris: names only), Lightspeed International (lead address 404), Pilot Travel Center Atms (a site-map entry, not a company), Wingit (not on the readable part of the Peak XV list).
+No lead in this file had a held source as its only source. sec.gov and portugalventures.pt leads were researched from other pages without requesting those sites.
+
+RENAMED / RE-IDENTIFIED
+- "Planet Polyvantis" is two entries of the Advent list run together: Planet (check.py ALREADY DELIVERED, b02) and POLYVANTIS (researched, WATCH).
+- MarketFinance -> Kriya (now owned by Allica Bank). Symplr Software -> symplr. Lightforce -> LightForce Orthodontics (lf.co). Jutromedical -> Jutro Medical. Wobot -> Wobot AI. Gatespace -> GATE Space.
+- "Systems Planning" taken as Systems Planning and Analysis (spa.com) and "Swoop" as swoop.com: identity ASSUMED from the name, said so in each record.
+- "Marker" (Index Ventures) is the writing tool at marker.page, not marker.io.
+- makiandramen.com is an unrelated ramen shop in Sydney; the Scottish chain's record rests on the Beauhurst page.
+- Marshall of Cambridge Aerospace: check.py POSSIBLE "Marshall Group" on the master. Marshall Group's own site says its engineering businesses are now under other owners; whether the master row means this business or another Marshall is for the main session to decide.
+- Hulic Hotel Management (894 staff, 14 hotels, 100% Hulic) was seen while checking Nippon View Hotel; not an input name, not written.
+
+REFUSED HOSTS, in order (not requested again, nor sister domains): o-uccino.jp (403), idc-otsuka.jp (403; Yamada's own sites therefore not tried, Wikipedia used), dailyinvestor.com (403).
+Never requested, per the launch note: sec.gov, portugalventures.pt, businesswire.com, finsmes.com and the others listed there. crunchbase.com not fetched.
+Server errors, not refusals (left after at most two tries): gatespace.com 503 twice, marshall.aero 503, physiol.eu 503.
+404 on a guessed or lead address (other pages of the site answered): viewhotels.co.jp/company, pacific-systems.co.jp/company/outline.html, nisseibuild.co.jp/company/outline, lf.co/newsroom, swoop.com/about, zz2.co.za/about-us, suveto.com/about, gengo.com/about, picussecurity.com/company/about-us, marshallgroup.com/en/about-us, blackbuck.com/investor-relations, jubiwee.com, lsvp.com/portfolio, two IFC addresses with a wrong slug.
+Did not resolve in this session (reported only; nothing to be changed): www.okfood.co.jp, www.surfacefinishingtechnologies.com.
+Empty or title-only pages: marinepowersystems.co.uk, bvimedical.com, wiom.in, gatherly.io, symplr.com/press-releases.
+
+CAUTIONS
+- Figures seen only in search summaries were NOT used: Picus staff (233) and a 2022 valuation; POLYVANTIS 1,500 staff and 15 sites (a directory); ZZ2 ZAR 1.1bn, 8,000 staff and hectare figures; nms restatement and 94.5% holding; symplr acquisitions.
+- The page reader's answer for symplr.com/press-releases repeated words from my question and had no page text: nothing from it was used.
+- Picus: the USD 80M total is from a press report of the company's announcement, not the company page (businesswire.com not requested).
+- Kriya: GBP 500m+ is debt and GBP 10m a grant; only "over GBP 50m" is equity. Marine Power Systems: GBP 22.2m of grants is not equity.
+- Pixieset USD 2bn+ and Joy EUR 100M+ are sales or bookings through the platform, not revenue.
+- IFC figures (Zhaoheng, Zoona, ZZ2) are one investor's commitment; Zhaoheng and Zoona data are from 2013 and 2016 and their present status is unknown.
+- Registered capital (Olympic JPY 9.95bn, nms, Pacific Systems, Outlook) was not recorded as funding.
+- Sector labels corrected from the lead where the page showed otherwise (Lightup, Marshall Aerospace, jscrambler, Wishlink, Jutro Medical, Genialis, Marcon Fit-Out, nms, Pacific Systems).
+- World Holdings (nms parent): check.py answered LISTED? against "World Co., Ltd.", a different name; parent_listed "listed" rests on the nihon-ma page describing the offeror.

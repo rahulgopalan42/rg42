@@ -1,0 +1,48 @@
+NOTES h927_queue (28 December 2026). Input: 80 leads, all from investor portfolio pages (venture and growth-equity sweeps v01, v02, v06, v07); none carried a figure.
+
+RESULT: MAIN 0, WATCH 65, DUPS 15. No lead reached a route: the largest page-stated figures were Xapien USD 56M (one 2026 round), Raindrop AI USD 50M total,
+Robovision USD 42M (one 2024 round), SafetyWing USD 35M (one 2022 round), Samba USD 30M Series B (2017) plus up to USD 60M venture DEBT (Dec 2025).
+
+RESEARCHED, WATCH (65): roboa, Samba (ex Samba TV), Qwick, Worksoft, Robovision, Sans Strings Studio, RAD Security, Rocsole, Santé Académie, RADD Pharmaceuticals, Saporo,
+RadEmploy, Wowza, Rooser, SardexPay, Radial (meetradial.com), WSiP, Root Global, Sarus, Radiant Security, Save, Radical Health, Wyng, Routine, Sawyer, Xait, Scemai, Raid Base,
+Xapien, rready, Scenario, RtBrick, SchoolMouv, Raindrop AI, RTDT Laboratories, Science4you, Rally Network, Proper (ex Rumli), Sciven, RAMRe, Ruokaboksi, Second (scnd), Ranger,
+Xsolis, Saatchi Art, ScorePlay, Xtiva, SAEKI Robotics, Scubic, Rapidata, xxllnc, SafetyWing, Sculpteo, RapidFire AI, Yaro, Saleor, Scuter, RapidFort, YCharts, SalesAPE, Seares,
+Yello, Seatti, Neucaff (ex Rarebird), Yes Energy.
+
+LEFT OUT, DUPS (15):
+ listed: Rapid7 (NASDAQ: RPD, the RevelOps / Logentries lead); SaltX Technology (Nasdaq First North Premier Growth Market).
+ merged away / not a separate company: Workstep (now Confirm's 'Engage'), WorldAware (GardaWorld 2020, now Crisis24), Xebialabs (CollabNet VersionOne), Rows (joined Superhuman),
+   Rollbox (site redirects to personio.com), Xign (JPMorgan Chase 2007), RAPsphere (AppSense).
+ same company twice in the input: Raindrop (Lightspeed lead) = Raindrop AI (CRV lead), written once to WATCH.
+ could not be identified: Wyncom (name only on Advent's list), Raghu Vamsi (not on the Norwest page), Xcitec (Marlin profile 404), Xcellenet (Francisco: exited carve-out only),
+   Rosie Reality (domain now an unrelated casino guide; last news 2019).
+ check.py: every name NEW; the POSSIBLE answers (Radial/Radiall, Save/Save Mart, Science4you/Science Corporation, Xign/Xignux, Ranger/Rangers F.C., Yello/Yellow.ai) are other companies.
+ No lead came from a held source.
+
+NO PAGE (WATCH with nothing verified): RadEmploy (site shows only its name), Rooser (rooser.com is a parked domain for sale; rooser.eu did not resolve), Sciven (sciven.com HTTP 502),
+ Yaro (Marlin page gives a name and sector tags only). Thin, one investor-page sentence only: RAMRe, RADD Pharmaceuticals, Sawyer, SalesAPE, Routine, Sarus, rready.
+
+REFUSED HOSTS, in order (not requested again; group sites left alone too):
+ 1. saatchiart.com (403)  -> Leaf Group / Graham Holdings sites not requested; ownership from Wikipedia.
+ 2. hisawyer.com (403)
+ 3. sculpteo.com (403)    -> BASF sites not requested; ownership from a 2019 trade-press article.
+ 4. ceelegalmatters.com (403)
+ 5. thefabricator.com (403)
+ 6. personio.com (429)
+ Not refusals but no content: sante-academie.fr (503), routine.co (503), sciven.com (502), radiantsecurity.ai (host did not resolve in this session), rooser.eu (did not resolve),
+ saltxtechnology.com and ycharts.com/about and radsecurity.ai (pages returned no text), several 404s on guessed addresses (qwick.com/about, xait.com/about, xxllnc.nl/over-ons,
+ infinitaslearning.com/en/about-us, lsvp.com/portfolio/, en.wikipedia.org/wiki/XcelleNet, news.cision.com/saltx-technology). portugalventures.pt, axios.com, businesswire.com were not requested.
+
+WEB SEARCHES: 6 of 6 used (Samba funding; WSiP owner and revenue; SaltX listing; Sculpteo owner; Xign / Xcitek / XcelleNet; none left). No figure was taken from a search summary:
+ the Axios 'USD 69 million equity' for Samba was seen only in a summary and is recorded as unverified in exception_note, not as a fin entry.
+
+POINTS FOR THE BUILD / A LATER LOOK:
+ - Saporo: the XAnge profile's page TITLE says 'Direct Air Capture Pioneer with EUR 35M Series A' while the body describes the cybersecurity company; treated as a page error, no figure recorded.
+ - Samba: cumulative equity is not on a page (Series A amount unread); if a page states USD 69M+ it is still below the exceptional band. Revenue unknown: worth one more look, it is the most
+   relevant name here (TV/sports audience data sold to brand marketers), with Yes Energy, Worksoft, YCharts, Yello, Xsolis and WSiP the only other businesses of some size.
+ - WSiP: unit of Infinitas Learning (NPM Capital); no revenue on a page. Its own history page says it left the Warsaw exchange in 2010.
+ - Saatchi Art and Sculpteo are units of groups (Graham Holdings; BASF as of 2019); whether the parents' shares trade was not on a page read, so parent_listed says 'requires verification'.
+ - Xapien's USD 56M and Ruokaboksi's EUR 3.5M: the pages do not split equity from other financing.
+ - Radial here is the mental-health clinic company at meetradial.com (General Catalyst), as the investor's page links it.
+ - Proper (helloproper.com) is taken to be the former Rumli only because the byFounders page links the Rumli entry to that site.
+ - signals_checked is 'yes' only where a news or home page with dated items was read (20 records).

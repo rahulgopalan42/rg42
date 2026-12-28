@@ -1,0 +1,37 @@
+NOTES h893_queue (28 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED: MAIN 11, WATCH 56, DUPS 13.
+MAIN: Daiken Corporation (A revenue, JPY 216.3bn FY2025, ITOCHU subsidiary), Daito Gyorui (A revenue, JPY 87.5bn FY2024, Umios subsidiary),
+  Daikyo (C: ranking + ORIX ownership; no figure), Utac Ceram (C; French vehicle-testing UTAC, NOT the Singapore UTAC delivered in batch 2),
+  USRP = Daybright (C), USME = US Med-Equip (C), Valeris (C), Raptor Technologies (C), Ready Education (C), Mejuri (C), Payment Assist (C).
+  All Route C records rest on counts from the company's own site (low confidence); none has a page-stated owner or revenue.
+WATCH with something read: Patchwork Healthcare, USLS (U.S. Legal Support), In Virtuo Laboratories, Lithosquare, Infinite Roots (USD 58M Series B only),
+  Incident (incident.io), Daiwa Heavy Industry, Dalton (JPY 21.5bn, Itoki 100%: exceptional band, no support read), DNA Chip Research, Meitre, Reachdesk,
+  Peanut, Infogram (part of Prezi), Reading Truck Body (JB Poindexter), Infrakit, LiveKid, Melius, Pentaxia, Valenz, Validity, Livementor, Peppy, Livestorm,
+  PerchPeek, Innatera, INLEAP Photonics, Livana Connect, Liveblocks, Lobby, Localize, Raynet, Paytrix (GBP 19.9m per Beauhurst), inFakt, Meilisearch,
+  Peppermint Technology, e'grand (Seibu Real Estate 90.86%; revenue only in a search snippet), Inkle, MeltPlan, EDGE Technology, ENERES (au Energy 59% / J-POWER 41%),
+  Realnetworks (private since 21 Dec 2022 per PR Newswire; no current figure), Locamod, MedVantx and Mellitus (names only on the Polaris list).
+NO PAGE (WATCH, lead only, unverified): Medikine, littlefish, LiMM, Live Electric Tours, INKI, InkVivo Technologies, Real Life Sciences, Perfuze, Mem Protocol,
+  Periphery, MediSys EduTech, Dynac Holdings (search summaries only).
+DUPS: Rcn (Astound Broadband, already delivered), Peak AI (part of UiPath), Real Green Systems (part of WorkWave), Real Capital Analytics (acquired by MSCI),
+  RDX (now Navisite), eBOOK Initiative Japan (merged into LINE Digital Frontier 1 Sep 2024), Mem (shutting down 15 Jan 2027),
+  could not be identified: Impraise, Peace.com (stealth), USR, V Global, Vacation Rental Brands, Valkyrie.
+  My guesses, NOT confirmed on any page and not written as facts: USR may be Staples' holding company (Staples is IN MASTER); V Global may be Vertellus or Vialto.
+
+REFUSED HOSTS (in order; not requested again, nor their group's sites): dynac.co.jp (403; so suntory.com was not requested), realnetworks.com (403).
+503 answers (left, not retried): btov.vc, realcapitalanalytics.com, perfuze.com, reallifesciences.com, mem.co, medisysedutech.com.
+Hosts that did not resolve in this session (reported only): paytrix.com, peppermint-tech.com, egrand.co.jp, ebookjapan.co.jp.
+404 (wrong address guessed, site otherwise fine or not retried): lsvp.com/portfolio/, raptortech.com/news/, levelequity.com/portfolio/, amadeuscapital.com/portfolio/, several about pages.
+Not requested at all (standing list): sec.gov, jpx.co.jp, portugalventures.pt. The 12 BDC-borrower leads and 11 TSE-delisting leads were researched from company sites instead.
+marketscreener article on Dynac served no text. Daiken figures were read in the group report PDFs on daiken.jp (text extracted from the copy the page reader saved).
+
+WEB SEARCHES: 6 of 6 used (Daiken; Dynac; RealNetworks; Vacation Rental Brands / V Global; eBOOK Initiative Japan; e'grand).
+Figures seen only in search summaries are marked "search snippet of <url>", kind estimated: e'grand revenue JPY 30,502m, Dynac about 230 outlets,
+RealNetworks mobile-division sale. Daiken's name change (26 Sep 2025) is also snippet-only (in `outstanding`).
+
+NEWS PAGE (point 10): read for USRP/Daybright, Valeris, Innatera only (signals_checked yes); not read for the other MAIN records
+(Raptor news 404; others not attempted for lack of time): signals_checked "no".
+check.py: all 80 names NEW (with and without site and legal suffix). Parent checks: Itoki, Mitsui Chemicals, KDDI answer LISTED?; Suntory ALREADY DELIVERED (b01);
+UTAC ALREADY DELIVERED (b02, the Singapore company); Astound Broadband ALREADY DELIVERED; Staples and Kiloutou IN MASTER. No F1 tie found for any name
+(Payment Assist's "Formula One" partner logo is a garage-chain logo on its partner strip, not described as an F1 deal: unverified).
+No lead came from a held source.

@@ -432,6 +432,15 @@ Standing points from it:
 - RESEARCH STOPPED on 21 Dec 2026 at about 05:37 UTC on the researchers' weekly limit ("resets Dec 28, 4am (UTC)"), after 102
   files in about 80 minutes. Cut-off keys h733, h736 to h749 at the head of `batches/b03/pending.txt`; autosave stopped; check-in
   28 Dec 04:15 UTC. The do-not-request list of the launch wording grew to altor.com, vanparys.be and portugalventures.pt.
+- 28 Dec 2026: research resumed 04:15 and STOPPED at about 07:12 UTC on the researchers' weekly limit ("resets Jan 4, 2027, 4am
+  (UTC)"), after h733 and h736 to h948 (about 200 files in three hours). Twelve cut-off keys at the head of `batches/b03/pending.txt`;
+  check-in 4 Jan 04:15 UTC (`trig_01P2vyggaYyrnzKW5m944xTa`). The register's tier 0 and tier 1 leads are used up: from h949 the
+  queue holds leads with no figure or source (`tools/qh.py <n> <files> --all [--min-like N]`). The commit and push were refused
+  by the session's auto-mode check after 06:16 (35f3ccd3) and were not worked around: never use `nx.sh` or the autosave loop for
+  it (both commit). The launch wording grew (all in `launch_log.md`): one page of a new site first, every company of the same
+  group and the owner's site after a refusal, secondary shares are not new equity, a figure's months, AUM alone is not MAIN,
+  operating profit is not EBITDA, Beauhurst and TipRanks are database rows, a redirect is not proof of a takeover. Asked the
+  user: MasOrange (batch 2) is now Orange Espana, wholly owned by Orange: remove it? Mercuryo is held (owner and origin unknown).
 - Compliance holds are the user's decision, not mine (hold_extra.txt, lines marked [USER DECISION]): SPI Group (Stoli), DST Global
   (founder Yuri Milner; Cayman-based), Citgo (still owned by PDVSA, under US sanctions), Khortytsia (Ukrainian-owned; the owner's past
   Russian business). They stay off every file until the user says; told on 30 Nov 09:10.

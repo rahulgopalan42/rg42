@@ -1,0 +1,22 @@
+NOTES h881_queue (28 Dec 2026). 80 input names: MAIN 3, WATCH 57, DUPS 20. Every input name has one line (records carry "input_name").
+
+REFUSED HOSTS, in order (not requested again by any tool): narumiya-net.co.jp (403), letta.com (403), webengage.com (403), wigzo.com (403), www2.jpx.co.jp (403).
+Not requested at all (standing list or lead note): sec.gov (source of the nine Sunrun / Super... borrower leads), portugalventures.pt (source of Josefinas), crunchbase.com.
+Hosts that did not resolve (not a refusal; guessed addresses, stopped guessing after two): www.johnson-radley.com, www.ne-con.co.jp.
+404 on a guessed page (site itself answered elsewhere or was left): jobteaser.com/en/corporate/about, levels.com/about, pharmscript.com/about-us, phoenix.com/about-us, lovecrafts about page, werize.com, wheelseye about, photoday about, joone histoire, superna about, josefinas about, yomastrategic.com, faith-inc.com/en, levelequity.com/portfolio, liquiddeath terms, en.wikipedia (J_Trust, Nippon_Piston_Ring, Zhangmen, Jodel_(app)).
+Empty pages: wildcraft.com, magtec.co.uk, jodel.com (name only), pharmscript.com (title only).
+
+WebSearch: 6 of 6 used (Narumiya; Sunrun vehicles; Superman / Super REGO / Superjet; Nippon Koshuha; Zhangmen; Nexus Bank). Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>" (Narumiya JPY 39,152M; Nippon Koshuha JPY 36,774M): they do not count.
+
+Researched, MAIN (3, all Route C, none on a financial figure): Zalar Holding (2,200+ staff, integrated poultry leader, IFC USD 24M equity 2013); Phocas Software (300+ staff, four countries, 2,900 customers; Accel-KKR majority Oct 2025; staff below 500, allowed for software: weakest of the three); Wildcraft (200+ stores, 3,700+ staff, both from one Wikipedia article with 2017-2020 figures: low confidence).
+Researched, WATCH (57): no route shown. Closest to a route, worth a second look: Narumiya International (World subsidiary since Oct 2025; sales of about JPY 39bn seen only in a search summary), Nippon Koshuha Steel (Daido Steel since Feb 2026; sales in a summary only; loss-making), Leyden Labs (EUR 40M round June 2026 read; earlier rounds not on its page, total may pass USD 100M), Phorest (11,000 businesses, nine countries; no staff or ARR figure), WheelsEye (2M trucks on platform; no funding figure on its site), Zhangmen Education (2021 revenue CNY 4.4bn but delisted, negative equity; OTC question), Superna, Liaison.
+no page (WATCH with nothing confirmed on a page of the company's own): Letta, WebEngage, Wigzo (own sites refused); Phoenix Technologies (phoenix.com is a domain-sale page); WeRize; Nippon Engineering Consultants (address did not resolve); Nexus Bank and Nippon Piston Ring (status after delisting not confirmed on a page; both probably absorbed into listed groups: J Trust, NPR-Riken); Love Home Swap; Whizzo.
+Left out, DUPS (20): already delivered or on master through the owner 4 (Supplying Demand = Liquid Death; LevelUp -> Grubhub; We Are Holidays -> Cox & Kings; PharmScript -> Optum); F1 partner's unit 1 (m3ter -> Salesforce); listed 1 (Zetrix AI, Bursa Malaysia); merged away 2 (Pharmaco Dynamics Research, Physicians Immediate Care); holding or single-project vehicles 2 (ZAIC-A, Zenium EM SPC); aliases 2 (LI Group Holdings x2 -> Liaison); appears closed 1 (Joust); could not be identified 7 (three Sunrun financing vehicles, Super REGO, Superjet, Superman, Johnson Radley).
+
+Points for the build / reviewer:
+- Leads read off investor site maps (Level Equity, Accel-KKR, Marlin, Highland Europe, Serent) are not on my held list; I researched them from the companies' own pages. Flagged in case site-map leads of these firms are to be held like the earlier ones.
+- Super73: its site lists an 'Oracle Red Bull Racing' collection; nature of the tie not confirmed (check before any approach).
+- Yoma Fleet: Myanmar only; compliance review needed. Zeravshan Gold: state-controlled, 1996 data only.
+- Fyndiq: a merger with listed CDON is not confirmed on a page read; Northzone still shows 'Active'.
+- Parent listings for World, Daido Steel, Elecom rest on check.py's LISTED? flag and the stock codes in the nihon-ma articles.
+- signals_checked is "yes" only for Leyden Labs; for the other MAIN/WATCH records no news page was read (one to two fetches per company were spent on identity and figures).

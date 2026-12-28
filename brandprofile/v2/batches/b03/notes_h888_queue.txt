@@ -1,0 +1,24 @@
+NOTES h888_queue (28 Dec 2026). Working notes; summary at the end.
+REFUSED HOSTS (in order; not requested again by any tool):
+1. macrofab.com (403)
+2. nexos.ai (403)
+(not refusals: ucscard.co.jp 503; nivaura.com 503; several 404 on guessed paths)
+3. valuedesign.jp (403)
+4. citybiz.co (403)
+(www.lecole.ai did not resolve: not requested again)
+
+SUMMARY (80 input names; every name has one line)
+MAIN 4: Tonal (input Tonal Systems; Route A, USD 615M total equity stated by Front Office Sports, Apr 2023), UUUM (Route A revenue JPY 27.6bn FY Sept 2024, from ja.wikipedia; unit of listed FreakOut Holdings), Welcia Holdings (Route A revenue JPY 1,285bn FY Feb 2025 via TipRanks summary of the results; delisted 27 Nov 2025 on integration with Tsuruha), REXT Holdings (input WonderCorporation; revenue JPY 61.2bn is FY March 2020, OLDER than three years, flagged, conf low; unit of RIZAP Group).
+WATCH 50 (no route shown). With some figure or indicator: Nomos (EUR 20M round), nexos.ai (about USD 38M, my sum of two rounds), Nory (USD 37M Series B), Magentic (USD 18M), ProShop (USD 32M), Nivaura (GBP 20.8M to 2022), L'école AI (USD 3M), Notonthehighstreet (revenue GBP 25.8M, loss-making), Renuity (input Titan Home Improvement; 40 states), Togetherwork, Titan Cloud Software, Hemby (1,000+ helpers), Helpling, Hello Again, Novata, Nodes & Links, Edda (input Kushim), Unipos, Vario Secure and the small start-ups.
+'no page' (WATCH with nothing read, lead unverified): Helical AI (redalpine page 404, site 503 x2), UCS Co. (site 503 x3), Valuedesign (site 403), Yamane Medical (address did not resolve). Thin (investor page only): MacroFab (site 403), L'Autre Ecole (site 503 x2), Novatiq (site returned no text), Heltia, Hero Journey Club, Hemispherian, HeroSupport, PropLogix, Propelus, ProShop.
+DUPS 26:
+ in master: Together Computer (= Together AI, read on together.ai terms page).
+ merged away / not operating: MachEye (site redirects to Verint), Projector PSA (BigTime, 2022), Prologic (exited to AppCard), NewVoiceMedia (Vonage), Progressive Finance (Aaron's, 2014), Prompt Associates (Concentra, 1997), TonenGeneral Sekiyu (ENEOS, 2017), Prommis Solutions (not confirmed operating).
+ not a separate prospect: Tosho Printing (now TOPPAN Colorer, same brand as listed TOPPAN Holdings), Yamae Hisano (core operating company of listed Yamae Group Holdings).
+ could not be identified (15): Progressive Solutions, Propelics, Progressive System Technologies, Proservvi Banco de Serviços, Madison Health, Mail ByPass, Magma, MAI, La Collection, Titan Investment, TL Alpine, TL Sapphire, TL Voltron, TLC, TMK Hawk.
+No lead came from a held source (none of the 80 sources is on the held list). jpx.co.jp and sec.gov lead pages were not requested.
+check.py: all 80 run with and without website and in short/English forms (scratch_h888/check1.txt). POSSIBLE answers read: Nomos is not Nomos Glashütte; Northern Bloc is not North; 'Wonder Corporation' matched 'Wonder' on the master by name only (a different company) - REXT Holdings checks NEW: the main session may want to confirm this one.
+WebSearch used: 6 of 6 (Welcia sales; Tonal funding; TMK Hawk; nexos.ai funding; Notonthehighstreet; Togetherwork). Figures seen only in search summaries were NOT counted (nexos.ai valuation about EUR 300M; NOTHS sales GBP 21M FY2025; Togetherwork HQ move and staff; Tonal PitchBook/CB Insights totals; Tsuruha consolidated sales).
+Many 503 answers came in bursts across unrelated sites (possibly the page reader itself); each such site was tried at most three times and never with another tool.
+My own judgement calls to review: (1) REXT Holdings in MAIN on a FY2020 figure; (2) Yamae Hisano and Tosho/TOPPAN Colorer left out as same-brand units of listed parents; (3) Titan Home Improvement recorded as Renuity on the strength of a redirect only; Kushim as Edda likewise; (4) Welcia's parent taken from the lead plus the integration notice on Welcia's site.
+Hosts that did not resolve (not asking for any setting change): www.lecole.ai, www.yamane-medical.co.jp.

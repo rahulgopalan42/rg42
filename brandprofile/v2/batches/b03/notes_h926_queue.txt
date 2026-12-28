@@ -1,0 +1,34 @@
+h926_queue NOTES (28 Dec 2026). INPUT in_h926.jsonl: 80 lines, all handled, one line per input name.
+MAIN 2 | WATCH 66 | DUPS 12. WebSearch used: 6 of 6. check.py run on every name, with website where the lead or a page gave one, without legal suffix and under trading / new names (Williams Lea, Q Bio, Foodberry, WikiFoods, Incredible Foods, Woods Equipment, WorkRamp, RunMyProcess, WinZip, Quell, Ikerian, RetinAI, RIZM Energy, RUBYnanomed ...). All 80 inputs were portfolio-list names with no figure. None of the leads rested on a held source.
+
+RESEARCHED - MAIN (2)
+- roadsurfer (Munich camper rental): Route A revenue EUR 138.9M FY2024 = USD 152.8M. WEAK POINT: read in the table of de.wikipedia, not in the accounts, and only just over the line at the fixed rate. The company's own release of 6 Nov 2024 gives a EUR 210M TARGET for 2025 (not counted), a fleet of about 7,800 (2024) and over 70 sites in 14 countries, so Route C holds as well. Equity found: only EUR 28.5M (Series B 2021); the rest is fleet debt.
+- Wistia (video marketing software): Route A on recurring revenue: CEO said revenue is "in the mid sixties" (USD M) in a Mixergy interview of 31 Jul 2023 (word used: revenue; subscription business; figure is over a year old). A Jan 2026 "well north of $60M ARR" was seen only in an aggregator's log (marked estimated). Founder-controlled, profitable since 2017 per the CEO. FOR THE MAIN SESSION: decide whether a spoken run-rate of 2023 is enough for Route A ARR.
+Neither was ever listed.
+
+RESEARCHED - WATCH (66). Worth a second look:
+- Williams Lea Tag Group = Williams Lea today (Tag sold to Dentsu 30 Jun 2023; Williams Lea bought by RRD from Advent, closed end Jan 2025). About 7,000 staff on two pages read; "clients in 20 countries" and no revenue seen on a page (the press release is on businesswire, a do-not-request host): ONE indicator, so WATCH. Parent RRD is ALREADY DELIVERED (b02).
+- Ruffino: EUR 105M turnover 2024 (WineNews, from the Corriere della Sera survey) = USD 115.5M, Route B band, but no supporting strength on a page and it sits inside Constellation Brands (listed, NYSE STZ; stake size not confirmed on a page: en.wikipedia records only 40% in 2004). WATCH.
+- Woof Gang Bakery & Grooming: 250+ stores (own page), 450+ open or in development in 36 states, Great Hill Partners growth investment June 2026 beside Garnett Station. One indicator (stores); no sales figure (average store sales of USD 740k seen in a sidebar: not multiplied).
+- Workflex (Amsterdam, 150 staff, Volvo / Mazda / Telenor as customers), Rizm (Mercedes-Benz, BMW as customers), QA Wolf, Quiq, Qstream: named enterprise customers but no financial figure.
+Funding found on a page, all far below thresholds: Rester Oy EUR 10.9M (two rounds added), Riff USD 16M Series A (Oct 2025), Robeauté USD 28M (Jan 2025), Whistic USD 35M Series B (2022; no total). RockFi: EUR 1bn advised (not AUM under management, below USD 5bn). Pvx Partners: USD 1bn+ is committed lending capital, not equity or revenue.
+Probably merged away but NOT stated on a page read, so kept on WATCH, not DUPS: riskmethods (site redirects to sphera.com), Workhound (redirects to workstep.com, then confirm.com).
+
+NO PAGE (WATCH with the lead only, unverified): Ribbon Biolabs (own site 503, trend.at list 404), Rom Boats, Sailside (Portugal Ventures leads: investor site on the do-not-request list; guessed addresses did not resolve), Wireless Wiz, WNP Communications (bare names on Advent's list), Quartermaster (not on First Round's page as read), Riva Money (503), Quentis Therapeutics (522), Quintessent Communications, RTS (Investindustrial profile 404), Rubber Conversion (page empty), Foodberry and Workoasis (domains offered for sale), Qenta (own site 503; one line on Tribe Capital's list).
+
+LEFT OUT - DUPS (12)
+listed: Roctool (Euronext Paris, read on live.euronext.com).
+merged away: Q1 Labs (IBM, 2011), Wilmar Industries (Interline Brands, then Home Depot Pro), Winshuttle (Precisely, 2021), Whitlock (merged with AVI-SPL, 2020), Quantum Effect Devices (PMC-Sierra, 2000), Wombat (Proofpoint, 2018), Workramp (now Confirm's Learn:Up).
+not a separate company: Winzip (Alludo / Corel), RSI Video Technologies (Honeywell), Runecast (Dynatrace product), Woods Equipment Company (brand of Oregon Tool).
+Each reason was read on the page named in the DUPS line.
+NEW LEADS seen on those pages (check.py NEW, not researched here, not input names): Oregon Tool (Platinum Equity, about 3,300 staff), AVI-SPL, Confirm (merger of WorkRamp, WorkStep, Confirm HR, Elucidat), Sphera.
+
+REFUSED HOSTS, in order (not requested again): 1. williamslea.com (403); 2. printweek.com (403).
+MY SLIP: after williamslea.com refused I requested rrd.com/about/williams-lea once (its parent's site); it answered 404 and nothing was read or used. No other address of that group was requested.
+Server errors, not retried: ribbonbiolabs.com 503, qenta.com 503, riva.money 503, channelbiz.co.uk 503, quentistx.com 522.
+Hosts that did not resolve (guessed addresses; nothing requested of the main session): www.videofied.com, www.sailside.pt, www.rombotas.com.
+Do-not-request list observed (businesswire, citybiz, portugalventures.pt and the others): none requested. No search engine page fetched. No crunchbase.com page fetched.
+One PDF (roadsurfer's own release) was stored by the fetch tool in its results folder and read there with pdftotext; nothing saved by me.
+Page content addressed to AI tools (puzzle.io front matter suggesting a search endpoint) was ignored.
+
+GAPS: news pages read for 2 MAIN and about 25 WATCH records (signals_checked yes); the rest have only an investor line. Investor list pages (Project A, General Catalyst, Partech, Marlin, Polaris, NEA, Point Nine) are too long for the reader or carry names only, so several investor links rest on the lead. Wikipedia answered normally today.

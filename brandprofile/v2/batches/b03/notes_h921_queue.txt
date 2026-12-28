@@ -1,0 +1,31 @@
+NOTES h921_queue (28 Dec 2026)
+Refused / failed hosts, in order:
+- lsvp.com/portfolio/ : 404 (not a refusal; page moved)
+- pexapark.com/about-us/ and purchasely.com/about : 404 (home pages read instead)
+- pupilmed.com : redirects to a domain-for-sale page (atom.com), not followed
+- pumpkin-app.co : HTTP 503
+- pesmel.com/company/ : 404
+- rocketsoftware.com : 403 (REFUSED; reached by redirect from uniface.com; not requested again)
+- sharesmagazine.co.uk : 403 (REFUSED)
+- uname-it.com : 403 (REFUSED; Main Capital's page used instead)
+- pingcom.net, qbitsoft.com : DNS did not resolve
+- pleasr.org : HTTP 502 twice
+- zurich.com 2018 release and lafrenchtech.gouv.fr programme page : returned empty text
+- 404s (not refusals): synconaltd.com portfolio page, ultimusfundsolutions.com/about and /news, qover.com/about, marlinequity.com/portfolio/uwfm, b2venture.vc/portfolio/picker
+Not requested at all (do-not-request list): stonepoint.com, finsmes.com, citybiz.co, globenewswire.com. crunchbase.com not fetched. tech.eu not fetched.
+
+WebSearch used: 6 of 6 (Purespring funding; Plex funding; Ultimus owners; Unanet owners; Qover funding; Universal Assistance owner). Figures seen only in search summaries were not counted (Qover total ~USD 70-72M; Syncona's GBP 55M commitment and 38.1% stake; Onex's 2022 investment in Unanet; PitchBook's 578 staff for Universal Assistance).
+
+RESEARCHED: 80 input names, each has one line.
+MAIN (7): Purespring Therapeutics (A, equity GBP 115M stated on Forbion's page); Pinwheel (B, USD 77M+ stated by the company; support weak, flagged); Plex (C: 25M+ users, 193 countries; primary equity only ~USD 65M because the 2021 round was USD 35M secondary); Ultimus Fund Solutions (C: 1,200+ staff, 450+ clients; AUA is not revenue); Unanet (C, thin: 375+ staff, 4,200 customers); Qover (C: 32 countries, 440+ partner brands; only the USD 30M Series C is page-stated); Universal Assistance (C: 17 countries, market position per a 2018 article; unit of Zurich's Cover-More, ownership read only on that 2018 article).
+WATCH (57): no route shown. Worth a second look: Placewise (two indicators but no scale figure), UCPM (USD 140M+ premium placed is not revenue), Pivot (USD 40M round), Photoneo (unit of listed Zebra Technologies since 2025), TurboTenant, United Allergy Services, Qapa (Adecco unit; Adecco owns F1 partner Akkodis).
+  no page (4): Pumpkin (site 503), QbitSoft (DNS), PleasrDAO (502), Pingcom (DNS; former investor's page only).
+  investor page only: Turner Brothers, UHB Software, UnameIT, PIQ, Plixi, Players' Lounge (plus own home page).
+LEFT OUT / DUPS (16):
+  not a separate company: PersistIQ (Wishpond), Ultimo Group (B2 Impact), Uniface (Rocket Software, IN MASTER), Qosmos (Enea), Underground Solutions (Azuria)
+  closed / merged away / written off: Tweeter Home Entertainment Group, Pixer Technology (Carl Zeiss SMT), United Dental Care (Protective Life), Qualiforce (Osiatis 2004), Quadro (P101 write-off)
+  same company as another input line: PyannoteAI (= Pyannote)
+  could not be identified: U Wfm, Picker, Playstream, Please, Unmas
+No lead in this file came from a held source.
+Points to check: the lead gives Pivot as Japan, but the Visionaries Club page describes a Paris procurement company (record follows the page); Pythagora's address now redirects to Pazi; Plan A's site links a Diginex press release (possible new owner, not stated); UltiSat may be a unit of Speedcast (IN MASTER), owner not stated; Ultra Pro: Marlin's 'Ultra Pro' (Commerce, CA, realised) is assumed to be ultrapro.com.
+hq_country left blank wherever no page stated it. No check.py F1 PARTNER, IN MASTER or ALREADY DELIVERED hit on any input name (POSSIBLE hits Pingo Doce, Plexus Worldwide, Plug and Play, Univers are different companies).

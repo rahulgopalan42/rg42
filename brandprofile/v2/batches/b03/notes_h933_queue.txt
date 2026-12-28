@@ -1,0 +1,38 @@
+NOTES h933_queue (28 Dec 2026). Input 80 names: MAIN 1, WATCH 60, DUPS 19. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (in order; not requested again by any tool): none. No site answered 403, 429, a bot check or a pay wall in this run.
+Not refusals but no content:
+- 404: lsvp.com/portfolio/, seel.com/about, synera.ai/company, apostra.com/about and apostra.com/news/... (the old Scope3 news pages), scratchpay.com/about, thomgroup.com/en/, pointnine.com/companies/superpopcorn.
+- empty page: tgisport.com.
+- host does not resolve (dead domains, not requested again): synfioo.com, supermood.com, sydelabs.ai, streamroot.io, supli.fr.
+- portfolio pages whose served text did not show the names asked for: Point Nine, Alven (list page; its per-company pages worked), NEA (list page; per-company pages worked), Credo Ventures, Partech, General Catalyst, Norwest (text cut before the S entries), b2venture.
+- redirects followed once: nvp.com to norwest.com, scope3.com to apostra.com, synera.io to synera.ai, btov.vc to b2venture.vc. Redirects not followed: storyo.com and seamlessreceipts.com (domain-sale pages), selectstar.com (to snowflake.com), swarm64.com (to servicenow.com), tanso.io (to tanso.de). sublime.xyz redirected to azerion.com, whose home page was read once.
+Never requested: the do-not-request list (portugalventures.pt for Storyo, Storytrail, Strayboots, Streambolico, SurfACT; businesswire.com and cfnews.net seen in search results), crunchbase.com, any search-engine page.
+No lead came only from a held source.
+
+MAIN (1)
+- Stroili Oro (Italy, jewellery chain): Route A on its own revenue, EUR 362.7M for the year to 30 Sep 2025 (EBITDA EUR 63.2M, net profit EUR 24.6M), read in Il Nord Est of 2 June 2026 (a press report of the accounts, page fully readable). check.py: NEW for Stroili / Stroili Oro, but the parent THOM Group answers ALREADY DELIVERED (as Histoire d'Or (THOM)): kept and marked as a subsidiary with its own brand; the user may treat it as a repeat. THOM's shareholders were not read on a page.
+
+WATCH (60): almost all seed and Series A start-ups from investor portfolio pages with no figure near a threshold. Worth a second look if a figure turns up:
+- Scratch Financial (Scratchpay): TechCrunch (20 Sep 2022) says "more than $108 million in financing" since 2016 without splitting equity from debt; only the USD 35M Series C is confirmed equity. Meets Route A if USD 100M+ of it is equity.
+- SuperAnnotate: USD 67.5M by adding the four rounds on its own About page (last June 2025): under the USD 75M floor of Route B.
+- Apostra (formerly Scope3): about USD 45M per search summaries only (own news pages now 404): marked estimated / unverified.
+- Synera: named car and aerospace customers (BMW, Hyundai, Airbus, NASA), no funding figure on a page.
+- Supponor: bought by TGI Sport (Bruin Capital, Quadrant) in 2024; the USD 108M in a search summary is a purchase price, not its size.
+- Seel: Clay bracket 25M-75M and search-summary funding only; Series B (May 2025) amount not found.
+- Seedcamp (a venture firm; no AUM on a page) and Seed Club (an investing community): AUM alone would not put them on MAIN.
+- Tamturbo Oyj: 'Oyj' is the public-company form; no listing found, not ruled out on a page.
+- Section: sectionai.com was read, but that it is General Catalyst's "Section" is not confirmed on a page.
+
+NO PAGE (written to WATCH with everything marked unverified): Streamroot, Synfioo (dead domains; investor pages did not show them).
+Thin records (investor's one-line entry only): Super.ai (HV Capital), Superb (Kinnevik), Scratch Music Group (NEA), Supra and Supli (Kima; supli.fr dead), Synteny, Sunacare, Tanso, Sweav, Tandem Therapeutics.
+
+DUPS (19)
+- merged away or closed: SurePath AI (F5, June 2026), Scale3 (product sunsetted Jan 2026), Scout RFP (Workday, an F1 partner), Select Star (domain redirects to Snowflake), Sublime (redirects to Azerion), Talentry (became CleverConnect), Swarm64 (redirects to ServiceNow), Sydelabs (Picus: Exit; domain dead). For Select Star, Sublime, Swarm64 and Sydelabs the deal itself was not read on a page: the redirect or exit tag is the evidence.
+- could not be identified: Storyo, Storytrail, Streambolico, SurfACT (Portugal Ventures leads; that page is on the do-not-request list), Scalus, Superpopcorn, SDX Holding Co (MIT Sandbox), Seamless Receipts, Superga Invest, Semantic, and "Securing applications in the cloud" (a description, not a company name).
+
+POINTS TO CHECK
+- Stroili Oro: decide whether a brand of an already delivered parent (THOM) stays.
+- check.py POSSIBLE answers were all other companies (Scala, SuperAI, Superb, Streambolico/Streamroot vs Stream, Scout, Sublime vs Sublime Security, Seel, Tana, Tano, Seismic Systems vs Seismic).
+- No sponsorship searches were run (allowance spent on figures). signals_checked is "yes" only where a news or press page was read (Stroili Oro, SuperAnnotate, Swarm Biotactics, Sumary, Synera, Tamturbo).
+- Scratch file: scratch_h933/write.py (builds the three output files), scratch_h933/log.txt.

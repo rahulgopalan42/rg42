@@ -1,0 +1,54 @@
+NOTES h875_queue (queue mode), written 28 Dec 2026. Input: 80 names (in_h875.jsonl). Every input name has one line (field input_name).
+WebSearch used: 6 of 6 (incident.io funding; ParetoHealth owners; FTGroup delisting; Soundwide / Native Instruments; Sparkstone Electrical Group; Essar Ports).
+
+RESEARCHED
+MAIN (6): Elematec (Route A revenue, JPY 208,996M FY3/2026, own profile page; sole shareholder named: Toyota Tsusho); Essar Ports (Route A EBITDA USD 175M,
+  executive's statement in an ET Infra interview reposted on essar.com, Jan 2026; parent Essar Group was delivered in batch 2: kept and marked);
+  United Solar (Oman polysilicon; Route A equity: Oman Investment Authority USD 260M + IFC USD 50M, company site; the 'USD 1.6bn raised' is not counted);
+  Indy (France; Route B equity EUR 86M = rounds listed on the Alven page, added by me); incident.io (Route B equity, 'over $96M in total', own blog);
+  ParetoHealth (Route C indicators: 2,200 employers / 400,000 covered employees, Warburg Pincus and Great Hill equal stakes; Inquirer page showed a
+  free-registration prompt, so its figures are marked estimated; conf low).
+  Route B support for Indy and incident.io is the customer base and subscription model only: no profitability or growth figure was read. Review before ranking.
+WATCH (57, of which 10 are 'no page', listed below). Likely to qualify once a figure is read on a page (worth a second look): Parmalat (Lactalis brand; own revenue not read), ESL Steel
+  (ex Electrosteel Steels; Vedanta unit, 1.5 Mt plant), Hangzhou United Rural Commercial Bank, Soleo Health, Partnerize (Accel-KKR; USD 50M round 2020,
+  USD 6bn partner sales is not revenue), Passport Health (300+ clinics; an 'Outlier business'), UnifyApps (USD 70M found, just under Route B),
+  Komprise (only the USD 37M round of Jan 2023 read), Sparkstone Electrical Group (Greenbriar), Sparus, UnitedLex (now 'a Repario Company'),
+  Better Being Co. (Solaray), Encho and FTGroup (owner not read).
+  The rest are seed or early-stage venture companies far below every route (Filed, Knox, Imandra, Kodem, Kodex, Koodos, Kopperfield, KODE Health, Parade,
+  Uniqode, Uniqus, Unito, Unravel Carbon, IndyKite, Indices, Imperagen, IMU Biosciences, FimmCyte, Filtrabit, Findable, Finesse, Inflowpay, finmid, Finst,
+  Finimize, Ingenix, Ingenix.ai, Infinite Orbits (EUR 52M raised), Immersive Gamebox, Parachute Health, Kojin) or small Japanese companies
+  (ELNA, Friendly, Fujitomi Securities).
+NO PAGE (WATCH with the lead's figure marked unverified; 10): Defactostandard (redirects to circluxe.jp, refused), Ineye Pharma (only source on the
+  do-not-request list), Universtar, Urumqi TianRong Micro Credit, UP Offshore (IFC pages returned 404; no site), United Dwelling (site 404, not on the
+  lead's page), Finiata (domain does not resolve), iNGage (PDF returned no text), Unocoin (site refused), FTGroup (site and JPX notice refused).
+
+LEFT OUT (DUPS, 17)
+ master / delivered (5): Solairus (= Solairus Aviation, b02), upGrad (b02), VATIA (b03), Space Exploration Technologies (= SpaceX, master),
+   Parfums de Marly - INITIO (master).
+ rights holder (1): South Florida Motorsports (Miami Grand Prix circuit marks).
+ closed / merged away (6): UT Bank (licence revoked 2017), Immedis (-> UKG One View), Parkhub (-> JustPark), Incopro (-> Corsearch),
+   Soundwide (Native Instruments insolvency 2026, bought by inMusic), Kosen Labs (domain for sale).
+ not a separate company (2): Paragon Vision Sciences (CooperVision / CooperCompanies), Utkarsh CoreInvest (holding vehicle of Utkarsh Small Finance Bank).
+ could not be identified (3): 'Unified infra for building autonomous companies' (a tagline, not a name), Infinit (not on the Alven page), Sparta UK.
+   Ingenix is in WATCH (portfolio listing only; may be Ingenix.ai).
+
+REFUSED HOSTS, in the order they refused (none requested again by any tool):
+ 1 partnerize.com (403)  2 dcm-hldgs.co.jp (403)  3 ftgroup.co.jp (403)  4 unocoin.com (403)  5 circluxe.jp (403; reached by redirect from
+ defactostandard.co.jp)  6 jpx.co.jp (403)  7 kodehealth.com (403).
+ Not requested at all (standing list): sec.gov (source of the nine lender-filing leads), portugalventures.pt (Ineye Pharma), mergr.com, businesswire.com.
+OTHER FAILURES (not refusals): disclosures.ifc.org project pages 404 (two tried, then left); essarports.com 503 twice; elna.co.jp outline page 500;
+ finiata.com DNS error twice; several guessed sub-pages 404 (elematec outline, komprise /company, passporthealthusa /about-us, unitedlex pages,
+ paretohealth /news and its 2023 press PDF, sparkstoneelectrical.com, uniteddwelling.com, incident.io guessed slugs).
+ Wikipedia answered for the one article requested (UT Bank).
+ACCESS NOTES: no curl, no search-engine pages, no data feeds. Redirects followed only to the address the server gave (friendly-co.com -> joyfull,
+ immedis.com -> ukg.com not followed, parkhub.com -> justpark.com not followed, incoproip.com -> corsearch.com not followed, pehub.com redirect not followed).
+ Figures seen only in search summaries were not used: incident.io USD 400M valuation (TechCrunch headline), Sparkstone's sellers and former name,
+ FTGroup share exchange with Hikari Tsushin (written as 'search summary only; requires verification'), Essar Ports Tuna Tekra award.
+
+CHECK.PY: run on all 80 names, with website where the input had one, and on short / English / trading names (ESL Steel, Hangzhou United Bank,
+ ParetoHealth, Better Being, Native Instruments, Kanokawa Seimen, Circluxe, Brandear, JustPark not run). POSSIBLE answers read as different companies:
+ Indy (Indykpol), Universtar (Univers), Immersive Gamebox (Immersive), Infinit (Infinity names). 'Essar' = ALREADY DELIVERED (Essar Group, the parent).
+
+NOT DONE / GAPS: no news page read for Indy and ParetoHealth (signals_checked no); company sites give almost no funding figures, so most venture leads
+ have no fin entry; owner not confirmed on a page for Encho (DCM), Friendly (Joyfull), ELNA (Taiyo Yuden), Parmalat (Lactalis shareholding),
+ FTGroup (Hikari Tsushin). United Solar: controlling shareholder and founders' origin not stated on its site: check before it is ranked.

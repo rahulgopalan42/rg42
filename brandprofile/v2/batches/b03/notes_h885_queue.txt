@@ -1,0 +1,52 @@
+NOTES h885_queue (queue mode, 28 Dec 2026). Input: 80 names. MAIN 5, WATCH 66, DUPS 9. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (5)
+- Sumitomo Riko (Japan): Route A, annual sales JPY 653.2bn and 25,978 employees from its own pages; history page says delisted in 2026 and fully owned by Sumitomo Electric Industries. News page read (Sumiflow brand launch, Mercedes-Benz and Maruti Suzuki supply wins, Dec and Aug 2026).
+- Arsocia Road (input: Sumiken Mitsui Road; Japan): Route A, net sales JPY 29,170M for the year to March 2026 from the company's own earnings report (PDF read with pdftotext from the copy the page reader saved; nothing kept in the batch folder). Parent Sumitomo Mitsui Construction (renamed Arsocia Construction 1 Oct 2026) per the company's name-change notice. It now carries the parent group's brand: caller to decide whether it is a separate prospect.
+- SYSKEN (Japan): Route A, revenue JPY 28.2bn (to March 2026) and 696 employees on its profile page; integrated with COMSYS Holdings in 2018.
+- Chartis (The Chartis Group, US): Route C on its own page: 1,450 professionals, 1,900 organisations served a year, Best in KLAS 2026. Owner and revenue not found.
+- Prezi (US / Hungary): Route C on 160M+ users in 195 countries (own page) and 300 employees in 2022 (Wikipedia). Funding added from rounds on Wikipedia is USD 71M (2011 and 2014), below every threshold. Low confidence: the caller may prefer the watch list.
+
+RESEARCHED - WATCH (66): mostly seed to Series A start-ups from investor portfolio pages with no qualifying figure; see the file.
+Worth a second look: Takeei (TRE Holdings unit; 1,592 employees on its page, revenue JPY 77.2bn seen only in a search summary of a filings-data site), Super Value (OIC Group / Lopia unit, 25 stores; full-year revenue not read), Tes (Onex; 13 million teachers, 117 countries from a lender's case study; revenue only a database figure in a search summary), Monument Bank (GBP 6bn deposits, 100,000 clients; equity raised not found), MOO (450 staff; revenue in UK accounts not read), LRN (owner and figures not found), Zenzap (USD 44M stated total), Lotus Health AI (USD 41M stated), Taiyo Koki (DMG Mori unit, JPY 9.4bn revenue: below the bands; parent is an F1 team partner), The Fertility Partners ("about $90 million in equity and debt", not split).
+Figures below thresholds recorded: Montonio EUR 18M, Kili Technology USD 30M+, Kheops EUR 12M, Morvus GBP 13.8M, Loops USD 3.2M, GreenWatt EUR 6M (2012), Gubbe EUR 4M.
+
+NO PAGE (WATCH line written with the lead marked unverified): Telesoft (telesoft.com 503), Kevin (Eurazeo list empty for the page reader; kevin.eu does not resolve), GreenBlender and grubel (Point Nine page showed only twelve companies), LootRush (site refused), Predictix (Marlin page cut off), Preferred Freezer Services (TA table only: status "Past"), Lottie (site refused), Zet and Zinc.money (Nexus page showed page 1 of 4 only), Presidio Reinsurance Group, Tabuchi Electric (site redirects in a loop), LotusFlare (empty page; GV lists the name only), Kither Biotech (empty page; CDP lists name and sector only), Zilo (Peak XV page cut off; empty site), Price Interactive (not on Summit's page), Pramata (site refused; Level Equity page read: "Exited").
+
+LEFT OUT - DUPS (9)
+- listed: Tempus AI (Nasdaq: TEM, Wikipedia read)
+- already delivered: The Edelman Financial Center (= Edelman Financial Engines, b01; the identity link rests on Wikipedia plus an S&P search summary, see the line)
+- merged away / not separate: Keyless (site redirects to Ping Identity, in master), Preparis (site redirects to Mitratech, delivered b03), Kiute (site redirects to Booksy, in master), Kiss Kiss Bank Bank (acquired by Ulule; footer Ulule SAS)
+- not an operating company: Zeropearl (a pre-seed investment fund per WestBridge's page)
+- same company as another input name: Lotus Health AI (recorded under Lotus AI)
+- could not be identified: Tennessee (truncated borrower name from a lender's filing)
+No lead in this file had a held source as its only source.
+
+REFUSED HOSTS, in order (not requested again, nor their group sites):
+1. tempus.com (429)
+2. pramata.com (403)
+3. lootrush.com (403)
+4. lottie.org (429)
+5. edelmanfinancialengines.com (403)
+6. supervalue.jp (403 on /ir/ after three ordinary pages had opened; nothing further requested)
+7. jpx.co.jp (403; two news pages were sent in one parallel call before the first answer was known; www2.jpx.co.jp not requested)
+8. spglobal.com (403)
+Server errors, not refusals (left alone afterwards): tes.com (503 three times, some minutes apart), thefertilitypartners.com (503 twice), fi.gubbe.com (503), telesoft.com (503).
+Empty pages: lotusflare.com (twice), kitherbiotech.com (twice), zilo.one.
+404s (guessed paths): powwr.com/about, zeni.ai/about, zenskar.com/about, greenely.com/about, monument.co/about-us, sumitomoriko.co.jp/english/company/outline.html, arsocia-road.co.jp/company/number, terrybear.com/pages/about-us, premiumservicebrands.com/about, kisskissbankbank.com/fr/pages/about, motherroot.com/pages/about, takeei.co.jp/company/outline.html, diaelec-hd.co.jp/company/group, ir-sunlife.com/stock and /ir/stock, greetz.nl/over-greetz, onelineage.com/about-us/our-history, en.wikipedia.org Moo_(company) and Preferred_Freezer_Services, infor.com/news/infor-to-acquire-predictix, ftvcapital.com/companies.
+Addresses that did not resolve (guessed domains, probably do not exist; no network setting was or should be changed for them): kevin.eu, itbook-hd.com, spancrete.jp, zestiot.io, presidiore.com, zinc.money.
+Wrong companies opened and not used: something.co.jp (an Osaka firm, not the ground-improvement company), monument.io (US self-storage software, not the UK bank).
+Do-not-request list respected: sec.gov (all y03 leads), businesswire.com, globenewswire.com, mergr.com and the rest were not opened. No crunchbase.com page fetched. No search-engine results page fetched. www.zbr.co.jp only redirected (http to https loop); not pursued.
+
+SEARCHES (6): Tes Global; Arsocia Road / Sumiken Mitsui Road; Super Value / OIC Group; The Edelman Financial Center; The Fertility Partners; Takeei revenue. Figures seen only in search summaries are marked kind "estimated", source "search snippet of <url>" (Takeei, Super Value, Tes).
+
+CHECKS
+check.py run on every name, on the name without legal suffix, with a website where one was known or found, and on trading, new or parent names (Arsocia Road, Something / SAAF Holdings, Monument Bank, POWWR, Lore Health, Mitratech, Booksy, Ping Identity, Ulule, OIC Group / Lopia, Edelman Financial Engines ...). Near matches decided: Zeni is not ZeniMax / Zenith / Zenity; Lore is not Lorenz Snacks; Zilo could not be tied to Zilor; Taiyo Koki is not Taiyo Holdings; Movable is not Movable Ink; "Tes" (delivered) is Top Esports, not Tes Global.
+
+OPEN POINTS
+- Sectors, subsectors, cities and countries marked "my reading" or "my guess" in a record's outstanding field are not confirmed on a page.
+- Listing of parents (Sumitomo Electric Industries, COMSYS Holdings, DMG Mori, TRE Holdings, Diamond Electric Holdings, SAAF Holdings) was not read on a ticker page; where "listed" is written it rests on check.py's listed match or on the subsidiary's or parent's own page.
+- Sun-Life: whether SUN-LIFE HOLDING's shares trade was not found; if they do, the WATCH line should come off as a listed group.
+- Greetz: owner after Photobox Group (2018) not read on a page.
+- Super Value: its parent's Lopia brand is on the master and its stores are being re-badged Lopia.
+- Sumitomo Riko news items of Dec 2026 are taken from its English home page; sponsorships were not searched (search allowance spent).

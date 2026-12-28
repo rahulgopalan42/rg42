@@ -1,0 +1,36 @@
+NOTES h867_queue (28 December 2026). 80 input names: MAIN 4, WATCH 53, DUPS 23. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (all Route C, indicators only; no revenue on a page for any of them):
+- Ob Hospitalist Group (company fact sheet Jul 2025-Jun 2026: 2,104+ clinical and 407+ support staff, 320+ hospital partners, 42 states; Kohlberg since 2021 per the seller's page). Strongest of the four.
+- Taskrabbit (IKEA subsidiary since 2017; eight countries, 200,000+ workers, per Wikipedia). Parent IKEA is IN MASTER: a subsidiary with its own brand, kept and marked.
+- Ocuco (350+ staff, 6,750 sites in 88 countries, EUR 60M from Accel-KKR; own About page).
+- Sara Lee Frozen Bakery (about 1,300 staff and two plants, but the figures are from 2018 trade press; weak, conf low).
+WATCH 53: mostly seed and Series A start-ups from investor portfolio pages with no qualifying figure. Closest to a route:
+Tanner Servicios Financieros (Chile; Grupo Massu about 82%, IFC capital increase 2024; accounts not read, and whether its shares trade was not confirmed on a page), Tazapay (USD 36M Series B read on a page), Salon Lofts (210+ stores, one indicator, 2022), Gen H, Wibit Sports.
+Signals page read: ixlayer, SalesRabbit, Tazapay, Jedify, Gen H, General Index. Not read for the four MAIN records (signals_checked no).
+
+NO PAGE (WATCH, lead unverified): Welltel (welltel.ie HTTP 503 twice), ecolytiq (domain did not resolve; not on b2venture's page), Jasper Health (HTTP 503 twice), Gemesys (not on the Amadeus page; guessed domain did not resolve), Wilcomatic (empty pages; .com parked).
+
+LEFT OUT (DUPS)
+- IN MASTER: Tecnoquimicas (as Tecnoquímicas).
+- listed: TBC Bank JSC (London), Hi-Media (now AdUX, Euronext Growth Paris).
+- not a separate company: Nuorder (Lightspeed), Garrison (Everfox), obi4wan (Spotler), Wickham Micro (Cormica), Tecnotree Convergence (unit of Nasdaq Helsinki-listed Tecnotree), Offers.com (Ziff Davis, Nasdaq), Tecon Salvador (a terminal of Wilson Sons, F1 PARTNER per check.py), TCW GEM II (a 1997 debt fund; TCW Group already delivered).
+- merged away: Taxi For Sure (Ola, 2015), Gatsby (Netlify, Feb 2023; Netlify IN MASTER).
+- same company as another input line: Jarvie (= Jarvie AI).
+- could not be identified: Saguaro, Sandlot Action Sports, Sapphire Software, SauceCo, SC Landco (borrower names from fund schedules on sec.gov, which was not requested; no country or website), Oculan (TA lists only the name, as a past holding), HeyCrowd, Hitch, Hivy (the links on Kima's page now lead to unrelated sites; apparently closed).
+No lead in this file had a held source as its only source in the sense of the launch note; the y05b leads (unquote.com), the y03 leads (sec.gov) and the Portugal Ventures lead were researched from other pages without requesting those sites.
+
+RENAMED / RE-IDENTIFIED: Wellit -> Kabal (redirect); Office Timeline -> Lucen Software (redirect); Westiform Germany -> Joseph Westiform (owner per its site is Joseph Group of Dubai, not Pentapart as in the lead); Obsidian = Obsidian Insurance Holdings (Genstar), not Obsidian Security (on the master); eightinks -> 8inks; Teller Finance -> Teller (teller.org).
+
+REFUSED HOSTS (not requested again, nor their sister domains): echandia.se (HTTP 429; echandia.com therefore not tried, Industrifonden's page used), tazapay.com (403), wilsonsons.com.br (403), offers.com (page reader refused), tatacapital.com (HTTP 406, treated as a refusal). Never requested, per the launch note: unquote.com, sec.gov, portugalventures.pt, mergr.com, businesswire.com.
+Server errors, not refusals (left after two tries): welltel.ie 503, jasperhealth.com 503, argos.wityu.fund 503, gatsby.com 503.
+Did not resolve in this session (reported, nothing to be changed): g2o.co, ecolytiq.com, gemesys.co, sandlotactionsports.com.
+Not followed: zoost.inc redirected to an unrelated restaurant address; wilcomatic.com to a domain seller.
+
+CAUTIONS
+- Figures seen only in search summaries were not used: Tanner 2025 profit and equity, Tazapay Series A (USD 16.9M), Gen H Series A, database revenue estimates for OBHG, a Built In staff number for Sara Lee.
+- Tanner carries two fin lines for the same IFC investment (the lead's USD 35M and the press figure in pesos, usd_m left null): do not add them.
+- Gen H press figures of USD 1.3bn and GBP 1bn are debt facilities.
+- GammaDelta Therapeutics may since have been bought by Takeda (not confirmed on a page read); Tata Cleantech Capital may have been merged into Tata Capital (already delivered).
+- Sector labels corrected from the lead where the page showed otherwise (for example Echandia, Kabal, Gardin, Westpack, Tecnofil).

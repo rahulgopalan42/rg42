@@ -1,0 +1,43 @@
+NOTES h877_queue (28 Dec 2026). Input 80 names: MAIN 5, WATCH 56, DUPS 19. Web searches used: 5 of 6.
+
+RESEARCHED - MAIN (5)
+Housecom (Route B: revenue JPY 14.59bn, profitable, 222 stores, 1,175 staff; Daito Trust subsidiary)
+Inageya (Route A: sales JPY 250.6bn, year to Mar 2024, the latest on its page; U.S.M.Holdings subsidiary)
+Iwatsu Electric (Route B: revenue JPY 17.9bn, year to Jun 2026; support is ownership by ai Holdings and 662 staff only: profitability not found - weakest of the five)
+Spotless Brands (Route C: 235+ car wash sites; USD 450M credit facility; Access Holdings)
+LanceDB (Route B: USD 30M Series A + USD 57.5M Series B = USD 87.5M, rounds added from its own site)
+
+RESEARCHED - WATCH (56): no route shown. Near misses to re-check: Vapi (USD 72M total stated May 2026, USD 3M short of the
+exceptional band); VIG USG (revenue EUR 68M = USD 74.8M); Isembard (USD 50M Series A, earlier rounds not found); Flexion
+(funding not on the pages opened); Paytronix (1,800 brands, 50,000 sites, no revenue; parent The Access Group already delivered);
+PCS Retirement (assets under administration only, and that from a search summary); Vasan Eye Care (ownership by ASG unclear,
+figures on its site conflict); Payliance (USD 92bn processed is volume, not revenue).
+
+NO PAGE (written to WATCH, lead marked unverified): Varada; Intea Holdings; Ishii Tool & Engineering; Japan Food & Liquor
+Alliance (probably the predecessor of listed JFLA Holdings: a likely duplicate, not confirmed); Vital Solutions Pte Ltd;
+Voxiva (IFC pages 404).
+
+LEFT OUT - DUPS (19)
+already delivered: Infinite Computer Solutions; Sport Maska (= CCM Hockey); Pcf Insurance (= Trucordia)
+listed: Vision Investments (SPX); Inventiva (Euronext Paris, Nasdaq); Invibes (Euronext)
+merged away: Invenias (Bullhorn 2018); Lancope (Cisco 2015)
+could not be identified: SPF, Spitfire, SRP, SSRG, SSCP Pegasus, SSCP Spring, Spring Finco BV (borrower short names from
+lenders' filings on sec.gov, which is not requested); PCs Compleat; L1 AgroSciences; L2; Ipremom
+No lead came only from a held source.
+
+REFUSED HOSTS (in order; not requested again): asgeyehospital.com (403); verticalscope.com (page reader unable to fetch);
+gartner.com (403); jpx.co.jp (403).
+Not refusals: ccmhockey.com (HTTP 500 once, not retried); spotlessbrands.com (two empty pages); 404s on guessed addresses.
+Hosts that did not resolve in this session (reported only; nothing to change): hikari-tsushin.co.jp, jfla.co.jp,
+premium-water-hd.co.jp, kufu.co.jp.
+Never requested: sec.gov and the other hosts on the do-not-request list, crunchbase.com.
+
+CAVEATS
+- Several WATCH records carry a 'believed acquired' remark in `outstanding` (Varada, Paymetric, Labrys, Vedix/IncNut, Virgin
+  Mobile CEE, Voxiva): those are my recollection, marked as not confirmed, and used for nothing.
+- Listing of parents (Daito Trust, U.S.M.H, ai Holdings, VIG, Sumitomo Forestry) rests on check.py's LISTED? answer and, for
+  U.S.M.H, the stock code on its site; Affle, Vakrangee, Triller Group and Kufu are 'requires verification'.
+- Delisting dates of the Japanese companies rest on the lead (JPX page refused), except Housecom (its own news page).
+- signals_checked is 'yes' only where a news page or dated items were read.
+- Lead sector corrections: Jellagen (biotech, not banking), Invizius (medical device), Vina Eco Board (building products),
+  Sport Maska (sporting goods).

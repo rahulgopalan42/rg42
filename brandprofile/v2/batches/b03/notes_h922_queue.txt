@@ -1,0 +1,31 @@
+NOTES h922_queue (28 Dec 2026)
+80 input names, one line each: MAIN 8 / WATCH 59 / DUPS 13. All leads came from investor portfolio pages (v01, v02, v06, v07 sweeps); none carried a figure. No lead rested on a held source (the Vista lead is the companies page, not the quarantined site map; the six v02 site maps are the kept ones).
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. tylertech.com (HTTP 403; reached through the 301 from usedirect.com)
+2. popmenu.com (get.popmenu.com, HTTP 403)
+3. grupoproeduca.com (HTTP 403)
+4. navisite.com (HTTP 403)
+5. therobotreport.com (HTTP 403)
+6. progressivegrocer.com (HTTP 403)
+Do-not-request sites that turned up in search results and were left alone: finsmes.com, businesswire.com, mergr.com. crunchbase.com, pitchbook.com, cbinsights.com, zoominfo.com not opened.
+NOT REFUSALS, NO PAGE: 503 from qubit-pharmaceuticals.com (twice) and raidium.fr (twice); 404 on guessed pages (uptickhq.com/about, urgentiq.com/about, polaranalytics.com/about, qunomedical.com/en/about, vantor.com/about, vald.com/about, vald.com/news, r2p.com/news, upshop.com/news, plusonerobotics.com/news, varicent.com/newsroom, userlane.com/news, poolwerx.com.au/news, levelequity.com/portfolio, frazierhealthcare.com/portfolio/vatica-health, project-a.vc/companies/primutec, en.wikipedia Quince_Therapeutics); empty text from klarna.com press page, the French Tech 2030 PDF and projecteurope.co (title only); primutec.com and portraitanalytics.com are domain-for-sale pages.
+Proeduca documents: the public bolsasymercados.es document address answers 301 to apiweb.bolsasymercados.es/Market/MTFDocuments/... (the exchange's own file host for the same PDF, followed as an ordinary redirect; nothing refused). The page reader could not decode the PDFs, so the copies it saved in the session's tool-results folder were read with the Read tool (three notices and the FY2023/24 results presentation). If the caller treats that host as a data address, Proeduca's figures need another source.
+
+WebSearch used: 6 of 6 (Proeduca listing and results; Plus One Robotics funding; Varicent ARR/valuation; Upshop; Radiance Energy / Eurazeo; Proeduca delisting date). Figures seen only in a search summary were not used as figures: Upshop '240 employees', Radiance 'up to EUR 45M' commitment, Plus One 'nearly USD 100 million' (the TechCrunch page read gives USD 94M), Proeduca market data on aggregators.
+
+MAIN (8)
+- Proeduca Altus (A revenue EUR 347.8M and EBITDA EUR 64.4M, year to 31 Aug 2024, company results presentation). ONCE LISTED: delisting read on the BME Growth notice of 22 Jul 2025 (all 45,178,967 shares excluded with effect from 24 Jul 2025; .../Avisos/2025/07/05400_Aviso_20250722.pdf). check.py still says LISTED? for the name.
+- Vena Solutions (A ARR: 'Centaur status ($100M ARR) in 2024', own newsroom, release of 19 Nov 2025; 2,000+ customers; two acquisitions in 2026).
+- Polychain Capital (A AUM USD 5bn, 2024, en.wikipedia citing Form ADV: exactly at the threshold, low confidence).
+- Varicent (C: 700+ staff, offices in 4 countries, Gartner MQ Leader 2026; Warburg Pincus-led investment July 2024, amount undisclosed).
+- Poolwerx (C: 160-180 stores, 600+ vans, 3 countries, Brisbane Heat sponsorship; Norwest-backed).
+- VALD (C: 200+ staff in 30 countries, offices in 5 countries, 8,000 clients in 130+ countries; FTV Capital 2024). Thin: 200 staff.
+- r2p (C: 10 offices in 9 countries; named transit contracts). Thin, low fit; owner not on a page.
+- Plus One Robotics (B: USD 94M cumulative equity as stated by TechCrunch 7 Mar 2023; support is operational only: FedEx/DHL, 1bn picks). The caller may prefer WATCH: no revenue, growth or profit evidence.
+WATCH (59): see file. Nearest to a route: Upshop (one indicator: 450+ retailers / 50,000+ stores; Level Equity-owned; no staff or revenue on a page), Vatica Health (13,000 providers; Frazier), Userlane, Uptick, PriceRunner (Klarna unit; price not on a page), Upserve (sold to Skyview Equity April 2026; only figure is the 2020 price of USD 430M), Podimetrics (no funding figure on its pages), Radical Storage.
+NO PAGE (WATCH, lead unverified): Raidium.
+Thin WATCH lines resting on an investor's one-line entry only: QuantaComputing, Quantia, Quantum Boost, Quesma, Podqi, Ponto, Poetic, Podz, Popcorn, Portals, RainPath, Radish, Pointee, Porters, Primex, Playvation, Polimorphic; Project Europe (page title only); Portrait Analytics (domain for sale); PlusDental (site shows 'Sunshine Smile Administration').
+DUPS (13): Vantor (formerly Maxar Technologies, IN MASTER; Advent page); Qualtera (acquired by Synopsys, F1 partner); Polar Signals (joining Dash0, IN MASTER); Vanilla Forums (Higher Logic, 2021); Velocity Technology Solutions (NaviSite); Vatterott (closed 2018); Quince Therapeutics (listed: successor site has stock information and SEC filings; exchange not read; rename inferred from the redirect); US eDirect (redirect to Tyler Technologies only, no page text); Polaris Growth Funds and Polaris Innovation Funds (fund headings, not companies); could not be identified: Vantagepoint, Primutec, Project Q.
+check.py: every input name run with and without website, plus English / suffix-free forms and parents. POSSIBLE answers looked at: Porters vs Porter (different), Vald vs Val de Gascogne (different), Poly vs PolyAI/Polygon/Polymarket (different), Vena vs Vena Energy/Venafi (different), Vantagepoint vs Vantage (unidentified).
+Not done: sponsorship searches (search allowance spent on figures); news pages for VALD, r2p and Polychain (404 or none); owners of r2p, Vena and VBA not confirmed on a page; Quelle Energie and Quitoque parents (Effy, Carrefour) not confirmed as current owners.

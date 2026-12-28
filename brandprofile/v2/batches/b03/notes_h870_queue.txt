@@ -1,0 +1,38 @@
+NOTES h870_queue (28 Dec 2026). Input 80 names: MAIN 3, WATCH 58, DUPS 19. WebSearch used: 6 of 6. check.py run on every name (and on new names, parents and websites found).
+
+RESEARCHED - MAIN (3):
+ HTGROUP / Health Transportation Group (input "HTG"; Route C: largest ambulance operator in Spain, second in Europe, 50+ concessions, Spain + UK; owner since
+  Investindustrial's May 2021 exit not found; fit is low: a public-concession business).
+ Ylda Group = Sebach / Armal (Route A: EBITDA over EUR 30M in 2022 per Private Equity Wire, i.e. a press report of the seller's statement, four years old).
+  NOTE: bought by Toi Toi & Dixi in Nov 2022, and check.py says Toi Toi & Dixi is ALREADY DELIVERED (b03): kept and marked as a subsidiary, as the open
+  subsidiaries question says; the reviewer may prefer to drop it as the same prospect.
+ Serena Hotels (input "Tourism Promotion Services (Pakistan)"; Route C: 33 hotels, eight countries; AKFED-owned). NOTE: indicators are the whole brand's, the
+  input is the Pakistan company; TPS Eastern Africa (the East African arm) is called a listed company on an IFC page. Low confidence, weak F1 geography.
+RESEARCHED - WATCH (58). Close calls for the reviewer: Optimal Blue (Constellation Software unit; 40% of US mortgage locks and 64% of top 500 lenders = one fact);
+ Xtium (optanix.com redirects there; 1,600+ customers + Gartner ranking; identity rests on the redirect); Greenpark / Green Park Content (250 staff, eight hubs);
+ enspired (4.3 GWh, 13 markets, about EUR 25m Series B); Griffin (GBP 12.1bn payments processed, not revenue); YellowFox (125,000 units, 6,000 customers);
+ XD Connects = Xindao (5,000 distributors; Platinum Equity deal Sept 2025); YMAG (unit of Septeo, which is ALREADY DELIVERED b01: kept and marked).
+NO PAGE (WATCH with the lead only, unverified): Threadsol, X-akseli, JumpCam, Operadora Comercial Aeroportuaria, Hull, TOPIC SA, SES Foam, K12 Crypto, Hydraink;
+ thin pages only: Tijoree and Entyre (site title only), Tojiksodirotbank (IFC record of 2000-02 only), Toppr and Greg and Jumpcut (investor page only),
+ Xpress Biologics and Hotiday (investor page only), H4 (2021 article only; domain gone).
+LEFT OUT (DUPS 19):
+ master: Service Master = ServiceMaster Brands (check.py POSSIBLE, master 'Capacity To Confirm'; identity is my reading of the name, the lender filing was not opened).
+ listed: Senseonics (Nasdaq: SENS); Tonbo (taken to be Tonbo Imaging India, listed NSE/BSE 23 Oct 2026: identity is my reading, Peak XV page did not show the name).
+ not separate / merged away / closing: Openwave Mobility (Enea, 2018), Openwave Systems Messaging Products Business (Synchronoss, 2016), EnjoyHQ (UserTesting product),
+  Optimere (CivicPlus, 2022), EqualityCheck (Visma), Yanzi Networks (Nordomatic; products ended 31 Dec 2025), Enway (domain redirects to Bucher Municipal),
+  Titan Cement Cyprus (holding vehicle of listed Titan Cement), TPS Rwanda (same brand as Serena Hotels, written once).
+ not a commercial prospect / vehicle: Tonescu Finance (NPL vehicle), Titulizadora Peruana (securitisation vehicle), TOO Mittal Steel SME Resource (supplier-finance project company).
+ could not be identified (4): SEP Eiger, Serrano, SG Global, SGM (borrower names from lender filings on sec.gov, which is not to be requested).
+ held source: none in this input (the Senderra RX site mentions the Inc. 5000 list; the list was not read or used).
+
+REFUSED HOSTS (not requested again, no other tool used): jumpcut.com (HTTP 429), greg.app (403).
+503 from WebFetch twice, then left (not read by any other tool): threadsol.com, hotiday.it, x-akseli.fi, xindao.com, xpress-biologics.com, sesfoam.com, toppr.com;
+ once: hydraink.com.
+Hosts that did not resolve (reported, nothing changed): openwavemobility.com, hull.io, hfour.com, equalitycheck.it, yldagroup.com.
+404: k12crypto.com, the IFC page for TOPIC SA (twice), enea.com/about-enea, eperi.com/en/company, opiniion.com/about, finance.yahoo.com item on Optimal Blue.
+Never requested (standing list): unquote.com and sec.gov leads were researched from other pages only.
+Figures seen only in search summaries and NOT counted: Xindao revenue estimate (about USD 56M, a database) and 93 FTE (register-data site); Optimal Blue purchase
+ price about USD 700M; Enea's USD 90M price for Openwave Mobility is from Wikipedia (read) and is a purchase price, used only as the reason for DUPS.
+Countries left blank where no page stated them (Greenpixie, JustiFi, Opiniion, SES Foam, Greenpark, Entyre, JuliaHub, Toast Studios, Opus1).
+NEWS PAGE READ for MAIN: HTGROUP (home news, undated titles), Sebach (dated 2026 items); Serena's news page showed no items.
+NOT DONE: sponsorship searches (no searches left); owner of HTGROUP, ServicePower, Xtium; Tonbo and Service Master identities should be checked before use.

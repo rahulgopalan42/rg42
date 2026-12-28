@@ -1,5 +1,20 @@
 # Continuation checkpoint: non-public prospecting
 
+## STATE AT 28 Dec 2026 07:14 UTC: RESEARCH STOPPED ON THE WEEKLY LIMIT (newest; read this first)
+
+At about 07:12 every running researcher failed with "You've hit your Fable limit · resets Jan 4, 2027, 4am (UTC)", three hours
+after the 04:15 start (longer than the 80-minute runs of 14 and 21 Dec). Finished in this run and logged by hand: h733, h736 to
+h937, h948. h938, h939 and h943 wrote a line for all 80 names but no final report: count them as finished, read their notes at
+build. Cut off: h942 (29 of 80 lines), h944 (4 of 80) and h940, h941, h945, h946, h947, h949-h953 (none): these twelve keys are at
+the head of batches/b03/pending.txt, then h954-h960. The register's tier 0 and tier 1 leads are USED UP (qh.py 946 --tier1 wrote
+only 167 names): h949-h950 are the 96 likelier tier 2 names, h951-h960 the first 800 of 1,777 at likelihood 0 (no figure, no
+source; about 70 of them Crunchbase revenue-search rows, mostly units); the rest: tools/qh.py 961 N --all (qh.py gained --all and
+--min-like at 07:04). Check-in trig_01P2vyggaYyrnzKW5m944xTa at 4 Jan 2027 04:15 UTC (the 07:26 one was deleted). The commit of
+everything since the 06:16 push (35f3ccd3) was refused by the auto-mode check at every attempt since: the logs, flags and research
+files of h865 onward exist only on this disk until a push is allowed. nx.sh and the autosave loop stay unused (both commit). Still
+no build or send until the user answers carry-over and venv; asked again this morning: MasOrange (batch 2) is now Orange Espana,
+wholly owned by Orange: remove it? Mercuryo added to hold_extra.txt (owner and origin unknown).
+
 ## STATE AT 28 Dec 2026 04:20 UTC: RESEARCH RESUMED AFTER THE WEEKLY RESET (newest; read this first)
 
 The 28 Dec check-in fired at 04:15; no message from the user since 8 Dec, so research resumed as planned. h733 had all 80 names
@@ -10,8 +25,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (06:13): h865, h867-h880.
-Pending: h881-h900; next qh.py number 901. Finished and logged by 06:13: h793-h864, h866. Pushed 05:55 (80520f41). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running: none (stopped 07:12, see the 07:14 state above).
+Pending: h940-h942, h944-h947, h949-h960 (cut-off keys first); next qh.py number 961 (tier 0 and 1 used up; h949-h950 the likelier tier 2 names; h951-h960 the first 800 of 1,777 at likelihood 0; the rest: qh.py 961 N --all). Finished and logged by 07:13: h793-h937, h948 (h938, h939, h943 have all lines but no report). Pushed 06:16 (35f3ccd3). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -311,7 +326,52 @@ Hyperfine and WARP Solution (listed?), h857. Vignal Lighting and Red River Techn
 lines for one company), h860. American Beacon Partners (AUM only: nothing), Coin and Careismatic (restructuring, 2024
 bankruptcy), h862. Nintex (2020 figure), Victoria Plum and YuaBread (DUPS on thin evidence), h864. SEA-invest (WATCH; strong lead, site 503: second look), Numotion (sale to Hanger
 open), h866. Vertbaudet (FY2020), NMI (MAIN in h829 and h863: merge), Vice Golf, SUNRATE, Winback, Rialto
-(WATCH, figure hunt), h863.
+(WATCH, figure hunt), h863. Zonin (undated), Haudecoeur (pro forma press figure only), Sundaram Home Finance (WATCH;
+same-brand unit of listed Sundaram Finance: out), h865. Taskrabbit (IKEA unit, IKEA on the master: marked), Sara Lee Frozen Bakery (2018), Tanner
+(listed?), h867. Simplicity (AUM only: nothing), Outside Television (= Outside Inc.: rename; route on a 2021 round),
+h872. Screenvision Media (weak C), Thai Credit Bank (listed?), h868. Wren Sterling (assets under advice: nothing), Tigar M.H. (= Tigar Tyres, Michelin unit with its own
+brand? identity to check), h869. Ylda Group / Sebach (parent Toi Toi & Dixi delivered: marked), Tonbo and Service Master (DUPS
+identities to check), h870. Kala Pharmaceuticals and Transjamaican Highway (WATCH; listed?), h871. Hinokiya Group (WATCH, needs a current figure), h876 (ACCESS: two citybiz.co pages in one
+parallel call, both refused, nothing read). Elematec (listed?), Essar Ports (executive's statement; Essar Group delivered), United Solar
+Oman (owner not stated), Indy and incident.io (thin B), h875. Daido Kogyo, Cemedine, Coco's Japan (encyclopaedia figures; listing and owners to check),
+Igenomix (purchase price only: nothing), Snagajob (round type unstated), Ujjivan (DUPS on a snippet), h874. Arcland Service and Ashimori Industry (listing and owner to check), Arrk (thin C), UBS
+Securities (DUPS; stake not read), h873. Kobelco Eco-Solutions (KOBELCO brand of listed Kobe Steel: out if wholly owned), LAC (listed?),
+Maeda Road (WATCH; aggregator figure), h879. Inageya, Japan Radio (listed?), Iwatsu Electric (thin B), JFLA (WATCH; listed?), h877.
+Langdock (one own-page figure), WayCool (distress), h878 (ACCESS: a Resona group bank's site after resona-gr.co.jp
+refused; 403, nothing read). Jellysmack (A on an unconfirmed 2021 valuation), h880. Phocas Software and Wildcraft (low C), h881. ZZ2 (one unattributed 2019 line: fact check), Marshall Aerospace (WATCH; master's Marshall
+Group?), Systems Planning and Swoop (identities assumed), h882. The Octave Music Group (TouchTunes; DUPS only because check.py matched 'Octave Group' as a
+Racing Bulls partner, not confirmed: decide), Mather Group (AUM: nothing), HappyCo (thin C), h886. Colony Hardware (=
+'Tailwind Colony'? bought by White Cap, delivered: likely a duplicate), Pressance (Open House unit, own brand), Lob
+(thin B), h883. Long Lake (owns F1 partner Amex GBT? decide), OWL Services (identity read from 'TCFIII Owl'),
+Shinsung Tongsang (listed?), LogMeIn (DUPS as GoTo Group), h884. Alps Logistics, Aoki Super, Ajis, Alleanza, HOLY (listing and owners to check), AOI TYO /
+KANAMEL (FY2020 figure), labelium = Cosmo5 and Trinity Air = Trinity Consultants (identities read), h889. Nippon Road, Tohto Suisan, Tohoku Steel (listed?), Minato Bank (Resona unit, own
+brand), Tokyo Individualized (Benesse on the master), Hiroshima Bank and Iyo Bank (DUPS on the same-brand rule; 100%
+not read), h887. C.I. Takiron (delisted?), Chuo Kagaku (WATCH; delisting not read), Matrimony.com (listed?), h891. Welcia Holdings (TipRanks figure: nothing; Tsuruha unit?), UUUM (listed?), REXT
+(FY2020 figure), h888. Benefit One (purchase price only: nothing, to WATCH), APLUS (figure from a recruiting profile:
+decide), Aoki Asunaro (listed?), h890. Sumitomo Riko and SYSKEN (listed?), Arsocia Road (parent's brand: same-brand?), Prezi (low C),
+h885 (ACCESS: two jpx.co.jp pages in one call, both refused). Reapit, Inriver, Recurly, VB Spine, myneva (low C), h894. Interhyp (ING unit, own brand; gross income), Veregy (owner?), h895. CRE, Inc. (parent backing and a half-year figure only: nothing), Daibiru, Cybernet
+(listed?), ANS Group (= 'UKFast Leaders'; low), h892. Daybright (merge h891 and h893), Daiken (ITOCHU unit, own brand),
+nine thin C, h893. Vortex (owner not named), Retail Merchant Services (WATCH; Teya unit?), h896. ID&E, Iwasaki Electric, JALUX (FY2021), Japan Digital Laboratory (FY2016: too old)
+(encyclopaedia figures; listing and owners to check), Riverbed (weak C), h898. Waverly Advisors (AUM: nothing), QuantuMDx (Beauhurst total: nothing), IJTT (Student Formula
+Japan sponsor), I-PEX, IMAGICA, I-NET, I-O DATA (delisting on an encyclopaedia only), h897. YipitData (an 'up to' round with an unstated secondary part), Kawakin and SB-Kawasumi (old
+figures), Kenedix and Kirindo (owners?), h900. Reward Gateway (co-branded with listed owner Edenred: same-brand?), RxBenefits (2021
+valuation), Japan Systems and JASTEC (listed?), h899. Net One Systems (SCSK unit, absorbed 1 Apr 2027: likely out), Nihon Housing (owner?), h904. Mimasu, Naigai Trans Line, Nakano Refrigerators (snippet revenue: snip.py), Nakayo
+(encyclopaedia figure), h903. Savista (lead was a namesake: check), Zoro (Grainger unit, own brand), Zeus (weak C), h901.
+Maruwn and Meldia DC (encyclopaedia only), Laifen (press figures), h902. NTT Urban Development and Obayashi Road (parent's name: same-brand?), Odelic (undated figure),
+N-Field (delisting from one article), h905. Samty (13-month figure), lead Chillblast Group (Tactus successor), h907. Tenma, Teraoka, Tecnos Japan (listed?), h911. Mercuryo (owner and origin unknown: HELD in hold_extra), Specialist Risk Group (merge with
+h781), h909. Supermetrics (undated ARR), Pocket Card and Neopharmed (old figures), Paltek, PC Depot (listed?), h906. SEMLINKS, Sumitomo Precision, Tatsuta (parents?), h910. Docomo SMTB Net Bank (Docomo brand:
+likely out), Soltis (AUM: nothing), TGG (Beauhurst: nothing), and on a DELIVERED row: MasOrange (batch 2) is now 100%
+Orange as Orange Espana (same-brand: tell the user), h908. Toyo Kohan, Trancom, U-Shin, Uehara SEI Shoji, SOYOKAZE (encyclopaedia only, three old
+figures), Swiftpage (= delivered Act!?), h913. Tonami, Torii, Tokyo Dome (old figure), TOTOKU (encyclopaedia only; owners?), h912. Viol (EBITDA inferred from operating profit: nothing), USEN and Utoc (old encyclopaedia
+figures), h914. Tidal Financial Group (AUM only: nothing, to WATCH), Polynt record in scratch_h918 (2025
+turnover for the delivered Polynt row?), h918. tastytrade (purchase price only: nothing; IG unit), Permasteelisa and TaxSlayer (encyclopaedia
+only), Cordica (owner?), h916. TCP Paranagua (China Merchants Port unit), Pager Health (low C), h917. Pecan AI (USD 101M summed, 2022), h919. Motherson Yutaka Giken and Motherson Yachiyo
+(Motherson name: JV or wholly owned?), GPO / Paredes (undated estimate), h915. Physna and PicnicHealth (old funding totals), h920. Rabot Energy (period not stated), Red Points (equity and debt not split), h924. Pinwheel (weak B), Unanet (thin C), Universal Assistance (Zurich unit? 2018 article), h921. Polychain (AUM only: nothing, to WATCH), Plus One Robotics (weak B), Proeduca Altus
+(figures in BME PDFs on apiweb.bolsasymercados.es via the public notice link: page or feed? decide), h922. Vinnolit (2022 figure: too old; Westlake unit), Vexcel (group figures; CoStar deal
+pending), Premise (equity and debt not split), h923. Welltec (USD 431.4M only in a search summary: verify on a page), h925. Rectify (2021 round), h928. roadsurfer (encyclopaedia only), Wistia (spoken approximate revenue: decide); ACCESS: one
+request to the owner's site rrd.com after williamslea.com refused (404, nothing read), h926. Seven Senders (2021 figure: too old, likely WATCH), lead UnaBiz (Sigfox's owner), h929. Stroili Oro (parent THOM delivered: unit kept and marked, user's call), h933. Sandbox VR and Savage X Fenty (old press totals), Savioke (link from memory), h932. Roofstock (2022 valuation only: likely WATCH), h931. Rightway (secondary not split), Riverbed (weak C; merge with h898), h930. thermondo (loss-making), SigFig (2018 article), Flow Engineering (input 'The Engineering
+Company': same company?), Theodo and Terideal (owners?), h935. SentiLink (valuation from a secondary sale: decide), ShoeDazzle (owner?), h934. trendtours (owner?), Trustteam (merger figure an estimate), h936. Soda Health (exactly USD 100M, one trade article: fact check), SOASTA / Transparent /
+Sora Id (DUPS on redirects only), h937.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

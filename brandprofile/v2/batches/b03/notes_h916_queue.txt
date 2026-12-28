@@ -1,0 +1,34 @@
+NOTES h916_queue (28 Dec 2026)
+
+REFUSED HOSTS (in order; not requested again by any tool):
+1. intellect.com (HTTP 403; zaptic.com redirects there)
+2. taxdome.com (HTTP 403)
+3. taxslayer.com (HTTP 403)
+4. permasteelisagroup.com (HTTP 403)
+Do-not-request sites named in leads or search results and left alone: portugalventures.pt, businesswire.com, citybiz.co, crunchbase.com.
+NOT A REFUSAL BUT NO PAGE: www.pharmacontact.it and www.nortech.ai (did not resolve in this session; reported only, nothing changed or re-requested), perfumeholding.com (503),
+trend.at ranking address (404), investindustrial.com portfolio address (404), lsvp.com/portfolio/ (404), levelequity.com/portfolio (404), highlandeurope.com/portfolio (404),
+harness.io/products/overops (404), guessed project-a.vc, eurazeo.com and adventinternational.com company addresses (404 or no content), tapclicks.com/about and zeronetworks.com/about (404).
+Redirects seen and NOT followed to a refused host: zaptic.com -> intellect.com. Redirects seen, target not opened: pepfeed.com -> brandbucket.com (domain marketplace), overops.com -> harness.io product page.
+
+WebSearch used: 6 of 6 (Zero Networks funding; TaxDome funding; Tekmetric; Team Technologies / Cordica Medical; Perfume Holding; Owl Labs funding).
+Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>", and carry no route: Perfume Holding (EUR 90M revenue, 2014), Owl Labs (USD 47M total funding, 2022), Tekmetric (USD 100M ARR on an aggregator).
+
+check.py: run on every input name, and again on every researched name with its website and under its corrected name. Zopa Bank = ALREADY DELIVERED (as Zopa).
+POSSIBLE answers that are different companies: Zenithon/Zenith, Pelican Trading/Pelican Products, Nomadesk/Nomad, Phononic Vibes/Phononic, North Propulsion/North, Perfume Holding/The Perfume Shop, Pickup/Pickup Coffee, Page/Pågen, Overture/Overture Promotions.
+
+RESEARCHED: MAIN 6 / WATCH 61 / DUPS 13 (80 input names, one line each).
+MAIN:
+- Zero Networks: A funding, 'more than USD 100 million' total stated on its own blog with the USD 55M Series C (June 2025). HQ not on the pages read.
+- Permasteelisa Group: A revenue EUR 654M (2025) and about 1,930 staff, owner Atlas Holdings since May 2020 - all from en.wikipedia only (own site refused). Once listed: the page says Lixil bought it in 2011 and Atlas in 2020; it does not describe the delisting.
+- TaxSlayer: A sponsorship (TaxSlayer Gator Bowl title since 2015, NASCAR primary sponsorships, arena naming rights) from en.wikipedia only; own site refused; no revenue; whether the deals are current in 2026 is not confirmed.
+- Cordica Medical (input 'Team Technologies', renamed January 2026 per its PR Newswire release): C, 3,500+ staff, 19 facilities in US, Mexico and Singapore. Owner needs a page: Clearlake still lists it; a search result says it was sold to Arlington Capital Partners.
+- tastytrade (input 'Tatsyworks', a misspelling of tastyworks): subsidiary of listed IG Group with its own brand; A only on the USD 1bn price IG paid in January 2021 (en.wikipedia) - older than three financial years and a purchase price, so the build may not count it. No own revenue.
+- Nivoda: B, USD 81M equity added from the two rounds on its own About page (Series B USD 30M May 2024, Series C USD 51M Nov 2024; earlier rounds not listed; secondary share not stated); 400+ staff, 13,000+ jewellers; USD 60M credit facility (debt) Sept 2025.
+WATCH worth a second look: Tekmetric (no company-stated figure found), TaxDome (site refused; reported as bootstrapped), Pickup (La Poste unit, own brand, 18,000 relays and 8,000 lockers in France, no own figures), Owl Labs, Teamcore, Normative (merging with Greenly), Norsepower (EUR 28M 2023).
+WATCH that are probably no longer separate companies, not confirmed on a page read (so not put with the duplicates): Zaptic (domain redirects to Intellect), Ninetailed (Cherry marks EXIT; domain redirects to Contentful, a Salesforce company), OverOps (domain redirects to Harness), TaskEasy (WorkWave legal notices), Page Technologies (site says it is joining Clio), Pepfeed (domain for sale).
+NO PAGE (WATCH, lead unverified): Peekmed (site shows only its name), Nobile, PePe Parts (site shows only its name), Pepfeed, Pharma Contact, Perfume Holding.
+DUPS: Zopa Bank (already delivered); listed: Nordic Halibut (Euronext Growth Oslo); merged away or closed: Taratec, TARGUSinfo, PeopleDoc, Telebit, TC3 Health; not a separate company: Team Software (WorkWave), Technisys (SoFi); same company as another input: Overture (= Overture Life); could not be identified: Nordwest Gruppe, Tecnologistica, Tegee Chemie Bremen.
+Lead corrections: Nirvana here is the healthcare benefit-verification company meetnirvana.com (not an insurer); Outsmart College is education, not construction; P-1 is an AI engineering start-up; Canaan's page for 'Page Technologies' describes an IoT farm-monitoring start-up while linking to withpage.com (government-affairs software).
+Held sources: no lead in this file rested only on a held source. Five leads came from portugalventures.pt (do-not-request, not a held feed): researched from the companies' own sites.
+Not done: news pages for most WATCH start-ups (one page each was read); no second source for Permasteelisa and TaxSlayer beyond Wikipedia.

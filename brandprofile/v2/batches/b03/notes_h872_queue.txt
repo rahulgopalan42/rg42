@@ -4,3 +4,30 @@ REFUSED HOSTS (not requested again, nor sister or group domains):
 - transunioncibil.com (403) -> cibil.com, transunion.com also left alone
 Other failures, not refusals: orthofi.com/about/ 404 (root read), hexagonfab.com 503
 Other failures (not refusals): highrcollective.com/pages/about 404; hexarad.com/about 404 (root read); IFC Kipevu II page 404; heyjobs.co about 404; exeri.com 503; tuhf.co.za/about-us 404; zisson.com/about returned an image (root read); advent /investments/orveon/ shows other companies.
+REFUSED (added during the run; none requested again, nor group domains):
+- keychain.com (403)
+- investors.hepsiburada.com (403) -> hepsiburada.com left alone
+- axios.com (403)
+- happi.com (403)
+- avcj.com (429)
+Hosts that did not resolve (guessed addresses; reported only, nothing changed, not retried): zyto-group.com, tsavopower.com.
+Other failures, not refusals: 503 from exeri.com, zurrfix.de, zurrfix.com, hexagonfab.com, advata.com, trinkerr.com (twice), actcall.jp (twice); 502 key.ai; 404 from several guessed sub-pages (outsideinc newsroom, aandt history, tokuyama group page, sinari qui-sommes-nous, africinvest about, lsvp portfolio, IFC Kipevu II and Tuninvest pages, advent ?p=16899); trifetch.com redirects to a domain-for-sale page (not followed); lafrenchtech press-kit address returned nothing readable.
+
+RESULT: 80 input names, each with one line. MAIN 3, WATCH 59, DUPS 18.
+MAIN:
+- Simplicity (Simplicity Group, Summit NJ): Route A, USD 14B+ AUM on its own page; 1,400+ staff, 100+ offices. Owners not read.
+- SimonMed: Route C, 170+ imaging centres and 300+ radiologists (own site). No revenue or owner on a page.
+- Outside Television: the company is Outside Inc. (Outside Interactive), which bought Outside TV in 2021; Route A on one USD 150M Series B of Feb 2021 (builtincolorado.com). Record is under the input name with the group names as aliases: the build may want to rename it 'Outside'.
+DUPS 18: could not be identified 10 (Hello World, Trscanska Stedionica Banka, Sierra Enterprises, Sigma Irish Acquico, SIQ, Signant One, Original San Francisco Toymakers, Iconic Nectars, Kestrel Solutions, Outspoken); not a separate company 5 (Outseer/Broadcom, Exosome Diagnostics/mdxhealth, Ida/RELEX, Outfit/Smartsheet, ExproSoft/Peloton); already delivered 1 (Turk Demir Dokum = DemirDöküm, b03); same company as another input 1 (Simplicity Financial Marketing); holding vehicle 1 (TurkCommerce B.V. = Hepsiburada's former holding).
+WATCH 59, of which 'no page' 11: KenSci, Tsavo Power, ID4US, Zurrfix, Trifetch, Tuninvest International, Zyto Group, Actcall, Keychain, HexagonFab, Transunion CIBIL (own site refused; Wikipedia read for ownership only).
+FLAGS for the build:
+- Orveon (WATCH) is the strongest unqualified name: Advent-owned bareMinerals / Laura Mercier / Buxom, 48 countries, bought for USD 700M in 2021 (a purchase price, not counted). Sales of USD 599M were seen only in a search summary of happi.com, which refused: marked estimated / search snippet. One page-stated figure would qualify it.
+- A&T Corporation (WATCH): net sales JPY 13,210M (USD 88.5M, year to March 2026) and 556 staff on its own page: inside the Route B band but no supporting strength read; owner after the 2021 delisting not confirmed.
+- iBanFirst (WATCH): EUR 65m revenue 2024 (USD 71.5M, on its About page citing Sifted), profitable, 350+ staff, 15 offices: just under the Route B floor.
+- Ketch (USD 68M total raised, own page) and Ketryx (USD 55M+, own page) are below the funding band.
+- Tsodilo Resources (WATCH) is probably listed; Eyeota (WATCH) probably belongs to Dun & Bradstreet; Zisson (WATCH) names LeadDesk Solutions in its footer; Keep Network (WATCH) merged into Threshold Network. None of these was stated outright on a page read.
+- Signant One may be Signant Health (already delivered, b03): not confirmed.
+- TurkCommerce B.V.: the business behind it is Hepsiburada (check.py NEW); its listing could not be read because its investor site refused.
+- Search-summary figures NOT counted: Outside total raised (USD 164-176M), Orveon sales, Sinari revenue (EUR 43M 2025 / EUR 47M 2024) and owner Bridgepoint, TransUnion CIBIL revenue band (Infyner), Zhenai 2016 figures, DemirDöküm export target.
+WebSearch used: 6 of 6 (Outside funding; Orveon; TransUnion CIBIL; DemirDöküm; Zhenai; Sinari). No held-source leads in this input. No git, no rm.
+Not done: news pages for most WATCH companies (one fetch each went on identity); the long investor lists (Peak XV, a16z, Nexus, Project A, Westbridge, b2venture) were not read to the entry wanted; owners of Simplicity and SimonMed.

@@ -1,0 +1,30 @@
+NOTES h930_queue (28 Dec 2026). Input: 80 leads from investor portfolio sweeps (v01, v06, v07), none with a figure.
+REFUSED HOSTS (in the order they refused; none requested again):
+1. singa.com (HTTP 403 on the home page; Singa Oy)
+2. eu-startups.com (HTTP 403; Smallpdf interview page)
+Not refusals, but no content: 503 twice or once: singuli.co, ripplescience.com, skaphandrus.com, smartmeup.org. DNS failures (host not found or
+temporary): rezotx.com, siteflow.co, sleepnature.pt, retrieve.com, sk3w.co (reported, nothing changed). 404 on guessed pages only (site otherwise fine
+or not tried further): ribbonhealth.com, earlybird.com/companies/simr-s, /simr, /slng, lsvp.com/portfolio/. sacra.com/c/rilla showed "Free article
+limit reached": treated as a pay-walled preview, its figures not counted. Do-not-request sites were not requested (mobihealthnews.com, businesswire.com,
+finsmes.com, portugalventures.pt among the search results and lead sources).
+
+WebSearch used: 6 of 6 (Rightway, Riverbed, RevSpring, Shapr3D, Smallpdf, Rilla). No search-summary figure was written as read; each was opened on
+a page or marked not counted.
+
+RESULT: 80 input names -> MAIN 2, WATCH 63, DUPS 15.
+MAIN: Rightway Healthcare (Route A, equity rounds added from one trade-news page: B 20M 2019, C 100M 2021, D 108.75M 2024, E 155M Sep 2026 =
+  USD 383.75M; primary/secondary split not stated; source relays MobiHealthNews, which I may not request; conf medium).
+  Riverbed Technology (Route C: about 1,200 staff, 5 countries, named enterprise customers; PE-owned by Vector Capital; formerly Nasdaq-listed,
+  taken private April 2015 per Wikipedia, Vector page says Active; revenue undisclosed; the staff figure is a vendor-directory estimate, so the
+  route is weak: a reviewer may prefer WATCH).
+WATCH worth a second look: Rilla (Sacra: Series B USD 68.5M, valuation about USD 757M, ARR estimate USD 70M: all on a gated preview, not counted;
+  an open page confirming them would make Route B or A); RevSpring (Frazier-owned; only payment volume published); SimScale, Shapr3D (technical fit,
+  small funding); Sketchfab (now part of KitBash); SlimPay (Trustly company; Trustly is on the master); RightPoint (Genpact company, 700+ staff).
+DUPS: Ripple Labs (master: Ripple), Rhoda (delivered as Rhoda AI), Sinequa (ChapsVision brand; ChapsVision on master), Simplifield (part of YOOBIC),
+  RespiCardia (ZOLL, delivered), Rippl (part of Harbor Health), Sintra (same as Sintra.ai line), could not be identified: Rezonant, SIMR, Skarlett,
+  SIVAE, Ridge AI, Retrieve, Singuli, SLNG.
+NO PAGE (WATCH with lead only): Rezo Therapeutics, Skaphandrus, Sleep Nature, Siteflow solutions, Ripple Science, Smart Me Up, Skew; investor page
+  only: Reveal Imaging, Ribbon Health, Revivant, Revelio, Sikoia, Sirona, Sixteen44 SA, Singa Oy (own site refused), Revv.
+Not checked on a page and said so in the records: whether Genpact, Trustly and KitBash shares trade (parent_listed 'requires verification').
+News page read (signals_checked yes): Restate, Shyftplan, Sibill, SimScale, Skynopy, Revvo, Smartness, Sitryx, Shapr3D, RevSpring, Rightway, Riverbed.
+Held-source leads: none in this input. Name clash noted: sitegeist.de is a Hamburg web agency, not the b2venture robotics company.
