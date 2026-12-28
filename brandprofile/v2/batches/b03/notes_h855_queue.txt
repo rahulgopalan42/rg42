@@ -1,0 +1,56 @@
+NOTES h855_queue (queue mode, 28 Dec 2026). Input 80 names: MAIN 6, WATCH 57, DUPS 17. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (6):
+  The Appointment Group / TAG (Route A, EBITDA: adjusted EBITDA GBP 17.59M = USD 22.9M for 2023, turnover GBP 54.1M, pre-tax profit
+    GBP 10.9M; City A.M. 30 Aug 2024 from its accounts; owner ECI Partners since April 2024). The EBITDA is adjusted and for 2023.
+  Tunstall (Route C: 17 countries, 5M connected users and 15 response centres on its own page; about 3,000 staff per Wikipedia.
+    Revenue GBP 216.7M is FY2019, flagged as old; current owner not on a page; 2020 debt restructuring recorded under distress).
+  Monotype Imaging (Route C: 1,000+ staff, named enterprise customers, 100M+ visits; revenue USD 246.7M is FY2018, flagged old;
+    HGGC take-private 2019 at about USD 825M equity value recorded as transaction value).
+  Monext (Route B: 'turnover 100 million' on its About page, currency and year not stated, EUR assumed; support: 20%+ growth 2022,
+    40% share of French online payments, 7bn transactions; parent Crédit Mutuel Arkéa as of 2010, current ownership to confirm).
+  TVH Consulting (Route B: sales EUR 116M on the 21 Invest page, year not stated; 610 staff; Delphisoft acquisition Nov 2026).
+  The North Alliance / NoA (Route C: 1,100 counter on its home page taken as people, five countries, Campaign Best Network Europe 2026;
+    no revenue on a page; conf low).
+WATCH (57): mostly seed and early-stage companies off investor lists with no figure near a route. Figures found: Genespire EUR 62.6M
+  (rounds added: A EUR 16M 2020 + B EUR 46.6M 2024, Sofinnova page; below the exceptional band); Generare EUR 20M (Apr 2026);
+  Couchsurfing USD 22.6M (Wikipedia total, 2012); Hookdeck USD 5.5M; Dream Reality Interactive GBP 1.93M (Beauhurst blog: data
+  provider, marked estimated/unverified). Not counted: Simpaisa USD 1bn gross transaction volume; Driftrock GBP 3bn vehicle sales
+  enabled; Visolis USD 39M and smaller US government awards (grants); GenomeUp registered capital; IFC single-investor commitments
+  (Settavex 1998, Shalivahana 2011, Hekangyuan 2015, Shagelok 1996: all old disclosures, nothing later read).
+  PurFoods / Mom's Meals: no figure or owner on its own pages; search summaries cite database estimates of USD 500-626M revenue and
+  private equity owners (Cressey, Berkshire Partners): unverified, not counted. A lead worth one verification look.
+  Pyramid Healthcare: 49 facilities in 7 states (one indicator only). Tyro Group: Norvestor roll-up with five acquisitions in
+  Aug-Dec 2026, no figure. Creature Comforts is the UK vet-clinic group (Sofina Series B 2026), not the US brewery (lead sector wrong).
+  Renamed / moved: Sign In Enterprise is now Sign In Solutions (formerly Traction Guest); viibar.com redirects to VideoTouch;
+  crafthunt.app redirects to BauGPT (a product of Crafthunt GmbH); The Fertility Partnership trades as TFP Fertility.
+  Visco Technologies: LISTING STATUS NOT CONFIRMED (site down for maintenance; DBJ Capital page silent): check before any use.
+
+NO PAGE (WATCH, lead only, unverified): Cosmic Lounge, Generosa, Gens de confiance, SGI AFRICA SASU, Visual Alpha, Visual Bank,
+  Thomas Plants, Momentfeed. Thin (investor page only, own site refused or silent): Tuum, Visualize AI, Violet Therapeutics.
+
+LEFT OUT (DUPS 17)
+- listed (1): Shadowfax Technologies (NSE/BSE since 28 Jan 2026).
+- not a separate company (5): CR2 (acquired by HPS, 2024), Genset (Serono 2002), ViSenze (site redirects to rezolve.com; M&A exit),
+  Monet Software (site redirects to verint.com; Verint IN MASTER), Seta Holdco (Apollo/IFC non-performing-loan vehicle).
+- could not be identified (11): PVHC, PXO I, Pyramid-BMC IntermediateCo I, QBS (borrower names from sec.gov filings, not requested);
+  TGW (unquote record, not requested); Hook, Signal Labs, Moeller, hOS, Human Behavior, Momogood (bare names on portfolio lists).
+- none on the master, delivered or F1 by check.py (run with and without website, without suffix, under trading names). POSSIBLE
+  answers read and judged different companies: Double (doubleAI, DoubleLine), Driftrock (Drift), The North Alliance (North).
+  Monext's parent Crédit Mutuel Arkéa is POSSIBLE against 'Crédit Mutuel' on the master: kept and marked.
+- no lead came from a held source.
+
+REFUSED HOSTS (not requested again): tuum.com (403), support.couchsurfing.org (403, reached by redirect from couchsurfing.com),
+  rezolve.com (403), gensdeconfiance.com (403), businesstravelnewseurope.com (403), travelweekly.com (403).
+  Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt.
+  Safety check rate-limited once for shadowfax.in (offer-documents page; not retried; listing confirmed on angelone.in instead).
+  503 / 404 / no DNS (not refusals, left): appointmentgroup.com (503), visolis.com (503; visolisbio.com read), momentfeed.com (503),
+  cosmiclounge.com (503), thomas-plants.com (no DNS), IFC pages for SGI Africa and Shadowfax (404), lsvp.com/portfolio (404),
+  bluewolfcapital.com/portfolio (404), levelequity.com/portfolio (404), Tunstall 2021 annual report and news addresses (404),
+  monotype.com press-release address (404), ja.wikipedia Visco article (404).
+
+GAPS
+- News pages read for only part of MAIN: TVH, NoA, Monext (home page, no dated items). TAG, Tunstall, Monotype: signals_checked no.
+- Sponsorship searches: none run (the six searches went on listing status and figures); no sponsorship found on any page read.
+- Portfolio pages that load more on click (Partech, Project A, NEA, General Catalyst, Incubate Fund pages 2-11) were read as loaded only.

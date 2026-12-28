@@ -1,0 +1,30 @@
+NOTES h859_queue (28 Dec 2026). Input: 80 names. Every name has one line.
+
+RESEARCHED - MAIN (6)
+Route A: Trioplast (now Trioworld; revenue about EUR 1bn per the CVC/Altor release of 16 Dec 2026); Impact Radius (now impact.com; USD 1.5bn valuation and ARR above USD 100M, both July 2021: old); Reconomy (turnover over GBP 1bn in 2022; EMK Capital).
+Route B: Spotdraft (equity USD 88M = Series A 26M Mar 2023 + Series B 54M Feb 2025 + extension 8M Jan 2026, added by me; support: revenue doubled FY24 to FY25; loss-making).
+Route C, indicators only, low confidence, all self-reported on one page each: Trustonic (350M+ devices, 50+ countries, carrier customers); Reagent Chemical & Research (3,000+ railcars, 45+ locations, claims first place in North American hydrochloric acid). If the caller wants Route C to need a third-party source, move these two to WATCH.
+
+RESEARCHED - WATCH (53)
+With a page: Reaction Biology, Nagomi, Emotech, DataSpace Europe Oy, Gojiberry, Triskelion, Empowerrd, Why Inc, Spill Games, Verdot, Trussardi, National Datacare, Enadyne, DbVisualizer, Goodays, Vestalis, Enate, DCS Travel Technologies, Goodvest, Sprinto, VetroElite (unit of TricorBraun, ALREADY DELIVERED), TSG, Recover Together, Impart Security, Endomag, Dealer Direct, Goodvision, Windfall Bio, imper.ai, Endra, SquadStack, vhf, Tätab Hyrservice, Decentriq, Gourmey, Viabizzuno, Immunicon Corporation, Societe Generale Haitienne de Banque SA (Sogebank: an independent Haitian bank, not Société Générale; figures from 2008), Societe de Production de Legumes S.A., Societe Generale de Credit Automobile, S.A.
+no page (investor list entry or nothing; lead kept, marked unverified): Spiff, whiteplus, Dazzle Rocks, WHYNOT Media, Windy Hill, WingStyle, Tyrefix, Dealflo, Naj-Oleari, National Bankruptcy Services, National PetCare Centers, National Imaging Associates, NativeMinds.
+To check before any use (not read on a page in this session, so not written as fact): whether Spiff, Endomag, National Imaging Associates, Dealflo, NativeMinds and Immunicon are still independent or still exist; who owns Trussardi today; whether Gourmey is now Parima.
+
+LEFT OUT - DUPS (21)
+Listed: Wider Planet (KOSDAQ 321820, now ArtistCompany); SOCIETE GENERALE DE BANQUE JORDANIE (Amman, per a 2000 IFC page).
+Not a separate company / part of a listed parent's brand: SOCIETE GENERALE ALGERIE, SOCIETE GENERALE SRBIJA A.D., Societe Generale Burkina Faso (all on old IFC pages: current ownership not re-confirmed); Squadcast (SolarWinds); Squareoffnow (site redirects to Miko store).
+Merged away or closed: VetXX (Dechra 2007), Recovery Point Systems (CBTS), Entropic (Microsoft 1999), Gourmant (P101 write-off).
+Same company as another input / delivered: Impart (= Impart Security), Ufinet Spain (regional entity of Ufinet, delivered b01).
+Not a company: Important Disclosures (a link on the Polaris page).
+Could not be identified: Venrock (not on the Sagard page; an investor name), Recon, Red Fox CD, Red Griffin ParentCo (sec.gov borrower names; sec.gov not opened), Immaginare, In-House Health, Goma.
+No lead came from a held source (icra, crisil, Hurun and the others in the launch text): none skipped for that reason.
+
+check.py: run on all 80 names, with website where given, and on aliases found (impact.com, Trioworld, Impart Security, Sogebank, Lenet, Parima, Lyntia, ArtistCompany, vhf camfacture, Tourism Software Group ...). POSSIBLE answers judged different companies: Empowerrd/Empower, Vestalis/Vesta, WingStyle/Wings Group, Parima/Parimatch. Recon/Reconext could not be decided.
+
+REFUSED HOSTS (not requested again): viabizzuno.com (403), lyntia.com (403), wh-plus.co.jp (403), whynotmedia.imweb.me (403), nationaldatacare.com (403). Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt, altor.com, yourstory.com, businesswire.com. Not opened because their owner's site is on that list: trioworld.com / trioplast.com (Altor).
+Did not answer (not a refusal): spiff.com (503 twice), awantunai.com (503). Did not resolve: whiteplus.co.jp, dazzle.rocks, tyrefix.co.uk (reported only; no settings change asked). 404 on guessed addresses: several About/news pages, hologic.com/endomag, mirogliogroup.com/en/brands/, onespan.com newsroom, evolent.com, cobepa.com/portfolio, mynewsdesk.com/trioworld.
+
+WebSearch: 6 of 6 used (Reconomy revenue; Trioplast; impact.com; SpotDraft funding; Groups Recover Together funding; Wider Planet listing). Figures seen only in search summaries were not used: each figure in MAIN was then read on the page cited.
+Signals checked (news page read): Trioplast, Impact Radius, Reconomy, Spotdraft, Reaction Biology, Triskelion, Verdot, TSG, vhf. Not for Trustonic and Reagent Chemical (no news section on the page read).
+Lead sectors corrected: Sprinto, Impart Security, imper.ai, Enate, Endomag, Endra, vhf and others were mis-sectored in the input.
+Possible point of interest: Reconomy's news index reports reverse vending machines at the British Grand Prix (July 2026); the article was not opened and no partnership is claimed.

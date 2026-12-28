@@ -1,0 +1,23 @@
+NOTES h866_queue (28 Dec 2026). 80 input names: MAIN 3, WATCH 55, DUPS 22. Every input name has one line (field input_name).
+WebSearch used: 6 of 6 (Wavenet, Numotion, Sage Dental, WAE, Sea-Invest, SAFEbuilt). check.py run on every name, with and without legal suffix, and again with website / trading names.
+
+RESEARCHED - MAIN (Route C, indicators read on the company's own pages): Numotion; Wavenet; SJE Inc. (input "S.J. Electro Systems").
+RESEARCHED - WATCH with a page read (no route shown): Volpini Verpackungen, NPHub, Fundamental XR, Duplo, helmon, TakeMe2Space, VOMM, Ntracts, FundApps, DuraMon, Zeligate, TalentSprint, Suzhou Jiahe Foods, Irreverent Labs, DyeMansion, VYRTYCH, Saama, Irth, Fundment, HEPTA Medical, Tamasha, W. Söhngen, SAFEbuilt, Istante Software, NuGenesis Technologies, Easelink, ZENKIGEN, tanX, Italic, Numeracle, EatStreet, Heuritech, Zenno Astronautics, Woop Insurance (ItsWoop), Numeric Investors, Fy!, SEA-invest / European Bulk Terminals (EBT), Hevolus, ZeoDAC, Tapmad, Toters (TAN Holding), Talentech (Webcruiter), Fyxer, eBuilder, ZettaJoule, Taraki.
+NO PAGE (WATCH, lead marked unverified): Zehitomo (site 403), Iron Fish (site 402), N3K Network Systems (n3k.de and n3k.com 503), Funding Xchange (empty page / 503), Hephaesnus (only lead is portugalventures.pt, off limits), Swazi Wattle Industries (IFC page 404), TapChief (not on the readable part of the Blume page), Hexadrive (site 404), Sage Dental (site and two trade sites 403).
+LEFT OUT (DUPS): listed 3 (Suu JSC, Suvidhaa Infoserve, Hemab Therapeutics); merged away / closed 4 (Iridium Technology, NueMD, Nuevo Banco Comercial, Hercules AI); not a separate company 5 (Dynamic Biosensors, Swiss Re Corporate Solutions Brasil, Tabreed Asia, Futrli, Fuse Loyalty Limited); already delivered 2 (WAE = Fortescue Zero, Tameer Microfinance Bank = Easypaisa); could not be identified 8 (RWL, S Toys, Safety, Safety Products: shortened borrower names from sec.gov filings; Talon, It's Good: not on the Lightspeed pages; Zen Intelligence, Zene: not found on the Incubate Fund page).
+
+WORTH A SECOND LOOK
+- SEA-invest (EBT is its holding company, per Gimv): a search summary gives about 5,500 employees, 23 ports and an older turnover of about EUR 1bn, but sea-invest.com answered 503 three times and the Gimv PDF came back unreadable, so nothing is read on a page. WATCH, flagged STRONG LEAD.
+- Numotion: Hanger (Patient Square Capital) agreed in Sept 2026 to buy it, close expected Q4 2026; not confirmed closed. If closed, the prospect is Hanger Numotion (check.py: Hanger NEW).
+- Wavenet: the lead is the May 2021 Macquarie deal; the only revenue on a page is GBP 60m+ for 2021 (flagged old); now 1,500 staff per its site.
+- Fyxer, Saama, SAFEbuilt, Sage Dental, Irth: likely larger than what a page showed; figures seen only in search summaries were not counted.
+- Suzhou Jiahe Foods: IFC (2017) invested "in the run-up to IPO"; whether it has listed since was not checked on a page. WATCH with that question.
+- Fuse Energy (parent of Fuse Loyalty Limited) checks NEW and was not researched: a lead for the register.
+- Talentech (owner of Webcruiter) is written as the WATCH record for the Webcruiter line.
+
+REFUSED HOSTS (not requested again): zehitomo.com (403), ironfish.network (402), top100startups.swiss (429), mysagedental.com (403), beckersdental.com (403), dentistrytoday.com (403).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, verdane.com, mergr.com, businesswire.com and the rest of the list in the task.
+Server errors, not refusals (left after retry): n3k.de / n3k.com (503), sea-invest.com (503, three tries), fundingxchange.com (503). 404s: several guessed addresses, the IFC Swazi Wattle page, the Carlyle release on Saama, lsvp.com/portfolio, hexadrivengineering.com.
+The Gimv press-release PDF was saved automatically by the page reader under /root/.claude/.../tool-results (not by me, not in the project); it could not be read as text and nothing from it was used.
+Two pages (fundapps.co, irreverentlabs.com) carried text addressed to AI tools; treated as page content and ignored.
+No held-source leads in this input. No figure from memory: where I believed something but no page said it (for example later funding rounds, an IPO), the field is empty and the point is under 'outstanding'.

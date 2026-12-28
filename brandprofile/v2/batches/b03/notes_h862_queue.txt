@@ -1,0 +1,40 @@
+NOTES h862_queue (28 Dec 2026). Input: 80 names. Every input name has one line (field input_name in MAIN/WATCH, name in DUPS).
+
+RESEARCHED
+MAIN (9): Werksta (A revenue, c. EUR 400m 2025 pro forma, Procuritas page); Valsa Group (Valpizza) (A revenue, group figure from press: "quasi 200 milioni", kind estimated);
+ Reveal (A funding: K1 "invested over $200 million", Jan 2021, investor page; type of capital not stated); American Beacon Partners (input: Resolute Investment Managers; A AUM $88.2B on own site, undated; rename not stated on a page, the old domain redirects);
+ Soravia (C: 4,275 jobs incl. holdings, EUR 4.9bn pipeline, sports youth sponsoring); Coin (C: 1,390 staff, 130 stores; IN RESTRUCTURING, state fund Invitalia 30.1%);
+ Dialogue (C: 8 million Canadians served, owned by Sun Life, standalone); Careismatic Brands (C, weak: 2,300 wholesale customers and a 1m sq ft DC from a Jan 2024 article; Chapter 11 in 2024);
+ Repairify (C: 22,000+ customers, 16 add-ons, Opus IVS combination July 2026).
+WATCH (47): WEALTH at work, SonKim Retail, Vacgen, Valamis, Feathery, Dessia, Groover, Inngest, Netformx, Feedr, XTech Ventures, Studio Sirah, Adcash, Valentin Traiteur, InScope, netLex, Fero (Ferovinum),
+ Dexterous Endoscopes, StuffThatWorks, Cerios (Valori), Repario, Inscribe, Fetch.ai, Styldod, WellNess Sport Club, Instance, Ffern, DigiBuild, Yamori, StyleSeat, Wema, Van Vulpen, Netrivals, Fiberplane, Digicust,
+ Yanekara, Subtle Medical, Veco, InStride Health, FIDO Tech, Digip, GuestCentric, Yeolmae Company, Suburban Diagnostics, We Select, SAGT, VeinCentre.
+
+LEFT OUT (DUPS 24)
+ in master / delivered: Retained Vantage Data Centers (Vantage Data Centers, IN MASTER); REP SEKO (Seko Logistics, ALREADY DELIVERED).
+ listed: xshell (IPO per Global Brains page); Netshoes (NYSE: NETS on Riverwood past investments; later status not read); South Asian Petrochem (BSE per IFC page of 2007).
+ not a separate company / merged away: Soufflet Malt Ethiopia (100% Soufflet plant); Guardicore (Akamai product page); Souq.com (Amazon); NetLogistiK (acquired by Argano).
+ investment vehicle: South African Student Accommodation Impact Investments.
+ compliance: Sound Global (suspended 2016, delisted 2022, SFC court buy-out order 2025).
+ could not be identified (13): Webcenter Unique, Wega, netNumina, NetEdge Systems, Instante Software, Inner Logic, Groupe Vegas, Grupo Care, Detail, YAGO, YAMASTRO, Groupcorner, StrmEasy.
+
+NO PAGE (written to WATCH with what the lead gave, nothing verified): Vacgen, Repario, Van Vulpen, Wema (investor page only), StuffThatWorks, StyleSeat, Yanekara, Netrivals, Yeolmae Company (list mention only), Valentin Traiteur (identity not confirmed), SonKim Retail (IFC page only).
+
+ACCESS: refused or failed hosts (not requested again)
+ refused: milanofinanza.it (403), xshell.io (429).
+ server errors (503, not a refusal, not retried beyond a second address of the same site): vacgen.com (two addresses), repario.com (two addresses), vanvulpen.nl, menthacapital.com, wema.com, sonkim.vn.
+ did not resolve in this session: strmeasy.com, groupcorner.com, agathoscapital.com, sonkimretail.com.
+ WebFetch safety check rate-limited once for fido.tech, digip.com, guestcentric.com, veincentre.com: each was tried once more later and answered.
+ Not requested at all (standing list): unquote.com (8 leads), sec.gov (7 leads), portugalventures.pt (1 lead), businesswire.com, mergr.com, aziendabanca.it. crunchbase.com not fetched.
+ No lead in this file came only from a held source.
+
+WEB SEARCHES: 6 of 6 used (Careismatic; Coin; Reveal; Repairify; Valpizza/Valsa; Sound Global). Figures seen only in search summaries are marked kind "estimated", source "search snippet of ..." (Coin 2024 revenue; Careismatic revenue) and are not used to qualify.
+
+POINTS FOR THE BUILD / REVIEW
+ - Coin and Careismatic carry distress notes; both qualify only on indicators.
+ - Reveal: the K1 "over $200 million" is not called equity on the page; the >$1bn of 2023 is what Reveal paid for Logikcull and IPRO (not its size).
+ - Valsa Group: revenue is a press figure for the group; the EUR 200m also quoted is a continuation fund, not revenue.
+ - Dialogue: Sun Life's listing not read on a page. Veco: parent IDEX (check.py answers ALREADY DELIVERED for "IDEX").
+ - Suburban Diagnostics: owner not stated on its site; may belong to a listed laboratory group (not read on a page).
+ - Signals not read (signals_checked "no") for Werksta (group news page) and American Beacon Partners.
+ - Input sector labels were wrong for Inngest and Fetch.AI (both "Construction & Engineering" in the lead).

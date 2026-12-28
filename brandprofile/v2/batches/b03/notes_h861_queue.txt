@@ -1,0 +1,37 @@
+NOTES h861_queue (28 Dec 2026). INPUT 80 lines. MAIN 5, WATCH 55, DUPS 20. Every input name has one line (field input_name).
+WebSearch used: 6 of 6. check.py run on every name, with site and under alternative names (scratch_h861/names.txt).
+
+RESEARCHED
+MAIN (5): Unispace (C, indicators of March 2021, flagged old), von Poll Immobilien (C), Net Health (C; news page read),
+  Relativity (A: valuation USD 3.6bn press report of March 2021, ICONIQ USD 125M 2015; flagged old), NetBrain (C, own statements only).
+WATCH with a page (44): Works Applications, Gralio.ai, Software Ventures Int'l, Softwell, Union Bank UK, Infinite Machine, Evonetix,
+  DeltaQuad, workside, StrainX, Neon One, Evotix, Great Hotels of the World, Worksout, Exvastat, DEMECAN, GreenBone Ortho, WRAY,
+  XPERISUS, Upperton, RPI (Reischling Press), Greenerwave, Xangle, Streamloots, Strella, Demoboost, Demodesk, Greenlyte (EUR 55M
+  stated, below Route B), xenodata lab, X Mile, Grive.AI, FairHQ, DeSci Labs, Factual, Infinity AI, Influitive, F&W Networks,
+  Farewill, Renew Home (now Everyday Electric), Renovation Brands, REEF, Vulcanic, Green Man Gaming, Watt & Well.
+NO PAGE (WATCH, unverified; 11): RegEd (empty page), Graphenest (404), DeltaSpark AG, DemoSquare SA (lead source 429),
+  Unión Martín (empty page), Urbis Food, V&S Food Specialist (host did not resolve), Walmark (503), Solar Power Company Limited
+  and Solid Insurance (IFC addresses 404), Strand Life Sciences (page reader safety check rate-limited).
+
+LEFT OUT (DUPS 20)
+listed: Waberer's (Budapest), Söktaş Tekstil (Istanbul), Neptune Flood (unit of NYSE-listed Neptune Insurance Holdings).
+already known: Vulcain Ingenierie (delivered b03), Safety Technology Holdings (= Humanetics, delivered b01), Inflection (= Inflection AI, master).
+merged away: SteradianSemi (Renesas), Streak (Zerodha, master).
+not a separate company / not commercial: Solida (Banorte vehicle), Solar Development Capital (donor fund).
+could not be identified (10): Nelson Hurst, Infinite Power Solutions, Inflatable Spaces (Fridge), Ingenium Pharmaceuticals, Netcom Systems,
+  Netchemia, Vlad, Streamlio, StreamOnce, Registrar.
+
+REFUSED HOSTS (not requested again by any tool)
+vulcanic.com 403; avcj.com 429; neptuneflood.com 403; top100startups.swiss 429; registrarcorp.com 403;
+bridgepointgroup.com challenge page; spiraxgroup.com 403; us.strandls.com safety check rate-limited.
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, cfnews.net, mergr.com.
+Other failures (not refusals): 404 on several guessed About pages; 503 on evonetix.com, walmark.eu, factual.com, fairhq.co,
+netchemia.com; www.vsfoodspecialist.nl did not resolve (reported only; no settings change requested).
+
+CAVEATS
+- Figures seen only in a search summary are marked so: Vulcanic revenue (about EUR 75M) and its reported sale to Spirax in 2022;
+  Net Health database estimates (not counted). Unispace headcount: read on the Allens page (2021).
+- Identity assumed from the name, not confirmed on a page: Renovation = Renovation Brands, Reischling Press = RPI,
+  Reef Lifestyle = REEF. Farewill's owner (Dignity) only hinted by file paths. Union Bank UK: owner not stated on its site.
+- signals_checked = yes only for Net Health; news pages of the other four MAIN companies were not read (404 or not reached).
+- No F1 partner found among the names (check.py). No lead came only from a held source.

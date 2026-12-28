@@ -1,0 +1,42 @@
+NOTES h864_queue (queue mode), 28 December 2026. Input: in_h864.jsonl, 80 names. Every name has one line.
+
+RESULT: MAIN 2, WATCH 59, DUPS 19.
+MAIN: Nintex (Route A, ARR over USD 200M; the figure is from an investor release of Oct 2020, flagged as older than three financial years);
+      RoadSafe Traffic Systems (Route C: over 1,600 employees; 50+ locations in 48 states; no revenue on a page).
+WATCH with something to follow up: RoC Skincare (revenue about EUR 140m and deal about USD 500M seen only in search summaries),
+      Xelians (revenue about EUR 74-81M seen only in a search summary / register-data sites; Route B band if confirmed),
+      happn (bought by Hello Group Sept 2025; 180M users; no revenue), Vinventions / Nomacorc (2015 scale indicators only),
+      RockForce (ex rocklabor.com; own-site claims only), SuperOps, Intezer, FlowX.AI, Xceptor, FNA (no funding total on any page opened).
+Most of the rest are seed or early-stage portfolio names with no figure of scale.
+
+LEFT OUT (DUPS): listed 3 (NIQ, Stopanska Banka, YuaBread per its investor's 'IPO' label, exchange not named); already delivered 2 (Suguna Foods,
+RoadOne IntermodaLogistics); not a separate company / merged away / closed 10 (Stora Enso Pulp and Paper Asia, Victoria Plum, Videotel, Worldmark,
+International Network Services, Nighthawk Radiology, dooyoo.de, Dots, VisBook, DPOrganizer); single-project vehicle 1 (Summit Bibiyana II);
+same company as another input 1 (yourmeister = Your mystar); could not be identified 2 (Internap - Sockeye Networks, Nielsen Social).
+Victoria Plum rests on a redirect header, not on a page read.
+
+NO PAGE (written to WATCH, nothing confirmed, lead carries no figure except Stradcom's IFC amount, marked unverified):
+Flash Pack, Wooxo, RLG, Donna, Stradcom, Happy Pay, Villa Pedemonte, WVT Group, VIPR, Virosac, Rocade, FOOTY.COM.
+Thin (investor's list entry only): Flagship, YP Labs, Forest, Intraware, Youtfit, Intropy.
+
+REFUSED HOSTS (not requested again): yourmystar.jp (403), wooxo.fr (403), rev-log.com (403), bridgepointgroup.com (bot challenge page),
+footy.com (403), happypay.co.za (403).
+Safety check rate-limited once each, then answered on one later attempt: flatfair.co.uk, happn.com, premjiinvest.com; rev-log.com then answered 403;
+oneocean.com rate-limited, www.oneocean.com then 404 (left).
+Did not resolve in this session (not refusals; nothing read): yourmeister.com, villapedemonte.it, writech.ie, connectingapp.co.kr.
+Errors, not refusals: virosac.it 503 twice; stradcom.com.ph 502; about.flagship.shop 530; several 404s (stb.com.mk subpages, IFC Stradcom page,
+levelequity.com/portfolio, pointnine.com/companies/all, alven.co, rocskincare.com About, xceptor.com About, fna.fi About, ninjacat.io About).
+Leads whose source is on the do-not-request list (unquote.com 7, sec.gov 7, astorg.com 1) were researched from other pages; none of those sites was requested.
+No lead had a held source.
+
+WEB SEARCHES: 6 of 6 used (Nintex, RoC Skincare, Xelians, happn, RoadSafe, Stopanska Banka). Figures seen only in search summaries are marked
+kind "estimated", source "search snippet of <url>" (RoC Skincare, Xelians) or left out (happn funding, RoadSafe database revenue).
+cfnews.net and mergr.com appeared in results and were not opened.
+
+CHECK.PY: all 80 names run with and without website and suffix (scratch_h864/check.txt). POSSIBLE answers read and judged different companies:
+Worldmark / World Market, Intro / Introl (Racing Bulls partner), Forest / Forest River. No F1 tie found for any name.
+
+NOT DONE: news pages were read only where the company site showed them (signals_checked "yes" on 8 records); owners of the unquote-sourced deals
+(Asolvi, Villa Pedemonte, Virosac, VIPR) are not confirmed on a page; lead sectors were wrong for SuperOps, Nomacorc and Forest and were corrected.
+Ocean Technologies Group (Videotel + Seagull; 1.1 million seafarers, 20,000 installations; Oakley marks it realised) is not an input name and has no
+record: a possible lead for a later run.

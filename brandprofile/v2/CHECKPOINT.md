@@ -10,8 +10,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (06:02): h852-h866.
-Pending: h867-h885; next qh.py number 886. Finished and logged by 06:02: h793-h851. Pushed 05:55 (80520f41). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (06:13): h865, h867-h880.
+Pending: h881-h900; next qh.py number 901. Finished and logged by 06:13: h793-h864, h866. Pushed 05:55 (80520f41). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -301,7 +301,17 @@ round on an investor page), h845. Point Broadband (2023 press valuation), Plasko
 h846. MandM Direct and Sharps (one encyclopaedia article each), Pentagon Motor Group (a Motus division?),
 h842. Managed Healthcare Associates (a 2013 purchase price only, Roper unit: out?), h844. The Pink Stuff (RPM unit, own brand: marked), Precinmac (weak C), h849. Safaricom Ethiopia (parent's brand, consortium-owned: marked), Primaprix (second-hand
 figure), h850. Havenly Brands (CEO statement), Routematic, TCRI, Avonova (own claims), h848. The Space Cinema (2014 figure only; Vue unit, Vue on the master), UnaBiz and Scimplify (thin
-B), h851.
+B), h851. TLD (Alvest group indicators only), v cube and SANASA (DUPS as probably listed), h852. Mission
+Wealth (AUM only: counts for nothing), GA Smart Building (press figure), Vaxcell-Bio (listed?), h853. Doctify (own reach), Service Lee
+Technologies (= Servify, delivered?), h854. Qualus (pay-walled figure: nothing), Motion Recruitment (sale price only: nothing; Kelly
+unit), Shwe Taung Cement (Myanmar: not screened, compliance check before it can be listed), h856. Monext and TVH Consulting (undated figures), Visco Technologies
+(listed?), h855. Trustonic and Reagent Chemical (C on own indicators only), h859. VENI Energy (weak C), Bizongo (tracker figure only), Snowman Logistics (listed?), h858. Relativity (2021 press valuation), h861 (ACCESS: vulcanic.com and its buyer's
+spiraxgroup.com both 403, order not recorded; nothing read). Sierra Rutile (listed parent?), Radwell (= delivered Radwell International?),
+Hyperfine and WARP Solution (listed?), h857. Vignal Lighting and Red River Technology (A on estimates), nShift / Unifaun (MAIN and DUPS
+lines for one company), h860. American Beacon Partners (AUM only: nothing), Coin and Careismatic (restructuring, 2024
+bankruptcy), h862. Nintex (2020 figure), Victoria Plum and YuaBread (DUPS on thin evidence), h864. SEA-invest (WATCH; strong lead, site 503: second look), Numotion (sale to Hanger
+open), h866. Vertbaudet (FY2020), NMI (MAIN in h829 and h863: merge), Vice Golf, SUNRATE, Winback, Rialto
+(WATCH, figure hunt), h863.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

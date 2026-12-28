@@ -1,0 +1,50 @@
+NOTES h860_queue (queue mode, 28 Dec 2026). Input: in_h860.jsonl, 80 names. Every input name has one line.
+
+COUNTS: MAIN 5 (4 input names + nShift, written for the input name Unifaun) | WATCH 56 | DUPS 20. WebSearch used: 6 of 6.
+
+MAIN
+- Vignal Lighting Group: Route A revenue, about EUR 200m for 2023 (press figure, Le Journal des Entreprises), 800 staff. Owner not confirmed on a page.
+- Red River Technology: Route A revenue, USD 291m "Top 100 Revenue" in Washington Technology's 2024 ranking (the ranking's government revenue measure, marked estimated); Cerberus since 2021.
+- Reddy Ice: Route C (1,500 staff in 2019, about 82,000 customer locations, largest US packaged ice maker); Stone Canyon Industries Holdings since 2019. No revenue on a page.
+- Indochino: Route C (600+ staff, 90+ showrooms, NBA Draft dressing); six quarters of positive EBITDA per its Aug 2026 release.
+- nShift (input name Unifaun): Route C (500+ staff in eight countries, 20,000+ customers, 1bn+ shipments a year); Francisco Partners and Marlin.
+
+WATCH (no route): Environcom, GovWise, WIPAM, SIPRA, SERT, Villas Prisme, Visotec, Incention, Epoch Biodesign, WizWe, Work Style Tech, Ethos Farm,
+Stable Money, Vinnergi (EUR 66m revenue, 550 staff: just under the Route B floor), Uni Gasket, Indico, EvaluAgent, Deeploi, Gradible, Gradient, Grafit, STAGE,
+SOCREMO, Evaro, Deftpower, Degura, Gradient Denervation Technologies, WORK HERO, Unident, Redshift Bioanalytics, Inductive Bio, Everledger, Indiegogo,
+TTP Labtech (now SPT Labtech), DeepDrive, Stage3, Ncourt, Redwood Services, evervault, DejaBlue, Stellapps, VIVONIO Furniture Group (two indicators but both
+from 2012 and owner since 2024 unknown: kept on WATCH), Delli, Evergreen Life, Gr3n, Grabr, InCarey, Navia Benefit Solutions, Navigator By Brightwell,
+Red Nucleus, Sresta's 24 Mantra, Uni-Mate, VIT, Vivarte, Wonbang Tech, Woori B&B.
+Worth a second look if a figure is found: DeepDrive (funding total), Navia (4,000 employers; owner after TA), Vinnergi, VIVONIO, Stable Money.
+
+NO PAGE (written to WATCH, lead unverified): WIPAM (site 503), WizWe (site 403), WORK HERO (site returns a title only), Gr3n (site 500 twice),
+Grabr (site 403), Red Nucleus (site 429), Sresta's 24 Mantra (hosts do not resolve), VIT (no detail page found), Vivarte (no page), Wonbang Tech (503),
+Woori B&B (503).
+
+DUPS (20)
+- on the master (check.py POSSIBLE): Unibic India (= Unibic Foods India Pvt Ltd).
+- listed: SODA SANAYII (BIST, per the 2014 IFC disclosure; Şişecam group).
+- merged away / not a separate company: Navent (QuintoAndar 2021), Deed (Bonterra), Squarex (site redirects to Zscaler; acquisition not read on a page),
+  DeepCode (Snyk 2020), NaviSys (Accenture 2006), Navis (Zebra Technologies 2007), Ncc Group Sdlc (sold to Qualitest), Neff (brand exited to Mad Engine),
+  Softbank Emerging Markets (2000 SoftBank / IFC venture), Société Hôtelière de la Lagune (single Novotel vehicle, Accor).
+- not a commercial prospect: Softbank Latin America Ventures (a fund).
+- renamed: Unifaun (now nShift; researched as nShift in MAIN).
+- could not be identified: Infinian, Red Pathway, RedMed Operations, Star Analytics, UHB, Woodstock.
+
+No lead in this file had a held source as its only source (none from the held list in the launch text).
+
+REFUSED HOSTS (not requested again): rednucleus.com (429), wizwe.co.jp (403), grabr.io (403), naviabenefits.com (403), lsa-conso.fr (403).
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, businesswire.com, cfnews.net, mergr.com. crunchbase.com not fetched.
+Server errors, not treated as refusals but left after one or two tries: wipam.co.kr (503), steadfastcapital.de (503 twice), navia.com (503 twice),
+gr3n-recycling.com (500 twice), vivonio.de (503), wonbangtech.com (503), wooribnb.com (503), incarey.cn (503).
+Did not resolve from this session: www.24mantra.com, www.sresta.com (reported, nothing changed).
+WebFetch's safety check was rate-limited once for nine hosts (sptlabtech.com, redriver.com, reddyice.com, indiegogo.com, redwoodservices.com, evervault.com,
+hvcapital.com, redalpine.com, stellapps.com): each was tried once more later with WebFetch only and then answered; curl was never used.
+The Vignal press release PDF downloaded as binary and was not read (WebFetch saved a copy outside the repository on its own; I did not use it).
+
+FIGURES FROM SEARCH SUMMARIES ONLY (not counted, named in 'outstanding'): Reddy Ice revenue estimates and its Jan 2026 Arctic Glacier deal; Red River's
+Invictus purchase (Dec 2025); EMZ Partners as Vignal's owner; Navia's BEON purchase and data incident; Vivarte's break-up.
+
+GAPS: signals_checked "yes" for 14 records only; most WATCH names had one page read. check.py run on every name with and without website, without legal
+suffix and under trading names (output in the session; all NEW except those noted above; near matches DeepL, Navistar, Stagecoach, Serta are other companies).
+Scratch: scratch_h860/ (w.py helper and a1-a4.json record drafts).

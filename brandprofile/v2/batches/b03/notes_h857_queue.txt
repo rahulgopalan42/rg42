@@ -3,3 +3,20 @@ REFUSED HOSTS (not requested again, nor sister domains): radwell.com (403)
 Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt and the others named in the launch text.
 REFUSED (added): slikk.club (403). valade.fr: redirect loop (not readable). tpgengineering.co.uk: host did not resolve (reported only, nothing changed).
 Safety check rate-limited (one later attempt allowed, no curl): valtus.fr, en.trainor.no, hyperfinemri.com, hyro.ai, electron.net, glimps.re, corp.weblio.jp, gisou.com, sierra-rutile.com
+REFUSED (added): hyro.ai (403), investors.hyperfine.io (403; hyperfinemri.com had answered before and was not requested again afterwards).
+Hosts that did not resolve (guessed addresses, nothing changed, not retried): tpgengineering.co.uk, corp.weblio.jp, hygeia.net.cn.
+Other failures, not refusals: uster.com/about-us 404, gisou.com/pages/about-us 404, radiusaerospace.com/about 404, uteco.com/en/news 404, bowmark.com/portfolio 404, aol.com article 404, toutapprendre.com 503 twice, sierra-rutile.com 503 then read, en.wikipedia.org Radwell_International 404.
+
+RESULT: 80 input names, each with one line. MAIN 4, WATCH 61, DUPS 15.
+MAIN: Restaurant365 (R365; Route A, equity rounds of USD 135M 2023 + USD 175M 2024 added = USD 310M, valuation above USD 1B stated May 2023), Valtus (Route A, revenue EUR 145.5M 2025 on its own site = USD 160M), Radius Aerospace (Route C: 750+ staff, 4 plants), Sierra Rutile (Route C: about 2,700 jobs (2019), 120,000 t/y, owner Leonoil since Oct 2024; low confidence).
+DUPS: could not be identified 7 (Girissima, Wanderlust, WAO, Skyfire, Hyde, RAILTRAC, Gleam); not a separate company 5 (Eigen Technologies/Sirion, Multifonds/Temenos, Valbart/Flowserve, Simran Wind/Techno Electric, Skype/Microsoft); listed 1 (SignatureGlobal, BSE and NSE since 2023); already delivered 1 (MRI = MRI Software, b03); rights holder 1 (Toulouse Football Club).
+WATCH 61, of which 'no page' 12: Total Rail Solutions, Hydra BioSciences, MPI Research, Slikk, VALADE, Radwell, HYGEIA Medical Services Group, Hyperfair, Toutapprendre, TPG Engineering, Smartstaff, Weblio.
+FLAGS for the build:
+- Radwell (WATCH, no page) is very probably Radwell International, already delivered in b03 (check.py POSSIBLE); radwell.com refused, so no page confirmed it.
+- Hyperfine (WATCH) is probably listed (it has an investor-relations site, which refused); WARP Solution (WATCH) may be listed (Global Brain marks the exit as IPO). Neither listing was read on a page.
+- Uster Technologies (WATCH): Toyota Industries Group member since 2012; no revenue or staff figure published; whether the parent's shares still trade was not checked.
+- Gisou (WATCH): the only figure (EUR 10M sales, 2020) was seen in a search summary and is marked estimated / search snippet.
+- Search-summary figures NOT used: Restaurant365 total raised (USD 445-463M), MRI Software revenue and USD 10bn target, Sierra Rutile purchase price and 2024 suspension.
+- Echo, Slintel, Elder, Valority, Waterfront, WasteX: investor pages mark them exited without naming the buyer; current owner unverified.
+WebSearch used: 6 of 6 (Restaurant365 funding; MRI Software; Uster; Uteco; Gisou; Sierra Rutile). No held-source leads in this input. No git, no rm.
+Not done: news pages for most WATCH companies (one fetch each was spent on identity); Valtus owner (Polaris Private Equity per the lead) not confirmed on a page; safety-check rate limit hit once mid-run (each affected site tried once more later, no curl).

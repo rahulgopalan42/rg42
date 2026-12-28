@@ -1,0 +1,45 @@
+NOTES h863_queue (queue mode, 28 Dec 2026). Input: in_h863.jsonl, 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (8): Nextech (A, transaction USD 1.4bn, 2023), Distribusion (A, equity rounds added USD 119.6m), Vertbaudet (A, revenue just over EUR 300m FY2020 - older than three years),
+  FINBOURNE Technology (B, rounds GBP 70m = USD 91m), Witor's (B, revenue EUR 136m = USD 149.6m), NMI / Network Merchants (C), Riveron (C), RJW Logistics Group (C).
+WATCH (59): no route shown. Worth a second look once a figure is found: Vice Golf (Oakley Capital; ~20% EBITDA margin, no absolute revenue), SUNRATE (Series D amounts undisclosed),
+  Winback (Charterhouse, 55 countries), Rialto Capital (AUM not on its page), Baas Verkley (850 staff; being sold to Eiffage), Corporación Stein, Srinivasa Farms.
+DUPS (13): in master 2 (Fireworks = Fireworks AI; Standard Profil), already delivered 2 (Spier; STANLIB Kenya as a regional entity of STANLIB),
+  listed 2 (Disruptive Pharma - First North; Yoii - 'IPO' on investor page), not a separate company 3 (FiveAI in Bosch; Gymlib now EGYM Wellpass; Finalcad a product of Orisha),
+  not an operating company 1 (West Park, an office building), same as another input line 1 (Sunstone Eduversity), could not be identified 2 (Ridge Trail, Rivet).
+
+NO PAGE (WATCH with the lead only, nothing confirmed): NetWitness, DigitaleSeiten, GuestU, Ventab, Yest, Sukino, Gyma, Ylab, SREI International, Riedel Beheer, Intellisys,
+  Distil Labs, Vibalogics, Nextway, Younghwa Tech, Interleukin Genetics.
+STATUS DOUBTFUL (WATCH; may be sold, merged, listed or closed - nothing on a page read, so not put with the duplicates): Young Woo DSP (site has an IR menu: listing to check),
+  Yest, Ylab, Younghwa Tech (Korean venture holdings: listing to check), Interleukin Genetics (lead text says 'Public'), NextCapital, NexTraq, Next Gear Solutions (former holdings of
+  their investors), Disperse (Northzone: 'Acquired'), Nexus Systems (site redirects to bottomline.com/nexus), Intent Media (domain now unrelated posts), Integrian, IntelliCare,
+  Interact Commerce (old venture holdings, no status), Ridgeway Group (2008 list entry only), Wessel-Werk (owner unknown since 2006), Verdant Minerals (delisting planned 2019, not confirmed).
+
+REFUSED HOSTS (not requested again): vertbaudet.com (403), fiercehealthcare.com (403), riedel.nl (403), nextcapital.com (403).
+Not requested at all (standing list): sec.gov (leads of Rhino Labs, Rialto, Ridge Trail, Riedel Beheer, Riveron, Rivet, RJW), unquote.com (Ventab, Verkley, Vertbaudet, Vestia, Vibalogics,
+  Vice), portugalventures.pt (GuestU), businesswire.com, mergr.com, cfnews.net, finsmes.com (seen in search results, not opened).
+Server errors, left after one try: riveron.com 503, yest.co.kr 503, yhtec.com 503, srei.com 503, vibalogics.com 503, sphinxglass.com 500; 404: netwitness.com/about/, nmi.com/newsroom/,
+  nextech.com/company/news, wint.se/om-wint, ratos.com/en/companies/, axcel.com/investments, rialtocapital.com/about-us, en.wikipedia Marshall_Motor_Holdings.
+Did not resolve (guessed or listed addresses): dimension10.com, labstein.com, wichard-groupe.com. This is a report, not a request to change settings.
+WebFetch safety check rate-limited once for charterhouse.co.uk, oakleycapital.com, axcel.com, ratos.com, avcj.com, rialtocapital.com: each tried once more later by WebFetch only (no curl).
+orrick.com timed out once, then opened.
+
+WEBSEARCH: 6 of 6 used (Nextech/TPG; FINBOURNE funding; Vertbaudet revenue; Distribusion funding; SUNRATE funding; Riveron). Figures seen only in search summaries were not
+  used (Vertbaudet EUR 330m and USD 347m; Distribusion database totals; SUNRATE valuation range; FINBOURNE debt facility; Riveron/Cuesta partnership).
+
+POINTS FOR THE BUILD
+- FINBOURNE: the law-firm note says 'more than GBP 100 million' after a 'secondary funding round' (Sept 2024). Secondary share sales are not equity funding and the page does not
+  say which it was, so only Series A GBP 15m + Series B GBP 55m are counted (Route B). If the second round is confirmed as new equity it becomes Route A.
+- Distribusion: no page-stated total; three rounds added (EUR 6m 2016, EUR 30m 2022, USD 80m 2024). tech.eu was opened only as an ordinary article (FINBOURNE), not its data address.
+- Vertbaudet: FY2020 figure from a 2021 trade-press article; owner Equistone from that article (exclusive talks) and the title of Equistone's notice (its page now redirects).
+- Nextech: USD 1.4bn is the price agreed in July 2023; closing not confirmed on a page read; Francisco Partners (seller in 2019) lists it as exited.
+- NMI: USD 700bn is payments volume, not revenue; Route C rests on volume, merchant count and three buyout owners. On the user's older 48-tab sheet (allowed).
+- Riveron: revenue USD 170m is one third-party estimate (Umbrex), marked estimated; route C on staff/offices (H.I.G. page, 2023) plus that estimate.
+- RJW: identification with the BDC filing's 'RJW' is by name only; owner not read.
+- Witor's: USD 149.6m at EUR 1.10, just under the Route A line; undated figure on the owner's page.
+- Vestia: Sentia group figures on its page were NOT used for the subsidiary. Baas Verkley becomes an Eiffage unit when the sale closes (expected Q1 2027).
+- Intelligence Node: Omnicom unit (own brand kept): WATCH, no figure.
+- The news page was read for FINBOURNE, RJW (about page awards only), Witor's; not available for Nextech, NMI, Riveron, Vertbaudet, Distribusion (signals_checked 'no').
+- F1 ties: check.py run on every input name, with website where the lead gave one, and on trading names (NMI, Vice Golf, Baas Verkley, Witor's, Rialto Capital, Lab Stein, Spier,
+  STANLIB, Srei, smava, Five, Sunstone and others). No F1 PARTNER answer.
