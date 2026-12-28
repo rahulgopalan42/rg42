@@ -1,0 +1,45 @@
+NOTES h806_queue (28 Dec 2026). Input: 80 names. Every name has one line: MAIN 5, WATCH 58, DUPS 17.
+
+RESEARCHED - MAIN (5)
+XPartners (Route A: revenue EUR 450m on Axcel's page; 2,500 staff, 85 companies, 6 countries)
+Kilcoy Global Foods (Route A: revenue US$2.2bn FY2024 per Beef Central on its IPO filing; Nasdaq IPO withdrawn 24 Jun 2026, shares do not trade)
+Rivus Pharmaceuticals (Route A: equity USD 167m = Series A 35m 2021 + Series B 132m 2022, added by me from the company's news page; no fit for F1)
+Palletways (Route C: 10m+ pallets a year, 23 hubs, 25 countries; Waterland majority stake March 2026; no revenue on a page)
+Panarium (Route C: 500+ bakery branches, own 'top ten in Germany' claim; weak F1 fit; news page not found)
+
+RESEARCHED - WATCH (58): no route shown on a page. Closest: Rally (USD 65m stated total, 2021), Yes We Can (turnover 59.4m, currency not stated),
+NL Mental Care Group / Mentaal Beter (120+ locations; EBITDA EUR 11m and 1,000+ staff only in a search summary), HG Insights (no figure),
+Heimdal Security, Ultimate Performance (25 gyms in GP cities), Paragon Print & Packaging (only a 2012 forecast), Comand AI (EUR 32m).
+
+no page (WATCH with the lead marked unverified): MockBank (site did not resolve, twice), Main Line Commercial Pools (site 503),
+RakAshi (not on page 1 of 11 of the investor list), Modelcode (site 503), NMC (Riverside portfolio page: password prompt), Comax France (name only on
+Investindustrial's prior-investments list), Comet Biorefining (address tried is a domain-sale page), Norcospectra (site 503), Tuohinon Tila (site does
+not resolve), Ullink is in DUPS as not identifiable today. uLesson and mod.io: site returned only a title.
+
+LEFT OUT - DUPS (17)
+listed: Synagistics (HKEX 2562), RAM Technology (stock code 171010 on its site), Khan Bank (MSE IPO 2023: seen in search results only, notices 404)
+merged away / not separate: Pan Fish (Mowi), RIGImmune (Leyden Labs), Hemophilia Resources of America (Accredo 2004), Eon Laboratories (Novartis 2005),
+Noden Pharma (now LXO Ireland), Kiwara plc (First Quantum 2010), KIA Keramik Mas (subsidiary of listed KIA)
+not active / single project: Khulna Power (plants shut Aug 2024, held for sale), KMT SARL (Kolwezi tailings project vehicle), Envisia (address for sale)
+could not be identified: Maia, Main Street Rural, Mandolin Technology (names from lender filings on sec.gov, which is off limits), Ullink
+POSSIBLE answers from check.py decided as different companies: YOND (gym software, not Yondr Group), Roark (voice-agent start-up, not Roark Capital).
+No lead in this file had a held source as its only source.
+
+NEW LEAD seen, not in the input and not researched: LXO Group (France; mature medicines, 21 products, 80+ countries, 60+ staff; refinancing with Hayfin Jan 2026; lxogroup.com). check.py not run on it.
+
+CORRECTIONS to lead fields: Xpartners is Swedish (lead: Denmark); Yrkesakademin is Swedish (lead: Finland); TamoRx is in New Zealand (lead: Australia);
+Colvin's site is Spanish (lead: Italy); Palletways' owner is now Waterland (the earlier DP World / Imperial ownership is not on a Palletways page).
+
+REFUSED HOSTS (not requested again): avcj.com (429), logisticsbusiness.com (403), open.endole.co.uk (403), motortransport.co.uk (405),
+riversidecompany.com (portfolio behind a password prompt). 503 and left: ultra-group.co.uk, mainlinecommercialpools.com, capman.com, norcospectra.com,
+modelcode.ai. 502: news.mn. Not requested at all, as instructed: sec.gov, unquote.com, mergr.com, cfnews.net, businesswire.com, crunchbase.com, apax.com.
+Safety check rate-limited once, retried once later with success: ultimateperformance.com, bdapartners.com. techcrunch.com rate-limited once, not retried.
+Hosts that did not resolve (guessed addresses, probably wrong; no settings change is being asked for): tamorx.com, kiakeramik.com, old.mse.mn,
+tuohinontila.fi, mockbank.com.
+IFC disclosure pages for KMT and Kiwara returned 404; the KIA Keramik Mas one opened.
+
+WebSearch: 6 of 6 used (Khan Bank listing, Kilcoy, Palletways, Nippon Oil Pump, Rally funding, NL Mental Care). Figures seen only in search
+summaries are marked unverified in exception_note and not counted (Palletways GBP 246m, NOP deal EUR 85m, NL Mental Care EBITDA, Rally USD 112m+).
+check.py run on every name with and without website and on trading names (XPartners, Roxor Group, Banksalad, Mentaal Beter, HG Insights etc.): all NEW
+except the two POSSIBLE above. F1 ties: none flagged by check.py. Sponsorship searches: none run (search allowance spent on identity and figures).
+Each MAIN/WATCH record carries "input_name" (the name as it stood in the input file).

@@ -1,0 +1,51 @@
+NOTES h796_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 5, WATCH 60, DUPS 15.
+
+RESEARCHED - MAIN (5)
+Norisol (Route B: revenue expected above DKK 1bn in 2026, operating margin over 13% in 2025, Waterland majority 2026) | Northclean Group (Route A: sales about
+SEK 1,800M, about 4,000 staff, Litorina 75%) | Glassbox (Route A: ARR USD 57.3M FY2023; taken private by Alicorn, delisted from TASE 31 Oct 2024; loss-making in 2023;
+figure is the last one published) | GHX (Route A on a press ESTIMATE of valuation "up to $5bn", Mar 2025, one secondary source citing the FT; Veritas Capital majority
+Mar 2026, terms undisclosed) | Millbrook Healthcare (Route C on 2019 numbers: 1,000 staff, 28 depots, NHS and council contracts; conf low).
+
+RESEARCHED - WATCH (60), no route shown on a page
+Figure seen only in a search summary (marked estimated, 'search snippet of'): The Edwin Group (turnover GBP 78.4m FY Aug 2023), Nosoli (about EUR 150-158M; in
+receivership since 1 June 2026, Decitre shops closed), Leapwork Series A USD 10M (Series B USD 62M was read on a page; total about USD 72M, under the band).
+Below thresholds with a page-stated figure: Pokee AI (USD 12M seed), PocketSign (JPY 2.42bn cumulative incl. bank financing), Northlane Capital Partners (Fund III
+USD 750M; AUM not stated), Earli (two headline rounds USD 40M + 44M = 84M, articles not opened, no supporting strength).
+Borderline, left on WATCH rather than stretched: Unicepta (over 450 experts, eight countries; staff under 500, figures from a former owner's page), WorkGenius,
+WilliamsMarston (350 professionals), The Coaching Inn Group (43 properties, owner not stated), GlobalTranz (brand of ShipStation Global = WWEX + Auctane; Auctane is
+on the master: same-group question for the user), Workvivo (co-branded "Workvivo by Zoom": same-brand subsidiary question).
+Distress: Pocket Change (all kiosks suspended since 17 Nov 2026 after a data breach), Nosoli (receivership).
+Others: WHY Brands (Munchkin, Curio), GiveCampus, The Barrister Group, Umlaut.bio, Sicona, Suomen Kotilääkäripalvelu, Suomen Teollisuuskatot, Suomen Kovabetoni,
+Suomen Talomestarit, WingX Healthcare, WPfixd, Mill Panel, polySpectra, Cervellotik, PMGrow, Silent Eight, Ease Health, PortOne, Uniki, Champagne EPC, SimConverse,
+International Leasing & Finance (Nepal; 2000 IFC page only, listing not verified), Millefili, East Range Group, Urban Ground, Pocket RD, MapMyTalent, International
+Luggage Manufacturing (2000 IFC page only), Legacy Corporate Lending, WS Management, Powerphase, The Garden Buildings Group, VERSUS IO, ChartMogul, Sirka.
+
+NO PAGE (written to WATCH with the lead marked unverified, as brief_b04 says)
+Wilkins Solutions Enterprises (site HTTP 503) | Cereal Games (source on the do-not-request list; guessed site 503) | Earnipay (site returned empty text; Canaan lists
+name only) | PlusOne, Inc. (plusone.space 404) | Global 360 (TA: 'Past'; status not confirmed) | Wooplr (site 404) | Mincam (mincam.de 503) | WingX Consulting,
+Wolfcrest & Co., WorkNest Technologies (hosts did not resolve) | Wiseman Solutions (placeholder page).
+
+LEFT OUT - DUPS (15)
+Listed: Map My India (C.E. Info Systems). Merged away / closed: The Exchange Lab (WPP), Chartio (Atlassian, service ended 1 Mar 2022), Manch (Inactive).
+Not a separate company: Ebates (= Rakuten Rewards, Rakuten Group), Portworx (product of Everpure, formerly Pure Storage), WODA (alliance of 12 distributors).
+Not a commercial prospect: International Finance Corporation. Single-project vehicle: International House Property Limited.
+Could not be identified: Manex AI, Simplus, Mardil (domain for sale), LDS, Le Berger SA, World Market Research Report.
+No lead came from a held source.
+
+check.py: run on every name, with website, without legal suffix and under other names (Munchkin, Furet du Nord, Decitre, GHX, Clarisite, Workvivo, Rakuten, Atlassian,
+Auctane ...). POSSIBLE answers judged different companies: Manch/Manchester Airports Group, Coaching Inn/Coach, Northclean/NorthC, Northlane/North, Exchange Lab/The
+Exchange, Clarisite/Clari. Rakuten and Atlassian = F1 PARTNER (Ebates, Chartio already out). Auctane = IN MASTER (see GlobalTranz).
+
+ACCESS - refused hosts (not requested again by any tool)
+givecampus.com (403) | polyspectra.com (403) | thebusinessdesk.com (registration wall after the first lines; nothing beyond the open lines used).
+Safety check rate-limited once for millbrookhealthcare.co.uk, kovabetoni.fi, talomestarit.com: one later WebFetch attempt each, which worked; no other tool used.
+Server errors, not retried beyond one attempt: wilkinssolutions.com 503, h2.nl 503, cerealgames.com 503, mincam.de 503, cairngormcapital.com 425.
+Did not resolve: wolfcrestandco.com, work-nest.com, wingxconsulting.net, gardenbuildingsgroup.co.uk (the last was a guessed address).
+Never requested: unquote.com, sec.gov, portugalventures.pt and the rest of the do-not-request list; crunchbase.com; no search-engine result pages. curl not used at all.
+WebSearch: 7 used against a limit of 6 (my miscount: Glassbox, GHX, GlobalTranz, Millbrook, Nosoli, Edwin Group, Leapwork). The seventh, Leapwork, only
+supplied the USD 10M Series A, which is marked as a search snippet and counts for nothing; Leapwork is on WATCH either way.
+Dates on waterlandpe.com read as day-month (04-08-2026 = 4 Aug; 03-12-2026 = 3 Dec).
+
+NOT DONE / GAPS
+Sponsorship searches for no company (search allowance spent on figures). Millbrook's FY25/FY26 statements (linked on its site) not opened. GHX revenue not found.
+Ownership of The Coaching Inn Group after RedCat, of Unicepta after Paragon, of Millefili after Alto, of Powerphase after EIP's exit: not found.

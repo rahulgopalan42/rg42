@@ -1,0 +1,44 @@
+NOTES h793_queue (queue mode), 28 December 2026. Input 80 lines; every input name has one line.
+
+RESEARCHED
+MAIN (5): Mehler Systems (input: Mehler Vario System; Route C: 1,600+ staff, sites in 7 countries, DPE portfolio company),
+  TC Group (Route A: turnover 180m+ on its own page, currency and period not shown; Inflexion since 2023),
+  NXO (input: NextiraOne; Route A: EUR 330M revenue 2024; subsidiary of Fayat, which is IN MASTER: kept and marked),
+  La Comarca Meats (Route A: EUR 300M+ sales on its own site, year not given; Jisap group),
+  Meilleurtaux (Route A on a FY2019 revenue above EUR 200M, flagged as old, plus indicators: 350 agencies, 3M users; Silver Lake majority).
+WATCH (55): no route shown. Worth a second look: Inecobank (net profit AMD 29.61bn in 2025 on one press page; own site refused),
+  Dusty Robotics (USD 66.5M added from three rounds to 2022; a later round would pass USD 75M), cargo.one, Phrase (formerly Memsource),
+  Tax Systems / Alphatax (owner and listing status not confirmed), Geoforce, Genesee Scientific, Tresu, vFairs.
+  Doubtful whether still independent (status not on a page): Durata Therapeutics, Gerber Scientific, Perpetua (investor says exited), CareDox.
+  Distress: Arteb (judicial-recovery notice in its site footer).
+no page (WATCH, lead figure unverified): Semantics3, US Commercial Capital Inc., Uvidense, Veneta.com, VidScale, Sto-Rahoitus Oy,
+  Nexpring Health, L.A. Specialty Produce.
+
+LEFT OUT (DUPS, 20)
+listed: Industrial Milk Company (IMC S.A., Warsaw).
+already delivered: nicko tours AG (as Nicko Cruises).
+merged away / closed / not separate: Velotio (now R Systems), PipelineDB (Confluent), Piston Cloud (Cisco), TCL Group (idverde),
+  Icollantas (Michelin subsidiary, production ended 2013), UserZoom (UserTesting / Auros), Vencore Labs (Perspecta / Peraton; NOT confirmed
+  on a page: both pages failed), SEQTA (site redirects to a Tes product page; Tes page 503).
+not a commercial prospect: Newcastle University. Passive fund: Industries Venture (Indus Venture Fund II; IFC page not opened).
+could not be identified: Kwol, KWOR, KWOR I, Gers, Menu, Seminal, LuckyPai, pHydrogen.
+held-source leads: none in this input.
+
+check.py: run on all 80 names with and without website and legal suffix, plus trading and parent names. POSSIBLE hits judged different
+companies: Sten & Co (not Stena AB), Vanguard Medical Group (not Vanguard), Carol (not Carolina Herrera / Carollo). Fayat (NXO's parent) IN MASTER;
+Auros (UserZoom) IN MASTER; Peraton IN MASTER; Silver Lake (Meilleurtaux's owner) already delivered; Worldwide Clinical Trials already delivered.
+No F1 tie found for any MAIN record.
+
+REFUSED HOSTS (not requested again): uvidense.com (402), inecobank.am (403), veneta.com (403).
+Not requested at all (standing list): unquote.com, sec.gov, altor.com, astorg.com, cfnews.net, mergr.com, businesswire.com; crunchbase.com.
+Server errors, not refusals (503, tried at most twice): laspecialty.com, tes.com, gerbertechnology.com, perspectalabs.com.
+Did not resolve in this session (reported only): www.semantics3.com, www.sto-rahoitus.fi.
+Domain-for-sale redirects (not followed): usccapital.com, vidscale.com.
+404: several guessed About pages; IFC disclosure page for Icollantas; pinotbio.com/en/index.php; 3one4 Lumio profile.
+
+WebSearch: 6 of 6 used (Meilleurtaux owner; KWOR/KWOL; NXO-NextiraOne; Inecobank; Icollantas; Mehler Systems owner).
+Figures seen only in search summaries and NOT used as figures: Mehler Vario System EUR 100m / 600 staff (2020), Mehler sale process about EUR 2bn,
+Meilleurtaux deal EUR 700-800M, Inecobank equity USD 287M. They are named in `outstanding` only.
+
+Not done: news pages for WATCH records; only the first 13 of 116 La Comarca news items; no AMD conversion (rate not in the brief);
+sponsorship searches (search allowance spent on identification).

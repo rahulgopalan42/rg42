@@ -9,6 +9,10 @@ vanparys.be, portugalventures.pt). Pending: h751-h765; next qh.py number 766. Ch
 The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:18 ("Sensitive Information Leakage"; it had run
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
+Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:25): h808-h822.
+Pending: h823-h840; next qh.py number 841. Finished and logged by 05:25: h793-h807. Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
 
@@ -224,6 +228,40 @@ Next Biomedical and Groupe Berkem (listing unconfirmed), h772. Implus (press est
 Mademoiselle Desserts (left out as trading under Emmi's brand on a site redirect only: confirm), h774.
 USALCO (MAIN on an analyst's transaction estimate: counts for nothing), Dandy (funding from one article plus a tracker), Rio Energy
 (Equinor unit, own brand: marked), Glass Egg (studio of delivered Virtuos: pair review), NGeneBio and JAKA (listing unconfirmed), h773.
+Insigneo, Wellington-Altus, Succession Wealth (AUM, assets under administration or advised: not revenue), h777, h782, h790. Grupo Minsa
+(possibly listed), h777. Arxada (debt restructured 2026: distress), ONE MEDIA (out as listed on an investor's IPO label only: confirm),
+h782. Intelerad (GE HealthCare unit, own brand: marked), Addo Food (probable master repeat via Compleat: pair review), h779. MaxiCoffee
+(Lavazza unit, parent on master: marked), Vetrerie Riunite (alias VR Group answers IN MASTER: pair review), Riso Gallo (snippet), h778.
+Hesburger (chain sales, not consolidated revenue; former Russia / Belarus operations: held for the user in hold_extra.txt), Portea
+(funding rests on a quoted database), h783. FloWorks (sale to listed Ferguson, closing unconfirmed), WSHB (press estimate), h784.
+Mistertemp' and TBAuctions (owners unconfirmed), Zenith Products (possible master match), h785. Fortegra and Michael Foods (parents'
+listings not read), Hoteles City Express (out as listed on its S.A.B. legal form alone: confirm), h786. Kid Distro (probably master
+DistroKid), Sulmara, Sunswap, Furi (leads from investor site maps: check the site maps are among the kept v02 ones), h790. Froesunda
+(WATCH; revenue a search snippet of allabolag.se, a quarantined site: drop that source), h788. Distyl AI (DST Global in its round;
+DST itself is a user-decision hold, Distyl is not), TelevisaUnivision (USD 4.83bn: Grupo Televisa, listed, holds part: marked), h787;
+ACCESS: the h787 researcher requested one vispero.com address after its unit freedomscientific.com refused (404, nothing read or
+used); from h793 the launch wording names a parent's and units' domains as covered by a refusal. check.py matches any name containing
+"India" to Hamdard Laboratories (bug, h791: FIXED 28 Dec, see launch_log.md); new lead DriveTime Automotive, h791. MEDIFOX DAN (also in
+h727: merge; ResMed unit, own brand), KPS Global (parent Viessmann on master), BluSky (input KPSKY, inferred), PharmAbcine (listing
+unconfirmed), PharmaX (out on an investor's IPO label only: confirm), h792.
+NXO (Fayat unit, parent on master: marked), Meilleurtaux (FY2019 figure), Vencore Labs and SEQTA (DUPS on redirects or lead data
+only: confirm), h793. Vetopia (no year), Odyssey Behavioral Healthcare (press estimate of EBITDA), OASE (a 2017 forecast only: counts
+for nothing, move to WATCH), Lightbeam and Eikon (identities assumed), h800. Tessner Gruppe (2014 revenue; XXXLutz reportedly took 50%
+of Roller), Stockbit / Bibit (legal link unconfirmed), Loparex (no revenue page), h803. E2 / Endovascular Engineering (total found by
+a seventh search, one over the limit: kept, fact-check), Plasmapp (listing unconfirmed), h795. Noucor (revenue a projection: counts for nothing), Goat (owner unconfirmed), Lendio (USD 108.5M mixes debt and
+equity: not counted), h797. MediBuddy (funding total rests on a database: counts for nothing), Omnicare (currency not stated), Oikos
+Group (2020 only), GoGuardian (2021 valuation; input Liminex), Lignetics (link to the input inferred), Omega Pharma (owner unconfirmed), h801.
+Kuwait Energy (owner unconfirmed), Hillstone (listing on search results only), Unique X (owner and seat not on a page), h807. Lido Advisors (MAIN on AUM USD 46.4bn: AUM is not revenue, counts for nothing), h799. Optisport (revenue on liza.nl, a register-data aggregator: a database row unless a filing states it),
+Wessels Bouwgroep and TMG Group (just above the line, one page each), Tiara Marga Trakindo and New Immo Group (DUPS as holdings, not
+page-confirmed), h804. MAI Capital Management (check the figure is not AUM), NIBC Bank (parent backing and a paid sponsorship
+only: may belong on WATCH), oXya (owner unconfirmed), Oxoid Remel Microbiology (Astorg carve-out: second look), new lead Tix Travel
+Group, h805. GLG (encyclopaedia figure), MEOGROUP = Meotec (search title only), VisionLabs (WATCH; Russian origin unconfirmed: hold if
+it is), h794. Mobius Life (assets under administration: counts for nothing), Leaf Home (input LHS inferred), Nuova Castelli (Lactalis
+unit, parent on master: marked; 2018), The Pallet Network (2017; owner unconfirmed), h798. TBC Bank Uzbekistan (listed parent's brand, not wholly owned: kept, marked; subsidiary question), Qube
+Cinema (owner named SPI Group, an Indian cinema group: confirm it is not the Stoli SPI Group hold), h802. Kilcoy Global Foods (Nasdaq
+IPO withdrawn June 2026: still unlisted), XPartners (figure on an investor page), Khan Bank (WATCH; listing seen only in search results),
+new lead LXO Group, h806. GHX (valuation a press estimate only), Glassbox (now unlisted: confirm), Millbrook Healthcare (2019), GlobalTranz
+(parent merged with Auctane, on master), h796.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

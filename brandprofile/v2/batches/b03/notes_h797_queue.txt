@@ -1,0 +1,47 @@
+NOTES h797_queue (queue mode), 28 Dec 2026. Input 80 names; every name has a line.
+MAIN 5 | WATCH 55 | DUPS 20.
+
+RESEARCHED - MAIN (route)
+Noucor (A, revenue: about EUR 200M expected for 2026 after buying HELM Pharmaceuticals; a projection in the law firm's deal notice, marked estimated)
+Goat / The Goat Agency (C: 750 staff, 41 markets, enterprise clients; owner not confirmed on a page, probably WPP)
+Zattoo (C: 2M monthly users, 220+ staff, 11 countries, operator customers; majority TX Group, listed)
+Youse (C: 2M+ contracts, 7,000 brokers, CAIXA group backing)
+Lendio (C: USD 17bn financing facilitated, 100+ lenders; the USD 108.5M 'total funding' is debt plus equity, so NOT counted as equity; only USD 31M equity read)
+
+RESEARCHED - WATCH with a page read (no route shown)
+Expana (ex Mintec), LegitScript, Suutari Yhtiöt, XB Software (founded in Minsk: compliance check), Xelya (EUR 30M revenue), UROTEC, Markato (USD 6M raised),
+Sirsak, NovaKamp (Syria projects: compliance check), InterNexa, MIR (identity not confirmed), Len The Plumber, SwanIT, ZORGI (ex Xperthis), The Good Care Group,
+Vacis, Check & Visit, Markopolo AI, Intersea Farms de Venezuela, Lendflow, Symaga, YoanOne, Eco (USD 94.5M over three 2021-or-earlier rounds: Route B band but no
+supporting strength found, left on WATCH), ProLynx, Hobs Group (GBP 25M), Point One Navigation, Marqo, Interseguro (own listing to be checked), Päijänne-ovet,
+Yuki (Visma), Zaelab, Ecologi, Promentis, The Insights Family, Valokuitunen, Chefclub, Masai School, Novétude, Mobilhouse (part of Conrum), Sähkölehto,
+Propeller Bio, noventic group.
+
+NO PAGE (WATCH line written with the lead's figure marked unverified)
+XJGames (site does not resolve), Sitemate (403), Mirabelle (lead on unquote.com; Auctus address 404), Yalantis (403), Cheerz (page returned title only),
+Skelter Labs (404), Novepan (parked domain; Sagard list loads by script), MJ Wilson (503), Z-Axis Tech Solutions (domain for sale), Skor (ACV page empty),
+InverCap (site empty), ZAPTA Technologies (403), ZAR (site 'coming soon').
+
+LEFT OUT (DUPS)
+listed: International Paper APPM (now Andhra Paper), Point Mobile, Novem.
+not a separate company / merged away: Wyndham Capital Mortgage (SoFi 2023), Echopass (Genesys 2013), Globe Wireless (Inmarsat 2014), Poynt (GoDaddy),
+Chauffeur Privé (Kapten / Freenow / Lyft), XP Asset Management (XP Inc.; not confirmed on a page), Prevail (Eli Lilly 2020), Valispace (Altium),
+Pokelabo (merged into WFS, GREE, 2025), GMI (WPP 2011), Poetics (M&A exit, buyer not named).
+could not be identified: ECI Acquisition Holdings, Globopolis, Globus Events, Leo BuyerCo, Ecton, Go Media.
+No lead came only from a held source. No sports rights holder, public body or F1 partner among the names. check.py: all 80 NEW except Ecologi
+(POSSIBLE Ecolog International: a different company).
+
+REFUSED HOSTS (not requested again): genesys.com (403), xpasset.com.br (403), yalantis.com (403), zaptatech.com (403), tx.group (403), fintechfutures.com (403),
+sitemate.com (safety check rate-limited, then 403 on the single later attempt).
+Not requested at all, as instructed: unquote.com, sec.gov, mergr.com, businesswire.com, finsmes.com, crunchbase.com.
+Did not open for other reasons (404 / 503 / DNS / empty): wyndhamcapital.com 503, swanit.fi 503, mjwilson.co.uk 503, capman.com 503, poetics-ai.com 503,
+suutariyhtiot.fi and xjgames-official.com (did not resolve), novem.com/en/investor-relations (rate-limited; home page read later), expanamarkets.com/about-us 404,
+symaga.com/en/symaga-group 404, pointmobile.com/en/company/about 404, lendio.com/about 404, skelterlabs.com/en 404, greathillpartners.com/portfolio 404,
+auctus.com/en/portfolio 404, IFC Internexa project page 404, sofi.com and inmarsat.com guessed press addresses 404, en.wikipedia.org/wiki/Andhra_Paper 404,
+invercap.com.mx, acvcap.com/portfolio and cheerz.com (no text), sagard.com/portfolio (list loads by script), zar.sk (placeholder).
+
+WEB SEARCHES: 6 of 6 used (Lendio funding; Noucor revenue; Eco funding; Mintec / Expana; noventic; Globe Wireless and Echopass). Figures seen only in a
+search summary were not recorded unless the page was then opened (Noucor: Gleiss Lutz page read; Lendio: finovate and Lendio pages read; Eco: TechCrunch and
+Latham pages read; the USD 94.5M Eco total itself was only in a summary, so the rounds are listed and added instead).
+
+GAPS: no news page read for most WATCH companies (signals_checked 'no'); owners unconfirmed for Goat, noventic, Novétude, Valokuitunen, Expana HQ;
+no sponsorship search was possible within six searches.

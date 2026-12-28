@@ -1,0 +1,47 @@
+NOTES h799_queue (28 December 2026). 80 input names: MAIN 6, WATCH 59, DUPS 15. Every input name has one line.
+
+RESEARCHED - MAIN (6)
+Lido Advisors (Route A, AUM USD 46.4bn on its own page, undated); Nuts Groep (Route A, revenue over EUR 1.1bn, FY2022: older than three
+financial years, newer annual reports listed but not opened); EDME Insurance Brokers (input "Edme Services"; Route C: 600+ staff, 21
+offices, INR 6,000 crore+ premium placed); Moore Belgium (Route C: 2,000+ staff, 60+ offices); Thinventory (Route C: 46,000 lockers,
+300+ customers; being merged with DANX Carousel under Axcel, December 2026); Nylacast (Route C: 530-600+ staff, 6 sites, 50+ countries).
+
+RESEARCHED - WATCH (59): no route shown. Closest to a route:
+Motocard (EUR 80M+ sales FY2022, 378 staff, 20 stores in 4 countries; Route B band but no supporting strength read; own site refused);
+Tammer Brands (EUR 90M turnover, year not given); Minlay (400+ staff, 4 countries); Gravity Oilfield Services (1,300 staff / 65 sites
+only on a former investor's undated page; sold to Firefly Capital in Aug 2026); O2Feel (Roland-Garros partnership, no figures);
+Thompson & Morgan (only a 2017 combined-group turnover); Istmo Re (USD 150M premiums in 2012; site offline); Think Money (no figures read).
+
+NO PAGE (WATCH, lead figure unverified or none): zuro (domain parked, for sale); Egypt Projects (site under construction);
+Shiseido Interactive Beauty (domain did not resolve); Circular Unity (lead only on portugalventures.pt, do-not-request list);
+Thomas Sanderson (own site 403); Grand Fitness Partners (empty page); Verelst International (verelst.be 403; investor line only);
+Montuotojas (own site 503 twice; press release 403; only a search summary).
+
+LEFT OUT - DUPS (15)
+In master / delivered: EigenLayer (Eigen Labs), LifeStyles (LifeStyles Healthcare), Ispat Karmet OAO (delivered as Qarmet).
+Closed or merged away: Edmodo (shut 2022), Mastree (Unacademy), Granify (Bazaarvoice), Ispat Industries (JSW Steel, listed),
+ISMT Limited (merged into Kirloskar Ferrous, listed; from an exchange filing as shown in search results).
+Not a separate company: Thomas Fudge's (brand of Fox's Burton's Companies).
+Could not be identified: Vatus, Graffigna, Lifelong Learner, Lifestyle, Power Technology (probably Power Laser Technology Inc.,
+also in this file), NWG Service Holding (sold to an industrial company in 1998).
+No lead came from a held source.
+
+REFUSED HOSTS (not requested again): motocard.com (403), thompson-morgan.com (403), thomas-sanderson.co.uk (403),
+globenewswire.com (403), verelst.be (403). Not requested at all (do-not-request list): unquote.com, sec.gov, altor.com,
+portugalventures.pt. crunchbase.com not fetched.
+Did not resolve in this session (reported, nothing changed): www.equistone-partners.com, shiseidointeractive.com, www.nutricafes.pt.
+503 (left after a second try): montuotojas.lt, aref.es. WebFetch safety check rate-limited once for edmeinsurance.com and
+talleresgarrido.com; each opened on the single later attempt.
+Parked or dead: zuro.us (redirects to a domain-sale page, not followed), istmore.com ("website has been stopped").
+
+WEB SEARCHES: 6 of 6 used (ISMT, Motocard, Thompson & Morgan, Vatus, Think Money, Montuotojas). Figures seen only in search summaries
+were not written as reported figures (Motocard's was then read on the soymotero.net interview page).
+
+NOT DONE / WEAK POINTS
+- Investor portfolio pages often showed only the first page (BGF, Livingbridge, Waterland, General Catalyst, Gobi, ACV), so for
+  several start-ups the investor is "per the lead" only.
+- News or dated items were read for 16 records (signals_checked yes); for the rest no news page was opened or none exists.
+- Ownership is "requires verification" for Lido Advisors, Moore Belgium (Waterland per the lead headline only), Nylacast (Equistone
+  lists it; status not shown), O2Feel (Naxicap exited), Citilog, Vendor, Nutricafes.
+- Mave Health, Maxim AI, Maximize Money, Quarry Thera, Proviva: investor page only; own sites not opened.
+- check.py run with and without website, without legal suffix and in English form; brief_check.md not available.

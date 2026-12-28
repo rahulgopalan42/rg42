@@ -1,0 +1,54 @@
+NOTES h798_queue (queue mode, 28 Dec 2026). 80 input names, every one has a line.
+MAIN 5 | WATCH 62 | DUPS 13. WebSearch used: 6 of 6. Python: system python3 (the venv named in the briefs does not exist).
+check.py run on every name, with and without website, and on aliases, parents and English forms.
+
+RESEARCHED - MAIN (5), all low or medium confidence; read the caveats before a build
+- Leaf Home (input "LHS"): Route C: 5,400+ employees and 280+ offices in the US and Canada (own site), US$4bn private debt financing and "largest DTC residential
+  services provider across North America" (Latham & Watkins release, 8 Sep 2025); owner Gridiron Capital. CAVEAT: the input is a bare borrower name in a Morgan
+  Stanley Direct Lending filing; reading "LHS" as Leaf Home (ex Leaf Home Solutions) is MY INFERENCE, no page confirmed the borrower entity. Leaf Home itself is
+  NEW in check.py and qualifies on its own pages. No revenue figure read; newsroom address 404.
+- Nuova Castelli: Route A revenue EUR 460M for 2018 (ESM Magazine, June 2019): OLDER than three years. Bought by Lactalis in 2019; parent Groupe Lactalis is IN
+  MASTER (kept and marked, as for other such subsidiaries: the user's open question). Not confirmed that it still trades separately.
+- Mobius Life: Route A on assets under administration c. GBP 17bn (Phoenix Equity Partners news page): AUA on a pension investment platform, not discretionary
+  AUM, and the figure is from 2019-2020. Whether platform assets count as AUM is a judgement for the build.
+- The Pallet Network: Route A revenue GBP 119.5M for 2017 (LDC case study): OLDER than three years; sold to Eddie Stobart Logistics in 2018, current owner not
+  confirmed (if Culina Group, that is on the master).
+- Van Losser: Route B revenue EUR 105M (Egeria page, year not stated) with stated strong growth, 400+ FTE, 15 locations; Dutch-only installer, low fit.
+
+RESEARCHED - WATCH (62; the list below names those with at least one page read, including three thin ones repeated under 'no page'): Van Dijk Food, Chemitek, Nowocoat Industrial, Sähkötiimi IL, Zenger Folkman (site calls it an affiliate of Andersen Group
+Inc. (ANDG): may be a unit of a listed group), Choose, Circle Medical, PoliPoli, Skykraft, First MicroFinance Bank Tajikistan, Polar Star Space, Aseguradora
+Magallanes (2012 figures only), Zensai (ex LMS365), The Pace Group (GBP 40M), Mason, mod IT Services (accompio / EOS Partners), Qualitia (Zensoft), Zerozilla,
+ZestMoney (now under Glimmer Technologies), EdgeRunner AI, Good Solutions, The Paint Shed (now Brewers), Cible (investor line only), Polyuse, Massive Mobility,
+Sleek, NR Sur, Lew's (Rather Outdoors), Tahko Spa, ZettaMine, Zignuts, ZIGRAM, Ediphi (USD 18.5M raised), Variolytics, Cintoo, Poppy AI (Waffle), MasterChow,
+Montane, Taitokaari, Zillion Technologies, Edison Scientific, GovWorx, Lifeways (ex The SLC Group), Variotech, Popshoot, Masters' Union (valuation est. USD
+90-100M), Snappr (USD 28M Series B, 250 staff), Nutraskills (EUR 17M), ISA Lab (IFC USD 15M), Montezuma's, Takoa Invest (title only), ZingHR, Zirtual.
+Closest to a route: ZIGRAM (about 450 staff, offices in four countries, both self-reported: left on WATCH for the build to decide).
+
+no page or almost none (WATCH, lead marked unverified; 12, of which Takoa Invest, Cible and Van Dijk Food had only a title or an investor line): Zeck, NP6, T.R. Björkbom-Trading, Invoinet, Moda Italia, Smartkarma, Irrawaddy Green Towers
+(Myanmar: compliance note), zingbus, Libra Solutions, Takoa Invest (site returned only its title), Cible (one investor line), Van Dijk Food (investor page only).
+
+LEFT OUT - DUPS (13)
+- not a separate company (8): Masergy (Comcast Business), Edge Impulse (Qualcomm), GOintegro (Edenred), Prospera (Valmont), Protenus (now Bluesight; Bluesight
+  is NEW in check.py: a lead nobody researched), Vanatec (Telerik, 2006), GoReact (Echo360), Provide (division of Fifth Third Bank).
+- listed (1): SkyeChip (Bursa Malaysia Main Market, 20 May 2026).
+- closed (1): Zilingo (liquidation since February 2023, per Wikipedia).
+- could not be identified (3): Level 3 (Fidus filing borrower; could be more than one company), Leviathan (Ares filing borrower), Provino (not on the readable
+  part of the Dell Technologies Capital list).
+No lead in this file came only from a held source. No sports rights holder, public body or charity among the names.
+
+ACCESS - refused hosts (final, not requested again): thepaintshed.com (403), smartkarma.com (403), zingbus.com (403), inverleith.com (portfolio behind a
+password). Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, mergr.com.
+HTTP 503 (not read, not retried): thepalletnetwork.co.uk, librasolutions.com, level3.com, magallanes.cl, np6.com, pplaw.com, igt.com.mm. To be clear about one
+step: after np6.com answered 503 I requested np6.fr once (also 503); nothing was read from either. A 503 is not on the refusal list, but if it is to be treated
+as one, that second request should not have been made.
+Did not resolve (outside the session's network or no such host; guessed domains): zeck.com, vandijkfood.com, cibleparis.com, bjorkbom-trading.fi,
+tpnsolutions.co.uk. I report this only; no setting needs changing on my account.
+WebFetch safety check rate-limited: vanlosser.nl, ui-investissement.com (each read on one later attempt), lsvp.com (one later attempt redirected to lsip.com,
+read there), mseq.vc (not retried).
+404 on guessed addresses: zensai.com/about, phoenix-equity.com/portfolio/mobius-life, sleek.com/sg/about-us, leafhome.com/about-us and /newsroom, IFC pages
+for Invoinet and Irrawaddy Green Towers, one Souter Investments news address. Wikipedia answered (Zilingo).
+Search summaries were used only to find pages; every figure in the records was read on the cited page (the 150-staff figure for mod IT came only from a search
+summary and is in 'outstanding', not in the record's figures).
+
+NOT DONE: news pages for most WATCH companies (signals_checked "no" unless the page read was the news page); sponsorship searches; Leaf Home's revenue and
+its sports sponsorships; current owners of The Pallet Network, Mobius Life, Montane and Montezuma's.

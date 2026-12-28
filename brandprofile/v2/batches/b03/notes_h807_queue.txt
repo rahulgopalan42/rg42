@@ -1,0 +1,44 @@
+h807_queue (queue researcher, 28 Dec 2026). INPUT in_h807.jsonl: 80 lines, all handled.
+Result: MAIN 2, WATCH 50, DUPS 28. WebSearch used 6 of 6. check.py run on every name with and without website, without legal suffix, and on trading, parent and former names.
+A record whose name differs from the input name carries "input_name". No lead in this file came from a held source.
+
+MAIN (2), both Route C with no revenue figure on a page:
+ Nordomatic (building automation; 'around 750 employees' on Trill Impact's page, eight country sites, six acquisitions Jan 2025 - Oct 2026 on its news page; Trill Impact since 2020).
+ Unique X (cinema software; own page only: systems on 50,000+ screens, customers in 104 countries, offices in Dublin, Manchester, Bergen, Vilnius; Cinemark, Cinepolis, Disney etc. named;
+   owner, revenue, staff and registered seat NOT on a page - the lead says UK, hq_country written as Ireland from the first office listed: check).
+
+WATCH (50): no route shown.
+ Closest to a route: ParkinGO (EUR 68m sales, 390 staff on 21 Invest's page = USD 74.8m, just under Route B; year of the figure not given);
+   ParentPay Group (>20k schools, >80% of UK pupils per Montagu; no revenue read; parentpaygroup.com 403); NORRES Baggerman Group (500 staff on a job directory only; owner unconfirmed);
+   Zeit fuer Brot (>600 staff, 16 shops; one indicator); Norkart (599m, taken as NOK, 2025 = about USD 57m; 246 staff; Ferd and employees).
+ Subsidiary: Zorgwerk (Randstad per NPM Capital's page; Randstad is a current F1 partner, marked), Highwire (Veriforce bought it in 2025 per Summit; kept as its own brand, could equally be a duplicate),
+   KLYM (part of Coval Servicios Financieros).
+ Venture and PE portfolio names with no qualifying figure: Zedira, Zeeg, Zentio, randeft, ReadHub, READYFOR, Monetize360, Tarjama, Commanders Act, E-Pal, Robust AI, Robinland (Nyca: exited), Unmade,
+   Commsignia, Termii, Conduktor, Realeyes, Rock Rabbit, RockRose Risk, Equal IQ (tagline only), Ephemeral Tattoo, Moner Bondhu, Momoe (India Quotient: exited), Moolchand Healthcare, Moonfrog Labs
+   (owner not on a page: check whether a listed games group owns it), Ternary Energy, UNRVLD, Nordicfeel, Nordentic, Nordic Vehicle, Parella, Paris Experience Group (Montefiore: sold; its .fr address
+   redirects to a LinkedIn page 'extimetravel', not opened: new owner unconfirmed), Parkare (own domain is for sale; status unknown), Kyrgyz Investment and Credit Bank (founding shareholders from the 1999 IFC page).
+ Finnish family-business association members (all small, no figures): Turun Pelti ja Eristys, Turvaexpertit Helsinki (TEXA), Tussitaikurit (about 20 staff), TWP Group, Tyokalupalvelu-Toolservice Gronblom (site: Gronblom Machines Oy).
+ no page (lead only, figure unverified): TDX Strategies (tdxstrategies.io did not resolve), Tecnicas del Cable (aref.es 503, guessed site 503),
+   Kuwait Energy (kuwaitenergy.co 403; OWNER NOT CONFIRMED - check whether a listed oil group owns it before any use; the USD 50m is IFC's own commitment from the lead).
+
+DUPS (28):
+ master / delivered: Mango Technologies (= ClickUp, master; clickup.com/terms), Koninklijke FrieslandCampina (master), Marcone Yellowstone (Marcone, b03), ManTech International CP (ManTech, b02).
+ already researched: Parkeon (-> Flowbird 2018 -> Arrive 2025; Arrive is in h38_queue).
+ listed: Koninklijke DSM (dsm-firmenich, SIX and Euronext), Maravai (MRVI), Hillstone Networks (STAR 688030, from search results only).
+ merged away or closed: Robust Intelligence (Cisco, Sept 2024), Unruly (Nexxen), EqualLogic (Dell), Hiperos (Opus Global 2014), ZIM Plant Technology (Yara 2013), Comprimato (AJA Video Systems),
+   Cometh (Kaiko 2026; Kaiko is on the master), Teman Jalan (LINE 2017), react (acquired, DNX), Moneysights (Times Internet, shut), realcom (now Abalance).
+ not a separate company: Companeo (brand of Infopro Digital), Kunda Nordic Tsement (Heidelberg Materials Kunda, plant company of the listed group).
+ rights holder: Upper Street Events (consumer show organiser; address now redirects to Immediate Live).
+ could not be identified: EPacing, Hildebrando, Hipotecaria Casa Mexicana, Teora, Margaux UK, Mari Events.
+
+Possible leads seen but NOT researched (not in my input): Infopro Digital (check.py NEW; owner of Companeo), Abalance (check.py NEW; delisted from the TSE on 26 Sep 2026 per its own site, reason not read),
+ Veriforce (NEW; owner of Highwire), Immediate Live (event organiser).
+
+Refused hosts (not requested again): parentpaygroup.com (403; parentpay.com therefore not requested), verdane.com (403), kicb.net (403), kuwaitenergy.co (403), wirtschaftsforum.de (HTTP 468).
+ Not requested at all, per the launch list: unquote.com, sec.gov (lead sources of 12 names) and the others on that list; crunchbase.com.
+Did not resolve in this session (reported, nothing changed): tdxstrategies.io, www.hildebrando.com, ir.hillstonenet.com.cn.
+503 / empty / 404: parisexperiencegroup.com (503), momoe.in (503), robustintelligence.com (503), aref.es (503), tecnicasdelcable.com (503, guessed address), parella-group.fr (empty text),
+ corp.readyfor.jp (name only), thebusinessdesk.com (empty text), startupbangladesh.gov.bd (truncated), several guessed addresses 404 (triton-partners.com/investments, arrive.com/about-us, randstad release, en.wikipedia Hillstone and Kuwait Energy).
+Figures seen only in search summaries and NOT used as facts: Nordic Vehicle 75 employees (unquote via search), ParentPay 811 employees and an aggregator revenue, Hillstone market data, Norres/Sunflex purchase, EasyPark 1,024 staff.
+News pages read (signals_checked yes): Nordomatic, Unique X, NORRES, Commanders Act, Commsignia, Termii. Not read for the other WATCH records (one page each).
+Not done: sponsorship searches (no searches left); Companies House / Bundesanzeiger accounts for ParentPay and NORRES; ParkinGO's own site.

@@ -1,0 +1,40 @@
+h804_queue (queue researcher, 28 Dec 2026). INPUT in_h804.jsonl: 80 lines, all handled.
+Result: MAIN 7, WATCH 53, DUPS 20. WebSearch used 6 of 6. check.py run on every name, with website where one was given or found, and on trading, parent, former and short names.
+A record whose name differs from the input name carries "input_name".
+
+MAIN (7):
+ Relay Payments (A funding: "$100M+ in venture capital" stated on its About page; rounds, investors and last-round date not on a page; Atlanta, freight payments).
+ Wessels Bouwgroep (A revenue: EUR 151.65m on the Bencis case page, year not stated = USD 166.8m; Dutch roofing contractor, Bencis since Mar 2025; low fit; company site 503, no news read).
+ Micro Plastics Pvt Ltd, input "Microplastics" (C: 2,000+ staff, four plants / 1m sq ft, named customers Bosch, Hasbro, Decathlon ...; Premji Invest; no revenue on a page).
+ Optisport (A revenue: EUR 156.4m, Optisport Holding 2025 accounts AS SHOWN BY liza.nl, a register-data site, not the filing itself: needs a second source; 1,065 FTE; optisport.nl refused; owner not confirmed; low fit).
+ TMG Group / Têxtil Manuel Gonçalves (A revenue: TMG Automotive alone about EUR 141m for 2023 per Forbes Portugal 15 Feb 2025 = USD 155.1m; group total not on a page; customers BMW, Toyota, Volvo, Daimler, Opel).
+ Rhapsody, input "Lyniate" (C: 1,900+ healthcare customers, 33+ countries, offices in four countries; rebrand of 3 Apr 2023 confirmed on hitconsultant.net; Hg since 2018 per its page; no revenue).
+ Visable, input "wer liefert was (Visable)" (C: 500+ employees, nine country sites, 2.2m registered companies on europages; owners not on its pages).
+Three of the seven (Wessels, Optisport, TMG) are only just above the revenue threshold and rest on one page each.
+
+WATCH (53), with a page read: TSA Management, TVC Group, Quanmatic, Kalkitech, NB Renaissance (AUM EUR 2.8bn < USD 5bn), LucidHealth, Thiercelin, Healix (healix.net, sold to Singlepoint Healthcare June 2026),
+ Codemotion, Quantum Universe, Orkes (the input line "Microservices and workflow orchestration at scale" was a description; Nexus page gives it to Orkes), SunDrive (equity AUD 21m found; rest is grants),
+ Orcan Energy, Nedis, Thominvest, Enervee, ReLIA Biotech, WeSustain, QuantumCore, Groupe Orians (EUR 70m revenue, no Route B support stated), Kappa Resources Colombia (2006 IFC page only),
+ EngFlow, Health Recovery Solutions, wetransform, QueryLift, Origine Cycles, Netigate, Coderamp, CodersClan, Orion Santé, EngineEars, RemoFirst, Twenty7tec, Quicker, Superstat.
+WATCH 'no page' (lead only, marked unverified; 18): relayr (domain redirects to an unrelated site), Tunic Pay, Health Credit Services, Sunroom (domain redirects to fanfix.io), Neronobile, Codeplace, Codavel,
+ Supaloyal, Katetuotto, ReMo Energy, Queue Inc, Minglebox, Supermom, Netwatch, Healthcare Partners, Kasese Cobalt, Summ, Endo Health.
+ Several of these are probably closed or absorbed; nothing on a page says so, so they are not in DUPS.
+
+DUPS (20):
+ listed: Kanoria Chemicals (India), Kasbah Resources (ASX per the IFC page of 2010; present status not re-checked), windeln.de (now Nakiki SE, Frankfurt).
+ merged away: Codenvy (Red Hat), Remediant (Netwrix), Healthcare Finance Group (Fifth Street 2013), Tweetdeck (Twitter / X Pro), Minjar (Nutanix), OTCex (Marex, Feb 2023).
+ not a separate company: Tusker (Lloyds Banking Group; brand becoming Lloyds Auto), MilkBasket (Reliance Retail, delivered b01), Karbala Cement (one leased plant, Lafarge 51%), Engine by MoneyLion (Gen Digital product line),
+   Wiferion (PULS business unit; PULS delivered b03).
+ POSSIBLE, NOT confirmed on a page (please check): Tiara Marga Trakindo (treated as the holding of Trakindo Utama, which is IN MASTER); New Immo Group (treated as the holding of SAFTI, delivered b03).
+ could not be identified: Lucky BuyerCo, Mach R/C, M-Personal Protection Management (borrower names from sec.gov filings, a site not requested), Millennial Fox (not on the Lightspeed page today).
+No lead in this file came from a held source. No rights holder (league, club, organiser) was in the file.
+
+REFUSED HOSTS (not requested again, no other address of the same company tried): optisport.nl (403), nedis.com (403), summ.com (403), safti.fr (403).
+ Never requested (standing list): unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com, crunchbase.com.
+ WebFetch safety check rate-limited once for www.blackbird.vc and www.sundrivesolar.com; one later attempt each worked through WebFetch; no curl used anywhere.
+ Server errors, not refusals (left after one try): 503 from wesselsbouwgroep.nl, gro.capital, tunic.co, codavel.com, katetuotto.fi; empty pages from tmg.pt, tmgautomotive.pt, neronobile.com, netwatchglobal.ai, acvcap.com/portfolio.
+ Did not resolve in this session: lyniate.com, www.codeplace.com, www.minglebox.com (reported only; no settings change asked for).
+ riversidecompany.com portfolio section is password-protected (left).
+Figures seen only in search summaries and NOT used as facts: Optisport 300+ venues / about 2,000 staff; Nedis EUR 120m (2012) and Commaxx as 2024 buyer; TSA Management sold to Quadrant; TMG Automotive EUR 93m (2016).
+Not done: news pages for Wessels, Optisport, TMG, Micro Plastics (signals_checked "no"); paging to the end of the Livingbridge, Blackbird, Airtree, Phoenix Court, Incubate Fund, WestBridge, General Catalyst and Permira portfolio lists
+ (JavaScript paging; only the first page reads), which is why several start-ups are 'no page'.

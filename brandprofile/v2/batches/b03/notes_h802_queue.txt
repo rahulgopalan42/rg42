@@ -1,0 +1,38 @@
+NOTES h802_queue (28 Dec 2026). Input: 80 names (in_h802.jsonl). Every name has one line: MAIN 10, WATCH 55, DUPS 15.
+
+RESEARCHED - MAIN (10): Transporeon (C), Onduline (C), TBC Bank Uzbekistan (A, equity), HammerTech (B, equity USD 80M), Heroiks = former My Media Group (B, revenue EUR 69M),
+MyFlower / Interflora (C), myneva (C), Alpina Group (C; input name Voogd & Voogd is its brand), Qube Cinema / Real Image (C), Ondal Medical Systems (C, thin).
+WATCH (55): see file. Closest to a route: Hana Group (1,600+ points of sale, but its European operations were being merged into EAT HAPPY in 2026), Travel Chapter (about 8,000 properties, no revenue on a page),
+VMN media (revenue EUR 59.6M, below Route B), Mørenot (800 staff, owner unconfirmed), Vyntra, Travcorp. The rest are early-stage start-ups, small family firms or leads with 1990s IFC data.
+'no page' (WATCH, lead unverified): Lockmasters, Ella Health (Denova), Haiilo, PSI International, Stilmark, Hajdu Bet, Hara Software, MetaSolv Software, TravelJigsaw, Sternum.
+LEFT OUT - DUPS (15): in master 1 (Loft Orbital); listed 1 (Jumia, NYSE); not separate / merged away 3 (ClipDrop, Emerge Tools, Realm);
+could not be identified 10 (Clone AI, Emissary, Elysium, Stamp, Metastable, Loans, London, LJ Pritchard, My Mobility, Teogenes Ruiz).
+Held-source leads: none in this input.
+
+POINTS FOR THE BUILD / MAIN SESSION
+- Transporeon: Trimble agreed on 15 Dec 2026 to sell it to Advent and Generation (closing H1 2027). The USD 2.2bn is the price of the whole Trimble segment including the mapping unit: recorded with usd_m null. Route C on indicators.
+- TBC Bank Uzbekistan: majority-owned by London-listed TBC Bank Group and trades under the parent's brand, but NOT wholly owned (EBRD, IFC). Decide whether it stays (same-brand subsidiary rule). Equity USD 168.2M is my sum of two page-stated amounts (USD 130M earlier + USD 38.2M July 2024), all from its own shareholders. H1 2026 operating income USD 122M is in alt_indicators, not fin, so a half-year is not read as a year. Bad loans rose sharply in 2026 (distress field).
+- Onduline: only Ondura GROUP figures exist (EUR 424M revenue 2021, EUR 550M price); recorded with usd_m null.
+- Heroiks: revenue is only just inside Route B (USD 75.9M). The link to 'My Media Group' is the redirect from mymedia.fr; the page does not state the former name.
+- Qube Cinema: its owner is called 'SPI Group' on the company page (Indian cinema group, SS Theatres LLP). Not checked against the SPI Group (Stoli) on the user's hold list; see compliance field.
+- Jordan Mobile Telephone Services: only a 1995 IFC page was read; present trading name and owner unconfirmed. If it trades under a listed telecom group's brand it should come off.
+- JSC Mina: 1998 IFC page shows Sisecam (listed) with 61%; current status unchecked.
+- Figures seen only in search summaries were NOT recorded: Hana Group revenue (about EUR 300M, 2018), Travel Chapter holding turnover (over GBP 54M), Trimble's 2023 price for Transporeon, the Advent share of the Trimble deal, TBC Uzbekistan's 2026 share issue, completion of the PAI / MyFlower deal.
+- Lead sector corrections: ReadMe and Rates Exchange are not pharma; Tejar Viejo is water-treatment chemicals; JSC Mina is glass packaging.
+
+ACCESS
+Refused (not requested again): haiilo.com (403), ccjdigital.com (403).
+Not requested at all (pre-listed): unquote.com (leads My Media Group, My Micro Group, My Mobility, MyFlower, Myneva, Mørenot), sec.gov (LJ Pritchard, LJP, Loans, Lockmasters, London, Loft Orbital), and businesswire.com, cfnews.net, mergr.com when they came up in search results. crunchbase.com not fetched.
+Server errors, not refusals: lockmasters.com 503 (twice), stilmarkgroup.com 503 (twice), vrey.de 503 (twice), psiint.com 503, denovacollaborativehealth.com 503.
+Redirects the reader would not follow: zain.com (307, two addresses, left); getclone.ai and emissary.io redirect to a domain-for-sale page (not followed).
+Empty page text: sternumiot.com, destination2.co.uk, acvcap.com/portfolio, tbcbankgroup.com (title only).
+404 on guessed addresses: investor.trimble.com news, kingspan.com/group/news, hampidjan.is/en/news, hammertech.com/en-us/about, rarecyte.com/about, vmray.com/company, myneva.eu/en/about-us, ondal.com/en/company, protopie.io/about, jo.zain.com about page, ikpartners.com/portfolio, dominuscap.com/portfolio.
+Long list pages read only in part (the reader stops at 100,000 characters): Kima Ventures, F-Prime, General Catalyst (first names only), Peak XV, Phoenix Court (page 1 only), Waterland, Livingbridge, Marlin Equity.
+The Inflexion portfolio PDF was returned as a binary file that the page reader saved on its own to its tool-results folder; I read its text with pdftotext to find 'TPP' (Healthcare / Consumer, September 2024). Nothing was saved by me.
+WebSearch: 6 of 6 used (Transporeon sale; Hana Group; Kingspan / Ondura; MyFlower; TBC Uzbekistan; Travel Chapter).
+
+CHECKS
+check.py run on all 80 names, with website where known, without legal suffix and under English / trading / former / new names (Heroiks, Alpina Group, Interflora, Qube Cinema, Tierarzt Plus Partner, Luvi, LJP Waste Solutions, Zain Jordan, Rentalcars ...): all NEW except Loft Orbital (IN MASTER) and the generic names London, Club, Realm (POSSIBLE, unrelated). check.py flags Kingspan, Sisecam and Hampidjan as listed and Jasper Technologies as a current F1 partner.
+
+GAPS
+News page read for 12 records (signals_checked says which); most start-up records rest on one page. Owners unconfirmed: Heroiks, myneva, Alpina Group, Mørenot, Gérard Darel, Volterion, Oncomedics. No revenue found for any MAIN record except Heroiks.

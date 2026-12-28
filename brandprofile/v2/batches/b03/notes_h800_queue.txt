@@ -1,0 +1,40 @@
+NOTES h800_queue (queue mode), 28 December 2026. Input: in_h800.jsonl, 80 names. Every name has one line.
+
+RESEARCHED: MAIN 4, WATCH 52, DUPS 24.
+MAIN: Vetopia (input name Vetgruppen; revenue EUR 352M on Axcel's page, year not stated; Route A), Odyssey Behavioral Healthcare
+(EBITDA about USD 55M, Mergermarket press estimate of July 2024 from unnamed sources; Route A; owner JLL Partners since Nov 2024),
+Times Higher Education (revenue about GBP 60M in 2023 per its CEO in Mergermarket, FY24 EBITDA GBP 15-20M expected; Route B),
+OASE (LOW CONFIDENCE: the only figure is Equistone's 2017 forecast of EUR 156M, old and a forecast; owner Argand per the 2017 sale;
+oase.com refused, so nothing current was read: a reviewer may prefer to move it to WATCH).
+WATCH (no route shown): mostly seed and early-stage portfolio companies with no figure, small family firms, and a few larger ones
+with one indicator only (Firian, formerly Multimon: 35 sites in 12 countries; iyzico: 110,000 merchants; TitanHQ / CyberSentriq;
+Akka, formerly Lightbend; Citynews: 30M readers a month; MPRO: about EUR 100M with YouBuild in 2019; MTA: now Trane Technologies).
+
+LEFT OUT (DUPS): F1 partner 1 (Eight = Eight Sleep); merged away 6 (Quettra, Civitfun, Quidnet Energy, Quovo, Ra Pharma, Spinifex);
+listed 1 (Eikon, taken to be Eikon Therapeutics, Nasdaq EIKN); closed 1 (Jet Airways); not a separate company 2 (PPStream, Jiangxi
+Chenming Paper); not a commercial prospect 1 (Itaberaba Participacoes); could not be identified 12 (Lighthouse Finco, Lightning B,
+Lightning Finco, Lightspeed Solution, Greenacre, ODIM, Odim Hitec, Electio, Vest-Wood, Groove, MechMocha, Tartagal).
+No lead came only from a held source. No master or delivered duplicates. check.py POSSIBLE answers judged different companies:
+Maximl / Maxim Label, Tigers Childcare / Tiger Corporation, Times Higher Education / Bennett Coleman, Manufact / Manufacture Royale.
+check.py answered IN MASTER for "JET AIRWAYS (INDIA)" as Hamdard Laboratories (India): a false match on "(India)".
+
+NO PAGE (in WATCH with nothing verified, per brief_b04): Moving (moving.fr 503), Tany Nature (tanynature.com 503),
+Speedhome (403), MR Marine Group (mrmarinegroup.com 404), Classihy (classihy.com 503), Pragtech (pragtech.jp did not resolve),
+Spec Toolbox (investor page holds placeholder text), ITWORX (own site 403; only the 2000 IFC page read).
+
+REFUSED HOSTS (not requested again): citynews.it 403; oase.com 429; itworx.com 403; speedhome.com 403; investors.eikontx.com 403
+(after www.eikontx.com had answered; no further eikontx request). Safety check rate-limited once for iyzico.com and
+greenshades.com: one later attempt each, which worked through WebFetch. Not refusals, not retried: moving.fr, tanynature.com,
+classihy.com (503); 404s at akka.io/about, titanhq.com/about-us, odysseybh about and news pages, mrmarinegroup.com,
+axcel.com/companies/vest-wood, iyzico.com/en/about-us, levelequity.com/portfolio, muegge-group.com/en/company.
+Do-not-request list respected: unquote.com, sec.gov and portugalventures.pt lead sources were not opened.
+No curl, no search-engine pages, no crunchbase.com.
+
+WEB SEARCHES: 6 of 6 used (Eikon listing, MPRO, MTA, Greenacre, Times Higher Education figures, Odyssey owner and figures).
+One figure rests on a search summary only and is marked so: MTA revenue EUR 83.2M (2018), kind estimated.
+
+ASSUMPTIONS TO CHECK: "Lightbeam" (a borrower in a lender filing) is taken to be Lightbeam Health Solutions; "Eikon" in General
+Catalyst's list is taken to be Eikon Therapeutics; Tigers Childcare is Irish, not UK; TitanHQ is Irish-registered.
+signals_checked is "yes" only for Odyssey, Times Higher Education, Lightbeam, SpeQtral and Elegen; Vetopia's site showed no
+dated news (and carried unrelated injected links, ignored); OASE's news could not be read.
+NOT DONE: no second source for most WATCH companies (about 1.5 fetches each); no sponsorship search for any company.

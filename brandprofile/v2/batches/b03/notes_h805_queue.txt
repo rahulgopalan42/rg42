@@ -1,0 +1,31 @@
+NOTES h805_queue (queue mode, 28 December 2026). Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (6): MAI Capital Management (Route A, AUM: about USD 77.3bn combined client assets; Carlyle majority since 4 Jun 2026; Carlyle is a current Red Bull Racing partner: marked), NG Travel (Route A, revenue "plus de 450 millions d'euros", tourmag 10 Jun 2025), NIBC Bank (Route A on parent backing and a paid main sponsorship of the Tour of Holland; bought 100% by listed ABN AMRO on 3 Aug 2026; underlying result EUR 78M for 2025; no revenue-type figure meets a threshold by itself: a reviewer may prefer WATCH), MAG Aerospace (input "MAG DS"; Route C: 1,000+ staff, offices in four countries; New Mountain Capital), oXya (Route C: 1,000 employees, 12 countries, 400 clients; owner not confirmed on a page), Toraya (Route C: 858 employees, shop and factory network; revenue JPY 19.596bn FY2025 = about USD 131M, exceptional band, no profit statement).
+WATCH (54): no route shown. Most are seed or early-stage portfolio companies with no figure on any page opened.
+  Worth a second look: Oxoid Remel Microbiology (Thermo Fisher's microbiology business sold to Astorg, announced 12 Aug 2026 and completed; price and revenue not on the page: likely to meet a threshold once a page states them); Nextpool (revenue EUR 120M seen only in a search snippet of cfnews.net, a site not requested: marked estimated / unverified); Uinsure (revenue over GBP 40M FY26, below the bands); Two (EUR 1B+ payment volume, funding not found); Coinhouse (800,000 investors, funding not found); MOC Cancer Care (24 centres); Kazgermunai (906.3 kt of oil in 2025; shareholders not read on a page); Torreal (family office; no asset figure on a page); Healthgrades (unit of RVO Health; owners of RVO Health not on its site).
+  Qurient: LISTING NOT CONFIRMED either way (site has IR 'Disclosure' and 'Financial' menus; IR page gave an error). Check before any use.
+
+LEFT OUT (DUPS, 20)
+In master: KHAADI SMC PVT. LTD. (Khaadi).
+Closed: Otravo (bankrupt end 2022; brands bought by Tix Travel Group, Breda, turnover "nearly 300 million euros": Tix Travel Group is NOT in the input and check.py says NEW: a lead for a later run).
+Merged away / not a separate company: Healthcaresource (symplr), P97 Networks (PDI Technologies, already delivered), RichRelevance (Algonomy, now ADA Global), Workfox (MOS, 2014), Reshuffle (Twitter), RespiVert (Centocor Ortho Biotech), Healthmedx (Netsmart), Healthx (Zipari), R No Kaigo (M&A exit; JAFCO links it to SOMPO Care), Codingame (CoderPad; acquisition text itself not read), Cognitive Security (Cisco per the lead's own website field; not read on a page), KEB Hana Microfinance (99.998% Hana Bank, parent brand).
+Could not be identified: Mach T/L, Magnetite XIX, Magnesium BorrowerCo, Magneto Components Buyco (names from lenders' filings on sec.gov, which is not requested), Mist (not on the redirected Lightspeed list), Enos Pharmaceuticals (name only on the Polaris list).
+Held-source leads: none in this input. Rights holders: none.
+
+NO PAGE (in WATCH with everything marked unverified)
+Toivio Group Oy (toivio.fi 503 twice; only the family-firm member list opened), Tonelería Murúa (murua.com 503 twice), Coimbra Genomics (host does not resolve; source site not requested), Mitigata (site answered 405), UK Power Reserve (Inflexion PDF unreadable; name not on the portfolio page).
+
+REFUSED HOSTS (not requested again)
+nineteengroup.com (403), lechotouristique.com (403), mitigata.com (405).
+Not requested at all, per the launch list: sec.gov, unquote.com, astorg.com, portugalventures.pt, businesswire.com, cfnews.net.
+Server errors or no answer (not refusals; left after one or two tries): toivio.fi, tommimakinen.net, ngtravel.fr, murua.com, latour-capital.com, moccancercare.com (503); kgm.kz with www, torreal.es, healthmedx.com, coimbra-genomics.com (did not resolve); mai.capital and symplr.com/healthcaresource returned empty text. 404: several About addresses (toraya, two.inc, oxya, rialtic, coinhouse, uform), invision.ch portfolio, b-and-capital portfolio, iefamiliar members page, the IFC page for Kazgermunai, phoenix-equity.com/portfolio.
+
+WEB SEARCHES: 6 of 6 used (MAI Capital, NG Travel, Nextpool, Toraya, Torreal, Kazgermunai). A figure seen only in a search summary was not counted: each was read on a page (MAI, NG Travel, Toraya) or marked as a snippet (Nextpool) or left out (Torreal, Kazgermunai shareholders, MAI deal value).
+
+check.py: run on every name, with website, without suffix and under the English or trading name. POSSIBLE answers read and judged other companies: Twin (Twins Group, Twint), Mist (Mistral AI), NIBC (NIBCO), Switchboard (Switch), oXya (Oxyane), RABO (Rabobank, Rabot Dutilleul). ABN AMRO (NIBC's parent) is listed; Carlyle (MAI's owner) is an F1 PARTNER; New Mountain Capital (MAG's owner) and PDI Technologies are ALREADY DELIVERED; Recruit (Quipper's group) owns F1 partner Indeed.
+
+NOT DONE / GAPS
+News pages not read: MAI Capital (site returned no text), Toraya, and most WATCH companies (signals_checked "no").
+Owners not confirmed on a page: oXya, NG Travel, Nextpool, Healthgrades / RVO Health, HealthSun, Lacras (input "Raclus"), Kazgermunai, Niclen, WPS Brasil, Colette, Swoop Aero (site redirects to kite.aero).
+Identity uncertain: HealthFair (the site is a workplace health-fair organiser; may not be the Great Hill portfolio company), MAG DS = MAG Aerospace (assumed from the name), "Ottignies-Louvain-la-Neuve /" = Vertical Compute (from the website in the lead).

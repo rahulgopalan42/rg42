@@ -1,0 +1,40 @@
+NOTES h795_queue (queue mode, 28 Dec 2026). Input 80 lines; every name has a line.
+
+RESEARCHED
+MAIN (6): InterEnergy Group (route C: 3.0 GW, 1,000+ staff, ten countries; Brookfield / Stonepeak commitment of up to USD 1bn, form not stated, not counted as equity);
+  Lark Health (route A: USD 100M Series D, Oct 2021, company page; the stated USD 185M total mixes equity and debt, so only the round counts);
+  E2 / Endovascular Engineering (route A: USD 137M total financing stated by Medical Device Network: A1 15M + B 42M + C 80M, last round Apr 2026);
+  West Shore (route C: 54 communities, 18,500+ apartments, USD 4.5bn portfolio value; owner not named);
+  Plum (route C: 2M+ customers, 10 markets, GBP 1bn customer assets; equity read on a page only GBP 16M);
+  Metropolitan College with AKMI IEK (route C: 22,000 students, 27 campuses, BC Partners majority; figures from 2023, own site answered 503 twice).
+WATCH (52): no route shown. Closest to a route: UltiMaker (no figure on a page; owner may have changed), Norbec (325 staff, Sagard), Texecom (LDC buyout from Halma, no figure),
+  webuyanycar.com USA (185+ areas, owner unconfirmed), Sunborn Group (family parent; yacht-hotel arm listed on First North in April 2025), Mahaveer Finance (80+ branches), Plume Network, WEBCON, Manatal.
+
+LEFT OUT (DUPS 22)
+already delivered: Lazer Spot (= Lazer Logistics, b03), Texthelp (= Everway, b02)
+listed / Russian: Whoosh - WSH Mobility (Russian, Moscow Exchange WUSH per ru.wikipedia)
+closed: Interbolsa S.A.
+merged away / not a separate company: Pluribus Networks (Arista), Shipping Easy (Stamps.com 2016; Auctane is IN MASTER), Giantoak (domain redirects to Saifr / FMR), WHISHWORKS (Coforge), Whitebox Security (SailPoint)
+could not be identified (13): Celcius, Eagle, Gis, LBC Woodlands, LD Lower, Migal, Ghz Technology, Testudo, Malachyte, Playheart, pLucky, Shop You, NORD SUD BRASSERIES
+held sources: none of the 80 leads had a held source as its only source.
+
+NO PAGE (in WATCH, lead only, nothing confirmed): Webtech Innovation (arrowecs.co.il 503; probably Arrow ECS Israel, part of a listed group), Weiss-Aug MedPharma (site returned no text),
+  Miles 33 (site returned no text; lead source unquote.com not requested), GiftCertificates.com (503), CellmAbs (404; lead source portugalventures.pt not requested), E-Surg (name only on the Polaris list).
+
+REFUSED HOSTS (not requested again): constellationautomotive.com (403), fiercehealthcare.com (403), plasmapp.com (home page opened, /ir answered 403: left), maieuticsemi.com (403).
+Not requested at all, as instructed: unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com (the last two appeared in search results only).
+Server errors, not refusals: metropolitan.edu.gr 503 (twice), arrowecs.co.il 503, giftcertificates.com 503. 404s: npm-capital.com former-investments page, lsvp.com/portfolio, several guessed addresses.
+WebFetch safety check rate-limited once for sunborn.com; one later attempt worked.
+Pages that returned no text to the reader: weiss-aug.com, tevalis.com, miles33.com, acvcap.com/portfolio; eurazeo.com/en/investments, bvp.com/portfolio and sagard.com/portfolio show no list.
+
+WEB SEARCHES: 7 run, ONE OVER THE LIMIT OF 6 (my miscount): Lark funding; InterEnergy owners; UltiMaker ownership; Norbec; Plum funding; Metropolitan College; and a seventh, E2 funding. The seventh led to the Medical Device Network page that states E2's USD 137M total; without it E2 would rest on the USD 80M Series C read on its own site (route B range, no stated support). The caller decides whether E2's MAIN record stands.
+Figures seen only in search summaries were not recorded as figures (Norbec revenue estimate, Plum aggregator totals and BBVA venture debt, UltiMaker merger cash, EUR 175M Metropolitan acquisition financing, Lark aggregator totals): each is named as unverified in the record's notes.
+
+OPEN POINTS FOR THE BUILD
+- Plasmapp: listing status NOT confirmed (site has an IR section); check before it goes on any tab.
+- UltiMaker: 53.5% NPM Capital / 46.5% Stratasys at closing in 2022; the lead's NPM page sits under former investments, so the owner may have changed.
+- Sunborn: only the family parent is non-public; Sunborn International Plc is listed (First North Helsinki, April 2025).
+- WeTrack: wetrack.com redirects to Momentus Technologies; the real prospect, if any, is Momentus (check.py: NEW), not researched here.
+- E-3 Tech / E3Tech: a16z-backed acquirer of service businesses, platform Sylvan Inc.; no capital figure found; worth a later look.
+- Signals not read (signals_checked no) for Lark (site shows no dated news), Plum and Metropolitan College.
+- check.py POSSIBLE results read and judged different companies: Plasmapp vs Plasma; Showroom B2B vs Showroom (Vesta); Genu vs Genuity Science; Intermarket Discount House (Zambia) vs Zambia Airways.

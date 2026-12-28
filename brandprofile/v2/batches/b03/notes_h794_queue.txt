@@ -1,0 +1,34 @@
+NOTES h794_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 6, WATCH 55, DUPS 19.
+
+RESEARCHED - MAIN (6)
+- GLG (Gerson Lehrman Group): Route A revenue USD 650M, but an encyclopaedia figure (2021, year uncertain) = estimated; Route C indicators back it (3,000+ staff, 1.2M experts). Owner today not on a company page.
+- Tuindeco: Route A, EUR 195m revenue on Egeria's page (year not stated); own site refused, no news read.
+- MEOGROUP (input "Meotec"): Route C (1,000+ consultants, 9 countries); EUR 125M turnover on group site (undated). The Meotec = MEOGROUP link rests on a search-result title only.
+- dYdX: Route B, equity rounds added = USD 75M (Series B 10M Jan 2021 + Series C 65M Jun 2021, The Block / CoinDesk pages); total of about USD 87M only in search summaries. Old funding, low current activity on the site.
+- Sharesies: Route C (1M+ investors, NZD 12bn on platform). Funding NZD 75M over two rounds, valuation NZD 500M (2021): below thresholds. NZD is not in the fixed rate table: converted at about 0.60, marked.
+- Lowell (input "GFKL"): GFKL merged with Lowell in Oct 2015 (Permira pages). Route C (15M customers in 2015, UK/DACH/Nordics). Current figures on lowell.com did not render (placeholders). 'Lowell' is on the older sheet only.
+
+RESEARCHED - WATCH (55): no route shown. Nearest to a route: NOKERA (one indicator: 116,000 m2 plant, 30,000 homes a year; DBAG-backed), MetaCompliance (Keensight 2025; no figures on a page), NN.07, Scale Factory (formerly Ten10), VirtusLab (500+ staff only), LAGERBOX (38 sites).
+NO PAGE (WATCH with the lead marked unverified): Carré Blanc, vTech Solution Inc, Wealth Army Alliance, Metricfire, Suministros Industriales Mayoral; near-empty: Luru, Cartilago, Planet Savers, NOGENT 3***, PlanM, Magzter.
+Wrong country in the Clay row: VPhoto (Shanghai, not US), WapVenture (Greater Noida, not UK), Webandcrafts (Kerala, not US), Viston AI (Ahmedabad).
+COMPLIANCE: VisionLabs - the lead says founded in Russia; site names no owner (footer 'LLC VisionLabs', UAE phone). Written to WATCH with a hold note: not confirmed either way.
+
+LEFT OUT - DUPS (19)
+- listed: pixta (TSE 3416); Pixie Dust Technologies (its IR page offers ADR trading; exchange / delisting NOT confirmed: to verify).
+- merged away / not separate: Dwolla (now NMI), Dynamic Labs (redirects to Fireblocks; IN MASTER), Gestalt (Accenture 2007), Mercurius Health (Alliance Medical Iberia), ING Vysya Bank (Kotak Mahindra Bank), TRIOPTICS (Jenoptik), Viessmann U.S. (Carrier unit; Viessmann Group on master), Mercatorum (Multiversity, delivered b02), Laboratorios Indas (Attindas, delivered b03 - own brand: say if it should be kept as a marked subsidiary instead).
+- not an operating company: Suka (family investment holding).
+- could not be identified: Laboratories, Lambir (truncated borrower names from sec.gov filings), Tekton (Inflexion, 2008), GESA (Advent list, name only), Shape Analytics, Sherlok (not on the portfolio pages read), Inter Arab Rating Company (1995 plan, no current entity).
+No lead came from a held source.
+
+ACCESS
+Refused (403), not requested again: tuindeco.com, magzter.com, carreblanc.com, metricfire.com, blockworks.co, observatoiredelafranchise.fr.
+Never requested (launch list): unquote.com, sec.gov, cfnews.net and the others.
+Did not resolve: www.meotec.fr, wealtharmyalliance.com, www.simayoral.com (reported only; no setting change asked).
+Server errors: luru.app (503 twice), magiccrate.in (503), walkingtree.tech/about-us (500); several guessed About pages 404.
+Page reader's safety check rate-limited once for litorina.se and bgf.co.uk: bgf.co.uk read on one later try, litorina.se detail page left.
+The page reader saved Inflexion's portfolio PDF to its own tool-results folder; I read one line of it (Tekton) with pdftotext. Nothing saved in the repository.
+WebSearch: 6 of 6 used (GLG, dYdX, Sharesies, Meotec, Carré Blanc, Lowell/GFKL). Figures seen only in search summaries are marked 'search snippet' / estimated.
+One wasted fetch: a guessed innoforest.co.kr company address returned another company (not used).
+
+NOT DONE
+News page not read for Tuindeco and Lowell (signals_checked no). No sponsorship search for any company. Owners unconfirmed for GLG, LAGERBOX, Nomor, Castaldi/AURALIS, INSIG.

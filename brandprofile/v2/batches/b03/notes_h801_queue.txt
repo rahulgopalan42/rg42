@@ -1,0 +1,52 @@
+h801_queue (queue researcher, 28 Dec 2026). INPUT in_h801.jsonl: 80 lines, all handled.
+Result: MAIN 6, WATCH 62, DUPS 12. WebSearch used 6 of 6. check.py run on every name, with website where one was found, without legal suffix, and on trading, parent and former names.
+A record whose name differs from the input name carries "input_name".
+
+MAIN (6):
+ OECHSLER AG (A revenue: EUR 294m for 2025 on DBAG's portfolio page; about 2,100 staff, six plants; majority family-owned, DBAG ECF minority since 2015; news page read).
+ Omnicare (A revenue: 'over 900 million in 2024' on its own page, currency not stated, euro assumed; Equistone's page gives EUR 703m / 1,016m; Equistone sold to existing
+   shareholder Allianz ambulante Onkologie, holding period to May 2026; German-only oncology wholesaler, low fit).
+ Oikos Group (A revenue, OLD: total output EUR 421m for 2020 on Equistone's page; sold May 2021 to a Goldman Sachs fund; nothing newer found - needs a current figure).
+ GoGuardian, input name Liminex (A valuation, press, OLD: 'well over $1 billion' on Tiger Global's USD 200m investment, LA Business Journal 9 Aug 2021; Liminex, Inc. dba GoGuardian
+   and Pear Deck Learning per goguardian.com terms; Sumeru majority as of 2021; on the older 48-tab sheet, allowed).
+ MediBuddy (A funding, estimated: 'over $190 million' per Entrackr 23 Dec 2025 citing TheKredible, a database - treat as unverified until a page lists the rounds; also B revenue:
+   INR 724.6 crore FY25 = USD 87m, up 12.3%, loss INR 137 crore; on the older 48-tab sheet, allowed).
+ Lignetics, input name Lignetics Investment (C: 30 locations on its site; 'largest consumer-focused wood pellet manufacturer in the U.S.', 22 plants and 1.4m tons in Nov 2021 per
+   EagleTree, its owner since 2021; no revenue). CAUTION: that 'Lignetics Investment' is this company's borrowing vehicle is MY INFERENCE from the name (sec.gov off limits).
+
+WATCH (62): no route shown.
+ Start-ups and small portfolio companies with a page read: Grouper (input Element3 Health), Rabbet, TMC Pharma Services, VIOSO, Cleavr (EUR 8m raised), Pretia Technologies, Spiritt,
+   Elementum, Radence, TMT ID, virtualQ, PREVENT Inc (acquired, buyer not named), VisioLab, Clever Cloud (investor line only), Pricebook, Modii (input Spot Parking),
+   Oleodinamica Marchesini (Italy, not Germany), Good Hemp (input Murray Good Hemp), LivTech, Visometry, Clevergy, Stables, Clickeat, OMIA, Elite Business Ventures, Gymdesk,
+   Tozaro, Climb, Prometech Software, Rampart Bioscience (domain now for sale), VisuMotion (HTGF exit 2010), Elevation Pharmaceuticals (status not established), Raenest
+   (1m users, 13+ countries by its own claim; funding not on a page).
+ Units of other groups: Torii ('a Freshworks company'; Freshworks is a current F1 partner with McLaren), RangeForce (joined Cyberbit), MV-Jäähdytys (350 staff; part of Nordic
+   Climate Group), Grupo La Mansión (70+ restaurants sold to Taco Holding in 2016), JN Small Business Loans (owned by Jamaica National Building Society).
+ IFC project companies (small, old disclosures): Jiangxi JinYuan Agriculture Development, Jiangxi Tianren Ecology, SK Leasing (BTA Leasing, Kazakhstan).
+ Family-business association names: Touring Cars (input TC Vehicle Oy; 8 countries, one indicator), Tech Consulting Group TCG (family office behind Epassi and Eficode), Tecnove, Tecnovent.
+ no page (lead only, unverified): Medfin (medfin.in 503), CleoCare (lead source on the do-not-request list; cleocare.com is a Swedish clinic, not confirmed the same), TEA-Holding OY
+   (no link on the member list), Elephant Healthcare (address did not resolve), Total Recycling Services (site 503; BGF exited 2023), primal capital, MediSage (address did not
+   resolve), Music Center (Consilium site 503; lead on unquote.com not requested), Elion (empty page), toucanBox (name lookup failed twice; BGF exited 2022), Springboards (address
+   did not resolve), Giavoni (IFC page 404), Vital Petfood Group (Axcel address 404, site 503: worth another look), Meragi (Peak XV page too long to reach the name), Omega Pharma
+   (site 503; OWNERSHIP NOT CONFIRMED - check whether it is part of a listed group before any use), Spot Ship (spotship.com leads to a Las Vegas freight broker, identity not confirmed).
+
+DUPS (12):
+ delivered / master: Munchy Food Industries (Munchy's, b03), Gruppo Argenta (its site redirects to Selecta, delivered b02).
+ listed: PRISM BioLab (TSE Growth 206A).
+ merged away: Railz (now an FIS product), MediAngels (acquired by 1mg), Grupo Biotoscana (Knight Therapeutics; deal read only in search summaries), Grupo RA (merged into International
+   Meal Company; search summary only).
+ could not be identified: GS Capsule, SPOT News, LJ Avalon, LJ Perimeter, Memoir Systems.
+No lead in this file came from a held source.
+
+Leads met on the way that are NOT in this file's input (check.py: NEW): Nordic Climate Group (100+ companies, 2,000+ staff per mv-jaahdytys.fi), Eficode (holding of TCG),
+ Taco Holding (Mexico, restaurants), Cyberbit, Allianz ambulante Onkologie Holding (Omnicare's owner; same company).
+
+Access. Refused: bioworld.com (403) - not requested again. Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt.
+ HTTP 503 (not retried): medfin.in, vitalpetfoodgroup.com, totalrecyclingservices.co.uk, consiliumsgr.it, omega-pharma.com.
+ Did not resolve: www.elephant.healthcare, www.springboards.ai, www.medisage.in (all guessed addresses), www.toucanbox.com (temporary lookup error, tried twice).
+   The tool says such hosts would have to be allowed in the session's network settings before they can be read; reported here only, nothing was changed.
+ 404: axcel.com/companies/vital-petfood-group, ldc.co.uk portfolio address, lsvp.com/portfolio, clever.cloud/company, oechsler.com/en/news, lignetics.com/about, IFC Giavoni page.
+ Empty text: elion.health, cyberbit.com news page. No browser user agent, no feeds, no search-engine pages fetched; Wikipedia and crunchbase.com not requested.
+Search-summary figures were not counted: every figure in MAIN was read on the page cited. MediBuddy's USD 125m Series C (Feb 2022) was seen only in search results and is not in fin.
+Gaps: signals / news pages were read for 4 of 6 MAIN records (not Oikos, not MediBuddy); no sponsorship was found for any company; owners of Oechsler (family not named) and
+ current owners of Oikos, GoGuardian and Lignetics rest on 2021 pages.
