@@ -1,5 +1,57 @@
-NOTES h813_queue (28 Dec 2026)
-REFUSED HOSTS (not requested again): nestasia.in (403)
-DID NOT RESOLVE (session network, not a refusal; not retried): www.sightfull.com
-404: riseco.ai (link on Global Brains page), waracle.com/about
-REFUSED (added): pittarosso.com (HTTP 429), top100startups.swiss (HTTP 429)
+NOTES h813_queue (28 Dec 2026). Input 80 names; every name has one line. MAIN 5, WATCH 59 (20 of them 'no page'), DUPS 16.
+check.py: run on all 80 names, with website where the lead had one, without legal suffix and in English / trading forms
+(scratch_h813/check_out.txt). All NEW; three POSSIBLE answers were other companies (rite / Rite-Hite, Lydian / Lydia, Weav / Weave).
+No F1 PARTNER answer. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (route C, alternative indicators; none has a page-stated current revenue):
+  Ifly (iFLY indoor skydiving, Austin; 100+ tunnels, 42 US sites; owner KSL per Riverwood's page only)
+  Metal Supermarkets (Toronto; 140+ franchised stores in US, Canada, UK; Riverarch majority since Dec 2024)
+  Metrodora S.L (Madrid; 75,000 students, 60+ centres with Novetude; Charterhouse 2025)
+  Optimus Drugs (Hyderabad CDMO; unit of PAG-backed Sekhmet; deal value Rs 2,000 crore is a 2022 press report; the Rs 1,500 crore
+    revenue is Sekhmet's, not Optimus's: consider whether Sekhmet is the prospect)
+  PittaRosso (Padua footwear chain; indicators are OLD (EUR 234M sales and 1,293 staff at the 2015 exit; 200+ stores undated) and the
+    company went through a court restructuring in 2020 with a turnaround plan reported Dec 2024: weakest of the five, see distress)
+WATCH with a page read (39): Truescope, PILLIVUYT, Waracle, RLWRLD (USD 26M raise reported), Netdata, Optibrium, Ikon Science (unit of
+  Vela Software), Waste Services Group (Australia, not UK), Aeroguest, ExecThread, Pinja (almost 500 staff; revenue not found: closest
+  to a route), LUCID COLLOIDS, IMA Medical Group, Sikka Software, Waterscan, Cubbit, ROAI, twoplus, Vincenz Wiederholt (Zhongding Group
+  unit), Expanso, SiLC, WCCTV (GBP 50m revenue = USD 65M, just under Route B; Arcus Infrastructure since Jan 2026), Aethon, Neuron7.ai,
+  UangMe, Afilio, Cure51, Neurosynaptic, Udhaar, PLANIUM, MAA General Assurance Philippines, Vitalis (Mexican pension adviser, AUM about
+  USD 0.7bn; the lead said Portugal), Imed (Chile), Pilocap, Messenger, Silexon, Truestate, rite, Nestasia.
+
+NO PAGE (WATCH, nothing read about the company; lead had no figure): Rise Africa, Sightfull, Vinagrerias Riojanas, Viguera Gestion de
+  Residuos, Optical Network, Optiplaza, Optimapharm, Opportunity LBO, PISONI PUBLICITE, Aerospec SA, VIr-Invest Oy, CSide, Cubo-et,
+  Neude Skin, Robot Toshin, Roboe Technologies, Imaginesoftware, Weav, Exent Technologies, Imageamerica.
+  Opportunity LBO: what is in the record comes from a SEARCH SUMMARY of the unquote.com article, not from a page read.
+
+LEFT OUT (DUPS)
+  listed: LOGO YAZILIM (Borsa Istanbul)
+  not a separate company / merged away: Advanon (CreditGate24), SigOpt (Intel), Netmagic (NTT Com), Twine (acquired), Excite - Classifieds
+    2000, MA Automotive Rosslyn (CLN Group unit), Viellard Migeon & Cie (family holding of listed LISI and Rapala VMC)
+  not a commercial prospect: Experiment Fund (a venture fund)
+  could not be identified: Lowveld Leather (1997 IFC project only), Lydian Resources (IFC page 404), Mesa Financial, Meteor UK,
+    Metatiedot (borrower / vehicle names from sec.gov filings, which may not be requested), Experience, CTN
+  held source: none of the 80 leads had only a held source.
+
+ACCESS
+  REFUSED HOSTS (each requested once, never again, no other tool): nestasia.in (403), pittarosso.com (429), top100startups.swiss (429),
+    newsbytesapp.com (403).
+  Never requested (launch list): unquote.com (5 leads), sec.gov (6 leads), portugalventures.pt (2 leads), mergr.com (appeared in search results).
+  Not opened: avcj.com (Optimus lead; pay-walled publication), crunchbase / cbinsights / pitchbook results in searches.
+  Server errors, not refusals: optimapharm.eu 503 (three tries, then left), truestate.co 503 (once).
+  Did not resolve in this session (reported only; no setting changed): www.sightfull.com, twine.com, www.vinagreriasriojanas.com.
+  404: riseco.ai, kslcapital.com/portfolio, innovacap.com portfolio addresses, IFC page for Lydian, several guessed About pages.
+  The page behind therealdeal.com (KSL owns iFLY) came back empty: the KSL ownership rests on Riverwood's 'Acquired by KSL' label.
+  All reading was done with WebFetch; no curl, no scripts against web sites, no search-engine pages.
+
+FOR THE CALLER
+  - Five leads came from investor SITE MAPS (bgf.co.uk Waracle; greathillpartners.com Ikon Science; ldc.co.uk Waterscan and WCCTV;
+    marlinequity.com Imaginesoftware; accel-kkr.com Imed). These site maps are not on the held list I was given, so the leads were
+    researched on ordinary public pages; flagging in case the site-map question applies to them.
+  - Lead sectors were often wrong (Ifly and Waste Services Group as software, Truestate as real estate, WCCTV as staffing, Sikka as
+    pharma, Neuron7 as utilities): corrected in the records.
+  - CLN Group (Italy, steel wheels and stampings, family-owned with ArcelorMittal 25% in 2013) and Sekhmet Pharmaventures (India, PAG)
+    and FSH Welding Group (France, VMC family) surfaced as parents; none was an input name and none was researched or checked here.
+  - Lucid Colloids' site news section shows unrelated gambling posts (looks compromised); nothing from it was used.
+  - Figures not found for anyone except WCCTV (revenue), RLWRLD (one raise), Vitalis (AUM), PittaRosso (2014 sales), Optimus (2022 deal
+    value, press) and two IFC commitments. Signals were read for 16 records (signals_checked yes); the rest have no news page read.

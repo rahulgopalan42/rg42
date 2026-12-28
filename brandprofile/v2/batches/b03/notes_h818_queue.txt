@@ -1,0 +1,41 @@
+NOTES h818_queue (28 Dec 2026). Input: 80 names. Every name has one line: MAIN 7, WATCH 47, DUPS 26. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (7)
+Storio group (input: Albelli) - Route A: 'consolidated revenues of more than EUR 340M' in its own release of 8 Feb 2024 (year not stated); 13 markets, 11m customers. Owner not on its pages.
+Independent Builders Merchant Group / IBMG (input: Parker Building Supplies) - Route A on a 2021 figure only: revenues over GBP 500m, 123 branches, 1,700 staff (privateequitywire.com, 20 Sep 2021). Older than three financial years: flagged; conf low; own site refused.
+Karavel (input: Promovacances) - Route C: nearly 1,000 staff, 170 agencies, about 1m customers a year (tourmag.com, 19 Aug 2025). Business volume above EUR 1bn (2023) is recorded and labelled as sales volume, not revenue. Sale by Equistone to Montefiore, Ceres and CFJ agreed Aug 2025.
+Motorway (input: Motorway Online) - Route A: '$1bn+ valuation' in 2021 on its own About page (older than three years: flagged); 400 staff, 8,000+ dealers. Equity total not on a page.
+Fay - Route B: stated total funding USD 75M (headline on its home page: USD 50M Series B led by Goldman Sachs); support = 3,400+ dietitians, 100,000+ members, Amazon partnership. Round date not on the page.
+Innovairre (input: Innovairre Communications) - Route C: 2,000+ staff, 5 continents, 200+ non-profit clients (named). Weak F1 fit. News page not found.
+Cantiere del Pardo (input: Pardo) - Route A on documented parent backing only (Oniverse bought it end 2023 and is funding a plant 3-4 times the present one); no figure for the yard itself. Luna Rossa official supplier. Strong fit (luxury yachts). Parent Oniverse is IN MASTER: subsidiary with own brands, kept and marked - the build may want to hold it for the open question on subsidiaries of master companies.
+
+RESEARCHED - WATCH (47): no route shown on a page. Closest: Praemia (formerly Primonial; AUM of EUR 38bn+ only in a search summary, own site refused),
+Medco Power Indonesia (1,011 MW; subsidiary of listed MedcoEnergi; one indicator), Sodali & Co (formerly Morrow Sodali; 8 offices, rankings, no size figure),
+Morphisec (7,000 customers; funding not on a page), Zip World (valued GBP 45m in 2018), Proengin (70+ countries), Dayuse (1m customers, 29 countries), Fellow (USD 30.5m, rounds added by me), Algorized (USD 13m round).
+Possibly not separate any more (inferred from site redirects, not stated on a page): Proaction International (-> dss+ / consultdss.com), Spire Power Solutions (-> ERMCO), AlexisHR (links to Simployer).
+
+no page (WATCH with the lead marked unverified): Zemanta (zemanta.com 406; not on the investor list as read), Zinc (not on the investor list as read; name ambiguous),
+Innovative Aftermarket Systems (address tried did not resolve), Feedplan (address redirects to a personal profile, not opened), Fei Protocol (address did not resolve),
+PB Techniek (503), Pebbles (guessed address 503), SECAI MARCHE (login form only).
+
+LEFT OUT - DUPS (26)
+listed: MED LIFE S.A. (Bucharest, symbol M), Cityvarasto Oyj (First North Finland, CITYVA, Oct 2025), Tulikivi Oyj (NASDAQ OMX, TULAV), DBV (Euronext Paris DBV, Nasdaq DBVT),
+Seculetter (KOSDAQ 2023), Raute Oyj (share symbol RAUTE and stock exchange releases on its site; the exchange name was NOT read on a page - weakest of these).
+already delivered / part of a delivered company: Morrison Utility Services (M Group, batch 2), Zitcom (team.blue, batch 3; by redirect), Pegaso (Multiversity, batch 2).
+merged away: Innovative and Innovative Interfaces (same company; Ex Libris, Jan 2020), Zone (Cognizant 2017), Springpath (Cisco 2017), SpectrumAi (CentralReach), Numerify (redirect to digital.ai; 'Acquired' on the lead).
+not an active prospect: Megaplast Jayacitra (1996 VHS cassette shell venture; IFC project completed).
+could not be identified: More Cowbell (sec.gov only), Fazbon Limited, Innovus, Visapp, VoiceByte, Voltavate, Scrmbl, Numero, Medical Systems Finance Holding (IFC page 404), Meeyahta Development (IFC page 404; by the lead a single-project vehicle).
+POSSIBLE answers from check.py decided as different companies: VirtAI Tech (not Virta), Fellow (not Fellowes Brands / Fellow Traveller Games), Innovus (not Innovusion), Zone (not Zones), Innovative (not Innovative Learning Group). 'dss+' answered LISTED? (DSS, Inc.): different company.
+No lead in this file had a held source as its only source. Leads whose source was unquote.com or sec.gov (off limits) were researched from other pages or left as not identified; neither site was requested.
+
+REFUSED HOSTS (not requested again): zemanta.com (406), ibmg.co.uk (403), cairngormcapital.com (425 Too Early, treated as a refusal), primonial.com (403; so no Praemia / Primonial group site was tried), lechotouristique.com (403).
+WebFetch safety check rate-limited once for tourmag.com; one later attempt worked (normal WebFetch, nothing else tried).
+Did not resolve (reported, nothing changed): crystal-expertconseil.fr (a wrong guess of mine), iaamericanwarranty.com, fei.money. 503: pbtechniek.nl, pebblescare.com. 404s on guessed sub-pages of dayuse.com, medlife.ro, cantieredelpardo.com, faynutrition.com, zipworld.co.uk, mgroupltd.com, promik.com, sodali.com, medcopower.co.id, innovairre.com, two IFC disclosure pages, en.wikipedia.org (M Group Services).
+Not opened by design: crunchbase.com, linkedin.com, any search engine page. No figure here comes from a database row.
+
+Figures seen only in a search summary and therefore NOT used: Karavel 2024 volume EUR 1.1-1.2bn; Oniverse 88% stake in Cantiere del Pardo and group revenue EUR 3.7bn; Praemia REIM AUM EUR 38bn; Parker revenue GBP 67m (2017); Cityvarasto IPO value about EUR 128m.
+
+CORRECTIONS to lead fields: Dayuse is travel, not Healthcare Services; Pro Engineering is in Basel, Switzerland (lead: Germany); MedLife is a healthcare provider, not Insurance; Pardo = Cantiere del Pardo (yachts, Italy);
+Promovacances belongs to Karavel (LBO France exited 2018); Albelli is now Storio group; Morrow Sodali is now Sodali & Co; Primonial group is now Praemia; favorited is now 'fav.' (Like Labs, Inc.); scalebase's operator Alp Inc. is now Scalebase Inc.; Passione Unghie is now Passione Beauty.
+NEW LEADS seen, not in the input and not researched (check.py: NEW): ERMCO (US distribution transformers, 'seven companies', Dyersburg TN), dss+ (DSS Sustainable Solutions, operations consulting), Abingdon Software Group, Digital.ai, Ex Libris (check its owner), Simployer (12,000 customer companies; Stockholm, Oslo, Sarpsborg).
+Gaps: sponsorship searches were not run (search limit spent on figures and listings); news pages not found for Fay, Innovairre, IBMG.

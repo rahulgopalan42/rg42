@@ -1,0 +1,64 @@
+NOTES h808_queue (queue mode), run 28 December 2026. Input: in_h808.jsonl, 80 names, all with a line.
+
+COUNTS: MAIN 9, WATCH 57, DUPS 14. WebSearch used: 6 of 6 (Cyncly; Bergman Clinics; 15Five; Conexa Saúde; Master ConcessionAir; RQD Clearing).
+A figure seen only in a search summary was never written as a figure; where it matters it is named in "outstanding".
+
+MAIN (route):
+- Cyncly (input "Norway-based Compusoft"; C: 2,300 staff, 70,000 customers in 100 countries; own site refused)
+- Bergman Clinics (input "NPM Capital's Bergman Clinics"; C: 150+ clinics in five countries, 750,000 patients a year)
+- Wealthtime (input "Novia"; A on GBP 12.26bn assets under ADMINISTRATION: platform assets, not AUM: needs a decision; Bath Rugby partner)
+- Parthenon Capital (A on "USD 10B+ in capital commitments": cumulative, not stated as current AUM)
+- 15Five (B: USD 94.1M total stated by SiliconANGLE, last round July 2022; support = subscription model with 3,000 customers, weak)
+- MoveInSync (C: 30+ countries, 459 enterprise clients, 8,000-vehicle fleet; all from its own page)
+- Nova Consulting Group (C: 600+ staff, 4 countries; weak fit)
+- Passman (C: 7 countries, 14,000 sites; only 300 staff; weak)
+- RQD* Clearing (C: 2.43% of US equities volume, named clients; one USD 74M round stated, just under the USD 75M band)
+
+WATCH (no route shown): Equals, HITRUST, Roon, Upperton Pharma Solutions, Zymofix, Conexa Saúde (stated total > BRL 300M = about USD 54M),
+Reblue, Terria, Parkman (SEK 646M = about USD 61M), Técnicos, Urban Zoo, ZytoService, Confirmo, ReCarbon, Mozark, The Ayurveda Experience,
+Nourish Care, Marketron, UKI Arkkitehdit, HMP Global, RStor, Userled, Congruent, Recho, Mstack, The Librarian, La Hipotecaria,
+Unternehmensgruppe Fürst von Hohenzollern, ESG Solutions, Rugen Therapeutics, UserVoice, Connexa InsTech, Recustomer, Mugafi, The Martec,
+Patchwork, másLabor, Urbia Services, Hogart, Rumin8, Utelize, Consio, Red Arrow Therapeutics, Multifactor, Thematic, Master ConcessionAir
+(old figure: sales over USD 50M), UTU (Urho Tuominen Oy), Espresso Systems, Hollander Sleep Products, Rune Energy, Contactlab, REDEX,
+Costream, PCS (CreaCard), La Fayette Microfinance Bank, 2nd Cycle, theright.fit.
+
+no page (WATCH with nothing verified, as brief_b04 asks): Connexa InsTech (site 503; investor listing only), La Fayette Microfinance Bank
+(IFC page 404, Advans site 503), 2nd Cycle (article 404, guessed address did not resolve), theright.fit (site 403, not on AirTree's page now),
+Hollander Sleep Products (no page of its own; investor page only, exit 2014).
+Investor one-liner only (no company page read): Roon, Congruent, Consio, Rugen Therapeutics, Red Arrow Therapeutics, RStor, HMP Global
+(its site does not render in the page reader), Urban Zoo, Utelize, Mozark, Terria, Zymofix, Upperton.
+
+LEFT OUT (DUPS 14):
+- already known: eRewards (Research Now) = Dynata, ALREADY DELIVERED b02; La Positiva Vida = La Positiva Seguros, IN MASTER
+- not a separate company: Cellnex Netherlands (Cellnex brand), Pavan (GEA), Sadiola mine company (single mine)
+- single-project vehicle: La Avanzada Fondo de Inversion Privado (NPL fund, Fortress affiliate)
+- merged away: Esperion Therapeutics (investor page: now a division of Pfizer), Valueworks (sold to Inprova 2017), 35up (Sovendus)
+- could not be identified: Mari Miami, Marmoutier (lender-filing names; source site off limits), eRealty, HLF Group, Hmt Technology Corporation
+Note: the input "Multimodal data research lab powering natural human–AI interaction" is the Nexus page's description of Costream:
+written to WATCH as Costream with the input string as an alias.
+
+check.py: every input name run with and without website, then trading/former/English names (Compusoft, Cyncly, Dynata, Research Now,
+La Positiva, Wealthtime, Novia Financial, HMP Global, Conexa Saúde, UTU, Espresso Systems, CreaCard ...). POSSIBLE answers read and
+judged different companies: Hogart vs Hogarth Worldwide; Espresso vs Espresso House / Espressolab; NOVA vs Nova Credit and others.
+No F1 partner hit.
+
+REFUSED HOSTS (not requested again, no other tool used): cyncly.com (403), lahipotecaria.com (403), roon.com (429), alliedgold.com (403),
+theright.fit (403), fintechfutures.com (403). Not requested at all (standing list): unquote.com, sec.gov and the others in the launch text.
+Did not resolve (not refusals): www.masterconcessionair.com, www.hollander.com, www.2ndcycle.io, www.alanta-health-group.de.
+Server errors (5xx/404, not refusals; left after one or two tries): connexainsurance.com 503, urhotuominen.fi 503, advansgroup.com 503,
+novaconsulting.se 503, grupoassa.com 503, cellnex.com 500, upperton.com 526, IFC pages for Advans Nigeria and LPV equity 404,
+trend.at article 404, bpc.com and ikpartners.com portfolio addresses 404. hmpglobal.com returns only a "could not load" message.
+No search-engine page, feed, cache or data endpoint was used. Wikipedia was not requested.
+
+THINGS A REVIEWER SHOULD LOOK AT:
+- Wealthtime: AUA versus AUM (the route says AUM USD 5B+). Owner AnaCap is from the lead only.
+- Parthenon: "capital commitments" since 1998 is not current AUM. The lead's link to Sagard is not on Sagard's page as read.
+- RQD*: a search summary reported a USD 10M Series A (Oct 2023) and an undisclosed Gentree round; not read on a page. With them the total
+  would be about USD 84M (Route B).
+- 15Five: funding total is a press figure from 2022; a ServiceNow strategic investment appeared only in a search summary.
+- Nova Consulting, Passman, MoveInSync: Route C on the company's own statements; fit is weak for the first two.
+- Wrong lead sectors corrected: ESG Solutions (oilfield services, not medical), Espresso (blockchain, not medical), Hollander (bedding,
+  not software), Mugafi (screenwriting software, not utilities), Zymofix (Belgium, not Germany), ReCarbon (California addresses).
+- Hogart: identity with Advent's past investment assumed, not confirmed.
+- Countries marked as assumed in "outstanding" for Userled, Congruent, Consio, The Martec, Equals, HITRUST, Mozark, Terria.
+Scratch: scratch_h808/ (facts.txt, refused.txt, write.py).

@@ -10,8 +10,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:25): h808-h822.
-Pending: h823-h840; next qh.py number 841. Finished and logged by 05:25: h793-h807. Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:36): h818, h819, h821, h823-h834.
+Pending: h835-h855; next qh.py number 856. Finished and logged by 05:36: h793-h817, h820, h822. Pushed 05:28 (65beb6f4). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -261,7 +261,22 @@ unit, parent on master: marked; 2018), The Pallet Network (2017; owner unconfirm
 Cinema (owner named SPI Group, an Indian cinema group: confirm it is not the Stoli SPI Group hold), h802. Kilcoy Global Foods (Nasdaq
 IPO withdrawn June 2026: still unlisted), XPartners (figure on an investor page), Khan Bank (WATCH; listing seen only in search results),
 new lead LXO Group, h806. GHX (valuation a press estimate only), Glassbox (now unlisted: confirm), Millbrook Healthcare (2019), GlobalTranz
-(parent merged with Auctane, on master), h796.
+(parent merged with Auctane, on master), h796. Prym Group (own-site figure, no year), h816. Ministry Brands and Mobile Communications America (owners
+unnamed), Cycode (borderline B), Validus Capital (possible master match with Validus: pair review), h815. NVC China (MAIN on a 2019 deal value: a purchase price counts for nothing), Abacum (own
+funding wording), CoreValve, Corvidia, Viking Moorings, ME Equity (DUPS on recollection, not a page: re-check), h810. Egnyte (encyclopaedia figures, old), Lagos Free Zone Company (Tolaram unit,
+parent delivered in b01: marked), h809. Mahindra Agri Solutions (WATCH; same-brand subsidiary question), h814. Lenmed (over-the-counter shares on otcexpress.co.za: the
+open OTC question; half-year figure counts for nothing), Olympic Entertainment Group (one quarter only: counts for nothing), Omni-Pac
+(press figure), Phonero (owner unconfirmed), REVISIO (listing unchecked), lead Duomed (ex Acertys), h811. PittaRosso (2020 court restructuring: distress; old figures), five leads from investor
+site maps (check against the class C list), h813. Merit Financial Group (assets served: counts for nothing), Shockwave (J&J unit, own
+brand: marked; purchase price counts for nothing), Lima Airport Partners (Fraport 80.01%, own brand: marked), Servion (owner
+unconfirmed), Wagestream (DUPS as Stream by name only: pair review), Pianoforte Group / Carpisa (pair review), h812. Wealthtime (assets under administration) and Parthenon Capital (capital commitments; an
+investor): both count for nothing, 15Five (thin B), h808. MRH Trowe (a 2025 forecast) and Waterfield Advisors (assets advised): both count for
+nothing, Axplora (2022; input PharmaZell), h820. Sibros (labelled M&A by an investor, no buyer named: check), NAPA Anesthesia (owner
+unconfirmed), h822. MoonLake Immunotherapeutics (WATCH; probably listed: drop if so), Papresa (FY2022), Pallet-Track
+(2019), h817. Superluminal Medicines (merge with the h564 WATCH record), Ranger Marketing (owner Ströer, listed, or
+Waterland: check), Ramón Sabater (FY2021 trade press), h821. Stand (one trade-press page), Mibanco (WATCH; owner and listing unconfirmed),
+Meghmani / Epigral (rename not page-confirmed), h819. IBMG (2021 only), Motorway (2021 valuation), Cantiere del Pardo (Oniverse unit,
+parent on master: marked; parent backing only), Raute (exchange not read), h818.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);

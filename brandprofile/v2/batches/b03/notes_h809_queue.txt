@@ -1,0 +1,40 @@
+NOTES h809_queue (queue mode, 28 Dec 2026). Input 80 lines; every name has a line. WebSearch used: 6 of 6.
+
+RESEARCHED
+MAIN (3): Egnyte (input 'Espresso Parent LP (Egnyte)'; route A: USD 137.5M equity = the rounds Wikipedia lists, last round 2018; ARR above USD 100M at end 2019;
+  GI Partners and TA majority since Feb 2025; both figures are old and from Wikipedia: conf medium);
+  REGENT Craft (route A: 'raised over $340 million' stated on the company page; order book USD 9bn at end 2024; Series B 2026, size not on the page);
+  Lagos Free Zone Company (route C: 842 ha zone, 'employed capital USD 2.7bn' on its site, IFC equity up to USD 50M; 96.72% Tolaram, which was ALREADY DELIVERED in b01: kept as an own-brand subsidiary, parent marked).
+WATCH (55): no route shown. Closest: RegCell (USD 44M Series A Sept 2026; an earlier USD 45.8M not confirmed: together about USD 90M), Venatus (250+ publishers, five offices, new owner Media Scale Capital),
+  Valentin Hotels (13 hotels, Spain and Mexico), Vahterus (subsidiaries in six countries), Veramed (six countries, Livingbridge), Altura / Versilia (124 aircraft, 13 countries), NRG Riverside (2,000+ hire vehicles),
+  Lango Real Estate (USD 900M property portfolio), Murf AI (10M+ users, one page).
+
+LEFT OUT (DUPS 22)
+listed: LafargeHolcim Bangladesh (ex Lafarge Surma Cement; DSE and CSE), Home Health Corporation of America (IPO 1995 per Summit; present status not found)
+merged away / not a separate company: Peters Surgical (Advanced Medical Solutions, itself now bought by H.B. Fuller), Honan (Marsh), 42matters (Similarweb), 6connect (IPv4.Global / Hilco Streambank),
+  Coorpacademy (Go1, delivered b02), HotSchedules (Fourth), MC Group (Stratus), Lanco Amarkantak Power (Adani Power; now Korba Power), McNicholas (Kier), 6Wunderkinder (Microsoft),
+  Convargo (Everoad, then sennder, IN MASTER), Hospedia (Volaris), Refcome (service of Willof Partner), TidyMe (domain redirects to Airtasker)
+could not be identified (6): Petropark (Norvestor 1995-1999, dates only), Matterhorn Finco, eStamp, Homemaker Industries, Esupportnow, Homecarecrm
+held sources: none of the 80 leads had a held source as its only source.
+
+NO PAGE (in WATCH, lead only, nothing confirmed): NTG / Newcastle Tool & Gauge (search summary only), Tictag (429), MCIM (404), Ethos AI (503), Tier One Entertainment (hosts did not resolve),
+  Core Protein (host did not resolve; lead source portugalventures.pt not requested), Nuova Fapam (search summary only; three sites failed), Vendigital (own site 503; investor page only),
+  NVBS Rail Group (no page names it), La Universal (IFC 1999 disclosure only; own site 503), Core Biogenesis and REGALI and Vaissi (site returned a title only).
+Figures seen only in a search summary are marked kind 'estimated', source 'search snippet of ...': Nuova Fapam (EUR 20M, 2019), Mayesh (aggregator estimates).
+
+REFUSED HOSTS (not requested again): safeguardcyber.com (403), adanipower.com (403), stratusunlimited.com (403), bdaily.co.uk (403), aziendabanca.it (403), tictag.io (429), ktc.fi (HTTP 445).
+Not requested at all (standing list): unquote.com (leads NRG, NTG, Nuadi, Nuova Fapam, Nuovaplast, NVBS), sec.gov (Matterhorn Finco, Maxwell, Mayesh, MC Group, MCIM), portugalventures.pt (Convento do Espinheiro, Core Protein).
+Hosts that did not resolve in this session (reported, no setting changed): tier.one, tieroneentertainment.com, coreprotein.pt.
+503 / 404 / empty (not refusals): launiversal.com.ec, vendigital.com, nuovafapam.it, mandarincp.com, ethos.ai, everoad.com (503); mcim24x7.com, lagosfreezone.com news and promoters pages, two IFC project pages, Wikipedia titles guessed for LafargeHolcim Bangladesh and Sennder (404); mayesh.com, mcgroup.com, corebiogenesis.com (no text).
+Wrong-company pages read and discarded: vav.fi (City of Vantaa housing, not V.A.V. Group), nvbs.se (a trade publication), pdms.co.uk (deer management), lango.com (domain for sale), learn2.com (linked from Canaan's eStamp page).
+
+CHECK.PY: all 80 names NEW or a POSSIBLE that was another company (Espresso House, Multiplex, Safic Alcan, Saviynt); 'Regent' delivered in b03 is Regent LP (regentco.com), not REGENT Craft.
+A page (sable.ai) carried text addressed to AI tools asking for a request to its own endpoint: treated as page content, not acted on.
+
+OPEN POINTS
+- Egnyte: needs a current ARR and the size of the 2025 investment; the Wikipedia article is flagged for a contributor close to the company.
+- REGENT: whether all of the USD 340M is equity; Series B size.
+- Lagos Free Zone: whether a subsidiary of a delivered parent (Tolaram) should stay; what 'employed capital' covers.
+- 3Commas: founders' origin not read on a page (compliance field says so); site now redirects to quantpilot.com.
+- Tier One Entertainment: rights holder or not, once a page can be read.
+- signals_checked is 'yes' on 9 records (news read), 'no' on the rest.

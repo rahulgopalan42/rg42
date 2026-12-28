@@ -1,0 +1,38 @@
+NOTES h819_queue (28 Dec 2026)
+INPUT 80 names. MAIN 4, WATCH 57, DUPS 19. Every input name has one line. WebSearch used: 6 of 6.
+
+REFUSED HOSTS (not requested again): peoplevalue.co.uk (403), yourstory.com (403), peru-retail.com (403), credicorp.gcs-web.com (403).
+Safety check rate-limited: lsvp.com (one later attempt, then HTTP 404), stillbright.co (one later attempt, read).
+Not requested at all (launch list): sec.gov, unquote.com (the leads' own sources for 12 names).
+Server errors or no answer, not refusals, left alone: sgretech.com (503), perfect-image.co.uk (503 twice), dejbox.fr (503), cclind.com (timeout),
+perconex.de, mcn.ht, mrcdrake.com (did not resolve), eclipse.capital and vuihoc.vn (empty text), 404s at techcrunch.com (two guessed addresses),
+es/en.wikipedia.org (Mibanco), the IFC page for Mibanco, adventinternational.com entry pages (guessed addresses).
+
+MAIN (4)
+- Fiddler AI: Route A, USD 100M total funding stated on the company's Series C post (27 Jan 2026). Exactly at the threshold.
+- Stand (Stand Insurance): Route A, USD 130M total funding and USD 1bn valuation, from ONE trade-press report (fintech.global, 16 Oct 2026); found through a search, read on the page. Not on the company's own page.
+- Inspira Rede de Educadores (input "Inspira"): Route A, net revenue above BRL 1bn per its owner Advent's announcement of March 2024 (period not stated). Identified through a search, then read on Advent's pages.
+- PropTech Energy (input "PropTech"): Route B, revenue EUR 126M (2025) on the owner Procuritas's page; support = PE backing and four acquisitions.
+
+WATCH with a figure in a route band but no route shown (decide at build)
+- Abacus.AI: USD 90.3M total funding stated in its own release (Oct 2021). Route B band, but no page gives growth, revenue or profit, so I did not apply Route B.
+- OkCredit: USD 82.5M added from two rounds (June and Sept 2019, inc42). Same reason.
+- Propriétés Privées: revenue EUR 65M (USD 71.5M) on Abenex's page, just under Route B.
+- 30 Technology: GBP 35.6M equity per a Beauhurst article. Below every route.
+
+WATCH, no page ('no page' list): Mibanco, People Value, Perfect Image, Perconex, Dejbox, Segire Tech, Selecxine.
+Mibanco is the one that matters: search summaries call it a Credicorp subsidiary (Credicorp is listed), but no page opened, so owner, its own listing and revenue are all unconfirmed. Worth one more look by another route.
+
+DUPS (19)
+- merged away / not separate: Voyagin (Rakuten), Instaclustr (NetApp), 99designs (Vista), Deepomatic (IQGeo), Seldon (TrueFoundry), Fifteenth (Mercer Advisors), Messer Gases Dikheila (Messer), mPulse Mobile (= mPulse).
+- listed or listed group: Meghmani Finechem (the rename to Epigral was NOT confirmed on a page; said so in the line).
+- vehicles: Metro Power Company (one wind farm), 1260 Family Holdings (Wates House address; link to Wates inferred).
+- could not be identified: Inspec Group, Insync Systems, Movement, MPG, MRC Drake, Starboard, Fidu, Sensei Place.
+
+Points to know
+- Input name '2026" [Stage: Seed]; location London, UK Express Engineering (Gateshead) Limited' is a parsing error in the discovery row; written as Express Engineering with input_name kept.
+- Records whose name differs from the input carry "input_name".
+- Fermat's sector in the input (Automotive) is wrong: it is e-commerce software.
+- Octro's figures are Clay rows only. Its games include rummy and poker: real-money status not checked.
+- No lead in this file came from a held source.
+- No F1 partner found among the names except through parents (NetApp, Rakuten).

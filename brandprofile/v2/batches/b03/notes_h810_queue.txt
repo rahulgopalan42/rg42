@@ -1,0 +1,36 @@
+NOTES h810_queue (queue mode), 28 December 2026. Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (5): NVC China (input "NVC Lighting China business"; Route B, transaction USD 794M for KKR's 70%, 2019: old, flagged; no revenue on a page),
+  Virgin Experience Days (Route B, revenue GBP 81.8M FY to Jun 2023, profitable; City AM from Companies House accounts),
+  Abacum (Route A funding: company's own "more than $100M raised" on its Y Combinator profile; a stated total, at the threshold; database totals in a search summary were about USD 92M),
+  Humanforce (Route C: five office countries, 1,800 customers, six acquisitions; no revenue or ARR published),
+  Phastar (Route C: 15 countries, 400+ specialists, Scrip award; no revenue on a page; fit rated low).
+WATCH (55): see file. Largest of them: Movera (input "O'Neill Patient Solicitors"), SpotSee (input "Media Recovery"), Victorian Sliders (now part of listed Inwido since Dec 2025),
+  Totara, MediaRadar, OR Technology (input "Oehm & Rehbein"), Varte, Varova (EUR 33.3M revenue), Vegenat, Leasy, LAAD.
+
+LEFT OUT (DUPS 20)
+- closed / merged away / not a separate company: Obton (assets moved to engira, Sept 2025), Virtual1 (now PXC), Hune (now Loxam Spain; Loxam delivered in b01),
+  HT Troplast (profine is IN MASTER), Scratch (acquired by Truist), Scorenomics, Latin Power II (a fund).
+- left out on my recollection only, NOT confirmed on a page (say so if used): CoreValve (Medtronic), Corvidia Therapeutics (Novo Nordisk), Viking Moorings (Viking SeaTech).
+- ME Equity: probably Massage Envy's holding company (recollection; Massage Envy is IN MASTER); the filing is on sec.gov, not requested.
+- could not be identified: McQueen, MDME, Medical Devices & Equipment (an industry heading, not a company), Eve.com, Latino Leasing, Learning Universe, Evenly, Eventup, TikPay.
+
+NO PAGE (written to WATCH with everything unverified): pgb, Vargas Envases y Embalajes, Hua Yang Printing, Village Vets, Mypop, PHARM'UP, Mysa, Cosmico, Officine CST.
+Investor page only (no company page read): Myhq, Mylo, Tititada, Hubb, Scythe (scythe.io), Abaxx Technology, EverBrands, Aardaia.
+
+REFUSED HOSTS (not requested again): myhq.in (403), pgb-europe.com (403), fsncapital.com (403), virginexperiencedays.co.uk (page reader unable to fetch).
+Not requested at all (listed as off limits): sec.gov, unquote.com (sources of several leads), businesswire.com, mergr.com.
+Hosts that did not resolve in this session (reported, nothing changed): vargasenvases.com, officinecst.com, cosmico.com, mypop.in.
+404 or empty, not refusals: several guessed sub-pages; en.wikipedia.org articles for Eve.com, NVC Lighting, CoreValve, Corvidia; IFC pages for Latino Leasing and egurucool;
+  obton.com/en; wearephenix.com (empty page); villagevets.co.uk (redirect loop); aref.es (503 once, then page 1 of 3 only).
+The Inflexion portfolio PDF was opened with WebFetch (the tool kept its own copy); its text was read for four names, nothing saved in the batch folder.
+
+WEB SEARCHES: 6 of 6 used (NVC China, Obton, Virgin Experience Days, Humanforce, Abacum, Phastar). Figures seen only in search summaries were not used
+  (NVC China revenue RMB 4.1bn-4.9bn; Phastar Growjo estimate USD 97.7M; Abacum database totals).
+
+check.py: all 80 names NEW except POSSIBLE matches that are different companies (Tigerhall/Tiger Corporation, Hubb/Hubble Network, Phenix/Phenix Jet, Leasy/Leasys,
+  Culinary Brands/Culina Group). No F1 partner among them. New lead seen, not researched: engira (Denmark, took over Obton's assets), NEW on check.py.
+
+GAPS: news pages read for only about 20 records (signals_checked "yes"); the rest had one page each. Most of this file is small start-ups from investor portfolio
+  pages with no figure anywhere. Open points per record are in "outstanding".

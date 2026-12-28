@@ -1,0 +1,37 @@
+NOTES h822_queue (28 Dec 2026). Input 80 names; every name has a line: MAIN 3, WATCH 57, DUPS 20.
+WebSearch used: 6 of 6. check.py run on every name, with website where given, and on short / English / new names.
+
+RESEARCHED - MAIN (3)
+- NAPA Anesthesia (input "Napa Management Services"): Route C (nearly 5,000 clinicians; nearly 400 facilities in 23 states; company release of 5 Nov 2024). Owner NOT confirmed on a page. News dates are approximate (the news page shows none).
+- Plastiflex: Route C (1,500 employees; 12 plants in 10 countries; company page). Owners 3D Participaties and IK Partners.
+- Sibros: Route B on funding: USD 79M = Series B USD 70M (Jan 2022) + USD 9M (Jan 2026), both read on pages and added by me; seed and Series A seen only in a search summary and not added. QUESTION FOR A FACT CHECK: Global Brain's portfolio page labels Sibros "M&A" (exited); no page says who, if anyone, bought it. The Route B support is backing and customers, not financial performance: a reviewer may prefer WATCH.
+
+RESEARCHED - WATCH (57), no route shown. Closest to a route:
+- SPEKTRA / National Dentex Labs: needs one more indicator read on a page (about 4,000 employees and 50,000 customers appeared only in a search summary).
+- Optimal Dynamics: USD 40M Series C read on Koch's page; totals of USD 95M or 55.4M only in search summaries (marked estimated, 'search snippet of ...').
+- ISI Markets (input "Internet Securities"): 750+ specialists; the link between the two names is my reading, not stated on a page.
+- Pirum Systems, Intradiem, Wonde, Digitaleo, Digital Manager Guru: one indicator each.
+The rest are seed or early-stage companies or exited investments with no qualifying figure.
+
+NO PAGE (WATCH lines with the lead marked unverified): SHOCHU X, Shounowa, Openborder, DIG-IN, Planet Sports, Showa Yakuhin Kako, PlanetCast, Digitail, Redpoint.
+Thin (only an investor's one-line listing read): Fitmint, Synolo Therapeutics, Workmate, Symbiomix (status not verified; may have been acquired).
+
+LEFT OUT - DUPS (20)
+- listed: International Meal Company (B3: MEAL3), Mindoro Resources (TSX-V per IFC 2010).
+- already delivered: International Textile Group (= Elevate Textiles, b03).
+- merged away: Wifi Chua (Appota 2018), Intercommunity Cancer Centers of America (OnCare 1997), Intrepid Learning Solutions (VitalSource 2017), Aepona (Intel 2013).
+- not a separate company: ratioform (inside kaiserkraft / TAKKT), Swiftype (Elastic), Midrand Days Inn (one hotel), MILLEX INTERNATIONAL (holding vehicle of Belarusian retailer Rubliovskiy), Minera Loma de Niquel (single mine vehicle).
+- not a commercial prospect: FinTech Innovation Lab (accelerator programme), MI-BOSPO (microcredit foundation).
+- duplicate inside this input: Napa (= Napa Management Services).
+- could not be identified: MZR, Nafinco, National CPMA (borrower names from sec.gov filings, not opened), Millennium Investments Limited (IFC page 404), "Open source distributed object storage software" (a description, probably MinIO, already delivered).
+No lead in this input came only from a held source.
+
+REFUSED HOSTS in this run (not requested again, no other tool used): adzuna.co.uk (403), digitail.com (403), ri.internationalmealcompany.com (403), beckersasc.com (403), dentistrytoday.com (403), statusinvest.com.br (403), streetinsider.com (403), lmtmag.com (403), wooboard.com (403), avcj.com (429).
+Not requested at all (standing list): unquote.com, sec.gov, businesswire.com, portugalventures.pt, astorg.com, icra.in and the others named in the launch text.
+Unavailable, not refusals (HTTP 503): adorx.com, planet-sports.de, planetc.co, symbiomix.com. 404 on guessed addresses: several; IFC project pages 24543 and 29410 returned 404.
+Did not resolve (reported, nothing to change): www.planetcast.in, www.gcshowayakuhin.co.jp (guessed addresses).
+Wrong-site traps: showayakuhinkako.co.jp is now an unrelated FX media site (2026); planetcast.com is an unrelated Toronto firm.
+
+LEAD CORRECTIONS: First Person Labs is an AI lab (lead said Construction); Advanced Electric Machines makes electric motors (lead said Financial Services); Optimized Electrotech is defence electro-optics (lead said Software).
+LEAD FOR A LATER RUN: Rubliovskiy / Retail Trading Logistics (Belarus food retailer behind MILLEX; check.py NEW; compliance question first).
+Scratch: scratch_h822/ (check output, findings, the script that wrote the records). No web pages saved.

@@ -1,0 +1,30 @@
+h821_queue NOTES (28 Dec 2026). INPUT in_h821.jsonl: 80 lines, all handled (80 output lines).
+Researched: MAIN 3 (Route A 1, Route B 1, Route C 1), WATCH 62, DUPS 15.
+
+MAIN
+- Superluminal Medicines (input name "Superluminal"; written under the full name so it meets the existing WATCH record in watch_h564_queue, which had only an unverified Crunchbase row): Route A, USD 120M Series A of 9 Sep 2024 stated on Insight Partners' page. Seed USD 33M seen only in a search summary: not counted. Own site refused (403): no news page read.
+- Ramón Sabater (Sabater Spices, Murcia): Route B, "over EUR 100M" sales per Alimarket (1 Feb 2022, taken as FY2021: older than three financial years, flagged; kind estimated); support: Portobello control, good 2023 and 2024 results per Alimarket 5 Feb 2025. Low confidence: no accounts read.
+- Ranger Marketing (ranger.de): Route C, 300 locations plus named clients (Deutsche Telekom since 2003, E.ON, Vodafone). OWNER CONFLICT: site footer says member of Ströer SE & Co. KGaA (listed); the lead came from Waterland's portfolio. Marked "requires verification". Sponsorship found: official partner of Agit Kabayel's world-title boxing fight (27 Nov 2026).
+
+DUPS (15)
+- Already delivered: Midas Menkul Degerler (= Midas, getmidas.com, b03 x12 record; I re-read the USD 140M+ total), Pirtek Europe (= Pirtek brand, b03).
+- Listed: Suraksha Diagnostic (prospectus, shareholding pattern on its investor page), SHE Inc (Global Brain marks exit type IPO; exchange not confirmed: check).
+- Not a separate company: MIDAL CABLES INTERNATIONAL LIMITADA (Mozambique plant of Midal Cables, Bahrain), AdMob (Google; F1 partner).
+- Not a commercial prospect: FingerprintsDAO (art-collecting DAO).
+- Could not be identified: Intelligroup, Intelliquest Information Group, Intellution (not in the text of Summit's portfolio page read today), Interactive Technology Holdings, Intercity (names only in Advent's filter menu), Weekend Hotel (Gobi page 1 of 9 only), Onecode (not in Peak XV's list as read), MWH (a wealth-management borrower in an Ares filing; not MWH Constructors, which is delivered b02).
+
+WATCH with something read (51): Amann Girrbach (no figure; 90+ countries; job cuts and denied insolvency rumours, Dental Tribune 22 Jul 2026; about 560 staff only in a search headline), Who Gives A Crap (about USD 50M funding per Wikipedia; UK revenue GBP 51.7M only in a search summary; likely to meet a route on group revenue once accounts are read), Pig Hotels (KSL Capital; GBP 49.9M revenue 2023 only in a search summary), Pinette Emidecau (EUR 19M 2024 per search summary), Quipment, Onsurity (2M+ members, 10,000+ businesses; round amounts not on its page), Music Reports (USD 400M+ royalties administered is not revenue), Picca Automation (picca.dk redirects to Init, about 900 staff in seven countries: if Picca became Init, Init meets Route C), Quariq (400+ engineers), QuantifiCare, Picturae, STS Digital, IntelliShift, Survios, Sustaera (USD 10M), Adhara (GBP 16.8M), Ameba (USD 7.1M seed), Oolka (USD 45M Series B on Z47's page; total not known), Adaptyv (USD 40M Series A, Aug 2026), Waygo, wellknown, Quanteo, Finaloop, OnFinance AI, shiftmation, Dessia, Amberscript, DESKi (HeartFocus), Oneloadpk, Finch Legal, Superior Concrete Products, Adfenix (now REALFORCE), Develhope, Diadem, Diagnoly, Adfin, Finite State, Finni Health, Finpilot, Shinkei Systems, Whispli, Amnis, AMMP, Amperecloud, Open Secret, Shimauma Print System, Whitebay, Dewey's Bakery, Adbrain (exited), Amorelie (exit), Shiroyagi (M&A exit).
+
+No page (WATCH, lead marked unverified; 11): Music Creation Group, Mustang Prospects, MVC Automotive Group, MWD Management & MWD Services (leads from sec.gov filings, which is off limits), Piketec (503 twice), Adludio (domain now redirects to another business), shizai (linked site 404), and four old IFC equity leads whose disclosure page returned 404 to the page reader: Midas Communication Technologies (2008, USD 15M), Middle East Capital Group SAL (1996), Middle East Regional Development Enterprise (2002), Midlands Milling (1996).
+
+REFUSED HOSTS (not requested again): superluminalrx.com (403), thepighotel.com (403; homegrownhotels.co.uk redirects to it), pinetteemidecau.eu (403), thegrocer.co.uk (405).
+Server errors, not retried beyond the one noted: portobellocapital.es (503), ramonsabater.com (503), piketec.com (503 twice), mustangprospects.com (503), mwdmanagement.com (503), pirtekeurope.com (503), finpilotai.com (503).
+Did not resolve (reported, not a request to change settings): midascomm.com, musiccreationgroup.com, mvcautomotive.com (the domain guesses may simply be wrong).
+404: several guessed addresses; en.wikipedia.org has no article at "Intelligroup" or "Intellution".
+Not requested at all: unquote.com, sec.gov, mergr.com, finsmes.com, cfnews.net, globenewswire.com, crunchbase.com.
+Figures seen only in search summaries are marked kind "estimated", source "search snippet of <url>" (Who Gives A Crap UK revenue, Pig Hotels, Pinette, Superluminal seed).
+One page (survios.com) carried unrelated injected promotional text; ignored.
+
+Leads for a later run (NEW in check.py, not in my input): Midal Cables (Bahrain; plants in Bahrain, Mozambique, Saudi Arabia; shareholders Alzayani and Saudi Cable), Init Group (initgroup.com, about 900 staff), Eco-Compteur (Quanteo's main unit), Vehicle Tracking Solutions.
+check.py: every name run with and without website, without legal suffix and in English form. POSSIBLE hits that are other companies: Amberscript / Amber Group, AMMP / Ammper, Ranger / Rangers F.C.
+WebSearch used: 6 of 6 (Amann Girrbach, Who Gives A Crap, Superluminal, Pig Hotels, Pinette PEI, Ramón Sabater).

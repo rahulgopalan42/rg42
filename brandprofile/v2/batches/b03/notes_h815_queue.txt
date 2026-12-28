@@ -1,0 +1,43 @@
+NOTES h815_queue (queue mode), 28 December 2026. Input: 80 names. Every name has one line.
+
+RESEARCHED
+MAIN (7): Ministry Brands (C), Infinite Electronics (C), Mobile Communications America (C), Ostschweizer Variosystems (C),
+  Polytech Health & Aesthetics (B, revenue EUR 77M on the DBAG page), Orsys (C, low confidence: 450 staff), Cycode (B, USD 81M+
+  funding total stated on its own page; support thin, borderline).
+  None of the seven has a revenue figure on a company page except Polytech. Route C rows rest on staff / site / customer counts from
+  the company's own pages. Owners of Ministry Brands and MCA are not named on any page I opened.
+WATCH (58): 42 with a page opened (no route shown), 16 'no page' (below).
+DUPS (15): Mimecast Borrowerco (master), Mainstream Renewable Power Africa Holdings (vehicle of a master company), Nicira Networks
+  (VMware 2012), Skyport Systems (Cisco 2018), Skyline AI (JLL), Polyplus (Sartorius), Mahindra Lifespace Developers (listed),
+  Mahindra Infrastructure Developers (holding vehicle of listed Mahindra group), POLO Motorrad (insolvency, assets sold to Pierce),
+  S2W (KOSDAQ since 19 Sep 2025), Fable (same as Fable Security), Wo / MIV / MMan / MNS (could not be identified).
+
+NO PAGE (WATCH, lead only, marked unverified): Vårbacken Kapital Ab, Wawe Capital Oy, Wellgio Medical Oy Ltd, Wagyu Ibérico, Orsoft,
+  OrthoD, Oton, Independent Care, Eyeview, Infogix, Influenster, Darewise, Cycle, Nimbbl, Nirmata, Maldives Finance Leasing Company.
+  From general knowledge several of these are probably closed or absorbed (Eyeview, Infogix, Influenster, Darewise): NOT confirmed on
+  a page, so nothing is written as fact; a later pass should check before any of them is used.
+
+REFUSED HOSTS (final; not requested again): s2w.inc (403), influenster.com (403), schoolsweek.co.uk (403), pwc.ch (403).
+Not requested at all (standing list): sec.gov (leads Mimecast Borrowerco, Ministry Brands, MIV, MMan, MNS, Mobile Communications
+  America), unquote.com (leads Orsoft, Orsys, OrthoD, Variosystems, Oton), mergr.com, crunchbase.com.
+Did not resolve / server errors (not refusals, not retried by other means): wcom.fi, wawecapital.fi, nord-holding.de (ENOTFOUND);
+  wellgio.fi, wagyuiberico.com (EAI_AGAIN); cycle.app, darewise.com, oton.de (503); orsoft.net (522), alpinacap.com (521);
+  404s: incorp.asia/about-us, nimbbl.biz, nirmata.com/company, mahyco.com/about-us, apposite.com/portfolio, lsvp.com/portfolio,
+  two IFC project pages (Mahyco 42190, Maldives leasing 10241), bazaarvoice.com/influenster, precisely.com press page,
+  facerealityskincare.com about page, validusgrp.com/about-us, orsys.fr/actualites (error page), witherslackgroup about page.
+  Witherslack impact report PDF too large to read. No curl was used; every read was WebFetch.
+
+WEB SEARCHES: 6 of 6 used (Witherslack turnover; World of Books revenue; Variosystems revenue; POLO Motorrad revenue; Infinite
+  Electronics revenue; S2W listing). Figures seen only in search summaries are not counted: Witherslack post-tax profit GBP 44.6M
+  (marked estimated, 'search snippet of'); Variosystems 'about CHF 225M' in an undated brochure (not written as a fin entry);
+  POLO revenue EUR 123.6M FY2021/22 (company is a DUP anyway).
+
+CHECK.PY: run on every name, with website where given and without legal suffix. POSSIBLE answers read: Validus Capital vs 'Validus'
+  on the master (AI Models tab): not confirmed either way, flagged in the record; Witherslack/Withers, Fable/Fabletics, Aiperia/Aiper,
+  Nirmata/Nirma, Cycle/Cycles Devinci: different companies. No F1 tie found for any name (check.py gave no F1 PARTNER).
+
+SIGNALS: news page read for Ministry Brands, Infinite Electronics, MCA, Variosystems, Polytech (no dated items shown); not for
+  Orsys (error page) and Cycode (press page did not render).
+
+GAPS: revenue for Infinite Electronics, MCA, Ministry Brands, Variosystems, World of Books, Witherslack (all likely above
+  thresholds but no figure on a readable page); owners of Ministry Brands and MCA; Validus equity total; RUTILEA funding.

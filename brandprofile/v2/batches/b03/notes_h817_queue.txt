@@ -1,0 +1,47 @@
+NOTES h817_queue (28 December 2026). 80 input names; every name has a line.
+
+RESEARCHED
+MAIN 4: PanaPesca (Route A, revenue EUR 148M per Il Sole 24 Ore 2 Sep 2025; owner Xenon Private Equity; volleyball partnership);
+  Papresa (Route A, revenue EUR 212M FY2022 per Forbes Espana: OLDER than three financial years, flagged; owner Quantum Capital Partners;
+  EUR 40M refinancing May 2024); Pallet-Track (Route B on GBP 84.6M turnover from a March 2019 article: OLD figure, low confidence;
+  part of northstarr Group); Mavin Group (Route C, indicators only: IFC 'top 10 feed producer in Vietnam', IFC preference shares of
+  about USD 52M, new 200,000 t feed complex; no revenue figure found on any page).
+WATCH 52 (no route shown): mostly small venture- or PE-backed companies from investor portfolio lists with no figure. Notable:
+  Papirfly (NOK 348m FY2023 seen only in a search summary; marked estimated / search snippet), Hilo formerly Aktiia (about USD 48.6M in
+  two rounds on the investor page), Premista (EUR 50M revenue), Yamamotoyama (86 staff, US and Brazil units, no revenue),
+  Yuchengco Group (umbrella of 40+ companies; members such as RCBC probably listed; one indicator only), NowFloats (Reliance unit),
+  VIDA (62M verified identities, self-reported), PREMIUM Group (events paused: distress noted).
+
+LEFT OUT (DUPS 24)
+already delivered 3: Martur (as Martur Fompak International), Sortera Alloys (as Sortera), Mebigo Labs (as Kuku FM)
+listed 1: Matco Foods (PSX: MFL)
+not a separate company 5: Datajoy (Databricks), SCADAfence (Honeywell), Spanning (Kaseya), XLN (trading name of Daisy Communications),
+  Masinloc Power Partners (single power plant vehicle)
+merged away / closed 6: Moody International (Intertek 2011), InnaPhase (Thermo 2004), Xyratex (Seagate 2014), Innov-X Systems (Olympus 2010),
+  DaWanda (redirects to Etsy), Noticeboard (investor lists it as inactive)
+could not be identified 9: Monica, Montana, Moonlight, MOP GM (only source a sec.gov filing: refused host), Inmobilaria Fumisa,
+  Soluble, Aitme, Fashionara, Prepan
+
+NO PAGE (WATCH with the gap stated in 'outstanding'): Palette Software (possibly Rillion today: NOT confirmed), Sanigen (503),
+  Inn-Flow (own site 403; investor page used), Solv Protocol (own site 403; investor page used), Data Mechanics (empty page),
+  Dattak (site did not resolve; XAnge page used), NHN SAVAWAY (503; Globis page used), Fauna (503; Madrona page used).
+TO CHECK BEFORE ANY LISTING: MoonLake Immunotherapeutics is on WATCH only because its listing could not be read on a page
+  (its investor-relations site refused, Wikipedia 404). It has an investor-relations site and is probably LISTED: verify and drop if so.
+
+REFUSED HOSTS (not requested again): inn-flow.com (403), solv.finance (403), ir.moonlaketx.com (403; moonlaketx family left),
+  verdane.com (403). Not requested at all (standing list): unquote.com, sec.gov, altor.com, mergr.com and the others.
+SAFETY CHECK RATE-LIMITED (left, not read by another tool): bdo.co.uk, motortransport.co.uk, datakrypto.ai.
+DID NOT RESOLVE from this session: dattak.com, aitme.com, fashionara.com. HTTP 503: sanigen.co.kr, e-savacity.com, fauna.com.
+404: mavin-group.com/en/, lsvp.com/portfolio/, osterberg.fi old address, mainsights.io Papirfly article, two Wikipedia titles, a Databricks blog address.
+Paywall met: bebeez.it article cut off after the first paragraph (only the visible ownership sentence used).
+
+WEB SEARCHES: 6 of 6 used (Mavin, PanaPesca, Pallet-Track, Papresa, Yamamotoyama, Papirfly). The Yamamotoyama search reported that
+  the tool itself ran two queries inside the one call. Figures seen only in search summaries are marked 'search snippet of <url>'
+  and kind 'estimated' (Papirfly revenue; PanaPesca sale process and northstarr/UPN deal are signals marked inferred).
+
+CHECK.PY: run on every input name, with website where given, and on short, English and alias forms
+  (output in scratch_h817/check1.txt). 'Premium' and 'Montana' gave POSSIBLE matches to other companies (Premium Apparel, Monta): different companies.
+
+NOT DONE / GAPS: no sponsorship search per company (search allowance spent on figures); news pages read for 16 of 56 records
+  (signals_checked 'yes'); Dell Technologies Capital pages 2 to 4, Kima list second half and HgCapital 'load more' not read;
+  the Forbes Philippines page (Yuchengco lead) not opened.

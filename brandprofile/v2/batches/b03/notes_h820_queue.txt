@@ -1,0 +1,34 @@
+NOTES h820_queue (queue mode, 28 Dec 2026). Input: 80 names. Output: MAIN 5, WATCH 56, DUPS 19. WebSearch used: 6 of 6.
+
+MAIN (5)
+- MRH Trowe (Germany, insurance broker): Route A revenue, EUR 295m expected for 2025 (trade-press headline linked from the company's press page; a forecast, kind "estimated"; article body behind a subscription wall, only the open part read). TA Associates minority 2023.
+- Axplora (input name PharmaZell; Germany, API maker): Route A revenue, nearly EUR 500m (company merger announcement, April 2022: older than three financial years, flagged). Recorded under the group name because PharmaZell is now a business unit.
+- Waterfield Advisors (India, multi-family office): Route A AUM: "more than US$5 billion" of assets ADVISED on (company site, Dec 2026). Advisory assets, exactly at the threshold: the build should decide whether that counts.
+- Alvys (US, trucking software): Route B funding, USD 77M total stated on its About page (rounds listed add to USD 72.1M; stated total used, last round Oct 2025).
+- Pumping Team (Spain, concrete pumping): Route C, 800+ employees and 550+ pump fleet, both from the owner MCH's page. Weak fit.
+
+WATCH (56): no route shown. Worth a second look:
+- AccessFintech: USD 60M Series C read on a page (SiliconANGLE); the "USD 97M total" was seen only in a search summary (marked estimated, 'search snippet of'); a page stating it would give Route B.
+- Stride Health: bought by Integrity Marketing Group (delivered in b01) in July 2026; funding totals only in a search summary, conflicting.
+- MSI Express (16 US sites, Nonantum Capital), Murchison Oil and Gas, QHP Capital (AUM 4.5bn+, below 5bn), Alta Ares (EUR 50M Series A), INTELITY (USD 44M in 2019), Seobuk / Photoism (184 staff), Deporvillage (JD Sports).
+no page (WATCH with the lead marked unverified): Perlkönig, Phoebus Software, Phoenix Datacom, Murray International, OMsignal, Onaroll, Sharenori, AccelerComm, Stratus Materials (site returned only its title). Name-only on an investor page: Seojincam, One Breath, Fig.
+
+DUPS (19)
+- already delivered: Stoke Space Technologies (b01 as Stoke Space), Integrity (Integrity Marketing Group, b01)
+- listed: Settlebank (now Hecto Financial, KOSDAQ 234340), Actuate (NASDAQ: BIRT per Accel)
+- merged away: Integrated Systems, Intellichem, Delinia, Intelisecure, Adaptive ML (Datadog, 2026), Qualytel (Arvato)
+- not a separate company: Acin (site redirects to CUBE), MicroCred China Limited, Microcred Mexico, Microinvest (Brazil)
+- not a commercial prospect: Microfund for Women (not-for-profit)
+- same company as another line: MRHT (= MRH Trowe; inferred from the name, filing not read)
+- could not be identified: MSIS, Persson, Fimio
+No lead in this file came from a held source.
+
+Corrections to the input: Waada is in Karachi, Pakistan (input said Saudi Arabia); Walko Food is in Pune, India (input said Indonesia); Deporvillage's country (input: Italy) not confirmed.
+
+REFUSED HOSTS (not requested again, by any tool): deporvillage.com (403), accelercomm.com (403), maxburg.com (403), fintechfutures.com (403), integrity.com (403), bakingbusiness.com (403), hartenergy.com (403), qls.nl (403), baobab.com (403), finextra.com (403), coverager.com (403), bridgepointgroup.com (bot challenge page).
+Never requested (standing list): unquote.com, sec.gov, businesswire.com and the others in the launch text; crunchbase.com.
+Other failures (not refusals): murchisonoil.com, fig.io, phoenixdatacom.com did not resolve; onaroll.co 503; phoebus.co.uk and stratusmaterials.com and stridehealth.com returned empty pages; several 404s (axplora about pages, accessfintech /news, ppcpartners page, IFC Microcred Mexico page, three Wikipedia titles); siliconangle.com safety check was rate-limited once and answered on the single later attempt; warungpintar.co.id, delinia.com and fimio.xyz redirect to unrelated sites (not followed).
+Nothing was read with curl; all pages through WebFetch. No Wikipedia page opened successfully.
+
+Not done / gaps: news pages read for only part of the WATCH names (signals_checked says which); no sponsorship searches; funding totals for Stream Security, INTELITY, AccessFintech not found on a page; MRH Trowe audited revenue and staff not found; Axplora current revenue and owner not re-confirmed (Bridgepoint page refused).
+check.py run on every name, with site, without suffix and in alternative forms: output in scratch_h820/check.txt.

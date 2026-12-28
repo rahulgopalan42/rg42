@@ -1,0 +1,35 @@
+NOTES h811_queue (queue mode, 28 December 2026). Input: in_h811.jsonl, 80 names. Every name has one line.
+MAIN 5 | WATCH 51 | DUPS 24. WebSearch used: 6 of 6. check.py run on every name (with and without site, short and English forms).
+
+MAIN (5)
+- PHM Group (Finland, property maintenance; Norvestor): revenue EUR 946.2M FY2024, adj. EBITDA EUR 154.1M (financial statements bulletin). Route A.
+- Lenmed (South Africa, hospitals): revenue ZAR 3,012.4M and EBITDA ZAR 514.4M for the SIX MONTHS to 31 Aug 2026 (interim results PDF). Route A.
+  FOR THE USER'S DECISION: shares are not on the JSE but the site links "Share Trading" to otcexpress.co.za (over-the-counter), same open question as K-OTC.
+- Olympic Entertainment Group (Estonia, casinos / OlyBet): Route C: 142 venues, 2,200+ staff, 4 countries; one quarter's gaming revenue EUR 58.3M (Q2 2025). No full-year figure read. Present ultimate owner not confirmed.
+- Omni-Pac Group (France, moulded fibre packaging; Latour Capital): revenue EUR 170M per Le Journal des Entreprises (year not stated), EUR 110M+ per the 2021 seller's notice. Route A on a press figure.
+- Accedo (Sweden, video software): Route C on its own About page only (600+ staff, 400+ customers, 15 offices). Low confidence; owner not confirmed.
+
+WATCH worth a verification pass
+- Ciments du Sahel (Senegal): 3 Mt/yr cement capacity (Global Cement 2020) is the only indicator read; no revenue on a page. Likely above threshold, not shown.
+- Creative Fabrica: stated total "close to USD 70M" (Alven, Jan 2023), under the USD 75M floor; a 2025 round is mentioned only in search summaries of weak sources.
+- Phonero (Norway): 350,000 users; owner not confirmed on a page (Norvestor sold in 2017).
+- REVISIO (Japan): listing status NOT checked (site showed only its name).
+
+WATCH with NO PAGE about the company (lead only, marked unverified): Tracksuit, Veljet Kuusisto Oy, Respo, Nathabit / Nat Habit, Transak, EveryONE Medicines, REVISIO, OME Group (figure seen only in a search summary, marked estimated / "search snippet of").
+Other WATCH (small or no figure): Seabound, Vista Technology Support, Resilire, myUpchar, Medical Manufacturing Technologies, Veljekset Ala-Talkkari, Secretome Therapeutics, Visualisation One, Costockage, Evernow, HYPE Innovation, SecurView, Visualsoft, Accountable, Cozycozy, Nakad, Philippe Model (EUR 30M sales), Medsurant, Venta de Aires (one restaurant), Evertune, Hyperproof, Secuvy, Vivona Brands, ACCURE, Restore Vision, Leshan Zhen Jing Leather (1998 IFC record only), Ventoniemi, i-doit, Vizibl, Ace Well Technology (ex Ace Oil Tools), Crealo, Navadhan, Travelio, Life Office of Namibia (1997 IFC record only), Omtanken, Everyrealm, IASO, Voicescape, Nektar.ai, Physitek.
+
+DUPS (24)
+- IN MASTER: Olympus imaging division (= OM Digital Solutions Corporation).
+- Listed: Lenskart (NSE / BSE).
+- Acquired or merged away: Everdream (Dell 2007), HVR Software (Fivetran), Hyla Mobile (Assurant), Sense Photonics (Ouster), Sensity Systems (Verizon 2016), Travelmob (HomeAway), Traffic Design Group (Stantec), MZI HealthCare (Orange Health / Cedar Gate), Resily (acquired, buyer not named), Acertys Group (now Duomed; Duomed NOT researched: a possible lead), AblePay (divested 2019, not traceable).
+- Could not be identified: Cosmos Pics, Crave, PHENIX SYSTEMS, Phenomen, Evermore, Medlar, MEDX AMCP, Megawatt, retro, Vera Vieja, Traild.
+No lead in this file had a held source as its only source (portugalventures.pt and sec.gov are do-not-request sites, not held lists: those names are in DUPS as not identifiable or in WATCH from other pages).
+
+REFUSED HOSTS (not requested again by any tool): creativefabrica.com (403), assurant.com (403), gotracksuit.com (429), gem.wiki (403), aziendabanca.it (403), transak.com (403, seen on a status probe), costockage.fr (403, status probe).
+Server errors, not retried: omni-pac.com (503), nathabit.in (500).
+Did not resolve in this session (reported, nothing changed): cimentsdusahel.com (a guessed address), resilire.jp, secretometx.com (guessed), eomeds.com, kuusistogroup.com, restore-vision.com / omegroup.it / sahelciment.com / vera-vieja.com / kuusisto.fi (guessed).
+WebFetch safety check rate-limited near the end (not retried, not read by another tool): racap.com (company page), squarepeg.vc, peakxv.com, riverwoodcapital.com.
+Not requested at all (standing list): unquote.com, sec.gov, portugalventures.pt, mergr.com, cfnews.net.
+How pages were read: WebFetch; curl with a declared research-client agent only for status and redirect probes of company home pages and to download two PDFs already linked from pages that had answered (Lenmed interim results; the PHM bulletin was saved by WebFetch) and read with pdftotext. No browser agent string, no feeds or APIs. No whole pages saved.
+
+Not done: sponsorship searches (the six searches went on figures and identification); news pages for Omni-Pac and Accedo; full-year figures for Lenmed and Olympic Entertainment Group; Wikipedia answered normally in this run.
