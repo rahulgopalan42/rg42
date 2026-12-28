@@ -1,0 +1,61 @@
+NOTES h738_queue (queue mode). Run of 28 Dec 2026, continuing a run cut off on 21 Dec 2026.
+Input: 80 names. Every name has one line: MAIN 8 (+1 extra record), WATCH 49, DUPS 23.
+
+CARRIED OVER FROM THE CUT-OFF RUN (21 Dec): the output files were empty, but scratch_h738/main.py held five finished
+records (Håndverksgruppen, Wakam, Clarifai, HydraSpecma, Indus Novateur). They were written to MAIN unchanged, with
+"verified": "2026-12-21": their pages were opened by that run, not re-opened today.
+
+RESEARCHED TODAY
+MAIN: Finnfoam (Route A revenue, EUR 178.5M group turnover for 2021: older than three financial years, flagged);
+ DataCamp (Route A ARR, on the company's own forecast 'expects to cross $100 million ARR in 2026', marked estimated;
+ stated funding total USD 31.1M); Health Gorilla (Route B, stated funding total USD 80M, last round March 2022).
+EXTRA MAIN RECORD, not an input name: delaware (Belgian IT consultancy, delaware.pro; Belgian entity turnover
+ EUR 307.6M for 2025 as shown by companyweb.be). Found while trying to identify the IFC lead 'DELAWARE CONSULTORIA SL'.
+ No page ties the two (the IFC page returned 404), so the input name is in DUPS as 'could not be identified' and the
+ record says the link is unconfirmed. check.py: 'Delaware Consulting' NEW; 'delaware' POSSIBLE Delaware North (another company).
+WATCH (a page was opened, no route shown), 40: In The Pocket, Infinum, DashFuel, HDVI (bought by Federated Mutual,
+ Aug 2026), pagent.ai, AEB Group, Lokal (Getlokalapp), Lumachain, Safety Management Group, Hamburg Care, Mundo Palets,
+ Infinity Investing, Infinity STS, Clarify, myHappymind, PAKi Logistics, aedifion, SimiGon, GetVantage, Vereda,
+ Sage Hospice, Interal, Mäkelä Alu, MTB-Siivouspalvelu, Infobell IT, Infocodec, Infolet, NanoSyrinx, Palveera,
+ Aether Fuels, Lisse, GigFinesse, Lumonus, Verge Ag, Interalu, MöllerGroup, Walagri, Karlskoga Energi & Miljö,
+ CleanCo, MYCOM OSI.
+ Worth a second look: MöllerGroup (family car-parts group since 1730, no figure on any page: needs a registry or press
+ figure); AEB Group (only a 2013 revenue on a page; EUR 140M for 2023 seen in a search summary only, not used);
+ MYCOM OSI (Inflexion's page says 'current'; ownership should be re-checked on an independent page);
+ Karlskoga (about SEK 1bn, Route B band, no supporting strength stated).
+
+NO PAGE (WATCH, lead's figure unverified), 9: InCompass Implant Products (site did not resolve), Indiez (empty page),
+ Info Origin (title only), InfoObjects (HTTP 403), Dashsolutions (HTTP 403), Weslinero (site did not resolve),
+ Ver de Verdad (not shown on Endeavor's page), Decentralised Banking Solutions Consult (IFC page 404),
+ Liquid Mine (not on the first of 11 portfolio pages).
+
+LEFT OUT (DUPS), 23
+ renamed, on the master: Hansefit (now Epassi; Epassi IN MASTER).
+ merged away: Simplee (Flywire 2020), HealthMode (MindMed), Salient CRGT (realised by Veritas, past tense),
+  Siliquent (exited per Vertex), Intelecom (NetNordic 2017), Datafarm (Liquent 2010).
+ listed: Linkers (code 5131 via its IR page), DBH Finance PLC (inferred from its investor pages, exchange page 410),
+  National Accident Helpline (NAHL Group plc; AIM admission inferred from an 'AIM Rule 26' page, not read).
+ not a separate company, judged from the name and the lead only, NO page opened: Emerson Automation Solutions AS,
+  Wacker Quimica Iberica, VWR International (Belgium), Westinghouse Nuclear Spain, Zf Aftermarket Iberica.
+ not a commercial prospect: VRT (Flemish public broadcaster, 61.4% government-financed in 2025). My judgement: it
+  has consumer brands but sells advertising rather than buying sponsorship; move it to WATCH if that reading is wrong.
+ could not be identified: Health Technology, GB Eagle, GC Champion, GC Waves (leads from sec.gov, not requested),
+  Lumina, Claros, DELAWARE CONSULTORIA SL.
+ No lead in this file came only from a held source.
+
+ACCESS. Refused hosts (not requested again): dashsolutions.com (403), infoobjects.com (403).
+ Never requested: unquote.com, sec.gov, trendstop.levif.be (sources of 8 leads), crunchbase.com, apax.com.
+ Not refusals, left alone after one or two tries: paki.de, incompassimplant.com, mundopalets.com, weslinero.com,
+ linkers-net.co.jp (name did not resolve); mycom-osi.com (503); dsebd.org company page (410); 404s at
+ disclosures.ifc.org (two project pages), lsvp.com/portfolio, the Investindustrial portfolio page, arvesta.eu/en/about-us,
+ healthgorilla.com/about and /news, datacamp.com/press showed no items, national-accident-helpline.co.uk (empty).
+ Wikipedia: one page opened (Möller Group). The Inflexion portfolio PDF was read as text from the page reader's copy.
+ No search engine page fetched. No git.
+
+WEBSEARCH: 6 of 6 used (DataCamp twice, Health Gorilla, AEB Group, MöllerGroup, delaware). Figures seen only in a
+ search summary were not used unless the page itself was then opened (DataCamp release, Global Venturing, companyweb,
+ BeBeez, VentureBeat were opened).
+
+GAPS. No news page was readable for Health Gorilla (signals_checked "no"). Sponsorship searches were not possible
+ (search allowance spent on figures). Most WATCH records rest on one page. check.py POSSIBLE results read as other
+ companies: Clarify/Clari, CleanCo/CleanCo Queensland, MöllerGroup/Møller Mobility Group, Clarifai/Clari.

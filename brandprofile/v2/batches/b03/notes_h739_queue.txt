@@ -1,0 +1,32 @@
+h739_queue NOTES (28 Dec 2026). Input 80 lines, every line has a record: MAIN 3, WATCH 61, DUPS 16.
+check.py run on every name (with site, without suffix, alternative names): none IN MASTER / DELIVERED under its own name.
+
+RESEARCHED - MAIN (3)
+- Heart Aerospace (input "Heart", Lowercarbon list): Route A, USD 145M total financing since inception stated in the company's Series B release of 1 Feb 2024 (the 107M Series B is inside it). The release says "financing", not "equity".
+- Interflora France (input "Interflora", 21 Invest list): Route C on indicators (4.3M bouquets a year; EUR 157M sales and 296 staff at the 2011 exit: OLD figure, flagged). Part of MYFLOWER group. Low confidence.
+- Wavin: own-brand business of Orbia (BMV: ORBIA*). Route A on documented parent backing only; Wavin's own revenue was on no page opened, the parent's figures are not entered as Wavin's.
+
+RESEARCHED - WATCH (61): see file. Worth a second look:
+- Delonex Energy: IFC page states a USD 600M equity LINE (commitment, 2013; Warburg Pincus 88% with its co-invest vehicle). Kept on WATCH because the operating status in 2026 is not confirmed (site HTTP 503, one search found nothing recent) and a commitment is not money raised.
+- Multicut A/S (DKK 539M) and Norcarb Engineered Carbons AB (SEK 828M): Route B band, no supporting strength found; Norcarb's owner not confirmed (may be a plant of a carbon-black group).
+- Lymow, Lynk, Nakagawa Masashichi Shoten: real brands, no figure.
+
+NO PAGE (WATCH with the lead marked unverified): Naantalin Aurinkoinen Oy (figure only from a search summary), Hava3D, Havelock, HC Electronics (all three: lead source unquote.com, not requested), Santa Maria Foods (domain parked), ClearMetal (domain redirects elsewhere), ClearSky Data (domain for sale), NetNames (503), Skycure (host does not resolve; lead source pitango.com not requested), LN Robotics (empty page), Norcarb (ranking page 503).
+
+LEFT OUT - DUPS (16)
+- listed: LIVSMED (KOSDAQ IPO, Dec 2025).
+- not a separate company: Microsoft Development Center Norway, Zimmer Biomet Spain, Zoetis Spain, Zoetis Manufacturing & Research Spain, Walcodis (100% Colruyt, read in the CWaPE decision), Davisware (ECI), Intertrust (CSC, which is IN MASTER).
+- merged away: LXA Capital (CapitaLand Investment), Daylight Forensic (Navigant, 2010), Skyline AI (JLL, 2021), Scanstat (Verisma, 2023).
+- not a commercial prospect: Walloon SME finance and guarantee company (SOWALFIN).
+- could not be identified: GCDL, VERTICAL (Endeavor, Chile), Demirbank Romania (1997 IFC project).
+
+NAME CORRECTIONS: "Gilp" is Glip (primevp.in spells it so); "Agentdesks" trades as Radius / Radius Agent; "Innobio Pharm" is in Beijing, not the United States; "Vetto AI" site gives Menlo Park, not Brazil (same company assumed, not confirmed); NBS belongs to Hubexo (formerly Byggfakta), no longer LDC.
+
+REFUSED HOSTS (not requested again): demica.com (403), intertrustgroup.com (403), therobotreport.com (403).
+Not requested at all (standing list): unquote.com, sec.gov, pitango.com, trendstop.levif.be, businesswire.com.
+Unavailable, not refusals: delonexenergy.com (503), netnames.com (503), largestcompanies.com (503, two pages), payever.org (500); www.naantalinaurinkoinen.fi and www.skycure.com did not resolve (probably no such host). 404s: cleardata.com/about, gehls.com/about, pdsvision.com/about-us, newetthomes.co.uk/about-us, sargentandgreenleaf.com/about-us, intersoft-electronics.com/about-us, lnrobo.com/leadership, one orbia.com guess.
+Wikipedia: one page read (Intertrust Group). No crunchbase.com page fetched. No curl used for web pages; the CWaPE PDF text was read from the copy the page reader returned.
+
+WEB SEARCHES: 6 of 6 used (Heart Aerospace funding, LivsMed listing, Intertrust/CSC, Delonex status, Walcodis, Naantalin Aurinkoinen).
+
+NOT DONE: news pages for most WATCH records (signals_checked "no" where not read); ClearDATA funding rounds; Wavin's own revenue and news; Zoetis listing not read on a page; current owner of Sargent and Greenleaf, Gehl Foods, GCX, Hasenkopf.

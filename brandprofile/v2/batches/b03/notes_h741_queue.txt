@@ -1,0 +1,34 @@
+NOTES h741_queue (queue mode), run of 28 Dec 2026. Input: in_h741.jsonl, 80 names. Every name has one line.
+An earlier run (21 Dec) was cut off before writing any output; its unrun draft is kept as scratch_h741/b1_draft_21dec_not_run.py and was NOT used as evidence: every fact below was read again on a page in this run.
+
+COUNTS: MAIN 2, WATCH 57, DUPS 21.
+
+MAIN (2)
+- Unzer (input name Heidelpay): revenue EUR 225.0M for 2025 on the company's own site (Route A revenue). Owner needs verification (2023 hand-over of the majority from KKR to creditors was agreed in principle; completion not read). Compliance note: German regulator's AML fine in 2022.
+- Gold Plus Glass (input name Gold Plus): total income INR 1,442.50 crore in the year to March 2023 (prospectus summary on chittorgarh.com), USD 173M: Route A revenue, but the year is older than the last three financial years (flagged in exception_note). IPO approval expired 1 July 2025; not listed per the pages opened.
+
+WATCH (57): no route shown. Worth a verification look:
+- Demandscience: third-party revenue estimates above USD 150M seen only in search summaries (database rows); nothing on a page.
+- Seal For Life: now a Henkel subsidiary (April 2024); EUR 250M sales in 2023 seen only in a search summary; may no longer be a separate business.
+- GlossGenius: about USD 70M raised in total (TechCrunch, Jul 2023), just under the exceptional band.
+- Searles Valley Minerals: Nirma subsidiary; Chapter 11 filed June 2026 with a sale of all assets (Wikipedia).
+- Vy Tåg AB and Diamond Trust Bank Burundi trade under their parent's brand: arguably not separate prospects (left for the build's rule).
+'no page' (written to WATCH with the lead marked unverified): Heditex, Nexter, Internet Fusion Group (IFG), logport, VN Global BPO SA., Intuitive Apps Inc., Byggtilbehørs Gruppen AS, Mainspring Technology; Delta Data and Logomix have only the investor's list entry.
+
+DUPS (21)
+- listed: Wolters Kluwer; DEWAN SALMAN FIBRE LTD (as stated in a 2006 IFC disclosure; not re-read).
+- not a separate company: Wolters Kluwer Belgium, WPP MEDIA BELGIUM, Weatherford Norge AS (by name; parent site refused), Intense Lighting (Leviton brand), Interwest Consulting Group (SAFEbuilt), Intrepid by VitalSource.
+- merged away / closed / not a company: Hopthru (Swiftly), SeaStar Solutions (Dometic), MagicBrief (Canva), Loom Systems (M&A exit), Gluster (open source project), Aiden and Aiden.ai (one company; domain for sale).
+- could not be identified: GGG, GHP-VGS, GI DI Cornfield (abbreviated borrower names from lender filings), Inverse (lead's website is MTB Bank), Delft Instruments, IPL.
+No lead in this file had a held source as its only source.
+
+check.py: all 80 names NEW except POSSIBLE on Weatherford Norge (The Weather Company: unrelated), Hill House (Hillhouse Investment: unrelated), Northern Building Plastics (North: unrelated), Iberian Premium Fruits (Iberia: unrelated). Unzer, heidelpay, Gold Plus Glass (Industry) checked with and without website: NEW. No F1 partner hit.
+
+REFUSED HOSTS in this run (not requested again): wolterskluwer.com (403), weatherford.com (403), astorg.com (429), sourceoutdoor.com (403), naw.org (403, reached by redirect from mdm.com), fibre2fashion.com (405). Noted as refusing by the earlier draft and not requested: sealforlife.com.
+Not requested at all (standing list): unquote.com, sec.gov, trendstop.levif.be and the others on the launch list; linkedin.com lead pages were not opened.
+Unavailable, not refusals: HTTP 503 from heditex.nl, nexter.es, largestcompanies.com (twice each or on two pages), btg.no (a guessed address); did not resolve: internetfusion.co.uk, deltadata.com, vnglobalbpo.com (guess), volanty.com. 404: nomentia.com/about-us, hillhousehome.com/pages/about, two demandscience newsroom addresses, vy.se/en/about-us, one unzer-group.com newsroom address. The Inflexion portfolio PDF opened but its text was not readable.
+
+WebSearch: 6 of 6 used (Unzer ownership; Seal For Life; GlossGenius funding; Gold Plus Glass; DemandScience; Searles Valley Minerals). Figures seen only in a search summary are marked kind "estimated", source "search snippet of <url>" (Seal For Life revenue, Demandscience estimates).
+
+Signals page read (signals_checked yes) for both MAIN records and for 14 WATCH records; for the rest no news page was opened.
+Corrections to the leads: Segers is in Fairhope, Alabama (lead said Belgium); Heidelpay is now Unzer; Gold Plus is Gold Plus Glass; 'Nodor' at Inflexion is taken to be the darts business behind Winmau (inferred, see its 'outstanding'), not the Spanish appliance brand at nodor.com; Dewan Petroleum is oil and gas, not mining.

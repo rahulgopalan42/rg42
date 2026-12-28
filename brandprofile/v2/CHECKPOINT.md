@@ -1,6 +1,16 @@
 # Continuation checkpoint: non-public prospecting
 
-## STATE AT 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT (newest; read this first)
+## STATE AT 28 Dec 2026 04:20 UTC: RESEARCH RESUMED AFTER THE WEEKLY RESET (newest; read this first)
+
+The 28 Dec check-in fired at 04:15; no message from the user since 8 Dec, so research resumed as planned. h733 had all 80 names
+written before the stop (MAIN 10, among them Scopio Labs on Route A: check) and counted as finished. Relaunched h736-h749 (keep
+lines written) and launched h750: fifteen at once, model fable, launch wording dated 28 Dec (do-not-request list ending altor.com,
+vanparys.be, portugalventures.pt). Pending: h751-h765; next qh.py number 766. Check-in trig_01W3RRqQQooPRqWCguCiXELn at 06:19 UTC.
+The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:18 ("Sensitive Information Leakage"; it had run
+on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
+these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
+
+## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
 
 The researchers' model hit its weekly limit at about 05:37 UTC ("resets Dec 28, 4am (UTC)"), after 102 files finished today
 (h566, h634-h732, h734, h735). Cut-off keys are at the head of `batches/b03/pending.txt`: h733 (33 lines written), h736 (62),
@@ -148,7 +158,17 @@ of Vodafone and Liberty Global, both listed; Vodafone España and VodafoneThree 
 subsidiary decision), Gainwell Technologies (only the 2020 USD 5bn sale), Oral Care and Inherent (undated revenue), h735.
 HemoCue (Danaher unit, own brand; its figure and KL Industri's are the lead's reading: count for nothing), Lounea (listing not
 confirmed; about 16,000 owners), Angal (revenue inferred from a rank: counts for nothing), HN Services and HelloWork (written under
-the group name), h734.
+the group name), h734. IGIS Asset Management (asset manager: check the route is not AUM), and 67 h737 records written on 28 Dec
+from the 21 Dec run's staged script (pages read 21 Dec, not re-read), h737. Scopio Labs (Route A: check), h733. Royo Group (Roca
+unit, 2019 figures, WATCH), Tenexa (EUR 100M, WATCH), h736. SMAC and Volue (group revenue only in search snippets: must not count),
+GoodLife Fitness (valuation currency unstated), JVH gaming / Jack's Casino (gambling: category note), h746. DataCamp (ARR is the
+company's 2026 forecast: guidance, must not count), Finnfoam (2021), delaware (extra MAIN; link to its IFC lead unconfirmed), five
+MAIN rows carried over from the 21 Dec staged script (pages not re-opened), VRT put with DUPS on judgement, h738. Heras and IQ-EQ
+(owners not page-confirmed), Goodera (weak), Picosun (DUPS on a search summary only), h742. Ista (CK Asset / CK Infrastructure,
+own brand: marked), Dr Consulta (Route B on the CEO's 2026 revenue figure: check it is not a forecast), h744 (7 searches of 6).
+Heart Aerospace (USD 145M "financing", not stated as equity: may include grants), Interflora France (2011 revenue), Wavin (Orbia
+unit; MAIN on parent backing only: weak), Delonex Energy (WATCH; USD 600M equity commitment of 2013, status unconfirmed), h739.
+While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
 its rules live on in tools/feedq.py. Still no build or send until the user

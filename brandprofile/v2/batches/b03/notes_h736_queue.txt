@@ -1,0 +1,27 @@
+NOTES h736_queue (28 Dec 2026; started 21 Dec, cut off, finished 28 Dec). 80 input names, every one has a line (80 lines, no name twice).
+Four input names are filed under the corrected name: Adpushup = AdPushup, "Industries)" = Gault Industries, H van Wijnen = H. van Wijnen, MPM = MPM Products.
+The first run (21 Dec, 62 lines) left no NOTES file: its refused hosts and search count are not recorded, so this file covers the second run in detail and the first run only from its record files.
+
+RESEARCHED
+MAIN 6: Soltour (A revenue, EUR 141M 2024), Galls, Dai Dung Group, Besikta Bilprovning, APL (Apotek Produktion & Laboratorier) [all first run], Otolift (C: 750 employees, exports to 45+ countries, largest Dutch stairlift supplier; no revenue on a page; no news page found, signals not checked).
+WATCH 52 (38 first run, 14 second run). Second run: Geniebook (about USD 18M raised, TechCrunch Oct 2021: far below threshold), Royo Group (EUR 95M revenue FY2019, 793 staff; 75% Roca since Jan 2021, Roca already delivered; figure too old to show a route), Tenexa = Infodis (EUR 100M revenue on its site, year not stated; B band without stated support; the identity rests on the infodis.com redirect only), Urbvan ("Urbvan by Kolors"; owner not confirmed), Moomin Characters (only licensees' retail value, EUR 700M 2017, which is not its revenue), ICTBIT Solutions, IDEA Bio-Medical, ideaHelix, Civis Analytics, Habito, Munnypot, Vian As Automobile (elEconomista rank 850, revenue hidden; neighbour row EUR 279M: position only), Longas Technologies, Habock.
+
+LEFT OUT (DUPS 22)
+Second run: Gannett Fleming (already delivered in batch 2 as GFT), Volvo Car Belgium (not a separate company: Volvo Cars' Gent plant / Belgian entity), Danubius (could not be identified: one word on the Advent index).
+First run (from the file): could not be identified 11, not a separate company 5, merged away 2, listed 1 (Dabur Pharmaceutical).
+No lead in the second run came only from a held source.
+
+NO PAGE (WATCH line written, lead unverified): Habock, Longas Technologies (second run); Hydro Mania Corp, I AM VIP, Syljuåsen AS, iBusinessSolution, Volckaert-Soetens, H2Site (first run, records with no source).
+Thin (only an investor or ranking page read): Munnypot, Civis Analytics, Vian As Automobile, Habito (its site returned page titles only).
+
+REFUSED HOSTS, second run (final; not requested again): moomin.com (403), volvocars.com (403).
+Not requested at all, as instructed: unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com, pitango.com, sec.gov, viola-group.com, mergr.com, altor.com, vanparys.be, portugalventures.pt. No crunchbase.com page fetched. curl not used.
+Did not resolve (reported only): www.gedcapital.com. Empty page returned: gftinc.com (twice), habito.com. 404 on guessed addresses: geniebook.com/about-us, habito.com/about, otolift.com/about-us, royogroup.com/en/about-us, npm-capital.com former-investments/otolift, roca.com/roca-group/about-us, adventinternational.com/investments/danubius (served the home page).
+longastech.com now shows unrelated gambling content (domain apparently lapsed): nothing used.
+Wikipedia: one page read (Moomin Characters), it answered.
+WebSearch, second run: 2 (Geniebook funding; Royo and Roca), both followed by reading the pages. The first run's count is unknown (at least one: a 'search snippet' source is in its WATCH file), so the total may be between 3 and 8 against the limit of 6; I held the second run to 2 for that reason.
+
+OPEN POINTS
+- Otolift: site calls it a family business; NPM Capital lists it as a former investment (page 404): owner to confirm.
+- check.py answers POSSIBLE for Tenexa against Tenex.AI (F1 partner): a different company (French IT services group).
+- Royo Group could be read as Route C (793 staff, plants in two countries, Spanish market leader) but every figure is from 2019-2021; left on WATCH.

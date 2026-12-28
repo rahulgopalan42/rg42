@@ -1,0 +1,53 @@
+NOTES h750_queue (queue mode, 80 input lines, researched 28 Dec 2026)
+
+RESULT: MAIN 8, WATCH 61, DUPS 11. Every input name has one line (field input_name gives the lead's name where the record name differs).
+
+MAIN (route): SouthernCarlson (A revenue, about USD 965M to March 2025 per Kyocera as reported by PE Professional; Truelink Capital
+agreed to buy it from Kyocera in Dec 2025, closing not confirmed); Taranis (A funding, company-stated total USD 100M, Sept 2022);
+MariaDB (A funding, about USD 123M Series A-C per Wikipedia; K1 took it private in Sept 2024 for about USD 37M: old funding, weak);
+Projective Group (B revenue EUR 115M+, also C); Mekoprint (B revenue EUR 100M, also C); LURIN (C: 15,947 units in 68 communities,
+USD 3.5B investment activity, both the company's own counters); Kaffee Partner (C: 70,000+ business customers, three countries);
+Altrad Sparrows, the lead's Sparrows Group (C: about 1,600 employees, 12 countries; it now carries the brand of its parent Altrad,
+which was delivered in batch 2: the build may want to treat it as the same prospect).
+
+WATCH worth a second look: Acacium Group (lead name "ICS"; Onex-owned; the only revenue figure, GBP 595.9m for 2018, was seen in a
+search summary of an unquote.com page that is off limits, so it is marked estimated / search snippet: a page-stated figure would
+make it Route A); Kali Environnement (EUR 68M = USD 74.8M, a hair under the Route B floor); Mantis Innovation (bought by Willdan
+for USD 285M in Oct 2026); NTM (lead figure EUR 70.4M, nothing to support Route B); Movement Software (the lead's "Progrits" is the
+address of Axcel's Movement Software page; EUR 50M revenue).
+
+Name changes found: Progrits -> Movement Software (Axcel page); MADVAPES -> Kure (madvapes.com redirects to kurevapes.com);
+Sparrows Group -> Altrad Sparrows; ICS -> Acacium Group (ICSG Ltd trading as Acacium Group); Heliumair -> Helium Smart Air.
+
+LEFT OUT (DUPS 11): closed 2 (Tamir Airways, Drive Assist UK); listed 2 (Educomp Solutions, EFG Hermes / EFG Holding); not a
+separate company 3 (Invincea -> Sophos, Otta -> Welcome to the Jungle, Tapingo -> Grubhub: each shown by the domain redirect only);
+could not be identified 4 (GS AcquisitionCo, GTCR ABC: borrower vehicle names whose only source is sec.gov; Monarch: not on the
+Airtree page today; Medical Assistance: not on the Incubate Fund page today).
+No lead in this file had a held source as its only source. No rights holders, no public bodies.
+
+NO PAGE (16, written to WATCH with the lead's data marked unverified): Lurnr App, Lindorff Oy, Ostoform, Anciian, magal, Invetx,
+Moneysmart, ICP Education, Malltail, Mamikos, Nordlink Norge AS, Outdoor Plus, KALIBOX, Involvio, Heptio, Gtxcel.
+Thin (one investor or registry page only): Southern Quality Meats, Zatlas, Zela, Zenda.la, Zenfi, Ovo Labs, CombinatoRx,
+Medical Support, Medical Engineering Institute, Eerste River Medical Center, Egypt Factors, Icko Apiculture, Invoice2go.
+
+REFUSED HOSTS met in this run (403; not requested again by any tool): icko-apiculture.com, moneysmart.sg, inddist.com,
+fleetnews.co.uk, ir.willdangroup.com (after willdan.com had answered; nothing further of Willdan was requested).
+Not requested at all (standing list): unquote.com, sec.gov, viola-group.com, aeainvestors.com, portugalventures.pt, mergr.com.
+Answered 503 (not a refusal as far as I can tell; not retried, not read another way): largestcompanies.com, malltail.com,
+heptio.com, involvio.com, invetx.com, driveassist.co.uk, icpnurseries.com, icpeducation.co.uk, kalibox.fr, kalibox.com,
+outdoorplus.com, magal.co.il. lurnr.co did not resolve (reported only; no settings change asked).
+404 or empty: southerncarlson.com (empty page), ostoform.com (empty), gtxcel.com (name only), nordlink.no (menu only),
+anciian.com, sqmeats.com, taranis.com/about, mamikos.com/about, onex.com/portfolio, en.wikipedia.org/wiki/Mamikos and /Heptio.
+
+WebSearch: 6 of 6 used (Acacium/ICS x2, SouthernCarlson, Taranis, Kaffee Partner, Drive Assist UK). Figures seen only in search
+summaries are not used as page-read facts: Acacium's 2018 revenue is marked 'search snippet of'; SouthernCarlson's USD 887M and
+Drive Assist's 2013 administration details were not used (the Companies House page gave the dissolution).
+
+check.py: run on every name with and without website, without legal suffix and under trading or new names (python3; the venv of the
+briefs does not exist). All NEW except POSSIBLE Heliumair/Helium, Mooven/Moove, Eden/Eden Brae Homes (different companies in each case).
+Parents already known: Altrad (delivered b02), Keywords Studios (delivered b02), Central Bottling Company (delivered b03), Dechra
+(master), insightsoftware (delivered b03), Kyocera and Halma (listed).
+
+NOT DONE: news pages were read for only part of the list (signals_checked "yes" on 16 records); no sponsorship searches; owners of
+Kaffee Partner, LURIN, NTM, JVS, Monson, Medical Tribune not confirmed; whether the Truelink purchase of SouthernCarlson closed.
+A fetch of globes.co.il was sent by mistake with an empty question and returned only a redirect notice: nothing read or used.

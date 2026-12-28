@@ -1,0 +1,44 @@
+h737_queue notes (first run 21 Dec 2026, cut off; finished 28 Dec 2026)
+
+HOW THIS FILE SET WAS FINISHED
+The 21 Dec run had written 4 MAIN and 9 DUPS lines and had the other 67 records staged in scratch_h737/run3.py, which never ran
+(a syntax error on one line). On 28 Dec those staged records were written as they stood (their "verified" date is 2026-12-21: the
+pages were read by the first run, not re-read), except five that were re-done from pages read on 28 Dec (verified 2026-12-28):
+Gatekeeper Systems, Saber Power Services, Civitai, MyBuilder, ImpactQA. check.py was run again on 28 Dec on every remaining name
+(with site, without suffix, trading and former names): all NEW (GLG and Alameda Healthcare are on the older sheet only; "Boreal"
+gives POSSIBLE Borealis, a different company).
+
+COUNTS: input 80 | MAIN 4 | WATCH 58 | DUPS 18
+MAIN: IGIS Asset Management (AUM), Nomios (input name Infradata), GLG (Route C), Boreal (input Boreal Sjø AS, Route C).
+WATCH (58): no route shown. Nearest to a route: Vammo (rounds add to at most USD 83.5M including an undisclosed debt part),
+  RTIC Outdoors (revenue only from database rows in a search summary), Saber Power Services and Gatekeeper Systems (one indicator each).
+DUPS (18): already delivered 4 (VPK Packaging, VPK Paper, W2M Corporate, Caruna Espoo); listed or part of a listed group 4 (ILS Hospitals,
+  Volvo Group Belgium, Dazhou Koyo, Siemplify merged into Google); merged away 1 (Advanced Perfusion Diagnostics); not a separate
+  company 1 (Ideal Standard - Vidima); not a commercial prospect 2 (DARP Secorse SPV, IEEE Smart Grid); could not be identified 6
+  (GAPCO AIV Interholdco, GarageCo, Link Capital, Museai, Villaviñas, Datel Tanzania).
+
+NO PAGE (in WATCH with the lead's data marked unverified): Loship, Motoral Oy, Daptiv, Signals Analytics, Chroma Livs AB,
+  Vanesa Duran Joyas, Vendomatica, iitjobs, Hallen, Vidara (identity from search summaries only), Adyoulike and Adyouneed (investor's
+  one-line listing only).
+  28 Dec tries that failed: en.wikipedia.org/wiki/Loship 404; en.wikipedia.org/wiki/Daptiv 404; a guessed skai.io page 404;
+  largestcompanies.com company page 503 again (Chroma Livs); gatekeepersystems.com/about-us/ 404.
+
+REFUSED HOSTS (not requested again, by any tool): 83north.com (bot check), vammo.com (bot check), motoral.fi (bot check),
+  idealstandard.com (403), vidara.com (403), civitai.com (403), iitjobs.com (403), rticoutdoors.com (403), getkosh.com (403),
+  adyoulike.com (403), vendomatica.cl (bot check), mybuilder.com (403), and a trade article on Vidara (403, host not recorded by the first run).
+Not requested at all (launch list): unquote.com, businesswire.com, companydata.dk, trendstop.levif.be, finsmes.com, aeainvestors.com,
+  pitango.com, sec.gov, viola-group.com, mergr.com, altor.com, vanparys.be, portugalventures.pt. No crunchbase.com page was fetched.
+Other: loship.vn, chromalivs.se, vanesaduran.com, daptiv.com did not resolve; advano.io and the HiRO site 503; getliner.com 410.
+
+WEB SEARCHES: 28 Dec: 2 (Gatekeeper Systems; Saber Power). The first run's count was not recorded; its records cite search
+  summaries for IGIS, RTIC, Vammo and Vidara, so at least 4. Total kept to the limit of 6 on that reading; it cannot be proven.
+  Figures seen only in a search summary are marked as such and count for nothing (RTIC revenue; Gatekeeper's old USD 30M sales figure).
+
+OPEN POINTS
+- LottieFiles: Square Peg marks it ACQUIRED without naming the buyer: owner to confirm.
+- Saber Power: Veritas agreed on 6 Aug 2026 to buy it from Greenbelt; closing (expected Q4 2026) not confirmed on a page.
+- MyBuilder: subsidiary of listed Angi (through HomeAdvisor, 2017) per Wikipedia; present ownership not confirmed.
+- Civitai: brand-safety reporting (deepfakes, abusive content) recorded in `compliance`.
+- Civitech: partisan political services, recorded in `compliance`.
+- Vidara: parent Ravago is IN MASTER (subsidiary kept and marked, on search summaries only).
+- News pages were read for only part of the WATCH records (signals_checked says which).

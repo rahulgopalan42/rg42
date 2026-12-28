@@ -1,0 +1,34 @@
+NOTES h746_queue (28 Dec 2026). 80 input lines: MAIN 7, WATCH 40, DUPS 33. WebSearch used: 6 of 6.
+
+RESEARCHED - MAIN (7): GoodLife Fitness (valuation, press figure, plus indicators), House of Talents / World of Talents (revenue EUR 360m, press),
+MediaWorks (Route B, NZ$167.8m FY25, company release), SMAC (Route C; EUR 500m revenue only in a search snippet), JVH gaming & entertainment
+/ Jack's Casino (Route C), Smart Care (Route C), Volue (Route B on the list figure for Volue Technology AS; group figure only in a snippet).
+RESEARCHED - WATCH (40): see file. Most are small venture or Clay leads with no figure of scale on a page.
+
+NO PAGE (kept in WATCH, lead unverified): Horseware Ireland, KBC Advisors, Alltricks, Allomedia.
+
+LEFT OUT (DUPS 33): listed 1 (One Media iP); not a separate company 5 (AFRY Denmark, Dunapack Rambox, Keepler, Kitted Lab, KINTO Technologies);
+merged away / insolvent / closed 5 (Digital Link, OnApp, POLO Motorrad, Smallsteps, Codi); could not be identified 22.
+No lead in this file had a held source as its only source. No rights holders.
+
+REFUSED HOSTS (not requested again): horseware.com (403), kbcadvisors.com (401), alltricks.fr (403), cfnews.net (403),
+arendalsfossekompani.no (403), 1000ps.de (403), groupe-allomedia.com (403).
+Not requested at all (standing list): unquote.com, sec.gov, pitango.com, businesswire.com, mergr.com and the others named in the launch text.
+Other failures (not refusals): disclosures.ifc.org DCR Czech page 404 (the Dunar page opened); oceaninvest.fi did not resolve;
+capman.com/portfolio 503; lonsdalecapitalpartners.com 522; afry.com/da 404; polo-motorrad.com company page 404; onemediaip.com/investors 404;
+kinto-technologies.com/en/company 404; live.euronext.com Volue notice came back empty; partou.nl gave only a title; xertica.ai gave only a title.
+
+FIGURES SEEN ONLY IN SEARCH SNIPPETS (marked estimated, 'search snippet of ...', or left out of fin and named in outstanding):
+SMAC EUR 500m (cfnews); Volue NOK 1,634m 2024 (AFK release); GoodLife IBISWorld revenue estimate (not recorded as fin);
+POLO Motorrad EUR 123.6m FY2021/22 (not recorded); MediaWorks sale price NZ$130m (not recorded).
+
+EXCHANGE RATES ASSUMED (not read on a page): EUR 1.08, NZD 0.58, CAD 0.72, NOK 0.095, SEK 0.095.
+
+TO CHECK BEFORE A BUILD:
+- maum.ai: listing status not verified (may be KOSDAQ-listed); in WATCH with a note.
+- MediaWorks: new owner Sports Entertainment Group may be listed (not confirmed on a page); a media owner may be better treated as a media partner than a sponsor.
+- GoodLife: the 1.46bn valuation has no stated currency or source (Lexpert); the lead name 'Goodlife Fitness Centers' came from an Ares filing and was matched to the Canadian GoodLife Fitness by name only. check.py: on the older 48-tab sheet, allowed.
+- Volue: owners (Arendals Fossekompani, Advent, Generation, TA Associates) are from search results only.
+- Smallsteps: merger into Partou inferred from the website redirect.
+- Indio, Ineda Systems, OnePLM: investors mark them exited; they may no longer be separate companies (WATCH).
+- Bunnpris Møre: may be only a regional entity of the Bunnpris chain.

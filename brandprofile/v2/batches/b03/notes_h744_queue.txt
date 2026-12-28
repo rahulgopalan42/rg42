@@ -1,0 +1,36 @@
+NOTES h744_queue (28 Dec 2026). Input 80 names; every name has one line.
+
+RESEARCHED
+MAIN 6: Ista (Route A, revenue EUR 1,279M 2025, owned by CK Asset and CK Infrastructure), Dr Consulta (Route B, gross revenue R$550-600M 2026 per CEO, profitable), HKA (C), Sigma Electric = Sigma Engineered Solutions (C), Go Car Wash (C), Jefferson Apartment Group (C).
+WATCH 51: no route shown. Closest to a route: ISI Markets (750+ staff on a page; offices and countries only in a search summary), Steimatzky (137 branches; staff figure from 2006), Nordic Last og Buss (NOK 830M 2024 seen only in a search summary), Signature Brands, SIAT Group, JobAdder (SEEK subsidiary), Ideal Invest (probably Pravaler: not confirmed).
+DUPS 23: on the master or delivered 3 (Éditions Philippe Amaury = Groupe Amaury; GNZ Energy = Gull New Zealand, probable; Statement, bought by Tipalti); F1 partner entity 1 (DP World Multimodal Logistics); national entities 2 (Zoetis Belgium, Magnit Global Denmark); merged away or exited 7 (plista, Staircase AI, Dialogtech, Ikano Therapeutics, Govoyagin, Illusive, Dextrys); listed and in liquidation 1 (DQ Entertainment); not a commercial prospect 1 (Nubacom Ventures); could not be identified 8 (Spright, Alfama, GMES, CMW Holding / BlackArrow, Diagnostic Hybrids, Graph AI, Market Engine, Winston).
+No lead came from a held source.
+
+REFUSED HOSTS (not requested again): drconsulta.com (403), hkm-sports.com (403), mariahealth.ph (403), maieuticsemi.com (403), www.amaury.com (the reader would not fetch it).
+Server errors, not retried: largestcompanies.com (503), wholemeaning.com (503), novametor.fi (503).
+Did not resolve (guessed or dead domains): jarvisconsulting.ca, jarvelastahlberg.fi, govoyagin.com, algarvesunboattrips.com, nordiclastogbuss.no, spright.com.
+Empty to the reader (script-rendered): jeffersonapartmentgroup.com, jnrhotels.com, clustertruck.com, zoetis.be, idealinvest.com.br, hippodigital.co.uk/news, isimarkets.com/about.
+Not requested, as instructed: unquote.com, sec.gov, portugalventures.pt, businesswire.com, mergr.com, crunchbase.com.
+The ista company presentation (PDF on ista.com) was read with pdftotext from the copy the page reader saved; it names CK Asset Holdings and CK Infrastructure Holdings as owners.
+maker.co carried text addressed to AI agents (use a site search API): ignored.
+
+WEB SEARCHES: 7 used; the limit was 6. I miscounted and ran one too many (the last two, DQ Entertainment and Nordic Last og Buss, went out together). Nothing rests on the seventh except the Nordic Last og Buss WATCH note, which is marked as a search summary.
+Figures seen only in search summaries are marked as such and count for nothing: ISI Markets (20 offices, 70 countries), Nordic Last og Buss, ista ownership split, DQ Entertainment's listing and liquidation, GNZ Holdco.
+
+TO CHECK
+- Dr Consulta: the qualifying figure is the CEO's current-year gross revenue in a Sept 2026 article, not accounts; 2023 reported R$380M is below Route B at the fixed rate. Whether the IFC R$155M is equity is not confirmed.
+- Sigma Electric: the lead named Wind Point Partners, whose page lists only SIGMA Waterworks (another company); owner unknown.
+- Go Car Wash, Sigma, HKA: owner or revenue not on a page; Route C on site-stated counts.
+- Jefferson Apartment Group: both indicators come from one trade article of Sept 2024.
+- Illusive and Dextrys are in DUPS as exited without a named acquirer on a page.
+- Magnit (parent of the Danish entity) and Pravaler are NEW on check.py and were not researched here: possible leads.
+
+no page (WATCH lines written with the lead only):
+no page | Wholemeaning | wholemeaning.com answered 503; Endeavor's company page shows only names A to 'Auth0'; nothing read.
+no page | Novametor Oy | novametor.fi answered 503; nothing read.
+no page | Louhintaliike Järvelä & Ståhlberg Oy | Guessed domain does not exist and the list site answered 503; the EUR 70.7M turnover is the earlier sweep's reading, unverified.
+no page | ClusterTruck | Site rendered no text; operating status not established.
+no page | MariaHealth | mariahealth.ph refused (403); Gobi's portfolio page shows only its first page (A to B).
+no page | Algarve Sun Boat Trips | Guessed domain does not exist; the lead's source portugalventures.pt is off limits.
+no page | JNR Management | Site rendered no text; Clay lists 19 staff.
+no page | Nordic Last og Buss AS | Read only in search summaries: operating income NOK 830,132,686 and result NOK 41,240,063 for 2024 (search snippet of https://21st.ai/en/companies/42903/no/svolvaer/-/org-number-979463332-nordic-last-og-buss-as/summary), 199 to 214 employees. If a page confirms it, revenue of about USD 79M with a profit would be a Route B case. The list site answered 503; guessed domain does not exist.
