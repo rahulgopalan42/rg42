@@ -1,0 +1,39 @@
+h865_queue (queue researcher, 28 Dec 2026). INPUT in_h865.jsonl: 80 lines, all worked (every input name has one line; input_name field ties each line to the input).
+Output: MAIN 4, WATCH 54, DUPS 22. WebSearch used 6 of 6: Inworld funding; Haudecoeur revenue/owners; Vitaco revenue; VNPT ePay; Sundaram Home Finance ownership; RTIC owner/sponsorship.
+check.py (system python3; the scratchpad venv does not exist) run on every input name, then on names with site, short and former names, and parents (BigBasket, OutSystems, Timescale, Bio-Techne, IXL Learning, YKK, Novus Foods, nCino, Aptar, VNPT, Sundaram Finance ...).
+The input was almost all bare names read off investor portfolio lists, IFC disclosures, unquote deal records and BDC loan schedules, with no figure: mostly seed or small companies.
+
+MAIN (4)
+- Zonin (Italy, wine): Route A revenue, EUR 181M sales on 21 Invest's page (year NOT stated); family-controlled, 21 Invest minority since 2018; 7 estates, 100+ countries.
+- Haudecoeur (France, world foods): Route A revenue on a PRO FORMA press figure only: 'more than EUR 350m' combined with two July 2026 acquisitions (Just Food, 5 Aug 2026), kind estimated. A search summary of societe.com showed about EUR 102.7m for the legal entity alone: needs a page-stated group figure; may fall to Route B/WATCH. Owners Apheon, LFPI, family.
+- Inworld AI (US): Route A funding, press-stated total 'more than $100 million' (TechCrunch, 2 Aug 2023), kind estimated; USD 500M post-money 2023; nothing later read. Acquired Ultravox Sep 2026.
+- RTIC Outdoors (US; input 'RTIC Subsidiary'): Route C, low confidence: NASCAR official cooler and drinkware sponsor (multi-year, 2023) and 3,800+ Walmart stores (both Wikipedia), Wind Point Partners owner (its 2020 release). No financial figure.
+
+WATCH (54), worth a second look first:
+- Vitaco Health (NZ/Australia; Musashi, Healtheries): being bought by DCP Capital, deal 'values Vitaco at approximately $400 million' (Paul, Weiss note 30 Sep 2026); revenue unpublished. Transaction below USD 1B without stated operating performance: not Route B.
+- Sundaram Home Finance: DECISION NEEDED. Wholly owned subsidiary of listed Sundaram Finance trading under the parent's brand (DT Next, 5 May 2026): by the same-brand rule it should come off. Net profit INR 282 crore FY26, loan book INR 19,909 crore; no route claimed.
+- Zeals (Japan; site 503), SurveySparrow, Syndio (350+ enterprise customers), X2O (60+ showrooms, 3 countries), Noosa (a brand of Novus Foods, ex Lakeview Farms; Novus Foods itself is NEW in check.py), Xolutions/Bluclad (bluclad.it says directed by YKK Corporation; YKK IN MASTER; LBO France still lists it), Zato (EUR 50m revenue, Abenex Oct 2025).
+- Small or seed, nothing near a route: YUICHI, Superset (acquired by Great Learning/BYJU'S 2022), Yuimedi, Zabooon, Taaraka, Systemantics, Xeno (500,000 users), Sunergise, Sunshine Healthcare Lanka (Sunshine Holdings PLC subsidiary), Sustainable Agro-Commercial Finance (Jain Irrigation NBFC), Zafrens (USD 6M Series A extension Nov 2026), Frame, Headnote, HelloSafe, Aria, Nonstop Health, Frame Security, Dreamquark (exit; buyer not read), Sweet Karam Coffee, Zentrum der Gesundheit, NoRedInk (acquired by IXL Learning, which is ALREADY DELIVERED b03), Free Soul, Dropz, Swiflearn (exited), Drover (acquired by Cazoo), Healthy Virtuoso, Yunmai, Frontier Health, Pointer/Dsgreenpower, Synthio Labs, Fruitful, Draxon, Vitaminstore, Freespee (site now redirects to kaisa.io), Vitrinemedia, Ruby Slipper, NovoPath, DUDE CHEM (EUR 6.5m round), VNPT ePay (USD 33.8M deal 2016), Dunia, HelloBetter.
+Several WATCH rows may really be 'not a separate company' (Superset, NoRedInk, Drover, Dreamquark, Swiflearn, Freespee): the absorbing was not read on a page, so they were not put with the duplicates.
+
+NO PAGE (WATCH, lead unverified): Sunpreme (IFC page 404; sunpreme.com parked for sale), Inventa (only name and 'Series A' on Greylock's table), VJ Technology (site 403; lead source unquote), ZILO (Sagard list did not load), Healthy Virtuoso (empty page).
+
+DUPS (22)
+- Already known: Supermarket Grocery Supplies (BigBasket, delivered b01; IFC page), Iobeam (NEA links it to timescale.com; Timescale IN MASTER as Tiger Data), Ionic ('an OutSystems company'; OutSystems IN MASTER).
+- Listed: YUIME (Global Brain: exit type IPO; exchange not read).
+- Not a separate company: Yumemi (merged into Accenture), SunEdison Energy Holding (Singapore) (holding vehicle), North Plains (site redirects to IgniteTech), Healint (site redirects to Aptar Digital Health), Novus Biologicals (Bio-Techne, 2014), FullCircl (site redirects to nCino).
+- Could not be identified: Rocky MRA, Rodeo AcquisitionCo, Rotation, RW AM, ROI Solutions (BDC borrower names; sec.gov not requested), Vista Healthcare, Vita Verita (unquote only), Invisible Hand, Ioptics (Polaris name-only list), Novator Systems (Marlin page has a title only), iPrint Technologies (historic Canaan investment, no status), YOU - CHARLES REMA (no longer on Naxicap's page).
+No lead in this file had a held source as its only source.
+
+ACCESS
+Refused hosts (final, not retried, no sister domains tried): sundaramfinance.in (406), zentrum-der-gesundheit.de (403), rticoutdoors.com (403), hellobetter.de (403), vjtechnology.com (403).
+Never requested (do-not-request list): unquote.com, sec.gov, and the others named in the task.
+Not refusals but no content: frame.so 502, dreamquark.com 503, zeals.co.jp 503, novusbio.com 503, bio-techne.com 503, vnptepay.com.vn 503, sunpreme IFC page 404, avcj.com article 404, sweetkaramcoffee.in/pages/about-us 404, x2o.be/nl/over-x2o 404, yuimedi.com and zabooon.com title only, healthyvirtuoso.com empty, sagard.com portfolio 'Loading...', eurazeo.com investments shows no entries, hvcapital.com/portfolio/draxon name only.
+WebFetch's safety check was rate-limited once for eight domains at 9 parallel fetches (lbofrance, yuime, zafrens, frame.so, fruitful, headnote, helloaria, hellosafe): each was tried once more later with WebFetch only and answered (frame.so 502). No curl, no search-engine pages, no crunchbase.com, no git, no rm.
+Redirects not followed: kaisa.io (Freespee), aptardigitalhealth.com (Healint), legal.ncino.com (FullCircl), ignitetech.ai (North Plains): the redirect itself is the evidence recorded.
+From general knowledge, marked as such in the lines: Accenture, AptarGroup and nCino being listed.
+
+GAPS
+- Figures seen only in search summaries and NOT used as facts: societe.com EUR 102.7m (Haudecoeur entity), CB Insights USD 117M and 'over $120 million' (Inworld; the company blog post did not return its text), Fundcomb USD 400m (Vitaco), Preqin KRW 40bn (VNPT ePay), Sundaram Finance NSE listing.
+- signals_checked 'no' for most WATCH rows (seed companies, one or two fetches each).
+- Zonin revenue year, Haudecoeur stand-alone revenue, Inworld rounds after 2023, RTIC revenue: all open.
