@@ -1,0 +1,39 @@
+NOTES h835_queue (queue mode, 80 input names, 28 Dec 2026)
+
+RESULT: MAIN 7, WATCH 59, DUPS 14. Every input name has one line (field input_name = the input name).
+WebSearch used: 6 of 6 (SERB revenue; Orazul status; Roger Descours; Legacy.com; Rosa's Thai; Primetrace). No figure was taken from a search summary.
+
+MAIN (7)
+- Genesis Global (input "Genesis"): Route A funding. Rounds added from its own page (GBP 3M + USD 1.8M + USD 45M + USD 200M = about USD 250.7M, last round 2022). The lead carried genesis.com (Hyundai's car brand) and a Crunchbase "USD 10bn+" bracket: both wrong for this company; the GV page links genesis.global.
+- Oriental Structural Engineers: Route A revenue ("Rs 27 Billion business" on its own page, undated = USD 324M). Built the pavement of the Buddh International Circuit (2011).
+- Ropo (input "Ropo Capital"): Route B, EUR 109M net sales on its own page (year not stated); support recorded in exception_note.
+- SERB Pharmaceuticals: Route C (600+ employees; 21 countries direct, 100+ supplied; Charterhouse). No revenue on a page.
+- Opus 2: Route C (offices in 7 countries, 450+ law firms incl. 98% of the Am Law 50; Astorg majority per its own page).
+- Leap Event Technology: Route C (23M tickets and USD 1bn gross transaction volume a year, 25,000 clients, 200+ staff; Vector Capital).
+- LEARN Behavioral: Route C (5,000+ clinicians; 40+ centre openings in 2026; Gryphon Investors). Low Formula 1 fit, said in the record.
+
+WATCH (59): no route shown. Closest to a route: Rosa's Thai (GBP 51.4M sales FY to Mar 2025, below Route B); Primetrace / Kutumb (INR 386 crore FY26, profitable, reported in talks for USD 50M); Leadfeeder / Dealfront (EUR 180M Great Hill investment in 2022 recorded as a transaction, not as equity funding, because the page does not say it was primary equity); Kenter Groendus (input "Rooftop Energy": 850 staff, 36,000 clients, but owner and merger history not on a page).
+
+NO PAGE (written to WATCH with nothing confirmed beyond the lead): Benebono, Genetic Foresight, Serchim - Chimicolor, Studio Mir (site text unreadable), Studio Superpick (403), STYLE PORT (403), LeanDNA (403), Legacy.com (403), Rosenberger Restaurant (503), Roth Group, Genios AI, Epicery (503), Veniam (503), Ephemera (redirect loop).
+
+DUPS (14)
+- On the master / delivered / merged: Optimizely North America (IN MASTER as Optimizely), Bird Scooters (IN MASTER as Bird), Lean Staffing Solutions (ALREADY DELIVERED as Lean Solutions Group), Servelec (sold to The Access Group, delivered b01), Vamo (acquired by Airbnb), StructShare (site redirects to Trimble).
+- Not a separate company / single project: Orazul Energia Partners LLC (holding vehicle), Orzunil I de Electricidad (one 24 MW plant).
+- Could not be identified: Opening Day 111, Oracle Vision, Oral Surgery Management (all three are borrower names from lender filings on sec.gov, which was not requested), Entropysoft, Genocea, VCE.
+
+NEW LEAD FOR THE REGISTER (not in my input, not researched as a record): Inkia Energy (Peru, I Squared Capital; subsidiaries Kallpa Generacion and Orazul Energy Peru; 2.6 GW; CPP Investments agreed on 13 Feb 2026 to buy 50% at a total enterprise value of USD 3.4bn, not yet closed per https://www.power-technology.com/news/cpp-i-squared-inkia-energy-stake/). check.py: NEW (on the older 48-tab sheet). Would meet Route A on transaction value.
+Also seen: Roth Industries (Dautphetal, Germany, family-owned; check.py NEW) is NOT the lead "Roth Group".
+
+FOR THE CALLER TO DECIDE
+- OpenMarket: believed to belong to Infobip (current Haas partner) but not confirmed on a page (infobip.com refused). Kept on WATCH with the conflict noted.
+- Vanish ID: legal name Picnic Corporation; check.py matches "Picnic Corporation" to a delivered "Picnic". I treated them as different companies (US cybersecurity firm), not established on a page.
+- ePedal: the lead's source is portugalventures.pt (on the do-not-request list, not on the held-source list), so it was researched from epedal.pt only; that page confirms almost nothing.
+
+REFUSED HOSTS (final; not requested again, nor any related address): leandna.com (403), studiosuperpick.com (403), legacy.com (403), infobip.com (403), primetrace.com (403), styleport.co.jp (403), studiounbuilt.com (403).
+Not requested at all, as instructed: unquote.com, sec.gov, portugalventures.pt, astorg.com, mergr.com, cfnews.net, crunchbase.com.
+Other failures (not refusals; not retried): 503 from rosenberger.cc, veniam.com, epicery.com; 404 on several guessed sub-pages (serapid, ropo about, prefect about, roslinct news, printo about, unigrains, greathillpartners portfolio, leangroup sub-page); betterdairy.com returned an empty page; ephemerarestaurant.com redirect loop.
+Guessed addresses that did not resolve: www.orazul.com, www.roger-descours.com, www.vce.com (most likely non-existent names; I did not ask for any network change). Parked or reused domains: bene-bono.com, oraclevision.com, entropysoft.com, genocea.com, oralsurgerymanagement.com.
+
+HELD SOURCES: none of the 80 leads had a held source as its only source (the Great Hill, Accel-KKR, FTV, Vector and Highland site-map leads are the kept v02 site maps).
+
+GAPS: signals/news page read for the 7 MAIN records and 10 WATCH records only; Wikipedia not used; no sponsorship found for any company; revenue of SERB, Opus 2, Leap and LEARN not published on a page (Route C only).

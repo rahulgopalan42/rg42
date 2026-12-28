@@ -1,0 +1,40 @@
+NOTES h838_queue (queue mode, 28 Dec 2026). Input 80 lines; every input name has one line.
+
+RESEARCHED
+MAIN (4): Banking Circle (input "Saxo Payments Banking Circle"; Route A, net operating income EUR 220.7m FY2024 from the signed 2024 accounts);
+  PCI Pharma Services (input "Packaging Coordinators"; valuation reportedly USD 10bn, a press report, plus 8,000 staff and 38 sites);
+  Europe Snacks (Route C: 2,150 employees, 9 factories; revenue EUR 650m seen only in a search summary, marked estimated);
+  Palex (input "Palex Medical"; revenue EUR 930m FY2024 per Forbes España, 5 June 2025).
+WATCH (57): 43 with a page read, 14 with no page (below).
+DUPS (19): fund vehicles 2; merged away or part of a listed group 9 (Sapphire Systems, Saracus Consulting, Braintree, Bright Computing,
+  Brightpearl, Liquent, Vium, Liveoffice, Voicea); already delivered 1 (Pantaleon, as Grupo Pantaleon); could not be identified 7
+  (Pacific, PAI, Paisley, GLO Pharma, PSS Systems, Pulse, SYNTHESIS).
+
+NO PAGE (WATCH, lead only, nothing confirmed): Glorify, SYNQA, Synamon, Eve (Emulation and Verification Engineering), Brightmail, GlycoFi,
+  Goji Solutions, Listenlogic, Europass, Europeltier Thermotechnology, Pulse Tech, Voro Metals, P&P Food Safety, Palmdale Oil.
+  Several of these (Brightmail, GlycoFi, Eve, Listenlogic) are old portfolio names that are probably no longer operating companies; no page
+  read says so, so they are not in DUPS.
+
+POINTS TO CHECK
+- PCI Pharma Services: that the lead's borrower name "Packaging Coordinators" is PCI was not read on a page.
+- Banking Circle: EQT ownership (the lead) not read on a page; the accounts name B Circle Holding S.A. and BC MidCo Pte. Ltd. The accounts PDF
+  was read from eurite.com (WebFetch stored the PDF in the session's tool-results folder by itself; text was read from it with pdftotext).
+- SYNQA: check.py shows "Opn" IN MASTER; whether SYNQA is the same group was not read on a page (synqa.co answered 503).
+- Symbiobe and Synamon: Global Brain's page was read as "exit type IPO"; not confirmed elsewhere.
+- Saurashtra Freight: its site says part of Kamigumi group; the lead said Fairfax India.
+- Blickfeld: "part of Senstar Technologies"; Silent-Aire: Johnson Controls only by the site's copyright line; Litmus: "now part of Validity Engage";
+  LMN: now a product of Granum. Listing status of those parents not read.
+- Scandinavian Cosmetics: SEK 1.5bn turnover (USD 142.5M) sits in the exceptional band; no supporting strength on a page, so WATCH.
+- Vividion: Bayer's price not read (bayer.com refused), so no transaction value recorded.
+- Paramount Life & General: check.py POSSIBLE "Paramount+" is another company.
+- No lead in this file came from a held source.
+
+REFUSED HOSTS (not requested again): nttdata-solutions.com (403), paypal.com (403), lsa-conso.fr (403), bayer.com (403);
+  plus the do-not-request list given at launch (unquote.com, sec.gov, portugalventures.pt, cfnews.net and the rest: none requested).
+Other failures (not refusals): ppfoodsafety.com, bitsofstock.com, pacificsavingsandloans.com did not resolve; synamon.jp DNS error twice;
+  synqa.co 503; masorange.es 503 (not retried); 404 on several guessed pages (bankingcircle.com/about-us, vividion.com/about, blockpit.io/about-us,
+  golmn.com/about-us, scandinaviancosmetics.se/en/about-us, symbiobe.jp/en/company, johnsoncontrols.com/silent-aire, two IFC project pages,
+  lsvp.com/portfolio); palexhealth.com, blis.com, pulseenergy.io, palmdaleoil.com and eclipse.capital returned only a title or nothing.
+
+WEB SEARCHES: 6 of 6 used (Banking Circle, PCI Pharma, Europe Snacks, Palex, Siteco, Blastr).
+NOT DONE: news pages for most WATCH companies; sponsorship searches (none found on pages read); a second source for Europe Snacks revenue.

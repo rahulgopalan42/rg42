@@ -1,3 +1,18 @@
 NOTES h837_queue (28 Dec 2026)
 REFUSED HOSTS (not requested again): lifemiles.com (403)
 Not requested at all (launch list): unquote.com, sec.gov, portugalventures.pt and the others named in the launch text.
+REFUSED HOSTS, full list (each requested once, not again): lifemiles.com (403), propertyshare.in (403), passengerterminaltoday.com (403), petfoodindustry.com (403), petfoodprocessing.net (403), ropesgray.com (403).
+Safety check rate-limited once: otgexp.com/press (home page had been read; not retried).
+503 (no page, not retried): bregal.de, thepangroup.vn, suslab.net, esolidar.com, ermium.com. Did not resolve: ir.borqs.com, viriciti.com, sander-strothmann.de, smsifs.com (reported only; no settings change asked).
+WebSearch used: 7, ONE OVER the limit of 6 (miscount): Salice; SICIT; OTG; Oxford Global Resources; 2Ride/Shark; Outward Hound; and a 7th for SanderStrothmann, whose result was thrown away (the record carries nothing from it). No search-engine page fetched. No git, no rm.
+
+RESEARCHED: MAIN 5, WATCH 54, DUPS 21 (80 input lines, one line each).
+MAIN: Salice (Route A, revenue EUR 210M FY2023, Il Sole 24 Ore; Cobepa majority), SICIT Group (C, indicators only; delisted 2021; Renaissance + TPG Rise Climate), Oxford Global Resources (C: 900+ staff, 28 offices, 3,400 consultants), OTG (C, weak: 11 hub airports + OHM purchase; owner and revenue not found), Shark Helmets / 2Ride Group (C, weak: 82 countries, 11M helmets, 600+ staff and EUR 68M revenue from a 2019 article).
+  Check before a build: OTG and Shark rest on indicators of one kind or on old data (conf low). A search summary for SICIT gave revenue EUR 319.1M / EBITDA 42.7M that belongs to another company (SIT): NOT used.
+  Search-snippet-only figures, marked kind 'estimated' with source 'search snippet of ...': Oxford USD 525M sale price 2021 (a price, not size); OTG USD 1.25bn senior debt 2021 (debt).
+DUPS: in master 1 (Lionbridge); listed 2 (Pakistan International Bulk Terminal, Surala Net 3998); merged away 5 (Ermeo -> Causeway, Promptec -> Havells, Sigma Tau -> Alfasigma, ViriCiti -> ChargePoint, BoxyHQ -> Ory); not a separate company 4 (LifeMiles = Avianca programme per Wikipedia, PAN Farm, VitalWare, Palestine Tourism Investment Co.); not a commercial prospect 2 (Pakistan Mortgage Refinance Co., Palestine Industrial Estates); could not be identified 7 (OSP ARA, OSP Hamilton, OSP Lakeside, Erget, Ermium, Project Uv, 'Other net changes in unrealized appreciation').
+  LifeMiles: judgement call. It was once a separately held loyalty company (Advent lists 'LifeMiles B.V.'); only Wikipedia was read and lifemiles.com refused. If a build wants it, it needs an Avianca or Abra page.
+NO PAGE (WATCH, thin, unverified): Sustainable Lab, eSolidar, Sustineri, Property Share, SanderStrothmann, Palestine Mortgage and Housing Corporation (IFC address 404), Supermakers (only a 2024 pre-unicorn list), Brainnwave (placeholder site).
+FLAGS: Borqs Technologies: listing status NOT confirmed (may trade): check before use. Saphety: unit of Sovos (ALREADY DELIVERED b03). VISO TRUST: 'A Protecht Brand'. Bioniq: 'joined the Herbalife family'. Biognosys: Bruker partnership; owner not stated. sustainacraft: footer refers to Deloitte Tohmatsu Group. PropTiger: owner unclear (REA / Aurum).
+No lead in this file had a held source as its only source (portugalventures.pt is a do-not-request site, not a held list: eSolidar was tried on its own site only). Sitemap-sourced leads (Marlin, Mainsail, Serent) were researched on the companies' own sites.
+News page read (signals_checked yes): Safety21, Salice, SICIT, Oxford, OTG, Shark, Ona, Outward Hound. Not read for the other WATCH records (one page each).

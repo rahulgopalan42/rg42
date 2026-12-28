@@ -1,0 +1,51 @@
+NOTES h836_queue (queue mode, 28 December 2026). Input 80 lines: MAIN 7, WATCH 51, DUPS 22. Every input name has one line.
+WebSearch used: 6 of 6 (SGD Pharma owner/revenue; Legion funding total; Sfeir owners; Verinext/Arctiq; Orchard funding; Bilthouse owner). check.py run on every name
+(with site, without suffix) and on trading names (results in scratch_h836/check1.txt).
+
+MAIN (7)
+ Route A: Legion (Legion Technologies; USD 145M total raised, TechCrunch May 2024; the Dec 2024 USD 50M from Silicon Valley Bank is bank financing, not counted),
+   Orchard Technologies (orchard.com; USD 255M total equity and >USD 1bn valuation, company release Sept 2021 - old; match to the filing's borrower name rests on the name).
+ Route B: Blis Global Ltd (Blis; turnover ~GBP 60M at mid-2022 per LDC, +75% under LDC, sold to T-Mobile March 2025 for USD 175M).
+   MARKED: Blis is now a unit of T-Mobile, a current F1 partner (check.py). Kept as a separate brand per the standing rule; reviewer/user to decide.
+ Route C: Sfeir (EUR 130M revenue 2025 on its site, 850+ consultants, 3 countries; owner not confirmed), PAC DOVERIE AD (largest Bulgarian pension manager, 1.0M+ members,
+   61 branches; AUM ~USD 3.7bn is below the 5bn line; 92.6% Vienna Insurance Group, listed), SGD (= SGD Pharma: 3,400+ staff, 10 plants; PAI portfolio company; no revenue on a page),
+   Bilthouse (about 700 staff, ~EUR 5bn mortgages brokered a year, five brands; Nordic Capital majority per search summary only).
+ News pages read (signals_checked yes): Legion (press pages), PAC Doverie, SGD (news page, one undated item), Bilthouse (Baufi24 press). Not read: Sfeir (news URLs 410), Orchard (no news on home page),
+   Blis (blis.com pages came back truncated).
+
+WATCH (51): Verdant Robotics, Blachford UK, bexio, Epoca, StyleShare, OWAY PTE. LTD., Rototech, Gensyn, Legato Security, Verdigris Technologies, Black Sun, Beyond Presence, Epsor,
+ Subsclife, Prismforce, SF-Filter, Routes Healthcare, Blackstar Amplification, Bianwuji, Eptica, SUiCTE, RTR, GenVec, Blecon, BigchainDB, Eptune Engineering, Sukima Works, SFP Expansion,
+ P.T. Pramindo Ikat Nusantara, Ruf Group, Geordie, Lemontech, Equify, SummerTimeStudio, Procheck, Räuchle, Getsupp, leonardo247, EquityZen, Sun Metalon, Procol, Sabo Maschinenfabrik,
+ Gigster, Li & Fung Distribution, Videonetics, Blockhouse, BioEnVision, Supercritical Solutions, Profit.co, Shamba Pride, PAKGEN POWER LIMITED.
+ Most are early-stage portfolio companies with no figure on any page read.
+
+no page (lead kept in WATCH, marked unverified): StyleShare (stylesha.re 503), Black Sun (bstream.io 530), SUiCTE, Sukima Works, SummerTimeStudio (Incubate Fund list: only page 1 of 11 opens),
+ RTR (one line on Terra Firma's page), Eptune Engineering (source refused earlier; eptune.com is an unrelated agency), P.T. Pramindo Ikat Nusantara (IFC address 404), Räuchle (503),
+ Getsupp (522), EquityZen (403), Sabo Maschinenfabrik (host did not resolve), Li & Fung Distribution (name only on Advent's list), BioEnVision (host did not resolve; investor page read),
+ Epoca, Blecon, BigchainDB, Bianwuji, Eptica, GenVec (investor page only).
+ To check before any use (my recollection only, NOT read on a page, so they stay in WATCH and not in DUPS): EquityZen, StyleShare, P.T. Pramindo Ikat Nusantara, RTR, GenVec, Eptica and
+ Li & Fung Distribution may each have been absorbed by a larger company; PAKGEN POWER LIMITED may be listed in Pakistan.
+
+DUPS (22)
+ delivered: ORTEC International (b02 as Ortec Group), PACTERA TECHNOLOGY INTERNATIONAL LTD (b03 as GienTech; pactera.com presents itself as 中电金信).
+ listed: P.T. AdeS Alfindo Putrasetia (39% public per IFC), P.T. Berlian Laju Tanker (48% public per IFC), BigRep (Frankfurt B1GR; liquidation filings 2026).
+ not a separate company / acquired: Priority Vendor, SF-Chem AG, Verid (EMC), Vicept Therapeutics (Allergan), Legwork (Planet DDS), Verinext (Arctiq, Feb 2026), Prizm Payments (Hitachi Payment Services),
+   Verodin (FireEye), Ercom (site redirects to Thales).
+ closed: Gentrace.
+ same company as another input line: Blis Media (= Blis Global Ltd).
+ could not be identified: Orchard Park, ORS, Orthrus, OSP AFS (borrower names from lender filings on sec.gov, not opened), Prizm (not on the Peak XV page), SFPI (not on the Naxicap page).
+
+New lead met on the way (not in my input, not researched): Arctiq (arctiq.com; IT solutions and managed services, majority owner Gallant Capital Partners, bought Verinext Feb 2026;
+ 2,500+ customers; check.py NEW). Social Interior Inc. is the operator of Subsclife (recorded as an alias).
+
+Held sources: no input lead had a held source as its only source. Leads whose source is on the do-not-request list (unquote.com x6, sec.gov x6, portugalventures.pt x1) were researched from other pages.
+
+Refused or failing hosts (not requested again): equityzen.com (403). Server errors, treated as final for this run: stylesha.re (503), pakgenpower.com (503), raeuchle.de (503),
+ sfpexpansion.com (503), thalesgroup.com (503 after one empty page), morganstanley.com (503), getsupp.com (522), bstream.io (530).
+ Did not resolve in this session (would have to be allowed in the network settings, or do not exist): www.sabo-online.com, www.sabo-online.de, bioenvision.no.
+ 404/410: legatosecurity.com/about, routeshealthcare.com/about-us, legion.co newsroom, sfeir.com news and about (410), bilthouse.com press and news, nordiccapital.com release, SGD Pharma
+ sustainability report PDF, levelequity.com/portfolio, naxicap.com/portfolio/sfpi, peakxv.com/company/prizm, IFC Pramindo address. No search-engine page, cache or data feed was used; no curl.
+ Site maps: the levelequity.com portfolio site map named in three leads was opened once to find the three portfolio pages (the site answered normally); if site maps of this kind are to be
+ treated as held, the three records (Legato Security, leonardo247 in WATCH; Legwork in DUPS) rest on the ordinary portfolio pages and the companies' own sites.
+
+Corrections to input fields: sectors were wrong for Blachford UK, Blockhouse (both 'Banking'), GenVec, Gigster, BioEnVision, Verinext; Profit.co is a US (Delaware) company, not Indian.

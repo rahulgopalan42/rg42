@@ -10,8 +10,8 @@ The two-minute autosave loop was REFUSED by the session's auto-mode check at 04:
 on 14 and 21 Dec), and so was the ordinary commit and push at 04:19: neither retried in another form, so the research files and
 these notes stay on this disk until the user allows the push (a lost container would lose them). Still no build or send until the user answers carry-over and venv.
 Update 05:15 UTC: the user allowed one run of the commit at about 04:35 (7dd06676); later attempts were refused until one went
-through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:45): h827, h830, h833-h845.
-Pending: h846-h855; next qh.py number 856. Finished and logged by 05:45: h793-h826, h828, h829, h831, h832. Pushed 05:43 (e92a707f). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
+through at about 05:05 (450e91fa). Finished so far today: h733, h736-h792 (all logged by hand in launch_log.md). Running (05:56): h839-h842, h844-h854.
+Pending: h855-h870; next qh.py number 871. Finished and logged by 05:56: h793-h838, h843. Pushed 05:47 (f774fc3b). Launch wording from h793 adds: a refusal covers the parent's and units' domains too;
 do-not-request list ends "astorg.com, stonepoint.com, cfnews.net"; "never run git, and never run rm".
 
 ## 21 Dec 2026 05:40 UTC: RESEARCH STOPPED AGAIN ON THE WEEKLY LIMIT
@@ -287,7 +287,13 @@ Rocky Mountaineer and Freemans (WATCH; second look), h826. Held-host scan for in
 from a Hurun India 500 PDF that the hurun.net pattern missed; the researcher set them aside). Nature Home (listing and owner not on a page), NMI (link inferred), Jane Software (currency
 unstated), h829. isolved (a continuation fund's size) and Prospitalia (purchasing volume): both count for nothing,
 Milani Cosmetics (press figure), Rotom Group (May 2022), h827. General Matter (C on a USD 900M government contract: an award is not size), Hunter St.
-Hospitality (= Rockpool Dining Group? rename to check), Orascom lines, UpThere, Olive Partners, Senior Living Group (fact check), h834.
+Hospitality (= Rockpool Dining Group? rename to check), Orascom lines, UpThere, Olive Partners, Senior Living Group (fact check), h834. Gamma (one press article), Odyssey Behavioral Healthcare (also h800: merge), Emmi AI
+(DUPS; Mistral purchase completion not read), Seisa Medical (DUPS on a redirect only), h833. Trackonomy (funding unconfirmed), Net Servicos
+(may now be Claro), h830. Blis Global (T-Mobile unit; T-Mobile an F1 partner: keep or drop?), Orchard Technologies (name
+match only), Sfeir and Bilthouse (owners unconfirmed), new lead Arctiq, h836. LifeMiles (DUPS on an encyclopaedia only), Borqs (listing unconfirmed), h837. OpenMarket (WATCH;
+may be Infobip's, a current F1 partner), Oriental Structural Engineers (undated), new lead Inkia Energy, h835. Banking Circle (EQT owner unconfirmed), PCI Pharma Services (press valuation), SYNQA
+(may be Opn, on the master: pair review), h838. Signature Foods (press 2020, owner unconfirmed), Perk (DUPS as the F1 partner: identity
+to check), h843.
 While the push is refused, nx.sh must NOT be used (it commits and pushes through snap.py): pop pending.txt and log by hand.
 Access: h645 sent two trendstop.levif.be pages in one parallel call,
 both 403 (nothing read, no request after the refusal). feed_audit.md is not in the repository (lost with the old container);
